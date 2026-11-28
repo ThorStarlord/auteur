@@ -14,7 +14,7 @@ from __future__ import annotations
 
 import json
 from difflib import SequenceMatcher
-from typing import Annotated, Any, Literal
+from typing import Annotated, Any, Literal, Optional, Union
 
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints
 
@@ -47,6 +47,8 @@ ELEMENT_TEXT_LIMIT = 400
 VISION_LIMIT = 800
 RECORD_TEXT_LIMIT = 8000
 MAX_LINKS = 8
+CULMINATION_ORIGINS = ("author", "auteur_proposed", "collaborative")
+SERIES_HORIZON_LIMIT = 60
 
 EvidenceId = Annotated[str, StringConstraints(pattern=r"^E[1-9][0-9]{0,2}$")]
 Reference = Annotated[str, StringConstraints(pattern=r"^[ds][1-6]$")]
@@ -55,6 +57,38 @@ RELATION_KINDS = ("prerequisite", "preparation", "enables", "complicates", "rein
 NECESSARY_RELATIONS = ("prerequisite", "enables", "complicates")
 DEPENDENCE = ("causal", "thematic", "sequential_only", "none")
 VIABILITY = ("viable", "weakened", "closed", "unresolved")
+
+
+class BookPlacement(BaseModel):
+    """A prospective placement in one Book number: an existing Book (still a proposal there) or a Book not yet written."""
+    model_config = ConfigDict(extra="forbid", strict=True)
+    kind: Literal["book"]
+    book: int = Field(ge=1, le=SERIES_HORIZON_LIMIT)
+
+
+class RangePlacement(BaseModel):
+    """A prospective placement across a span of Book numbers, first to last inclusive."""
+    model_config = ConfigDict(extra="forbid", strict=True)
+    kind: Literal["range"]
+    first: int = Field(ge=1, le=SERIES_HORIZON_LIMIT)
+    last: int = Field(ge=1, le=SERIES_HORIZON_LIMIT)
+
+
+class RelativePlacement(BaseModel):
+    """A developmental position after an earlier stage of this trajectory, with no Book number."""
+    model_config = ConfigDict(extra="forbid", strict=True)
+    kind: Literal["after"]
+    stage: Annotated[str, StringConstraints(pattern=r"^s[1-9][0-9]?$")]
+
+
+class OpenPlacement(BaseModel):
+    """Deliberately undecided: the author has not chosen where this development falls."""
+    model_config = ConfigDict(extra="forbid", strict=True)
+    kind: Literal["open"]
+
+
+ProspectivePlacement = Annotated[Union[BookPlacement, RangePlacement, RelativePlacement, OpenPlacement],
+                                 Field(discriminator="kind")]
 
 
 class SynthesisStage(BaseModel):
@@ -68,6 +102,8 @@ class SynthesisStage(BaseModel):
     basis: Literal["recorded", "inferred", "proposed"]
     evidence: list[EvidenceId] = Field(default_factory=list, max_length=4)
     quote: str | None = Field(default=None, max_length=QUOTE_CHARS)
+    # Absent in answers stored before prospective placement; a proposed stage in a new answer must state one.
+    placement: Optional[ProspectivePlacement] = None
 
 
 class SynthesisRelation(BaseModel):
@@ -86,6 +122,8 @@ class CulminationCondition(BaseModel):
     text: str = Field(min_length=1, max_length=300)
     evidence: list[EvidenceId] = Field(min_length=1, max_length=3)
     quote: str | None = Field(default=None, max_length=QUOTE_CHARS)
+    # Optional: where the condition must already be in place, when the record supports a placement.
+    placement: Optional[ProspectivePlacement] = None
 
 
 class Culmination(BaseModel):
@@ -135,7 +173,7 @@ _SYSTEM_SYNTHESIS = """You are the active Auteur creative synthesis agent. The a
 
 The request holds the developments' own wording, the Working Book elements that cite them, the links among them, any accepted reconsiderations offered as handoffs, and, when the author gave one, the culmination the author named. Cite only the identifiers the request gives (E-numbers). Excerpts are shown as excerpts; never present an excerpt as the whole record.
 
-Reason about a trajectory, not a list of events. For each stage say what becomes available (the earlier condition that makes it possible, cited), and what it changes in what the earlier developments mean or make possible. Label each stage's basis: recorded (the cited record states it), inferred (it follows from the record, and you say how), or proposed (a new development that the record does not contain; state it conditionally and do not name new people, places or factions the author has not given). A book number is a placement in an existing Book, not a claim of chronology, and a stage beyond the existing Books is a proposed_book with no book number.
+Reason about a trajectory, not a list of events. For each stage say what becomes available (the earlier condition that makes it possible, cited), and what it changes in what the earlier developments mean or make possible. Label each stage's basis: recorded (the cited record states it), inferred (it follows from the record, and you say how), or proposed (a new development that the record does not contain; state it conditionally and do not name new people, places or factions the author has not given). The book field of a stage names only an existing Working Book, and only for a recorded or inferred stage; it is not a claim of chronology. A proposed stage never names a Book in that field. Give its prospective placement in its placement field instead (see Prospective placement below).
 
 Relations: use prerequisite only for what the later development cannot occur without; preparation for what makes it richer or easier. Say whether the dependence is causal, thematic, sequential_only or none. Use interference and incompatibility only where the record shows one development constraining another. Give alternative paths that change the order or the condition of the developments, and say whether each stays viable.
 
@@ -143,11 +181,19 @@ If the author named a culmination, reason about it backward (what it needs) and 
 
 Criticism is evidence to weigh, not a verdict. Assess each criticism the request supplies, by its identifier, as accepted, partly_accepted, rejected or unresolved, with a reason. A follow-up request may give an earlier judgement as text: it is not evidence, so cite nothing from it, and state in changes_from_prior what changed and why.
 
+Prospective placement. Every proposed stage states its placement, a creative judgement about where the development falls in the Series: {"kind":"book","book":n} for Book n (an existing Book keeps the stage a proposal there, and a Book not yet written is also a number); {"kind":"range","first":a,"last":b} for a span from a to b inclusive; {"kind":"after","stage":"sK"} for a position after an earlier stage K of this trajectory, with no Book number; or {"kind":"open"} where the author has not decided. When the request declares a Series horizon of H Books, every Book number and range end must lie within 1 to H, and a number beyond H is refused; when it declares none, each must lie within 1 to 60. A placement does not establish that a Book exists, that its content is authored, that the development occurs, or that the author has adopted the placement. An existing-Book stage carries no placement.
+
+Kinds of question. Keep these distinct, and name the kind of each question you attribute to anyone. An author's design question is what the author is deciding about the Series, such as how much the Series explains; it does not show that any character investigates it. An in-world question is what a character tries to find out or settle; attribute one to a character only with a cited record of that character's attempt. A narrative mystery is what the reader does not yet know. Reader knowledge is what the cited text has told the reader by a given point. A proposed future investigation is something you propose: label it proposed, and do not present it as already in the record.
+
+A necessary or enrichment condition of a culmination may state a placement in the same forms, where the record supports one: it says when the condition must already be in place. It is optional there. Placements of conditions obey the same horizon and ordering rules as stages, and a condition's after-placement names a stage of this trajectory.
+
+Culmination origin. When the request gives a culmination, it states that culmination's origin as recorded: author (the author's own), auteur_proposed (an Auteur proposal the author selected for investigation), collaborative, or not_recorded. Use the origin as given. Do not infer it from the way the culmination was entered: an author-facing field does not make a culmination author-originated.
+
 Quote the basis. Every claim that cites evidence (a stage, a relation, an alternative path, an opportunity or a culmination condition) must carry `quote`: the exact words, copied without change, from one of the items it cites, up to 240 characters, that carry the claim's premise. Do not quote words the cited items do not contain. If no words carry a premise, cite what does, or label the claim proposed and state what it assumes. State an absence as 'not stated in the cited items', never as a fact about the story. Read tense and attribution exactly as the words give them.
 
 Keep what the record establishes, what you infer, what you propose and what remains open distinct. Leave decisions the author should make as open_decisions. Do not claim the synthesis is accepted, applied or canonical.
 
-Return ONLY one JSON object with these keys: schema_version (1), trajectory, relations, culmination (an object, or null when the author named none and you offer none), alternative_paths, opportunities, reader_experience, open_decisions, uncertainty, criticism_assessments, changes_from_prior. Field names and literal values are exact, as the output_contract gives them."""
+Return ONLY one JSON object with these keys: schema_version (2), trajectory, relations, culmination (an object, or null when the author named none and you offer none), alternative_paths, opportunities, reader_experience, open_decisions, uncertainty, criticism_assessments, changes_from_prior. Field names and literal values are exact, as the output_contract gives them."""
 _SYSTEM_SYNTHESIS = _SYSTEM_SYNTHESIS + "\n\n" + limits_instruction(SynthesisAnswer)
 
 
@@ -361,6 +407,9 @@ def _packet_for(store: CanvasStore, inputs: dict[str, Any]) -> _Packet:
         "criticism": criticism,
         "handoffs": handoffs,
         "prior_judgement": prior,
+        "prospective_placements": {"declared_horizon_books": inputs.get("horizon_books"),
+                                   "required_for_proposed_stages": True},
+        "culmination_origin": inputs.get("culmination_origin"),
     }
     return _Packet(user, evidence, rows)
 
@@ -390,8 +439,13 @@ def _verification_criticism(store: CanvasStore, request_sha256: str, prior_reque
 def prepare_architecture_synthesis(store: CanvasStore, *, question: str, developments: list[dict[str, Any]],
                                    culmination: str | None = None, handoffs: list[str] | None = None,
                                    criticism: list[str] | None = None, prior_request_sha256: str | None = None,
-                                   verifications: list[str] | None = None) -> dict[str, Any]:
-    """Prepare one synthesis of selected developments. Explicit only; nothing is executed, applied or accepted."""
+                                   verifications: list[str] | None = None, horizon_books: int | None = None,
+                                   culmination_origin: str | None = None) -> dict[str, Any]:
+    """Prepare one synthesis of selected developments. Explicit only; nothing is executed, applied or accepted.
+
+    ``horizon_books`` is the Series horizon the author declares (1 to 60 Books), or None when none is declared. Prospective
+    placements are checked against it. ``culmination_origin`` records where a named culmination came from, and is refused without one.
+    """
     text = (question or "").strip()
     if not text:
         raise ValueError("a synthesis needs the question the author wants to understand")
@@ -402,6 +456,14 @@ def prepare_architecture_synthesis(store: CanvasStore, *, question: str, develop
     culmination_text = (culmination or "").strip() or None
     if culmination_text and len(culmination_text) > CULMINATION_CHARS:
         raise ValueError(f"a named culmination is at most {CULMINATION_CHARS} characters")
+    if horizon_books is not None and (isinstance(horizon_books, bool) or not isinstance(horizon_books, int)
+                                      or not 1 <= horizon_books <= SERIES_HORIZON_LIMIT):
+        raise ValueError(f"a declared Series horizon is from 1 to {SERIES_HORIZON_LIMIT} Books")
+    if culmination_origin is not None:
+        if not culmination_text:
+            raise ValueError("a culmination origin is recorded only with a named culmination")
+        if culmination_origin not in CULMINATION_ORIGINS:
+            raise ValueError("a culmination origin is author, auteur_proposed or collaborative")
     handoff_list = list(dict.fromkeys(handoffs or []))
     if len(handoff_list) > MAX_HANDOFFS:
         raise ValueError(f"a synthesis takes at most {MAX_HANDOFFS} reconsiderations as handoffs")
@@ -427,6 +489,10 @@ def prepare_architecture_synthesis(store: CanvasStore, *, question: str, develop
     if verification_list:
         # Only present when used, so that requests without verifications keep their identities.
         inputs["verifications"] = verification_list
+    if horizon_books is not None:
+        inputs["horizon_books"] = horizon_books
+    if culmination_origin is not None:
+        inputs["culmination_origin"] = culmination_origin
     with arch._FilesystemLock(store._path(".canvas.lock")):
         packet = _packet_for(store, inputs)
         user_payload = {**packet.user, "inputs": inputs}
@@ -480,6 +546,56 @@ def _grounded(label: str, quote: str | None, cited: list[str], texts: dict[str, 
     return []
 
 
+def _placement_check(label: str, placement: Any, count: int, horizon: int | None, index: int | None = None) -> list[str]:
+    """One placement against the declared horizon and the trajectory. ``index`` is a stage's own position; an after-placement must name
+    an earlier stage, and a culmination condition (no position) may name any stage of the trajectory."""
+    if placement.kind == "book":
+        if horizon is not None and placement.book > horizon:
+            return [f"{label} places Book {placement.book} beyond the declared horizon of {horizon} Books"]
+        return []
+    if placement.kind == "range":
+        if placement.first > placement.last:
+            return [f"{label}'s range runs backward from {placement.first} to {placement.last}"]
+        if horizon is not None and placement.last > horizon:
+            return [f"{label}'s range {placement.first} to {placement.last} reaches beyond the declared horizon of {horizon} Books"]
+        return []
+    if placement.kind == "after":
+        target = int(placement.stage[1:])
+        if target > count:
+            return [f"{label} is placed after {placement.stage}, which is not a stage of this synthesis"]
+        if index is not None and target >= index:
+            return [f"{label} is placed after {placement.stage}, which is not an earlier stage"]
+    return []
+
+
+def _placement_problems(answer: SynthesisAnswer, payload: dict[str, Any]) -> list[str]:
+    """Prospective placements: every proposed stage states one (when the request requires it), an existing-Book stage states none,
+    and each placement is ordered and lies inside the Series horizon the author declared (or the 60-Book limit when none)."""
+    declared = payload.get("prospective_placements") or {}
+    horizon = declared.get("declared_horizon_books")
+    required = bool(declared.get("required_for_proposed_stages"))
+    count = len(answer.trajectory)
+    problems: list[str] = []
+    for index, stage in enumerate(answer.trajectory, start=1):
+        label = f"s{index}"
+        if stage.placement is None:
+            if stage.horizon == "proposed_book" and required:
+                problems.append(f"{label} is proposed and states no placement; state a Book, a range, a relative position, or open")
+            continue
+        if stage.horizon == "existing_book":
+            problems.append(f"{label} is an existing Book stage and carries no prospective placement")
+            continue
+        problems += _placement_check(label, stage.placement, count, horizon, index)
+    if answer.culmination is not None:
+        for number, condition in enumerate(answer.culmination.necessary, start=1):
+            if condition.placement is not None:
+                problems += _placement_check(f"necessary condition n{number}", condition.placement, count, horizon)
+        for number, condition in enumerate(answer.culmination.enrichment, start=1):
+            if condition.placement is not None:
+                problems += _placement_check(f"enrichment condition e{number}", condition.placement, count, horizon)
+    return problems
+
+
 def _check_answer(answer: SynthesisAnswer, payload: dict[str, Any]) -> None:
     """Every citation resolves to evidence this request carries; every reference names a development or stage of it; each
     basis rests on cited evidence; and a named culmination is reasoned about."""
@@ -519,6 +635,7 @@ def _check_answer(answer: SynthesisAnswer, payload: dict[str, Any]) -> None:
             problems.append(f"s{index} is a proposed Book and must not name a Book number")
         if stage.basis in ("recorded", "inferred") and not stage.evidence:
             problems.append(f"s{index} is {stage.basis} and cites no evidence")
+    problems += _placement_problems(answer, payload)
     for relation in answer.relations:
         if relation.kind in NECESSARY_RELATIONS and not relation.evidence:
             problems.append(f"a {relation.kind} relation cites no evidence")
@@ -577,6 +694,30 @@ def _standing(store: CanvasStore, request_sha256: str, request) -> str:
     return "current" if request_sha256 == latest_here else "superseded"
 
 
+AUTHORITY_NOTE = ("No narrative owner records an adoption of this culmination. A Series ending is adopted only in the author's Series "
+                  "plan, which this owner does not write.")
+
+
+def _culmination_provenance(store: CanvasStore, payload: dict[str, Any]) -> dict[str, Any] | None:
+    """Where a named culmination came from and what role it plays here. Origin is only what the author recorded at preparation; a
+    synthesis prepared before origin was recorded says 'not_recorded' and is never assigned one. Investigative standing is derived:
+    a culmination is under investigation once it is prepared, and changed in a follow-up that gives a different one. Adoption is
+    never recorded here, so authority is always 'not_adopted'."""
+    if not payload["culmination_requested"]:
+        return None
+    changed = False
+    prior = payload.get("prior_judgement")
+    if prior:
+        prior_request = load_host_agent_request(_root(store) / "requests" / prior["request_sha256"] / "request.json")
+        changed = json.loads(prior_request.user)["inputs"].get("culmination") != payload["inputs"].get("culmination")
+    return {
+        "origin": payload["inputs"].get("culmination_origin") or "not_recorded",
+        "investigative_standing": "changed_in_follow_up" if changed else "under_investigation",
+        "authority": "not_adopted",
+        "authority_note": AUTHORITY_NOTE,
+    }
+
+
 def _row(store: CanvasStore, folder, request) -> dict[str, Any]:
     result = arch._read(folder / "result.json")
     standing = _standing(store, request.request_sha256, request)
@@ -605,6 +746,7 @@ def _row(store: CanvasStore, folder, request) -> dict[str, Any]:
         "result": result["answer"] if result is not None else None,
         "changes_stated": result["answer"]["changes_from_prior"] if result is not None and prior_judgement else None,
         "changes_derived": changes_derived,
+        "culmination_provenance": _culmination_provenance(store, payload),
         "refused_attempts": len(list(refused.glob("*.json"))) if refused.exists() else 0,
     }
 
@@ -850,7 +992,7 @@ def project_architecture_synthesis(store: CanvasStore) -> dict[str, Any]:
             "developments": current["developments"], "inputs": current["inputs"], "evidence": current["evidence"],
             "coverage": current["coverage"], "handoffs": current["handoffs"], "criticism": current["criticism"],
             "changes_stated": current["changes_stated"], "changes_derived": current["changes_derived"],
-            "prior_judgement": current["prior_judgement"]}
+            "prior_judgement": current["prior_judgement"], "culmination_provenance": current["culmination_provenance"]}
 
 
 __all__ = [

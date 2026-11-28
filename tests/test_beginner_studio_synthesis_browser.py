@@ -165,3 +165,38 @@ def test_a_claim_is_checked_its_judgement_is_stored_beside_its_request_and_offer
             "the criticism keeps the identity of the check it came from"
         assert "judged claim s1 of the earlier synthesis as supported" in follow_user["criticism"][0]["text"]
     assert not [error for error in errors if error.strip()]
+
+
+def test_the_served_page_declares_a_horizon_records_a_culmination_origin_and_shows_placements_and_provenance(
+        browser, identified, tmp_path):
+    from test_architecture_synthesis import text_of  # noqa: E402 - the same helper the owner tests use
+    project = copy_of(identified, tmp_path)
+    culmination = "The household that refuses the rota is the one the finale must answer."
+    with served_studio(browser, project) as (_server, page, errors):
+        open_panel(page)
+        page.locator(f'input[data-development="question:{COMPACT_QUESTION}"]').check()
+        page.locator('textarea[data-synthesis="culmination"]').fill(culmination)
+        page.locator('input[data-synthesis="horizon"]').fill("12")
+        page.locator('select[data-synthesis="culmination-origin"]').select_option("auteur_proposed")
+        request = prepare(page)
+        user = json.loads(request["user"])
+        assert user["inputs"]["horizon_books"] == 12
+        assert user["inputs"]["culmination_origin"] == "auteur_proposed"
+
+        cited = user["developments"][0]["evidence"]
+        answer = valid_answer(user, culmination={
+            "statement": "The finale answers the refusing household.",
+            "necessary": [{"text": "The duty has been carried once in full.", "evidence": [cited],
+                           "quote": text_of(user, cited)[:40]}],
+            "enrichment": [], "standalone_value": "Books 24 and 25 keep their own reckoning of the duty."})
+        answer["trajectory"][1]["placement"] = {"kind": "range", "first": 4, "last": 6}
+        page.locator("textarea.synthesis-response").fill(replay(request, answer))
+        page.locator('button[data-synthesis="submit"]').click()
+        page.wait_for_selector(".synthesis-stage", timeout=20000)
+        text = page.locator("#architecture-synthesis-root").inner_text()
+        assert "Declared Series horizon: 12 Books" in text
+        assert "Prospective: Books 4 to 6" in text
+        assert "Proposed by Auteur and selected by the author" in text
+        assert "Not adopted." in text, "the page says that no owner has adopted the culmination"
+        assert "Nothing is applied" in page.locator("#architecture-synthesis-status").inner_text()
+    assert not [error for error in errors if error.strip()]

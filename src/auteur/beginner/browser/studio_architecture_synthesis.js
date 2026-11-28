@@ -7,6 +7,20 @@
   var MAX_DEVELOPMENTS=3;
   var BASIS={recorded:'Recorded',inferred:'Inferred (agent reading)',proposed:'Proposed, conditional'};
   var HORIZON={existing_book:'In an existing Book',proposed_book:'Beyond the existing Books'};
+  var ORIGINS=[['','Not stated'],['author','I wrote it'],['auteur_proposed','Auteur proposed it, and I selected it for investigation'],
+    ['collaborative','We developed it together']];
+  var ORIGIN_LABEL={author:'Written by the author',auteur_proposed:'Proposed by Auteur and selected by the author',
+    collaborative:'Developed together',not_recorded:'Not recorded; not assigned'};
+  var ROLE_LABEL={under_investigation:'Under investigation: a parallel configuration, not the Series ending.',
+    changed_in_follow_up:'Changed in this follow-up: a different culmination from the one it follows.'};
+  // A prospective placement: where a proposed development falls in the Series. It is a judgement, not a Book that exists.
+  function placementText(placement) {
+    if (!placement) return 'Placement not stated';
+    if (placement.kind === 'book') return 'Prospective: Book ' + placement.book;
+    if (placement.kind === 'range') return 'Prospective: Books ' + placement.first + ' to ' + placement.last;
+    if (placement.kind === 'after') return 'Prospective: after ' + placement.stage;
+    return 'Prospective: open, not decided';
+  }
   var RELATION={prerequisite:'Necessary: cannot occur without',preparation:'Helpful preparation',enables:'Enables',
     complicates:'Complicates',reinforces:'Reinforces',independent:'Independent',incompatible:'Incompatible'};
   var DEPENDENCE={causal:'Causal dependence',thematic:'Thematic resonance',sequential_only:'Sequence only, no dependence',
@@ -52,7 +66,7 @@
     var live = options.live || {};
     var view = {projection: null, selected: [], question: '', culmination: '', handoffs: [], criticism: '',
       followUp: false, busy: false, error: null, handoffChoices: [], responseText: '',
-      verification: null, carried: [], carriedLabel: {}, claimDrafts: {}};
+      verification: null, carried: [], carriedLabel: {}, claimDrafts: {}, horizonBooks: '', culminationOrigin: ''};
     var loadToken = 0;
 
     function say(text, alert) {
@@ -92,6 +106,7 @@
 
     function reset() {
       view.projection = null; view.selected = []; view.question = ''; view.culmination = ''; view.handoffs = [];
+      view.horizonBooks = ''; view.culminationOrigin = '';
       view.criticism = ''; view.followUp = false; view.busy = false; view.error = null; view.handoffChoices = [];
       view.responseText = ''; view.verification = null; view.carried = []; view.carriedLabel = {}; view.claimDrafts = {};
       loadToken += 1;
@@ -193,6 +208,26 @@
         culmination.addEventListener('input', function () { view.culmination = culmination.value; });
         section.appendChild(labelled('label', 'A possible culmination you have in mind (optional)', culmination.id));
         section.appendChild(culmination);
+        var origin = el('select', 'synthesis-culmination-origin');
+        origin.id = 'synthesis-culmination-origin-input';
+        origin.setAttribute('data-synthesis', 'culmination-origin');
+        ORIGINS.forEach(function (pair) {
+          var option = el('option', null, pair[1]);
+          option.value = pair[0];
+          origin.appendChild(option);
+        });
+        origin.value = view.culminationOrigin;
+        origin.addEventListener('change', function () { view.culminationOrigin = origin.value; });
+        section.appendChild(labelled('label', 'Where that culmination came from', origin.id));
+        section.appendChild(origin);
+        var horizon = el('input', 'synthesis-horizon');
+        horizon.id = 'synthesis-horizon-input';
+        horizon.type = 'number'; horizon.min = 1; horizon.max = 60; horizon.step = 1;
+        horizon.value = view.horizonBooks;
+        horizon.setAttribute('data-synthesis', 'horizon');
+        horizon.addEventListener('input', function () { view.horizonBooks = horizon.value; });
+        section.appendChild(labelled('label', 'The Series horizon you declare, in Books (optional, 1 to 60)', horizon.id));
+        section.appendChild(horizon);
         if (view.handoffChoices.length) {
           var handoffs = el('fieldset', 'synthesis-handoffs');
           handoffs.appendChild(el('legend', 'synthesis-label', 'Use an accepted reconsideration as a handoff (optional, up to two)'));
@@ -248,6 +283,13 @@
       return section;
     }
 
+    // A follow-up keeps the horizon its earlier synthesis declared; a new synthesis takes the author's entry, or none.
+    function declaredHorizon() {
+      if (view.followUp) return ((view.projection || {}).inputs || {}).horizon_books || null;
+      var entered = parseInt(view.horizonBooks, 10);
+      return isNaN(entered) ? null : entered;
+    }
+
     function prepare() {
       if (view.busy) return;
       var projection = view.projection || {};
@@ -261,7 +303,9 @@
         handoffs: view.followUp ? [] : view.handoffs.slice(),
         criticism: view.followUp ? view.criticism.split('\n').map(function (line) { return line.trim(); }).filter(Boolean) : [],
         prior_request_sha256: view.followUp ? projection.request_sha256 : null,
-        verifications: view.followUp ? view.carried.slice() : []};
+        verifications: view.followUp ? view.carried.slice() : [],
+        horizon_books: declaredHorizon(),
+        culmination_origin: view.followUp || !view.culmination ? null : (view.culminationOrigin || null)};
       view.busy = true; view.error = null; render();
       say('Preparing the synthesis for your coding agent…');
       request(canvasPath('synthesis/prepare'), 'POST', body).then(function (prepared) {
@@ -292,7 +336,10 @@
       if (!result) return section;
       section.appendChild(renderTrajectory(result));
       section.appendChild(renderRelations(result));
-      if (result.culmination) section.appendChild(renderCulmination(result.culmination));
+      if (result.culmination) {
+        section.appendChild(renderCulmination(result.culmination));
+        section.appendChild(renderProvenance(projection.culmination_provenance));
+      }
       section.appendChild(renderAlternatives(result));
       if (result.opportunities && result.opportunities.length) section.appendChild(renderOpportunities(result));
       section.appendChild(renderOpenWork(result));
@@ -344,6 +391,8 @@
       var block = el('section', 'synthesis-trajectory');
       block.appendChild(el('h4', 'synthesis-heading', 'The trajectory'));
       block.appendChild(el('p', 'synthesis-note', 'Stages follow developmental dependency. A Book number places a stage; it does not claim chronology unless the record states it.'));
+      var declared = view.projection && view.projection.inputs && view.projection.inputs.horizon_books;
+      if (declared) block.appendChild(el('p', 'synthesis-note', 'Declared Series horizon: ' + declared + ' Books. Every placement below lies inside it.'));
       var list = el('ol', 'synthesis-stages');
       result.trajectory.forEach(function (stage, index) {
         var item = el('li', 'synthesis-stage');
@@ -352,7 +401,7 @@
         head.appendChild(el('span', 'synthesis-stage-ref', 's' + (index + 1)));
         head.appendChild(document.createTextNode(' '));
         head.appendChild(el('span', 'synthesis-stage-place',
-          stage.horizon === 'existing_book' ? 'Book ' + stage.book : 'Beyond the existing Books'));
+          stage.horizon === 'existing_book' ? 'Book ' + stage.book : placementText(stage.placement)));
         head.appendChild(document.createTextNode(' · '));
         head.appendChild(chip(BASIS[stage.basis] || stage.basis, stage.basis === 'recorded' ? 'ok' : 'note'));
         item.appendChild(head);
@@ -392,6 +441,16 @@
         list.appendChild(item);
       });
       block.appendChild(list);
+      return block;
+    }
+
+    // Where the culmination came from, what role it plays, and that no owner has adopted it.
+    function renderProvenance(provenance) {
+      var block = el('section', 'synthesis-provenance');
+      if (!provenance) return block;
+      block.appendChild(labelledLine('Origin', ORIGIN_LABEL[provenance.origin] || provenance.origin));
+      block.appendChild(labelledLine('Role here', ROLE_LABEL[provenance.investigative_standing] || provenance.investigative_standing));
+      block.appendChild(labelledLine('Adoption', 'Not adopted. ' + provenance.authority_note));
       return block;
     }
 

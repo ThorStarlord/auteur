@@ -23,6 +23,7 @@ from pydantic import BaseModel, ConfigDict, Field, model_serializer, model_valid
 
 from auteur.beginner.persistence import BeginnerConcurrencyError, _FilesystemLock
 from auteur.beginner.studio_architecture import _candidate, _current_candidate_freshness, architecture_versions
+from auteur.beginner.studio_architecture import _root as architecture_root
 from auteur.beginner.studio_architecture_questions import QUESTION_ID_PATTERN, relate_to_current, text_digest
 from auteur.beginner.studio_store import CanvasStore
 from auteur.host_agent import (
@@ -67,7 +68,8 @@ _BINDING_FIELDS = ("series_question_index", "series_question_sha256", "series_qu
 
 
 class Ref(BaseModel):
-    """A typed reference: a Series node, a Book element, a visible author-source item, or a persistent Series question.
+    """A typed reference: a Series node, a Book element, a visible author-source item, a persistent Series question, or a
+    stage of a completed Series-level synthesis carried into this Book as a noncanonical proposal (`series_proposal`).
 
     A `series_question` reference names the question by its stable identity; the owner records the binding (the
     question's position and wording at one Series version, and that version). The binding fields are owner-recorded:
@@ -75,7 +77,7 @@ class Ref(BaseModel):
     when unset, so records written before question references existed keep their shape and content digest.
     """
     model_config = ConfigDict(extra="forbid", strict=True)
-    kind: Literal["series_node", "book_element", "source_item", "series_question"]
+    kind: Literal["series_node", "book_element", "source_item", "series_question", "series_proposal"]
     id: str = Field(min_length=1, max_length=120)
     series_question_index: int | None = Field(default=None, ge=0, le=63)
     series_question_sha256: str | None = Field(default=None, pattern=r"^[0-9a-f]{64}$")
@@ -474,6 +476,8 @@ def _inherited_provenance(
             basis = "author_source"
         elif any(ref.kind == "series_node" and ref.id in node_ids for ref in grounding):
             basis = "working_series_proposal"
+        elif any(ref.kind == "series_proposal" for ref in grounding):
+            basis = "series_synthesis_proposal"
         elif grounding:
             basis = "book_element"
         else:
@@ -497,7 +501,7 @@ def _inherited_provenance(
 
 def _check_references(
     artifact: WorkingBookArchitecture, series_candidate: dict, visible_source_ids: set[str],
-    baseline: WorkingBookArchitecture | None = None,
+    baseline: WorkingBookArchitecture | None = None, proposal_refs: frozenset[str] = frozenset(),
 ) -> None:
     """Every reference must resolve against the Series revision this request was built on."""
     ids = [element.id for element in _elements(artifact)] + [edge.id for edge in artifact.typed_edges]
@@ -514,6 +518,8 @@ def _check_references(
             resolved = ref.id in node_ids
         elif ref.kind == "book_element":
             resolved = ref.id in element_ids
+        elif ref.kind == "series_proposal":
+            resolved = ref.id in proposal_refs
         else:
             resolved = ref.id in visible_source_ids
         if not resolved:
@@ -755,7 +761,7 @@ class RevisionExpectation(BaseModel):
 def book_prepare(
     store: CanvasStore, book_number: int, *, instruction: str | None = None,
     targets: tuple[str, ...] = (), holistic: bool = False, expect: RevisionExpectation | None = None,
-    associations: tuple[dict, ...] = (),
+    associations: tuple[dict, ...] = (), proposals: tuple[str, ...] = (),
 ) -> dict:
     """Develop a Book when none exists. With an instruction or requested associations, prepare a reviewed revision.
 
@@ -765,12 +771,57 @@ def book_prepare(
     """
     _check_number(book_number)
     if instruction is None and not associations:
-        return _prepare_develop(store, book_number)
+        return _prepare_develop(store, book_number, tuple(dict.fromkeys(proposals)))
+    if proposals:
+        raise ValueError("Series synthesis proposals are carried into a develop request only, not into a revision")
     return _prepare_revision(store, book_number, instruction or "", tuple(targets), holistic, expect,
                              tuple(associations))
 
 
-def _prepare_develop(store: CanvasStore, book_number: int) -> dict:
+def _series_proposals(store: CanvasStore, shas: tuple[str, ...]) -> dict:
+    """Completed Series-level syntheses carried into one Book's develop request as noncanonical proposals.
+
+    Each stage keeps its prospective placement, and each stage is cited by a `series_proposal` reference whose id is the
+    trajectory id listed here (`<synthesis request sha>#s<n>`). The owner checks that citation when the Book is completed.
+    """
+    rows = []
+    for sha in shas:
+        folder = architecture_root(store) / "synthesis" / "requests" / sha
+        request = _read(folder / "request.json")
+        result = _read(folder / "result.json")
+        if request is None:
+            raise ValueError(f"no Series synthesis is recorded under {sha}")
+        if result is None:
+            raise ValueError(f"the Series synthesis {sha} is not completed, so it cannot inform a Book")
+        inputs = json.loads(request["user"])["inputs"]
+        answer = result["answer"]
+        culmination = answer.get("culmination")
+        rows.append({
+            "request_sha256": sha,
+            "question": inputs["question"],
+            "developments": [{"kind": row["kind"], "ref": row["ref"]} for row in inputs["developments"]],
+            "horizon_books": inputs.get("horizon_books"),
+            "culmination": None if culmination is None else {
+                "statement": culmination["statement"],
+                "origin": inputs.get("culmination_origin") or "not_recorded",
+                "authority": "not_adopted",
+            },
+            "trajectory": [{
+                "id": f"{sha}#s{index}", "development": stage["development"], "basis": stage["basis"],
+                "horizon": stage["horizon"], "book": stage["book"], "placement": stage.get("placement"),
+            } for index, stage in enumerate(answer["trajectory"], start=1)],
+        })
+    return {
+        "authority": "noncanonical_series_proposal",
+        "note": ("Series-level synthesis judgements: prospective and advisory. They are not author source, not Book content and not "
+                 "accepted. A placement names where a development may fall; honour it as a condition to keep, test or leave open. "
+                 "Cite one stage with a series_proposal reference whose id is the trajectory id listed here. Do not describe a "
+                 "proposal as already in this Book."),
+        "syntheses": rows,
+    }
+
+
+def _prepare_develop(store: CanvasStore, book_number: int, proposals: tuple[str, ...] = ()) -> dict:
     """Open a develop request for one Book, built on the current working Series architecture."""
     with _FilesystemLock(store._path(".canvas.lock")):
         if _read(_book_root(store, book_number) / "current.json") is not None:
@@ -804,6 +855,9 @@ def _prepare_develop(store: CanvasStore, book_number: int) -> dict:
             "author_source": source,
             "visible_source_ids": _visible_source_ids(source),
         }
+        if proposals:
+            # Only present when used, so that a Book developed without proposals keeps its identity.
+            packet["series_proposals"] = _series_proposals(store, proposals)
         user = json.dumps(packet, ensure_ascii=False, sort_keys=True)
         settings = {
             "book_number": book_number,
@@ -811,6 +865,8 @@ def _prepare_develop(store: CanvasStore, book_number: int) -> dict:
             "source_sha256": _digest(source),
             "freshness_format": 1,
         }
+        if proposals:
+            settings["series_proposals"] = sorted(proposals)
         request = build_host_agent_request(
             candidate_id=f"book-{book_number}-" + _digest({"user": user})[:16],
             role=ROLE, system=_BOOK_SYSTEM, user=user, settings=settings,
@@ -885,8 +941,13 @@ def book_complete(store: CanvasStore, book_number: int, payload: dict) -> dict:
         artifact = WorkingBookArchitecture.model_validate_json(response.text)
         if artifact.book_number != book_number:
             raise ValueError("the artifact's book_number does not match the request")
+        proposal_refs = frozenset(
+            row["id"] for synthesis in (packet.get("series_proposals") or {}).get("syntheses", [])
+            for row in synthesis["trajectory"]
+        )
         _check_references(
             artifact, packet["series_architecture"]["candidate"], set(packet["visible_source_ids"]),
+            proposal_refs=proposal_refs,
         )
         _check_semantics(artifact)
         _stamp_decision_versions(
@@ -912,6 +973,8 @@ def book_complete(store: CanvasStore, book_number: int, payload: dict) -> dict:
             "content_sha256": _digest(artifact_json),
             "authority": "working_noncanonical",
             "artifact": artifact_json,
+            # The Series proposals this Book was developed from, by synthesis request, so the lineage stays inspectable.
+            **({"series_proposals": settings["series_proposals"]} if "series_proposals" in settings else {}),
             # The Book's own source, verbatim, so recovery does not depend on the canvas item still existing.
             "source_items": packet["author_source"]["book_source"],
         })
