@@ -1,0 +1,1079 @@
+diff --git a/src/auteur/beginner/browser/studio_architecture_synthesis.css b/src/auteur/beginner/browser/studio_architecture_synthesis.css
+index a46f192e..6303f062 100644
+--- a/src/auteur/beginner/browser/studio_architecture_synthesis.css
++++ b/src/auteur/beginner/browser/studio_architecture_synthesis.css
+@@ -80,3 +80,6 @@
+   .synthesis-basis-list { margin-left: .6rem; }
+   .synthesis-verdict-box, .synthesis-claim-awaiting { padding: .35rem .45rem; }
+ }
++
++/* Declared horizon and culmination origin: sized to the column, so a long option label cannot widen a narrow screen. */
++.synthesis-culmination-origin, .synthesis-horizon { display: block; width: 100%; max-width: 46rem; box-sizing: border-box; font: inherit; font-size: .95rem; padding: .35rem .45rem; }
+diff --git a/src/auteur/beginner/browser/studio_architecture_synthesis.js b/src/auteur/beginner/browser/studio_architecture_synthesis.js
+index d2d345a0..68db7d33 100644
+--- a/src/auteur/beginner/browser/studio_architecture_synthesis.js
++++ b/src/auteur/beginner/browser/studio_architecture_synthesis.js
+@@ -7,6 +7,20 @@
+   var MAX_DEVELOPMENTS=3;
+   var BASIS={recorded:'Recorded',inferred:'Inferred (agent reading)',proposed:'Proposed, conditional'};
+   var HORIZON={existing_book:'In an existing Book',proposed_book:'Beyond the existing Books'};
++  var ORIGINS=[['','Not stated'],['author','I wrote it'],['auteur_proposed','Auteur proposed it, and I selected it for investigation'],
++    ['collaborative','We developed it together']];
++  var ORIGIN_LABEL={author:'Written by the author',auteur_proposed:'Proposed by Auteur and selected by the author',
++    collaborative:'Developed together',not_recorded:'Not recorded; not assigned'};
++  var ROLE_LABEL={under_investigation:'Under investigation: a parallel configuration, not the Series ending.',
++    changed_in_follow_up:'Changed in this follow-up: a different culmination from the one it follows.'};
++  // A prospective placement: where a proposed development falls in the Series. It is a judgement, not a Book that exists.
++  function placementText(placement) {
++    if (!placement) return 'Placement not stated';
++    if (placement.kind === 'book') return 'Prospective: Book ' + placement.book;
++    if (placement.kind === 'range') return 'Prospective: Books ' + placement.first + ' to ' + placement.last;
++    if (placement.kind === 'after') return 'Prospective: after ' + placement.stage;
++    return 'Prospective: open, not decided';
++  }
+   var RELATION={prerequisite:'Necessary: cannot occur without',preparation:'Helpful preparation',enables:'Enables',
+     complicates:'Complicates',reinforces:'Reinforces',independent:'Independent',incompatible:'Incompatible'};
+   var DEPENDENCE={causal:'Causal dependence',thematic:'Thematic resonance',sequential_only:'Sequence only, no dependence',
+@@ -52,7 +66,7 @@
+     var live = options.live || {};
+     var view = {projection: null, selected: [], question: '', culmination: '', handoffs: [], criticism: '',
+       followUp: false, busy: false, error: null, handoffChoices: [], responseText: '',
+-      verification: null, carried: [], carriedLabel: {}, claimDrafts: {}};
++      verification: null, carried: [], carriedLabel: {}, claimDrafts: {}, horizonBooks: '', culminationOrigin: ''};
+     var loadToken = 0;
+ 
+     function say(text, alert) {
+@@ -92,6 +106,7 @@
+ 
+     function reset() {
+       view.projection = null; view.selected = []; view.question = ''; view.culmination = ''; view.handoffs = [];
++      view.horizonBooks = ''; view.culminationOrigin = '';
+       view.criticism = ''; view.followUp = false; view.busy = false; view.error = null; view.handoffChoices = [];
+       view.responseText = ''; view.verification = null; view.carried = []; view.carriedLabel = {}; view.claimDrafts = {};
+       loadToken += 1;
+@@ -193,6 +208,26 @@
+         culmination.addEventListener('input', function () { view.culmination = culmination.value; });
+         section.appendChild(labelled('label', 'A possible culmination you have in mind (optional)', culmination.id));
+         section.appendChild(culmination);
++        var origin = el('select', 'synthesis-culmination-origin');
++        origin.id = 'synthesis-culmination-origin-input';
++        origin.setAttribute('data-synthesis', 'culmination-origin');
++        ORIGINS.forEach(function (pair) {
++          var option = el('option', null, pair[1]);
++          option.value = pair[0];
++          origin.appendChild(option);
++        });
++        origin.value = view.culminationOrigin;
++        origin.addEventListener('change', function () { view.culminationOrigin = origin.value; });
++        section.appendChild(labelled('label', 'Where that culmination came from', origin.id));
++        section.appendChild(origin);
++        var horizon = el('input', 'synthesis-horizon');
++        horizon.id = 'synthesis-horizon-input';
++        horizon.type = 'number'; horizon.min = 1; horizon.max = 60; horizon.step = 1;
++        horizon.value = view.horizonBooks;
++        horizon.setAttribute('data-synthesis', 'horizon');
++        horizon.addEventListener('input', function () { view.horizonBooks = horizon.value; });
++        section.appendChild(labelled('label', 'The Series horizon you declare, in Books (optional, 1 to 60)', horizon.id));
++        section.appendChild(horizon);
+         if (view.handoffChoices.length) {
+           var handoffs = el('fieldset', 'synthesis-handoffs');
+           handoffs.appendChild(el('legend', 'synthesis-label', 'Use an accepted reconsideration as a handoff (optional, up to two)'));
+@@ -248,6 +283,13 @@
+       return section;
+     }
+ 
++    // A follow-up keeps the horizon its earlier synthesis declared; a new synthesis takes the author's entry, or none.
++    function declaredHorizon() {
++      if (view.followUp) return ((view.projection || {}).inputs || {}).horizon_books || null;
++      var entered = parseInt(view.horizonBooks, 10);
++      return isNaN(entered) ? null : entered;
++    }
++
+     function prepare() {
+       if (view.busy) return;
+       var projection = view.projection || {};
+@@ -261,7 +303,9 @@
+         handoffs: view.followUp ? [] : view.handoffs.slice(),
+         criticism: view.followUp ? view.criticism.split('\n').map(function (line) { return line.trim(); }).filter(Boolean) : [],
+         prior_request_sha256: view.followUp ? projection.request_sha256 : null,
+-        verifications: view.followUp ? view.carried.slice() : []};
++        verifications: view.followUp ? view.carried.slice() : [],
++        horizon_books: declaredHorizon(),
++        culmination_origin: view.followUp || !view.culmination ? null : (view.culminationOrigin || null)};
+       view.busy = true; view.error = null; render();
+       say('Preparing the synthesis for your coding agent…');
+       request(canvasPath('synthesis/prepare'), 'POST', body).then(function (prepared) {
+@@ -292,7 +336,10 @@
+       if (!result) return section;
+       section.appendChild(renderTrajectory(result));
+       section.appendChild(renderRelations(result));
+-      if (result.culmination) section.appendChild(renderCulmination(result.culmination));
++      if (result.culmination) {
++        section.appendChild(renderCulmination(result.culmination));
++        section.appendChild(renderProvenance(projection.culmination_provenance));
++      }
+       section.appendChild(renderAlternatives(result));
+       if (result.opportunities && result.opportunities.length) section.appendChild(renderOpportunities(result));
+       section.appendChild(renderOpenWork(result));
+@@ -344,6 +391,8 @@
+       var block = el('section', 'synthesis-trajectory');
+       block.appendChild(el('h4', 'synthesis-heading', 'The trajectory'));
+       block.appendChild(el('p', 'synthesis-note', 'Stages follow developmental dependency. A Book number places a stage; it does not claim chronology unless the record states it.'));
++      var declared = view.projection && view.projection.inputs && view.projection.inputs.horizon_books;
++      if (declared) block.appendChild(el('p', 'synthesis-note', 'Declared Series horizon: ' + declared + ' Books. Every placement below lies inside it.'));
+       var list = el('ol', 'synthesis-stages');
+       result.trajectory.forEach(function (stage, index) {
+         var item = el('li', 'synthesis-stage');
+@@ -352,7 +401,7 @@
+         head.appendChild(el('span', 'synthesis-stage-ref', 's' + (index + 1)));
+         head.appendChild(document.createTextNode(' '));
+         head.appendChild(el('span', 'synthesis-stage-place',
+-          stage.horizon === 'existing_book' ? 'Book ' + stage.book : 'Beyond the existing Books'));
++          stage.horizon === 'existing_book' ? 'Book ' + stage.book : placementText(stage.placement)));
+         head.appendChild(document.createTextNode(' · '));
+         head.appendChild(chip(BASIS[stage.basis] || stage.basis, stage.basis === 'recorded' ? 'ok' : 'note'));
+         item.appendChild(head);
+@@ -395,6 +444,16 @@
+       return block;
+     }
+ 
++    // Where the culmination came from, what role it plays, and that no owner has adopted it.
++    function renderProvenance(provenance) {
++      var block = el('section', 'synthesis-provenance');
++      if (!provenance) return block;
++      block.appendChild(labelledLine('Origin', ORIGIN_LABEL[provenance.origin] || provenance.origin));
++      block.appendChild(labelledLine('Role here', ROLE_LABEL[provenance.investigative_standing] || provenance.investigative_standing));
++      block.appendChild(labelledLine('Adoption', 'Not adopted. ' + provenance.authority_note));
++      return block;
++    }
++
+     function renderCulmination(culmination) {
+       var block = el('section', 'synthesis-culmination-block');
+       block.appendChild(el('h4', 'synthesis-heading', 'Culmination'));
+diff --git a/src/auteur/beginner/server.py b/src/auteur/beginner/server.py
+index e84afd2f..608755ab 100644
+--- a/src/auteur/beginner/server.py
++++ b/src/auteur/beginner/server.py
+@@ -910,7 +910,8 @@ class _RequestHandler(BaseHTTPRequestHandler):
+                             store, question=body.get("question", ""), developments=body.get("developments") or [],
+                             culmination=body.get("culmination"), handoffs=body.get("handoffs") or [],
+                             criticism=body.get("criticism") or [], prior_request_sha256=body.get("prior_request_sha256"),
+-                            verifications=body.get("verifications") or [])
++                            verifications=body.get("verifications") or [], horizon_books=body.get("horizon_books"),
++                            culmination_origin=body.get("culmination_origin"))
+                         self._send_json(202, prepared)
+                     else:
+                         self._send_json(200, complete_architecture_synthesis(store, self._read_json()))
+diff --git a/src/auteur/beginner/studio_architecture_synthesis.py b/src/auteur/beginner/studio_architecture_synthesis.py
+index 74cc56a8..a7c16539 100644
+--- a/src/auteur/beginner/studio_architecture_synthesis.py
++++ b/src/auteur/beginner/studio_architecture_synthesis.py
+@@ -14,7 +14,7 @@ from __future__ import annotations
+ 
+ import json
+ from difflib import SequenceMatcher
+-from typing import Annotated, Any, Literal
++from typing import Annotated, Any, Literal, Optional, Union
+ 
+ from pydantic import BaseModel, ConfigDict, Field, StringConstraints
+ 
+@@ -47,6 +47,8 @@ ELEMENT_TEXT_LIMIT = 400
+ VISION_LIMIT = 800
+ RECORD_TEXT_LIMIT = 8000
+ MAX_LINKS = 8
++CULMINATION_ORIGINS = ("author", "auteur_proposed", "collaborative")
++SERIES_HORIZON_LIMIT = 60
+ 
+ EvidenceId = Annotated[str, StringConstraints(pattern=r"^E[1-9][0-9]{0,2}$")]
+ Reference = Annotated[str, StringConstraints(pattern=r"^[ds][1-6]$")]
+@@ -57,6 +59,38 @@ DEPENDENCE = ("causal", "thematic", "sequential_only", "none")
+ VIABILITY = ("viable", "weakened", "closed", "unresolved")
+ 
+ 
++class BookPlacement(BaseModel):
++    """A prospective placement in one Book number: an existing Book (still a proposal there) or a Book not yet written."""
++    model_config = ConfigDict(extra="forbid", strict=True)
++    kind: Literal["book"]
++    book: int = Field(ge=1, le=SERIES_HORIZON_LIMIT)
++
++
++class RangePlacement(BaseModel):
++    """A prospective placement across a span of Book numbers, first to last inclusive."""
++    model_config = ConfigDict(extra="forbid", strict=True)
++    kind: Literal["range"]
++    first: int = Field(ge=1, le=SERIES_HORIZON_LIMIT)
++    last: int = Field(ge=1, le=SERIES_HORIZON_LIMIT)
++
++
++class RelativePlacement(BaseModel):
++    """A developmental position after an earlier stage of this trajectory, with no Book number."""
++    model_config = ConfigDict(extra="forbid", strict=True)
++    kind: Literal["after"]
++    stage: Annotated[str, StringConstraints(pattern=r"^s[1-9][0-9]?$")]
++
++
++class OpenPlacement(BaseModel):
++    """Deliberately undecided: the author has not chosen where this development falls."""
++    model_config = ConfigDict(extra="forbid", strict=True)
++    kind: Literal["open"]
++
++
++ProspectivePlacement = Annotated[Union[BookPlacement, RangePlacement, RelativePlacement, OpenPlacement],
++                                 Field(discriminator="kind")]
++
++
+ class SynthesisStage(BaseModel):
+     """One stage of the trajectory. Stages are ordered by developmental dependency, not by book number."""
+     model_config = ConfigDict(extra="forbid", strict=True)
+@@ -68,6 +102,8 @@ class SynthesisStage(BaseModel):
+     basis: Literal["recorded", "inferred", "proposed"]
+     evidence: list[EvidenceId] = Field(default_factory=list, max_length=4)
+     quote: str | None = Field(default=None, max_length=QUOTE_CHARS)
++    # Absent in answers stored before prospective placement; a proposed stage in a new answer must state one.
++    placement: Optional[ProspectivePlacement] = None
+ 
+ 
+ class SynthesisRelation(BaseModel):
+@@ -86,6 +122,8 @@ class CulminationCondition(BaseModel):
+     text: str = Field(min_length=1, max_length=300)
+     evidence: list[EvidenceId] = Field(min_length=1, max_length=3)
+     quote: str | None = Field(default=None, max_length=QUOTE_CHARS)
++    # Optional: where the condition must already be in place, when the record supports a placement.
++    placement: Optional[ProspectivePlacement] = None
+ 
+ 
+ class Culmination(BaseModel):
+@@ -135,7 +173,7 @@ _SYSTEM_SYNTHESIS = """You are the active Auteur creative synthesis agent. The a
+ 
+ The request holds the developments' own wording, the Working Book elements that cite them, the links among them, any accepted reconsiderations offered as handoffs, and, when the author gave one, the culmination the author named. Cite only the identifiers the request gives (E-numbers). Excerpts are shown as excerpts; never present an excerpt as the whole record.
+ 
+-Reason about a trajectory, not a list of events. For each stage say what becomes available (the earlier condition that makes it possible, cited), and what it changes in what the earlier developments mean or make possible. Label each stage's basis: recorded (the cited record states it), inferred (it follows from the record, and you say how), or proposed (a new development that the record does not contain; state it conditionally and do not name new people, places or factions the author has not given). A book number is a placement in an existing Book, not a claim of chronology, and a stage beyond the existing Books is a proposed_book with no book number.
++Reason about a trajectory, not a list of events. For each stage say what becomes available (the earlier condition that makes it possible, cited), and what it changes in what the earlier developments mean or make possible. Label each stage's basis: recorded (the cited record states it), inferred (it follows from the record, and you say how), or proposed (a new development that the record does not contain; state it conditionally and do not name new people, places or factions the author has not given). The book field of a stage names only an existing Working Book, and only for a recorded or inferred stage; it is not a claim of chronology. A proposed stage never names a Book in that field. Give its prospective placement in its placement field instead (see Prospective placement below).
+ 
+ Relations: use prerequisite only for what the later development cannot occur without; preparation for what makes it richer or easier. Say whether the dependence is causal, thematic, sequential_only or none. Use interference and incompatibility only where the record shows one development constraining another. Give alternative paths that change the order or the condition of the developments, and say whether each stays viable.
+ 
+@@ -143,11 +181,19 @@ If the author named a culmination, reason about it backward (what it needs) and
+ 
+ Criticism is evidence to weigh, not a verdict. Assess each criticism the request supplies, by its identifier, as accepted, partly_accepted, rejected or unresolved, with a reason. A follow-up request may give an earlier judgement as text: it is not evidence, so cite nothing from it, and state in changes_from_prior what changed and why.
+ 
++Prospective placement. Every proposed stage states its placement, a creative judgement about where the development falls in the Series: {"kind":"book","book":n} for Book n (an existing Book keeps the stage a proposal there, and a Book not yet written is also a number); {"kind":"range","first":a,"last":b} for a span from a to b inclusive; {"kind":"after","stage":"sK"} for a position after an earlier stage K of this trajectory, with no Book number; or {"kind":"open"} where the author has not decided. When the request declares a Series horizon of H Books, every Book number and range end must lie within 1 to H, and a number beyond H is refused; when it declares none, each must lie within 1 to 60. A placement does not establish that a Book exists, that its content is authored, that the development occurs, or that the author has adopted the placement. An existing-Book stage carries no placement.
++
++Kinds of question. Keep these distinct, and name the kind of each question you attribute to anyone. An author's design question is what the author is deciding about the Series, such as how much the Series explains; it does not show that any character investigates it. An in-world question is what a character tries to find out or settle; attribute one to a character only with a cited record of that character's attempt. A narrative mystery is what the reader does not yet know. Reader knowledge is what the cited text has told the reader by a given point. A proposed future investigation is something you propose: label it proposed, and do not present it as already in the record.
++
++A necessary or enrichment condition of a culmination may state a placement in the same forms, where the record supports one: it says when the condition must already be in place. It is optional there. Placements of conditions obey the same horizon and ordering rules as stages, and a condition's after-placement names a stage of this trajectory.
++
++Culmination origin. When the request gives a culmination, it states that culmination's origin as recorded: author (the author's own), auteur_proposed (an Auteur proposal the author selected for investigation), collaborative, or not_recorded. Use the origin as given. Do not infer it from the way the culmination was entered: an author-facing field does not make a culmination author-originated.
++
+ Quote the basis. Every claim that cites evidence (a stage, a relation, an alternative path, an opportunity or a culmination condition) must carry `quote`: the exact words, copied without change, from one of the items it cites, up to 240 characters, that carry the claim's premise. Do not quote words the cited items do not contain. If no words carry a premise, cite what does, or label the claim proposed and state what it assumes. State an absence as 'not stated in the cited items', never as a fact about the story. Read tense and attribution exactly as the words give them.
+ 
+ Keep what the record establishes, what you infer, what you propose and what remains open distinct. Leave decisions the author should make as open_decisions. Do not claim the synthesis is accepted, applied or canonical.
+ 
+-Return ONLY one JSON object with these keys: schema_version (1), trajectory, relations, culmination (an object, or null when the author named none and you offer none), alternative_paths, opportunities, reader_experience, open_decisions, uncertainty, criticism_assessments, changes_from_prior. Field names and literal values are exact, as the output_contract gives them."""
++Return ONLY one JSON object with these keys: schema_version (2), trajectory, relations, culmination (an object, or null when the author named none and you offer none), alternative_paths, opportunities, reader_experience, open_decisions, uncertainty, criticism_assessments, changes_from_prior. Field names and literal values are exact, as the output_contract gives them."""
+ _SYSTEM_SYNTHESIS = _SYSTEM_SYNTHESIS + "\n\n" + limits_instruction(SynthesisAnswer)
+ 
+ 
+@@ -361,6 +407,9 @@ def _packet_for(store: CanvasStore, inputs: dict[str, Any]) -> _Packet:
+         "criticism": criticism,
+         "handoffs": handoffs,
+         "prior_judgement": prior,
++        "prospective_placements": {"declared_horizon_books": inputs.get("horizon_books"),
++                                   "required_for_proposed_stages": True},
++        "culmination_origin": inputs.get("culmination_origin"),
+     }
+     return _Packet(user, evidence, rows)
+ 
+@@ -390,8 +439,13 @@ def _verification_criticism(store: CanvasStore, request_sha256: str, prior_reque
+ def prepare_architecture_synthesis(store: CanvasStore, *, question: str, developments: list[dict[str, Any]],
+                                    culmination: str | None = None, handoffs: list[str] | None = None,
+                                    criticism: list[str] | None = None, prior_request_sha256: str | None = None,
+-                                   verifications: list[str] | None = None) -> dict[str, Any]:
+-    """Prepare one synthesis of selected developments. Explicit only; nothing is executed, applied or accepted."""
++                                   verifications: list[str] | None = None, horizon_books: int | None = None,
++                                   culmination_origin: str | None = None) -> dict[str, Any]:
++    """Prepare one synthesis of selected developments. Explicit only; nothing is executed, applied or accepted.
++
++    ``horizon_books`` is the Series horizon the author declares (1 to 60 Books), or None when none is declared. Prospective
++    placements are checked against it. ``culmination_origin`` records where a named culmination came from, and is refused without one.
++    """
+     text = (question or "").strip()
+     if not text:
+         raise ValueError("a synthesis needs the question the author wants to understand")
+@@ -402,6 +456,14 @@ def prepare_architecture_synthesis(store: CanvasStore, *, question: str, develop
+     culmination_text = (culmination or "").strip() or None
+     if culmination_text and len(culmination_text) > CULMINATION_CHARS:
+         raise ValueError(f"a named culmination is at most {CULMINATION_CHARS} characters")
++    if horizon_books is not None and (isinstance(horizon_books, bool) or not isinstance(horizon_books, int)
++                                      or not 1 <= horizon_books <= SERIES_HORIZON_LIMIT):
++        raise ValueError(f"a declared Series horizon is from 1 to {SERIES_HORIZON_LIMIT} Books")
++    if culmination_origin is not None:
++        if not culmination_text:
++            raise ValueError("a culmination origin is recorded only with a named culmination")
++        if culmination_origin not in CULMINATION_ORIGINS:
++            raise ValueError("a culmination origin is author, auteur_proposed or collaborative")
+     handoff_list = list(dict.fromkeys(handoffs or []))
+     if len(handoff_list) > MAX_HANDOFFS:
+         raise ValueError(f"a synthesis takes at most {MAX_HANDOFFS} reconsiderations as handoffs")
+@@ -427,6 +489,10 @@ def prepare_architecture_synthesis(store: CanvasStore, *, question: str, develop
+     if verification_list:
+         # Only present when used, so that requests without verifications keep their identities.
+         inputs["verifications"] = verification_list
++    if horizon_books is not None:
++        inputs["horizon_books"] = horizon_books
++    if culmination_origin is not None:
++        inputs["culmination_origin"] = culmination_origin
+     with arch._FilesystemLock(store._path(".canvas.lock")):
+         packet = _packet_for(store, inputs)
+         user_payload = {**packet.user, "inputs": inputs}
+@@ -480,6 +546,56 @@ def _grounded(label: str, quote: str | None, cited: list[str], texts: dict[str,
+     return []
+ 
+ 
++def _placement_check(label: str, placement: Any, count: int, horizon: int | None, index: int | None = None) -> list[str]:
++    """One placement against the declared horizon and the trajectory. ``index`` is a stage's own position; an after-placement must name
++    an earlier stage, and a culmination condition (no position) may name any stage of the trajectory."""
++    if placement.kind == "book":
++        if horizon is not None and placement.book > horizon:
++            return [f"{label} places Book {placement.book} beyond the declared horizon of {horizon} Books"]
++        return []
++    if placement.kind == "range":
++        if placement.first > placement.last:
++            return [f"{label}'s range runs backward from {placement.first} to {placement.last}"]
++        if horizon is not None and placement.last > horizon:
++            return [f"{label}'s range {placement.first} to {placement.last} reaches beyond the declared horizon of {horizon} Books"]
++        return []
++    if placement.kind == "after":
++        target = int(placement.stage[1:])
++        if target > count:
++            return [f"{label} is placed after {placement.stage}, which is not a stage of this synthesis"]
++        if index is not None and target >= index:
++            return [f"{label} is placed after {placement.stage}, which is not an earlier stage"]
++    return []
++
++
++def _placement_problems(answer: SynthesisAnswer, payload: dict[str, Any]) -> list[str]:
++    """Prospective placements: every proposed stage states one (when the request requires it), an existing-Book stage states none,
++    and each placement is ordered and lies inside the Series horizon the author declared (or the 60-Book limit when none)."""
++    declared = payload.get("prospective_placements") or {}
++    horizon = declared.get("declared_horizon_books")
++    required = bool(declared.get("required_for_proposed_stages"))
++    count = len(answer.trajectory)
++    problems: list[str] = []
++    for index, stage in enumerate(answer.trajectory, start=1):
++        label = f"s{index}"
++        if stage.placement is None:
++            if stage.horizon == "proposed_book" and required:
++                problems.append(f"{label} is proposed and states no placement; state a Book, a range, a relative position, or open")
++            continue
++        if stage.horizon == "existing_book":
++            problems.append(f"{label} is an existing Book stage and carries no prospective placement")
++            continue
++        problems += _placement_check(label, stage.placement, count, horizon, index)
++    if answer.culmination is not None:
++        for number, condition in enumerate(answer.culmination.necessary, start=1):
++            if condition.placement is not None:
++                problems += _placement_check(f"necessary condition n{number}", condition.placement, count, horizon)
++        for number, condition in enumerate(answer.culmination.enrichment, start=1):
++            if condition.placement is not None:
++                problems += _placement_check(f"enrichment condition e{number}", condition.placement, count, horizon)
++    return problems
++
++
+ def _check_answer(answer: SynthesisAnswer, payload: dict[str, Any]) -> None:
+     """Every citation resolves to evidence this request carries; every reference names a development or stage of it; each
+     basis rests on cited evidence; and a named culmination is reasoned about."""
+@@ -519,6 +635,7 @@ def _check_answer(answer: SynthesisAnswer, payload: dict[str, Any]) -> None:
+             problems.append(f"s{index} is a proposed Book and must not name a Book number")
+         if stage.basis in ("recorded", "inferred") and not stage.evidence:
+             problems.append(f"s{index} is {stage.basis} and cites no evidence")
++    problems += _placement_problems(answer, payload)
+     for relation in answer.relations:
+         if relation.kind in NECESSARY_RELATIONS and not relation.evidence:
+             problems.append(f"a {relation.kind} relation cites no evidence")
+@@ -577,6 +694,30 @@ def _standing(store: CanvasStore, request_sha256: str, request) -> str:
+     return "current" if request_sha256 == latest_here else "superseded"
+ 
+ 
++AUTHORITY_NOTE = ("No narrative owner records an adoption of this culmination. A Series ending is adopted only in the author's Series "
++                  "plan, which this owner does not write.")
++
++
++def _culmination_provenance(store: CanvasStore, payload: dict[str, Any]) -> dict[str, Any] | None:
++    """Where a named culmination came from and what role it plays here. Origin is only what the author recorded at preparation; a
++    synthesis prepared before origin was recorded says 'not_recorded' and is never assigned one. Investigative standing is derived:
++    a culmination is under investigation once it is prepared, and changed in a follow-up that gives a different one. Adoption is
++    never recorded here, so authority is always 'not_adopted'."""
++    if not payload["culmination_requested"]:
++        return None
++    changed = False
++    prior = payload.get("prior_judgement")
++    if prior:
++        prior_request = load_host_agent_request(_root(store) / "requests" / prior["request_sha256"] / "request.json")
++        changed = json.loads(prior_request.user)["inputs"].get("culmination") != payload["inputs"].get("culmination")
++    return {
++        "origin": payload["inputs"].get("culmination_origin") or "not_recorded",
++        "investigative_standing": "changed_in_follow_up" if changed else "under_investigation",
++        "authority": "not_adopted",
++        "authority_note": AUTHORITY_NOTE,
++    }
++
++
+ def _row(store: CanvasStore, folder, request) -> dict[str, Any]:
+     result = arch._read(folder / "result.json")
+     standing = _standing(store, request.request_sha256, request)
+@@ -605,6 +746,7 @@ def _row(store: CanvasStore, folder, request) -> dict[str, Any]:
+         "result": result["answer"] if result is not None else None,
+         "changes_stated": result["answer"]["changes_from_prior"] if result is not None and prior_judgement else None,
+         "changes_derived": changes_derived,
++        "culmination_provenance": _culmination_provenance(store, payload),
+         "refused_attempts": len(list(refused.glob("*.json"))) if refused.exists() else 0,
+     }
+ 
+@@ -850,7 +992,7 @@ def project_architecture_synthesis(store: CanvasStore) -> dict[str, Any]:
+             "developments": current["developments"], "inputs": current["inputs"], "evidence": current["evidence"],
+             "coverage": current["coverage"], "handoffs": current["handoffs"], "criticism": current["criticism"],
+             "changes_stated": current["changes_stated"], "changes_derived": current["changes_derived"],
+-            "prior_judgement": current["prior_judgement"]}
++            "prior_judgement": current["prior_judgement"], "culmination_provenance": current["culmination_provenance"]}
+ 
+ 
+ __all__ = [
+diff --git a/src/auteur/series/working_book_architecture.py b/src/auteur/series/working_book_architecture.py
+index 43ecb481..1f288024 100644
+--- a/src/auteur/series/working_book_architecture.py
++++ b/src/auteur/series/working_book_architecture.py
+@@ -23,6 +23,7 @@ from pydantic import BaseModel, ConfigDict, Field, model_serializer, model_valid
+ 
+ from auteur.beginner.persistence import BeginnerConcurrencyError, _FilesystemLock
+ from auteur.beginner.studio_architecture import _candidate, _current_candidate_freshness, architecture_versions
++from auteur.beginner.studio_architecture import _root as architecture_root
+ from auteur.beginner.studio_architecture_questions import QUESTION_ID_PATTERN, relate_to_current, text_digest
+ from auteur.beginner.studio_store import CanvasStore
+ from auteur.host_agent import (
+@@ -67,7 +68,8 @@ _BINDING_FIELDS = ("series_question_index", "series_question_sha256", "series_qu
+ 
+ 
+ class Ref(BaseModel):
+-    """A typed reference: a Series node, a Book element, a visible author-source item, or a persistent Series question.
++    """A typed reference: a Series node, a Book element, a visible author-source item, a persistent Series question, or a
++    stage of a completed Series-level synthesis carried into this Book as a noncanonical proposal (`series_proposal`).
+ 
+     A `series_question` reference names the question by its stable identity; the owner records the binding (the
+     question's position and wording at one Series version, and that version). The binding fields are owner-recorded:
+@@ -75,7 +77,7 @@ class Ref(BaseModel):
+     when unset, so records written before question references existed keep their shape and content digest.
+     """
+     model_config = ConfigDict(extra="forbid", strict=True)
+-    kind: Literal["series_node", "book_element", "source_item", "series_question"]
++    kind: Literal["series_node", "book_element", "source_item", "series_question", "series_proposal"]
+     id: str = Field(min_length=1, max_length=120)
+     series_question_index: int | None = Field(default=None, ge=0, le=63)
+     series_question_sha256: str | None = Field(default=None, pattern=r"^[0-9a-f]{64}$")
+@@ -474,6 +476,8 @@ def _inherited_provenance(
+             basis = "author_source"
+         elif any(ref.kind == "series_node" and ref.id in node_ids for ref in grounding):
+             basis = "working_series_proposal"
++        elif any(ref.kind == "series_proposal" for ref in grounding):
++            basis = "series_synthesis_proposal"
+         elif grounding:
+             basis = "book_element"
+         else:
+@@ -497,7 +501,7 @@ def _inherited_provenance(
+ 
+ def _check_references(
+     artifact: WorkingBookArchitecture, series_candidate: dict, visible_source_ids: set[str],
+-    baseline: WorkingBookArchitecture | None = None,
++    baseline: WorkingBookArchitecture | None = None, proposal_refs: frozenset[str] = frozenset(),
+ ) -> None:
+     """Every reference must resolve against the Series revision this request was built on."""
+     ids = [element.id for element in _elements(artifact)] + [edge.id for edge in artifact.typed_edges]
+@@ -514,6 +518,8 @@ def _check_references(
+             resolved = ref.id in node_ids
+         elif ref.kind == "book_element":
+             resolved = ref.id in element_ids
++        elif ref.kind == "series_proposal":
++            resolved = ref.id in proposal_refs
+         else:
+             resolved = ref.id in visible_source_ids
+         if not resolved:
+@@ -755,7 +761,7 @@ class RevisionExpectation(BaseModel):
+ def book_prepare(
+     store: CanvasStore, book_number: int, *, instruction: str | None = None,
+     targets: tuple[str, ...] = (), holistic: bool = False, expect: RevisionExpectation | None = None,
+-    associations: tuple[dict, ...] = (),
++    associations: tuple[dict, ...] = (), proposals: tuple[str, ...] = (),
+ ) -> dict:
+     """Develop a Book when none exists. With an instruction or requested associations, prepare a reviewed revision.
+ 
+@@ -765,12 +771,57 @@ def book_prepare(
+     """
+     _check_number(book_number)
+     if instruction is None and not associations:
+-        return _prepare_develop(store, book_number)
++        return _prepare_develop(store, book_number, tuple(dict.fromkeys(proposals)))
++    if proposals:
++        raise ValueError("Series synthesis proposals are carried into a develop request only, not into a revision")
+     return _prepare_revision(store, book_number, instruction or "", tuple(targets), holistic, expect,
+                              tuple(associations))
+ 
+ 
+-def _prepare_develop(store: CanvasStore, book_number: int) -> dict:
++def _series_proposals(store: CanvasStore, shas: tuple[str, ...]) -> dict:
++    """Completed Series-level syntheses carried into one Book's develop request as noncanonical proposals.
++
++    Each stage keeps its prospective placement, and each stage is cited by a `series_proposal` reference whose id is the
++    trajectory id listed here (`<synthesis request sha>#s<n>`). The owner checks that citation when the Book is completed.
++    """
++    rows = []
++    for sha in shas:
++        folder = architecture_root(store) / "synthesis" / "requests" / sha
++        request = _read(folder / "request.json")
++        result = _read(folder / "result.json")
++        if request is None:
++            raise ValueError(f"no Series synthesis is recorded under {sha}")
++        if result is None:
++            raise ValueError(f"the Series synthesis {sha} is not completed, so it cannot inform a Book")
++        inputs = json.loads(request["user"])["inputs"]
++        answer = result["answer"]
++        culmination = answer.get("culmination")
++        rows.append({
++            "request_sha256": sha,
++            "question": inputs["question"],
++            "developments": [{"kind": row["kind"], "ref": row["ref"]} for row in inputs["developments"]],
++            "horizon_books": inputs.get("horizon_books"),
++            "culmination": None if culmination is None else {
++                "statement": culmination["statement"],
++                "origin": inputs.get("culmination_origin") or "not_recorded",
++                "authority": "not_adopted",
++            },
++            "trajectory": [{
++                "id": f"{sha}#s{index}", "development": stage["development"], "basis": stage["basis"],
++                "horizon": stage["horizon"], "book": stage["book"], "placement": stage.get("placement"),
++            } for index, stage in enumerate(answer["trajectory"], start=1)],
++        })
++    return {
++        "authority": "noncanonical_series_proposal",
++        "note": ("Series-level synthesis judgements: prospective and advisory. They are not author source, not Book content and not "
++                 "accepted. A placement names where a development may fall; honour it as a condition to keep, test or leave open. "
++                 "Cite one stage with a series_proposal reference whose id is the trajectory id listed here. Do not describe a "
++                 "proposal as already in this Book."),
++        "syntheses": rows,
++    }
++
++
++def _prepare_develop(store: CanvasStore, book_number: int, proposals: tuple[str, ...] = ()) -> dict:
+     """Open a develop request for one Book, built on the current working Series architecture."""
+     with _FilesystemLock(store._path(".canvas.lock")):
+         if _read(_book_root(store, book_number) / "current.json") is not None:
+@@ -804,6 +855,9 @@ def _prepare_develop(store: CanvasStore, book_number: int) -> dict:
+             "author_source": source,
+             "visible_source_ids": _visible_source_ids(source),
+         }
++        if proposals:
++            # Only present when used, so that a Book developed without proposals keeps its identity.
++            packet["series_proposals"] = _series_proposals(store, proposals)
+         user = json.dumps(packet, ensure_ascii=False, sort_keys=True)
+         settings = {
+             "book_number": book_number,
+@@ -811,6 +865,8 @@ def _prepare_develop(store: CanvasStore, book_number: int) -> dict:
+             "source_sha256": _digest(source),
+             "freshness_format": 1,
+         }
++        if proposals:
++            settings["series_proposals"] = sorted(proposals)
+         request = build_host_agent_request(
+             candidate_id=f"book-{book_number}-" + _digest({"user": user})[:16],
+             role=ROLE, system=_BOOK_SYSTEM, user=user, settings=settings,
+@@ -885,8 +941,13 @@ def book_complete(store: CanvasStore, book_number: int, payload: dict) -> dict:
+         artifact = WorkingBookArchitecture.model_validate_json(response.text)
+         if artifact.book_number != book_number:
+             raise ValueError("the artifact's book_number does not match the request")
++        proposal_refs = frozenset(
++            row["id"] for synthesis in (packet.get("series_proposals") or {}).get("syntheses", [])
++            for row in synthesis["trajectory"]
++        )
+         _check_references(
+             artifact, packet["series_architecture"]["candidate"], set(packet["visible_source_ids"]),
++            proposal_refs=proposal_refs,
+         )
+         _check_semantics(artifact)
+         _stamp_decision_versions(
+@@ -912,6 +973,8 @@ def book_complete(store: CanvasStore, book_number: int, payload: dict) -> dict:
+             "content_sha256": _digest(artifact_json),
+             "authority": "working_noncanonical",
+             "artifact": artifact_json,
++            # The Series proposals this Book was developed from, by synthesis request, so the lineage stays inspectable.
++            **({"series_proposals": settings["series_proposals"]} if "series_proposals" in settings else {}),
+             # The Book's own source, verbatim, so recovery does not depend on the canvas item still existing.
+             "source_items": packet["author_source"]["book_source"],
+         })
+diff --git a/tests/test_architecture_synthesis.py b/tests/test_architecture_synthesis.py
+index d03e7cc5..e1942994 100644
+--- a/tests/test_architecture_synthesis.py
++++ b/tests/test_architecture_synthesis.py
+@@ -54,7 +54,7 @@ def valid_answer(user: dict, **overrides) -> dict:
+             {"book": 24, "horizon": "existing_book", "development": "The compact's grain-labour duty is first met by a named household.",
+              "becomes_available": "The labour duty is recorded as owed to the rebuild.", "changes": "It makes the settlement a question of who carries the duty.",
+              "basis": "recorded", "evidence": [cited], "quote": quote},
+-            {"book": None, "horizon": "proposed_book", "development": "A later Book tests whether the settlement holds under a poor harvest.",
++            {"book": None, "horizon": "proposed_book", "placement": {"kind": "open"}, "development": "A later Book tests whether the settlement holds under a poor harvest.",
+              "becomes_available": "The settlement has been carried by a household for a full season.",
+              "changes": "It turns the settlement from a promise into a practice the reader can judge.",
+              "basis": "proposed", "evidence": [cited], "quote": quote},
+diff --git a/tests/test_architecture_synthesis_placement.py b/tests/test_architecture_synthesis_placement.py
+new file mode 100644
+index 00000000..b146514b
+--- /dev/null
++++ b/tests/test_architecture_synthesis_placement.py
+@@ -0,0 +1,269 @@
++"""Prospective Book placement and culmination provenance in the long-horizon synthesis (2026-11-28), on the Spring Ledger study.
++
++A proposed stage states where it falls in the Series: a Book number, a range, a relative position after an earlier stage, or open.
++The author declares the Series horizon when one exists, and every placement must fall inside it. A placement is a creative judgement:
++it creates no Book, and it never turns a proposal into recorded content. A named culmination records its origin only when the author
++gives one; the owner never infers origin from the way the culmination was entered.
++"""
++import json
++import sys
++from pathlib import Path
++
++import pytest
++
++from auteur.beginner.studio_architecture_synthesis import (
++    SynthesisAnswer, complete_architecture_synthesis, prepare_architecture_synthesis, project_architecture_synthesis,
++)
++from auteur.host_agent import HostAgentRequest, build_host_agent_response
++from auteur.series.working_book_architecture import book_numbers
++
++REPO = Path(__file__).resolve().parents[1]
++sys.path.insert(0, str(REPO / "tests"))
++from test_architecture_consequence import pristine, project, store_for  # noqa: E402,F401
++
++COMPACT_QUESTION = "q-compact-settlement"
++QUESTION = "How might the compact's settlement develop across the next Books without becoming repetitive?"
++
++
++def replay(request: dict, payload: dict) -> dict:
++    return build_host_agent_response(HostAgentRequest(**request), json.dumps(payload), runtime="placement-test").model_dump()
++
++
++def prepared(store, **overrides):
++    arguments = {"question": QUESTION, "developments": [{"kind": "question", "ref": COMPACT_QUESTION}]}
++    arguments.update(overrides)
++    return prepare_architecture_synthesis(store, **arguments)
++
++
++def complete(store, request, answer):
++    return complete_architecture_synthesis(store, replay(request, answer))
++
++
++def answer_with(user: dict, *, second_placement=None, first_extra=None, culmination=None) -> dict:
++    cited = user["developments"][0]["evidence"]
++    quote = next(item["text"] for item in user["evidence"] if item["id"] == cited)[:40]
++    first = {"book": 24, "horizon": "existing_book", "development": "The compact's grain-labour duty is first met by a named household.",
++             "becomes_available": "The labour duty is recorded as owed to the rebuild.",
++             "changes": "It makes the settlement a question of who carries the duty.",
++             "basis": "recorded", "evidence": [cited], "quote": quote}
++    second = {"book": None, "horizon": "proposed_book",
++              "development": "A later Book tests whether the settlement holds under a poor harvest.",
++              "becomes_available": "The settlement has been carried by a household for a full season.",
++              "changes": "It turns the settlement from a promise into a practice the reader can judge.",
++              "basis": "proposed", "evidence": [cited], "quote": quote,
++              "placement": second_placement if second_placement is not None else {"kind": "open"}}
++    if first_extra:
++        first.update(first_extra)
++    return {
++        "schema_version": 2,
++        "trajectory": [first, second],
++        "relations": [],
++        "culmination": culmination,
++        "alternative_paths": [{"ordering": "If the settlement comes after the harvest test, the duty reads as a remedy.",
++                               "effect": "The reader meets the failure before the remedy.", "viability": "viable", "evidence": []}],
++        "opportunities": [],
++        "reader_experience": "The reader feels the settlement as a debt that has to be paid in person.",
++        "open_decisions": ["Who carries the duty when the household cannot."],
++        "uncertainty": [],
++        "criticism_assessments": [],
++        "changes_from_prior": [],
++    }
++
++
++# --- Prospective placement inside a declared horizon ----------------------------------------------------------------------
++
++def test_a_proposed_stage_may_state_a_book_placement_inside_the_declared_horizon(project):
++    store = store_for(project)
++    request = prepared(store, horizon_books=12)["request"]
++    result = complete(store, request, answer_with(json.loads(request["user"]), second_placement={"kind": "book", "book": 4}))
++    assert result["result"]["trajectory"][1]["placement"] == {"kind": "book", "book": 4}
++    assert result["inputs"]["horizon_books"] == 12
++
++
++def test_a_placement_beyond_the_declared_horizon_is_refused_by_number(project):
++    store = store_for(project)
++    request = prepared(store, horizon_books=3)["request"]
++    with pytest.raises(ValueError, match="s2 places Book 4 beyond the declared horizon of 3 Books"):
++        complete(store, request, answer_with(json.loads(request["user"]), second_placement={"kind": "book", "book": 4}))
++
++
++def test_a_range_runs_forward_and_stays_inside_the_declared_horizon(project):
++    store = store_for(project)
++    request = prepared(store, horizon_books=12)["request"]
++    user = json.loads(request["user"])
++    with pytest.raises(ValueError, match="s2's range runs backward from 6 to 4"):
++        complete(store, request, answer_with(user, second_placement={"kind": "range", "first": 6, "last": 4}))
++    with pytest.raises(ValueError, match="s2's range 4 to 13 reaches beyond the declared horizon of 12 Books"):
++        complete(store, request, answer_with(user, second_placement={"kind": "range", "first": 4, "last": 13}))
++    result = complete(store, request, answer_with(user, second_placement={"kind": "range", "first": 4, "last": 6}))
++    assert result["result"]["trajectory"][1]["placement"] == {"kind": "range", "first": 4, "last": 6}
++
++
++def test_a_relative_placement_names_an_earlier_stage_and_no_book_number(project):
++    store = store_for(project)
++    request = prepared(store)["request"]
++    user = json.loads(request["user"])
++    with pytest.raises(ValueError, match="s2 is placed after s2, which is not an earlier stage"):
++        complete(store, request, answer_with(user, second_placement={"kind": "after", "stage": "s2"}))
++    with pytest.raises(ValueError, match="s2 is placed after s9, which is not a stage of this synthesis"):
++        complete(store, request, answer_with(user, second_placement={"kind": "after", "stage": "s9"}))
++    result = complete(store, request, answer_with(user, second_placement={"kind": "after", "stage": "s1"}))
++    assert result["result"]["trajectory"][1]["placement"] == {"kind": "after", "stage": "s1"}
++
++
++def test_an_open_placement_is_accepted_and_a_proposed_stage_must_state_one(project):
++    store = store_for(project)
++    request = prepared(store)["request"]
++    user = json.loads(request["user"])
++    missing = answer_with(user)
++    del missing["trajectory"][1]["placement"]
++    with pytest.raises(ValueError, match="s2 is proposed and states no placement; state a Book, a range, a relative position, or open"):
++        complete(store, request, missing)
++    assert complete(store, request, answer_with(user))["result"]["trajectory"][1]["placement"] == {"kind": "open"}
++
++
++def test_an_existing_book_stage_carries_its_book_and_no_prospective_placement(project):
++    store = store_for(project)
++    request = prepared(store)["request"]
++    user = json.loads(request["user"])
++    with pytest.raises(ValueError, match="s1 is an existing Book stage and carries no prospective placement"):
++        complete(store, request, answer_with(user, first_extra={"placement": {"kind": "book", "book": 24}}))
++
++
++def test_a_proposal_about_an_existing_book_is_still_a_proposal_and_creates_no_record(project):
++    store = store_for(project)
++    before = book_numbers(store)
++    request = prepared(store)["request"]
++    user = json.loads(request["user"])
++    result = complete(store, request, answer_with(user, second_placement={"kind": "book", "book": 25}))
++    assert result["result"]["trajectory"][1]["horizon"] == "proposed_book"
++    assert result["result"]["trajectory"][1]["book"] is None
++    assert book_numbers(store) == before
++
++
++def test_the_declared_horizon_is_between_one_and_sixty_books(project):
++    store = store_for(project)
++    for value in (0, 61):
++        with pytest.raises(ValueError, match="a declared Series horizon is from 1 to 60 Books"):
++            prepared(store, horizon_books=value)
++
++
++def test_the_same_inputs_with_the_same_horizon_prepare_the_same_request(project):
++    store = store_for(project)
++    first = prepared(store, horizon_books=12)["request"]["request_sha256"]
++    second = prepared(store, horizon_books=12)["request"]["request_sha256"]
++    assert first == second
++    assert prepared(store, horizon_books=6)["request"]["request_sha256"] != first
++
++
++# --- Culmination provenance ----------------------------------------------------------------------------------------------
++
++CULMINATION = "The household that refuses the rota is the one the finale must answer."
++
++
++def culminating_answer(user: dict) -> dict:
++    cited = user["developments"][0]["evidence"]
++    quote = next(item["text"] for item in user["evidence"] if item["id"] == cited)[:40]
++    return answer_with(user, culmination={
++        "statement": "The finale answers the refusing household.", "necessary": [
++            {"text": "The duty has been carried once in full.", "evidence": [cited], "quote": quote}],
++        "enrichment": [], "standalone_value": "Books 24 and 25 keep their own reckoning of the duty."})
++
++
++def test_a_culmination_origin_is_refused_without_a_culmination_and_when_unknown(project):
++    store = store_for(project)
++    with pytest.raises(ValueError, match="a culmination origin is recorded only with a named culmination"):
++        prepared(store, culmination_origin="author")
++    with pytest.raises(ValueError, match="a culmination origin is author, auteur_proposed or collaborative"):
++        prepared(store, culmination=CULMINATION, culmination_origin="a_model")
++
++
++def test_the_origin_of_a_named_culmination_is_recorded_as_given_and_never_inferred(project):
++    store = store_for(project)
++    request = prepared(store, culmination=CULMINATION, culmination_origin="auteur_proposed")["request"]
++    complete(store, request, culminating_answer(json.loads(request["user"])))
++    row = project_architecture_synthesis(store)
++    assert row["culmination_provenance"] == {
++        "origin": "auteur_proposed", "investigative_standing": "under_investigation",
++        "authority": "not_adopted",
++        "authority_note": "No narrative owner records an adoption of this culmination. A Series ending is adopted only in the "
++                          "author's Series plan, which this owner does not write.",
++    }
++
++
++def test_a_culmination_without_a_recorded_origin_says_so_and_is_not_assigned_one(project):
++    store = store_for(project)
++    request = prepared(store, culmination=CULMINATION)["request"]
++    complete(store, request, culminating_answer(json.loads(request["user"])))
++    row = project_architecture_synthesis(store)
++    assert row["culmination_provenance"]["origin"] == "not_recorded"
++
++
++def test_origin_does_not_create_a_parallel_configuration_of_the_same_culmination(project):
++    store = store_for(project)
++    authored = prepared(store, culmination=CULMINATION, culmination_origin="author")["request"]
++    proposed = prepared(store, culmination=CULMINATION, culmination_origin="auteur_proposed")["request"]
++    assert authored["request_sha256"] != proposed["request_sha256"]
++    assert json.loads(authored["user"])["inputs"]["culmination"] == json.loads(proposed["user"])["inputs"]["culmination"]
++
++
++def test_a_follow_up_that_changes_the_culmination_is_marked_changed_in_follow_up(project):
++    store = store_for(project)
++    first = prepared(store)["request"]
++    complete(store, first, answer_with(json.loads(first["user"])))
++    follow = prepared(store, culmination=CULMINATION, culmination_origin="author",
++                      prior_request_sha256=first["request_sha256"])["request"]
++    complete(store, follow, culminating_answer(json.loads(follow["user"])))
++    row = project_architecture_synthesis(store)
++    assert row["culmination_provenance"]["investigative_standing"] == "changed_in_follow_up"
++    assert row["culmination_provenance"]["origin"] == "author"
++
++
++# --- Instruction: the question kinds and the placement rules are stated to the agent ----------------------------------------
++
++def test_the_instruction_separates_design_questions_in_world_questions_and_states_the_placement_rules(project):
++    store = store_for(project)
++    system = prepared(store)["request"]["system"].lower()
++    assert "author's design question" in system
++    assert "in-world question" in system
++    assert "narrative mystery" in system
++    assert "reader knowledge" in system
++    assert "proposed future investigation" in system
++    assert "\"kind\"" in system and "auteur_proposed" in system
++    assert "prospective placement" in system.lower() or "placement" in system
++
++
++def test_the_answer_schema_keeps_the_placement_optional_so_earlier_answers_still_validate():
++    assert SynthesisAnswer.model_validate(
++        {"schema_version": 2, "trajectory": [
++            {"book": 24, "horizon": "existing_book", "development": "d", "becomes_available": "b", "changes": "c",
++             "basis": "recorded", "evidence": ["E1"], "quote": None},
++            {"book": None, "horizon": "proposed_book", "development": "d", "becomes_available": "b", "changes": "c",
++             "basis": "proposed", "evidence": []}],
++         "alternative_paths": [{"ordering": "o", "effect": "e", "viability": "viable", "evidence": []}],
++         "reader_experience": "r"}).trajectory[1].placement is None
++
++
++def test_a_culmination_condition_may_state_a_placement_that_the_horizon_checks(project):
++    store = store_for(project)
++    request = prepared(store, horizon_books=12, culmination=CULMINATION)["request"]
++    user = json.loads(request["user"])
++
++    def with_condition(placement):
++        answer = culminating_answer(user)
++        answer["culmination"]["necessary"][0]["placement"] = placement
++        return answer
++
++    with pytest.raises(ValueError, match="necessary condition n1's range 10 to 13 reaches beyond the declared horizon of 12 Books"):
++        complete(store, request, with_condition({"kind": "range", "first": 10, "last": 13}))
++    with pytest.raises(ValueError, match="necessary condition n1 is placed after s9, which is not a stage of this synthesis"):
++        complete(store, request, with_condition({"kind": "after", "stage": "s9"}))
++    result = complete(store, request, with_condition({"kind": "range", "first": 10, "last": 11}))
++    assert result["result"]["culmination"]["necessary"][0]["placement"] == {"kind": "range", "first": 10, "last": 11}
++
++
++def test_the_instruction_gives_the_schema_version_its_contract_value_and_states_condition_placements(project):
++    store = store_for(project)
++    system = prepared(store)["request"]["system"]
++    assert "schema_version (2)" in system
++    assert "necessary or enrichment condition" in system
+diff --git a/tests/test_architecture_verification.py b/tests/test_architecture_verification.py
+index 6f3e6223..e5753bad 100644
+--- a/tests/test_architecture_verification.py
++++ b/tests/test_architecture_verification.py
+@@ -419,7 +419,7 @@ def _answer(**overrides):
+             {"book": 24, "horizon": "existing_book", "development": "The duty is first met by a named household.",
+              "becomes_available": "The labour is owed to the rebuild.", "changes": "It asks who carries the duty.",
+              "basis": "recorded", "evidence": ["E1"], "quote": "owed"},
+-            {"book": None, "horizon": "proposed_book", "development": "A later Book tests the settlement under poor harvest.",
++            {"book": None, "horizon": "proposed_book", "placement": {"kind": "open"}, "development": "A later Book tests the settlement under poor harvest.",
+              "becomes_available": "A household has carried the duty for a season.", "changes": "It makes the settlement a practice.",
+              "basis": "proposed", "evidence": ["E1"], "quote": "owed"},
+         ],
+diff --git a/tests/test_beginner_studio_synthesis_browser.py b/tests/test_beginner_studio_synthesis_browser.py
+index 00950190..d1566cb2 100644
+--- a/tests/test_beginner_studio_synthesis_browser.py
++++ b/tests/test_beginner_studio_synthesis_browser.py
+@@ -165,3 +165,38 @@ def test_a_claim_is_checked_its_judgement_is_stored_beside_its_request_and_offer
+             "the criticism keeps the identity of the check it came from"
+         assert "judged claim s1 of the earlier synthesis as supported" in follow_user["criticism"][0]["text"]
+     assert not [error for error in errors if error.strip()]
++
++
++def test_the_served_page_declares_a_horizon_records_a_culmination_origin_and_shows_placements_and_provenance(
++        browser, identified, tmp_path):
++    from test_architecture_synthesis import text_of  # noqa: E402 - the same helper the owner tests use
++    project = copy_of(identified, tmp_path)
++    culmination = "The household that refuses the rota is the one the finale must answer."
++    with served_studio(browser, project) as (_server, page, errors):
++        open_panel(page)
++        page.locator(f'input[data-development="question:{COMPACT_QUESTION}"]').check()
++        page.locator('textarea[data-synthesis="culmination"]').fill(culmination)
++        page.locator('input[data-synthesis="horizon"]').fill("12")
++        page.locator('select[data-synthesis="culmination-origin"]').select_option("auteur_proposed")
++        request = prepare(page)
++        user = json.loads(request["user"])
++        assert user["inputs"]["horizon_books"] == 12
++        assert user["inputs"]["culmination_origin"] == "auteur_proposed"
++
++        cited = user["developments"][0]["evidence"]
++        answer = valid_answer(user, culmination={
++            "statement": "The finale answers the refusing household.",
++            "necessary": [{"text": "The duty has been carried once in full.", "evidence": [cited],
++                           "quote": text_of(user, cited)[:40]}],
++            "enrichment": [], "standalone_value": "Books 24 and 25 keep their own reckoning of the duty."})
++        answer["trajectory"][1]["placement"] = {"kind": "range", "first": 4, "last": 6}
++        page.locator("textarea.synthesis-response").fill(replay(request, answer))
++        page.locator('button[data-synthesis="submit"]').click()
++        page.wait_for_selector(".synthesis-stage", timeout=20000)
++        text = page.locator("#architecture-synthesis-root").inner_text()
++        assert "Declared Series horizon: 12 Books" in text
++        assert "Prospective: Books 4 to 6" in text
++        assert "Proposed by Auteur and selected by the author" in text
++        assert "Not adopted." in text, "the page says that no owner has adopted the culmination"
++        assert "Nothing is applied" in page.locator("#architecture-synthesis-status").inner_text()
++    assert not [error for error in errors if error.strip()]
+diff --git a/tests/test_working_book_series_proposals.py b/tests/test_working_book_series_proposals.py
+new file mode 100644
+index 00000000..444274a4
+--- /dev/null
++++ b/tests/test_working_book_series_proposals.py
+@@ -0,0 +1,120 @@
++"""Series-to-Book handoff: completed Series-level synthesis judgements carried into a Book's develop request (2026-11-28).
++
++A Book may be developed from Series proposals the author names by synthesis request. The proposals are noncanonical: their placements
++are kept, each stage is cited by a `series_proposal` reference that the owner checks against the packet, and the Book records which
++proposals it was developed from. A Book developed without proposals keeps its request identity.
++"""
++import json
++
++import pytest
++
++from auteur.host_agent import HostAgentRequest, build_host_agent_response
++from auteur.series import working_book_architecture as wba
++from auteur.series.working_book_architecture import WorkingBookArchitecture, book_complete, book_prepare
++
++from test_series_working_book_architecture import book_artifact, make_store, series_candidate  # noqa: F401
++
++SHA = "a" * 64
++
++
++def write_completed_synthesis(store, sha: str = SHA, *, completed: bool = True, culmination_origin: str | None = "auteur_proposed"):
++    folder = store.directory / "architecture" / "synthesis" / "requests" / sha
++    folder.mkdir(parents=True, exist_ok=True)
++    inputs = {"question": "How might the bond practices develop?",
++              "developments": [{"kind": "mechanism", "ref": "eng_ledger"}], "horizon_books": 12}
++    if culmination_origin is not None:
++        inputs["culmination"] = "The ledger is reconciled in public."
++        inputs["culmination_origin"] = culmination_origin
++    (folder / "request.json").write_text(json.dumps({"user": json.dumps({"inputs": inputs})}), encoding="utf-8")
++    if completed:
++        answer = {"trajectory": [
++            {"book": None, "horizon": "proposed_book", "development": "The ledger is opened to heirs.", "basis": "proposed",
++             "placement": {"kind": "book", "book": 2}},
++            {"book": None, "horizon": "proposed_book", "development": "The ledger is tested by a poor season.", "basis": "proposed",
++             "placement": {"kind": "range", "first": 4, "last": 6}},
++        ], "culmination": None if culmination_origin is None else {"statement": "The ledger is reconciled in public."}}
++        (folder / "result.json").write_text(json.dumps({"answer": answer}), encoding="utf-8")
++    return folder
++
++
++def packet_of(status: dict) -> dict:
++    return json.loads(status["request"]["user"])
++
++
++def test_a_book_developed_without_proposals_has_no_proposal_section_and_no_proposal_identity(tmp_path):
++    store = make_store(tmp_path)
++    status = book_prepare(store, 2)
++    assert "series_proposals" not in packet_of(status)
++    assert "series_proposals" not in status["request"]["settings"]
++
++
++def test_proposals_are_carried_with_their_placements_and_cited_by_stage_identifier(tmp_path):
++    store = make_store(tmp_path)
++    write_completed_synthesis(store)
++    status = book_prepare(store, 2, proposals=(SHA,))
++    carried = packet_of(status)["series_proposals"]
++    assert carried["authority"] == "noncanonical_series_proposal"
++    synthesis = carried["syntheses"][0]
++    assert synthesis["request_sha256"] == SHA
++    assert [stage["id"] for stage in synthesis["trajectory"]] == [f"{SHA}#s1", f"{SHA}#s2"]
++    assert synthesis["trajectory"][1]["placement"] == {"kind": "range", "first": 4, "last": 6}
++    assert synthesis["culmination"] == {"statement": "The ledger is reconciled in public.", "origin": "auteur_proposed",
++                                        "authority": "not_adopted"}
++    assert status["request"]["settings"]["series_proposals"] == [SHA]
++
++
++def test_a_culmination_with_no_recorded_origin_says_not_recorded_and_is_not_assigned_one(tmp_path):
++    store = make_store(tmp_path)
++    write_completed_synthesis(store, culmination_origin=None)
++    status = book_prepare(store, 2, proposals=(SHA,))
++    synthesis = packet_of(status)["series_proposals"]["syntheses"][0]
++    assert synthesis["culmination"] is None
++
++
++def test_a_book_cites_a_carried_proposal_only_by_a_stage_identifier_the_packet_lists(tmp_path):
++    store = make_store(tmp_path)
++    write_completed_synthesis(store)
++    status = book_prepare(store, 2, proposals=(SHA,))
++    artifact = book_artifact(2)
++    artifact["inherited"][0]["refs"].append({"kind": "series_proposal", "id": f"{SHA}#s2"})
++    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(artifact),
++                                         runtime="test", model="UNAVAILABLE").model_dump()
++    book_complete(store, 2, response)
++    record = json.loads((store.directory / "architecture" / "books" / "2" / "current.json").read_text(encoding="utf-8"))
++    assert record["series_proposals"] == [SHA]
++
++
++def test_a_citation_of_a_stage_the_packet_does_not_list_is_refused(tmp_path):
++    store = make_store(tmp_path)
++    write_completed_synthesis(store)
++    status = book_prepare(store, 2, proposals=(SHA,))
++    artifact = book_artifact(2)
++    artifact["inherited"][0]["refs"].append({"kind": "series_proposal", "id": f"{SHA}#s9"})
++    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(artifact),
++                                         runtime="test", model="UNAVAILABLE").model_dump()
++    with pytest.raises(ValueError, match="series_proposal reference"):
++        book_complete(store, 2, response)
++
++
++def test_a_carried_proposal_is_reported_as_a_synthesis_proposal_and_never_as_author_source(tmp_path):
++    artifact = WorkingBookArchitecture.model_validate_json(json.dumps(book_artifact(2)))
++    artifact.inherited[0].refs = [wba.Ref(kind="series_proposal", id=f"{SHA}#s2")]
++    provenance = wba._inherited_provenance(artifact, series_candidate(), {"book-2-source"})
++    assert provenance["items"][0]["source_basis"] == "series_synthesis_proposal"
++    assert provenance["items"][0]["author_grounded"] is False
++
++
++def test_a_synthesis_that_is_unknown_or_uncompleted_cannot_inform_a_book(tmp_path):
++    store = make_store(tmp_path)
++    with pytest.raises(ValueError, match="no Series synthesis is recorded"):
++        book_prepare(store, 2, proposals=("b" * 64,))
++    write_completed_synthesis(store, sha="c" * 64, completed=False)
++    with pytest.raises(ValueError, match="is not completed, so it cannot inform a Book"):
++        book_prepare(store, 2, proposals=("c" * 64,))
++
++
++def test_proposals_are_refused_on_a_revision_request(tmp_path):
++    store = make_store(tmp_path)
++    write_completed_synthesis(store)
++    with pytest.raises(ValueError, match="carried into a develop request only"):
++        book_prepare(store, 2, instruction="Tighten the reading rights.", proposals=(SHA,))

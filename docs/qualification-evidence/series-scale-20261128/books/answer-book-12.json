@@ -1,0 +1,859 @@
+{
+  "schema_version": 1,
+  "book_number": 12,
+  "title": "Book 12: One occasion, every ring",
+  "function": {
+    "id": "fn-final-occasion",
+    "text": "Artistic function (agent proposal): the final Book re-grounds the whole widened Series in one customary occasion. The outermost scope is reached so that every earlier ring can be brought back to a traveling market or seasonal celebration of the kind the Story Vision names, rendered with the moving world behind it. Local promise: the occasion is held at the reach the migrations allow, and the reader sees who could not come and what the custom did about their absence. Reason to exist: the Book is the Series' last test of whether the bond-keeping practices can carry the absent, and that test does not depend on the culmination proposal; it stands whether or not the stranded people are returned. The Book also hands the Series' payoff expectations back to the reader without treating any of them as guaranteed.",
+    "refs": [
+      {"kind": "series_node", "id": "st-widening-rings"},
+      {"kind": "series_node", "id": "rx-scale-with-intimacy"},
+      {"kind": "series_node", "id": "en-bond-maintenance"},
+      {"kind": "series_node", "id": "g-fantasy"},
+      {"kind": "source_item", "id": "story-vision"}
+    ],
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted",
+    "question": "Can one customary occasion gather every ring of the Series when the migrations decide who is within reach?",
+    "pressure": "Proximity is rearranged by a causal system the communities do not control, so attendance at the occasion, and therefore its meaning, is set by geography on the day it is held. The final Book must show the bonds carried through that gap rather than around it."
+  },
+  "inherited": [
+    {
+      "id": "inh-broken-pattern",
+      "text": "The trusted regularity has already failed when Book 12 begins: one inhabited island did not return when expected, after every inhabited island known to the communities had reappeared within its migration cycle. The Series architecture places this break in Book 1, but no Book 1 text is in the packet.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "series_node", "id": "en-unreturned-island"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s1"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "The break itself is stated in the Story Vision as a fixed constraint. That it is placed in Book 1 is a noncanonical Series proposal, and this element treats it only as the inherited starting state."
+    },
+    {
+      "id": "inh-practices-under-strain",
+      "text": "The bond-keeping practices (traveling markets, seasonal celebrations, shared craft, generosity) have been under strain since the break. The Series proposals give their adaptation windows as Books 2 to 4 (proposal 04f0) and Books 4 to 9 (proposal 072a). The packet holds no record of what those Books show, so the state these practices are in at the start of Book 12 is an inherited assumption, not a known fact.",
+      "refs": [
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_node", "id": "thr-practices-tested"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s3"},
+        {"kind": "book_element", "id": "asm-earlier-books-placed"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    },
+    {
+      "id": "inh-proximity-shifted",
+      "text": "Migrations across the earlier Books have rearranged distance and adjacency, so which communities are within reach at the start of Book 12 is a state the final occasion inherits. The Series proposals place shifting proximity in Books 2 to 6 (proposal 072a) and Books 3 to 8 (proposal 04f0). Neither placement covers a later reopening of the channel between communities.",
+      "refs": [
+        {"kind": "series_node", "id": "en-migration-uncertainty"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "book_element", "id": "asm-earlier-books-placed"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    },
+    {
+      "id": "inh-rival-readings",
+      "text": "Rival readings of the disappearance, and the vacancy others have exploited, are inherited as hardened positions the communities must still face. The Series proposal 7a62 places competing readings after the first break (stage 2) and carries consequences of choices made from incomplete understanding forward from a later stage (stage 4).",
+      "refs": [
+        {"kind": "series_node", "id": "tr-rival-interpretations"},
+        {"kind": "series_node", "id": "en-interpretation-opportunity"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s2"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s4"},
+        {"kind": "book_element", "id": "asm-earlier-books-placed"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    },
+    {
+      "id": "inh-partial-explanation",
+      "text": "If the earlier Books supply any explanation of the migrations, it arrives in part, and each partial answer reopens what the communities assumed was stable. Proposal 7a62 places this in Books 3 to 9. How much explanation Book 12 inherits is an open author decision and is not set here.",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"},
+        {"kind": "series_question", "id": "q-migration-explicability"},
+        {"kind": "series_node", "id": "thr-series-question"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    },
+    {
+      "id": "inh-promises-of-series",
+      "text": "The reader arrives with the Series payoff expectations as the genre contracts state them: the world remains worth inhabiting at the end, generous acts are shown to matter and to cost, belonging is reaffirmed in a changed form, clues planted early are paid off, and changing understanding reframes without cheapening earlier warmth. The governing promise is earned hope rather than predetermined victory, as the Story Vision states.",
+      "refs": [
+        {"kind": "series_node", "id": "g-fantasy"},
+        {"kind": "series_node", "id": "g-mystery"},
+        {"kind": "series_node", "id": "rx-earned-hope"},
+        {"kind": "source_item", "id": "story-vision"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "The earned-hope-rather-than-victory wording is the Story Vision's. The itemised payoff expectations come from the Series candidate's genre contracts and are noncanonical; this element inherits them as expectations, not as established promises."
+    },
+    {
+      "id": "inh-question-open",
+      "text": "The series question (what happened, what it means, and what the communities owe the island and its people) reaches Book 12 without a settled answer, because the Series architecture leaves its answer open and the extent of any answer is an author decision.",
+      "refs": [
+        {"kind": "series_node", "id": "thr-series-question"},
+        {"kind": "series_question", "id": "q-migration-explicability"},
+        {"kind": "series_question", "id": "q-missing-island-fate"},
+        {"kind": "book_element", "id": "asm-earlier-books-placed"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    }
+  ],
+  "engines": [
+    {
+      "id": "eng-proximity-gates-occasion",
+      "text": "Causal engine (agent proposal). The migration-uncertainty layer decides which communities are within reach when the occasion is held, so it decides who attends. The bond-keeping layer must then keep the custom meaningful for those who cannot come. Series placements: proposal 072a stage 2 and proposal 04f0 stage 3 for shifting proximity.",
+      "refs": [
+        {"kind": "series_node", "id": "en-migration-uncertainty"},
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "book_element", "id": "asm-earlier-books-placed"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "condition": "The customary occasion can be held only among communities currently within reach, and the migrations decide who is within reach on the day it is held.",
+      "consequence": "Attendance is uneven and set by geography the communities do not control, so the occasion's shape is decided by distance as well as by intent.",
+      "changed_state": "At the end of Book 12 the occasion has been held at the reach available, and the custom's working definition has moved from full assembly to naming the absent inside the rite.",
+      "choice": "Hold the occasion at the reach available, or postpone it until full assembly is possible.",
+      "new_possibility": "The naming of absent places becomes a custom the communities keep after the occasion."
+    },
+    {
+      "id": "eng-practices-carry-the-absent",
+      "text": "Causal engine (agent proposal). The inherited bond-keeping practices must perform the occasion for communities that cannot all be present. Their adaptations, placed by the Series proposals in Books 2 to 9, decide whether the rite keeps faith with the absent or only records their absence. The candidate's customs-as-measure aesthetic makes the strain visible in ordinary detail.",
+      "refs": [
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_node", "id": "thr-practices-tested"},
+        {"kind": "series_node", "id": "ae-domestic-craft-texture"},
+        {"kind": "book_element", "id": "asm-earlier-books-placed"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "condition": "The inherited practices must perform the occasion for communities that cannot all be present, using only the adaptations the earlier Books establish, and must not perform it as if everyone were present.",
+      "consequence": "The practices either adapt into a rite that keeps faith with the absent or are performed incompletely, and some communities may read an incomplete performance as abandonment.",
+      "changed_state": "The traveling market and the celebration end Book 12 changed in what they include, not only in whether they happen, and the change is visible to the reader."
+    },
+    {
+      "id": "eng-owed-question-unsettled-cause",
+      "text": "Causal engine (agent proposal). The series question asks what the communities owe the island and its people. This Book must press that question into action while the cause of the failure is not settled, so obligation is acted on before its content is fully known. The interpretation layer then makes those choices carry forward.",
+      "refs": [
+        {"kind": "series_node", "id": "thr-series-question"},
+        {"kind": "series_node", "id": "en-interpretation-opportunity"},
+        {"kind": "series_question", "id": "q-migration-explicability"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s4"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s5"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "condition": "The series question asks what the communities owe the island, and this Book must press that question into action while the cause of the failure is not settled.",
+      "consequence": "Costly action is taken against an obligation whose content is contested, so choices are made from incomplete understanding and their costs carry forward.",
+      "changed_state": "The communities end Book 12 holding an account of obligation that is explicitly provisional, and the series question has advanced one step without closing.",
+      "choice": "Name the obligation as provisional, or settle it as though the cause were known."
+    }
+  ],
+  "agents": [
+    {
+      "id": "ag-near-communities",
+      "text": "Communities currently within reach of one another. Motive: keep the traveling markets and celebrations alive and keep faith with the absent. Constraint: whether a community is within reach can change from one season to the next, and the migrations that change it are not predictable to them. Institutions: the traveling market and the seasonal celebration, as customary forms.",
+      "refs": [
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_node", "id": "en-migration-uncertainty"},
+        {"kind": "source_item", "id": "story-vision"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    },
+    {
+      "id": "ag-stranded-people",
+      "text": "The people of the one inhabited island that did not return, as a group. They are the absent party of every custom in this Book. Their motives, institutions and any record of their own are not established by the packet. The packet does not say whether they can be reached. The only proposal for a record is the culmination stage, which is not adopted.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "series_question", "id": "q-viewpoint-organization"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "ag-exploiters",
+      "text": "A motive category, not an identified individual: those who turn the vacancy to their own advantage against communal values. Motive: gain from the opportunities the absence creates. Constraint: the generosity norms of the customs bind them locally, and the candidate keeps this pressure local rather than governing.",
+      "refs": [
+        {"kind": "series_node", "id": "en-interpretation-opportunity"},
+        {"kind": "series_node", "id": "rx-consequential-choice"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    },
+    {
+      "id": "ag-voyagers",
+      "text": "A motive category: those who would leave known routes to test competing readings or to look for the stranded people. Motive: test a theory, or reach people the communities cannot reach. Constraint: a voyage beyond known routes carries risk to those who go, and the candidate ties expansion back to intimate stakes so that it does not detach from home.",
+      "refs": [
+        {"kind": "series_node", "id": "tr-voyage-beyond-routes"},
+        {"kind": "series_node", "id": "g-exploration-adventure"},
+        {"kind": "series_node", "id": "tr-ordinary-generous-heroism"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical"
+    }
+  ],
+  "choice": {
+    "id": "choice-final-occasion",
+    "text": "The communities must decide how to hold their customary occasion when full assembly cannot be promised. The working choice is the option marked as chosen below. The choice itself is an agent proposal, and the author decides whether Book 12 may end this way.",
+    "refs": [
+      {"kind": "series_node", "id": "en-bond-maintenance"},
+      {"kind": "series_question", "id": "q-book-autonomy"}
+    ],
+    "attribution": "agent_proposed",
+    "epistemic_status": "conditional",
+    "options": [
+      {
+        "id": "opt-partial-occasion",
+        "text": "Hold the occasion at the reach available, and name each absent community and the absent island inside the rite rather than waiting for them.",
+        "refs": [
+          {"kind": "series_node", "id": "rx-scale-with-intimacy"},
+          {"kind": "book_element", "id": "asm-occasion-is-held"}
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional"
+      },
+      {
+        "id": "opt-wait-for-assembly",
+        "text": "Postpone the occasion until the geography allows full assembly. The migrations are not predictable, so this option may never reach its condition.",
+        "refs": [
+          {"kind": "series_node", "id": "en-migration-uncertainty"}
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical"
+      },
+      {
+        "id": "opt-voyage-first",
+        "text": "Send a voyage beyond known routes to reach the stranded people before any occasion, and hold the occasion only if the voyage returns.",
+        "refs": [
+          {"kind": "series_node", "id": "tr-voyage-beyond-routes"}
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical"
+      },
+      {
+        "id": "opt-declare-loss",
+        "text": "Hold the occasion as a settled mourning that treats the island as permanently lost.",
+        "refs": [
+          {"kind": "series_question", "id": "q-missing-island-fate"}
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical"
+      }
+    ],
+    "chosen_option_id": "opt-partial-occasion",
+    "costs_kept_visible": [
+      {
+        "id": "cost-absent-unseated",
+        "text": "The absent places and the stranded people keep empty seats in the rite. The custom makes the gap visible and does not close it.",
+        "refs": [
+          {"kind": "book_element", "id": "asm-occasion-is-held"}
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional"
+      },
+      {
+        "id": "cost-thin-custom",
+        "text": "A partial occasion is visibly thinner than a full one, and some communities may read it as abandonment of the custom.",
+        "refs": [
+          {"kind": "book_element", "id": "asm-occasion-is-held"},
+          {"kind": "series_node", "id": "ae-domestic-craft-texture"}
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional"
+      },
+      {
+        "id": "cost-unequal-reach",
+        "text": "Whoever is near sets the occasion's shape, so distant communities are heard less, and the cost falls hardest on those furthest from the reach.",
+        "refs": [
+          {"kind": "book_element", "id": "asm-occasion-is-held"},
+          {"kind": "series_node", "id": "en-migration-uncertainty"}
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional"
+      }
+    ],
+    "transformation": {
+      "id": "xf-occasion-meaning",
+      "text": "The occasion moves from a rite that assumes everyone is present to a rite that makes the absent present by naming them. The form persists while its meaning changes.",
+      "refs": [
+        {"kind": "book_element", "id": "asm-occasion-is-held"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    }
+  },
+  "local_resolution": [
+    {
+      "id": "cl-occasion-held-partial",
+      "text": "The Book's occasion is held at the reach available and closes its own local question: whether the custom is held in this Book at all.",
+      "refs": [
+        {"kind": "book_element", "id": "opt-partial-occasion"},
+        {"kind": "series_question", "id": "q-book-autonomy"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": true
+    },
+    {
+      "id": "cl-reason-independent",
+      "text": "Whether or not the culmination is adopted, the Book closes the occasion it has staged: the custom is held at the reach available, the absent are named, and the cost is shown to the reader. This closure does not wait on the stranded people's record.",
+      "refs": [
+        {"kind": "series_node", "id": "rx-earned-hope"},
+        {"kind": "book_element", "id": "asm-occasion-is-held"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": true
+    },
+    {
+      "id": "cl-owed-question-one-step",
+      "text": "The question of what the communities owe takes one more step and does not close. The step is taken in the occasion, where the owing is named and not settled.",
+      "refs": [
+        {"kind": "series_node", "id": "thr-series-question"},
+        {"kind": "book_element", "id": "asm-earlier-books-placed"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false
+    },
+    {
+      "id": "cl-absent-unseated",
+      "text": "The absent places and the stranded people's seats stay empty. The Book does not seat them, so the gap remains an open closure.",
+      "refs": [
+        {"kind": "book_element", "id": "cost-absent-unseated"},
+        {"kind": "book_element", "id": "asm-occasion-is-held"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false
+    },
+    {
+      "id": "cl-cause-unsettled",
+      "text": "The cause of the failure is not stated in this Book. How far it is explained is left to the author.",
+      "refs": [
+        {"kind": "series_question", "id": "q-migration-explicability"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false
+    },
+    {
+      "id": "cl-culmination-open",
+      "text": "If the culmination is not adopted, the held account and the stranded people's record are not reconciled in this Book and remain unsettled. The reconciliation depends on two author decisions, the island's fate and the viewpoint of the stranded people; without them the account and the record stay apart.",
+      "refs": [
+        {"kind": "series_question", "id": "q-missing-island-fate"},
+        {"kind": "series_question", "id": "q-viewpoint-organization"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false
+    }
+  ],
+  "series_consequences": [
+    {
+      "id": "sc-rings-close",
+      "text": "If the ring structure holds, Book 12 is the outermost-ring Book, so the widening of the Series reads back as a return to intimacy at its end. Scale is re-grounded in the occasion rather than in a larger conflict.",
+      "refs": [
+        {"kind": "series_node", "id": "st-widening-rings"},
+        {"kind": "series_node", "id": "rx-scale-with-intimacy"},
+        {"kind": "book_element", "id": "asm-ring-boundaries"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes"
+    },
+    {
+      "id": "sc-warmth-preserved",
+      "text": "The Book keeps warm belonging and domestic texture as the reader's last experience, honouring the fantasy contract that the world remains worth inhabiting. It does this by staging the payoff the Series has set up, not by offering reassurance.",
+      "refs": [
+        {"kind": "series_node", "id": "g-fantasy"},
+        {"kind": "series_node", "id": "rx-warm-belonging"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "kind": "preserves"
+    },
+    {
+      "id": "sc-series-question-advances",
+      "text": "The Book advances the series question one step and leaves the cause partly unexplained, so the Series may end without a settled answer to what happened, while the question of what is owed is acted on.",
+      "refs": [
+        {"kind": "series_node", "id": "thr-series-question"},
+        {"kind": "series_question", "id": "q-migration-explicability"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "complicates"
+    },
+    {
+      "id": "sc-hope-carried-by-occasion",
+      "text": "The governing promise of earned hope is carried by the occasion and its costs, not by a return or reunion. This changes what earned hope means at the Series' end, and it depends on the author deciding the island's fate does not require a return.",
+      "refs": [
+        {"kind": "series_node", "id": "rx-earned-hope"},
+        {"kind": "series_node", "id": "th-hope-as-practice"},
+        {"kind": "series_question", "id": "q-missing-island-fate"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes"
+    },
+    {
+      "id": "sc-custom-changed",
+      "text": "The customs end the Series changed in what they include, so the final custom reads as a measure of what was kept and what was reinvented. This also changes how earlier customs are read backwards.",
+      "refs": [
+        {"kind": "series_node", "id": "ae-domestic-craft-texture"},
+        {"kind": "series_node", "id": "thr-practices-tested"},
+        {"kind": "book_element", "id": "asm-occasion-is-held"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes"
+    }
+  ],
+  "later_possibilities": [
+    {
+      "id": "lp-enabled-later-reading",
+      "text": "A later reading of the migrations' order remains possible after the Series ends, because this Book states no cause. Whether that reading is wanted is an author decision.",
+      "refs": [
+        {"kind": "series_question", "id": "q-migration-explicability"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled"
+    },
+    {
+      "id": "lp-closed-full-assembly",
+      "text": "This Book closes the possibility that the customary occasion returns to full assembly under the present geography. The custom's next form is partial, and this closure depends on the working choice.",
+      "refs": [
+        {"kind": "book_element", "id": "asm-occasion-is-held"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "closed"
+    },
+    {
+      "id": "lp-enabled-stranded-record",
+      "text": "A record from the stranded people remains possible as a later channel to the communities, but this Book does not show one. It is a proposal only, and whether the stranded people have a viewpoint is an author decision.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"},
+        {"kind": "series_question", "id": "q-viewpoint-organization"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "asm-fixed-constraints",
+      "text": "The Story Vision's six fixed constraints hold for Book 12 without alteration: the islands genuinely change position; the migrations are not predictable to the communities; customs have formed around them; one inhabited island has failed to return when expected; the intended emotional experience is wonder, warmth, belonging, consequential heroism and earned hope; and the target is a twelve-Book Series.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "These constraints are the author's. This element records that Book 12 keeps them; it does not restate them as Book content.",
+      "reversal": "The author revises one of the Story Vision's fixed constraints."
+    },
+    {
+      "id": "asm-earlier-books-placed",
+      "text": "The Series proposals' placements are where the earlier Books will put these developments: the break in Book 1; the practices in Books 2 to 4 or 4 to 9, depending on the proposal; shifting proximity in Books 2 to 6 or 3 to 8; the held account in Books 5 to 9; and the stranded record in Books 9 to 11. Book 12 is written against those placements, because no earlier Book's author source is in the packet.",
+      "refs": [
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "reversal": "The owner moves a Series placement, or an earlier Book's author source contradicts a placement; the inherited elements are then rewritten."
+    },
+    {
+      "id": "asm-occasion-is-held",
+      "text": "The Book holds its occasion in partial form rather than postponing it, as the working choice. This keeps the Book's local question closed on the occasion, and keeps the absent named but unseated.",
+      "refs": [
+        {"kind": "series_question", "id": "q-book-autonomy"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "reversal": "The author decides that Book 12 must end on an open turn of the series question, or that the occasion must be postponed; the partial occasion is then replaced by a postponement."
+    },
+    {
+      "id": "asm-ring-boundaries",
+      "text": "The widening-rings structure holds, so Book 12 falls in the outermost ring. The Series candidate states that ring boundaries and Book counts per ring remain unknown.",
+      "refs": [
+        {"kind": "series_node", "id": "st-widening-rings"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "reversal": "The owner fixes ring boundaries and assigns Book 12 to a different ring; the scale function of the final occasion then changes."
+    },
+    {
+      "id": "asm-channel-reopens",
+      "text": "Proximity reopens after the end of the proposal 04f0 proximity range (Book 8), so that the stranded people's record can reach the communities in Books 9 to 11. No placed development supplies this reopening.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "reversal": "The owner places a proximity development after Book 8, or shows that the record can travel without proximity; the reopening assumption then becomes unnecessary."
+    },
+    {
+      "id": "asm-no-return-assumed",
+      "text": "The working reading is that earned hope does not require the island's return or reunion. This is a reading of the Story Vision's wording, not a decision about the island's fate.",
+      "refs": [
+        {"kind": "series_question", "id": "q-missing-island-fate"},
+        {"kind": "source_item", "id": "story-vision"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "reversal": "The author decides that earned hope includes a return or reunion for the island's people; the no-return reading of the earned-hope promise is then reversed."
+    },
+    {
+      "id": "asm-held-account-and-record",
+      "text": "The held account (proposal 04f0 stage 4) and the stranded people's record (stage 5) exist in the Series by Book 9 and by Book 11 respectively, as the culmination synthesis places them. Both stages are marked basis proposed and are not in the cited items beyond the culmination text.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "reversal": "The owner rejects the culmination synthesis, or the stages are not placed where the synthesis says; no reconciliation of the held account with the record is then available to Book 12."
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "alt-culmination-adopted",
+      "text": "The culmination is adopted: the held account and the stranded people's own record are reconciled in a shared reckoning, the stranded people are returned, and the island is left where the current put it.",
+      "title": "The culmination is adopted",
+      "status": "hypothetical",
+      "rationale": "Recorded as an auteur_proposed culmination with authority not_adopted. It decides the island's fate and the stranded viewpoint, both author decisions, and depends on two stages the synthesis marks as proposed. Kept hypothetical; this Book does not choose it.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"},
+        {"kind": "series_question", "id": "q-missing-island-fate"},
+        {"kind": "series_question", "id": "q-viewpoint-organization"}
+      ]
+    },
+    {
+      "id": "alt-culmination-absent",
+      "text": "The culmination does not come. The held account and the record are not reconciled, no return is staged, and the occasion itself is the Book's ending.",
+      "title": "The culmination does not come",
+      "status": "hypothetical",
+      "rationale": "This is the fallback the Book keeps as its own experience: the occasion, its named absences and its costs, closed locally. It is the reason to exist that does not depend on the culmination.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "refs": [
+        {"kind": "book_element", "id": "cl-reason-independent"},
+        {"kind": "book_element", "id": "cl-culmination-open"}
+      ]
+    },
+    {
+      "id": "alt-island-declared-lost",
+      "text": "The island is declared permanently lost, and the occasion becomes a settled mourning.",
+      "title": "The island is declared lost",
+      "status": "hypothetical",
+      "rationale": "Engages the island-fate question, an author decision that stays open. It is a legitimate option that would change the earned-hope reading, so it is recorded rather than chosen.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "refs": [
+        {"kind": "series_question", "id": "q-missing-island-fate"}
+      ]
+    },
+    {
+      "id": "alt-stranded-viewpoint",
+      "text": "The stranded people are seated as a counter-perspective inside Book 12, not only as a record.",
+      "title": "The stranded viewpoint is seated",
+      "status": "hypothetical",
+      "rationale": "Would realise the absent-community perspective opportunity, which the candidate marks as requiring an author decision and as not provisional. It would also decide the form of the culmination's record.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "refs": [
+        {"kind": "series_question", "id": "q-viewpoint-organization"},
+        {"kind": "series_node", "id": "th-belonging-across-distance"}
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "un-no-earlier-book-text",
+      "text": "No author-written source exists for Books 1 to 11 in the packet; the placeholder records say so. Every inherited element here is therefore a Series placement or an agent proposal, not a record of what an earlier Book contains.",
+      "refs": [],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "un-book12-placeholder",
+      "text": "Book 12 has no author-written source. Its placeholder record grounds no content, so every Book-level claim in this object is an agent proposal, and no detail here is established.",
+      "refs": [],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "un-culmination-needs",
+      "text": "What the culmination would need in order to be earned: (a) by Books 5 to 9, partial answers must have begun to accumulate into a held account of what the communities owe; (b) proximity must reopen after Book 8, since the record must reach the communities, and no placed development supplies that; (c) by Books 9 to 11, the stranded people must have a record of their own that can travel; (d) in Book 12, the occasion must set the held account and the record side by side and settle them in a shared reckoning, with the stranded people returned; (e) the author must decide the island's fate and whether the stranded people have a viewpoint. Without (b) and (c) the reckoning has nothing to set against the account.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"},
+        {"kind": "series_question", "id": "q-missing-island-fate"},
+        {"kind": "series_question", "id": "q-viewpoint-organization"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "un-culmination-origin",
+      "text": "The culmination has no author source. Its recorded origin is auteur_proposed, not inferred from any author-facing entry, and its authority is not_adopted. Only one of the three syntheses carries a culmination; the other two place it null. It is a proposal, not a Series fact.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s1"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s1"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s1"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "The origin and authority labels are the packet's own record. The observation that the other two syntheses place the culmination null is my reading of the packet."
+    },
+    {
+      "id": "uw-weakest-summary",
+      "text": "Weakest point, in one line: the culmination's final step, a stranded record reaching the communities and being set against the held account, has no placed proximity to carry it, and both of its intermediate stages are proposed rather than cited. The island-position, author-decision and predetermined-victory weaknesses below follow from the same proposal.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "uw-channel-gap",
+      "text": "Weakness one, the structural gap. The record stage needs proximity to reopen after the last proximity development ends. Proposal 04f0 places that development at Books 3 to 8 and proposal 072a at Books 2 to 6. No placed development reopens the channel for the record's Books 9 to 11 window, so the culmination rests on an unplaced step.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "The gap is my reading of the placement ranges against the record stage's stated dependency on reopened proximity."
+    },
+    {
+      "id": "uw-invented-stages",
+      "text": "Weakness two: the two stages the culmination needs for the held account and the record are marked basis proposed, and the packet states that they are not in the cited items beyond the culmination text. The culmination is therefore supported by stages it introduced itself.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "This is a circularity risk: a proposed end-state supported by proposed intermediates, with no corroboration from the other syntheses."
+    },
+    {
+      "id": "uw-decides-author-questions",
+      "text": "Weakness three: the culmination decides two open author questions, the island's fate (the stranded people returned, the island left where the current put it) and the stranded viewpoint (the record). It cannot be adopted without those decisions, and this Book does not make them.",
+      "refs": [
+        {"kind": "series_question", "id": "q-missing-island-fate"},
+        {"kind": "series_question", "id": "q-viewpoint-organization"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "uw-island-position",
+      "text": "Weakness four: 'the island left where the current put it' is ambiguous. If the island keeps migrating, the phrase has no fixed meaning. If it stops, the ending fixes a position for an island in a world whose map the aesthetic keeps non-final. Either reading strains the luminous mutable geography the candidate commits to.",
+      "refs": [
+        {"kind": "series_node", "id": "ae-luminous-mutable-geography"},
+        {"kind": "series_node", "id": "wr-genuine-migration"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "uw-predetermined-victory",
+      "text": "Weakness five: a returned-people ending risks reading as the predetermined victory the Story Vision rules out. Earned hope requires that the cost stays visible and that any return was not guaranteed by the structure of the Book.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "The Story Vision's phrase 'earned hope rather than predetermined victory' is the source. The risk to the culmination is my inference from it."
+    },
+    {
+      "id": "uw-ledger-determinacy",
+      "text": "Weakness six: a ledger settles debts only if the debts are determinate. If the cause stays unexplained, what the communities owe may not be statable, so the reckoning may be structurally viable under partly unexplained migrations (no explanation development is placed in proposal 04f0) yet lack content. A tidy settlement could also cheapen the earned hope it is meant to deliver.",
+      "refs": [
+        {"kind": "series_question", "id": "q-migration-explicability"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "un-stranded-record-existence",
+      "text": "Whether the stranded people keep any record of their own, and whether it can reach the communities, is not established by the packet. The only source is the culmination stage, which marks it as proposed.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "un-ring-boundaries",
+      "text": "Ring boundaries and the Book count per ring are unknown. Book 12's place in the outermost ring depends on them, and the scale function of this Book inherits that uncertainty.",
+      "refs": [
+        {"kind": "series_node", "id": "st-widening-rings"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "The candidate's own statement that ring boundaries remain unknown."
+    },
+    {
+      "id": "un-explanation-amount",
+      "text": "How far the migrations are explained by the end of the Series is an author decision. The occasion is designed not to depend on the answer, but that design is not yet checked against any answer.",
+      "refs": [
+        {"kind": "series_question", "id": "q-migration-explicability"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "un-dark-ceiling",
+      "text": "How dark the costs of the final occasion may become, including harm to the absent and any deaths, is an author decision. The partial occasion's costs are stated only at the level of absence and thinning, and this Book does not go further.",
+      "refs": [
+        {"kind": "series_question", "id": "q-darkness-ceiling"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    }
+  ],
+  "open_author_decisions": [
+    {
+      "id": "dec-island-fate",
+      "text": "Whether the series may end with the island permanently lost, or must include a return or reunion, is an author decision. The culmination proposal would decide part of it by returning the stranded people, and it is not adopted.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "series_question_index": 0,
+      "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998"
+    },
+    {
+      "id": "dec-migration-explicability",
+      "text": "How far the migrations are explained by the end of Book 12 and the Series is an author decision. The occasion is designed not to depend on it, and that design is not yet checked.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "series_question_index": 1,
+      "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be"
+    },
+    {
+      "id": "dec-viewpoint-organization",
+      "text": "Whether the stranded people have a viewpoint or only a record is an author decision. The culmination's record form presumes one answer and is not adopted.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "series_question_index": 2,
+      "series_question_sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc"
+    },
+    {
+      "id": "dec-book-autonomy",
+      "text": "Whether Book 12 must close its local question on the occasion, or may end on an open turn of the series question, is an author decision. The working choice assumes closure on the occasion and is reversed if the author decides otherwise.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "series_question_index": 3,
+      "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626"
+    },
+    {
+      "id": "dec-darkness-ceiling",
+      "text": "How dark the costs of the final occasion may become, including harm to the absent, is an author decision.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "series_question_index": 4,
+      "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2"
+    }
+  ],
+  "typed_edges": [
+    {
+      "id": "te-proximity-pressures-option",
+      "source": "inh-proximity-shifted",
+      "target": {"kind": "book_element", "id": "opt-partial-occasion"},
+      "dependency": "pressures",
+      "function": "Inherited shifting proximity pressures whether the occasion can be held at the reach available."
+    },
+    {
+      "id": "te-practices-set-up-choice",
+      "source": "inh-practices-under-strain",
+      "target": {"kind": "book_element", "id": "opt-partial-occasion"},
+      "dependency": "sets_up",
+      "function": "The strained practices set up the working choice to hold the occasion in partial form."
+    },
+    {
+      "id": "te-practices-paid-off",
+      "source": "eng-practices-carry-the-absent",
+      "target": {"kind": "book_element", "id": "inh-practices-under-strain"},
+      "dependency": "pays_off",
+      "function": "The final occasion pays off the strain the practices have carried since the break."
+    },
+    {
+      "id": "te-channel-needs-proximity",
+      "source": "uw-channel-gap",
+      "target": {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+      "dependency": "depends_on",
+      "function": "The record's channel depends on proximity reopening, which the placed proximity range does not supply after Book 8."
+    },
+    {
+      "id": "te-closure-depends-on-autonomy",
+      "source": "cl-occasion-held-partial",
+      "target": {"kind": "book_element", "id": "dec-book-autonomy"},
+      "dependency": "depends_on",
+      "function": "Whether the Book closes its local question on the occasion depends on the author's decision about Book autonomy."
+    },
+    {
+      "id": "te-reason-transforms-promise",
+      "source": "cl-reason-independent",
+      "target": {"kind": "series_node", "id": "rx-earned-hope"},
+      "dependency": "transforms",
+      "function": "Without a return, the governing promise is carried by the occasion and its costs rather than by reunion."
+    },
+    {
+      "id": "te-island-fixed-contradicts-map",
+      "source": "uw-island-position",
+      "target": {"kind": "series_node", "id": "ae-luminous-mutable-geography"},
+      "dependency": "contradicts",
+      "function": "A fixed island position would end the map's motion that the luminous mutable geography aesthetic depends on."
+    },
+    {
+      "id": "te-owed-pressured-by-cause",
+      "source": "eng-owed-question-unsettled-cause",
+      "target": {"kind": "book_element", "id": "dec-migration-explicability"},
+      "dependency": "pressures",
+      "function": "The unsettled cause pressures the obligation the communities must act on."
+    },
+    {
+      "id": "te-reckoning-depends-on-cause",
+      "source": "uw-ledger-determinacy",
+      "target": {"kind": "book_element", "id": "dec-migration-explicability"},
+      "dependency": "depends_on",
+      "function": "A determinate ledger depends on how far the cause is explained."
+    },
+    {
+      "id": "te-proximity-gates-attendance",
+      "source": "eng-proximity-gates-occasion",
+      "target": {"kind": "series_node", "id": "en-migration-uncertainty"},
+      "dependency": "pressures",
+      "function": "Shifting proximity pressures who can attend the occasion."
+    },
+    {
+      "id": "te-occasion-transforms-meaning",
+      "source": "xf-occasion-meaning",
+      "target": {"kind": "book_element", "id": "inh-promises-of-series"},
+      "dependency": "transforms",
+      "function": "The occasion changes the meaning of the inherited payoff expectations by making the absent present through naming."
+    }
+  ]
+}

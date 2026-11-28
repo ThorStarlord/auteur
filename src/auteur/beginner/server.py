@@ -910,7 +910,8 @@ class _RequestHandler(BaseHTTPRequestHandler):
                             store, question=body.get("question", ""), developments=body.get("developments") or [],
                             culmination=body.get("culmination"), handoffs=body.get("handoffs") or [],
                             criticism=body.get("criticism") or [], prior_request_sha256=body.get("prior_request_sha256"),
-                            verifications=body.get("verifications") or [])
+                            verifications=body.get("verifications") or [], horizon_books=body.get("horizon_books"),
+                            culmination_origin=body.get("culmination_origin"))
                         self._send_json(202, prepared)
                     else:
                         self._send_json(200, complete_architecture_synthesis(store, self._read_json()))

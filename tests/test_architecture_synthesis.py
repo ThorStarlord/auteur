@@ -54,7 +54,7 @@ def valid_answer(user: dict, **overrides) -> dict:
             {"book": 24, "horizon": "existing_book", "development": "The compact's grain-labour duty is first met by a named household.",
              "becomes_available": "The labour duty is recorded as owed to the rebuild.", "changes": "It makes the settlement a question of who carries the duty.",
              "basis": "recorded", "evidence": [cited], "quote": quote},
-            {"book": None, "horizon": "proposed_book", "development": "A later Book tests whether the settlement holds under a poor harvest.",
+            {"book": None, "horizon": "proposed_book", "placement": {"kind": "open"}, "development": "A later Book tests whether the settlement holds under a poor harvest.",
              "becomes_available": "The settlement has been carried by a household for a full season.",
              "changes": "It turns the settlement from a promise into a practice the reader can judge.",
              "basis": "proposed", "evidence": [cited], "quote": quote},

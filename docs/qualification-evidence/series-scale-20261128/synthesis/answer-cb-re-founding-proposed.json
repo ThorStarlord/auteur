@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "trajectory": [
+    {
+      "book": 1,
+      "horizon": "existing_book",
+      "development": "Book 1 (existing): one inhabited island does not return within its expected cycle. The communities' existing bond-keeping practices are the first response, and the return is left undecided.",
+      "becomes_available": "Later stages can test the practices against the absence, because Book 1 keeps them intact as the baseline and leaves the return undecided.",
+      "changes": "The trusted regularity becomes a question for one island rather than a premise, so the return is an open condition for every later stage.",
+      "basis": "recorded",
+      "evidence": ["E10", "E8", "E15"],
+      "quote": "does not decide whether the island can still return"
+    },
+    {
+      "book": 2,
+      "horizon": "existing_book",
+      "development": "Book 2 (existing): the island's customary place becomes a marked gap that a gathering is performed around, and the communities keep it.",
+      "becomes_available": "Made possible by the failed return in Book 1: the island's place is still empty when the customs that reserve it come round.",
+      "changes": "The kept place stops being an expectation and becomes a form that later stages can inherit, reframe or give up. A shared practice could carry it.",
+      "basis": "recorded",
+      "evidence": ["E32", "E23", "E29"],
+      "quote": "a marked gap the communities keep"
+    },
+    {
+      "book": 5,
+      "horizon": "existing_book",
+      "development": "Book 5 (existing): a neighbouring inhabited island comes within reach for a season, and the warm practices built for the missing island must cross a gap that its arrival has partly closed.",
+      "becomes_available": "Made possible by the shifting proximity that Book 1 prepares and by the marked gap of Book 2: a window of reach the communities did not plan and cannot keep.",
+      "changes": "The absence is now felt as a crossing, so the culmination's 'without a crossing' has to be read against an event the record already stages.",
+      "basis": "recorded",
+      "evidence": ["E38", "E35", "E37"],
+      "quote": "so the absence is felt as a crossing rather than as a rescue"
+    },
+    {
+      "book": 12,
+      "horizon": "existing_book",
+      "development": "Book 12 (existing): communities within reach of one another keep the traveling markets and celebrations alive and keep faith with the absent, while reach can change from one season to the next.",
+      "becomes_available": "Made possible by the marked gap of Book 2 and the window of Book 5: the faith-keeping customs already exist when the final Book opens.",
+      "changes": "The final existing Book's motive is faith with the absent. Whether a transfer placed in the last Books changes or continues that motive is not stated in the cited items.",
+      "basis": "recorded",
+      "evidence": ["E40", "E32"],
+      "quote": "keep the traveling markets and celebrations alive and keep faith with the absent"
+    },
+    {
+      "book": null,
+      "horizon": "proposed_book",
+      "development": "Conditional on the held condition being carried forward: a later record from the island's people, proposed rather than recorded, placed from Book 9 to Book 11.",
+      "becomes_available": "Made possible by holding the island's people's condition open in Book 1, which keeps a later record from them possible.",
+      "changes": "The people would become a record in their own right rather than only a held condition, which would make the culmination's absorption legible.",
+      "basis": "proposed",
+      "evidence": ["E13", "E6"],
+      "quote": "Holding the island's people's condition open keeps a later record from them possible",
+      "placement": {"kind": "range", "first": 9, "last": 11}
+    },
+    {
+      "book": null,
+      "horizon": "proposed_book",
+      "development": "Conditional on the earlier stages: the island never returns, its people are absorbed into the communities across the last Books without a crossing, and the ledger closes by transfer into a shared practice.",
+      "becomes_available": "Made possible by the gap of Book 2 carried forward and the return left undecided in Book 1, if a fate decision closes the return; the placement of that decision is not stated in the cited items.",
+      "changes": "The return's failure becomes permanent, and the marked gap changes from an open custom into a shared practice that the communities keep.",
+      "basis": "proposed",
+      "evidence": ["E4", "E32", "E40"],
+      "quote": "the held debts pass into a shared practice that the communities keep",
+      "placement": {"kind": "range", "first": 9, "last": 12}
+    }
+  ],
+  "relations": [
+    {
+      "kind": "prerequisite",
+      "between": ["s2", "s6"],
+      "dependence": "causal",
+      "reason": "The transfer needs a gap to carry: without the marked gap of Book 2 carried forward there is no held debt to pass into a shared practice.",
+      "evidence": ["E32", "E4"],
+      "quote": "That marked gap is the form later Books can inherit, reframe or give up."
+    },
+    {
+      "kind": "prerequisite",
+      "between": ["s1", "s6"],
+      "dependence": "causal",
+      "reason": "The culmination closes an absence that Book 1 starts; without the failed return there is no absence to close.",
+      "evidence": ["E10", "E4"],
+      "quote": "does not decide whether the island can still return"
+    },
+    {
+      "kind": "preparation",
+      "between": ["s4", "s6"],
+      "dependence": "thematic",
+      "reason": "Book 12's faith with the absent is the customary form a transfer would inherit. Whether the transfer changes it is not stated in the cited items.",
+      "evidence": ["E40"],
+      "quote": "keep the traveling markets and celebrations alive and keep faith with the absent"
+    },
+    {
+      "kind": "complicates",
+      "between": ["s3", "s6"],
+      "dependence": "thematic",
+      "reason": "The Book 5 window stages a crossing that the culmination's 'without a crossing' excludes, so the two must be reconciled.",
+      "evidence": ["E38", "E4"],
+      "quote": "so the absence is felt as a crossing rather than as a rescue"
+    },
+    {
+      "kind": "preparation",
+      "between": ["s1", "s5"],
+      "dependence": "causal",
+      "reason": "Holding the people's condition open keeps a later record possible. The record would help, but it is not needed for the transfer.",
+      "evidence": ["E13"],
+      "quote": "Holding the island's people's condition open keeps a later record from them possible"
+    },
+    {
+      "kind": "preparation",
+      "between": ["s5", "s6"],
+      "dependence": "thematic",
+      "reason": "A record of the people would make the absorption legible. It is enrichment, not a condition of the transfer.",
+      "evidence": ["E13"],
+      "quote": "The synthesis places that record from Book 9 to Book 11 and proposes it rather than recording it."
+    },
+    {
+      "kind": "complicates",
+      "between": ["d1", "d2"],
+      "dependence": "causal",
+      "reason": "Changing proximity keeps changing which bonds need effort to sustain, so shifting reach complicates the bond-keeping practices.",
+      "evidence": ["E43"],
+      "quote": "keeps changing which bonds need effort to sustain"
+    },
+    {
+      "kind": "complicates",
+      "between": ["d3", "d2"],
+      "dependence": "thematic",
+      "reason": "The disappearance tests whether the bond-keeping practices can adapt, so the failed regularity complicates the practices it tests.",
+      "evidence": ["E42", "E2"],
+      "quote": "tests whether bond-keeping practices can survive a broken pattern"
+    }
+  ],
+  "culmination": {
+    "statement": "Auteur-proposed culmination (recorded origin: auteur_proposed): the island never returns, its people are absorbed into the communities across the last Books without a crossing, and the ledger closes by transfer into a shared practice.",
+    "necessary": [
+      {
+        "text": "A fate decision must close the island's return before its people are absorbed, because the record makes reach to the people depend on that decision. The placement of the decision is not stated in the cited items.",
+        "evidence": ["E8", "E10"],
+        "quote": "Whether they can reach the island's people depends on the fate decision",
+        "placement": null
+      },
+      {
+        "text": "The held condition of the island's people must be resolved before the absorption can be shown (inferred: absorption changes a condition the record keeps open until a viewpoint decision).",
+        "evidence": ["E6"],
+        "quote": "they receive no viewpoint until the viewpoint decision is made",
+        "placement": null
+      },
+      {
+        "text": "The marked gap of Book 2, already made possible by the failed return, is carried forward in form until the transfer, so the held debts have a shared practice to pass into.",
+        "evidence": ["E32"],
+        "quote": "That marked gap is the form later Books can inherit, reframe or give up.",
+        "placement": {"kind": "after", "stage": "s2"}
+      },
+      {
+        "text": "The Book 5 window is spent or reframed before the transfer, so the absorption does not proceed as a crossing (inferred from the 'without a crossing' wording).",
+        "evidence": ["E38", "E4"],
+        "quote": "so the absence is felt as a crossing rather than as a rescue",
+        "placement": {"kind": "after", "stage": "s3"}
+      }
+    ],
+    "enrichment": [
+      {
+        "text": "Proposed: a record of the island's people placed from Book 9 to Book 11 would make the absorption legible. It is optional.",
+        "evidence": ["E13"],
+        "quote": "Holding the island's people's condition open keeps a later record from them possible",
+        "placement": {"kind": "range", "first": 9, "last": 11}
+      },
+      {
+        "text": "The costed gathering of Book 2 gives the transfer its weight. Which communities bear the cost of the held gap is not stated in the cited items.",
+        "evidence": ["E29", "E33"],
+        "quote": "the marked gap takes shared space and goodwill that other gatherings use",
+        "placement": null
+      },
+      {
+        "text": "If Book 12's faith with the absent is still staged, it shows the shared practice as a continuing custom rather than a closed account. This is optional.",
+        "evidence": ["E40"],
+        "quote": "keep faith with the absent",
+        "placement": {"kind": "book", "book": 12}
+      }
+    ],
+    "standalone_value": "If the culmination never arrives, Book 1 keeps the practices intact and the return undecided, Book 2 keeps a marked gap the communities perform, Book 5 keeps a window that is used or refused, and Book 12 keeps faith with the absent. Each stays a complete experience."
+  },
+  "alternative_paths": [
+    {
+      "ordering": "Settle the island's return by Book 5, before the window of stage s3, so the window stages only a crossing of a settled absence.",
+      "effect": "The record makes each partial answer reopen what communities assumed, so an early settlement removes the renewable pressure that the unresolved return generates.",
+      "viability": "weakened",
+      "evidence": ["E3"],
+      "quote": "Renewable because each partial answer reopens what else communities assumed was stable"
+    },
+    {
+      "ordering": "Let the Book 5 window carry the absorption itself, so the people are absorbed through a crossing in Book 5 rather than through a transfer in the last Books.",
+      "effect": "That reads absorption as a crossing, which this culmination's own wording excludes. A different culmination would be needed.",
+      "viability": "closed",
+      "evidence": ["E4", "E38"],
+      "quote": "absorbed into the communities across the last Books without a crossing"
+    },
+    {
+      "ordering": "Keep the migrations partly understood through the last Books, with the fate settled by the transfer rather than by an explanation.",
+      "effect": "The culmination needs no cause: Book 1 shows that a closure does not show the cause or the fate. It stays viable only if no partial explanation reopens the return.",
+      "viability": "viable",
+      "evidence": ["E14", "E22"],
+      "quote": "It does not show the cause or the fate"
+    }
+  ],
+  "opportunities": [
+    {
+      "text": "The Book 2 gap and the held condition of the island's people together make a transfer possible: the held debts can pass into the gap's practice rather than being repaid.",
+      "between": ["d2", "d3"],
+      "evidence": ["E32", "E6"],
+      "quote": "That marked gap is the form later Books can inherit, reframe or give up."
+    },
+    {
+      "text": "The window of Book 5 tests whether the practice can reach the people before the last Books, so the transfer can be tested rather than only asserted.",
+      "between": ["d1", "d2"],
+      "evidence": ["E37", "E8"],
+      "quote": "proximity becomes a temporary asset that must be used or refused before it moves again"
+    },
+    {
+      "text": "Changing proximity and the unreturned island together let the absence close without a return: the window is a configuration that is not the absence repeated.",
+      "between": ["d1", "d3"],
+      "evidence": ["E36"],
+      "quote": "the window is a new configuration, not a repetition of the missing island's absence"
+    }
+  ],
+  "reader_experience": "The reader learns the regularity as settled in Book 1, watches the failed return and the kept place in Book 2, meets a window of reach in Book 5, and reads faith with the absent in Book 12. If the culmination arrives, the absence closes as a transfer rather than a rescue. The reader's knowledge of the island's fate stays open until a fate decision is staged. What the reader is told about the island's people before any record is not stated in the cited items.",
+  "open_decisions": [
+    "When and how the fate decision closes the island's return. The cited items place it nowhere.",
+    "How far the migrations are explained by the end: fully explicable, partially understood or enduringly mysterious. The cited items leave this to the author.",
+    "Whether the culmination's 'without a crossing' excludes the Book 5 window, or the window is reframed.",
+    "Which bond-keeping and proximity placements the owner keeps. The record gives alternatives and says the choice is not decided here."
+  ],
+  "uncertainty": [
+    "The ledger culmination the question names is not among the cited items, so its earlier stages cannot be compared here. The only ledger wording is in the culmination statement (E4).",
+    "Only Books 1, 2, 5 and 12 have Working Book elements in the cited items. Stages for Books 3, 4 and 6 to 11 are not stated, and the citing listings are truncated (E41).",
+    "Several Working Book elements are agent-proposed rather than author decisions, so the recorded stages describe the working draft.",
+    "Whether a stage placed after Book 5 keeps the window's crossing as its route is not stated in the cited items."
+  ],
+  "criticism_assessments": [],
+  "changes_from_prior": []
+}

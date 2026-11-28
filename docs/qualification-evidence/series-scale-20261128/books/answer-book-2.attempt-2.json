@@ -1,0 +1,817 @@
+{
+  "schema_version": 1,
+  "book_number": 2,
+  "title": "Book 2: the kept place (working title)",
+  "function": {
+    "id": "fn-book2",
+    "text": "Artistic function: this Book makes the absence into a custom people must perform, so the missing island is felt through the gap a gathering leaves rather than through spectacle or a search. Local promise: the Book shows one community keeping a place for the island through one gathering season without knowing whether it returns, and shows what that keeping costs. Reason to exist: the kept-place choice, its costs and its first results are complete inside this Book whether or not any later Book pays them off. The island's fate and the cause of the migrations are left to later Books and to the author.",
+    "question": "Can the communities keep the island's customary place through one gathering season without knowing whether it will return, and what does keeping it cost the other communities that share those gatherings?",
+    "pressure": "The expected return has not happened. Customs and gatherings built around a return on the migration cycle must still be performed for a place the cycle did not bring back, and each performance either holds the place by expectation or leaves it visibly empty. Shifting geography makes some gatherings harder to reach, so the cost of holding the place falls on shared generosity. Rival readings of the gap make every choice contestable.",
+    "refs": [
+      {"kind": "series_node", "id": "en-unreturned-island"},
+      {"kind": "series_node", "id": "en-bond-maintenance"},
+      {"kind": "series_node", "id": "thr-series-question"},
+      {"kind": "series_node", "id": "tr-vanished-place"}
+    ],
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted"
+  },
+  "inherited": [
+    {
+      "id": "inh-broken-pattern",
+      "text": "Inherited from the Series: the one trusted regularity, that every known inhabited island has returned within its expected migration cycle, has failed for one island this year. The Series proposal places this primary engine at Book 1.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "series_node", "id": "en-unreturned-island"},
+        {"kind": "series_node", "id": "wr-genuine-migration"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s1"}
+      ],
+      "interpretation": "The Book takes the break as given. Its placement at Book 1 comes from a Series proposal, and the Book 1 source is a placeholder, so this Book does not know how Book 1 presents the break."
+    },
+    {
+      "id": "inh-fixed-constraints",
+      "text": "Story Vision constraints carried in unchanged: islands genuinely change position; migrations are not currently predictable to communities; communities have developed practices around them; one inhabited island has failed to return when expected; the intended experience includes wonder, warmth, belonging, consequential heroism and earned hope; the target is a twelve-Book series.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"}
+      ],
+      "interpretation": "Carried as the Story Vision states them. This Book applies them and does not reopen them."
+    },
+    {
+      "id": "inh-bond-customs",
+      "text": "Inherited practices: traveling markets, seasonal celebrations, shared craftsmanship and acts of generosity help people keep relationships alive across changing seas, and families maintain friendships across the shifts.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_node", "id": "ae-domestic-craft-texture"}
+      ],
+      "interpretation": "These are the customs the gap will test. The Book takes them as the Story Vision describes them and does not describe any particular market or celebration as established."
+    }
+  ],
+  "engines": [
+    {
+      "id": "eng-absence-standing",
+      "text": "Primary engine in Book form: the island is past its expected return and its place is still empty when the customs that reserve it come round.",
+      "condition": "The island is past its expected return, and the customs that reserve its place must be performed in the season it would normally have filled.",
+      "consequence": "Customs keyed to the island's return have to be performed for a place that is not there, so each gathering forces a decision about what the place means.",
+      "changed_state": "The absence has become a standing condition inside customs rather than only a discovery, and the communities have begun to hold a place for it without a return date.",
+      "refs": [
+        {"kind": "series_node", "id": "en-unreturned-island"},
+        {"kind": "series_node", "id": "tr-vanished-place"},
+        {"kind": "series_node", "id": "thr-series-question"},
+        {"kind": "book_element", "id": "inh-broken-pattern"},
+        {"kind": "book_element", "id": "as-fixed-constraints"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    },
+    {
+      "id": "eng-proximity-shift",
+      "text": "Shifting proximity in Book form: one reach that a gathering relied on has changed, so the usual meeting point is harder to reach.",
+      "condition": "A route or meeting point that a gathering used no longer lines up with where the islands now sit.",
+      "consequence": "The gap must be reached by a different route, so the cost of keeping the place becomes partly a matter of distance rather than only of custom.",
+      "changed_state": "The gathering's reach has shrunk, and the place is now partly a matter of geography.",
+      "new_possibility": "Later Books can enlarge a reach that has shrunk into a voyage beyond known routes.",
+      "refs": [
+        {"kind": "series_node", "id": "en-migration-uncertainty"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "book_element", "id": "as-placement-divergence"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    },
+    {
+      "id": "eng-bond-improvisation",
+      "text": "Bond-keeping in Book form: the traveling market and the seasonal celebration must be performed with the gap in them, and generosity has to be redirected to do it.",
+      "condition": "The traveling market and the seasonal celebration are performed while the island's place is still held, and shared goods and hosting are needed to keep the gap filled.",
+      "consequence": "Some communities host or send goods for the place, which costs others, and the gathering takes an improvised form.",
+      "choice": "Whether the gap is kept in the gathering, or the place is reassigned to a neighbouring community or to the traveling market.",
+      "changed_state": "The practice has been improvised once, and the improvised form now stands as a precedent that later gatherings can follow or refuse.",
+      "refs": [
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_node", "id": "thr-practices-tested"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+        {"kind": "book_element", "id": "as-placement-divergence"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    },
+    {
+      "id": "eng-rival-readings",
+      "text": "Interpretation in Book form: communities begin to hold different readings of the gap, and the readings lead to different uses of the place.",
+      "condition": "Some communities expect the island to return within its cycle, some take it as lost, and some see its place as open to claim.",
+      "consequence": "The readings lead to different uses of the place, and the choice to keep the gap becomes contested.",
+      "changed_state": "Rival readings are public in at least one gathering, and none of them is confirmed.",
+      "new_possibility": "A reading can later be tested, but testing belongs to Books at or after the placement of explanation.",
+      "refs": [
+        {"kind": "series_node", "id": "en-interpretation-opportunity"},
+        {"kind": "series_node", "id": "tr-rival-interpretations"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s2"},
+        {"kind": "book_element", "id": "as-series-proposals-advisory"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    }
+  ],
+  "agents": [
+    {
+      "id": "ag-households",
+      "text": "Families and households that keep friendships across changing seas. Motive: keep relationships alive. Constraint: the distance between them is no longer predictable. They are a collective motive-holder, not individual characters.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "series_node", "id": "th-belonging-across-distance"}
+      ],
+      "interpretation": "The Story Vision names families maintaining friendships across changing seas. This Book treats them as a collective motive and gives them no individual identity."
+    },
+    {
+      "id": "ag-traveling-markets",
+      "text": "Traveling markets as an institution. Motive: keep trade and gathering going. Constraint: the routes a market depends on may no longer line up with where the islands are.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "series_node", "id": "en-migration-uncertainty"}
+      ],
+      "interpretation": "Traveling markets are named in the Story Vision. The route constraint is this Book's working inference from the shifting geography."
+    },
+    {
+      "id": "ag-island-communities",
+      "text": "Communities that reserved the island's place in their customs. Motive: keep the place. Constraint: no return date and no known cause.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_node", "id": "en-unreturned-island"},
+        {"kind": "book_element", "id": "as-expectation-custom"}
+      ]
+    },
+    {
+      "id": "ag-rival-readers",
+      "text": "Groups holding rival readings of the gap. Motive: act on the reading they hold. Constraint: incomplete knowledge.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_node", "id": "en-interpretation-opportunity"},
+        {"kind": "series_node", "id": "tr-rival-interpretations"}
+      ]
+    },
+    {
+      "id": "ag-opportunists",
+      "text": "Parties who would use the vacancy for gain. Motive: advantage from the gap. Constraint: the communities' generosity customs make open exploitation costly.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_node", "id": "en-interpretation-opportunity"}
+      ]
+    },
+    {
+      "id": "ag-absent-island-people",
+      "text": "The island's own people, who are not present in this Book. Their motives and constraints are unknown, and whether they appear as a viewpoint is an open author decision.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_question", "id": "q-viewpoint-organization"}
+      ]
+    }
+  ],
+  "choice": {
+    "id": "choice-kept-place",
+    "text": "The communities decide what the island's customary place means in the gathering season after its expected return has passed.",
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted",
+    "refs": [
+      {"kind": "series_node", "id": "en-bond-maintenance"}
+    ],
+    "options": [
+      {
+        "id": "opt-hold-expectation",
+        "text": "Hold the expectation: perform the custom as before and reserve the island's place as if it returns within its cycle.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical"
+      },
+      {
+        "id": "opt-reassign-place",
+        "text": "Reassign the place: give the island's customary role to a neighbouring community or to the traveling market.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical"
+      },
+      {
+        "id": "opt-divide-readings",
+        "text": "Divide by reading: each community keeps the custom its own reading implies, so the gatherings stop being shared.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical"
+      },
+      {
+        "id": "opt-marked-gap",
+        "text": "Keep a marked gap: perform the custom with the island's place held open and named as not known to be returning, shared by every community that reserved it.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted"
+      }
+    ],
+    "chosen_option_id": "opt-marked-gap",
+    "costs_kept_visible": [
+      {
+        "id": "cost-shared-space",
+        "text": "The held gap takes a seat and a share of goods from gatherings that other communities might use, so shared generosity is spent on an absence.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted"
+      },
+      {
+        "id": "cost-expectation-thins",
+        "text": "Because the place is no longer expected back on schedule, the rite that assumed a return loses some of its certainty, and the gathering feels smaller to some of the communities that keep it.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted"
+      },
+      {
+        "id": "cost-reading-contest",
+        "text": "A marked gap can be read by others as a claim on the place or as a sign of weakness, so the choice itself can be contested in public.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted"
+      }
+    ],
+    "transformation": {
+      "id": "transform-kept-place",
+      "text": "By the end of the Book the island's customary place has changed from an expectation into a marked gap the communities keep. That marked gap is the form later Books can inherit, reframe or give up.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_node", "id": "thr-practices-tested"},
+        {"kind": "series_node", "id": "rx-consequential-choice"}
+      ]
+    }
+  },
+  "local_resolution": [
+    {
+      "id": "cl-kept-place",
+      "text": "The kept-place question is answered inside this Book: the communities choose the marked gap, and its first costs are visible by the Book's end.",
+      "closure": true,
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "refs": [
+        {"kind": "book_element", "id": "opt-marked-gap"},
+        {"kind": "series_question", "id": "q-book-autonomy"},
+        {"kind": "book_element", "id": "as-series-proposals-advisory"}
+      ]
+    },
+    {
+      "id": "cl-cause",
+      "text": "The cause of the migrations is not explained in this Book; the Book shows no mechanism for the island's disappearance.",
+      "closure": false,
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_question", "id": "q-migration-explicability"},
+        {"kind": "series_node", "id": "en-unreturned-island"}
+      ]
+    },
+    {
+      "id": "cl-fate",
+      "text": "Whether the island returns or is lost is not decided here; the marked gap is kept without any assumption of return.",
+      "closure": false,
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_question", "id": "q-missing-island-fate"}
+      ]
+    },
+    {
+      "id": "cl-proximity",
+      "text": "The first reach that shrinks is registered as a cost, but its wider consequences for routes and voyages are not closed here.",
+      "closure": false,
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_node", "id": "en-migration-uncertainty"},
+        {"kind": "book_element", "id": "eng-proximity-shift"}
+      ]
+    }
+  ],
+  "series_consequences": [
+    {
+      "id": "sc-placement-conditions",
+      "kind": "preserves",
+      "text": "Placement conditions for this Book. Synthesis 1 is the proposal beginning 072aca9e, synthesis 2 begins 7a625166, and synthesis 3 begins 04f0dfef. Keep: the break at Book 1 as inherited (stage s1 of each synthesis), and the rival readings that begin after the Book 1 stage (synthesis 2, stage s2). Test: the earliest proximity placement (synthesis 1, stage s2, from Book 2) and the earliest bond strain (synthesis 3, stage s2, Books 2 to 4). Leave open: the fuller bond practice arc (synthesis 1, stage s3, Books 4 to 9); the conditional failure of practices (synthesis 1, stage s4); partial explanation (synthesis 2, stage s3, Books 3 to 9) and the withheld part of the cause (synthesis 2, stage s5); the held account (synthesis 3, stage s4, Books 5 to 9) beyond the setup this Book gives; and the stranded record (synthesis 3, stage s5, Books 9 to 11). Costs carry forward unreversed (synthesis 2, stage s4). The Book depends on none of these being adopted.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s1"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s3"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s4"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s1"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s2"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s4"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s5"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s1"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"}
+      ]
+    },
+    {
+      "id": "sc-bond-placement",
+      "kind": "changes",
+      "text": "Turns the bond-keeping practices from a stable custom into a costed choice: this is the first Book in which a gathering must be performed with a marked gap. This tests the earlier strain placement (synthesis 3, stage s2, Books 2 to 4) and leaves the fuller practice arc (synthesis 1, stage s3, Books 4 to 9) to later Books. Which placement the owner keeps is not decided here.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "refs": [
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_node", "id": "thr-practices-tested"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s3"},
+        {"kind": "book_element", "id": "transform-kept-place"},
+        {"kind": "book_element", "id": "as-placement-divergence"}
+      ]
+    },
+    {
+      "id": "sc-proximity-tested",
+      "kind": "changes",
+      "text": "Tests the earlier proximity placement: synthesis 1 places the first proximity development at Book 2, and synthesis 3 places shifting proximity from Book 3. This Book registers one shift in reach and leaves its fuller effect to Book 3 or later.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "refs": [
+        {"kind": "series_node", "id": "en-migration-uncertainty"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "book_element", "id": "as-placement-divergence"}
+      ]
+    },
+    {
+      "id": "sc-no-partial-explanation",
+      "kind": "preserves",
+      "text": "Preserves the withheld explanation: synthesis 2 places partial explanation from Book 3 and keeps part of the cause withheld. This Book adds no partial answer that revises what communities assume is stable, so the explanation arc stays intact for later Books.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s5"},
+        {"kind": "series_node", "id": "thr-series-question"},
+        {"kind": "series_question", "id": "q-migration-explicability"}
+      ]
+    },
+    {
+      "id": "sc-costs-carry-forward",
+      "kind": "preserves",
+      "text": "Keeps the consequence principle of synthesis 2 (stage s4): the costs of the marked gap carry forward and are not reversed in this Book. Any reversal waits until understanding changes in a later Book.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s4"},
+        {"kind": "book_element", "id": "transform-kept-place"}
+      ]
+    },
+    {
+      "id": "sc-earned-hope-open",
+      "kind": "preserves",
+      "text": "Preserves earned hope without presuming return: the marked gap is kept open rather than assumed to be restored, so the promise is not a countdown to restoration and the stakes stay real.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "series_node", "id": "rx-earned-hope"},
+        {"kind": "series_question", "id": "q-missing-island-fate"}
+      ],
+      "interpretation": "The Series candidate's working reading that earned hope does not require the island's return is held here as a reading, not decided."
+    },
+    {
+      "id": "sc-belonging-cost",
+      "kind": "complicates",
+      "text": "Complicates warm belonging: the marked gap takes shared space and goodwill that other gatherings use, so the bonds the warm promise protects must carry an absence's cost.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_node", "id": "rx-warm-belonging"},
+        {"kind": "series_node", "id": "en-bond-maintenance"}
+      ]
+    },
+    {
+      "id": "sc-darkness-open",
+      "kind": "preserves",
+      "text": "Keeps the costs in this Book customary and relational, and leaves the ceiling on darkness unset.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_node", "id": "rx-warm-belonging"},
+        {"kind": "series_question", "id": "q-darkness-ceiling"}
+      ]
+    },
+    {
+      "id": "sc-inheritance",
+      "kind": "changes",
+      "text": "Creates the first inheritance for later Books: a marked gap the communities keep. Later Books may keep it, reframe it or give it up, but they start from a place that is held rather than expected.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "book_element", "id": "transform-kept-place"},
+        {"kind": "series_node", "id": "th-belonging-across-distance"}
+      ]
+    }
+  ],
+  "later_possibilities": [
+    {
+      "id": "lp-held-account",
+      "kind": "enabled",
+      "text": "A later Book can build a held account of what the communities owe the gap they kept (synthesis 3, stage s4, Books 5 to 9), starting from the marked gap, if the owner adopts that placement.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4"},
+        {"kind": "book_element", "id": "transform-kept-place"},
+        {"kind": "book_element", "id": "as-series-proposals-advisory"}
+      ]
+    },
+    {
+      "id": "lp-book12-setup",
+      "kind": "enabled",
+      "text": "A later Book, including Book 12, may pay off the kept place as setup. The Book 12 culmination is an unadopted auteur proposal, so this possibility is not a plan, and this Book does not depend on it.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+        {"kind": "book_element", "id": "transform-kept-place"},
+        {"kind": "book_element", "id": "as-series-proposals-advisory"}
+      ]
+    },
+    {
+      "id": "lp-partial-explanation",
+      "kind": "enabled",
+      "text": "Partial explanation of the migrations can enter from Book 3 onward (synthesis 2, stage s3). This Book leaves explanation withheld so that the first partial answer can reopen what communities assumed.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"},
+        {"kind": "series_question", "id": "q-migration-explicability"}
+      ]
+    },
+    {
+      "id": "lp-voyage",
+      "kind": "enabled",
+      "text": "A reach that shrinks can become a voyage beyond known routes in later Books, bringing the exploration genre into the series when the author places it.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_node", "id": "tr-voyage-beyond-routes"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "book_element", "id": "eng-proximity-shift"}
+      ]
+    },
+    {
+      "id": "lp-stranded-record",
+      "kind": "enabled",
+      "text": "If the author chooses a viewpoint that includes the island's people, a later Book can carry their own record (synthesis 3, stage s5, Books 9 to 11) and set it against the held account. This Book does not show that record.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"},
+        {"kind": "series_question", "id": "q-viewpoint-organization"},
+        {"kind": "book_element", "id": "dec-viewpoint"}
+      ]
+    },
+    {
+      "id": "lp-restoration-closed",
+      "kind": "closed",
+      "text": "Plain restoration of the pre-gap custom, holding the island's place by expectation alone, is closed as a later option unless the marked gap is revised.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "refs": [
+        {"kind": "book_element", "id": "opt-hold-expectation"},
+        {"kind": "book_element", "id": "as-expectation-custom"}
+      ]
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "as-fixed-constraints",
+      "text": "The Story Vision constraints apply to Book 2 as stated: the islands move, the migrations are not predictable to communities, customs grew around them, one island has failed to return, and the series is twelve Books.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"}
+      ],
+      "interpretation": "The Book applies these constraints without change. The source gives no reversal condition, so the reversal is unknown and is recorded as null.",
+      "reversal": null
+    },
+    {
+      "id": "as-series-proposals-advisory",
+      "text": "The Series-level syntheses are noncanonical and advisory. This Book uses their placements only as conditions to keep, test or leave open, and any element that depends on a stage being adopted is marked conditional.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s1"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s1"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s1"}
+      ],
+      "interpretation": "The request marks the syntheses as prospective and advisory.",
+      "reversal": "The owner accepts a synthesis stage as Series canon, after which this Book's test or leave-open condition for that stage becomes a keep condition."
+    },
+    {
+      "id": "as-first-season",
+      "text": "Book 2 is the first gathering season in which the island's absence is performed as a standing custom rather than discovered as a single event.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "reversal": "If the author's Book 1 source shows the absence already performed as an ongoing custom over more than one season, this assumption reverses and Book 2 becomes a continuation rather than the first standing season."
+    },
+    {
+      "id": "as-placement-divergence",
+      "text": "The Book works under the earliest placements of both syntheses: shifting proximity may begin here and bond strain may begin here, while the fuller developments are left to later Books. Synthesis 1 and synthesis 3 disagree about when bond practices begin, and this Book does not choose between them.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "reversal": "If the owner fixes shifting proximity to begin at Book 3 or later, the proximity shift in this Book is removed and the engine becomes setup only. If the owner fixes bond practices from Book 4, the bond strain here is removed."
+    },
+    {
+      "id": "as-expectation-custom",
+      "text": "The island's customary place is kept in gatherings and markets as an expectation carried by practice, not as a formal record held by any institution.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "reversal": "If the author's source for any Book states that a formal register or council holds the island's place, the kept-place choice must be reframed as that register's decision."
+    },
+    {
+      "id": "as-cycle-unspecified",
+      "text": "This Book refers to the expected migration cycle without a number, because no visible source states one.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "reversal": "If the author supplies a cycle length, the timing references in this Book are replaced by that length."
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "alt-early-expedition",
+      "text": "Send a party beyond the known routes in Book 2 to test the theories of the gap, instead of keeping the place.",
+      "title": "Expedition in Book 2",
+      "status": "hypothetical",
+      "rationale": "Would bring the exploration arc forward and let geography drive the plot. Not taken: the Book's own pressure is the kept place, and the Series places venturing outward in a phase that runs parallel to interpretation, with no Book placement.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical"
+    },
+    {
+      "id": "alt-settle-fate",
+      "text": "Settle the island's fate within Book 2.",
+      "title": "Fate settled in Book 2",
+      "status": "hypothetical",
+      "rationale": "Would decide the island's fate, which is an open author decision. Not taken: the Book leaves that decision to the author and keeps earned hope from becoming a countdown.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical"
+    },
+    {
+      "id": "alt-partial-explanation",
+      "text": "Give a partial explanation of the migrations in Book 2.",
+      "title": "Partial explanation in Book 2",
+      "status": "hypothetical",
+      "rationale": "Would bring synthesis 2's partial explanation forward from Book 3. Not taken: its placement is Book 3 or later, and an early answer would crowd the kept-place choice.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical"
+    },
+    {
+      "id": "alt-island-viewpoint",
+      "text": "Use the island's own community as a viewpoint in Book 2.",
+      "title": "Island's people as viewpoint",
+      "status": "hypothetical",
+      "rationale": "Would double the bond theme and add dramatic irony. Not taken: the viewpoint organization is an open author decision, and synthesis 3 places the stranded record from Book 9.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "un-book2-source",
+      "text": "No author-written source exists for Book 2. The placeholder record says so and grounds no content.",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "source_item", "id": "book-2-placeholder"}
+      ],
+      "interpretation": "Every element of this Book is a working proposal from the Series architecture and syntheses, not author material."
+    },
+    {
+      "id": "un-island-fate",
+      "text": "Whether the island returns, or is permanently lost, and whether earned hope includes a return. This Book neither decides nor presumes it.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_question", "id": "q-missing-island-fate"},
+        {"kind": "series_node", "id": "thr-series-question"}
+      ]
+    },
+    {
+      "id": "un-explanation-degree",
+      "text": "How far the migrations are explained by the end of the series is unknown. This Book gives no explanation.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_question", "id": "q-migration-explicability"}
+      ]
+    },
+    {
+      "id": "un-viewpoint",
+      "text": "Which viewpoints the series uses is unknown. The choice decides whether the island's people can appear, and so affects how visible the kept place is.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_question", "id": "q-viewpoint-organization"},
+        {"kind": "series_node", "id": "th-belonging-across-distance"}
+      ]
+    },
+    {
+      "id": "un-darkness",
+      "text": "How costly the kept-place choice may become, including lasting harm, is unknown. This Book keeps its visible costs customary and relational.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_question", "id": "q-darkness-ceiling"},
+        {"kind": "series_node", "id": "rx-warm-belonging"}
+      ]
+    },
+    {
+      "id": "un-placement-conflict",
+      "text": "Synthesis 1 places sustained bond practices from Book 4 (range 4 to 9), while synthesis 3 places bond-keeping strain from Book 2 (range 2 to 4). This Book tests the earlier strain. Which placement the owner keeps is unknown.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s3"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"}
+      ]
+    },
+    {
+      "id": "un-cycle-length",
+      "text": "The length of the expected migration cycle is not stated in any visible source.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "book_element", "id": "as-cycle-unspecified"}
+      ]
+    },
+    {
+      "id": "un-engine-hierarchy",
+      "text": "The Series candidate records the engine hierarchy as UNKNOWN; the primary-with-layers organization is an agent proposal. This Book uses it only as a working organization.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_node", "id": "en-unreturned-island"},
+        {"kind": "series_node", "id": "en-migration-uncertainty"}
+      ]
+    },
+    {
+      "id": "un-culmination",
+      "text": "The Book 12 culmination is an unadopted auteur proposal with authority not_adopted. Nothing in this Book depends on it, and the held-account stage it would need is placed only as a range.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4"}
+      ]
+    },
+    {
+      "id": "un-costs-others",
+      "text": "What the shared gatherings lose, and which communities bear the cost of the held gap, is not stated in the sources and is not decided here.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_node", "id": "en-bond-maintenance"}
+      ]
+    }
+  ],
+  "open_author_decisions": [
+    {
+      "id": "dec-book-autonomy",
+      "text": "Whether this Book must resolve its kept-place question within the Book, or may end on the open turn of the island's fate.",
+      "series_question_index": 3,
+      "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_node", "id": "thr-series-question"}
+      ],
+      "interpretation": "The Series question asks whether each Book resolves its own local question. This Book's local resolution (cl-kept-place) is conditional on that answer."
+    },
+    {
+      "id": "dec-island-fate",
+      "text": "Whether the island's fate stays open for later Books or is settled in the series, and whether earned hope includes some return or reunion.",
+      "series_question_index": 0,
+      "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_node", "id": "thr-series-question"},
+        {"kind": "series_node", "id": "rx-earned-hope"}
+      ],
+      "interpretation": "This Book leaves the decision open and does not presume either outcome."
+    },
+    {
+      "id": "dec-explicability",
+      "text": "How far the migrations are explained by the end of the series: fully explicable, partially understood or enduringly mysterious.",
+      "series_question_index": 1,
+      "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_node", "id": "en-unreturned-island"}
+      ],
+      "interpretation": "This Book withholds any explanation and does not choose among the three options."
+    },
+    {
+      "id": "dec-viewpoint",
+      "text": "Whether the series uses a single central viewpoint, a small set of linked viewpoints or a broad ensemble across communities.",
+      "series_question_index": 2,
+      "series_question_sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_node", "id": "th-belonging-across-distance"}
+      ],
+      "interpretation": "This Book's account of the kept place is provisional until this is decided."
+    },
+    {
+      "id": "dec-darkness",
+      "text": "How dark the consequences may become, including lasting harm, deaths or broken communities, while keeping the warm and hopeful promise.",
+      "series_question_index": 4,
+      "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_node", "id": "rx-warm-belonging"}
+      ],
+      "interpretation": "The costs of the marked gap stay customary and relational until this is decided."
+    }
+  ],
+  "typed_edges": [
+    {
+      "id": "te-absence-pays-off-setup",
+      "source": "eng-absence-standing",
+      "target": {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s1"},
+      "dependency": "pays_off",
+      "function": "Makes the Book 1 break a standing condition inside customs, paying off its setup. The Book 1 source is a placeholder, so the setup is a Series proposal only."
+    },
+    {
+      "id": "te-absence-rests-on-constraint",
+      "source": "eng-absence-standing",
+      "target": {"kind": "source_item", "id": "story-vision"},
+      "dependency": "depends_on",
+      "function": "The standing absence rests on the Story Vision constraint that migrations are unpredictable and one island has failed to return."
+    },
+    {
+      "id": "te-proximity-placement",
+      "source": "eng-proximity-shift",
+      "target": {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"},
+      "dependency": "depends_on",
+      "function": "The proximity shift is available here only if synthesis 1, stage s2, is the placement the owner keeps. Synthesis 3 places it from Book 3."
+    },
+    {
+      "id": "te-proximity-sets-up-voyage",
+      "source": "eng-proximity-shift",
+      "target": {"kind": "series_node", "id": "tr-voyage-beyond-routes"},
+      "dependency": "sets_up",
+      "function": "A reach shrunk by shifting geography sets up later voyages beyond known routes, which this Book does not begin."
+    },
+    {
+      "id": "te-bond-pressures-practices",
+      "source": "eng-bond-improvisation",
+      "target": {"kind": "series_node", "id": "thr-practices-tested"},
+      "dependency": "pressures",
+      "function": "The improvised gathering presses the practices thread to carry the precedent forward."
+    },
+    {
+      "id": "te-readings-placement",
+      "source": "eng-rival-readings",
+      "target": {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s1"},
+      "dependency": "depends_on",
+      "function": "Competing readings are placed after this Book 1 stage in synthesis 2 (stage s2), so this engine presumes that stage."
+    },
+    {
+      "id": "te-readings-pressure-trope",
+      "source": "eng-rival-readings",
+      "target": {"kind": "series_node", "id": "tr-rival-interpretations"},
+      "dependency": "pressures",
+      "function": "Rival readings press the rival-interpretation trope into public custom, where being wrong carries social cost."
+    },
+    {
+      "id": "te-marked-gap-sets-up-held-account",
+      "source": "transform-kept-place",
+      "target": {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4"},
+      "dependency": "sets_up",
+      "function": "The marked gap sets up the held account that synthesis 3 places from Book 5. This Book supplies the gap, not the account."
+    },
+    {
+      "id": "te-marked-gap-transforms-belonging",
+      "source": "transform-kept-place",
+      "target": {"kind": "series_node", "id": "rx-warm-belonging"},
+      "dependency": "transforms",
+      "function": "Turns belonging from a settled comfort into a kept cost."
+    },
+    {
+      "id": "te-shared-space-cost-pressures-choice",
+      "source": "cost-shared-space",
+      "target": {"kind": "series_node", "id": "rx-consequential-choice"},
+      "dependency": "pressures",
+      "function": "The shared-space cost keeps the consequences of the choice visible into later Books."
+    }
+  ]
+}

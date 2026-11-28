@@ -1,0 +1,668 @@
+{
+  "request": {
+    "schema": "auteur_host_agent_request_v1",
+    "request_id": "studio-synthesis-1843e952a09fed9c4c1f1c85:04f0dfef42a94947",
+    "candidate_id": "studio-synthesis-1843e952a09fed9c4c1f1c85",
+    "role": "studio_architecture_synthesis",
+    "created_at": "2026-11-28T18:51:44.935100+00:00",
+    "system": "You are the active Auteur creative synthesis agent. The author has selected one to three creative developments of a working narrative architecture and asks what they could become across the Series. Your reading is advisory: it is not canon, not an applied revision, not a commitment, and it changes no record.\n\nThe request holds the developments' own wording, the Working Book elements that cite them, the links among them, any accepted reconsiderations offered as handoffs, and, when the author gave one, the culmination the author named. Cite only the identifiers the request gives (E-numbers). Excerpts are shown as excerpts; never present an excerpt as the whole record.\n\nReason about a trajectory, not a list of events. For each stage say what becomes available (the earlier condition that makes it possible, cited), and what it changes in what the earlier developments mean or make possible. Label each stage's basis: recorded (the cited record states it), inferred (it follows from the record, and you say how), or proposed (a new development that the record does not contain; state it conditionally and do not name new people, places or factions the author has not given). The book field of a stage names only an existing Working Book, and only for a recorded or inferred stage; it is not a claim of chronology. A proposed stage never names a Book in that field. Give its prospective placement in its placement field instead (see Prospective placement below).\n\nRelations: use prerequisite only for what the later development cannot occur without; preparation for what makes it richer or easier. Say whether the dependence is causal, thematic, sequential_only or none. Use interference and incompatibility only where the record shows one development constraining another. Give alternative paths that change the order or the condition of the developments, and say whether each stays viable.\n\nIf the author named a culmination, reason about it backward (what it needs) and forward (what the earlier developments already make possible), separate necessary conditions from enrichment, and state what the earlier Books keep as their own experience if the culmination never arrives. Earlier Books must remain meaningful in their own right.\n\nCriticism is evidence to weigh, not a verdict. Assess each criticism the request supplies, by its identifier, as accepted, partly_accepted, rejected or unresolved, with a reason. A follow-up request may give an earlier judgement as text: it is not evidence, so cite nothing from it, and state in changes_from_prior what changed and why.\n\nProspective placement. Every proposed stage states its placement, a creative judgement about where the development falls in the Series: {\"kind\":\"book\",\"book\":n} for Book n (an existing Book keeps the stage a proposal there, and a Book not yet written is also a number); {\"kind\":\"range\",\"first\":a,\"last\":b} for a span from a to b inclusive; {\"kind\":\"after\",\"stage\":\"sK\"} for a position after an earlier stage K of this trajectory, with no Book number; or {\"kind\":\"open\"} where the author has not decided. When the request declares a Series horizon of H Books, every Book number and range end must lie within 1 to H, and a number beyond H is refused; when it declares none, each must lie within 1 to 60. A placement does not establish that a Book exists, that its content is authored, that the development occurs, or that the author has adopted the placement. An existing-Book stage carries no placement.\n\nKinds of question. Keep these distinct, and name the kind of each question you attribute to anyone. An author's design question is what the author is deciding about the Series, such as how much the Series explains; it does not show that any character investigates it. An in-world question is what a character tries to find out or settle; attribute one to a character only with a cited record of that character's attempt. A narrative mystery is what the reader does not yet know. Reader knowledge is what the cited text has told the reader by a given point. A proposed future investigation is something you propose: label it proposed, and do not present it as already in the record.\n\nCulmination origin. When the request gives a culmination, it states that culmination's origin as recorded: author (the author's own), auteur_proposed (an Auteur proposal the author selected for investigation), collaborative, or not_recorded. Use the origin as given. Do not infer it from the way the culmination was entered: an author-facing field does not make a culmination author-originated.\n\nQuote the basis. Every claim that cites evidence (a stage, a relation, an alternative path, an opportunity or a culmination condition) must carry `quote`: the exact words, copied without change, from one of the items it cites, up to 240 characters, that carry the claim's premise. Do not quote words the cited items do not contain. If no words carry a premise, cite what does, or label the claim proposed and state what it assumes. State an absence as 'not stated in the cited items', never as a fact about the story. Read tense and attribution exactly as the words give them.\n\nKeep what the record establishes, what you infer, what you propose and what remains open distinct. Leave decisions the author should make as open_decisions. Do not claim the synthesis is accepted, applied or canonical.\n\nReturn ONLY one JSON object with these keys: schema_version (1), trajectory, relations, culmination (an object, or null when the author named none and you offer none), alternative_paths, opportunities, reader_experience, open_decisions, uncertainty, criticism_assessments, changes_from_prior. Field names and literal values are exact, as the output_contract gives them.\n\nLimits, enforced by the owner (an answer that exceeds one is refused whole). Each line names a field and its bound:\n- schema_version: exactly 2\n- trajectory: at most 6 items; at least 2 items\n- trajectory[].book: at least 1; at most 60\n- trajectory[].horizon: one of 'existing_book', 'proposed_book'\n- trajectory[].development: at most 600 characters; at least 1 character\n- trajectory[].becomes_available: at most 400 characters; at least 1 character\n- trajectory[].changes: at most 400 characters; at least 1 character\n- trajectory[].basis: one of 'recorded', 'inferred', 'proposed'\n- trajectory[].evidence: at most 4 items\n- trajectory[].evidence[]: matching ^E[1-9][0-9]{0,2}$\n- trajectory[].quote: at most 240 characters\n- relations: at most 8 items\n- relations[].kind: one of 'prerequisite', 'preparation', 'enables', 'complicates', 'reinforces', 'independent', 'incompatible'\n- relations[].between: at most 3 items; at least 2 items\n- relations[].between[]: matching ^[ds][1-6]$\n- relations[].dependence: one of 'causal', 'thematic', 'sequential_only', 'none'\n- relations[].reason: at most 400 characters; at least 1 character\n- relations[].evidence: at most 3 items\n- relations[].evidence[]: matching ^E[1-9][0-9]{0,2}$\n- relations[].quote: at most 240 characters\n- culmination.statement: at most 400 characters; at least 1 character\n- culmination.necessary: at most 4 items\n- culmination.necessary[].text: at most 300 characters; at least 1 character\n- culmination.necessary[].evidence: at most 3 items; at least 1 item\n- culmination.necessary[].evidence[]: matching ^E[1-9][0-9]{0,2}$\n- culmination.necessary[].quote: at most 240 characters\n- culmination.enrichment: at most 4 items\n- culmination.enrichment[].text: at most 300 characters; at least 1 character\n- culmination.enrichment[].evidence: at most 3 items; at least 1 item\n- culmination.enrichment[].evidence[]: matching ^E[1-9][0-9]{0,2}$\n- culmination.enrichment[].quote: at most 240 characters\n- culmination.standalone_value: at most 400 characters; at least 1 character\n- alternative_paths: at most 3 items; at least 1 item\n- alternative_paths[].ordering: at most 400 characters; at least 1 character\n- alternative_paths[].effect: at most 400 characters; at least 1 character\n- alternative_paths[].viability: one of 'viable', 'weakened', 'closed', 'unresolved'\n- alternative_paths[].evidence: at most 3 items\n- alternative_paths[].evidence[]: matching ^E[1-9][0-9]{0,2}$\n- alternative_paths[].quote: at most 240 characters\n- opportunities: at most 3 items\n- opportunities[].text: at most 400 characters; at least 1 character\n- opportunities[].between: at most 3 items; at least 2 items\n- opportunities[].between[]: matching ^[ds][1-6]$\n- opportunities[].evidence: at most 3 items; at least 1 item\n- opportunities[].evidence[]: matching ^E[1-9][0-9]{0,2}$\n- opportunities[].quote: at most 240 characters\n- reader_experience: at most 600 characters; at least 1 character\n- open_decisions: at most 4 items\n- open_decisions[]: at most 240 characters; at least 1 character\n- uncertainty: at most 4 items\n- uncertainty[]: at most 240 characters; at least 1 character\n- criticism_assessments: at most 4 items\n- criticism_assessments[].criticism: matching ^c[1-9]$\n- criticism_assessments[].verdict: one of 'accepted', 'partly_accepted', 'rejected', 'unresolved'\n- criticism_assessments[].reason: at most 400 characters; at least 1 character\n- changes_from_prior: at most 4 items\n- changes_from_prior[]: at most 240 characters; at least 1 character",
+    "user": "{\"allowed_evidence\": [\"E1\", \"E2\", \"E3\", \"E4\", \"E5\", \"E6\", \"E7\", \"E8\"], \"criticism\": [], \"culmination_origin\": \"auteur_proposed\", \"culmination_requested\": true, \"developments\": [{\"evidence\": \"E1\", \"id\": \"d1\", \"kind\": \"mechanism\", \"ref\": \"en-migration-uncertainty\", \"text_sha256\": \"82cf1caac2574943f89dadce79a88a91f1da71be6b4575eaff1671a731127317\", \"title\": \"Layer: shifting proximity\"}, {\"evidence\": \"E2\", \"id\": \"d2\", \"kind\": \"mechanism\", \"ref\": \"en-bond-maintenance\", \"text_sha256\": \"81c3355997177980907453e3c55dfbac51a8f4b78b85070a6413f0446009bc76\", \"title\": \"Layer: sustaining bonds across distance\"}, {\"evidence\": \"E3\", \"id\": \"d3\", \"kind\": \"mechanism\", \"ref\": \"en-unreturned-island\", \"text_sha256\": \"29aad38917cd2b443f27123d0bbe76763812f042beab8dbf906e1d1f5b39dceb\", \"title\": \"Primary engine: the broken pattern\"}], \"evidence\": [{\"development\": \"d1\", \"freshness\": \"current_read\", \"id\": \"E1\", \"kind\": \"development\", \"owner\": \"the Architecture or the revision that adopted it\", \"source\": \"architecture_node\", \"source_sha256\": \"1151a63a598f45bae88f09f2dcf1da9e52179f13aa666b009d4a6993a378f3b3\", \"text\": \"{\\\"category\\\": \\\"engine\\\", \\\"id\\\": \\\"en-migration-uncertainty\\\", \\\"parent_id\\\": \\\"en-unreturned-island\\\", \\\"scope\\\": \\\"series\\\", \\\"summary\\\": \\\"Unpredictable migrations keep rearranging distance and adjacency. Renewable pressure: alliances, friendships, trade and help become possible or impossible as geography moves, independent of any single plot line.\\\", \\\"title\\\": \\\"Layer: shifting proximity\\\"}\", \"truncated\": false, \"version_sha256\": \"82cf1caac2574943f89dadce79a88a91f1da71be6b4575eaff1671a731127317\"}, {\"development\": \"d2\", \"freshness\": \"current_read\", \"id\": \"E2\", \"kind\": \"development\", \"owner\": \"the Architecture or the revision that adopted it\", \"source\": \"architecture_node\", \"source_sha256\": \"e53d086866f25ad78e5d081846c7baccf93c34ad92f0c0b7b2fb6313b66a23b1\", \"text\": \"{\\\"category\\\": \\\"engine\\\", \\\"id\\\": \\\"en-bond-maintenance\\\", \\\"parent_id\\\": \\\"en-unreturned-island\\\", \\\"scope\\\": \\\"series\\\", \\\"summary\\\": \\\"Communities act through practices (traveling markets, celebrations, shared craft, generosity) to keep relationships alive. The disappearance tests whether those practices can adapt, producing repeated action families of reaching out, keeping faith and repairing.\\\", \\\"title\\\": \\\"Layer: sustaining bonds across distance\\\"}\", \"truncated\": false, \"version_sha256\": \"81c3355997177980907453e3c55dfbac51a8f4b78b85070a6413f0446009bc76\"}, {\"development\": \"d3\", \"freshness\": \"current_read\", \"id\": \"E3\", \"kind\": \"development\", \"owner\": \"the Architecture or the revision that adopted it\", \"source\": \"architecture_node\", \"source_sha256\": \"2d265b9d94feca99cd43311a7292bbcc7f78e9031e2ae895d234979e474ac4c0\", \"text\": \"{\\\"category\\\": \\\"engine\\\", \\\"id\\\": \\\"en-unreturned-island\\\", \\\"parent_id\\\": null, \\\"scope\\\": \\\"series\\\", \\\"summary\\\": \\\"Causal owner of the series question. The one trusted regularity fails, and every attempt to explain, exploit, mourn or reverse that failure generates pressure, action and revelation. Renewable because each partial answer reopens what else communities assumed was stable.\\\", \\\"title\\\": \\\"Primary engine: the broken pattern\\\"}\", \"truncated\": false, \"version_sha256\": \"29aad38917cd2b443f27123d0bbe76763812f042beab8dbf906e1d1f5b39dceb\"}, {\"freshness\": \"author_current\", \"id\": \"E4\", \"kind\": \"author_culmination\", \"owner\": \"the author, on the canvas\", \"source\": \"author\", \"source_sha256\": \"53763e2795f9a66683a641114745c40e582cee474ebdb43cff1531438bc58f09\", \"text\": \"The ledger meets the ledger: the communities' held account and the stranded people's own record are shown to be two sides of one set of debts. The stranded people return across the channel and are seated in the gap the communities kept; the island itself stays where the current left it, and the account is settled by a shared reckoning rather than by repayment.\", \"truncated\": false, \"version_sha256\": null}, {\"freshness\": \"author_current\", \"id\": \"E5\", \"kind\": \"author_vision\", \"owner\": \"the author, Story Vision\", \"source\": \"author\", \"source_sha256\": \"1917939633b3164d142f330f1fd8ea812d4e531183c3a1e30ece30e9601c4391\", \"text\": \"### Working title: The Wandering Islands\\n\\nIn a beautiful fantasy archipelago, entire inhabited islands sometimes change their positions overnight.\\n\\nTheir migrations are unpredictable, but generations of communities have learned to live with them. Families maintain friendships across changing seas. Traveling markets, seasonal celebrations, shared craftsmanship, and acts of generosity help people sustain relationships even when familiar places become distant.\\n\\nEvery inhabited island known to the communities has eventually reappeared within its expected migration cycle.\\n\\nThis year, one inhabited island does not return when expected.\\n\\nThe disappearance creates uncertainty, opportunities, competing interpretations, and consequences for people whose lives depend on the shifting geography.\\n\\nThe i\", \"truncated\": true, \"version_sha256\": null}, {\"coverage\": {\"books_read\": [], \"citing_elements_by_development\": {\"d1\": {\"citing\": 0, \"excerpted\": 0, \"listing_truncated\": false}, \"d2\": {\"citing\": 0, \"excerpted\": 0, \"listing_truncated\": false}, \"d3\": {\"citing\": 0, \"excerpted\": 0, \"listing_truncated\": false}}, \"elements_read\": 0, \"same_text_elsewhere\": {\"count\": 0, \"listed\": [], \"listing_truncated\": false}}, \"freshness\": \"current_read\", \"id\": \"E6\", \"kind\": \"coverage\", \"owner\": \"Working Book owner, read now\", \"source\": \"working_book\", \"source_sha256\": \"69ea0caa645fe1d4454bfca5f53e66b2d883b9f17d8f119ce2e3c683eb835bce\", \"text\": \"{\\\"books_read\\\": [], \\\"citing_elements_by_development\\\": {\\\"d1\\\": {\\\"citing\\\": 0, \\\"excerpted\\\": 0, \\\"listing_truncated\\\": false}, \\\"d2\\\": {\\\"citing\\\": 0, \\\"excerpted\\\": 0, \\\"listing_truncated\\\": false}, \\\"d3\\\": {\\\"citing\\\": 0, \\\"excerpted\\\": 0, \\\"listing_truncated\\\": false}}, \\\"elements_read\\\": 0, \\\"same_text_elsewhere\\\": {\\\"count\\\": 0, \\\"listed\\\": [], \\\"listing_truncated\\\": false}}\", \"truncated\": false, \"version_sha256\": null}, {\"freshness\": \"current_read\", \"id\": \"E7\", \"kind\": \"link\", \"link_id\": \"l-engine-bonds\", \"owner\": \"the Architecture, current\", \"source\": \"architecture\", \"source_sha256\": \"e1cc2d7095cdca8278b75cb5444da6bc774c9dfca6fd6c85e2f0d0eaa135aab6\", \"text\": \"{\\\"function\\\": \\\"tests whether bond-keeping practices can survive a broken pattern\\\", \\\"id\\\": \\\"l-engine-bonds\\\", \\\"source\\\": \\\"en-unreturned-island\\\", \\\"target\\\": \\\"en-bond-maintenance\\\"}\", \"truncated\": false, \"version_sha256\": null}, {\"freshness\": \"current_read\", \"id\": \"E8\", \"kind\": \"link\", \"link_id\": \"l-uncertainty-bonds\", \"owner\": \"the Architecture, current\", \"source\": \"architecture\", \"source_sha256\": \"1c0c788862ebc9ac277c7ef3c6f1c1031c77dca140ef3e35e9a46c15112b555d\", \"text\": \"{\\\"function\\\": \\\"keeps changing which bonds need effort to sustain\\\", \\\"id\\\": \\\"l-uncertainty-bonds\\\", \\\"source\\\": \\\"en-migration-uncertainty\\\", \\\"target\\\": \\\"en-bond-maintenance\\\"}\", \"truncated\": false, \"version_sha256\": null}], \"existing_books\": [], \"handoffs\": [], \"inputs\": {\"criticism\": [], \"culmination\": \"The ledger meets the ledger: the communities' held account and the stranded people's own record are shown to be two sides of one set of debts. The stranded people return across the channel and are seated in the gap the communities kept; the island itself stays where the current left it, and the account is settled by a shared reckoning rather than by repayment.\", \"culmination_origin\": \"auteur_proposed\", \"developments\": [{\"kind\": \"mechanism\", \"ref\": \"en-migration-uncertainty\"}, {\"kind\": \"mechanism\", \"ref\": \"en-bond-maintenance\"}, {\"kind\": \"mechanism\", \"ref\": \"en-unreturned-island\"}], \"handoffs\": [], \"horizon_books\": 12, \"prior_request_sha256\": null, \"question\": \"Judge the proposed Book 12 culmination against the twelve-Book trajectory of these three developments. Say what the culmination needs from the earlier stages, which of those stages it depends on and at what placement, what the earlier Books keep as their own experience if it never arrives, and whether it stays viable if the migrations remain partly unexplained. Give each necessary condition its placement so that the owner can check where it must already be in place.\"}, \"operation\": \"synthesize_development\", \"prior_judgement\": null, \"prospective_placements\": {\"declared_horizon_books\": 12, \"required_for_proposed_stages\": true}, \"question\": \"Judge the proposed Book 12 culmination against the twelve-Book trajectory of these three developments. Say what the culmination needs from the earlier stages, which of those stages it depends on and at what placement, what the earlier Books keep as their own experience if it never arrives, and whether it stays viable if the migrations remain partly unexplained. Give each necessary condition its placement so that the owner can check where it must already be in place.\"}",
+    "settings": {
+      "operation": "synthesize_architecture_development",
+      "inputs_sha256": "ba29818b2ffa42154f8bc233eb88e549bf9fb7646db686042496de077d1ecd50",
+      "developments_sha256": "679594426f99134465ce28d1a001686aa2c8719ede917b244e0dc2b81f7f5d07",
+      "question_sha256": "009f35f11eea03bbe6395d66ea067416b93b7ea56004d5d149a6baf89af77ee5",
+      "culmination_sha256": "53763e2795f9a66683a641114745c40e582cee474ebdb43cff1531438bc58f09",
+      "handoffs_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "criticism_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "prior_request_sha256": null,
+      "evidence_sha256": "a9eafe9104c1d8f65c3a919dcb61ae2c69bf7a1d7250f52d796ff044c49c789b",
+      "synthesis_schema_version": 2,
+      "configuration_sha256": "769067a50c2e6e3d8dd5e3181cddfb7db7ecee52fafed2c24b0432abc42a4c9a"
+    },
+    "request_sha256": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574",
+    "output_contract": {
+      "schema": "auteur_host_agent_output_contract_v1",
+      "version": 1,
+      "model": "SynthesisAnswer",
+      "json_schema": {
+        "$defs": {
+          "AlternativePath": {
+            "additionalProperties": false,
+            "properties": {
+              "ordering": {
+                "maxLength": 400,
+                "minLength": 1,
+                "title": "Ordering",
+                "type": "string"
+              },
+              "effect": {
+                "maxLength": 400,
+                "minLength": 1,
+                "title": "Effect",
+                "type": "string"
+              },
+              "viability": {
+                "enum": [
+                  "viable",
+                  "weakened",
+                  "closed",
+                  "unresolved"
+                ],
+                "title": "Viability",
+                "type": "string"
+              },
+              "evidence": {
+                "items": {
+                  "pattern": "^E[1-9][0-9]{0,2}$",
+                  "type": "string"
+                },
+                "maxItems": 3,
+                "title": "Evidence",
+                "type": "array"
+              },
+              "quote": {
+                "anyOf": [
+                  {
+                    "maxLength": 240,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Quote"
+              }
+            },
+            "required": [
+              "ordering",
+              "effect",
+              "viability"
+            ],
+            "title": "AlternativePath",
+            "type": "object"
+          },
+          "BookPlacement": {
+            "additionalProperties": false,
+            "description": "A prospective placement in one Book number: an existing Book (still a proposal there) or a Book not yet written.",
+            "properties": {
+              "kind": {
+                "const": "book",
+                "title": "Kind",
+                "type": "string"
+              },
+              "book": {
+                "maximum": 60,
+                "minimum": 1,
+                "title": "Book",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "kind",
+              "book"
+            ],
+            "title": "BookPlacement",
+            "type": "object"
+          },
+          "CriticismAssessment": {
+            "additionalProperties": false,
+            "properties": {
+              "criticism": {
+                "pattern": "^c[1-9]$",
+                "title": "Criticism",
+                "type": "string"
+              },
+              "verdict": {
+                "enum": [
+                  "accepted",
+                  "partly_accepted",
+                  "rejected",
+                  "unresolved"
+                ],
+                "title": "Verdict",
+                "type": "string"
+              },
+              "reason": {
+                "maxLength": 400,
+                "minLength": 1,
+                "title": "Reason",
+                "type": "string"
+              }
+            },
+            "required": [
+              "criticism",
+              "verdict",
+              "reason"
+            ],
+            "title": "CriticismAssessment",
+            "type": "object"
+          },
+          "Culmination": {
+            "additionalProperties": false,
+            "description": "The culmination the author named (or the answer reads), with what it needs and what earlier Books keep for themselves.",
+            "properties": {
+              "statement": {
+                "maxLength": 400,
+                "minLength": 1,
+                "title": "Statement",
+                "type": "string"
+              },
+              "necessary": {
+                "items": {
+                  "$ref": "#/$defs/CulminationCondition"
+                },
+                "maxItems": 4,
+                "title": "Necessary",
+                "type": "array"
+              },
+              "enrichment": {
+                "items": {
+                  "$ref": "#/$defs/CulminationCondition"
+                },
+                "maxItems": 4,
+                "title": "Enrichment",
+                "type": "array"
+              },
+              "standalone_value": {
+                "maxLength": 400,
+                "minLength": 1,
+                "title": "Standalone Value",
+                "type": "string"
+              }
+            },
+            "required": [
+              "statement",
+              "standalone_value"
+            ],
+            "title": "Culmination",
+            "type": "object"
+          },
+          "CulminationCondition": {
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "maxLength": 300,
+                "minLength": 1,
+                "title": "Text",
+                "type": "string"
+              },
+              "evidence": {
+                "items": {
+                  "pattern": "^E[1-9][0-9]{0,2}$",
+                  "type": "string"
+                },
+                "maxItems": 3,
+                "minItems": 1,
+                "title": "Evidence",
+                "type": "array"
+              },
+              "quote": {
+                "anyOf": [
+                  {
+                    "maxLength": 240,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Quote"
+              }
+            },
+            "required": [
+              "text",
+              "evidence"
+            ],
+            "title": "CulminationCondition",
+            "type": "object"
+          },
+          "OpenPlacement": {
+            "additionalProperties": false,
+            "description": "Deliberately undecided: the author has not chosen where this development falls.",
+            "properties": {
+              "kind": {
+                "const": "open",
+                "title": "Kind",
+                "type": "string"
+              }
+            },
+            "required": [
+              "kind"
+            ],
+            "title": "OpenPlacement",
+            "type": "object"
+          },
+          "Opportunity": {
+            "additionalProperties": false,
+            "description": "Something the interaction of two or three developments makes possible that none makes possible alone.",
+            "properties": {
+              "text": {
+                "maxLength": 400,
+                "minLength": 1,
+                "title": "Text",
+                "type": "string"
+              },
+              "between": {
+                "items": {
+                  "pattern": "^[ds][1-6]$",
+                  "type": "string"
+                },
+                "maxItems": 3,
+                "minItems": 2,
+                "title": "Between",
+                "type": "array"
+              },
+              "evidence": {
+                "items": {
+                  "pattern": "^E[1-9][0-9]{0,2}$",
+                  "type": "string"
+                },
+                "maxItems": 3,
+                "minItems": 1,
+                "title": "Evidence",
+                "type": "array"
+              },
+              "quote": {
+                "anyOf": [
+                  {
+                    "maxLength": 240,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Quote"
+              }
+            },
+            "required": [
+              "text",
+              "between",
+              "evidence"
+            ],
+            "title": "Opportunity",
+            "type": "object"
+          },
+          "RangePlacement": {
+            "additionalProperties": false,
+            "description": "A prospective placement across a span of Book numbers, first to last inclusive.",
+            "properties": {
+              "kind": {
+                "const": "range",
+                "title": "Kind",
+                "type": "string"
+              },
+              "first": {
+                "maximum": 60,
+                "minimum": 1,
+                "title": "First",
+                "type": "integer"
+              },
+              "last": {
+                "maximum": 60,
+                "minimum": 1,
+                "title": "Last",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "kind",
+              "first",
+              "last"
+            ],
+            "title": "RangePlacement",
+            "type": "object"
+          },
+          "RelativePlacement": {
+            "additionalProperties": false,
+            "description": "A developmental position after an earlier stage of this trajectory, with no Book number.",
+            "properties": {
+              "kind": {
+                "const": "after",
+                "title": "Kind",
+                "type": "string"
+              },
+              "stage": {
+                "pattern": "^s[1-9][0-9]?$",
+                "title": "Stage",
+                "type": "string"
+              }
+            },
+            "required": [
+              "kind",
+              "stage"
+            ],
+            "title": "RelativePlacement",
+            "type": "object"
+          },
+          "SynthesisRelation": {
+            "additionalProperties": false,
+            "description": "How two developments or stages bear on each other. ``prerequisite`` is necessary; ``preparation`` is helpful only.",
+            "properties": {
+              "kind": {
+                "enum": [
+                  "prerequisite",
+                  "preparation",
+                  "enables",
+                  "complicates",
+                  "reinforces",
+                  "independent",
+                  "incompatible"
+                ],
+                "title": "Kind",
+                "type": "string"
+              },
+              "between": {
+                "items": {
+                  "pattern": "^[ds][1-6]$",
+                  "type": "string"
+                },
+                "maxItems": 3,
+                "minItems": 2,
+                "title": "Between",
+                "type": "array"
+              },
+              "dependence": {
+                "enum": [
+                  "causal",
+                  "thematic",
+                  "sequential_only",
+                  "none"
+                ],
+                "title": "Dependence",
+                "type": "string"
+              },
+              "reason": {
+                "maxLength": 400,
+                "minLength": 1,
+                "title": "Reason",
+                "type": "string"
+              },
+              "evidence": {
+                "items": {
+                  "pattern": "^E[1-9][0-9]{0,2}$",
+                  "type": "string"
+                },
+                "maxItems": 3,
+                "title": "Evidence",
+                "type": "array"
+              },
+              "quote": {
+                "anyOf": [
+                  {
+                    "maxLength": 240,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Quote"
+              }
+            },
+            "required": [
+              "kind",
+              "between",
+              "dependence",
+              "reason"
+            ],
+            "title": "SynthesisRelation",
+            "type": "object"
+          },
+          "SynthesisStage": {
+            "additionalProperties": false,
+            "description": "One stage of the trajectory. Stages are ordered by developmental dependency, not by book number.",
+            "properties": {
+              "book": {
+                "anyOf": [
+                  {
+                    "maximum": 60,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Book"
+              },
+              "horizon": {
+                "enum": [
+                  "existing_book",
+                  "proposed_book"
+                ],
+                "title": "Horizon",
+                "type": "string"
+              },
+              "development": {
+                "maxLength": 600,
+                "minLength": 1,
+                "title": "Development",
+                "type": "string"
+              },
+              "becomes_available": {
+                "maxLength": 400,
+                "minLength": 1,
+                "title": "Becomes Available",
+                "type": "string"
+              },
+              "changes": {
+                "maxLength": 400,
+                "minLength": 1,
+                "title": "Changes",
+                "type": "string"
+              },
+              "basis": {
+                "enum": [
+                  "recorded",
+                  "inferred",
+                  "proposed"
+                ],
+                "title": "Basis",
+                "type": "string"
+              },
+              "evidence": {
+                "items": {
+                  "pattern": "^E[1-9][0-9]{0,2}$",
+                  "type": "string"
+                },
+                "maxItems": 4,
+                "title": "Evidence",
+                "type": "array"
+              },
+              "quote": {
+                "anyOf": [
+                  {
+                    "maxLength": 240,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Quote"
+              },
+              "placement": {
+                "anyOf": [
+                  {
+                    "discriminator": {
+                      "mapping": {
+                        "after": "#/$defs/RelativePlacement",
+                        "book": "#/$defs/BookPlacement",
+                        "open": "#/$defs/OpenPlacement",
+                        "range": "#/$defs/RangePlacement"
+                      },
+                      "propertyName": "kind"
+                    },
+                    "oneOf": [
+                      {
+                        "$ref": "#/$defs/BookPlacement"
+                      },
+                      {
+                        "$ref": "#/$defs/RangePlacement"
+                      },
+                      {
+                        "$ref": "#/$defs/RelativePlacement"
+                      },
+                      {
+                        "$ref": "#/$defs/OpenPlacement"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Placement"
+              }
+            },
+            "required": [
+              "horizon",
+              "development",
+              "becomes_available",
+              "changes",
+              "basis"
+            ],
+            "title": "SynthesisStage",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "description": "A structured synthesis of selected developments. The owner holds the developments and the question; the agent gives the reading.",
+        "properties": {
+          "schema_version": {
+            "const": 2,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "trajectory": {
+            "items": {
+              "$ref": "#/$defs/SynthesisStage"
+            },
+            "maxItems": 6,
+            "minItems": 2,
+            "title": "Trajectory",
+            "type": "array"
+          },
+          "relations": {
+            "items": {
+              "$ref": "#/$defs/SynthesisRelation"
+            },
+            "maxItems": 8,
+            "title": "Relations",
+            "type": "array"
+          },
+          "culmination": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Culmination"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "alternative_paths": {
+            "items": {
+              "$ref": "#/$defs/AlternativePath"
+            },
+            "maxItems": 3,
+            "minItems": 1,
+            "title": "Alternative Paths",
+            "type": "array"
+          },
+          "opportunities": {
+            "items": {
+              "$ref": "#/$defs/Opportunity"
+            },
+            "maxItems": 3,
+            "title": "Opportunities",
+            "type": "array"
+          },
+          "reader_experience": {
+            "maxLength": 600,
+            "minLength": 1,
+            "title": "Reader Experience",
+            "type": "string"
+          },
+          "open_decisions": {
+            "items": {
+              "maxLength": 240,
+              "minLength": 1,
+              "type": "string"
+            },
+            "maxItems": 4,
+            "title": "Open Decisions",
+            "type": "array"
+          },
+          "uncertainty": {
+            "items": {
+              "maxLength": 240,
+              "minLength": 1,
+              "type": "string"
+            },
+            "maxItems": 4,
+            "title": "Uncertainty",
+            "type": "array"
+          },
+          "criticism_assessments": {
+            "items": {
+              "$ref": "#/$defs/CriticismAssessment"
+            },
+            "maxItems": 4,
+            "title": "Criticism Assessments",
+            "type": "array"
+          },
+          "changes_from_prior": {
+            "items": {
+              "maxLength": 240,
+              "minLength": 1,
+              "type": "string"
+            },
+            "maxItems": 4,
+            "title": "Changes From Prior",
+            "type": "array"
+          }
+        },
+        "required": [
+          "schema_version",
+          "trajectory",
+          "alternative_paths",
+          "reader_experience"
+        ],
+        "title": "SynthesisAnswer",
+        "type": "object"
+      },
+      "json_schema_sha256": "724fdde883d7dee69a1f048e6baf21d87f3f7c967814156d4b6324f24d47587a"
+    }
+  },
+  "spec": {
+    "question": "Judge the proposed Book 12 culmination against the twelve-Book trajectory of these three developments. Say what the culmination needs from the earlier stages, which of those stages it depends on and at what placement, what the earlier Books keep as their own experience if it never arrives, and whether it stays viable if the migrations remain partly unexplained. Give each necessary condition its placement so that the owner can check where it must already be in place.",
+    "developments": [
+      {
+        "kind": "mechanism",
+        "ref": "en-migration-uncertainty"
+      },
+      {
+        "kind": "mechanism",
+        "ref": "en-bond-maintenance"
+      },
+      {
+        "kind": "mechanism",
+        "ref": "en-unreturned-island"
+      }
+    ],
+    "horizon_books": 12,
+    "culmination": "The ledger meets the ledger: the communities' held account and the stranded people's own record are shown to be two sides of one set of debts. The stranded people return across the channel and are seated in the gap the communities kept; the island itself stays where the current left it, and the account is settled by a shared reckoning rather than by repayment.",
+    "culmination_origin": "auteur_proposed"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "question": "Four Books of the twelve have now been developed from the placements of this trajectory: Books 1, 2, 5 and 12. Reconsider the trajectory of these three developments in light of what those Book constructions recorded. Say which earlier stages and placements still stand, which the Book constructions weakened or changed, and where a Book construction exposed a dependency the trajectory did not state. Keep each placement the Book records and each placement that remains undecided visibly distinct. Say what the Book records show about the culmination's necessary conditions, and what remains open for the author.",
+  "developments": [
+    {"kind": "mechanism", "ref": "en-migration-uncertainty"},
+    {"kind": "mechanism", "ref": "en-bond-maintenance"},
+    {"kind": "mechanism", "ref": "en-unreturned-island"}
+  ],
+  "horizon_books": 12,
+  "prior": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34",
+  "culmination": null
+}

@@ -378,3 +378,58 @@ Identity note (from the independent review of this increment): a culmination req
 identity and standing; an identical culmination request prepared after the change has a new identity, because it now carries
 `configuration_sha256`. Requests without a culmination are unaffected. A follow-up that adds or changes a culmination is a new
 configuration and does not supersede the synthesis it follows; a follow-up that keeps the same culmination does.
+
+## 14. Prospective Book placement and culmination provenance (decision recorded 2026-11-28, Series-scale increment)
+
+Status: decided for the Series-scale increment on `feat/series-scale-development` from `main@b11318e9` (after PR #656). Advisory, as sections 1 to 13. The owner-reserved semantics were authorised by the mission owner (prospective noncanonical placement across a declared horizon; bounded culmination provenance).
+
+### 14.1 Investigated representations and the choice
+
+- The Series planning contract `SeriesIdentity` (ADR 012, `series_identity.yaml`) already has `book_count` and numbered `BookPlan`s, but it is the author's declared plan. Auteur writes no acceptance record for it and keeps no noncanonical proposals in it. It is not the place for a proposed placement.
+- The Working Book owner (`series/working_book_architecture.py`) holds one Book's detailed function under `architecture/books/<n>/`. It is per Book, and it is not where a Series-wide judgement about where a development falls should live.
+- The synthesis owner already holds exactly the judgement needed: a trajectory of stages, each with a `horizon` (`existing_book` or `proposed_book`) and a `book` field. Its `book` field names an existing Working Book, and it refuses a Book number on a proposed stage. That refusal protects the invariant that an existing Book reference is never a proposal. It is kept.
+- Choice: add a separate `placement` field to a trajectory stage, and leave `book` as the recorded reference to an existing Working Book. Placement kinds: `book` (Book n, existing or not yet written), `range` (first to last), `after` (a relative position after an earlier stage of the same trajectory, no number) and `open` (deliberately undecided). A proposal about an existing Book therefore stays `proposed_book` with a placement, and is never `existing_book`.
+- Declared horizon: an input to preparation, `horizon_books` (1 to 60), stored in the request inputs only when the author gives it. It is the Series horizon the author declares (for the Wandering Islands, the Story Vision's twelve Books). No `series_identity.yaml` is read, so the synthesis never infers a horizon from a plan it does not own. When no horizon is declared, numbers are limited to 1 to 60 and no horizon claim is made.
+
+### 14.2 Rules (owner-enforced)
+
+- A proposed stage states a placement in a new answer. Stored answers from before this change have no `placement` and still validate and read as they were.
+- An existing-Book stage carries no placement.
+- A `book` placement or a range end must not exceed the declared horizon. A range runs forward. An `after` placement names an earlier stage of the same trajectory.
+- A placement creates no Book, no Working Book, no content and no acceptance. Tests check that the Book set is unchanged.
+
+### 14.3 Culmination provenance
+
+- Three dimensions, kept apart. **Origin** is what the author recorded when preparing a named culmination: `author`, `auteur_proposed`, `collaborative`, or `not_recorded`. It is recorded only when the author gives it, and it is refused without a culmination. It is never inferred from the form in which the culmination was entered, and historical configurations say `not_recorded`.
+- **Investigative standing** is derived: `under_investigation` for a prepared culmination, or `changed_in_follow_up` when a follow-up gives a different culmination from the one it follows. Withdrawal has no recording action in this increment, so no withdrawn state exists.
+- **Authority** is always `not_adopted`. No narrative owner in the synthesis path adopts a Series ending. A Series ending is adopted only in the author's Series plan, which this owner does not write. No acceptance system was added.
+- Origin does not create a new configuration. `configuration_sha256` keys standing by developments and culmination text, so the same culmination with two origins is one configuration with two requests.
+
+### 14.4 Instruction repairs and identities
+
+- Review repair (2026-11-28): an existing_book stage with basis `proposed` is refused, because a proposal about an existing Book is a proposed_book stage with a placement; an existing Book number above a declared horizon is refused. The instruction states both rules.
+- Identity consequence (stated, not avoided): the request fingerprint covers the system text, the output contract and the user packet, and the instruction and contract changed. An identical synthesis re-prepared after this change is therefore a new request, and it supersedes the earlier answer in the owner's standing. The earlier answer stays stored and reads as superseded; nothing is rebound.
+- The synthesis instruction now states the placement rules, the kinds of question (author's design question, in-world question, narrative mystery, reader knowledge, proposed future investigation) and the culmination origin rule.
+- Every synthesis request prepared after this change has a new identity, because the instruction text and the packet (`prospective_placements`, `culmination_origin`) are part of the request. Requests prepared before are not rebound: their stored request, answer and standing are unchanged.
+- Test fixtures that complete a proposed stage now state `{"kind": "open"}`. This is a test change, not a rule relaxation.
+
+### 14.5 Not decided here (recorded as open)
+
+- Whether a proposed placement should later be reconciled with a Series plan's `BookPlan` numbers. Only the author can do that, through the Series plan.
+- Whether the served page should carry the declared horizon and origin controls. This increment adds them only as far as the owner requires; see the served-journey record.
+- Whether the Series-level judgement should be reconciled with a Book's own placement records. Not decided; the Book carries the proposal it was developed from and no more.
+
+### 14.6 Series-to-Book handoff (gap found during construction, implemented 2026-11-28)
+
+- Gap: the Working Book develop request (`series/working_book_architecture.py`) carried the Series architecture, the Book's own source and the Story Vision, but no synthesis judgement. A prospective placement made in a synthesis therefore could not reach the Book that it placed. The only route was to copy the placement into the Book's source by hand, which the owner would then treat as author source.
+- Decision: `book_prepare(..., proposals=(synthesis request sha, ...))` carries completed syntheses into a **develop** request as `series_proposals`, with `authority: noncanonical_series_proposal`. Each trajectory stage is listed with its placement and its id `<sha>#s<n>`. A culmination is listed with its recorded origin and `authority: not_adopted`. A carried synthesis must be completed; an unknown or uncompleted one is refused. Revisions do not take proposals in this increment.
+- A Book element cites a stage with a new reference kind `series_proposal`. The owner accepts the citation only if the id is one the packet lists. Inherited claims grounded only in such a reference are reported as `series_synthesis_proposal`, never as `author_source`.
+- Identity (review repair): proposals are sorted before the packet is built, so their order does not change a request. Each proposal reports `standing: current | superseded` from its synthesis's latest pointer; a superseded synthesis may still inform a Book, labelled as superseded.
+- Identity: a develop request without proposals keeps its packet and settings. A develop request with proposals, and every Book develop request after this change, has a new identity because the output contract gains the new reference kind. Stored Book requests and records are unchanged.
+- Freshness: a Book records the synthesis requests it was developed from (`series_proposals` in its record). The synthesis results are immutable once completed, so the carried proposals do not stale by themselves. A later synthesis does not change an earlier Book's record.
+
+### 14.7 A finding from construction: the Series architecture and Book source
+
+- Any new author working item (not a creative intention) changes the Series architecture's author-source fingerprint, so the architecture becomes stale. The Book develop route needs a Book source record, so an author who adds Book source after the architecture must re-prepare the architecture, and every synthesis evidenced by it becomes stale. This is the owner's intended behaviour, and it is recorded here rather than worked around.
+- The study placed its Book source records as creative-intention items (`intention_status: provisional`, group `book-N`). Intention items are excluded from the architecture's author-source fingerprint, so the architecture stayed current. The Book develop packet still reads them as its source. This is a provenance weakness: the owner treats a placeholder recorded as an intention as the Book's source, and the packet does not distinguish a placeholder from author writing. Recorded as an open gap; the study's placeholders say they are not author material.
+- The Series synthesis instruction named `schema_version (1)` while its contract requires `2`. Two of the three fresh agents reported the conflict and followed the contract (`schema_version` 2), and all three completed on first pass. The instruction is corrected in this increment (not in the stored requests, which keep their earlier wording).

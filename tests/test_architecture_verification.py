@@ -419,7 +419,7 @@ def _answer(**overrides):
             {"book": 24, "horizon": "existing_book", "development": "The duty is first met by a named household.",
              "becomes_available": "The labour is owed to the rebuild.", "changes": "It asks who carries the duty.",
              "basis": "recorded", "evidence": ["E1"], "quote": "owed"},
-            {"book": None, "horizon": "proposed_book", "development": "A later Book tests the settlement under poor harvest.",
+            {"book": None, "horizon": "proposed_book", "placement": {"kind": "open"}, "development": "A later Book tests the settlement under poor harvest.",
              "becomes_available": "A household has carried the duty for a season.", "changes": "It makes the settlement a practice.",
              "basis": "proposed", "evidence": ["E1"], "quote": "owed"},
         ],

@@ -1,0 +1,910 @@
+{
+  "schema_version": 1,
+  "book_number": 5,
+  "title": "Book 5 working title: The Season Within Reach",
+  "function": {
+    "id": "fn-book-5",
+    "text": "Artistic function: a Book about nearness that is not return. A neighbouring inhabited island comes within reach for a season, and the warm practices built around the missing island's expected return must cross a gap that another island's arrival has partly closed, so the absence is felt as a crossing rather than as a rescue. Local promise: the reader watches one crossing decided under a deadline nobody can read, and sees what it costs. Reason to exist without the culmination: the Book has its own question, its own choice and its own changed state, and depends on no culmination stage; the Book 12 culmination proposal is not adopted.",
+    "question": "When a neighbouring inhabited island drifts into reach for a season no one can time, can the communities cross to it without letting the crossing replace the place the absence still holds?",
+    "pressure": "The window is finite and unpredictable, so each crossing must be decided before it closes, while the missing island's claim stays open and nothing the window offers can settle it.",
+    "refs": [
+      {"kind": "series_node", "id": "en-migration-uncertainty"},
+      {"kind": "series_node", "id": "en-bond-maintenance"},
+      {"kind": "series_node", "id": "st-book-dual-question"},
+      {"kind": "series_question", "id": "q-missing-island-fate"},
+      {"kind": "book_element", "id": "asm-window"}
+    ],
+    "attribution": "agent_proposed",
+    "epistemic_status": "conditional"
+  },
+  "inherited": [
+    {
+      "id": "inh-fixed-world-rule",
+      "text": "Author constraint 1 in the Story Vision: the islands genuinely change geographical position. Book 5 keeps this intact: the window is a physical change of position, not a rumour or a perception.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "series_node", "id": "wr-genuine-migration"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "Agent contribution: the window must be shown as land that moves, so its unpredictability stays a world rule and does not become a plot device."
+    },
+    {
+      "id": "inh-fixed-unpredictable",
+      "text": "Author constraint 2 in the Story Vision: migrations are not currently predictable by the communities. Book 5 keeps the window's timing unknown to the communities and to the reader; no reading is offered that makes it schedulable.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "series_node", "id": "en-migration-uncertainty"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "Agent contribution: unpredictability is what turns each crossing into a decision under a deadline."
+    },
+    {
+      "id": "inh-fixed-practices",
+      "text": "Author constraint 3 in the Story Vision: communities have developed social and cultural practices around the migrations, named there as traveling markets, seasonal celebrations, shared craftsmanship and acts of generosity. Book 5 keeps these practices as the means by which people act.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "series_node", "id": "ae-domestic-craft-texture"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "Agent contribution: the Book tests the practices rather than replacing them with new institutions; any reinvented custom must grow out of these."
+    },
+    {
+      "id": "inh-fixed-missing-island",
+      "text": "Author constraint 4 in the Story Vision: one inhabited island has failed to return when expected. Book 5 keeps the absence as the reason the window matters and keeps the missing island's fate unsettled.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "Agent contribution: the absence is treated as an ongoing claim rather than a countdown to restoration."
+    },
+    {
+      "id": "inh-fixed-hope",
+      "text": "Author intention in the Story Vision: earned hope rather than predetermined victory, with wonder, warmth, belonging and consequential heroism. Book 5 keeps hope conditional on costly action and does not promise the island's return.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "series_node", "id": "rx-earned-hope"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "Agent contribution: the Book's choice is where hope is earned or spent, so its costs stay visible."
+    },
+    {
+      "id": "inh-fixed-twelve",
+      "text": "Author constraint 6 in the Story Vision: the target is a twelve-Book Series, capable of meaningful changes in emphasis. Book 5 is the fifth of twelve and may shift emphasis toward the proximity and bond layers without leaving the governing promise.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "Agent contribution: the Book sits between the early and late placements of the proposals and can carry the emphasis shift."
+    },
+    {
+      "id": "inh-earlier-primary-engine",
+      "text": "Assumed from Books 1 to 4: the failed return is already the primary engine. Proposals 1, 2 and 3 each place the unreturned island at Book 1 (their stage s1). Book 5 inherits the failed return as settled in the record; no content from Books 1 to 4 is quoted here.",
+      "refs": [
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s1"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s1"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s1"},
+        {"kind": "book_element", "id": "asm-earlier-books"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    },
+    {
+      "id": "inh-earlier-bond-practices",
+      "text": "Assumed from earlier Books: bond practices are already in play. The syntheses disagree on the start: proposal 3 places the first test at Books 2 to 4, and proposal 1 places bond maintenance at Books 4 to 9. Book 5 is safe under either only if the practices are visibly in use when it opens.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s3"},
+        {"kind": "book_element", "id": "asm-earlier-books"},
+        {"kind": "book_element", "id": "unr-bond-start"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    },
+    {
+      "id": "inh-earlier-proximity",
+      "text": "Assumed from earlier Books: shifting proximity has already rearranged distance. Proposal 1 places it from Book 2 and proposal 3 from Book 3. The window in Book 5 is a new configuration of an existing mechanism, not its first appearance.",
+      "refs": [
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "book_element", "id": "asm-earlier-books"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    },
+    {
+      "id": "inh-earlier-partial-explanation",
+      "text": "Unknown from the packet: whether partial explanation of the migrations has arrived before Book 5. Proposal 2 places it from Book 3 to Book 9. Book 5 tests for it and does not assume it.",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"},
+        {"kind": "series_question", "id": "q-migration-explicability"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "inh-earlier-consequences",
+      "text": "Assumed from earlier Books: choices made under incomplete understanding have carried costs forward. Proposal 2 places these consequences after partial explanation. Their content is not in the packet; Book 5 inherits them as open costs.",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s4"},
+        {"kind": "series_node", "id": "rx-consequential-choice"},
+        {"kind": "book_element", "id": "asm-earlier-books"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    }
+  ],
+  "engines": [
+    {
+      "id": "eng-proximity-window",
+      "text": "Engine: a neighbouring inhabited island comes into reach for a window of unknown length. Renewable pressure: proximity becomes a temporary asset that must be used or refused before it moves again, independent of any single plot line.",
+      "refs": [
+        {"kind": "series_node", "id": "en-migration-uncertainty"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "book_element", "id": "asm-window"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "condition": "A neighbouring inhabited island drifts within crossing reach while the missing island is still absent.",
+      "choice": "Whether to cross during the window, and what to carry across.",
+      "consequence": "Crossings and exchanges are compressed into the window, so the bond practices must be re-timed around a deadline that no community can read in advance.",
+      "changed_state": "The network of reach gains a temporary geometry that the routes must be re-fitted to; the old routes stop being the only routes.",
+      "new_possibility": "The window lets communities watch how a nearby island moves, a new reading of the migration pattern that feeds the explicability question without settling it."
+    },
+    {
+      "id": "eng-bond-renewal",
+      "text": "Engine: the traveling market and the seasonal celebration must be re-timed around a landing that was never planned. Renewal test: the custom renews here only if the re-fit yields an action family beyond the three the bond-maintenance node names; a re-fit that only repeats an earlier family does not renew it.",
+      "refs": [
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_node", "id": "thr-practices-tested"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s3"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+        {"kind": "book_element", "id": "asm-window"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "condition": "The window requires the market and the celebration to serve a second place, which the custom was not built to do.",
+      "choice": "Whether the custom follows the nearer island or keeps its place for the missing island.",
+      "consequence": "Practices adapt through the three families named in the bond-maintenance node: reaching out, keeping faith and repairing. Each is performed with less certainty about who will be there when it arrives.",
+      "changed_state": "One practice now serves two places, and the community must keep account of which obligation attaches to which place.",
+      "new_possibility": "A reinvented crossing custom may become a lasting practice if it survives the window's end."
+    },
+    {
+      "id": "eng-exhaustion-risk",
+      "text": "Engine (risk, placement open): the bond practices are at risk of exhaustion here. Under proposal 3 the families were first tested at Books 2 to 4, so Book 5 would run them again against a window nobody planned for; repairs can keep the customs running after they have stopped answering the absence.",
+      "refs": [
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s4"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_question", "id": "q-darkness-ceiling"},
+        {"kind": "book_element", "id": "asm-exhaustion-proposal"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "condition": "The window repeats the families within a short span, and no new reading of the missing island arrives to give the repairs a direction.",
+      "choice": "Whether to repair the custom in its old form, or let its form change without a new answer.",
+      "consequence": "Customs keep their form while their function as a response to the absence weakens; the practice begins to cover loss rather than express it.",
+      "changed_state": "The customs run on in form, and the risk is named on the record; it is neither realised nor placed."
+    },
+    {
+      "id": "eng-interpretive-opening",
+      "text": "Engine: the window gives one group a test case beside the vacancy, and rival readings of the missing island now predict different outcomes. Test: whether partial explanation has already arrived decides whether these readings are tested against evidence or only against each other.",
+      "refs": [
+        {"kind": "series_node", "id": "en-interpretation-opportunity"},
+        {"kind": "series_node", "id": "tr-rival-interpretations"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s2"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"},
+        {"kind": "series_question", "id": "q-migration-explicability"},
+        {"kind": "book_element", "id": "asm-earlier-books"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "condition": "The window places one group beside the vacancy, and competing readings of the disappearance can now be tested in different directions.",
+      "choice": "Whether to treat the vacancy as an opening for trade or as a debt owed to the missing island.",
+      "consequence": "Exchange terms move toward whoever claims the vacancy's trade, and the claim becomes a record others must answer.",
+      "changed_state": "A claim to the vacancy is on record, and the communities that refused it carry a grievance into later Books."
+    }
+  ],
+  "agents": [
+    {
+      "id": "agt-market-circuit",
+      "text": "Traveling markets run as a circuit whose landings were set around the migration cycle; the window forces some landings to be re-timed for a place the circuit did not plan to reach.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "Agent contribution: the circuit's schedule and landing pattern are invented here as the surface on which the bond engine is tested; the vision does not state them."
+    },
+    {
+      "id": "agt-kin-households",
+      "text": "Families keep friendships and ties across changing seas, and want those ties to survive when the places that held them move apart.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "Agent contribution: households are treated as collective holders of obligations; no individual character identity or commitment is created here."
+    },
+    {
+      "id": "agt-unpredictable-timing",
+      "text": "No community can schedule against the migrations, because they do not announce themselves; the window's timing binds every group that acts on it.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "series_node", "id": "wr-genuine-migration"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "Agent contribution: the constraint is applied to the window's length and to every reading of its cause."
+    },
+    {
+      "id": "agt-vacancy-claimants",
+      "text": "Groups that read the vacancy as an opening. Their motive is trade and advantage under the window, and their conduct is the one most directly tested by the generosity customs.",
+      "refs": [
+        {"kind": "series_node", "id": "en-interpretation-opportunity"},
+        {"kind": "book_element", "id": "asm-window"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    },
+    {
+      "id": "agt-near-island-community",
+      "text": "The neighbouring island's own community: its motives, customs and record are not established by the packet and are not created here. It constrains what any crossing can achieve.",
+      "refs": [
+        {"kind": "book_element", "id": "asm-window"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional"
+    }
+  ],
+  "choice": {
+    "id": "ch-window-use",
+    "text": "The consequential choice: how the communities use a window they did not plan and cannot keep, when the custom was built for a place that has not returned.",
+    "refs": [
+      {"kind": "book_element", "id": "asm-window"},
+      {"kind": "series_node", "id": "en-bond-maintenance"},
+      {"kind": "series_node", "id": "rx-consequential-choice"}
+    ],
+    "attribution": "agent_proposed",
+    "epistemic_status": "conditional",
+    "options": [
+      {
+        "id": "opt-follow-near-island",
+        "text": "Re-fit the traveling market and the seasonal celebration to the nearer island, and honour the missing island's place in words only.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "refs": [
+          {"kind": "series_node", "id": "en-bond-maintenance"}
+        ]
+      },
+      {
+        "id": "opt-hold-vacant-place",
+        "text": "Keep the custom bound to the missing island's old place: send word across the window but hold goods back, accepting fewer exchanges and a thinner circuit.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "refs": [
+          {"kind": "series_node", "id": "en-bond-maintenance"}
+        ]
+      },
+      {
+        "id": "opt-split-custom",
+        "text": "Split the custom: one part crosses the window to the nearer island, and another stays attached to the vacant place, carried by households that agree to keep both obligations.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "refs": [
+          {"kind": "book_element", "id": "asm-window"}
+        ]
+      },
+      {
+        "id": "opt-claim-vacancy",
+        "text": "Take up the vacancy's trade under cover of the window, serving some communities and leaving a grievance that others will carry.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "refs": [
+          {"kind": "series_node", "id": "en-interpretation-opportunity"}
+        ]
+      }
+    ],
+    "chosen_option_id": "opt-split-custom",
+    "costs_kept_visible": [
+      {
+        "id": "cost-thin-crossings",
+        "text": "The window is short, so splitting the custom halves the crossings that would otherwise be made in it; each remaining crossing carries more weight and more risk.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "refs": [
+          {"kind": "book_element", "id": "asm-window"}
+        ]
+      },
+      {
+        "id": "cost-vacant-grievance",
+        "text": "Households that keep the vacant place may read the split as a partial abandonment of the missing island; that reading is kept on the record, not resolved.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "refs": [
+          {"kind": "book_element", "id": "asm-window"},
+          {"kind": "book_element", "id": "dec-darkness"}
+        ]
+      },
+      {
+        "id": "cost-circuit-thinning",
+        "text": "The traveling circuit runs without its full route for the season, which lowers the trade that the smaller communities on the old route depended on.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "refs": [
+          {"kind": "book_element", "id": "asm-window"}
+        ]
+      }
+    ],
+    "transformation": {
+      "id": "ch-split-transform",
+      "text": "The custom changes from one practice bound to one place into a practice that serves two places at once, and the communities carry an open account of which obligation attaches to which place.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "refs": [
+        {"kind": "book_element", "id": "asm-window"}
+      ]
+    }
+  },
+  "local_resolution": [
+    {
+      "id": "loc-crossing-question",
+      "text": "The Book's own question, whether the communities cross and what the crossing costs, closes within Book 5 with a decided crossing and its costs visible. The closure is not a restored route and not a settlement of the missing island's fate.",
+      "refs": [
+        {"kind": "book_element", "id": "dec-book-autonomy"},
+        {"kind": "book_element", "id": "ch-window-use"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": true
+    },
+    {
+      "id": "loc-custom-state",
+      "text": "At the Book's end the split custom is in effect, with an open account of which obligation attaches to which place.",
+      "refs": [
+        {"kind": "book_element", "id": "ch-split-transform"},
+        {"kind": "book_element", "id": "asm-window"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": true
+    },
+    {
+      "id": "loc-renewal-test",
+      "text": "The renewal test for the bond practice closes within Book 5 as renewed: the split custom produces an action family beyond the three the bond-maintenance node names. The exhaustion risk stays open.",
+      "refs": [
+        {"kind": "book_element", "id": "eng-bond-renewal"},
+        {"kind": "book_element", "id": "eng-exhaustion-risk"},
+        {"kind": "book_element", "id": "asm-window"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": true
+    },
+    {
+      "id": "loc-series-fate",
+      "text": "The fate of the missing island stays open at the Book's end; no crossing settles whether it returns.",
+      "refs": [
+        {"kind": "book_element", "id": "dec-fate"},
+        {"kind": "series_question", "id": "q-missing-island-fate"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false
+    },
+    {
+      "id": "loc-explanation",
+      "text": "The explanation of the migrations stays partial at the Book's end; the window's readings are evidence, not a theory.",
+      "refs": [
+        {"kind": "book_element", "id": "dec-explicability"},
+        {"kind": "series_question", "id": "q-migration-explicability"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false
+    },
+    {
+      "id": "loc-vacancy-claim",
+      "text": "The claim to the vacancy is recorded but not adjudicated, so the grievance carries forward as an open account.",
+      "refs": [
+        {"kind": "book_element", "id": "asm-window"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false
+    }
+  ],
+  "series_consequences": [
+    {
+      "id": "cons-keep-proximity",
+      "text": "Keep: proposal 1 stage s2 (range 2 to 6) and proposal 3 stage s3 (range 3 to 8) both place shifting proximity across Book 5. The window keeps proximity a renewable pressure rather than a settled geography, and this Book does not fix a standing route. Renewal test for the migration mechanism: it renews here because the window is a new configuration, not a repetition of the missing island's absence.",
+      "refs": [
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "series_node", "id": "en-migration-uncertainty"},
+        {"kind": "book_element", "id": "asm-proposals-noncanonical"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "preserves"
+    },
+    {
+      "id": "cons-test-bonds",
+      "text": "Test: proposal 1 stage s3 (range 4 to 9) and proposal 3 stage s2 (range 2 to 4) place bond practices across this Book, with different starts. The Book tests whether the custom re-fits and renews; if the re-fit only repeats an earlier family, the test fails here and the bond engine is not renewed.",
+      "refs": [
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s3"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "book_element", "id": "asm-proposals-noncanonical"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "complicates"
+    },
+    {
+      "id": "cons-exhaustion-open",
+      "text": "Leave open: proposal 1 stage s4, the conditional exhaustion of the bond practices, has no placement. Book 5 names the risk and makes it testable, but does not place the exhaustion. Grievance from the split custom is one route by which consequences could darken; the ceiling is the author's to set.",
+      "refs": [
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s4"},
+        {"kind": "series_question", "id": "q-darkness-ceiling"},
+        {"kind": "book_element", "id": "asm-exhaustion-proposal"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "complicates"
+    },
+    {
+      "id": "cons-test-explanation",
+      "text": "Test: proposal 2 stage s3 (partial explanation, range 3 to 9) and stage s4 (consequences after s3). The Book tests whether partial explanation has arrived. The window's readings may add evidence without explaining the cause, which risks the over-explanation that the genre interaction warns against.",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s4"},
+        {"kind": "series_question", "id": "q-migration-explicability"},
+        {"kind": "series_node", "id": "g-mystery"},
+        {"kind": "book_element", "id": "dec-explicability"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "complicates"
+    },
+    {
+      "id": "cons-leave-withheld-open",
+      "text": "Leave open: proposal 2 stage s5, explanation withheld for part of the cause, has no placement. Book 5 neither withholds nor reveals the cause, and the fate question stays open.",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s5"},
+        {"kind": "series_question", "id": "q-missing-island-fate"},
+        {"kind": "book_element", "id": "dec-fate"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "preserves"
+    },
+    {
+      "id": "cons-held-record-test",
+      "text": "Test: proposal 3 stage s4 (held account, range 5 to 9, basis proposed) first becomes possible in this Book, as the earliest placement in its range. Book 5 may leave a first record of which obligations attach to which place; it does not form an account, and the culmination the stage feeds is not adopted.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4"},
+        {"kind": "book_element", "id": "ch-window-use"},
+        {"kind": "book_element", "id": "asm-proposals-noncanonical"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes"
+    },
+    {
+      "id": "cons-stranded-closed",
+      "text": "Keep closed: proposal 3 stage s5, the stranded people's own record (range 9 to 11, basis proposed), is not opened in Book 5. No record from the stranded people reaches the communities here.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"},
+        {"kind": "book_element", "id": "asm-proposals-noncanonical"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "preserves"
+    },
+    {
+      "id": "cons-inheritance",
+      "text": "Inheritance for later Books: the split custom becomes an existing practice that later Books must keep, retire or re-split, and the grievance becomes a record that later choices may cite. Both change the bond and interpretation engines from Book 6 forward.",
+      "refs": [
+        {"kind": "book_element", "id": "ch-window-use"},
+        {"kind": "book_element", "id": "eng-bond-renewal"},
+        {"kind": "book_element", "id": "eng-interpretive-opening"},
+        {"kind": "book_element", "id": "asm-window"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes"
+    }
+  ],
+  "later_possibilities": [
+    {
+      "id": "pos-explanation-extension",
+      "text": "Later Books may extend the partial explanation from the window's readings, so that proposal 2 stage s3 can be placed without this Book settling its extent.",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"},
+        {"kind": "series_question", "id": "q-migration-explicability"},
+        {"kind": "book_element", "id": "dec-explicability"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled"
+    },
+    {
+      "id": "pos-held-account",
+      "text": "A held account of what is owed, drawn from this Book's open record of which obligations attach to which place, becomes possible for the stage that proposal 3 places at Books 5 to 9. It is not created here.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4"},
+        {"kind": "book_element", "id": "ch-window-use"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "kind": "enabled"
+    },
+    {
+      "id": "pos-reversed-exhaustion",
+      "text": "A later Book can reverse the exhaustion risk by pairing repair with a new reading of the missing island, which would show that the families still answer the absence.",
+      "refs": [
+        {"kind": "book_element", "id": "asm-exhaustion-proposal"},
+        {"kind": "series_node", "id": "en-bond-maintenance"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "kind": "enabled"
+    },
+    {
+      "id": "pos-full-restoration",
+      "text": "A return to the pre-window routes unchanged is closed by this Book: the split custom and the recorded claim cannot be unmade by Book 5's choices.",
+      "refs": [
+        {"kind": "book_element", "id": "ch-window-use"},
+        {"kind": "book_element", "id": "asm-window"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "closed"
+    },
+    {
+      "id": "pos-stranded-early",
+      "text": "An early channel to the stranded people, which proposal 3 places at Books 9 to 11, is closed for Book 5: the window does not carry a message to them.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"},
+        {"kind": "book_element", "id": "asm-proposals-noncanonical"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "closed"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "asm-series-shape",
+      "text": "The Series has twelve Books, and this is Book 5; the placements in the proposals are read against that count.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "Agent contribution: the count locates placements only and does not set the Book's internal pacing.",
+      "reversal": null
+    },
+    {
+      "id": "asm-earlier-books",
+      "text": "Books 1 to 4 are assumed to be authored Books whose record is consistent with the Series placements cited here. No content from them is in the packet.",
+      "refs": [],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "reversal": "Reverses if Books 1 to 4 are authored with a record that contradicts the placements cited here for the primary engine, proximity, bonds or partial explanation; the inherited elements would then need rewriting."
+    },
+    {
+      "id": "asm-window",
+      "text": "The window is a working device: a neighbouring inhabited island comes within crossing reach for a season whose exact length the communities cannot predict. It is not a settled migration of any specific island.",
+      "refs": [],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "reversal": "Reverses if the author fixes migration timing so that no short window can occur, or requires the window's length to be knowable in advance, which would remove the unpredictability constraint."
+    },
+    {
+      "id": "asm-exhaustion-proposal",
+      "text": "The bond practices can exhaust: repair that repeats without a new reading stops answering the absence. This is proposal 1 stage s4, which the cited items do not state as a recorded outcome.",
+      "refs": [
+        {"kind": "book_element", "id": "asm-window"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "reversal": "Reverses if a later Book records repairs that keep answering the absence after repetition, which would show the risk is not structural."
+    },
+    {
+      "id": "asm-proposals-noncanonical",
+      "text": "The three Series syntheses are noncanonical and disagree on some placements; this Book reads them as alternatives and accepts none of them.",
+      "refs": [],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "reversal": "Reverses when the Series owner records one synthesis's placements as canonical; until then the alternatives stand."
+    },
+    {
+      "id": "asm-no-book-source",
+      "text": "No author-written source exists for Book 5. The placeholder record grounds nothing, so every Book-level detail here is a working proposal.",
+      "refs": [],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "reversal": "Reverses when an author-written Book 5 source is supplied; until then no detail here is author material."
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "alt-voyage-book",
+      "text": "Book 5 as a voyage beyond known routes, with the window used to widen the map.",
+      "title": "Book 5 as a voyage beyond routes",
+      "status": "hypothetical",
+      "rationale": "Would detach the Book from the bonds it must test, against the warm-belonging promise and the scale-with-intimacy node. Not taken.",
+      "refs": [
+        {"kind": "series_node", "id": "g-exploration-adventure"},
+        {"kind": "series_node", "id": "rx-scale-with-intimacy"},
+        {"kind": "series_node", "id": "tr-voyage-beyond-routes"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical"
+    },
+    {
+      "id": "alt-early-exhaustion",
+      "text": "Book 5 as the place where bond exhaustion is placed outright.",
+      "title": "Place the exhaustion in this Book",
+      "status": "hypothetical",
+      "rationale": "Would turn the open risk of proposal 1 stage s4 into a placed outcome here. Not taken: that proposal leaves its placement open and the owner has not decided it.",
+      "refs": [
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s4"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical"
+    },
+    {
+      "id": "alt-early-record",
+      "text": "Book 5 as the place where the stranded people's record first reaches the communities.",
+      "title": "Open the stranded record early",
+      "status": "hypothetical",
+      "rationale": "Would move proposal 3 stage s5 (range 9 to 11) into Book 5. Not taken: it lies below the stage's range and would make the culmination's channel an intermediate event.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "unr-no-book-source",
+      "text": "No author-written source exists for Book 5. Scenes, characters, names, sequence, tone and the window's duration are unestablished; every Book-level detail here is a working proposal.",
+      "refs": [],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "unr-earlier-books",
+      "text": "Books 1 to 4 are not in the packet; the inherited elements rest on the Series proposals and the Series architecture alone.",
+      "refs": [],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "unr-bond-start",
+      "text": "The syntheses disagree on when bond practices first become available: proposal 3 gives Books 2 to 4, and proposal 1 gives Books 4 to 9. Which placement governs is not decided.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s3"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "unr-exhaustion-placement",
+      "text": "The placement of the bond exhaustion risk (proposal 1 stage s4) is open. This Book names and tests the risk but cannot place it.",
+      "refs": [
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s4"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "unr-ring-boundary",
+      "text": "Which ring Book 5 belongs to in the widening-rings structure is unknown: ring boundaries and Book counts per ring are not set.",
+      "refs": [
+        {"kind": "series_node", "id": "st-widening-rings"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "unr-viewpoint",
+      "text": "The viewpoint organization is open. This Book's agents are collective, which does not settle whether a single, linked or ensemble viewpoint carries the window.",
+      "refs": [
+        {"kind": "series_question", "id": "q-viewpoint-organization"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "unr-counterpart-community",
+      "text": "The missing island's own community as a counter-perspective is a possibility only, and it requires an author decision. This Book does not use it.",
+      "refs": [],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "unr-partial-explanation-state",
+      "text": "Whether partial explanation arrived before Book 5 is unknown from the packet; the explanation test in this Book depends on it.",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "unr-window-length",
+      "text": "The window's length and frequency are not set. The Series keeps migrations unpredictable, so no length is given here, and the cost and renewal tests inherit that gap.",
+      "refs": [
+        {"kind": "series_node", "id": "wr-genuine-migration"},
+        {"kind": "book_element", "id": "asm-window"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    }
+  ],
+  "open_author_decisions": [
+    {
+      "id": "dec-fate",
+      "text": "Author decision: whether the missing island is lost for good or returns, and whether earned hope includes some form of return. Book 5 keeps the fate open and does not foreclose either answer.",
+      "refs": [
+        {"kind": "series_node", "id": "thr-series-question"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 0,
+      "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998"
+    },
+    {
+      "id": "dec-explicability",
+      "text": "Author decision: how far the migrations are explained by the end of the Series, and how much of the window's reading Book 5 may offer as evidence. Book 5 keeps explanation partial.",
+      "refs": [
+        {"kind": "series_node", "id": "thr-series-question"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 1,
+      "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be"
+    },
+    {
+      "id": "dec-darkness",
+      "text": "Author decision: how dark the costs of the split custom and the window may become (lasting harm, broken customs, deaths) while keeping the warm, hopeful promise. Book 5 makes costs visible without setting the ceiling.",
+      "refs": [
+        {"kind": "series_node", "id": "rx-consequential-choice"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 4,
+      "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2"
+    },
+    {
+      "id": "dec-book-autonomy",
+      "text": "Author decision: whether this Book must close its own local question or may end on an open turn of the series question. The Book's local closure depends on the answer.",
+      "refs": [
+        {"kind": "series_node", "id": "st-book-dual-question"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 3,
+      "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626"
+    }
+  ],
+  "typed_edges": [
+    {
+      "id": "edg-window-pressures-bonds",
+      "source": "eng-proximity-window",
+      "target": {"kind": "book_element", "id": "eng-bond-renewal"},
+      "dependency": "pressures",
+      "function": "The window compresses the timing the bond practices depend on, so proximity presses the custom's re-fit."
+    },
+    {
+      "id": "edg-bonds-sets-up-exhaustion",
+      "source": "eng-bond-renewal",
+      "target": {"kind": "book_element", "id": "eng-exhaustion-risk"},
+      "dependency": "sets_up",
+      "function": "Repeated re-fitting sets up the repair-without-answer risk if no new reading arrives."
+    },
+    {
+      "id": "edg-interp-pressures-choice",
+      "source": "eng-interpretive-opening",
+      "target": {"kind": "book_element", "id": "ch-window-use"},
+      "dependency": "pressures",
+      "function": "The rival readings and the vacancy's opening press the choice toward trade or debt."
+    },
+    {
+      "id": "edg-choice-transforms-custom",
+      "source": "ch-window-use",
+      "target": {"kind": "book_element", "id": "ch-split-transform"},
+      "dependency": "transforms",
+      "function": "The split choice turns a place-bound custom into a custom serving two places."
+    },
+    {
+      "id": "edg-choice-pays-off-bonds",
+      "source": "ch-window-use",
+      "target": {"kind": "book_element", "id": "inh-earlier-bond-practices"},
+      "dependency": "pays_off",
+      "function": "The split custom pays off the bond practices assumed to be in play from earlier Books."
+    },
+    {
+      "id": "edg-proximity-depends-window",
+      "source": "eng-proximity-window",
+      "target": {"kind": "book_element", "id": "asm-window"},
+      "dependency": "depends_on",
+      "function": "The proximity engine depends on the working window assumption."
+    },
+    {
+      "id": "edg-proximity-sets-up-window",
+      "source": "inh-earlier-proximity",
+      "target": {"kind": "book_element", "id": "eng-proximity-window"},
+      "dependency": "sets_up",
+      "function": "Proximity already rearranging distance sets up the window as a new configuration."
+    },
+    {
+      "id": "edg-claim-contradicts-faith",
+      "source": "eng-interpretive-opening",
+      "target": {"kind": "book_element", "id": "eng-bond-renewal"},
+      "dependency": "contradicts",
+      "function": "Claiming the vacancy's trade contradicts the keep-faith family's refusal to treat the absence as available."
+    },
+    {
+      "id": "edg-primary-sets-up-bonds",
+      "source": "inh-earlier-primary-engine",
+      "target": {"kind": "book_element", "id": "eng-bond-renewal"},
+      "dependency": "sets_up",
+      "function": "The failed return, assumed settled from earlier Books, sets up the bond re-fit."
+    },
+    {
+      "id": "edg-consequences-press-choice",
+      "source": "inh-earlier-consequences",
+      "target": {"kind": "book_element", "id": "ch-window-use"},
+      "dependency": "pressures",
+      "function": "Costs carried from earlier choices press the present choice."
+    },
+    {
+      "id": "edg-crossing-depends-autonomy",
+      "source": "loc-crossing-question",
+      "target": {"kind": "book_element", "id": "dec-book-autonomy"},
+      "dependency": "depends_on",
+      "function": "The Book's local closure depends on the author's decision about local closure."
+    },
+    {
+      "id": "edg-fate-depends-decision",
+      "source": "loc-series-fate",
+      "target": {"kind": "book_element", "id": "dec-fate"},
+      "dependency": "depends_on",
+      "function": "The open fate depends on the author's decision about loss or return."
+    },
+    {
+      "id": "edg-exhaustion-presses-darkness",
+      "source": "cons-exhaustion-open",
+      "target": {"kind": "series_question", "id": "q-darkness-ceiling"},
+      "dependency": "pressures",
+      "function": "Exhaustion and grievance press the darkness question without setting its ceiling."
+    },
+    {
+      "id": "edg-explanation-test-depends",
+      "source": "cons-test-explanation",
+      "target": {"kind": "book_element", "id": "dec-explicability"},
+      "dependency": "depends_on",
+      "function": "The explanation test depends on the author's decision on how far explanation goes."
+    },
+    {
+      "id": "edg-held-record-sets-up-stage",
+      "source": "pos-held-account",
+      "target": {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4"},
+      "dependency": "sets_up",
+      "function": "The open record sets up the proposed held-account stage without fulfilling it."
+    }
+  ]
+}
