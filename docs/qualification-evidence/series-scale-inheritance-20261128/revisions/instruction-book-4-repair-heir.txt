@@ -1,0 +1,5 @@
+Repair Book 4 on one grounding error that the independent creative critic found. This is a hypothetical working change, not an author decision.
+
+The closure lr-heir-named rests on a Book 2 household whose debt passes to a child. The accepted Book 2 record names no household, no child and no debt; its only basis is a hypothetical assumption. Make that closure unresolved: its epistemic_status is unresolved and its closure is false, and the unresolved question is stated in its text. Do not cite any Book 2 household, child or debt. The held-debt institution stands without this closure.
+
+Keep every other element unchanged, including the sunset question, which stays unresolved. Do not add any citation to Book 1 or Book 2 that this repair does not require. The creative proposals this revision engages are unchanged.

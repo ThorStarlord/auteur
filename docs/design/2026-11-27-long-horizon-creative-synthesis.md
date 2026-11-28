@@ -475,3 +475,24 @@ A change to a placeholder still changes the Book's own source fingerprint, so a 
 - Whether a creative proposal ever becomes an author-adopted commitment. The owner keeps proposals noncanonical; adoption is an author action that this increment does not add.
 - Deliberate replacement as distinct from accidental release. The owner reports `released`; a stated reason in the instruction is the only current evidence of intent.
 - Relevance selection. The caller names the proposal references a Book needs; an automatic selector is not built.
+
+### 15.5 Independent review: findings repaired and findings recorded (2026-11-28)
+
+An independent implementation review of commit `abf788ff` reported one blocker, two majors and twelve minors. The repairs in `0024ac61` are:
+
+- Blocker: the Studio mentor disclosed a placeholder as author working material and listed it as an author-directed intention. The mentor now excludes placeholders from working disclosure and intentions, and refuses a placeholder as focus. Design D3's label `operator_construction_placeholder` is now emitted on the Book packet. It is added to the packet only, so the source fingerprint and existing Books are unchanged.
+- Major: a predecessor that changed between a revision's completion and its application was not rechecked at apply. Apply now refuses it.
+- Major: the placeholder wiring in the Book read path had no test. A develop test now covers it.
+- Minor: a typed edge may target only a Book element or a Series node (the instruction's rule). A carried proposal or predecessor record is refused as a dependency target.
+- Minor: the stored set body is verified against its digest on read.
+- Minor: setting a placeholder's intention status is refused before any write (it previously wrote, then failed).
+
+Recorded, not repaired in this increment (each is a limit, not a violation of the decisions above):
+
+- Revision identity: `_BOOK_REVISION_SYSTEM` changed in place, so every new revision and withdraw request has a new identity. Stored requests are unaffected. Only the develop instruction is versioned (D4). A later revision instruction should carry its own version.
+- Lineage location: D5 says the projection is stored in the review; it is stored in the revision's lineage entry in `current.json`, and it covers all three carried kinds rather than creative proposals alone.
+- Predecessor currentness: `_freshness` compares only the Series and source fingerprints, so an accepted Book citing a superseded predecessor reports `ready`. Completion and apply refuse a changed predecessor, but acceptance does not track it afterwards.
+- Provenance is not transitive: a claim grounded in a predecessor element is reported as `prior_book_record` even when that element was grounded only in a placeholder.
+- Dependency cycles between creative proposals are accepted. The design does not forbid them.
+- Rollback boundary: a canvas item carrying `source_authority` cannot be loaded by code from before this increment (the model forbids extra fields), and a Book citing `creative_proposal` or `prior_book_element` is refused by that code. Rolling back past this increment requires removing those records first.
+- Some Series-level and Studio tests are wording assertions that fail identically on `origin/main`; they are not caused by this increment.

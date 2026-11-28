@@ -1,0 +1,17 @@
+Reconsider Book 2 under the provisional configuration C, in its restrained form. This is a hypothetical working change to develop and test, not an author decision, and it does not choose an accepted ending.
+
+1. Cite Book 1's recorded shared-cost debt (tf-observance-to-debt) as inherited. The gap's share of goods is a payment on that debt.
+2. Give the shared goods a recipient: a carrier takes them along a different route, which exists because the reach has changed.
+3. Make the carrier a role with a cost beyond what the ledger requires.
+4. Add a non-closing late turn: the relay returns a small object in a notation no one in the Book reads. It answers the goods and carries no place, timing or account.
+5. Leave the sender open between people with contact and a community keeping its own gap. The Book does not choose between them.
+6. Record the reply's first readings in public without splitting practice.
+7. Keep the choice cl-kept-place closed. Mark the reply as reopening the meaning of that choice, not its outcome.
+8. Revise lp-book12-setup so that Book 12 is not announced as the payoff. Keep only that the reserved place may later be seated.
+9. Keep the notation undeciphered. Add no cairn match, clue or inquiry frame.
+10. Cite the Book 1 observances performed toward the absent island as the origin of the reserved place. Do not cite the stopped recitation, which the Book 1 record does not stage.
+11. Record as unresolved items, each with epistemic_status unresolved, two author questions: whether the reply has a sender with contact, and whether Book 2 may end on its open turn. Do not use open_author_decisions for them.
+
+Keep unchanged: the function question and pressure; the four options and the chosen marked gap; the three costs; transform-kept-place; cl-kept-place's closure as stated; cl-cause and cl-fate as unresolved; the wording "not known to be returning"; sc-earned-hope-open, sc-darkness-open and sc-no-partial-explanation; the Story Vision constraints as stated; the statement that no author-written source exists. Households remain a collective motive-holder.
+
+The creative proposals this revision engages are d-ctg, d-gap, d-drf, d-bnd, d-led, d-isl, d-rdg, d-hope, d-isl-fate, d-isl-rtn, d-rec and d-hom. Cite each only on an element whose text actually engages it.

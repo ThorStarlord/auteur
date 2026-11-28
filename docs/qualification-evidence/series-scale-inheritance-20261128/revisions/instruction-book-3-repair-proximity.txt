@@ -1,0 +1,7 @@
+Repair Book 3 on an internal contradiction and on decorative citations that the independent creative critic found. This is a hypothetical working change, not an author decision.
+
+The contradiction: the assumption asm-b3-proximity-from-book3 says that proximity begins to shift in Book 3, and in the same assumption it treats Book 1's overnight shift as the first rearrangement of adjacency. Resolve it in favour of the accepted record: proximity first changes in Book 1, in the overnight shift. Cite the Book 1 element that stages that shift (find it in the prior_books elements in the packet). Book 3 then builds on that change and does not claim to begin it. Replace the assumption's wording and its reversal accordingly.
+
+The decorative citations: where a citation to Book 1 or Book 2 is used by no event, choice, cost or closure staged in this Book, remove that citation, or mark the element as not depending on it. The critic named inh-kept-place-b3 (a citation to Book 2's marked gap that Book 3 never uses afterwards) and Book 1's open-entry citation as unused. Check each and act on each.
+
+Keep the crossing, the cairn, the season limit and the other elements unchanged. The creative proposals this revision engages are unchanged.
