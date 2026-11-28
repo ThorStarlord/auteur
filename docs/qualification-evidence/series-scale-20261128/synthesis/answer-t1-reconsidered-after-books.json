@@ -1,0 +1,181 @@
+{
+  "schema_version": 2,
+  "trajectory": [
+    {
+      "book": 1,
+      "horizon": "existing_book",
+      "development": "Primary engine (Working Book record, Book 1, E9): one inhabited island does not return within its expected cycle, so the one trusted regularity fails for it. Book 1 supplies the break and its first costs.",
+      "becomes_available": "The trusted regularity that every known inhabited island has reappeared within its expected migration cycle (E4, Story Vision excerpt, which is truncated).",
+      "changes": "Turns the regularity from a premise into a question the communities must answer (E14). The first response has to go through existing customs, so the practices carry the first cost (E15).",
+      "basis": "recorded",
+      "evidence": ["E9", "E14", "E15", "E4"],
+      "quote": "Primary engine (series engine en-unreturned-island) enters its first development in Book 1."
+    },
+    {
+      "book": 2,
+      "horizon": "existing_book",
+      "development": "Bond-keeping becomes a costed choice: Book 2 is the first Book in which a gathering must be performed with a marked gap (E29). The absent island's customary place is what the gap keeps (E18, E31).",
+      "becomes_available": "The failed return of stage s1 is the condition: the communities decide what the island's customary place means in the gathering season after its expected return has passed (E18).",
+      "changes": "The bond practices stop being a stable custom and carry an absence's cost (E29). The first reach that shrinks is registered as a cost, while its wider consequences for routes and voyages are not closed (E20). The marked gap is a form later Books can inherit, reframe or give up (E31).",
+      "basis": "recorded",
+      "evidence": ["E29", "E18", "E20", "E31"],
+      "quote": "this is the first Book in which a gathering must be performed with a marked gap"
+    },
+    {
+      "book": null,
+      "horizon": "proposed_book",
+      "development": "Proposed, conditional: if the shrinking reach carries into routes and voyages, its fuller effect, which Book 2 leaves open, is staged in Books 3 to 4. Not stated in any cited Book record.",
+      "becomes_available": "The first registered reach shift in Book 2 (stage s2, E20), whose wider consequences are not closed there.",
+      "changes": "Would test whether traveling markets' routes stop lining up with the islands (E17), a dependence the Book 2 record names but does not resolve. The range is this reading's proposal; the Book 2 record says only Book 3 or later (E30).",
+      "basis": "proposed",
+      "evidence": ["E20", "E30", "E17"],
+      "quote": "its wider consequences for routes and voyages are not closed here",
+      "placement": {"kind": "range", "first": 3, "last": 4}
+    },
+    {
+      "book": 5,
+      "horizon": "existing_book",
+      "development": "A neighbouring inhabited island comes into reach for a window of unknown length (E36). The warm practices built around the missing island's expected return must cross a gap that this arrival has partly closed (E37).",
+      "becomes_available": "The marked gap that stage s2 leaves the practices carrying, and a window that is a new configuration rather than a repetition of the absence (E35).",
+      "changes": "Keeps proximity a renewable pressure rather than a settled geography, and fixes no standing route (E35). Keeps the window's timing unknown to the communities and to the reader (E38).",
+      "basis": "recorded",
+      "evidence": ["E36", "E37", "E35", "E38"],
+      "quote": "a neighbouring inhabited island comes into reach for a window of unknown length"
+    },
+    {
+      "book": 12,
+      "horizon": "existing_book",
+      "development": "Communities currently within reach of one another can change from one season to the next, and they keep the traveling market and the seasonal celebration as customary forms, with the motive of keeping faith with the absent (E39).",
+      "becomes_available": "Unpredictable migrations keep rearranging distance and adjacency (E1), so reach is not a settled condition for the communities.",
+      "changes": "Makes seasonal reach a condition the customary institutions must work within (E39). Book 12 rests on one excerpted element, and the coverage record reports truncated listings (E40).",
+      "basis": "recorded",
+      "evidence": ["E39", "E1", "E40"],
+      "quote": "whether a community is within reach can change from one season to the next"
+    },
+    {
+      "book": null,
+      "horizon": "proposed_book",
+      "development": "Proposed, conditional: if migration variation keeps arriving faster than the adapted practices can repair, the repeated action families may stop answering the disappearance. Not stated in the cited items as a Book event.",
+      "becomes_available": "The seasonal reach changes of stage s5 and the repeated action families of reaching out, keeping faith and repairing (E2).",
+      "changes": "Would make the practices' answer to the absence depend on the pace of variation. The record states only that the disappearance tests whether those practices can adapt (E2).",
+      "basis": "proposed",
+      "evidence": ["E2", "E39"],
+      "quote": "The disappearance tests whether those practices can adapt",
+      "placement": {"kind": "after", "stage": "s5"}
+    }
+  ],
+  "relations": [
+    {
+      "kind": "prerequisite",
+      "between": ["s1", "s2"],
+      "dependence": "causal",
+      "reason": "The costed, marked-gap form of bond-keeping in Book 2 cannot occur without the Book 1 break; the gap is the absent island's place (E9, E23).",
+      "evidence": ["E9", "E23"],
+      "quote": "the traveling market and the seasonal celebration must be performed with the gap in them"
+    },
+    {
+      "kind": "enables",
+      "between": ["d3", "d1"],
+      "dependence": "causal",
+      "reason": "The only reach change Book 1 stages is the absence itself, so the failed return is the first staged form of shifting proximity. Other islands still migrate in the world but are not staged as rearrangement there (E8).",
+      "evidence": ["E8"],
+      "quote": "The only change in who can reach whom that Book 1 stages is the absence itself"
+    },
+    {
+      "kind": "complicates",
+      "between": ["d1", "d2"],
+      "dependence": "causal",
+      "reason": "Traveling markets depend on routes, and Book 2 registers a reach that a gathering relied on has changed, so the routes may no longer line up with the islands (E17, E24).",
+      "evidence": ["E17", "E24"],
+      "quote": "the routes a market depends on may no longer line up with where the islands are"
+    },
+    {
+      "kind": "complicates",
+      "between": ["d3", "d2"],
+      "dependence": "causal",
+      "reason": "Book 2 records the marked gap as taking shared space and goodwill that other gatherings use, so the bonds must carry an absence's cost. Which communities bear that cost is not stated in the cited items (E28, E32).",
+      "evidence": ["E28", "E32"],
+      "quote": "the marked gap takes shared space and goodwill that other gatherings use"
+    },
+    {
+      "kind": "enables",
+      "between": ["d1", "d2"],
+      "dependence": "causal",
+      "reason": "In Book 5 a neighbour's arrival partly closes the gap the bond practices must cross, so proximity is what makes the crossing possible (E37).",
+      "evidence": ["E37"],
+      "quote": "must cross a gap that another island's arrival has partly closed"
+    },
+    {
+      "kind": "preparation",
+      "between": ["s5", "s6"],
+      "dependence": "sequential_only",
+      "reason": "Book 12's seasonal change in reach is the condition the proposed decline would test. The decline is proposed and is not recorded in any Book (E39).",
+      "evidence": ["E39"],
+      "quote": "whether a community is within reach can change from one season to the next"
+    }
+  ],
+  "culmination": null,
+  "alternative_paths": [
+    {
+      "ordering": "Condition change rather than reorder: the island returns, which Book 1 leaves undecided, and the return would come after the Book 2 costing.",
+      "effect": "Would close the marked gap that Book 2 and Book 5 depend on. Book 1's first response and Book 2's costed practice would remain the communities' own record; the return itself is not stated in the cited items.",
+      "viability": "unresolved",
+      "evidence": ["E9", "E29"],
+      "quote": "it does not decide whether the island can still return"
+    },
+    {
+      "ordering": "Reorder inside Book 2: the reach shrink is staged before the marked gap is costed, so the routes change before the custom is costed.",
+      "effect": "Would reverse the Book 2 pairing of costing and first shift, which the record states together, so the route dependence (E17) would come before the bond cost.",
+      "viability": "weakened",
+      "evidence": ["E24", "E29"],
+      "quote": "one reach that a gathering relied on has changed"
+    },
+    {
+      "ordering": "Hold the fuller reach effect out of Books 3 and 4, so proximity's next staged development is the Book 5 window.",
+      "effect": "Leaves Books 3 and 4 without a reach development, and keeps Book 5 as the first renewable window after the Book 2 shift (E35).",
+      "viability": "viable",
+      "evidence": ["E30", "E35"],
+      "quote": "leaves its fuller effect to Book 3 or later"
+    }
+  ],
+  "opportunities": [
+    {
+      "text": "The traveling market is where the absence and a changed reach meet: its routes may stop lining up while the gap is performed in the same custom, a combination neither development makes alone (E17, E23).",
+      "between": ["d1", "d2", "d3"],
+      "evidence": ["E17", "E23"],
+      "quote": "the routes a market depends on may no longer line up with where the islands are"
+    },
+    {
+      "text": "The absence can be felt through a crossing, because a neighbour's arrival partly closes the gap the practices carry (E37, E36).",
+      "between": ["d1", "d2", "d3"],
+      "evidence": ["E37", "E36"],
+      "quote": "so the absence is felt as a crossing rather than as a rescue"
+    },
+    {
+      "text": "Inferred from E39: communities currently in reach may keep faith with the absent while reach changes by season, so the faith is kept by whoever is near rather than by the island itself.",
+      "between": ["d1", "d2"],
+      "evidence": ["E39"],
+      "quote": "keep the traveling markets and celebrations alive and keep faith with the absent"
+    }
+  ],
+  "reader_experience": "Reader knowledge by Book 1: one inhabited island failed to return and no cause is given (E9, Working Book). By Book 2 the reader also knows the absence is a gap a gathering must perform (E29). Book 5 offers a crossing rather than a rescue (E37). Whether the island can still return is not decided in the cited Books (E9), and the cause is an open narrative mystery the author has not settled (E6).",
+  "open_decisions": [
+    "How far the migrations are explained by the series' end: fully explicable, partially understood or enduringly mysterious (left to the author; E6, E21).",
+    "Whether bond-keeping practices can reach the island's people, which the record ties to the fate decision (E7); Book 1 leaves that people's condition open (E5).",
+    "Placement of the fuller practice arc: the Book 2 record names Books 4 to 9 for it and does not decide which placement is kept (E29).",
+    "No culmination was named, so the Book records give no culmination necessary conditions; whether the author names one, and what it needs, is open."
+  ],
+  "uncertainty": [
+    "Book 12 rests on one excerpted element (E39), and the coverage record reports truncated citing listings, so other Book 5 and Book 12 elements may bear on these stages (E40).",
+    "Placements cited from earlier syntheses in the Book records (Books 2 to 4, Books 4 to 9, ranges 2 to 6 and 3 to 8) are not in the prior judgement and are not verified here (E29, E35).",
+    "Books 3 and 4 are unwritten: the range 3 to 4 is this reading's proposal, while the Book 2 record says only that the fuller effect falls to Book 3 or later (E30).",
+    "Working Book records are noncanonical and this reading is advisory and not applied. A later record from the island's people, placed in Books 9 to 11 by a synthesis, is a proposal, not a record (E12)."
+  ],
+  "criticism_assessments": [],
+  "changes_from_prior": [
+    "The earlier trajectory placed no stage in a Book. The Book records now fix the primary engine's first development in Book 1 (E9), so that stage is recorded rather than proposed.",
+    "Bond-keeping no longer sits strictly after proximity: Book 1 makes the practices the first response (E15), and Book 2 costs them in the same Book as the first reach shrink (E29, E20).",
+    "Two dependencies the trajectory did not state are now recorded: proximity's first staged form is the absence itself (E8), and the costed bond practice depends on the gap (E23).",
+    "The conditional outcome stays proposed and unrecorded. A Book 1 limit of reach partly supports it (E13), but no Book stages the decline."
+  ]
+}

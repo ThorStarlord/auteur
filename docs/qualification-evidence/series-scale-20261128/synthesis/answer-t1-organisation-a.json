@@ -1,0 +1,134 @@
+{
+  "schema_version": 2,
+  "trajectory": [
+    {
+      "horizon": "proposed_book",
+      "book": null,
+      "development": "Primary engine, the broken pattern (d3): one inhabited island does not return when expected, and the one trusted regularity of the migrations fails. The record calls this the causal owner of the Series question.",
+      "becomes_available": "Recorded: available from the first expected return that fails, the point at which the trusted regularity stops holding (E3, E4).",
+      "changes": "Turns the ordinary migration cycle into a broken expectation, so each later development reads as an attempt to explain, exploit, mourn or reverse this failure (E3).",
+      "basis": "recorded",
+      "evidence": ["E3", "E4"],
+      "quote": "The one trusted regularity fails, and every attempt to explain, exploit, mourn or reverse that failure generates pressure, action and revelation.",
+      "placement": {"kind": "book", "book": 1}
+    },
+    {
+      "horizon": "proposed_book",
+      "book": null,
+      "development": "Shifting proximity (d1): unpredictable migrations keep rearranging distance and adjacency, so alliances, friendships, trade and help become possible or impossible as geography moves.",
+      "becomes_available": "Inferred from E4 and E1: migration unpredictability is already lived with before s1, and it becomes a renewing engine once s1 makes expected returns uncertain.",
+      "changes": "Reads the failed return against ordinary unpredictability and makes the bonds that need effort move with the geography (E7), so s1 means more than one lost island in the proposed Books 2 to 6. Its independence from any single plot line is recorded (E1).",
+      "basis": "inferred",
+      "evidence": ["E1", "E4", "E7"],
+      "quote": "alliances, friendships, trade and help become possible or impossible as geography moves",
+      "placement": {"kind": "range", "first": 2, "last": 6}
+    },
+    {
+      "horizon": "proposed_book",
+      "book": null,
+      "development": "Sustaining bonds across distance (d2): communities act through practices (traveling markets, celebrations, shared craft, generosity) to keep relationships alive, and the disappearance tests whether those practices can adapt.",
+      "becomes_available": "Inferred from E2, E6 and E7: the adaptive test becomes live after s1 and under the variation of s2, since E6 links the broken pattern to these practices and E7 links the variation to which bonds need effort.",
+      "changes": "Turns baseline upkeep into repeated action families of reaching out, keeping faith and repairing (E2), so s1 and s2 read as occasions for practice rather than only as loss.",
+      "basis": "inferred",
+      "evidence": ["E2", "E6", "E7"],
+      "quote": "The disappearance tests whether those practices can adapt",
+      "placement": {"kind": "range", "first": 4, "last": 9}
+    },
+    {
+      "horizon": "proposed_book",
+      "book": null,
+      "development": "Proposed, conditional: if migration variation keeps arriving faster than the adapted practices can repair, the repeated action families may stop answering the disappearance. That outcome is not stated in the cited items.",
+      "becomes_available": "Conditional only: it arises if the practices of s3 fail to keep pace with the variation of s2, which is not stated in the cited items.",
+      "changes": "Would show where migration variation exhausts the renewal, while s1 to s3 keep their own experience if it never arrives.",
+      "basis": "proposed",
+      "evidence": ["E2"],
+      "quote": "The disappearance tests whether those practices can adapt",
+      "placement": {"kind": "open"}
+    }
+  ],
+  "relations": [
+    {
+      "kind": "prerequisite",
+      "between": ["d3", "d2"],
+      "dependence": "causal",
+      "reason": "E2 gives the action families of d2 as produced by the disappearance, and E6 gives the link as a test of d2 under the broken pattern, so the test cannot occur without d3.",
+      "evidence": ["E2", "E6"],
+      "quote": "The disappearance tests whether those practices can adapt"
+    },
+    {
+      "kind": "enables",
+      "between": ["d1", "d2"],
+      "dependence": "causal",
+      "reason": "E7 records that the migrations keep changing which bonds need effort to sustain, so the bond practices of d2 must keep adjusting to that change.",
+      "evidence": ["E7"],
+      "quote": "keeps changing which bonds need effort to sustain"
+    },
+    {
+      "kind": "reinforces",
+      "between": ["d1", "d3"],
+      "dependence": "thematic",
+      "reason": "Both are recorded as renewable (E1, E3): the shifting geography is renewable pressure, and the broken pattern renews because each partial answer reopens assumptions. The cited text gives no causal link between them.",
+      "evidence": ["E1", "E3"],
+      "quote": "Renewable because each partial answer reopens what else communities assumed was stable."
+    }
+  ],
+  "culmination": null,
+  "alternative_paths": [
+    {
+      "ordering": "Show the migrations as the known baseline (E4) before the failed return, so the unpredictability is already lived with when the disappearance arrives.",
+      "effect": "Inferred: the failed return reads against a population already used to unpredictable movement, so the break is distinguished by its failure of expected return.",
+      "viability": "viable",
+      "evidence": ["E4"],
+      "quote": "Their migrations are unpredictable, but generations of communities have learned to live with them."
+    },
+    {
+      "ordering": "Resolve the bond test early, before repeated variation arrives, so the practices are tested once and s2 has no further effect.",
+      "effect": "Weakened: E7 says the migrations keep changing which bonds need effort, so an early resolution removes the variation the record links to d2.",
+      "viability": "weakened",
+      "evidence": ["E7"],
+      "quote": "keeps changing which bonds need effort to sustain"
+    },
+    {
+      "ordering": "Whether the missing island returns, and when that outcome lands against s2 and s3, is not stated in the cited items.",
+      "effect": "Either a return or a lasting loss would change what the practices are for; the synthesis does not choose between them.",
+      "viability": "unresolved",
+      "evidence": ["E4"],
+      "quote": "This year, one inhabited island does not return when expected."
+    }
+  ],
+  "opportunities": [
+    {
+      "text": "Shifting proximity lets the bond practices recur at changing destinations, so the same family of action (reaching out, keeping faith, repairing) can return without repeating a scene. Inferred from E7 and E2.",
+      "between": ["d1", "d2"],
+      "evidence": ["E7", "E2"],
+      "quote": "keeps changing which bonds need effort to sustain"
+    },
+    {
+      "text": "Because each partial answer reopens what communities assumed was stable, a migration can make alliances possible or impossible without the broken pattern being solved. Inferred from E3 and E1; E1 places the renewal independent of any single plot line.",
+      "between": ["d3", "d1"],
+      "evidence": ["E1", "E3"],
+      "quote": "independent of any single plot line"
+    },
+    {
+      "text": "Together the disappearance and the migrations make the bond test recur rather than resolve: the first tests the practices, and the second keeps changing which bonds need them. Inferred from E6 and E7.",
+      "between": ["d3", "d2", "d1"],
+      "evidence": ["E6", "E7"],
+      "quote": "tests whether bond-keeping practices can survive a broken pattern"
+    }
+  ],
+  "reader_experience": "As the cited excerpt of E4 presents it, the reader learns early that one island does not return when expected, and that this creates uncertainty, competing interpretations and consequences. The narrative mystery, what the reader does not yet know, is why the island fails to return; that is not stated in the cited items. No in-world question is attributed to any character, because no character's attempt is cited. Proposed: the migrations return as background the reader meets again without a settled explanation (E1, E7).",
+  "open_decisions": [
+    "Placements: s1 at Book 1, s2 across Books 2 to 6 and s3 across Books 4 to 9 are proposals the author may adopt or change.",
+    "Whether the missing island returns, and when, is the author's decision; not stated in the cited items.",
+    "How much the Series explains about the cause is an author design question; no character investigation of it is cited.",
+    "Where migration variation exhausts the renewal (s4) and the order of the alternative paths remain deliberately undecided."
+  ],
+  "uncertainty": [
+    "E4 is an excerpt marked truncated, so the author's full vision is not shown.",
+    "E5 lists no Working Book elements and no existing Books, so no Book yet carries these developments.",
+    "The point where migration variation exhausts the renewal is not stated in the cited items.",
+    "Whether the bond practices can adapt is framed as a test in E2; its result is not recorded."
+  ],
+  "criticism_assessments": [],
+  "changes_from_prior": []
+}

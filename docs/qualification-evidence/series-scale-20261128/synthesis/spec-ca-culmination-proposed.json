@@ -1,0 +1,11 @@
+{
+  "question": "Judge the proposed Book 12 culmination against the twelve-Book trajectory of these three developments. Say what the culmination needs from the earlier stages, which of those stages it depends on and at what placement, what the earlier Books keep as their own experience if it never arrives, and whether it stays viable if the migrations remain partly unexplained. Give each necessary condition its placement so that the owner can check where it must already be in place.",
+  "developments": [
+    {"kind": "mechanism", "ref": "en-migration-uncertainty"},
+    {"kind": "mechanism", "ref": "en-bond-maintenance"},
+    {"kind": "mechanism", "ref": "en-unreturned-island"}
+  ],
+  "horizon_books": 12,
+  "culmination": "The ledger meets the ledger: the communities' held account and the stranded people's own record are shown to be two sides of one set of debts. The stranded people return across the channel and are seated in the gap the communities kept; the island itself stays where the current left it, and the account is settled by a shared reckoning rather than by repayment.",
+  "culmination_origin": "auteur_proposed"
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": 2,
+  "trajectory": [
+    {
+      "horizon": "proposed_book",
+      "development": "The unreturned island. One inhabited island does not return when expected, breaking the trusted regularity that every inhabited island known to the communities has reappeared within its migration cycle. Sources: the author's vision excerpt (E5), which is truncated, and the engine record (E3).",
+      "becomes_available": "No earlier stage; this is the first condition. The regularity it breaks is stated in the excerpt (E5), so the failure can be read against a norm the communities trust.",
+      "changes": "Makes every later development a response to a broken pattern. Per E3, each attempt to explain, exploit, mourn or reverse the failure generates pressure, action and revelation.",
+      "basis": "recorded",
+      "evidence": ["E3", "E5"],
+      "quote": "This year, one inhabited island does not return when expected.",
+      "placement": {"kind": "book", "book": 1}
+    },
+    {
+      "horizon": "proposed_book",
+      "development": "Bond-keeping practices under strain. Traveling markets, celebrations, shared craft and generosity are tested by the disappearance; whether they can adapt is the open test, and it produces repeated action families of reaching out, keeping faith and repairing.",
+      "becomes_available": "Requires s1: the link records that bond-keeping practices are tested by a broken pattern (E7), so the non-return is the condition that makes the test possible.",
+      "changes": "Shows existing practices under pressure; the reaching-out, faith and repair actions become the material that later stages draw on.",
+      "basis": "recorded",
+      "evidence": ["E2", "E7"],
+      "quote": "The disappearance tests whether those practices can adapt, producing repeated action families of reaching out, keeping faith and repairing.",
+      "placement": {"kind": "range", "first": 2, "last": 4}
+    },
+    {
+      "horizon": "proposed_book",
+      "development": "Shifting proximity. Unpredictable migrations keep rearranging distance and adjacency, so alliances, friendships, trade and help become possible or impossible as geography moves, independent of any single plot line.",
+      "becomes_available": "Earlier condition: the excerpt already states that migrations are unpredictable and that communities have learned to live with them (E5), so rearranging distance is part of the setting before the non-return.",
+      "changes": "Keeps changing which bonds need effort to sustain (E8), so the tested practices of s2 must be re-earned as distance moves, and the channel between the communities and the stranded people can open or close.",
+      "basis": "recorded",
+      "evidence": ["E1", "E8"],
+      "quote": "alliances, friendships, trade and help become possible or impossible as geography moves",
+      "placement": {"kind": "range", "first": 3, "last": 8}
+    },
+    {
+      "horizon": "proposed_book",
+      "development": "A held account forms. Partial answers to the disappearance accumulate into the communities' record of what they owe and who is seated in the gap they kept. No earlier item names such an account except the culmination text (E4), so this development is proposed.",
+      "becomes_available": "Conditional: if each partial answer reopens what communities assumed was stable (E3), the accumulated answers can be gathered into one account, but only after s2 and s3 have run.",
+      "changes": "Turns scattered reactions into a single ledger the communities hold, so the stranded people's own record has an account to be set against.",
+      "basis": "proposed",
+      "evidence": ["E3", "E4"],
+      "quote": "Renewable because each partial answer reopens what else communities assumed was stable.",
+      "placement": {"kind": "range", "first": 5, "last": 9}
+    },
+    {
+      "horizon": "proposed_book",
+      "development": "The stranded people's own record. If the stranded people keep a record of their own, it can reach the communities once proximity reopens the channel, and it can be set against the held account. Not stated in the cited items beyond the culmination text; this is proposed.",
+      "becomes_available": "Conditional on s3, since the crossing depends on proximity (E1), and on s4, since there must be a held account to set the record against.",
+      "changes": "Makes the two accounts two sides of one set of debts, which the culmination needs, and gives the stranded people a record the earlier Books do not hold.",
+      "basis": "proposed",
+      "evidence": ["E1", "E4"],
+      "quote": "the stranded people's own record",
+      "placement": {"kind": "range", "first": 9, "last": 11}
+    }
+  ],
+  "relations": [
+    {
+      "kind": "prerequisite",
+      "between": ["s1", "s2"],
+      "dependence": "causal",
+      "reason": "The test of bond-keeping practices needs the broken pattern: the link records that the practices are tested by it, so s2 cannot occur without s1.",
+      "evidence": ["E7"],
+      "quote": "tests whether bond-keeping practices can survive a broken pattern"
+    },
+    {
+      "kind": "complicates",
+      "between": ["s2", "s3"],
+      "dependence": "causal",
+      "reason": "Shifting distance keeps changing which bonds need effort to sustain, so the tested practices must be re-earned as proximity moves.",
+      "evidence": ["E8"],
+      "quote": "keeps changing which bonds need effort to sustain"
+    },
+    {
+      "kind": "preparation",
+      "between": ["s1", "s3"],
+      "dependence": "thematic",
+      "reason": "The architecture lists the unreturned island as parent of shifting proximity (E1), but E5 describes migrations as unpredictable before the disappearance; which shifts depend on the failure is not stated in the cited items.",
+      "evidence": ["E1", "E5"],
+      "quote": "Their migrations are unpredictable, but generations of communities have learned to live with them."
+    },
+    {
+      "kind": "prerequisite",
+      "between": ["s3", "s5"],
+      "dependence": "causal",
+      "reason": "Inferred from E1 and E4: the stranded people's crossing of the channel cannot occur unless proximity has moved to make it possible, so s5 needs the shifts of s3.",
+      "evidence": ["E1", "E4"],
+      "quote": "become possible or impossible as geography moves"
+    },
+    {
+      "kind": "preparation",
+      "between": ["s2", "s4"],
+      "dependence": "thematic",
+      "reason": "Repeated reaching out, faith and repair make a held account of obligations more likely. That link is proposed, not recorded, and s2 does not require s4.",
+      "evidence": ["E2", "E3"],
+      "quote": "producing repeated action families of reaching out, keeping faith and repairing"
+    },
+    {
+      "kind": "reinforces",
+      "between": ["s4", "s5"],
+      "dependence": "thematic",
+      "reason": "In the culmination text the held account and the stranded people's record are two sides of one set of debts, so each makes the other's account legible.",
+      "evidence": ["E4"],
+      "quote": "are shown to be two sides of one set of debts"
+    }
+  ],
+  "culmination": {
+    "statement": "Proposed Book 12 culmination; origin as recorded: auteur_proposed (not inferred from its author-facing entry). The ledger meets the ledger: the communities' held account and the stranded people's own record are two sides of one set of debts, settled by a shared reckoning, with the stranded people returned and the island left where the current put it.",
+    "necessary": [
+      {
+        "text": "The island stays where the current left it from Book 1 (s1) to Book 12; the culmination depends on the non-return persisting.",
+        "evidence": ["E4", "E5"],
+        "quote": "the island itself stays where the current left it"
+      },
+      {
+        "text": "Practices must have adapted by Book 4 (s2, Books 2-4), so the settlement can take the form of shared reckoning rather than repayment.",
+        "evidence": ["E2", "E4"],
+        "quote": "The disappearance tests whether those practices can adapt"
+      },
+      {
+        "text": "The channel must be open to return by Book 11: proximity from s3 (Books 3-8) and the crossing in s5 (Books 9-11), since return is possible only as geography moves.",
+        "evidence": ["E1", "E4"],
+        "quote": "become possible or impossible as geography moves"
+      },
+      {
+        "text": "The held account (s4, Books 5-9) and the stranded people's own record (s5, Books 9-11) must both exist by Book 11; neither is established by an earlier item.",
+        "evidence": ["E3", "E4"],
+        "quote": "the communities' held account and the stranded people's own record are shown to be two sides of one set of debts."
+      }
+    ],
+    "enrichment": [
+      {
+        "text": "Repeated partial answers (s4) give the reckoning more to weigh, since each attempt to explain or reverse the failure adds pressure and revelation.",
+        "evidence": ["E3"],
+        "quote": "every attempt to explain, exploit, mourn or reverse that failure generates pressure, action and revelation"
+      },
+      {
+        "text": "Shifting proximity (s3) keeps the bonds that need effort changing, so the account is tested against distance rather than settled once.",
+        "evidence": ["E8"],
+        "quote": "keeps changing which bonds need effort to sustain"
+      },
+      {
+        "text": "The reaching-out, faith and repair actions of s2 give the reckoning its acts; without them the settlement has fewer actions to draw on.",
+        "evidence": ["E2"],
+        "quote": "producing repeated action families of reaching out, keeping faith and repairing"
+      }
+    ],
+    "standalone_value": "If the culmination never arrives, Books 1 to 11 keep their own experience: the island's non-return, the competing interpretations of its disappearance, and bond practices under strain. The excerpt in E5 is truncated, so later content is not stated in the cited items."
+  },
+  "alternative_paths": [
+    {
+      "ordering": "Return before reckoning: proximity reopens the channel (s3) and the stranded people cross before the held account (s4) forms, so the account is closed by return rather than by reckoning.",
+      "effect": "The culmination's shared reckoning would become a repayment, which the culmination text rules out; earlier Books lose the reckoning arc that s4 was preparing.",
+      "viability": "weakened",
+      "evidence": ["E4", "E1"],
+      "quote": "the account is settled by a shared reckoning rather than by repayment."
+    },
+    {
+      "ordering": "Full explanation early: the migration cause is settled before s2 and s4, so partial answers stop reopening what communities assumed.",
+      "effect": "Removes the renewable pressure the engine depends on; the held account would form from one answer rather than many, and later Books lose their repeated revelations.",
+      "viability": "weakened",
+      "evidence": ["E3"],
+      "quote": "Renewable because each partial answer reopens what else communities assumed was stable."
+    },
+    {
+      "ordering": "Migrations stay partly unexplained through Book 12; the culmination runs on its social conditions (s2, s4, s5) and leaves the current as the cause the island stays beneath.",
+      "effect": "Inferred: viable. The necessary conditions are a held account, a stranded record, a passable channel and adapted practices, none of which requires a full mechanism. Whether the current needs at least a partial naming is an open decision.",
+      "viability": "viable",
+      "evidence": ["E4"],
+      "quote": "the island itself stays where the current left it"
+    }
+  ],
+  "opportunities": [
+    {
+      "text": "Proposed: the practices of reaching out (d2) and the non-return (d3) together can make the communities' debts into a held account. Neither makes an account alone: the practices keep bonds alive, and the failure gives the account something to be owed for.",
+      "between": ["d2", "d3"],
+      "evidence": ["E2", "E3", "E4"],
+      "quote": "the communities' held account"
+    },
+    {
+      "text": "Shifting proximity (d1) and the failure (d3) together make the failure negotiable: if the channel opens and closes as geography moves, the absence can be reread as a question of distance rather than only of loss.",
+      "between": ["d1", "d3"],
+      "evidence": ["E1", "E3"],
+      "quote": "become possible or impossible as geography moves"
+    },
+    {
+      "text": "Proposed: the effort that distance keeps demanding (d1) can be carried by the practices (d2), so the ledger moves across shifting seas and the gap the communities kept stays populated.",
+      "between": ["d1", "d2"],
+      "evidence": ["E8", "E2"],
+      "quote": "keeps changing which bonds need effort to sustain"
+    }
+  ],
+  "reader_experience": "Reader knowledge, per the E5 excerpt: one inhabited island does not return when expected, and the disappearance creates competing interpretations. The narrative mystery is why it did not return, which the cited text does not answer. No in-world question is recorded: no character's attempt to find out is cited, so any investigation is proposed. The author's design question, how much the Series explains, is open.",
+  "open_decisions": [
+    "Whether the migrations stay partly unexplained through Book 12, or one cause is named; the culmination's 'the current' presupposes a cause.",
+    "Whether any attempt to reverse the failure is allowed, since E3 names reversal as a generator while the culmination keeps the island where the current left it.",
+    "Whether the stranded people keep a record of their own (s5, Books 9-11); not stated in the cited items except the culmination text (E4).",
+    "The placements (Books 1 to 11) are creative judgements, not commitments; no Book yet exists to hold them, and none has been adopted."
+  ],
+  "uncertainty": [
+    "No Working Book element cites d1, d2 or d3 (E6 records zero citing elements), and no Book was read, so the trajectory is built from the three developments and two links only.",
+    "E1 lists the unreturned island as parent of shifting proximity, while E5 describes migrations as unpredictable before the disappearance; which proximity shifts depend on the failure is not stated in the cited items.",
+    "E5 is a truncated excerpt ending mid-sentence; nothing beyond its opening sections is in the cited items.",
+    "The held account and the stranded people's own record appear only in E4, the culmination text; no earlier item establishes either."
+  ],
+  "criticism_assessments": [],
+  "changes_from_prior": []
+}

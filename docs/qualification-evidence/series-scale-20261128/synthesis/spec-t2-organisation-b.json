@@ -1,0 +1,11 @@
+{
+  "question": "Place these three developments across the twelve Books the Series declares, in an organisation where explaining the migrations is itself a question the characters pursue. For each development, say where it first becomes available and which Books it changes the meaning of. Say where explanation is partial, where it is withheld, and what the communities can know in the meantime without being able to predict the next migration. Stage the trajectory in dependency order, give each proposed stage its prospective placement (a Book, a range, a relative position after an earlier stage, or open), and say which placements remain deliberately undecided. Keep the author's fixed constraints and the deliberately unspecified possibilities open.",
+  "developments": [
+    {"kind": "question", "ref": "q-migration-explicability"},
+    {"kind": "mechanism", "ref": "en-interpretation-opportunity"},
+    {"kind": "mechanism", "ref": "en-unreturned-island"}
+  ],
+  "horizon_books": 12,
+  "culmination": null,
+  "culmination_origin": null
+}

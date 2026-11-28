@@ -1,0 +1,11 @@
+{
+  "question": "Judge the second proposed culmination against the same three developments across the twelve Books. Say what this culmination needs from the earlier stages and at what placement, which earlier stages it depends on, what the earlier Books keep as their own experience if it never arrives, and whether it stays viable if the migrations remain partly unexplained. Compare it with the ledger culmination that the same developments already carry: where the two need different earlier stages, say so.",
+  "developments": [
+    {"kind": "mechanism", "ref": "en-migration-uncertainty"},
+    {"kind": "mechanism", "ref": "en-bond-maintenance"},
+    {"kind": "mechanism", "ref": "en-unreturned-island"}
+  ],
+  "horizon_books": 12,
+  "culmination": "The island never returns. Its people are absorbed into the communities across the last Books without a crossing, and the ledger closes by transfer rather than repayment: the held debts pass into a shared practice that the communities keep.",
+  "culmination_origin": "auteur_proposed"
+}

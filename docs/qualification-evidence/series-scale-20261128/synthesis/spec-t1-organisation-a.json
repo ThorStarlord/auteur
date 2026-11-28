@@ -1,0 +1,11 @@
+{
+  "question": "Place these three developments across the twelve Books the Series declares. For each development, say where it first becomes available, which Books it changes the meaning of, and what it contributes that no character produces. The migrations are a causal system that characters do not control: say how their variation can renew the Series and where that variation would exhaust. Stage the trajectory in dependency order, give each proposed stage its prospective placement (a Book, a range, a relative position after an earlier stage, or open), and say which placements remain deliberately undecided. Keep the author's fixed constraints and the deliberately unspecified possibilities open.",
+  "developments": [
+    {"kind": "mechanism", "ref": "en-migration-uncertainty"},
+    {"kind": "mechanism", "ref": "en-bond-maintenance"},
+    {"kind": "mechanism", "ref": "en-unreturned-island"}
+  ],
+  "horizon_books": 12,
+  "culmination": null,
+  "culmination_origin": null
+}
