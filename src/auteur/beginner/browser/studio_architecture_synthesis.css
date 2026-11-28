@@ -80,3 +80,6 @@
   .synthesis-basis-list { margin-left: .6rem; }
   .synthesis-verdict-box, .synthesis-claim-awaiting { padding: .35rem .45rem; }
 }
+
+/* Declared horizon and culmination origin: sized to the column, so a long option label cannot widen a narrow screen. */
+.synthesis-culmination-origin, .synthesis-horizon { display: block; width: 100%; max-width: 46rem; box-sizing: border-box; font: inherit; font-size: .95rem; padding: .35rem .45rem; }
