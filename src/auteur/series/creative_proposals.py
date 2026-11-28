@@ -145,6 +145,9 @@ def creative_packet(store: CanvasStore, refs: tuple[str, ...]) -> dict:
             record = _read(_folder(store) / f"{digest}.json")
             if record is None:
                 raise ValueError(f"no Series creative proposal set is recorded under {digest}")
+            # The stored body must still be the set the digest names: a changed file is refused, not read.
+            if _digest(record["set"]) != digest:
+                raise ValueError(f"the creative proposal set recorded under {digest} does not match its digest")
             loaded[digest] = record["set"]
         by_id = {proposal["id"]: proposal for proposal in loaded[digest]["proposals"]}
         if proposal_id not in by_id:

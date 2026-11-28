@@ -558,8 +558,10 @@ def _check_references(
     for edge in artifact.typed_edges:
         if edge.source not in element_ids:
             problems.append(f"{edge.id}: source {edge.source!r} is not a Book element")
-        if edge.target.kind == "series_question":
-            problems.append(f"{edge.id}: a question association cannot be a typed-edge target; a dependency names a Book element or Series node")
+        if edge.target.kind not in ("book_element", "series_node"):
+            # The instruction's rule (2026-11-28): a dependency names a Book element or a Series node. A question association,
+            # a carried proposal or a predecessor record is not a dependency target.
+            problems.append(f"{edge.id}: a typed-edge target is a Book element or a Series node, not {edge.target.kind}")
     for element in _elements(artifact):
         if isinstance(element, AgentElement) and element.name_source is not None \
                 and element.name_source.kind == "series_question":
@@ -740,6 +742,18 @@ def _author_source(store: CanvasStore, book_number: int) -> dict:
     return {"story_vision": vision, "book_source": book_items, "creative_intentions": intentions}
 
 
+def _labelled_book_source(items: list[dict]) -> list[dict]:
+    """The Book's source as a packet shows it. A construction placeholder is labelled, never presented as author material.
+
+    The label is added to the packet only: the source fingerprint is computed from the unlabelled source, so the label
+    does not stale any existing Book (2026-11-28 provenance increment).
+    """
+    return [
+        {**item, "authority": "operator_construction_placeholder"} if item.get("source_authority") else item
+        for item in items
+    ]
+
+
 def _visible_source_ids(source: dict) -> list[str]:
     ids = [item["id"] for group in ("story_vision", "book_source", "creative_intentions")
            for item in source[group]]
@@ -908,7 +922,7 @@ def _prepare_develop(
                     for index, text in enumerate(questions)
                 ],
             },
-            "author_source": source,
+            "author_source": {**source, "book_source": _labelled_book_source(source["book_source"])},
             "visible_source_ids": _visible_source_ids(source),
         }
         if proposals:
@@ -2493,7 +2507,7 @@ def _revision_packet(
         "unchanged_elements": manifest,
         "governing": {
             "function": {"question": artifact.function.question, "pressure": artifact.function.pressure},
-            "book_source": source["book_source"],
+            "book_source": _labelled_book_source(source["book_source"]),
             "story_vision": source["story_vision"],
             "creative_intentions": source["creative_intentions"],
             "assumptions": [item.model_dump(mode="json") for item in artifact.assumptions],
@@ -2858,6 +2872,12 @@ def book_apply_review(store: CanvasStore, book_number: int, request_sha256: str)
         if _series_changed(store, settings) or _source_changed(store, book_number, settings):
             raise BeginnerConcurrencyError(
                 "working context changed: the Series architecture or the Book's source changed; review again"
+            )
+        changed_predecessors = _prior_changed(store, settings)
+        if changed_predecessors:
+            raise BeginnerConcurrencyError(
+                f"working context changed: predecessor Book {changed_predecessors[0]} changed after this review was "
+                "prepared; review again"
             )
         if not review["applicable"]:
             problems = "; ".join(f"{item['id']} ({item['change']}: {item['reason']})"

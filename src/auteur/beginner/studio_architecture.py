@@ -2121,7 +2121,8 @@ def main(argv: list[str] | None = None) -> int:
     elif args.action == "set-intention-status":
         canvas = store.load()
         item = next((row for row in canvas.items if row.id == args.id), None)
-        if item is None or item.intention_status is None:
+        # A construction placeholder is not an author-directed intention, so its status is not the author's to set here.
+        if item is None or item.intention_status is None or item.source_authority is not None:
             raise ValueError("creative intention not found")
         updated_item = item.model_dump(mode="json")
         updated_item["intention_status"] = args.status

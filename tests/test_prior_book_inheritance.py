@@ -134,3 +134,50 @@ def test_at_most_four_predecessors_may_be_inherited(tmp_path):
 def test_the_develop_instruction_states_how_predecessor_records_may_be_cited():
     assert "prior_book_element" in wba._BOOK_SYSTEM
     assert "not realized prose" in wba._BOOK_SYSTEM.lower() or "not_realized_prose" in wba._BOOK_SYSTEM
+
+
+def test_a_predecessor_that_changes_between_completion_and_apply_refuses_the_application(tmp_path):
+    from auteur.series.working_book_architecture import book_apply_review
+    from auteur.beginner.persistence import BeginnerConcurrencyError
+
+    store = make_store(tmp_path)
+    develop_book_one(store)
+    status = book_prepare(store, 2)
+    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(book_artifact(2)),
+                                         runtime="test", model="UNAVAILABLE").model_dump()
+    book_complete(store, 2, response)
+    revision = book_prepare(store, 2, instruction="Build on the first Book's observances.", targets=("inh-ledger",),
+                            prior=(1,))
+    revised = book_artifact(2)
+    revised["inherited"][0] = {"id": "inh-ledger", "attribution": "agent_proposed", "epistemic_status": "asserted",
+                               "text": "The ledger keeps every withdrawal open to dispute.",
+                               "refs": [{"kind": "prior_book_element", "id": "book-1#fn-question"}]}
+    completed = build_host_agent_response(HostAgentRequest(**revision["request"]), json.dumps(revised),
+                                          runtime="test", model="UNAVAILABLE").model_dump()
+    book_complete(store, 2, completed)
+    record_path = store.directory / "architecture" / "books" / "1" / "current.json"
+    record = json.loads(record_path.read_text(encoding="utf-8"))
+    record["content_sha256"] = "e" * 64
+    record_path.write_text(json.dumps(record), encoding="utf-8")
+    with pytest.raises(BeginnerConcurrencyError, match="predecessor Book 1 changed after this review was prepared"):
+        book_apply_review(store, 2, revision["request"]["request_sha256"])
+
+
+def test_a_develop_request_labels_a_placeholder_source_and_its_claim_is_never_author_source(tmp_path):
+    from auteur.series.working_book_architecture import book_resume
+    from test_placeholder_provenance import add_placeholder
+
+    store = make_store(tmp_path)
+    add_placeholder(store, 3)
+    status = book_prepare(store, 3)
+    (source,) = json.loads(status["request"]["user"])["author_source"]["book_source"]
+    assert source["authority"] == "operator_construction_placeholder"
+    artifact = book_artifact(3)
+    artifact["function"]["refs"] = [{"kind": "series_node", "id": "str_long_return"}]
+    artifact["inherited"][0]["refs"] = [{"kind": "source_item", "id": "book-3-placeholder"}]
+    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(artifact),
+                                         runtime="test", model="UNAVAILABLE").model_dump()
+    book_complete(store, 3, response)
+    item = book_resume(store, 3)["inherited_provenance"]["items"][0]
+    assert item["source_basis"] == "operator_construction_placeholder"
+    assert item["author_grounded"] is False

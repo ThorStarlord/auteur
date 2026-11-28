@@ -169,3 +169,26 @@ def test_a_name_the_packet_does_not_hold_is_refused(tmp_path):
     recorded = cp.record_creative_proposals(store, construction(proposal()))
     with pytest.raises(ValueError, match="no creative proposal d-gap"):
         book_prepare(store, 2, creative=(recorded["set_sha256"] + "#d-gap",))
+
+
+def test_a_typed_edge_cannot_target_a_carried_creative_proposal(tmp_path):
+    store = make_store(tmp_path)
+    ref = cp.record_creative_proposals(store, construction(proposal()))["refs"][0]
+    status = book_prepare(store, 2, creative=(ref,))
+    artifact = book_artifact(2)
+    artifact["typed_edges"][0]["target"] = {"kind": "creative_proposal", "id": ref}
+    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(artifact),
+                                         runtime="test", model="UNAVAILABLE").model_dump()
+    with pytest.raises(ValueError, match="typed-edge target is a Book element or a Series node"):
+        book_complete(store, 2, response)
+
+
+def test_a_recorded_set_whose_body_no_longer_matches_its_digest_is_refused(tmp_path):
+    store = make_store(tmp_path)
+    recorded = cp.record_creative_proposals(store, construction(proposal()))
+    path = store.directory / "architecture" / "creative" / f"{recorded['set_sha256']}.json"
+    altered = json.loads(path.read_text(encoding="utf-8"))
+    altered["set"]["proposals"][0]["statement"] = "A different token."
+    path.write_text(json.dumps(altered), encoding="utf-8")
+    with pytest.raises(ValueError, match="does not match its digest"):
+        book_prepare(store, 2, creative=(recorded["refs"][0],))

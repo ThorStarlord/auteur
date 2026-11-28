@@ -121,9 +121,10 @@ def _select_working_sources(canvas, *, focus_id: str, focus_kind: str, author_re
     Newest first inside a priority. Every disclosed item records why it is present, and everything else
     is reported as omitted rather than silently absent.
     """
+    # A construction placeholder is not author working material (2026-11-28 provenance increment): it is never disclosed here.
     items = [
         item for item in canvas.items
-        if item.id != "story-vision" and item.intention_status is None
+        if item.id != "story-vision" and item.intention_status is None and item.source_authority is None
     ]
     linked: set[str] = set()
     if focus_kind == "working":
@@ -186,6 +187,8 @@ def _context(store: CanvasStore, focus_id: str, focus_kind: str, author_reply: s
         chosen = next((i for i in canvas.items if i.id == focus_id), None)
         if chosen is None:
             raise ValueError("mentor working focus is unavailable")
+        if chosen.source_authority is not None:
+            raise ValueError("mentor working focus is a construction placeholder, not author working material")
         focus = {"id": chosen.id, "title": chosen.title,
                  "details": chosen.content[:1000], "authority": "author_working"}
     else:
@@ -249,7 +252,7 @@ def _context(store: CanvasStore, focus_id: str, focus_kind: str, author_reply: s
                "focus": focus, "author_story_vision": vision[:1600],
                "creative_intentions": [
                    _intention_view(item, excerpt=True) for item in canvas.items
-                   if item.intention_status is not None
+                   if item.intention_status is not None and item.source_authority is None
                ],
                "working_ideas": working,
                "omitted_working_item_count": len(disclosure["omitted"]),

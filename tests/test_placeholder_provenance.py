@@ -6,6 +6,8 @@ never reported as author source, and adding it does not stale the Series archite
 """
 import json
 
+import pytest
+
 from auteur.beginner.studio_architecture import _candidate, _current_candidate_freshness
 from auteur.beginner.studio_store import CanvasItem
 from auteur.series import working_book_architecture as wba
@@ -86,3 +88,15 @@ def test_adding_a_placeholder_does_not_stale_the_series_architecture(tmp_path):
     after = _candidate(store)
     assert _current_candidate_freshness(store, before) == "ready"
     assert after["request_sha256"] == before["request_sha256"]
+
+
+def test_the_mentor_never_discloses_a_construction_placeholder_as_author_working_material(tmp_path):
+    from auteur.beginner.studio_mentor import _context
+
+    store = make_store(tmp_path)
+    add_placeholder(store)
+    context = _context(store, "book-2-source", "working")["context"]
+    assert "book-3-placeholder" not in [row["id"] for row in context["working_ideas"]]
+    assert all(entry["id"] != "book-3-placeholder" for entry in context["creative_intentions"])
+    with pytest.raises(ValueError, match="construction placeholder"):
+        _context(store, "book-3-placeholder", "working")
