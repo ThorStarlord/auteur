@@ -176,11 +176,11 @@ def test_the_served_page_declares_a_horizon_records_a_culmination_origin_and_sho
         open_panel(page)
         page.locator(f'input[data-development="question:{COMPACT_QUESTION}"]').check()
         page.locator('textarea[data-synthesis="culmination"]').fill(culmination)
-        page.locator('input[data-synthesis="horizon"]').fill("12")
+        page.locator('input[data-synthesis="horizon"]').fill("25")
         page.locator('select[data-synthesis="culmination-origin"]').select_option("auteur_proposed")
         request = prepare(page)
         user = json.loads(request["user"])
-        assert user["inputs"]["horizon_books"] == 12
+        assert user["inputs"]["horizon_books"] == 25
         assert user["inputs"]["culmination_origin"] == "auteur_proposed"
 
         cited = user["developments"][0]["evidence"]
@@ -194,7 +194,7 @@ def test_the_served_page_declares_a_horizon_records_a_culmination_origin_and_sho
         page.locator('button[data-synthesis="submit"]').click()
         page.wait_for_selector(".synthesis-stage", timeout=20000)
         text = page.locator("#architecture-synthesis-root").inner_text()
-        assert "Declared Series horizon: 12 Books" in text
+        assert "Declared Series horizon: 25 Books" in text
         assert "Prospective: Books 4 to 6" in text
         assert "Proposed by Auteur and selected by the author" in text
         assert "Not adopted." in text, "the page says that no owner has adopted the culmination"

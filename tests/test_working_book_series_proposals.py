@@ -21,18 +21,19 @@ def write_completed_synthesis(store, sha: str = SHA, *, completed: bool = True, 
     folder = store.directory / "architecture" / "synthesis" / "requests" / sha
     folder.mkdir(parents=True, exist_ok=True)
     inputs = {"question": "How might the bond practices develop?",
-              "developments": [{"kind": "mechanism", "ref": "eng_ledger"}], "horizon_books": 12}
+              "developments": [{"kind": "mechanism", "ref": "eng_ledger"}], "horizon_books": 12,
+              "culmination": "The ledger is reconciled in public."}
     if culmination_origin is not None:
-        inputs["culmination"] = "The ledger is reconciled in public."
         inputs["culmination_origin"] = culmination_origin
-    (folder / "request.json").write_text(json.dumps({"user": json.dumps({"inputs": inputs})}), encoding="utf-8")
+    settings = {"developments_sha256": "e" * 64}
+    (folder / "request.json").write_text(json.dumps({"user": json.dumps({"inputs": inputs}), "settings": settings}), encoding="utf-8")
     if completed:
         answer = {"trajectory": [
             {"book": None, "horizon": "proposed_book", "development": "The ledger is opened to heirs.", "basis": "proposed",
              "placement": {"kind": "book", "book": 2}},
             {"book": None, "horizon": "proposed_book", "development": "The ledger is tested by a poor season.", "basis": "proposed",
              "placement": {"kind": "range", "first": 4, "last": 6}},
-        ], "culmination": None if culmination_origin is None else {"statement": "The ledger is reconciled in public."}}
+        ], "culmination": {"statement": "The ledger is reconciled in public."}}
         (folder / "result.json").write_text(json.dumps({"answer": answer}), encoding="utf-8")
     return folder
 
@@ -41,7 +42,7 @@ def packet_of(status: dict) -> dict:
     return json.loads(status["request"]["user"])
 
 
-def test_a_book_developed_without_proposals_has_no_proposal_section_and_no_proposal_identity(tmp_path):
+def test_a_book_developed_without_proposals_has_no_proposal_section(tmp_path):
     store = make_store(tmp_path)
     status = book_prepare(store, 2)
     assert "series_proposals" not in packet_of(status)
@@ -68,7 +69,8 @@ def test_a_culmination_with_no_recorded_origin_says_not_recorded_and_is_not_assi
     write_completed_synthesis(store, culmination_origin=None)
     status = book_prepare(store, 2, proposals=(SHA,))
     synthesis = packet_of(status)["series_proposals"]["syntheses"][0]
-    assert synthesis["culmination"] is None
+    assert synthesis["culmination"]["origin"] == "not_recorded"
+    assert synthesis["culmination"]["authority"] == "not_adopted"
 
 
 def test_a_book_cites_a_carried_proposal_only_by_a_stage_identifier_the_packet_lists(tmp_path):
@@ -118,3 +120,37 @@ def test_proposals_are_refused_on_a_revision_request(tmp_path):
     write_completed_synthesis(store)
     with pytest.raises(ValueError, match="carried into a develop request only"):
         book_prepare(store, 2, instruction="Tighten the reading rights.", proposals=(SHA,))
+
+
+def test_a_mixed_element_reports_its_reliance_on_a_series_proposal(tmp_path):
+    artifact = WorkingBookArchitecture.model_validate_json(json.dumps(book_artifact(2)))
+    artifact.inherited[0].refs = [wba.Ref(kind="source_item", id="book-2-source"),
+                                  wba.Ref(kind="series_proposal", id=f"{SHA}#s2")]
+    provenance = wba._inherited_provenance(artifact, series_candidate(), {"book-2-source"})
+    item = provenance["items"][0]
+    assert item["author_grounded"] is True
+    assert item["series_proposal_cited"] is True
+    assert item["source_basis"] == "author_source_and_series_synthesis_proposal"
+
+
+def test_the_order_of_the_proposals_does_not_change_the_book_request(tmp_path):
+    store = make_store(tmp_path)
+    other = "d" * 64
+    write_completed_synthesis(store, sha=SHA)
+    write_completed_synthesis(store, sha=other)
+    forward = book_prepare(store, 2, proposals=(SHA, other))["request"]["request_sha256"]
+    backward = book_prepare(store, 2, proposals=(other, SHA))["request"]["request_sha256"]
+    assert forward == backward
+
+
+def test_a_proposal_states_whether_its_synthesis_is_current_or_superseded(tmp_path):
+    store = make_store(tmp_path)
+    write_completed_synthesis(store, sha=SHA)
+    pointers = store.directory / "architecture" / "synthesis" / "latest_by_developments"
+    pointers.mkdir(parents=True, exist_ok=True)
+    pointer = pointers / ("e" * 64 + ".json")
+    pointer.write_text(json.dumps({"request_sha256": "f" * 64}), encoding="utf-8")
+    superseded = packet_of(book_prepare(store, 2, proposals=(SHA,)))["series_proposals"]["syntheses"][0]["standing"]
+    pointer.write_text(json.dumps({"request_sha256": SHA}), encoding="utf-8")
+    current = packet_of(book_prepare(store, 2, proposals=(SHA,)))["series_proposals"]["syntheses"][0]["standing"]
+    assert (superseded, current) == ("superseded", "current")

@@ -286,8 +286,11 @@
     // A follow-up keeps the horizon its earlier synthesis declared; a new synthesis takes the author's entry, or none.
     function declaredHorizon() {
       if (view.followUp) return ((view.projection || {}).inputs || {}).horizon_books || null;
-      var entered = parseInt(view.horizonBooks, 10);
-      return isNaN(entered) ? null : entered;
+      var text = String(view.horizonBooks || '').trim();
+      if (!text) return null;
+      // Passed exactly as entered when it is not a number, so that the owner refuses it rather than the page truncating it.
+      var entered = Number(text);
+      return isNaN(entered) ? text : entered;
     }
 
     function prepare() {
@@ -305,7 +308,7 @@
         prior_request_sha256: view.followUp ? projection.request_sha256 : null,
         verifications: view.followUp ? view.carried.slice() : [],
         horizon_books: declaredHorizon(),
-        culmination_origin: view.followUp || !view.culmination ? null : (view.culminationOrigin || null)};
+        culmination_origin: view.followUp || !String(view.culmination || '').trim() ? null : (view.culminationOrigin || null)};
       view.busy = true; view.error = null; render();
       say('Preparing the synthesis for your coding agent…');
       request(canvasPath('synthesis/prepare'), 'POST', body).then(function (prepared) {
@@ -392,7 +395,7 @@
       block.appendChild(el('h4', 'synthesis-heading', 'The trajectory'));
       block.appendChild(el('p', 'synthesis-note', 'Stages follow developmental dependency. A Book number places a stage; it does not claim chronology unless the record states it.'));
       var declared = view.projection && view.projection.inputs && view.projection.inputs.horizon_books;
-      if (declared) block.appendChild(el('p', 'synthesis-note', 'Declared Series horizon: ' + declared + ' Books. Every placement below lies inside it.'));
+      if (declared) block.appendChild(el('p', 'synthesis-note', 'Declared Series horizon: ' + declared + ' Books. Every prospective placement below lies inside it.'));
       var list = el('ol', 'synthesis-stages');
       result.trajectory.forEach(function (stage, index) {
         var item = el('li', 'synthesis-stage');

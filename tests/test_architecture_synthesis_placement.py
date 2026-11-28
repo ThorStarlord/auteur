@@ -74,27 +74,27 @@ def answer_with(user: dict, *, second_placement=None, first_extra=None, culminat
 
 def test_a_proposed_stage_may_state_a_book_placement_inside_the_declared_horizon(project):
     store = store_for(project)
-    request = prepared(store, horizon_books=12)["request"]
+    request = prepared(store, horizon_books=25)["request"]
     result = complete(store, request, answer_with(json.loads(request["user"]), second_placement={"kind": "book", "book": 4}))
     assert result["result"]["trajectory"][1]["placement"] == {"kind": "book", "book": 4}
-    assert result["inputs"]["horizon_books"] == 12
+    assert result["inputs"]["horizon_books"] == 25
 
 
 def test_a_placement_beyond_the_declared_horizon_is_refused_by_number(project):
     store = store_for(project)
-    request = prepared(store, horizon_books=3)["request"]
-    with pytest.raises(ValueError, match="s2 places Book 4 beyond the declared horizon of 3 Books"):
-        complete(store, request, answer_with(json.loads(request["user"]), second_placement={"kind": "book", "book": 4}))
+    request = prepared(store, horizon_books=25)["request"]
+    with pytest.raises(ValueError, match="s2 places Book 26 beyond the declared horizon of 25 Books"):
+        complete(store, request, answer_with(json.loads(request["user"]), second_placement={"kind": "book", "book": 26}))
 
 
 def test_a_range_runs_forward_and_stays_inside_the_declared_horizon(project):
     store = store_for(project)
-    request = prepared(store, horizon_books=12)["request"]
+    request = prepared(store, horizon_books=25)["request"]
     user = json.loads(request["user"])
     with pytest.raises(ValueError, match="s2's range runs backward from 6 to 4"):
         complete(store, request, answer_with(user, second_placement={"kind": "range", "first": 6, "last": 4}))
-    with pytest.raises(ValueError, match="s2's range 4 to 13 reaches beyond the declared horizon of 12 Books"):
-        complete(store, request, answer_with(user, second_placement={"kind": "range", "first": 4, "last": 13}))
+    with pytest.raises(ValueError, match="s2's range 24 to 26 reaches beyond the declared horizon of 25 Books"):
+        complete(store, request, answer_with(user, second_placement={"kind": "range", "first": 24, "last": 26}))
     result = complete(store, request, answer_with(user, second_placement={"kind": "range", "first": 4, "last": 6}))
     assert result["result"]["trajectory"][1]["placement"] == {"kind": "range", "first": 4, "last": 6}
 
@@ -133,12 +133,28 @@ def test_an_existing_book_stage_carries_its_book_and_no_prospective_placement(pr
 def test_a_proposal_about_an_existing_book_is_still_a_proposal_and_creates_no_record(project):
     store = store_for(project)
     before = book_numbers(store)
+    assert 25 in before, "the study has Book 25 on record, so the placement names an existing Book"
     request = prepared(store)["request"]
     user = json.loads(request["user"])
     result = complete(store, request, answer_with(user, second_placement={"kind": "book", "book": 25}))
     assert result["result"]["trajectory"][1]["horizon"] == "proposed_book"
     assert result["result"]["trajectory"][1]["book"] is None
     assert book_numbers(store) == before
+
+
+def test_an_existing_book_stage_may_not_be_a_proposal_and_must_lie_inside_the_declared_horizon(project):
+    store = store_for(project)
+    request = prepared(store, horizon_books=12)["request"]
+    user = json.loads(request["user"])
+    proposed_existing = answer_with(user, second_placement={"kind": "open"})
+    proposed_existing["trajectory"][0]["basis"] = "proposed"
+    with pytest.raises(ValueError, match="s1 is proposed and names an existing Book"):
+        complete(store, request, proposed_existing)
+    # Book 24 is on record, but a 12-Book horizon does not hold it.
+    with pytest.raises(ValueError, match="s1 names Book 24, beyond the declared horizon of 12 Books"):
+        complete(store, request, answer_with(user, second_placement={"kind": "open"}))
+    wide = prepared(store, horizon_books=25)["request"]
+    assert complete(store, wide, answer_with(json.loads(wide["user"]), second_placement={"kind": "open"}))
 
 
 def test_the_declared_horizon_is_between_one_and_sixty_books(project):
@@ -199,12 +215,12 @@ def test_a_culmination_without_a_recorded_origin_says_so_and_is_not_assigned_one
     assert row["culmination_provenance"]["origin"] == "not_recorded"
 
 
-def test_origin_does_not_create_a_parallel_configuration_of_the_same_culmination(project):
+def test_origin_changes_the_request_but_not_the_configuration_of_the_same_culmination(project):
     store = store_for(project)
     authored = prepared(store, culmination=CULMINATION, culmination_origin="author")["request"]
     proposed = prepared(store, culmination=CULMINATION, culmination_origin="auteur_proposed")["request"]
     assert authored["request_sha256"] != proposed["request_sha256"]
-    assert json.loads(authored["user"])["inputs"]["culmination"] == json.loads(proposed["user"])["inputs"]["culmination"]
+    assert authored["settings"]["configuration_sha256"] == proposed["settings"]["configuration_sha256"]
 
 
 def test_a_follow_up_that_changes_the_culmination_is_marked_changed_in_follow_up(project):
@@ -230,7 +246,8 @@ def test_the_instruction_separates_design_questions_in_world_questions_and_state
     assert "reader knowledge" in system
     assert "proposed future investigation" in system
     assert "\"kind\"" in system and "auteur_proposed" in system
-    assert "prospective placement" in system.lower() or "placement" in system
+    assert "prospective placement." in system
+    assert "an existing_book stage is a record, never a proposal" in system
 
 
 def test_the_answer_schema_keeps_the_placement_optional_so_earlier_answers_still_validate():
@@ -246,7 +263,7 @@ def test_the_answer_schema_keeps_the_placement_optional_so_earlier_answers_still
 
 def test_a_culmination_condition_may_state_a_placement_that_the_horizon_checks(project):
     store = store_for(project)
-    request = prepared(store, horizon_books=12, culmination=CULMINATION)["request"]
+    request = prepared(store, horizon_books=25, culmination=CULMINATION)["request"]
     user = json.loads(request["user"])
 
     def with_condition(placement):
@@ -254,12 +271,12 @@ def test_a_culmination_condition_may_state_a_placement_that_the_horizon_checks(p
         answer["culmination"]["necessary"][0]["placement"] = placement
         return answer
 
-    with pytest.raises(ValueError, match="necessary condition n1's range 10 to 13 reaches beyond the declared horizon of 12 Books"):
-        complete(store, request, with_condition({"kind": "range", "first": 10, "last": 13}))
+    with pytest.raises(ValueError, match="necessary condition n1's range 24 to 26 reaches beyond the declared horizon of 25 Books"):
+        complete(store, request, with_condition({"kind": "range", "first": 24, "last": 26}))
     with pytest.raises(ValueError, match="necessary condition n1 is placed after s9, which is not a stage of this synthesis"):
         complete(store, request, with_condition({"kind": "after", "stage": "s9"}))
-    result = complete(store, request, with_condition({"kind": "range", "first": 10, "last": 11}))
-    assert result["result"]["culmination"]["necessary"][0]["placement"] == {"kind": "range", "first": 10, "last": 11}
+    result = complete(store, request, with_condition({"kind": "range", "first": 24, "last": 25}))
+    assert result["result"]["culmination"]["necessary"][0]["placement"] == {"kind": "range", "first": 24, "last": 25}
 
 
 def test_the_instruction_gives_the_schema_version_its_contract_value_and_states_condition_placements(project):

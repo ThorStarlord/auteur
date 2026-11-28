@@ -482,10 +482,15 @@ def _inherited_provenance(
             basis = "book_element"
         else:
             basis = "unreferenced"
+        proposal_cited = any(ref.kind == "series_proposal" for ref in grounding)
+        if author_grounded and proposal_cited:
+            # Both an author source and a Series proposal ground the claim: the reliance on the proposal stays visible.
+            basis = "author_source_and_series_synthesis_proposal"
         items.append({
             "id": element.id,
             "source_basis": basis,
             "author_grounded": author_grounded,
+            "series_proposal_cited": proposal_cited,
             "legacy_form": element.provenance is not None,
         })
     return {
@@ -771,7 +776,8 @@ def book_prepare(
     """
     _check_number(book_number)
     if instruction is None and not associations:
-        return _prepare_develop(store, book_number, tuple(dict.fromkeys(proposals)))
+        # Sorted, so the same set of proposals gives the same packet and identity whatever order the caller gives.
+        return _prepare_develop(store, book_number, tuple(sorted(dict.fromkeys(proposals))))
     if proposals:
         raise ValueError("Series synthesis proposals are carried into a develop request only, not into a revision")
     return _prepare_revision(store, book_number, instruction or "", tuple(targets), holistic, expect,
@@ -785,8 +791,9 @@ def _series_proposals(store: CanvasStore, shas: tuple[str, ...]) -> dict:
     trajectory id listed here (`<synthesis request sha>#s<n>`). The owner checks that citation when the Book is completed.
     """
     rows = []
+    synthesis_root = architecture_root(store) / "synthesis"
     for sha in shas:
-        folder = architecture_root(store) / "synthesis" / "requests" / sha
+        folder = synthesis_root / "requests" / sha
         request = _read(folder / "request.json")
         result = _read(folder / "result.json")
         if request is None:
@@ -796,8 +803,13 @@ def _series_proposals(store: CanvasStore, shas: tuple[str, ...]) -> dict:
         inputs = json.loads(request["user"])["inputs"]
         answer = result["answer"]
         culmination = answer.get("culmination")
+        settings = request["settings"]
+        key = settings.get("configuration_sha256") or settings["developments_sha256"]
+        pointer = _read(synthesis_root / "latest_by_developments" / f"{key}.json")
         rows.append({
             "request_sha256": sha,
+            # Read, not enforced: a superseded synthesis may still inform a Book, labelled as superseded.
+            "standing": "current" if pointer and pointer.get("request_sha256") == sha else "superseded",
             "question": inputs["question"],
             "developments": [{"kind": row["kind"], "ref": row["ref"]} for row in inputs["developments"]],
             "horizon_books": inputs.get("horizon_books"),
