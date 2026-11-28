@@ -1,0 +1,1595 @@
+{
+  "schema_version": 1,
+  "book_number": 1,
+  "title": "Book 1: The Year One Island Did Not Return",
+  "function": {
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted",
+    "id": "fn-book-1",
+    "pressure": "A trusted regularity has broken for one island, and every response must be made with customs built for return, before anyone knows the cause. Each act taken in that gap costs the households that keep ties with the island, and the first costs fall on the bonds the Book has just shown as ordinary.",
+    "provenance": null,
+    "question": "What can the communities' existing customs reach, and what does that reach cost them, when an island they expected to return does not come back?",
+    "refs": [
+      {
+        "id": "en-unreturned-island",
+        "kind": "series_node"
+      },
+      {
+        "id": "rx-warm-belonging",
+        "kind": "series_node"
+      },
+      {
+        "id": "story-vision",
+        "kind": "source_item"
+      }
+    ],
+    "text": "Artistic function: Book 1 is where the reader first learns the regularity as settled, so its job is to make trust in the return feel ordinary and worth keeping, then to let one return fail with the customs built around it still intact. Local promise: by the end of the Book the reader knows how far the communities' existing practices can reach toward the absent island and what that reach costs, without being given a cause. Reason to exist: the Book stages the first placement of the primary engine and the author's constraint that one inhabited island fails to return. Its own question, choice and inheritance do not wait for the proposed Book 12 culmination, which is recorded as not adopted."
+  },
+  "inherited": [
+    {
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "id": "inh-author-constraints",
+      "interpretation": "The list follows the Story Vision's fixed creative constraints. Book 1 stages constraint four and leaves the other constraints unchanged.",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "story-vision",
+          "kind": "source_item"
+        }
+      ],
+      "text": "Inherited author constraints that Book 1 keeps intact: islands genuinely change position; migrations are not currently predictable to the communities; communities have social and cultural practices built around the migrations; the target is a twelve-Book series; the intended experience combines wonder, warmth, belonging, consequential heroism and earned hope. Constraint four, that one inhabited island has failed to return when expected, is the event Book 1 stages."
+    },
+    {
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "id": "inh-world-rule",
+      "interpretation": "The regularity is stated in the Story Vision and recorded as the universe-scope world rule. Book 1 inherits it as a premise because no author-written Book 1 text exists to state it in Book terms.",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "story-vision",
+          "kind": "source_item"
+        },
+        {
+          "id": "wr-genuine-migration",
+          "kind": "series_node"
+        }
+      ],
+      "text": "Inherited premise: every inhabited island known to the communities has eventually reappeared within its expected migration cycle, and communities have built practices around that return. Book 1 takes this regularity as its starting condition and does not explain it."
+    }
+  ],
+  "engines": [
+    {
+      "attribution": "derived",
+      "changed_state": "The customs have met a limit the communities can name, and none has yet been reinvented in response.",
+      "choice": null,
+      "condition": "Traveling markets, seasonal celebrations, shared craft and generosity are ordinary customs when Book 1 opens, and they are performed toward the absent island.",
+      "consequence": "The customs reach the empty place. Whether they reach the island's people depends on the fate decision.",
+      "epistemic_status": "conditional",
+      "id": "eng-bond-practices",
+      "interpretation": "The customs are drawn from the Story Vision. The first response and the named limit are my working inference. Book 1 stops short of the strain that the two bond-strain syntheses place from Book 2 or Book 4. The working shown here (open houses, pooled stores, returned gifts) is my contribution under creative proposal d-bnd.",
+      "new_possibility": null,
+      "provenance": null,
+      "refs": [
+        {
+          "id": "en-bond-maintenance",
+          "kind": "series_node"
+        },
+        {
+          "id": "story-vision",
+          "kind": "source_item"
+        },
+        {
+          "id": "dec-fate",
+          "kind": "book_element"
+        },
+        {
+          "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s3",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2",
+          "kind": "series_proposal"
+        },
+        {
+          "kind": "creative_proposal",
+          "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-bnd"
+        }
+      ],
+      "text": "Bond-keeping practices (series engine en-bond-maintenance) are present, intact and ordinary when Book 1 opens, and they are the communities' first response to the absence. Book 1 shows them working rather than straining: households keep their houses open to the households that keep ties across the water, stores and labor are pooled as the first response records, and gifts are returned at the market in the usual way. They are performed toward the absent island as they are toward present neighbors. Later Books test these practices; Book 1 does not introduce them. Whether they can reach the island's people depends on the fate decision and is not asserted here."
+    },
+    {
+      "attribution": "agent_proposed",
+      "changed_state": "The communities have a first reading and a visible gap, but no division over either.",
+      "choice": null,
+      "condition": "No explanation of the absence is given in Book 1, so the first reading is a guess the communities can hold without dividing over it.",
+      "consequence": "The Book carries one first reading that is not yet incompatible enough to split the communities. The vacancy stays visible and unexploited within the Book.",
+      "epistemic_status": "conditional",
+      "id": "eng-first-reading",
+      "new_possibility": null,
+      "provenance": null,
+      "refs": [
+        {
+          "id": "en-interpretation-opportunity",
+          "kind": "series_node"
+        },
+        {
+          "id": "tr-rival-interpretations",
+          "kind": "series_node"
+        },
+        {
+          "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s2",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "q-migration-explicability",
+          "kind": "series_question",
+          "series_question_index": 1,
+          "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+          "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+        },
+        {
+          "id": "dec-explicability",
+          "kind": "book_element"
+        }
+      ],
+      "text": "Interpretation and opportunity (series engine en-interpretation-opportunity) enters Book 1 as one first reading, not as competing readings. The communities' first reading is a guess they hold without acting on it in conflicting ways. The vacancy is visible, but Book 1 does not stage anyone exploiting it. The divide between readings is placed after the primary stage and is not staged here."
+    },
+    {
+      "attribution": "agent_proposed",
+      "changed_state": "The communities have felt one neighbor leave reach and one landing move in the night, and they have no migration-based rearrangement to blame or to plan around.",
+      "choice": null,
+      "condition": "Migrations are unpredictable to the communities, and ordinary migrations keep moving islands. Apart from the absence and the one shift staged under asm-drift-shift, Book 1 keeps their effect on adjacency out of its staged events.",
+      "consequence": "The absence and the shift each change who can reach whom, so neighbors feel distance without any migration-based rule to explain it.",
+      "epistemic_status": "conditional",
+      "id": "eng-shifting-proximity",
+      "new_possibility": null,
+      "provenance": null,
+      "refs": [
+        {
+          "id": "en-migration-uncertainty",
+          "kind": "series_node"
+        },
+        {
+          "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3",
+          "kind": "series_proposal"
+        },
+        {
+          "kind": "book_element",
+          "id": "asm-drift-shift"
+        },
+        {
+          "kind": "book_element",
+          "id": "eng-neighbour-shift"
+        }
+      ],
+      "text": "Shifting proximity (series engine en-migration-uncertainty) is prepared in Book 1 and staged for two changes in reach only: the absence, which takes one island out of its neighbors' reach, and the overnight shift of a neighbouring island under eng-neighbour-shift, which moves one landing on the market circuit. Other islands still migrate in the world, but Book 1 does not stage their movement as a rearrangement of adjacency. The shift is staged under the revision instruction, not as a result of the existing placements. It conflicts with the Book 2 and Book 3 placements of this layer, recorded in unr-drift-placement-conflict."
+    },
+    {
+      "attribution": "derived",
+      "changed_state": "The trusted regularity is no longer a settled expectation for that island. The communities hold it as an open question.",
+      "choice": null,
+      "condition": "An inhabited island known to the communities has not returned when its expected cycle said it would.",
+      "consequence": "Communities must respond before they know whether the absence is late or lasting, and each response is made with customs built for return.",
+      "epistemic_status": "asserted",
+      "id": "eng-unreturned-island",
+      "interpretation": "Constraint four of the Story Vision and the placement of the primary engine in Book 1 under all three syntheses are the sources. The Book's contribution is staging the break as one failed return, with the cause left unstated.",
+      "new_possibility": null,
+      "provenance": null,
+      "refs": [
+        {
+          "id": "en-unreturned-island",
+          "kind": "series_node"
+        },
+        {
+          "id": "story-vision",
+          "kind": "source_item"
+        },
+        {
+          "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s1",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s1",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s1",
+          "kind": "series_proposal"
+        }
+      ],
+      "text": "Primary engine (series engine en-unreturned-island) enters its first development in Book 1. One inhabited island does not return within its expected cycle. Book 1 supplies the break and its first costs. It does not supply the cause, and it does not decide whether the island can still return."
+    },
+    {
+      "id": "eng-neighbour-shift",
+      "text": "Drift as wonder (d-drf) enters Book 1 as one staged condition. Overnight a neighbouring island moves, and the market circuit that households already use no longer runs as it did. At first light the circuit's usual stop faces open water where the traders' charts showed shore, and the stalls the traders set up each season now stand at the new edge. The market's own circuit is the only movement this Book stages. No one crosses to the island, and the shift is not explained. The shift is a condition the Book stages, not an explanation of its cause. asm-drift-shift records the changed condition and the condition it replaces. The placement conflict is recorded in unr-drift-placement-conflict.",
+      "refs": [
+        {
+          "kind": "creative_proposal",
+          "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-drf"
+        },
+        {
+          "kind": "book_element",
+          "id": "asm-drift-shift"
+        },
+        {
+          "kind": "series_node",
+          "id": "en-migration-uncertainty"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "condition": "A neighbouring island has moved overnight, and the market circuit's usual stop now faces open water where the traders' charts showed shore.",
+      "choice": null,
+      "consequence": "Stall-holders at that stop must haul their stores the long way round the new position each market day, and the tallies owed there cannot be settled at the stop until the route is learned again. The wonder is a known shore changed in one night; its cost is a longer circuit and an unsettled stop.",
+      "changed_state": "The route households use has changed shape overnight, and the obligations kept at that stop now travel the longer circuit.",
+      "new_possibility": null
+    },
+    {
+      "id": "eng-marked-place",
+      "text": "Marked place (d-gap) gives the absent island's customary place an origin in Book 1. The market keeps an observance toward that place in its own calendar and order. At the market's recitation of returns the names of returned islands are read in circuit order, and the recitation reaches the year's island and no further: no one speaks the next name. The observance is a practice of the market and claims nothing on the place. The place stays reserved, not taken by any community, and the seat in the recitation is not formalised in Book 1. The stop follows the revision instruction: the recitation reaches the year's island and no further. The packet's Book 1 record has no recitation element before this revision, and the d-gap proposal places the gap here. The year's island is read as the absent island.",
+      "refs": [
+        {
+          "kind": "creative_proposal",
+          "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-gap"
+        },
+        {
+          "kind": "book_element",
+          "id": "ag-market-and-craft-institutions"
+        },
+        {
+          "kind": "series_node",
+          "id": "th-belonging-across-distance"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "condition": "The market's calendar and recitation still hold the absent island's customary place in their order, though the island has not returned.",
+      "choice": null,
+      "consequence": "The reserved place has an origin in Book 1: an observance the market performs, which keeps the place open without claiming it and leaves a gap in the recitation that a later Book may formalise.",
+      "changed_state": "The customary place is marked by an observance and left unoccupied, and the recitation now stops at the year's island.",
+      "new_possibility": null
+    },
+    {
+      "id": "eng-waiting-debt",
+      "text": "Shared cost as a debt (d-led): the waiting's cost is recorded in the hospitality ledger as a debt and carried forward unreversed. The holder is the communities, as the first response's transformation records it. The record states no due season, and none is set here. The debt is on record, and the waiting does not settle it. The holder and the carry-forward are copied from the recorded transformation. The ledger form is my contribution under d-led. The missing due season is recorded as unresolved in unr-debt-due-season.",
+      "refs": [
+        {
+          "kind": "creative_proposal",
+          "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-led"
+        },
+        {
+          "kind": "book_element",
+          "id": "ch-first-response"
+        },
+        {
+          "kind": "book_element",
+          "id": "dec-viewpoint"
+        },
+        {
+          "kind": "book_element",
+          "id": "tf-observance-to-debt"
+        },
+        {
+          "kind": "book_element",
+          "id": "unr-debt-due-season"
+        },
+        {
+          "kind": "series_node",
+          "id": "thr-practices-tested"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "condition": "The first response has been chosen and its shared cost is on record as the transformation states, with no settlement recorded.",
+      "choice": null,
+      "consequence": "The debt carries into later Books unreversed, so any later reversal must undo a recorded cost and costs more than a fresh start would.",
+      "changed_state": "The ledger holds an open debt for the waiting, owed by the communities, with no due season recorded.",
+      "new_possibility": null
+    }
+  ],
+  "agents": [
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "id": "ag-absent-islanders",
+      "name": null,
+      "name_source": null,
+      "provenance": null,
+      "refs": [
+        {
+          "id": "en-unreturned-island",
+          "kind": "series_node"
+        },
+        {
+          "id": "dec-fate",
+          "kind": "book_element"
+        },
+        {
+          "id": "dec-viewpoint",
+          "kind": "book_element"
+        }
+      ],
+      "text": "The people of the island that did not return. Book 1 holds their condition open: they are neither presented as lost nor as safe, and they receive no viewpoint until the viewpoint decision is made."
+    },
+    {
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "id": "ag-keeping-households",
+      "interpretation": "The households, their motive and the practices are drawn from the Story Vision's account of relationships kept across changing seas. The claim that the absence removes the meeting place is my contribution.",
+      "name": null,
+      "name_source": null,
+      "provenance": null,
+      "refs": [
+        {
+          "id": "story-vision",
+          "kind": "source_item"
+        },
+        {
+          "id": "th-belonging-across-distance",
+          "kind": "series_node"
+        }
+      ],
+      "text": "Households and families who keep friendships across changing seas. Their motive is to keep ties with people whose places have moved out of reach. Their constraint is that the ties run through markets, celebrations, shared craft and generosity, so an absence removes the place where those practices meet."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "id": "ag-market-and-craft-institutions",
+      "name": null,
+      "name_source": null,
+      "provenance": null,
+      "refs": [
+        {
+          "id": "ae-domestic-craft-texture",
+          "kind": "series_node"
+        },
+        {
+          "id": "story-vision",
+          "kind": "source_item"
+        }
+      ],
+      "text": "Traveling markets, seasonal celebrations and shared craftsmanship as institutions that carry bonds. Their constraint in Book 1 is that their calendars assume the islands are where they were, so the absence removes a meeting place without any rule for what replaces it."
+    }
+  ],
+  "choice": {
+    "attribution": "agent_proposed",
+    "chosen_option_id": "opt-share-the-cost",
+    "costs_kept_visible": [
+      {
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "id": "cost-thinner-margin",
+        "provenance": null,
+        "refs": [
+          {
+            "id": "dec-viewpoint",
+            "kind": "book_element"
+          }
+        ],
+        "text": "The pooled stores leave each sharing household a thinner margin for its own needs."
+      },
+      {
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "id": "cost-unanswered-waiting",
+        "provenance": null,
+        "refs": [
+          {
+            "id": "dec-fate",
+            "kind": "book_element"
+          },
+          {
+            "id": "dec-viewpoint",
+            "kind": "book_element"
+          }
+        ],
+        "text": "Sharing commits the communities to a waiting that may buy nothing, because the choice is made before anyone knows whether the island's people can be reached."
+      },
+      {
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "id": "cost-options-left-open",
+        "provenance": null,
+        "refs": [
+          {
+            "id": "dec-viewpoint",
+            "kind": "book_element"
+          }
+        ],
+        "text": "The options not taken stay in circulation. Keeping the custom leaves the vacancy to others, and claiming the gap gives others a model to follow."
+      }
+    ],
+    "epistemic_status": "conditional",
+    "id": "ch-first-response",
+    "options": [
+      {
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "id": "opt-keep-the-custom",
+        "provenance": null,
+        "refs": [],
+        "text": "Keep the customs as they are: perform the observances for the absent island and wait for its return, changing nothing."
+      },
+      {
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "id": "opt-share-the-cost",
+        "provenance": null,
+        "refs": [
+          {
+            "id": "dec-viewpoint",
+            "kind": "book_element"
+          }
+        ],
+        "text": "Share the cost of waiting: pool stores and labor so that the households who keep ties with the absent island are not left to carry the absence alone, though no one knows whether the island will return."
+      },
+      {
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "id": "opt-claim-the-gap",
+        "provenance": null,
+        "refs": [],
+        "text": "Claim the vacated place: take the absent island's standing, grounds or market slot for one's own community while the island is away."
+      }
+    ],
+    "provenance": null,
+    "refs": [
+      {
+        "id": "dec-viewpoint",
+        "kind": "book_element"
+      },
+      {
+        "id": "q-darkness-ceiling",
+        "kind": "series_question",
+        "series_question_index": 4,
+        "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+        "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+      }
+    ],
+    "text": "The first decision the communities face when the expected return fails: keep the customs as they are, share the cost of keeping faith with the absent island, or claim the vacated place. The choice is made before the cause is known, so it commits the communities without full understanding.",
+    "transformation": {
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "id": "tf-observance-to-debt",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "dec-viewpoint",
+          "kind": "book_element"
+        },
+        {
+          "id": "thr-practices-tested",
+          "kind": "series_node"
+        }
+      ],
+      "text": "Sharing turns an observance into an obligation with a cost on record. The custom of return now carries a debt the communities must honor or renegotiate, and that record carries forward into later Books rather than resetting at the end of this one."
+    }
+  },
+  "local_resolution": [
+    {
+      "attribution": "agent_proposed",
+      "closure": false,
+      "epistemic_status": "conditional",
+      "id": "lr-cause-unstated",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "dec-explicability",
+          "kind": "book_element"
+        },
+        {
+          "id": "q-migration-explicability",
+          "kind": "series_question",
+          "series_question_index": 1,
+          "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+          "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+        },
+        {
+          "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s5",
+          "kind": "series_proposal"
+        }
+      ],
+      "text": "The cause of the non-return is not stated in Book 1. Book 1 gives no explanation and no partial explanation, and the cause stays withheld, with part of it left open for the stages the explicability synthesis places later."
+    },
+    {
+      "attribution": "agent_proposed",
+      "closure": true,
+      "epistemic_status": "conditional",
+      "id": "lr-choice-made",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "dec-book-closure",
+          "kind": "book_element"
+        },
+        {
+          "id": "ch-first-response",
+          "kind": "book_element"
+        }
+      ],
+      "text": "The first choice is made and its cost is recorded in the Book's own terms. Closure here means the decision is final within Book 1, not that its outcome is known."
+    },
+    {
+      "attribution": "agent_proposed",
+      "closure": false,
+      "epistemic_status": "conditional",
+      "id": "lr-choice-outcome",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "dec-book-closure",
+          "kind": "book_element"
+        }
+      ],
+      "text": "Whether the shared cost buys anything, and whether the sharing proves necessary at all, remain unresolved within Book 1."
+    },
+    {
+      "attribution": "agent_proposed",
+      "closure": false,
+      "epistemic_status": "conditional",
+      "id": "lr-fate-open",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "dec-fate",
+          "kind": "book_element"
+        },
+        {
+          "id": "q-missing-island-fate",
+          "kind": "series_question",
+          "series_question_index": 0,
+          "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+          "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+        }
+      ],
+      "text": "The fate of the island and its people is left open. Book 1 does not decide between permanent loss and some form of return."
+    },
+    {
+      "attribution": "agent_proposed",
+      "closure": true,
+      "epistemic_status": "conditional",
+      "id": "lr-first-response-limit",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "dec-book-closure",
+          "kind": "book_element"
+        },
+        {
+          "id": "q-book-autonomy",
+          "kind": "series_question",
+          "series_question_index": 3,
+          "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626",
+          "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+        },
+        {
+          "id": "en-bond-maintenance",
+          "kind": "series_node"
+        }
+      ],
+      "text": "Book 1's local question is answered: the communities' first response, made with the customs they hold, reaches the empty place and no further. The closure shows the limit of existing practice. It does not show the cause or the fate."
+    },
+    {
+      "id": "lr-absence-open-entry",
+      "text": "At the close of Book 1 the absence is entered in the accounts as an open entry, and the waiting becomes a shared act. The entry stays open: it records neither the cause of the absence nor the fate of the island's people. The packet's Book 1 record has no open-entry element. This registration is the one the revision instruction keeps and the d-isl proposal places at the close of the first Book.",
+      "refs": [
+        {
+          "kind": "creative_proposal",
+          "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-isl"
+        },
+        {
+          "kind": "book_element",
+          "id": "eng-waiting-debt"
+        },
+        {
+          "kind": "book_element",
+          "id": "ch-first-response"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "closure": false
+    }
+  ],
+  "series_consequences": [
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "id": "sc-changes-regularity",
+      "kind": "changes",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "wr-genuine-migration",
+          "kind": "series_node"
+        },
+        {
+          "id": "en-unreturned-island",
+          "kind": "series_node"
+        },
+        {
+          "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s1",
+          "kind": "series_proposal"
+        }
+      ],
+      "text": "Book 1 changes the status of the trusted regularity for the island that failed to return: from a premise the communities rely on to a question they must answer. Later Books inherit a world in which that regularity is already in doubt for one island."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "id": "sc-complicates-debt",
+      "kind": "complicates",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "ch-first-response",
+          "kind": "book_element"
+        },
+        {
+          "id": "dec-viewpoint",
+          "kind": "book_element"
+        },
+        {
+          "id": "rx-consequential-choice",
+          "kind": "series_node"
+        }
+      ],
+      "text": "The shared-cost choice puts a debt of generosity on record. Later Books inherit a cost that must be honored or renegotiated rather than erased, so the warmth of Book 1 is no longer costless in retrospect."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "id": "sc-complicates-reversal",
+      "kind": "complicates",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s4",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "tf-observance-to-debt",
+          "kind": "book_element"
+        },
+        {
+          "id": "dec-viewpoint",
+          "kind": "book_element"
+        }
+      ],
+      "text": "Because the choice is made from incomplete understanding, the later stage that reverses consequences when understanding changes must undo a cost already on record. Any reversal therefore costs more than a fresh start would."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "id": "sc-preserves-baseline",
+      "kind": "preserves",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "thr-practices-tested",
+          "kind": "series_node"
+        },
+        {
+          "id": "ae-domestic-craft-texture",
+          "kind": "series_node"
+        },
+        {
+          "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s3",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2",
+          "kind": "series_proposal"
+        }
+      ],
+      "text": "Book 1 preserves the bond-keeping customs and the warm, craft-textured everyday life as an intact baseline, so that later strain has a visible norm to test."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "id": "sc-preserves-series-question",
+      "kind": "preserves",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "thr-series-question",
+          "kind": "series_node"
+        },
+        {
+          "id": "q-missing-island-fate",
+          "kind": "series_question",
+          "series_question_index": 0,
+          "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+          "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+        },
+        {
+          "id": "q-migration-explicability",
+          "kind": "series_question",
+          "series_question_index": 1,
+          "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+          "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+        },
+        {
+          "id": "dec-fate",
+          "kind": "book_element"
+        },
+        {
+          "id": "dec-explicability",
+          "kind": "book_element"
+        }
+      ],
+      "text": "Book 1 preserves the series question as open: what happened, what it means and what the communities owe the island and its people all remain live, and Book 1 answers none of them."
+    },
+    {
+      "id": "sc-changes-adjacency",
+      "text": "Under the revision, Book 1 makes the first rearrangement of who can reach whom by an overnight shift, so the shifting-proximity placements from Book 2 and from Book 3 are contradicted unless the owner moves them. Later Books inherit one shifted landing alongside the one missing island.",
+      "refs": [
+        {
+          "kind": "book_element",
+          "id": "asm-drift-shift"
+        },
+        {
+          "kind": "book_element",
+          "id": "unr-drift-placement-conflict"
+        },
+        {
+          "kind": "series_node",
+          "id": "en-migration-uncertainty"
+        },
+        {
+          "kind": "series_proposal",
+          "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"
+        },
+        {
+          "kind": "series_proposal",
+          "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes"
+    }
+  ],
+  "later_possibilities": [
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "id": "lp-divide-enabled",
+      "kind": "enabled",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s2",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "tr-rival-interpretations",
+          "kind": "series_node"
+        }
+      ],
+      "text": "The single first reading gives the later division, placed after the primary stage, an incompatible reading to split over. Book 1 does not stage the split itself."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "id": "lp-held-account-seeded",
+      "kind": "enabled",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s4",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "ch-first-response",
+          "kind": "book_element"
+        }
+      ],
+      "text": "The observances kept toward the absent island are a first form of the gap the communities keep. A held account, proposed from Book 5 to Book 9, could later record what they owe. Book 1 supplies the practice such an account would draw on, but not the account."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "id": "lp-partial-answers-enabled",
+      "kind": "enabled",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "th-humility-of-understanding",
+          "kind": "series_node"
+        }
+      ],
+      "text": "Because Book 1 leaves the cause unstated, partial answers placed from Book 3 onward have a question to reopen, and each partial answer can revise what the communities took to be stable."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "id": "lp-proximity-enabled",
+      "kind": "enabled",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "en-migration-uncertainty",
+          "kind": "series_node"
+        },
+        {
+          "kind": "book_element",
+          "id": "asm-drift-shift"
+        }
+      ],
+      "text": "The absence and the overnight shift give later Books their first examples of distance changing who can reach whom, and under the revision the shift falls in Book 1. Migration-based rearrangement follows, placed from Book 2 in one synthesis and from Book 3 in another. The conflict with those placements is recorded in unr-drift-placement-conflict."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "id": "lp-single-miscount-closed",
+      "kind": "closed",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "story-vision",
+          "kind": "source_item"
+        },
+        {
+          "id": "wr-genuine-migration",
+          "kind": "series_node"
+        }
+      ],
+      "text": "Book 1 closes the option that the failed return was a simple miscount of the cycle. The break stands as real, so later revelations must explain it rather than dissolve it."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "id": "lp-strain-enabled",
+      "kind": "enabled",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s3",
+          "kind": "series_proposal"
+        }
+      ],
+      "text": "The intact customs with a named limit make a later test of bond practices possible. The earliest strain is placed from Book 2 in one synthesis and from Book 4 in another, and Book 1 does not decide between them."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "id": "lp-stranded-record-enabled",
+      "kind": "enabled",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "en-unreturned-island",
+          "kind": "series_node"
+        },
+        {
+          "id": "dec-fate",
+          "kind": "book_element"
+        }
+      ],
+      "text": "Holding the island's people's condition open keeps a later record from them possible. The synthesis places that record from Book 9 to Book 11 and proposes it rather than recording it."
+    },
+    {
+      "id": "lp-seat-formalise-later",
+      "text": "The gap in the recitation can later be formalised as a seat, and a later Book may do so. The d-gap proposal places that formalisation in Book 7; Book 1 neither places it nor settles it.",
+      "refs": [
+        {
+          "kind": "creative_proposal",
+          "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-gap"
+        },
+        {
+          "kind": "book_element",
+          "id": "eng-marked-place"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "kind": "enabled"
+    }
+  ],
+  "assumptions": [
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "rejected",
+      "id": "asm-adjacency-stable",
+      "provenance": null,
+      "refs": [],
+      "reversal": "If the author moves the first rearrangement of adjacency into Book 1, the earliest shifting-proximity placements reverse.",
+      "text": "Apart from the single absence, Book 1 does not stage any migration-driven rearrangement of who can reach whom. This follows the placements that begin shifting proximity from Book 2 or Book 3. Replaced under the revision instruction by asm-drift-shift, which stages one overnight shift in Book 1. The condition is kept unchanged here as the reversal that asm-drift-shift records."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "id": "asm-cause-withheld",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s5",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "dec-explicability",
+          "kind": "book_element"
+        }
+      ],
+      "reversal": "If the author decides that Book 1 must give a partial explanation, the withheld-cause claim reverses and the explicability placements may move earlier.",
+      "text": "Book 1 gives no cause for the non-return, not even a partial one. This follows the explicability synthesis, which places partial answers from Book 3 and leaves part of the cause open."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "id": "asm-culmination-not-required",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s1",
+          "kind": "series_proposal"
+        }
+      ],
+      "reversal": "If the owner adopts the culmination, Book 1 is rechecked only for the stages the culmination needs from it; its own reason to exist does not change.",
+      "text": "Book 1's reason to exist does not depend on the proposed Book 12 culmination, which is recorded as not adopted. Book 1 keeps its own question, choice and inheritance without it."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "id": "asm-customs-undisturbed",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2",
+          "kind": "series_proposal"
+        },
+        {
+          "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s3",
+          "kind": "series_proposal"
+        }
+      ],
+      "reversal": "If the author stages active strain of the customs inside Book 1, both bond-strain placements (from Book 2 or from Book 4) are contradicted and this assumption reverses.",
+      "text": "The bond-keeping customs are intact and not yet reinvented when Book 1 opens. This follows the setup phase and keeps Book 1 ahead of both earliest-strain placements."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "id": "asm-no-book-source",
+      "provenance": null,
+      "refs": [],
+      "reversal": "An author-written Book 1 source supplies these specifics, and this assumption then reverses for the content that source supplies.",
+      "text": "Book 1 is developed from the Series architecture and the three syntheses only, with no author-written Book 1 text. Every Book 1 specific that those inputs do not supply (cycle length, number of islands and communities, names, the condition of the island's people) stays unstated."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "id": "asm-proposals-prospective",
+      "provenance": null,
+      "refs": [],
+      "reversal": "If the owner adopts a synthesis as canonical, its placements become binding and this Book must be rechecked against them.",
+      "text": "The three Series syntheses are prospective and noncanonical. Their placements are conditions to keep, test or leave open, not commitments already in this Book."
+    },
+    {
+      "id": "asm-drift-shift",
+      "text": "Book 1 stages one overnight shift of a neighbouring island. The shift reshapes a market route that households already use. It is a condition the Book stages: the Book does not say why the island moved, and it does not count as an explanation of the absence or of its cause. Changed condition from the revision instruction (drift as wonder). This moves the first rearrangement of adjacency into Book 1, which the Book 2 and Book 3 placements of shifting proximity do not allow.",
+      "refs": [
+        {
+          "kind": "creative_proposal",
+          "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-drf"
+        },
+        {
+          "kind": "book_element",
+          "id": "asm-adjacency-stable"
+        },
+        {
+          "kind": "series_node",
+          "id": "en-migration-uncertainty"
+        },
+        {
+          "kind": "series_proposal",
+          "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"
+        },
+        {
+          "kind": "series_proposal",
+          "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "reversal": "Apart from the single absence, Book 1 does not stage any migration-driven rearrangement of who can reach whom, as asm-adjacency-stable records. Reversing this assumption removes the overnight shift and the market route change it stages."
+    }
+  ],
+  "alternatives": [
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "id": "alt-absent-viewpoint",
+      "provenance": null,
+      "rationale": "It would double the bond theme early, but it would settle part of the mystery's answer before the viewpoint and fate decisions are made. The stranded-record stage is also placed later, from Book 9.",
+      "refs": [],
+      "responsibility": "in_service",
+      "status": "hypothetical",
+      "text": "The island's own people are seen from inside in Book 1, making the absence reciprocal from the start.",
+      "title": "Give the absent island's people a viewpoint in Book 1"
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "id": "alt-partial-cause",
+      "provenance": null,
+      "rationale": "It would make the local question answerable sooner, but it moves the partial-explanation stage, placed from Book 3, into Book 1 and risks reducing the world to mechanism.",
+      "refs": [],
+      "responsibility": "in_service",
+      "status": "hypothetical",
+      "text": "Book 1 offers one partial explanation of the non-return for the communities to test.",
+      "title": "Book 1 supplies a partial cause"
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "id": "alt-scout-first",
+      "provenance": null,
+      "rationale": "It would buy an early clue, but it brings the venturing-outward stage forward. The phase structure places that stage at expansion, parallel with the divide, rather than in the first Book, and it shifts weight away from the household stakes this Book must establish.",
+      "refs": [],
+      "responsibility": "in_service",
+      "status": "hypothetical",
+      "text": "Book 1 sends a small party beyond the known routes at once, so the mystery is tested in the first Book rather than after the communities divide.",
+      "title": "Scout beyond the routes in Book 1"
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "id": "alt-strain-now",
+      "provenance": null,
+      "rationale": "It would deliver the earliest strain, but both bond-strain syntheses place the first strain no earlier than Book 2, so it conflicts with the recorded placements.",
+      "refs": [],
+      "responsibility": "in_service",
+      "status": "hypothetical",
+      "text": "Book 1 shows the bond practices failing and being reinvented within the Book.",
+      "title": "Book 1 strains the customs"
+    }
+  ],
+  "unresolved": [
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "id": "unr-book-closure",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "dec-book-closure",
+          "kind": "book_element"
+        },
+        {
+          "id": "q-book-autonomy",
+          "kind": "series_question",
+          "series_question_index": 3,
+          "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626",
+          "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+        }
+      ],
+      "text": "Whether Book 1 ends on a closed local question or on an open turn of the series question is not decided."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "id": "unr-cause",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "dec-explicability",
+          "kind": "book_element"
+        },
+        {
+          "id": "q-migration-explicability",
+          "kind": "series_question",
+          "series_question_index": 1,
+          "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+          "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+        }
+      ],
+      "text": "No source gives the cause of the non-return. Any cause is an author decision on explicability and is not supplied by this Book."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "id": "unr-cycle-length",
+      "provenance": null,
+      "refs": [],
+      "text": "The expected migration cycle of the island that does not return is not given. The Book needs it to say how long the wait was and when lateness became a reason to think the island lost."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "id": "unr-darkness-level",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "dec-darkness",
+          "kind": "book_element"
+        },
+        {
+          "id": "q-darkness-ceiling",
+          "kind": "series_question",
+          "series_question_index": 4,
+          "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+          "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+        }
+      ],
+      "text": "How severe Book 1's costs may become while keeping the warm, hopeful promise is not decided."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "id": "unr-island-people",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "dec-fate",
+          "kind": "book_element"
+        }
+      ],
+      "text": "The condition of the island's people is unknown in the packet: whether they survive, whether they can be reached, and whether they keep a record. Each is tied to the fate decision."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "id": "unr-no-author-source",
+      "provenance": null,
+      "refs": [],
+      "text": "No author-written Book 1 source exists. The cycle length, the number of islands and communities, any names, and the condition of the island's people are missing, and none may be presented as established."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "id": "unr-open-outcome",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s4",
+          "kind": "series_proposal"
+        }
+      ],
+      "text": "The conditional outcome that adapted practices may stop answering the disappearance is an open placement in the synthesis that proposes it. Book 1 neither asserts it nor sets it up as a result."
+    },
+    {
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "id": "unr-viewpoint",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "dec-viewpoint",
+          "kind": "book_element"
+        },
+        {
+          "id": "q-viewpoint-organization",
+          "kind": "series_question",
+          "series_question_index": 2,
+          "series_question_sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc",
+          "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+        }
+      ],
+      "text": "The viewpoint organization of Book 1 is not decided: a single central viewpoint, a few linked viewpoints or an ensemble. Who makes and perceives the first choice depends on it."
+    },
+    {
+      "id": "unr-absent-viewpoint",
+      "text": "Whether the absent islanders are a viewpoint is not decided in Book 1. They receive no viewpoint here, and whether they become one depends on the viewpoint organisation the author chooses.",
+      "refs": [
+        {
+          "kind": "book_element",
+          "id": "dec-viewpoint"
+        },
+        {
+          "kind": "book_element",
+          "id": "ag-absent-islanders"
+        },
+        {
+          "kind": "series_question",
+          "id": "q-viewpoint-organization"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "unr-partial-explanation",
+      "text": "Whether any partial explanation of the overnight shift enters before Book 3 is not decided. The shift is staged only as a condition, and any partial explanation of it or of the non-return is left to a later placement.",
+      "refs": [
+        {
+          "kind": "book_element",
+          "id": "dec-explicability"
+        },
+        {
+          "kind": "series_question",
+          "id": "q-migration-explicability"
+        },
+        {
+          "kind": "series_proposal",
+          "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "unr-debt-due-season",
+      "text": "The due season of the waiting's debt is not stated in the record. It is not set here, and the holder stays as the recorded transformation states it.",
+      "refs": [
+        {
+          "kind": "book_element",
+          "id": "eng-waiting-debt"
+        },
+        {
+          "kind": "book_element",
+          "id": "tf-observance-to-debt"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "unr-drift-placement-conflict",
+      "text": "The overnight shift is the first rearrangement of adjacency staged in Book 1, which the shifting-proximity placements from Book 2 and from Book 3 do not allow. Unless the owner moves those placements, the working revision contradicts them. The conflict is recorded here and not resolved.",
+      "refs": [
+        {
+          "kind": "book_element",
+          "id": "asm-drift-shift"
+        },
+        {
+          "kind": "book_element",
+          "id": "asm-adjacency-stable"
+        },
+        {
+          "kind": "series_proposal",
+          "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"
+        },
+        {
+          "kind": "series_proposal",
+          "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "unr-instruction-choice-wording",
+      "text": "The working instruction for this revision describes the first choice as a market that waits a season at the cost of a sale it does not make. The recorded choice pools stores and labor, and the record is kept as it stands. The wording difference is not resolved here.",
+      "refs": [
+        {
+          "kind": "book_element",
+          "id": "ch-first-response"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    }
+  ],
+  "open_author_decisions": [
+    {
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "id": "dec-book-closure",
+      "interpretation": "The question and its binding come from the Series open question at packet index 3. The proposed local closure on the limit of existing practice is my contribution.",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "st-book-dual-question",
+          "kind": "series_node"
+        }
+      ],
+      "series_question_index": 3,
+      "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626",
+      "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+      "text": "Whether Book 1 resolves its own local question or ends on an open turn of the series question is left to the author. This Book proposes local closure on the limit of existing practice, conditional on this decision."
+    },
+    {
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "id": "dec-darkness",
+      "interpretation": "The question and its binding come from the Series open question at packet index 4. The proposed ceiling of material costs only is my contribution.",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "rx-warm-belonging",
+          "kind": "series_node"
+        }
+      ],
+      "series_question_index": 4,
+      "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+      "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+      "text": "How dark consequences may become while keeping the warm, hopeful promise is left to the author. This Book proposes only material costs, with no deaths and no broken households, conditional on this decision."
+    },
+    {
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "id": "dec-explicability",
+      "interpretation": "The question and its binding come from the Series open question at packet index 1. Withholding any cause within Book 1 is my contribution.",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "en-unreturned-island",
+          "kind": "series_node"
+        }
+      ],
+      "series_question_index": 1,
+      "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+      "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+      "text": "How far the migrations are explained by the end of the series (fully explicable, partially understood or enduringly mysterious) is left to the author. Book 1 gives no cause and must not foreclose any of the three."
+    },
+    {
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "id": "dec-fate",
+      "interpretation": "The question and its binding come from the Series open question at packet index 0. Keeping the island's people's condition open within Book 1 is my contribution.",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "thr-series-question",
+          "kind": "series_node"
+        }
+      ],
+      "series_question_index": 0,
+      "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+      "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+      "text": "Whether the series allows permanent loss of the missing island and its people, or whether earned hope includes some form of return or reunion, is left to the author. Book 1 stages the break and keeps the island's people's condition open."
+    },
+    {
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "id": "dec-viewpoint",
+      "interpretation": "The question and its binding come from the Series open question at packet index 2. Tying Book 1's choice presentation to this decision is my contribution.",
+      "provenance": null,
+      "refs": [
+        {
+          "id": "th-belonging-across-distance",
+          "kind": "series_node"
+        }
+      ],
+      "series_question_index": 2,
+      "series_question_sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc",
+      "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+      "text": "Whether the series uses a single central viewpoint, a small set of linked viewpoints or a broad ensemble is left to the author. Book 1's presentation of the first choice and the absent people's perspective depend on it."
+    }
+  ],
+  "typed_edges": [
+    {
+      "id": "te-bonds-sets-up-04f-s2",
+      "source": "eng-bond-practices",
+      "target": {
+        "kind": "book_element",
+        "id": "lp-strain-enabled"
+      },
+      "dependency": "sets_up",
+      "function": "The customs stop short of strain, so the Book 2 start in the other synthesis stays open to the owner. Retargeted from the proposal stage, which stays cited on eng-bond-practices, because typed edges target Book elements or Series nodes."
+    },
+    {
+      "id": "te-bonds-sets-up-072-s3",
+      "source": "eng-bond-practices",
+      "target": {
+        "kind": "series_node",
+        "id": "thr-practices-tested"
+      },
+      "dependency": "sets_up",
+      "function": "The intact customs are the baseline that the strain thread tests from Book 4. Retargeted from the proposal stage, which stays cited on eng-bond-practices, because typed edges target Book elements or Series nodes."
+    },
+    {
+      "dependency": "depends_on",
+      "function": "The withheld cause depends on the explicability decision.",
+      "id": "te-cause-withheld-depends-on-decision",
+      "source": "lr-cause-unstated",
+      "target": {
+        "id": "dec-explicability",
+        "kind": "book_element"
+      }
+    },
+    {
+      "dependency": "depends_on",
+      "function": "Who makes and perceives the first choice depends on the viewpoint decision.",
+      "id": "te-choice-depends-viewpoint",
+      "source": "ch-first-response",
+      "target": {
+        "id": "dec-viewpoint",
+        "kind": "book_element"
+      }
+    },
+    {
+      "dependency": "pressures",
+      "function": "The cost level of the choice is pressed by a consequence ceiling the author has not yet set.",
+      "id": "te-choice-pressured-by-darkness",
+      "source": "ch-first-response",
+      "target": {
+        "id": "dec-darkness",
+        "kind": "book_element"
+      }
+    },
+    {
+      "id": "te-choice-sets-up-reversal",
+      "source": "ch-first-response",
+      "target": {
+        "kind": "book_element",
+        "id": "sc-complicates-reversal"
+      },
+      "dependency": "sets_up",
+      "function": "The cost taken from incomplete understanding is on record before the reversal consequence begins. Retargeted from the proposal stage, which stays cited on sc-complicates-reversal."
+    },
+    {
+      "dependency": "transforms",
+      "function": "The shared-cost choice turns an observance into an obligation within the practices thread.",
+      "id": "te-choice-transforms-practices",
+      "source": "ch-first-response",
+      "target": {
+        "id": "thr-practices-tested",
+        "kind": "series_node"
+      }
+    },
+    {
+      "dependency": "depends_on",
+      "function": "Closing Book 1's local question depends on whether the Book is allowed to close.",
+      "id": "te-closure-depends-on-decision",
+      "source": "lr-first-response-limit",
+      "target": {
+        "id": "dec-book-closure",
+        "kind": "book_element"
+      }
+    },
+    {
+      "dependency": "depends_on",
+      "function": "Leaving the fate open is the author's decision, not a Book 1 finding.",
+      "id": "te-fate-open-depends-on-decision",
+      "source": "lr-fate-open",
+      "target": {
+        "id": "dec-fate",
+        "kind": "book_element"
+      }
+    },
+    {
+      "dependency": "pressures",
+      "function": "The failed return forces the first response through the customs, so the practices carry the first cost.",
+      "id": "te-primary-pressures-bonds",
+      "source": "eng-unreturned-island",
+      "target": {
+        "id": "en-bond-maintenance",
+        "kind": "series_node"
+      }
+    },
+    {
+      "dependency": "transforms",
+      "function": "Turns the inherited trusted regularity into a question for the island that failed to return.",
+      "id": "te-primary-transforms-regularity",
+      "source": "eng-unreturned-island",
+      "target": {
+        "id": "wr-genuine-migration",
+        "kind": "series_node"
+      }
+    },
+    {
+      "id": "te-proximity-sets-up-072-s2",
+      "source": "eng-shifting-proximity",
+      "target": {
+        "kind": "book_element",
+        "id": "lp-proximity-enabled"
+      },
+      "dependency": "sets_up",
+      "function": "The absence and the overnight shift give later adjacency rearrangement its first examples. Retargeted from the proposal stage, which stays cited on lp-proximity-enabled."
+    },
+    {
+      "id": "te-reading-sets-up-divide",
+      "source": "eng-first-reading",
+      "target": {
+        "kind": "book_element",
+        "id": "lp-divide-enabled"
+      },
+      "dependency": "sets_up",
+      "function": "The single first reading gives the divide stage a reading to split over. Retargeted from the proposal stage, which stays cited on eng-first-reading."
+    },
+    {
+      "id": "te-drift-sets-up-proximity",
+      "source": "eng-neighbour-shift",
+      "target": {
+        "kind": "series_node",
+        "id": "en-migration-uncertainty"
+      },
+      "dependency": "sets_up",
+      "function": "The overnight shift is the first staged change in adjacency under the revision, which sets up the shifting-proximity layer."
+    },
+    {
+      "id": "te-drift-contradicts-placement",
+      "source": "asm-drift-shift",
+      "target": {
+        "kind": "series_node",
+        "id": "en-migration-uncertainty"
+      },
+      "dependency": "contradicts",
+      "function": "The shift places the first rearrangement of adjacency in Book 1, which contradicts the Book 2 and Book 3 placements of this layer; recorded as unresolved in unr-drift-placement-conflict."
+    },
+    {
+      "id": "te-drift-pressures-debt",
+      "source": "eng-neighbour-shift",
+      "target": {
+        "kind": "book_element",
+        "id": "eng-waiting-debt"
+      },
+      "dependency": "pressures",
+      "function": "The longer circuit makes the stop's obligations harder to settle in kind, which presses on the recorded debt."
+    },
+    {
+      "id": "te-debt-depends-on-choice",
+      "source": "eng-waiting-debt",
+      "target": {
+        "kind": "book_element",
+        "id": "ch-first-response"
+      },
+      "dependency": "depends_on",
+      "function": "The debt exists only because the first response was chosen and its transformation is on record."
+    },
+    {
+      "id": "te-debt-depends-on-viewpoint",
+      "source": "eng-waiting-debt",
+      "target": {
+        "kind": "book_element",
+        "id": "dec-viewpoint"
+      },
+      "dependency": "depends_on",
+      "function": "The choice that carries the debt depends on the viewpoint decision, so the debt inherits that dependence."
+    },
+    {
+      "id": "te-marked-place-sets-up-seat",
+      "source": "eng-marked-place",
+      "target": {
+        "kind": "book_element",
+        "id": "lp-seat-formalise-later"
+      },
+      "dependency": "sets_up",
+      "function": "The observance leaves a seat open in the recitation that a later Book may formalise."
+    },
+    {
+      "id": "te-absence-entry-depends-on-debt",
+      "source": "lr-absence-open-entry",
+      "target": {
+        "kind": "book_element",
+        "id": "eng-waiting-debt"
+      },
+      "dependency": "depends_on",
+      "function": "The open entry is registered alongside the waiting's debt in the same accounts."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Re-ground Book 2 on the reconsidered Book 1 (its accepted working record, revision 1). This is a hypothetical working change, not an author decision, and it does not choose an accepted ending. The packet lists Book 1's elements as prior_book_element references in prior_books; they are accepted noncanonical working records, not realized prose.
+
+Keep the provisional configuration C changes already in this record exactly as they stand: the carrier along the changed route, the non-closing late reply in an unreadable notation, the sender left open, and the revised lp-book12-setup that does not announce Book 12 as the payoff.
+
+Replace the current inherited grounding that rests on hypothetical assumptions:
+1. The shared-cost debt: cite book-1#eng-waiting-debt as the inherited debt that the gap's share of goods pays on. Remove any assumption that existed only to stand in for that debt, if the citation makes it unnecessary.
+2. The origin of the reserved place: cite book-1#eng-marked-place, the observance the communities perform toward the absent island's customary place, as the origin of the gap. Do not cite Book 1's stopped recitation.
+3. The open entry: cite book-1#lr-absence-open-entry where the Book inherits the open entry.
+
+Do not change the accepted choice cl-kept-place, its closure, or its wording "not known to be returning". Do not cite any Book 1 element other than the three named above. Record as unresolved any Book 1 question this Book now depends on, with epistemic_status unresolved, rather than as an open_author_decisions item.
+
+The creative proposals this revision engages are unchanged: d-ctg, d-gap, d-drf, d-bnd, d-led, d-isl, d-rdg, d-hope, d-isl-fate, d-isl-rtn, d-rec and d-hom. The predecessor records it engages are book-1#eng-waiting-debt, book-1#eng-marked-place and book-1#lr-absence-open-entry.

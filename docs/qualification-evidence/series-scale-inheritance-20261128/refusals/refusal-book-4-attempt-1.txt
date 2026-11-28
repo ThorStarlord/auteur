@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "H:\GithubRepositories\auteur\.worktrees\series-scale-inheritance\docs\qualification-evidence\series-scale-inheritance-20261128\tools\sw.py", line 157, in <module>
+    main(sys.argv[1:])
+    ~~~~^^^^^^^^^^^^^^
+  File "H:\GithubRepositories\auteur\.worktrees\series-scale-inheritance\docs\qualification-evidence\series-scale-inheritance-20261128\tools\sw.py", line 140, in main
+    view = book_complete(store_for(project), int(number), reply_for(load_prep(prep)["request"], answer))
+  File "H:\GithubRepositories\auteur\.worktrees\series-scale-inheritance\src\auteur\series\working_book_architecture.py", line 1130, in book_complete
+    _check_semantics(artifact)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "H:\GithubRepositories\auteur\.worktrees\series-scale-inheritance\src\auteur\series\working_book_architecture.py", line 444, in _check_semantics
+    raise ValueError("; ".join(problems[:20]))
+ValueError: dec-book-autonomy: an author decision cannot carry a question association; its binding is its question; dec-darkness: an author decision cannot carry a question association; its binding is its question; dec-viewpoint: an author decision cannot carry a question association; its binding is its question; asm-darkness-burden: asserts a claim that depends on author decision dec-darkness; it must be conditional on that decision; asm-book-closure-local: asserts a claim that depends on author decision dec-book-autonomy; it must be conditional on that decision

@@ -92,11 +92,24 @@ class CanvasItem(BaseModel):
     # Author-directed continuing creative intention. Working and noncanonical: never accepted story canon.
     # A working note carries this field to distinguish present authority from superseded or withdrawn history.
     intention_status: CreativeIntentionStatus | None = None
+    # An operator-supplied construction placeholder: working text that stands in for author material. It declares
+    # itself so that the owners label it honestly and never present it as the author's words. Unset items serialize
+    # exactly as before, so recorded digests are unchanged.
+    source_authority: Literal["operator_placeholder"] | None = None
+
+    @model_serializer(mode="wrap")
+    def _omit_unset_source_authority(self, handler):
+        data = handler(self)
+        if data.get("source_authority") is None:
+            data.pop("source_authority", None)
+        return data
 
     @model_validator(mode="after")
     def valid_intention(self) -> "CanvasItem":
         if self.intention_status is not None and not self.content.strip():
             raise ValueError("a creative intention requires its author-directed directive text")
+        if self.source_authority is not None and not self.content.strip():
+            raise ValueError("a construction placeholder requires its working text")
         return self
 
 

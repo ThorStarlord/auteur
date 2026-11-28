@@ -1,0 +1,39 @@
+Traceback (most recent call last):
+  File "H:\GithubRepositories\auteur\.worktrees\series-scale-inheritance\docs\qualification-evidence\series-scale-inheritance-20261128\tools\sw.py", line 157, in <module>
+    main(sys.argv[1:])
+    ~~~~^^^^^^^^^^^^^^
+  File "H:\GithubRepositories\auteur\.worktrees\series-scale-inheritance\docs\qualification-evidence\series-scale-inheritance-20261128\tools\sw.py", line 140, in main
+    view = book_complete(store_for(project), int(number), reply_for(load_prep(prep)["request"], answer))
+  File "H:\GithubRepositories\auteur\.worktrees\series-scale-inheritance\src\auteur\series\working_book_architecture.py", line 1105, in book_complete
+    return _complete_revision(store, book_number, base, sha, request, response)
+  File "H:\GithubRepositories\auteur\.worktrees\series-scale-inheritance\src\auteur\series\working_book_architecture.py", line 2670, in _complete_revision
+    candidate = WorkingBookArchitecture.model_validate_json(response.text)
+  File "H:\GithubRepositories\auteur\.venv\Lib\site-packages\pydantic\main.py", line 782, in model_validate_json
+    return cls.__pydantic_validator__.validate_json(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        json_data, strict=strict, extra=extra, context=context, by_alias=by_alias, by_name=by_name
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 7 validation errors for WorkingBookArchitecture
+engines.2
+  Value error, element 'eng-shifting-proximity': an interpretive contribution is recorded only on a source-derived element [type=value_error, input_value={'attribution': 'agent_pr...angement of adjacency."}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+engines.4
+  Value error, element 'eng-neighbour-shift': an interpretive contribution is recorded only on a source-derived element [type=value_error, input_value={'id': 'eng-neighbour-shi...'new_possibility': None}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+engines.5
+  Value error, element 'eng-marked-place': an interpretive contribution is recorded only on a source-derived element [type=value_error, input_value={'id': 'eng-marked-place'...'new_possibility': None}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+engines.6
+  Value error, element 'eng-waiting-debt': an interpretive contribution is recorded only on a source-derived element [type=value_error, input_value={'id': 'eng-waiting-debt'...'new_possibility': None}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+local_resolution.5
+  Value error, element 'lr-absence-open-entry': an interpretive contribution is recorded only on a source-derived element [type=value_error, input_value={'id': 'lr-absence-open-e...ook.", 'closure': False}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+assumptions.0
+  Value error, element 'asm-adjacency-stable': an interpretive contribution is recorded only on a source-derived element [type=value_error, input_value={'attribution': 'agent_pr...from Book 2 or Book 3.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+assumptions.6
+  Value error, element 'asm-drift-shift': an interpretive contribution is recorded only on a source-derived element [type=value_error, input_value={'id': 'asm-drift-shift',...oute change it stages.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error

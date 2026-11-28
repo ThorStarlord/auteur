@@ -1,0 +1,546 @@
+{
+  "schema_version": 1,
+  "construction": "The Wandering Islands: initial series construction",
+  "proposals": [
+    {
+      "id": "d-isl",
+      "label": "The unreturned island's absence",
+      "statement": "The island that does not return when expected is absent. The absence is registered at the close of the first Book. At the end of Book 1 the absence is entered in the accounts as an open entry, and the waiting becomes a shared act.",
+      "artistic_purpose": "Gives the first Book its pressure and its last beat. The construction's stated reason for Book 1 is a complete market year worth reading even if no absence had happened; the absence arrives last. The open entry is what the series carries forward, and the waiting is the shared act the first Book closes on.",
+      "placement": {"kind": "book", "book": 1},
+      "source": {"section": "stage-a section E, d-ISL", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the waiting communities, whose expectation of return is broken",
+        "the open entry in the accounts (d-led)",
+        "a neighbouring island that shifts overnight and reshapes a market route in Book 1 (d-drf)"
+      ],
+      "alternatives": [],
+      "future_significance": "The open entry for the missing island is the most important residue of the series, because it accrues.",
+      "unresolved": [
+        "critic: Book 1 passes the reason-to-exist test only weakly; its local satisfaction is structural, a choice without a scene, image or person.",
+        "critic: the Book 1 choice is a shared-cost compromise, and the critic reads the same compromise as chosen again in Books 2, 5 and 12, so the shape is predictable.",
+        "critic: the wonder the construction gave Book 1 (a neighbouring island shifting overnight) is not staged in the Book 1 record the critic read.",
+        "critic: the absent islanders receive no viewpoint, so the absence is felt only from the waiting side.",
+        "construction: author decision: the fate of the unreturned island (section I, item 3); the working default is stranded with its people alive.",
+        "construction: author decision: whether anyone intended the disappearance (section I, item 4)."
+      ]
+    },
+    {
+      "id": "d-bnd",
+      "label": "Bonds sustained across distance",
+      "statement": "Bonds are sustained across distance. The practices are shown working in Book 1 and are tested throughout the Books, from Book 1 to Book 12.",
+      "artistic_purpose": "Belonging, which the construction's section A.1 names as part of the reader promise: people who keep faith with one another across water that moves. The bonds are what the waiting and the ledger carry through the changing geography.",
+      "placement": {"kind": "range", "first": 1, "last": 12},
+      "source": {"section": "stage-a section E, d-BND", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "households and their friendships across changing seas",
+        "keeping houses and carriers who sustain the practices",
+        "the ledger, which holds the bonds as tallies (d-led)"
+      ],
+      "alternatives": [],
+      "future_significance": "",
+      "unresolved": [
+        "critic: belonging has no bearer: households are collective motive-holders rather than individual characters, so the reader has no single person to miss.",
+        "critic: the Book 5 record closes the bond engine as renewed, although its split custom only recombines two named families, which fails the renewal test the record itself sets.",
+        "construction: author decision: protagonists, their number, viewpoints and names (section I, item 7)."
+      ]
+    },
+    {
+      "id": "d-led",
+      "label": "The hospitality ledger",
+      "statement": "The hospitality ledger, an inherited practice of hospitality tallies held by households and certified at markets and celebrations, is the continuous account on which the other developments are recorded. Each debt has a holder, a due season and eventually an heir. The ledger generates debts from every gift, hosting, rescue and marriage guest.",
+      "artistic_purpose": "Warmth in the everyday economy of gifts, and the moral texture of consequence. Section B.1 states the reader experience of the drift and the ledger together as wonder at a moving world, warmth in the everyday economy of gifts, and the moral texture of consequence.",
+      "placement": {"kind": "range", "first": 1, "last": 12},
+      "source": {"section": "stage-a section E, d-LED", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "each debt's holder, creditor and heir",
+        "trusted carriers, letters and tallies held in trust (section B.1)",
+        "the drift, which makes debts unpayable in kind (d-drf)"
+      ],
+      "alternatives": [
+        "a memory-led hierarchy, in which the memory organisation is primary (section C.2)"
+      ],
+      "future_significance": "A chart of where an island was becomes a claim on where it might be, the first point at which the ledger's economy and the story's knowledge touch.",
+      "unresolved": [
+        "critic: section B.1 calls the drift and the ledger continuous, but only the ledger generates developments from its own logic; the drift is placed, not generated.",
+        "construction: author decision: engine hierarchy, ledger-led or memory-led (section I, item 10).",
+        "construction: author decision: the governing thematic interpretation, belonging as an account kept open (section I, item 11)."
+      ]
+    },
+    {
+      "id": "d-drf",
+      "label": "Drift shifts that reshape neighbourhoods",
+      "statement": "The drift's shifts reshape neighbourhoods. The drift is the non-character physical circulation that carries the islands in a long cycle, with unpredictable individual shifts. Shifts recur at different scales and differ in size, direction and neighbourhood, and each shift changes who can reach whom and re-tests the obligations of the ledger.",
+      "artistic_purpose": "Wonder at a moving world. The construction's stated reader experience for the drift is wonder, with the example of a neighbouring island that shifts overnight and reshapes a market route.",
+      "placement": {"kind": "range", "first": 1, "last": 12},
+      "source": {"section": "stage-a section E, d-DRF", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the ledger, whose obligations each shift re-tests (d-led)",
+        "the open entry for the missing island (d-isl)",
+        "the closed channel and the stranded people beyond it (d-str, d-long)"
+      ],
+      "alternatives": [],
+      "future_significance": "Each shift leaves residues, such as drowned routes, new neighbours and abandoned landings, that alter later debts.",
+      "unresolved": [
+        "critic: the drift is a clock rather than an engine: section E places its shifts across Books 1 to 12, so their recurrence comes from placement, while section B.1 calls the drift generative.",
+        "critic: the wonder named for Book 1 is not staged in the Book 1 record the critic read.",
+        "critic: section E places this development across Books 1 to 12, which contradicts the Book 12 record's channel verdict; one of the two is wrong and the construction did not notice.",
+        "construction: author decision: whether anyone controls the migrations (section I, item 5).",
+        "construction: author decision: the nature of the cause, an ecological current with a hidden trigger, which is only an option (section I, item 6).",
+        "construction: author decision: the span and cycle lengths, about thirty years and fourteen years (section I, item 15)."
+      ]
+    },
+    {
+      "id": "d-gap",
+      "label": "The gap in the recitation of returns",
+      "statement": "The recitation of returns stops before the year's island, and its seat is formalised later. The gap is introduced in Book 1, where the recitation reaches the year's island and no one speaks the next name. It is formalised in Book 7, where the recitation is said with the gap formalised as a seat.",
+      "artistic_purpose": "Makes the waiting audible as a formal act. Book 1's reason to exist is a complete year worth reading; the stopped recitation is where the absence becomes a shared act, and the seat carries that waiting forward toward the homecoming practice.",
+      "placement": {"kind": "book", "book": 1},
+      "source": {"section": "stage-a section E, d-GAP", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the recitation of returns, a household act of remembering",
+        "the seat formalised in Book 7 (d-hom)",
+        "the seat taken by a returned person in Book 12 (d-rec)"
+      ],
+      "alternatives": [],
+      "future_significance": "The seat begun in Book 7 is taken by a returned person in Book 12.",
+      "unresolved": [
+        "critic: the Book 2 record builds a marked gap as its setup and notes that a later Book, including Book 12, may pay it off as setup, so the payoff is announced in the setup rather than revealed.",
+        "critic: Book 1's gap and the Book 12 occasion are the same act of naming repeated, so the long-horizon preparation is credible but a repeat rather than a reveal.",
+        "construction: author decision: whether the homecoming for an absence is the culmination or one part of it (section I, item 14)."
+      ]
+    },
+    {
+      "id": "d-ctg",
+      "label": "The counter-gift and its notation",
+      "statement": "The counter-gift and its notation. In Book 2 the relay community accepts the gift and returns a counter-gift, a small carved token in a notation neither side can read, and it gives no account of where the gift is needed. The token's notation is the object whose meanings are revised later.",
+      "artistic_purpose": "Faith under uncertainty: a costly, generous act early in the series whose outcome is ambiguous rather than failed. The counter-gift's ambiguity is the Book's closing note, and nothing in the Book promises a reunion. Its significance accumulates, so that the token becomes the series' first unexplained object.",
+      "placement": {"kind": "book", "book": 2},
+      "source": {"section": "stage-a section E, d-CTG", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the household that sends a first gift and then a second, giving up a season's stock (d-led)",
+        "the carrier who crosses the changed water",
+        "the relay community, which has had contact with the island's people without saying so",
+        "the notation matched by the cairn's inscription in Book 3 (d-voy)",
+        "the stranded people's twin token in Book 8 (d-str)"
+      ],
+      "alternatives": [],
+      "future_significance": "The token's meaning changes across Books 2, 3, 5, 8 and 9: a warm surprise, a clue matching the cairn, three readings, half of a pair, and a retrodictive record. By Book 12 it is a settlement.",
+      "unresolved": [
+        "critic: none of the four Book records the critic read contains a token, so the flagship setup of sections F.2 and F.3 did not survive into the Books.",
+        "critic: section F.4's reason that the token is revised twice before Book 12 rests on a five-step history that no record carries.",
+        "critic: each Book's inheritance is a hypothesis about the other Books, and the construction does not name this as a risk."
+      ]
+    },
+    {
+      "id": "d-voy",
+      "label": "The voyage beyond known routes",
+      "statement": "A voyage beyond known routes goes into the drift zone where the missing island was last reported. It finds the cairn and the residues of the drift: reefs that were channels, a closed passage, and a cairn set by people who wait. The discovery that the drift leaves residues across seasons is retrospective evidence that the sea has moved before.",
+      "artistic_purpose": "Exploration and the scale of the sea. The construction's reason to exist for Book 3 is the scale of the sea and the cost of crossing it, not a clue plot; the voyage widens the known world, and its crew sails on credit drawn from the ledger.",
+      "placement": {"kind": "book", "book": 3},
+      "source": {"section": "stage-a section E, d-VOY", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the crew, who sail on credit drawn from the ledger (d-led)",
+        "the cairn's inscription, in a notation that matches the counter-gift (d-ctg)",
+        "the open entry that the voyage tests (d-isl)"
+      ],
+      "alternatives": [],
+      "future_significance": "Its notation makes possible the retrodictive reading in Book 9 (d-ret).",
+      "unresolved": [
+        "critic: the critic read no Book 3 record, so its judgement of this voyage is an inference from its placement.",
+        "critic: the cairn's notation match is one of the steps of the token's history that no record the critic read carries."
+      ]
+    },
+    {
+      "id": "d-opn",
+      "label": "The open tally and held debt",
+      "statement": "A new institution holds debts open without closing them. Direct repayment is impossible, so the keeping house adopts an institution that holds debts open without closing them, with a sunset whose length is to be voted. The changed state is a new class of entry, the held debt, which the house holds by a narrow vote.",
+      "artistic_purpose": "An institutional drama about fairness across generations: the keeping house must decide how to hold a debt no one can pay. The consequential choice is between closing the debts, which ends the faith, and holding them, which burdens the young.",
+      "placement": {"kind": "book", "book": 4},
+      "source": {"section": "stage-a section E, d-OPN", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the keeping house that adopts it",
+        "the household from Book 2, whose debt passes to a child who is named heir",
+        "the held debt inherited in Book 7 (d-hom)",
+        "the political contest over the sunset in Book 5 (d-rdg)"
+      ],
+      "alternatives": [
+        "closing the debts, which ends the faith",
+        "forgiveness or transfer of the debts (section B.1, exhaustion)"
+      ],
+      "future_significance": "Makes possible inheritance across generations (Book 7) and the political contest over the sunset (Book 5).",
+      "unresolved": [
+        "critic: no Book 4 record was read, so this proposal is judged only from its placement.",
+        "critic: Books 1 to 4 are not in the packet the critic read, so each Book's inheritance from them is a hypothesis rather than a developed link."
+      ]
+    },
+    {
+      "id": "d-rdg",
+      "label": "Competing readings of the absence",
+      "statement": "Competing readings of the absence split the community's accounts. One reading holds that the drift took the island; another that someone took it; a third that its people chose to go. Each reading claims different entries in the ledger. A Gathering must adjudicate the readings and cannot settle them, so the readings are kept as parallel accounts and no single account holds the absence.",
+      "artistic_purpose": "A political drama of interpretation, with a tragedy's lesson at its centre. The readings let the reader hold changing understandings of the world without a settled answer, and make the community's argument about the absence the drama.",
+      "placement": {"kind": "book", "book": 5},
+      "source": {"section": "stage-a section E, d-RDG", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the passage-rights trade, which needs these readings to exist as claims (d-psg)",
+        "the revealed reckoning that sold landing rights (d-prd)",
+        "the held debt and the counter-gift, which each reading claims differently (d-opn, d-ctg)",
+        "the parallel accounts that Book 12 joins (d-rec)"
+      ],
+      "alternatives": [],
+      "future_significance": "Makes possible the refusal of prediction as an ethic (section H) and the parallel accounts that Book 12 joins.",
+      "unresolved": [
+        "critic: the Book 5 record declares the split custom renewed although it recombines two named families, which fails the renewal test the record sets itself.",
+        "critic: the Book 5 choice is a compromise chosen again (a split and a claim on the vacancy), the same grammar the critic finds in Books 1, 2 and 12.",
+        "construction: author decision: whether anyone intended the disappearance (section I, item 4), on which the reading that someone took the island depends."
+      ]
+    },
+    {
+      "id": "d-prd",
+      "label": "The revealed failed prediction",
+      "statement": "A generation ago a keeper's reckoning was used to sell landing rights, and a community was stranded when the reckoning failed. The event sits in the community's past, and its revelation is placed in Book 5, where a Gathering must adjudicate the readings and in doing so reveals it.",
+      "artistic_purpose": "Gives the later prohibition on coordinates a cost-bearing history, so that the rule is intelligible rather than an arbitrary taboo. Book 5's reason to exist is a political drama of interpretation with a tragedy's lesson at its centre.",
+      "placement": {"kind": "book", "book": 5},
+      "source": {"section": "stage-a section E, d-PRD", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the passage-rights trade in the same Book (d-psg)",
+        "the coordinate-loss practice that this history makes intelligible (section H.4)",
+        "the community stranded in the past"
+      ],
+      "alternatives": [],
+      "future_significance": "Makes intelligible the deliberate loss of coordinates from memory, the third mechanism of section H.4.",
+      "unresolved": [
+        "critic: the Book 5 record omits this event, so the coordinate taboo in section H.4, which cites the history revealed in Book 5, has no source in that record."
+      ]
+    },
+    {
+      "id": "d-psg",
+      "label": "The passage-rights trade",
+      "statement": "A faction sells claims over the missing island's last reported position, a passage-rights trade that sells fixed points in a moving sea. The trade happens after the readings split in Book 5, not before, because it needs the readings to exist as claims.",
+      "artistic_purpose": "The exploit response to the absence, and a social antagonist without a villain. It gives Book 5's political drama a concrete trade in which the readings become a market, and the consequence falls on people rather than on a single person-antagonist.",
+      "placement": {"kind": "book", "book": 5},
+      "source": {"section": "stage-a section E, d-PSG", "label": "proposed"},
+      "depends_on": ["d-rdg"],
+      "relationships": [
+        "the three readings, which the trade needs as claims (d-rdg)",
+        "the revealed reckoning that once sold landing rights (d-prd)",
+        "the market the trade wants back, pressed again in Book 11 (section D)"
+      ],
+      "alternatives": [
+        "the other responses named in section A.5: explain, mourn, reverse and keeping faith"
+      ],
+      "future_significance": "The trade's market is pressed again in Book 11, where the passage trade wants its market back.",
+      "unresolved": [
+        "critic: Book 5 is one of the Books whose consequential choice is a compromise; the critic reads the consequence as predictable in shape rather than the complicated choice the Vision asks for.",
+        "construction: author decision: whether a person-antagonist exists; the construction proposes the passage trade as a social antagonist and no villain (section I, item 8).",
+        "construction: placement is relative ('after the readings split in Book 5, not before'); it is recorded as book 5 because only book, range and open placements are allowed in this file."
+      ]
+    },
+    {
+      "id": "d-rsc",
+      "label": "Rescue across rival readings",
+      "statement": "A neighbouring island shifts into the closed channel and strands a community that holds one of the rival readings. The rescue can only be made through the drowned water. The consequential choice is between rescue and refusal on reading grounds. The rescue is made, and one crew member dies. The changed state is the first cross-reading entry in the ledger: the rivals hold a tally against the rescuers' house.",
+      "artistic_purpose": "Consequential heroism with real cost, which does not depend on solving the mystery. The construction defines heroism here as generosity that exceeds obligation, and the rescuers' generosity places the rival community in their debt.",
+      "placement": {"kind": "book", "book": 6},
+      "source": {"section": "stage-a section E, d-RSC", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the rival-reading community stranded in the channel (d-rdg)",
+        "the rescuers' house, which the rivals now hold a tally against",
+        "the alliance on which Books 8 and 10 depend (d-str, d-long)"
+      ],
+      "alternatives": [
+        "refusal of the rescue on reading grounds"
+      ],
+      "future_significance": "Makes possible the alliance on which Books 8 and 10 depend.",
+      "unresolved": [
+        "critic: heroism is defined as generosity that exceeds obligation (section B.1), but no record the critic read stages it, and the Book 6 record was not among those read.",
+        "critic: the judgement of this Book is an inference from its placement, since the critic read no Book 6 record.",
+        "construction: author decision: the darkness ceiling, two deaths in Books 6 and 10 and no mass loss (section I, item 12)."
+      ]
+    },
+    {
+      "id": "d-hom",
+      "label": "The homecoming held for an absence",
+      "statement": "A homecoming is held for an absence. It begins as a household practice: a place kept empty at the midsummer table for the missing island's people. It cannot precede the inheritance that gives it a holder. In Book 7 the Book 2 child inherits the held debt, and the practice has begun in one household.",
+      "artistic_purpose": "Loss and adaptation in a family story: the household invents a practice that holds mourning without requiring a return. The construction's practice-hope form holds a homecoming for an absence without any return inside the Series.",
+      "placement": {"kind": "book", "book": 7},
+      "source": {"section": "stage-a section E, d-HOM", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the Book 2 child, who inherits the held debt (d-opn)",
+        "the recitation of returns, with its gap formalised as a seat (d-gap)",
+        "the carriers who once made the crossing, now ageing"
+      ],
+      "alternatives": [
+        "practice-hope: a homecoming for an absence with no return inside the Series (section A.8)",
+        "a homecoming alone, which holds mourning but needs no return at all (section F.5)"
+      ],
+      "future_significance": "Makes possible the retrodictive reading of the recitation in Book 9 and the settlement of Book 12.",
+      "unresolved": [
+        "construction: this development must come after the inherited tally in Book 7; that tally has no section E identifier, so it is not recorded in depends_on.",
+        "construction: placement is relative ('after the inherited tally in Book 7, not before'); it is recorded as book 7 because only book, range and open placements are allowed in this file.",
+        "construction: author decision: whether the homecoming for an absence is the culmination or one part of it (section I, item 14).",
+        "critic: the critic read no Book 7 record, so this placement is judged only from its position in the construction."
+      ]
+    },
+    {
+      "id": "d-str",
+      "label": "The stranger shore and the stranded people",
+      "statement": "The relay community from Book 2 leads the company to the stranded people: the missing island's own, alive and on a stranded course beyond the closed channel. Their own tally holds the twin of the counter-gift, and the debt reverses, since they say they owe the waiting communities for keeping the empty seat. Their people chose to wait for the current rather than force the channel.",
+      "artistic_purpose": "Discovery read from two sides of one account: a reunion in which the waiting communities are creditors, and the stranded people are creditors in turn. Book 8's reason to exist is a reunion read from two sides of one account.",
+      "placement": {"kind": "book", "book": 8},
+      "source": {"section": "stage-a section E, d-STR", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the relay community from Book 2 (d-ctg)",
+        "the twin of the counter-gift in the stranded people's tally (d-ctg)",
+        "the empty seat that the stranded people say the communities kept (d-gap)",
+        "the alliance from Book 6 (d-rsc)"
+      ],
+      "alternatives": [
+        "keeping quiet to avoid the stranded people's claim, which the construction does not propose"
+      ],
+      "future_significance": "The stranded people's own record of their drift might yield a partial forecast, combined with the notation and the recitation: the late temptation of Book 11 (section H.5).",
+      "unresolved": [
+        "critic: the stranded people receive no viewpoint, so the reversed debt is reported from the waiting side only.",
+        "critic: the stranded people's own record is one of the conditions the Book 12 reckoning needs, and the critic reads it as unplaced in the construction.",
+        "critic: the critic read no Book 8 record, and Book 8 inherits the counter-gift, the readings and the rescue, so that inheritance is untested.",
+        "construction: author decision: the disclosure timing of the island's position and fate, and of the stranded people's account (section I, item 13).",
+        "construction: author decision: the fate of the unreturned island; the working default is stranded with its people alive (section I, item 3).",
+        "construction: author decision: viewpoint of protagonists (section I, item 7)."
+      ]
+    },
+    {
+      "id": "d-isl-fate",
+      "label": "Partial disclosure of the island's position and fate",
+      "statement": "The island's position and fate are disclosed in part, in Book 8. The island was carried into a sea where return passes through a closed channel, and its people chose to wait for the current rather than force the channel. Its return is not disclosed.",
+      "artistic_purpose": "Mystery and changing understandings of the world, answered in part: the investigation yields understanding in Book 8 rather than a complete solution, and the return stays open.",
+      "placement": {"kind": "book", "book": 8},
+      "source": {"section": "stage-a section E, d-ISL-FATE", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the stranded people, who carry the island's fate (d-str)",
+        "the open entry that this partly answers (d-isl)"
+      ],
+      "alternatives": [
+        "the island stranded, destroyed, returned or absorbed (section I, item 3)",
+        "a straightforward return of the island (section G.1)"
+      ],
+      "future_significance": "",
+      "unresolved": [
+        "construction: author decision: whether the disclosure comes in Book 8 at all (section E and section I, item 13).",
+        "construction: author decision: the fate of the unreturned island; the working default is stranded with its people alive (section I, item 3).",
+        "critic: no Book 8 record was read, so the disclosure is judged only from its placement."
+      ]
+    },
+    {
+      "id": "d-ret",
+      "label": "Retrodiction recognised",
+      "statement": "Retrodiction is recognised in Book 9. What the community took for warmth and custom is a historical record of past returns. The counter-gift and the recitation record who came back, in what order, and what they owed, but not where any island will be. The community publishes the reading and, by a majority, refuses to use it to forecast the next window.",
+      "artistic_purpose": "An intellectual Book in which the earlier Books' warmth gains meaning without being betrayed: the same text changes meaning without changing its words. Book 9's reason to exist is that intellectual reread.",
+      "placement": {"kind": "book", "book": 9},
+      "source": {"section": "stage-a section E, d-RET", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the counter-gift and its notation (d-ctg)",
+        "the recitation and its seat (d-gap)",
+        "the stranded people's record and the stranger shore (d-str)"
+      ],
+      "alternatives": [
+        "using the retrodictive reading to forecast the next window, which the community refuses by majority",
+        "reading the recitation as a forecast of the next move, which section H.3 rejects"
+      ],
+      "future_significance": "Makes possible the late decision of Book 11.",
+      "unresolved": [
+        "critic: the retrodictive reading rests on the token and its notation, and the critic read no record that contains a token.",
+        "critic: no clue appears in the four records the critic read, so the recorded setup for this reading is not tested.",
+        "construction: author decision: whether the migrations' individual shifts remain unforecast for the whole series or a late forecast is allowed (section I, item 1)."
+      ]
+    },
+    {
+      "id": "d-long",
+      "label": "The long carry",
+      "statement": "An archipelago-level mobilisation carries debts across the closed channel to the stranded people, pooling many households' entries. The crossing must pass the channel the stranded people chose to avoid, and it costs the communities their old market route, a shared practice given up. The communities split, and a partial crossing with a fraction of the fleet is the compromise. The partial crossing succeeds, and a relative of the Book 2 household dies.",
+      "artistic_purpose": "A scale Book whose cost is intimate. The construction allows spectacle only where it costs an intimate relationship something, and the pooled effort of the archipelago is made personal by the death of a relative of the Book 2 household.",
+      "placement": {"kind": "book", "book": 10},
+      "source": {"section": "stage-a section E, d-LONG", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the alliance from Book 6 (d-rsc)",
+        "the parallel accounts from Book 5 (d-rdg)",
+        "the Book 2 household, whose relative dies (d-ctg)",
+        "the old market route given up (d-bnd)"
+      ],
+      "alternatives": [
+        "waiting for the current, as the stranded people have done"
+      ],
+      "future_significance": "Makes possible the temptation of Book 11.",
+      "unresolved": [
+        "critic: the critic read no Book 10 record, so this Book is judged only from its placement.",
+        "critic: the Book 12 record lists the channel among its unplaced conditions, and the critic reports that no placed development reopens the channel for the Books 9 to 11 window.",
+        "critic: each Book's inheritance is a hypothesis about the others; Book 10 inherits everything, and no record of it was read to test that.",
+        "critic: heroism that exceeds obligation is named but not staged in the records the critic read.",
+        "construction: author decision: the darkness ceiling, two deaths in Books 6 and 10 and no mass loss (section I, item 12)."
+      ]
+    },
+    {
+      "id": "d-pred",
+      "label": "A partial forecast",
+      "statement": "A partial forecast, deliberately left undecided, because whether any forecast exists is an author decision. The construction sketches the option: a partial predictive method, assembled from the notation, the stranded people's own record and the recitation, becomes available to one keeping house. If a forecast exists, the construction proposes that it be shown partially failing.",
+      "artistic_purpose": "An ethical crisis about who may know, which is Book 11's stated reason to exist if the option is taken. If a forecast exists and fails convincingly, the Vision's unpredictability is preserved while investigation is rewarded.",
+      "placement": {"kind": "open"},
+      "source": {"section": "stage-a section E, d-PRED", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the stranded people's own record (d-str)",
+        "the notation of the counter-gift (d-ctg)",
+        "the recitation of returns (d-ret)"
+      ],
+      "alternatives": [
+        "no forecast exists in the Series (section I, items 1 and 2)",
+        "the explicability-primary configuration, in which a forecast exists by Book 11 and fails at its first real test (section G.3)"
+      ],
+      "future_significance": "If it exists and fails, the last Books are about who may know (section G.3).",
+      "unresolved": [
+        "construction: author decision: whether any prospective forecast exists or reaches the communities (section I, items 1 and 2).",
+        "construction: placement is open by design (section E); the Book 11 option is a sketch, not a placement.",
+        "critic: the critic read no Book 11 record, so the forecast's effect is judged only from its placement."
+      ]
+    },
+    {
+      "id": "d-exp",
+      "label": "The final degree of explicability",
+      "statement": "The final degree of explicability: how far the migrations are explained by the end of the series. The author's end-state is not decided here. The construction's sketch (section H.6) is a bounded retrospective understanding: at the end the rhythm is explained in retrospect, the cause is partly known as a current that has changed, the trigger remains hidden, and the next move is unforecast.",
+      "artistic_purpose": "Changing understandings of the world, in an ending that is neither full explanation nor enduring mystery: a bounded retrospective understanding together with a kept refusal to forecast.",
+      "placement": {"kind": "open"},
+      "source": {"section": "stage-a section E, d-EXP", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the in-world inquiry into the migrations, kept distinct from this (d-inq)",
+        "the retrospective reading of the recitation (d-ret)",
+        "the ecological current with a hidden trigger, one option for the cause (section H.6)"
+      ],
+      "alternatives": [
+        "full explanation of the migrations",
+        "enduring mystery, with no retrospective understanding"
+      ],
+      "future_significance": "",
+      "unresolved": [
+        "construction: author decision: the author's end-state for how far the migrations are explained by the end; not decided here (section E, open).",
+        "construction: author decision: the nature of the cause, which is an option and not a commitment (section I, item 6).",
+        "construction: author decision: whether a late forecast is allowed (section I, item 1).",
+        "critic: no reader has tested whether the bounded ending lands; the critic could check only the records, not their effect."
+      ]
+    },
+    {
+      "id": "d-inq",
+      "label": "In-world inquiry into the migrations",
+      "statement": "The characters' in-world inquiry into the migrations, placed across Books 3 to 11. It is kept distinct from d-EXP, the author's disclosure question.",
+      "artistic_purpose": "Mystery in service of the reader promise, without a separate spine. The open entry is posed as an accounts question, so the clues are debts, gifts and tokens rather than puzzle pieces, and investigation is one response among several.",
+      "placement": {"kind": "range", "first": 3, "last": 11},
+      "source": {"section": "stage-a section E, d-INQ", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the charted edge, where the voyage finds residues (d-voy)",
+        "the counter-gift and its notation (d-ctg)",
+        "the author's disclosure question, kept distinct from this inquiry (d-exp)"
+      ],
+      "alternatives": [
+        "explain, exploit, mourn and reverse, the other responses to the failure, with keeping faith as a fifth (section A.5)"
+      ],
+      "future_significance": "",
+      "unresolved": [
+        "critic: section A.5 says the clues are debts, gifts and tokens, but the four Book records the critic read contain no clue, so the inquiry has no recorded clue to test.",
+        "construction: author decision: whether the migrations' individual shifts remain unforecast for the whole series or a late forecast is allowed (section I, item 1)."
+      ]
+    },
+    {
+      "id": "d-rec",
+      "label": "The ledger meets the ledger",
+      "statement": "In Book 12 the ledger meets the ledger. The communities' held account and the stranded people's own record are shown to be two sides of one set of debts, joined by the token pair. The stranded people come back across the channel, owing the communities for the waiting and owed by them for the absence. The seat begun in Book 7 is taken by a returned person, and the island stays where the current left it. This is a proposed payoff; no effect is claimed for it.",
+      "artistic_purpose": "A closure with its own warmth, in which the homecoming becomes a settlement rather than only a ritual of mourning. The construction's reason to exist for Book 12 is that closure, and the payoff uses the Book 2 object and the Book 5 parallel accounts.",
+      "placement": {"kind": "book", "book": 12},
+      "source": {"section": "stage-a section E, d-REC", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the token pair, half held by the communities and half by the stranded people (d-ctg, d-str)",
+        "the parallel accounts from Book 5 (d-rdg)",
+        "the seat begun in Book 7 (d-hom, d-gap)",
+        "the held debts, some forgiven and some kept open (d-opn)"
+      ],
+      "alternatives": [
+        "a homecoming alone, which holds mourning but needs no return (section F.5)",
+        "a straightforward return of the island (section G.1)",
+        "a quieter closing in which the communities keep the empty seat with no return at all (section G.2)"
+      ],
+      "future_significance": "Makes nothing possible inside the Series, which leaves the island's return in an open future.",
+      "unresolved": [
+        "critic: the payoff is the Book 2 act at scale, the same naming repeated rather than a reveal.",
+        "critic: the Book 12 record gives the F.3 payoff a not-adopted authority status, although the record calls it the culmination.",
+        "critic: the channel and the stranded people's own record are both needed by the reckoning and neither is placed, so the reckoning has nothing to set against the account.",
+        "critic: section F.4's reasons that the payoff is earned depend on a token history that no record carries.",
+        "construction: author decision: whether the Series accepts the ledger-meeting payoff in place of the alternatives in section F.5 (section I, item 14)."
+      ]
+    },
+    {
+      "id": "d-hope",
+      "label": "The form of earned hope",
+      "statement": "The form of earned hope at Book 12 is the working reconstitution with a settled account. Reconstitution: the island's people come home while the island stays away, and belonging is re-formed around a kept absence. Settled account: the debts are closed honestly, with some forgiven and some kept open. The provisional working configuration combines the two.",
+      "artistic_purpose": "Earned hope rather than predetermined victory. The construction proposes that the hope is carried by the occasion and its costs, not by a return or a reunion, so that the costs the series has already made are not reversed by the ending.",
+      "placement": {"kind": "book", "book": 12},
+      "source": {"section": "stage-a section E, d-HOPE", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the ledger meets the ledger (d-rec)",
+        "the costs carried forward unreversed: the held debt, the rescue death, the relative's death and the sealed forecast (section F.4)",
+        "the island's own return, which stays outside the Series (d-isl-rtn)"
+      ],
+      "alternatives": [
+        "return, late and altered (section G.1)",
+        "re-founding without return (section G.2)",
+        "practice-hope: a homecoming for an absence with no return inside the Series (section A.8)",
+        "shared limit: accepting partial knowledge and keeping faith under it (section A.8)"
+      ],
+      "future_significance": "",
+      "unresolved": [
+        "construction: author decision: the eventual resolution, which form of earned hope governs the ending (section I, item 9).",
+        "critic: earned hope is carried by the occasion and its costs, which the critic judges close to consolation unless a reader can feel what was lost.",
+        "critic: no reader has tested whether the hope is felt; the critic could check only whether the records say it is staged."
+      ]
+    },
+    {
+      "id": "d-isl-rtn",
+      "label": "The island's own return",
+      "statement": "The island's own return is open. The working default is that the return falls outside the Series, since the stranded cycle of the missing island is proposed to be longer than the series itself. The decision is the author's.",
+      "artistic_purpose": "Earned hope without a reunion. A return, if the author allows one, must be paid for by the costs of Books 10 and 11 rather than by a new explanation; under the default, the island's absence stays an open future.",
+      "placement": {"kind": "open"},
+      "source": {"section": "stage-a section E, d-ISL-RTN", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "the stranded people (d-str)",
+        "the costs of Books 10 and 11 that any return must be paid for by (d-long, d-pred)"
+      ],
+      "alternatives": [
+        "return in Book 12, late and altered by the drift (section G.1)",
+        "the island destroyed or absorbed (section I, item 3)"
+      ],
+      "future_significance": "The island's return stays in an open future beyond the Series.",
+      "unresolved": [
+        "construction: author decision: the fate of the unreturned island, stranded, destroyed, returned or absorbed (section I, item 3).",
+        "construction: author decision: the span and cycle lengths (section I, item 15).",
+        "critic: the Book 12 record leaves the channel unplaced, and no placed development reopens it for the Books 9 to 11 window, so the route the stranded people would need is not placed."
+      ]
+    }
+  ]
+}

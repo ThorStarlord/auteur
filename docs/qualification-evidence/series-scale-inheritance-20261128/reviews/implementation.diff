@@ -1,0 +1,1338 @@
+diff --git a/docs/design/2026-11-27-long-horizon-creative-synthesis.md b/docs/design/2026-11-27-long-horizon-creative-synthesis.md
+index 28624084..7445586f 100644
+--- a/docs/design/2026-11-27-long-horizon-creative-synthesis.md
++++ b/docs/design/2026-11-27-long-horizon-creative-synthesis.md
+@@ -433,3 +433,45 @@ Status: decided for the Series-scale increment on `feat/series-scale-development
+ - Any new author working item (not a creative intention) changes the Series architecture's author-source fingerprint, so the architecture becomes stale. The Book develop route needs a Book source record, so an author who adds Book source after the architecture must re-prepare the architecture, and every synthesis evidenced by it becomes stale. This is the owner's intended behaviour, and it is recorded here rather than worked around.
+ - The study placed its Book source records as creative-intention items (`intention_status: provisional`, group `book-N`). Intention items are excluded from the architecture's author-source fingerprint, so the architecture stayed current. The Book develop packet still reads them as its source. This is a provenance weakness: the owner treats a placeholder recorded as an intention as the Book's source, and the packet does not distinguish a placeholder from author writing. Recorded as an open gap; the study's placeholders say they are not author material.
+ - The Series synthesis instruction named `schema_version (1)` while its contract requires `2`. Two of the three fresh agents reported the conflict and followed the contract (`schema_version` 2), and all three completed on first pass. The instruction is corrected in this increment (not in the stored requests, which keep their earlier wording).
++
++## 15. Cross-scale creative inheritance (decision recorded 2026-11-28, second Series-scale increment)
++
++### 15.1 Findings this increment answers
++
++- The Series construction's counter-gift token (d-CTG) reached no Book. The develop packet carried syntheses (placements and culmination statements), not the creative content of the construction. The creative substance was lost at the Series-to-Book boundary.
++- Books were developed in parallel, so no Book inherited an accepted earlier Book's record. Book 3 cannot be developed from Book 2 without a route for the accepted Book 2 record to reach it.
++- A Working Book revision drops its proposal lineage. `book_apply_review` rebuilds `current.json` from the review and keeps neither `series_proposals` nor `source_items` of the develop request, so an applied revision loses the citations its elements made to Series proposals. The revision request also refuses proposals.
++- A study placeholder is typed as author-directed: `CanvasItem.intention_status` is "author-directed", so the Book packet and the Series architecture both present a construction placeholder as author material.
++- The develop instruction names no `series_proposal` reference and states none of the four owner rules that refused the first-pass answers (author decisions are `derived` and `unresolved`; a conditional element cites its assumption or decision; every listed unresolved item is `unresolved`; a typed edge targets a Book element or Series node, never a Series question).
++
++### 15.2 Decisions (owner-level, inside the delegation envelope)
++
++**D1. Creative proposal set.** A Series-level construction is recorded as a `CreativeProposalSet` owned by the Series architecture (`series/creative_proposals.py`). Each proposal is one source-qualified creative proposal: an id, a short label, its statement, its artistic purpose, a placement (the synthesis placement union, reused), dependencies on other proposals in the same set, relationships, alternatives, future significance and unresolved assumptions. Each proposal records a `source` (the construction section it came from, and its label: `proposed`, `recorded`, `author-fixed` or `inferred`). The set's authority is `noncanonical_creative_proposal`. Proposals are stored as one immutable file per set, identified by the sha256 of its canonical JSON. A proposal is cited as `<set sha>#<proposal id>`.
++- Why not a synthesis: a synthesis is a judgement about placement and culmination; it has no field for artistic purpose, relationships or alternatives, and widening it would change the verdict schema that completed syntheses are stored under.
++- Why not Series architecture nodes: that would change the Series candidate's identity and stale every Book that was developed against it.
++- A Book develop names the proposal references it needs. The owner carries only those into the packet, so a Book does not receive the whole construction.
++
++**D2. Prior Book inheritance.** A develop request may name predecessor Books. Each one's accepted working record (`current.json` artifact) enters the packet as `prior_books`, labelled `accepted_noncanonical_working_record` and `not_realized_prose`, with the revision number and content sha256 of the record. A reference is `prior_book_element` with id `book-<n>#<element id>`. The owner refuses a completion whose predecessor has changed since the request was prepared (the develop request records each predecessor's content sha256).
++
++**D3. Placeholder provenance.** `CanvasItem` gains `source_authority: "operator_placeholder" | None`, serialized only when set, so every existing digest is unchanged. A placeholder:
++- is presented as `authority: operator_construction_placeholder`, never `author_directed_working_intention` and never author source;
++- is grounded as `operator_construction_placeholder` in the inherited-provenance projection, so a claim grounded only in it is not reported as `author_source`;
++- is excluded from the Series architecture's governing and intention sources, so adding a placeholder does not stale unrelated Series understanding;
++- may satisfy a Book's source requirement only when it is declared (`source_authority` on the item), and the packet says so.
++A change to a placeholder still changes the Book's own source fingerprint, so a Book stays honest about what it was built on.
++
++**D4. Develop instruction version 2.** `_BOOK_SYSTEM` is versioned. The version-1 text is kept as `_BOOK_SYSTEM_V1`, and new develop requests record `develop_instruction: 2` in their settings. Stored requests keep the text they were built with and are not rebound. Version 2 states the four owner rules, the `series_proposal`, `creative_proposal` and `prior_book_element` reference kinds, and the placeholder rule.
++
++**D5. Lineage through revision.** A revision packet carries the baseline's `series_proposals`, `creative_proposals` and `prior_books`, and its completion accepts the references they list. `book_apply_review` carries these keys and `source_items` forward, so an applied revision keeps them. A derived lineage projection, stored in the review and not in the artifact digest, classifies each proposal the baseline cited as `continued` (still cited), `released` (no element cites it now) or `introduced`. The owner cannot tell an accidental release from a deliberate replacement; it records `released` and leaves the judgement to the author's review.
++
++### 15.3 Identity and compatibility
++
++- Stored requests, responses and records are not rebound. A develop request without the new settings keeps its identity. A new develop request has a new identity because its system text changes.
++- The new reference kinds extend the output contract. Historical responses still validate under their stored contract.
++- The Series architecture's identity does not change: creative proposals are not Series nodes.
++
++### 15.4 Not decided here (recorded as open)
++
++- Whether a creative proposal ever becomes an author-adopted commitment. The owner keeps proposals noncanonical; adoption is an author action that this increment does not add.
++- Deliberate replacement as distinct from accidental release. The owner reports `released`; a stated reason in the instruction is the only current evidence of intent.
++- Relevance selection. The caller names the proposal references a Book needs; an automatic selector is not built.
+diff --git a/src/auteur/beginner/studio_architecture.py b/src/auteur/beginner/studio_architecture.py
+index 66e9a1a1..307619dd 100644
+--- a/src/auteur/beginner/studio_architecture.py
++++ b/src/auteur/beginner/studio_architecture.py
+@@ -411,10 +411,11 @@ def _intention_view(item, *, excerpt: bool = False) -> dict:
+ 
+ 
+ def _creative_intentions(store: CanvasStore) -> list[dict]:
++    # A construction placeholder is never an author-directed intention (2026-11-28 provenance increment).
+     return [
+         _intention_view(item)
+         for item in store.load().items
+-        if item.intention_status is not None
++        if item.intention_status is not None and item.source_authority is None
+     ]
+ 
+ 
+@@ -431,13 +432,15 @@ def _source(
+     if source_format not in (1, 2):
+         raise ValueError("unsupported Studio working-source format")
+     canvas = store.load()
++    # A construction placeholder belongs to one Book's working source, never to the Series architecture: adding one must
++    # not stale unrelated Series understanding (2026-11-28 provenance increment).
+     intention_items = [
+-        item for item in canvas.items if item.intention_status is not None
++        item for item in canvas.items if item.intention_status is not None and item.source_authority is None
+     ]
+     all_items = [
+         item for item in canvas.items
+         if item.id != "story-vision" and item.group != _PROVISIONAL_CONCEPT_GROUP
+-        and item.intention_status is None
++        and item.intention_status is None and item.source_authority is None
+     ]
+     provisional_items = [
+         item for item in canvas.items if item.group == _PROVISIONAL_CONCEPT_GROUP
+@@ -540,7 +543,7 @@ def _dependency_parts(
+     governing, scenes, downstream = [], {}, []
+     for item in canvas.items:
+         if (item.id == "story-vision" or item.group == _PROVISIONAL_CONCEPT_GROUP
+-                or item.intention_status is not None):
++                or item.intention_status is not None or item.source_authority is not None):
+             continue
+         origin = item.proposal_origin
+         if origin is not None and origin.source_kind == _REALIZATION_COPY_KIND:
+diff --git a/src/auteur/beginner/studio_store.py b/src/auteur/beginner/studio_store.py
+index 492b9d10..740a4e34 100644
+--- a/src/auteur/beginner/studio_store.py
++++ b/src/auteur/beginner/studio_store.py
+@@ -92,11 +92,24 @@ class CanvasItem(BaseModel):
+     # Author-directed continuing creative intention. Working and noncanonical: never accepted story canon.
+     # A working note carries this field to distinguish present authority from superseded or withdrawn history.
+     intention_status: CreativeIntentionStatus | None = None
++    # An operator-supplied construction placeholder: working text that stands in for author material. It declares
++    # itself so that the owners label it honestly and never present it as the author's words. Unset items serialize
++    # exactly as before, so recorded digests are unchanged.
++    source_authority: Literal["operator_placeholder"] | None = None
++
++    @model_serializer(mode="wrap")
++    def _omit_unset_source_authority(self, handler):
++        data = handler(self)
++        if data.get("source_authority") is None:
++            data.pop("source_authority", None)
++        return data
+ 
+     @model_validator(mode="after")
+     def valid_intention(self) -> "CanvasItem":
+         if self.intention_status is not None and not self.content.strip():
+             raise ValueError("a creative intention requires its author-directed directive text")
++        if self.source_authority is not None and not self.content.strip():
++            raise ValueError("a construction placeholder requires its working text")
+         return self
+ 
+ 
+diff --git a/src/auteur/series/creative_proposals.py b/src/auteur/series/creative_proposals.py
+new file mode 100644
+index 00000000..b92b1b9e
+--- /dev/null
++++ b/src/auteur/series/creative_proposals.py
+@@ -0,0 +1,167 @@
++"""Series-level creative proposals a Working Book may inherit (2026-11-28, Series-scale inheritance increment).
++
++A Series construction (its artistic proposals, placements, dependencies, relationships, alternatives and unresolved assumptions)
++is recorded here as one immutable set of noncanonical proposals. A Working Book develop names the proposals it needs; the owner
++carries only those into the packet, and a Book element cites one with a `creative_proposal` reference that the owner checks.
++
++The set's authority is fixed by the owner. An input cannot declare it, and a set is never author material or accepted canon.
++A set is identified by the sha256 of its canonical JSON; a proposal is cited as `<set digest>#<proposal id>`.
++"""
++from __future__ import annotations
++
++import hashlib
++import json
++import re
++from pathlib import Path
++from typing import Any, Literal
++
++from pydantic import BaseModel, ConfigDict, Field, TypeAdapter, field_validator, model_validator
++
++from auteur.beginner.persistence import _FilesystemLock
++from auteur.beginner.studio_architecture import _root as architecture_root
++from auteur.beginner.studio_store import CanvasStore
++from auteur.host_agent import _atomic_json_write
++
++AUTHORITY = "noncanonical_creative_proposal"
++MAX_PROPOSALS = 40
++SourceLabel = Literal["proposed", "recorded", "inferred", "author-fixed"]
++_ID = r"^[a-z][a-z0-9-]{1,39}$"
++_SET_DIGEST = re.compile(r"^[0-9a-f]{64}$")
++_NOTE = ("Series-level creative proposals from a recorded construction: noncanonical working ideas. They are not author "
++         "material, not Book content and not accepted. Cite a proposal by its ref. A dependency that is not listed in this "
++         "packet is not in it.")
++
++
++class CreativeSource(BaseModel):
++    """Where a proposal came from in its construction, and how the construction labelled it."""
++
++    model_config = ConfigDict(extra="forbid")
++
++    section: str = Field(min_length=1, max_length=160)
++    label: SourceLabel
++
++
++class CreativeProposal(BaseModel):
++    model_config = ConfigDict(extra="forbid")
++
++    id: str = Field(pattern=_ID)
++    label: str = Field(min_length=1, max_length=120)
++    statement: str = Field(min_length=1, max_length=4000)
++    artistic_purpose: str = Field(min_length=1, max_length=2000)
++    # The synthesis placement union (a Book, a range, after another stage, or open). Validated lazily in the validator below.
++    placement: dict[str, Any]
++    source: CreativeSource
++    depends_on: list[str] = Field(default_factory=list, max_length=12)
++    relationships: list[str] = Field(default_factory=list, max_length=12)
++    alternatives: list[str] = Field(default_factory=list, max_length=12)
++    future_significance: str = Field(default="", max_length=2000)
++    unresolved: list[str] = Field(default_factory=list, max_length=12)
++
++    @field_validator("placement")
++    @classmethod
++    def placement_is_a_prospective_placement(cls, value: dict[str, Any]) -> dict[str, Any]:
++        # Imported here: the synthesis owner imports the Working Book owner, which imports this module.
++        from auteur.beginner.studio_architecture_synthesis import ProspectivePlacement
++
++        placement = TypeAdapter(ProspectivePlacement).validate_python(value)
++        if placement.kind == "after":
++            # A relative placement names a stage of a synthesis trajectory; a creative proposal has no stages.
++            raise ValueError("a creative proposal's placement is a Book, a range or open; a relative placement belongs to a "
++                             "synthesis stage")
++        return placement.model_dump(mode="json")
++
++    @model_validator(mode="after")
++    def not_its_own_dependency(self) -> "CreativeProposal":
++        if self.id in self.depends_on:
++            raise ValueError(f"{self.id} depends on itself")
++        return self
++
++
++class CreativeProposalSet(BaseModel):
++    model_config = ConfigDict(extra="forbid")
++
++    schema_version: Literal[1]
++    construction: str = Field(min_length=1, max_length=200)
++    proposals: list[CreativeProposal] = Field(min_length=1, max_length=MAX_PROPOSALS)
++
++    @model_validator(mode="after")
++    def coherent(self) -> "CreativeProposalSet":
++        ids = [proposal.id for proposal in self.proposals]
++        duplicates = sorted({identifier for identifier in ids if ids.count(identifier) > 1})
++        if duplicates:
++            raise ValueError(f"duplicate proposal id: {', '.join(duplicates)}")
++        known = set(ids)
++        for proposal in self.proposals:
++            missing = [identifier for identifier in proposal.depends_on if identifier not in known]
++            if missing:
++                raise ValueError(f"{proposal.id} depends on {missing[0]}, which is not in this set")
++        return self
++
++
++def _canonical(value: Any) -> str:
++    return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
++
++
++def _digest(value: Any) -> str:
++    return hashlib.sha256(_canonical(value).encode("utf-8")).hexdigest()
++
++
++def _folder(store: CanvasStore) -> Path:
++    return architecture_root(store) / "creative"
++
++
++def _read(path: Path) -> dict | None:
++    if not path.exists():
++        return None
++    return json.loads(path.read_text(encoding="utf-8"))
++
++
++def record_creative_proposals(store: CanvasStore, payload: dict) -> dict:
++    """Validate and record one construction's proposals. Recording the same set again changes nothing."""
++    parsed = CreativeProposalSet.model_validate(payload)
++    body = parsed.model_dump(mode="json")
++    digest = _digest(body)
++    record = {"authority": AUTHORITY, "set_sha256": digest, "set": body}
++    path = _folder(store) / f"{digest}.json"
++    with _FilesystemLock(store._path(".canvas.lock")):
++        if _read(path) is None:
++            _atomic_json_write(path, record)
++    return {
++        "set_sha256": digest,
++        "authority": AUTHORITY,
++        "refs": [f"{digest}#{proposal['id']}" for proposal in body["proposals"]],
++    }
++
++
++def creative_packet(store: CanvasStore, refs: tuple[str, ...]) -> dict:
++    """The named proposals, in ref order, as a Book develop packet carries them. Unknown or unlisted refs are refused."""
++    loaded: dict[str, dict] = {}
++    rows = []
++    for ref in sorted(dict.fromkeys(refs)):
++        digest, separator, proposal_id = ref.partition("#")
++        if not _SET_DIGEST.fullmatch(digest) or not separator or not proposal_id:
++            raise ValueError(f"{ref!r} is not a creative proposal reference")
++        if digest not in loaded:
++            record = _read(_folder(store) / f"{digest}.json")
++            if record is None:
++                raise ValueError(f"no Series creative proposal set is recorded under {digest}")
++            loaded[digest] = record["set"]
++        by_id = {proposal["id"]: proposal for proposal in loaded[digest]["proposals"]}
++        if proposal_id not in by_id:
++            raise ValueError(f"no creative proposal {proposal_id} in set {digest}")
++        proposal = by_id[proposal_id]
++        rows.append({
++            "ref": ref,
++            "construction": loaded[digest]["construction"],
++            "label": proposal["label"],
++            "statement": proposal["statement"],
++            "artistic_purpose": proposal["artistic_purpose"],
++            "placement": proposal["placement"],
++            "source": proposal["source"],
++            "depends_on": [f"{digest}#{identifier}" for identifier in proposal["depends_on"]],
++            "relationships": proposal["relationships"],
++            "alternatives": proposal["alternatives"],
++            "future_significance": proposal["future_significance"],
++            "unresolved": proposal["unresolved"],
++        })
++    return {"authority": AUTHORITY, "note": _NOTE, "proposals": rows}
+diff --git a/src/auteur/series/working_book_architecture.py b/src/auteur/series/working_book_architecture.py
+index d21ad63d..00bd1a62 100644
+--- a/src/auteur/series/working_book_architecture.py
++++ b/src/auteur/series/working_book_architecture.py
+@@ -37,6 +37,7 @@ from auteur.host_agent import (
+     write_host_agent_request,
+     write_host_agent_response,
+ )
++from auteur.series.creative_proposals import creative_packet
+ from auteur.series.models import DependencyType
+ 
+ REQUEST_KIND = "auteur_working_book_architecture_request_v1"
+@@ -77,7 +78,10 @@ class Ref(BaseModel):
+     when unset, so records written before question references existed keep their shape and content digest.
+     """
+     model_config = ConfigDict(extra="forbid", strict=True)
+-    kind: Literal["series_node", "book_element", "source_item", "series_question", "series_proposal"]
++    kind: Literal[
++        "series_node", "book_element", "source_item", "series_question", "series_proposal",
++        "creative_proposal", "prior_book_element",
++    ]
+     id: str = Field(min_length=1, max_length=120)
+     series_question_index: int | None = Field(default=None, ge=0, le=63)
+     series_question_sha256: str | None = Field(default=None, pattern=r"^[0-9a-f]{64}$")
+@@ -456,41 +460,58 @@ def _series_refs(artifact: WorkingBookArchitecture) -> set[str]:
+ 
+ def _inherited_provenance(
+     artifact: WorkingBookArchitecture, series_candidate: dict,
+-    visible_source_ids: set[str],
++    visible_source_ids: set[str], placeholder_ids: frozenset[str] = frozenset(),
+ ) -> dict:
+     """Report what each inherited claim is actually grounded in.
+ 
++    A construction placeholder is never author source, however it reached the Book.
++
+     Existence of a reference is not authority. A claim grounded only in
+     agent-proposed Series nodes is a working proposal, not an author commitment.
+     """
+     node_ids = {node["id"] for node in series_candidate.get("nodes", [])}
+     items = []
+     for element in artifact.inherited:
+-        author_grounded = any(
+-            ref.kind == "source_item" and ref.id in visible_source_ids
+-            for ref in element.refs
+-        )
+         # A question association is not a basis for an inherited claim: it says the element engages a question.
+         grounding = [ref for ref in element.refs if ref.kind != "series_question"]
++        author_grounded = any(
++            ref.kind == "source_item" and ref.id in visible_source_ids and ref.id not in placeholder_ids
++            for ref in grounding
++        )
++        placeholder_cited = any(ref.kind == "source_item" and ref.id in placeholder_ids for ref in grounding)
++        proposal_cited = any(ref.kind == "series_proposal" for ref in grounding)
++        creative_cited = any(ref.kind == "creative_proposal" for ref in grounding)
++        prior_cited = any(ref.kind == "prior_book_element" for ref in grounding)
+         if author_grounded:
+             basis = "author_source"
+         elif any(ref.kind == "series_node" and ref.id in node_ids for ref in grounding):
+             basis = "working_series_proposal"
+-        elif any(ref.kind == "series_proposal" for ref in grounding):
++        elif proposal_cited:
+             basis = "series_synthesis_proposal"
++        elif creative_cited:
++            basis = "creative_proposal"
++        elif prior_cited:
++            basis = "prior_book_record"
++        elif placeholder_cited:
++            basis = "operator_construction_placeholder"
+         elif grounding:
+             basis = "book_element"
+         else:
+             basis = "unreferenced"
+-        proposal_cited = any(ref.kind == "series_proposal" for ref in grounding)
+-        if author_grounded and proposal_cited:
+-            # Both an author source and a Series proposal ground the claim: the reliance on the proposal stays visible.
+-            basis = "author_source_and_series_synthesis_proposal"
++        # The reliance on a proposal or a predecessor record stays visible beside an author source.
++        reliance = [name for flag, name in ((proposal_cited, "series_synthesis_proposal"),
++                                            (creative_cited, "creative_proposal"),
++                                            (prior_cited, "prior_book_record")) if flag]
++        if author_grounded and reliance:
++            basis = "author_source_and_" + "_and_".join(reliance)
+         items.append({
+             "id": element.id,
+             "source_basis": basis,
+             "author_grounded": author_grounded,
+             "series_proposal_cited": proposal_cited,
++            "creative_proposal_cited": creative_cited,
++            "prior_book_cited": prior_cited,
++            "placeholder_cited": placeholder_cited,
+             "legacy_form": element.provenance is not None,
+         })
+     return {
+@@ -507,6 +528,7 @@ def _inherited_provenance(
+ def _check_references(
+     artifact: WorkingBookArchitecture, series_candidate: dict, visible_source_ids: set[str],
+     baseline: WorkingBookArchitecture | None = None, proposal_refs: frozenset[str] = frozenset(),
++    creative_refs: frozenset[str] = frozenset(), prior_refs: frozenset[str] = frozenset(),
+ ) -> None:
+     """Every reference must resolve against the Series revision this request was built on."""
+     ids = [element.id for element in _elements(artifact)] + [edge.id for edge in artifact.typed_edges]
+@@ -525,6 +547,10 @@ def _check_references(
+             resolved = ref.id in element_ids
+         elif ref.kind == "series_proposal":
+             resolved = ref.id in proposal_refs
++        elif ref.kind == "creative_proposal":
++            resolved = ref.id in creative_refs
++        elif ref.kind == "prior_book_element":
++            resolved = ref.id in prior_refs
+         else:
+             resolved = ref.id in visible_source_ids
+         if not resolved:
+@@ -697,13 +723,19 @@ def _author_source(store: CanvasStore, book_number: int) -> dict:
+         {"id": item.id, "title": item.title, "content": item.content}
+         for item in canvas.items if item.id == STORY_VISION_ID
+     ]
+-    book_items = [
+-        {"id": item.id, "title": item.title, "group": item.group, "content": item.content}
+-        for item in canvas.items if item.group == f"book-{book_number}"
+-    ]
++    # A construction placeholder is listed only as this Book's source, labelled with its declared authority. Author items keep
++    # exactly their earlier shape, so existing source fingerprints do not change.
++    book_items = []
++    for item in canvas.items:
++        if item.group != f"book-{book_number}":
++            continue
++        entry = {"id": item.id, "title": item.title, "group": item.group, "content": item.content}
++        if item.source_authority is not None:
++            entry["source_authority"] = item.source_authority
++        book_items.append(entry)
+     intentions = [
+         {"id": item.id, "title": item.title, "status": item.intention_status, "content": item.content}
+-        for item in canvas.items if item.intention_status is not None
++        for item in canvas.items if item.intention_status is not None and item.source_authority is None
+     ]
+     return {"story_vision": vision, "book_source": book_items, "creative_intentions": intentions}
+ 
+@@ -767,21 +799,30 @@ def book_prepare(
+     store: CanvasStore, book_number: int, *, instruction: str | None = None,
+     targets: tuple[str, ...] = (), holistic: bool = False, expect: RevisionExpectation | None = None,
+     associations: tuple[dict, ...] = (), proposals: tuple[str, ...] = (),
++    creative: tuple[str, ...] = (), prior: tuple[int, ...] = (),
+ ) -> dict:
+     """Develop a Book when none exists. With an instruction or requested associations, prepare a reviewed revision.
+ 
+     ``associations`` asks that named elements record an association with a named current question, by identity. The owner
+     checks each one, adds its element to the revision's scope, and states in the request which associations it asked for.
+     The coding agent records one only if the element's own prose engages that question.
++
++    ``proposals`` names completed Series syntheses, ``creative`` names Series creative proposals (`<set>#<id>`), and ``prior``
++    names predecessor Books whose accepted working records the Book builds on. All three belong to a develop request only.
+     """
+     _check_number(book_number)
+     if instruction is None and not associations:
+-        # Sorted, so the same set of proposals gives the same packet and identity whatever order the caller gives.
+-        return _prepare_develop(store, book_number, tuple(sorted(dict.fromkeys(proposals))))
++        predecessors = _predecessor_numbers(book_number, prior)
++        # Sorted, so the same inputs give the same packet and identity whatever order the caller gives them.
++        return _prepare_develop(store, book_number, tuple(sorted(dict.fromkeys(proposals))),
++                                tuple(sorted(dict.fromkeys(creative))), predecessors)
+     if proposals:
+         raise ValueError("Series synthesis proposals are carried into a develop request only, not into a revision")
++    # A revision may newly engage creative proposals and predecessor records (2026-11-28 lineage increment); those its
++    # baseline already carries are kept as well.
+     return _prepare_revision(store, book_number, instruction or "", tuple(targets), holistic, expect,
+-                             tuple(associations))
++                             tuple(associations), creative=tuple(sorted(dict.fromkeys(creative))),
++                             predecessors=_predecessor_numbers(book_number, prior))
+ 
+ 
+ def _series_proposals(store: CanvasStore, shas: tuple[str, ...]) -> dict:
+@@ -833,7 +874,10 @@ def _series_proposals(store: CanvasStore, shas: tuple[str, ...]) -> dict:
+     }
+ 
+ 
+-def _prepare_develop(store: CanvasStore, book_number: int, proposals: tuple[str, ...] = ()) -> dict:
++def _prepare_develop(
++    store: CanvasStore, book_number: int, proposals: tuple[str, ...] = (),
++    creative: tuple[str, ...] = (), predecessors: tuple[int, ...] = (),
++) -> dict:
+     """Open a develop request for one Book, built on the current working Series architecture."""
+     with _FilesystemLock(store._path(".canvas.lock")):
+         if _read(_book_root(store, book_number) / "current.json") is not None:
+@@ -870,15 +914,26 @@ def _prepare_develop(store: CanvasStore, book_number: int, proposals: tuple[str,
+         if proposals:
+             # Only present when used, so that a Book developed without proposals keeps its identity.
+             packet["series_proposals"] = _series_proposals(store, proposals)
++        if creative:
++            packet["series_creative_proposals"] = creative_packet(store, creative)
++        prior_rows, prior_shas = _prior_books(store, predecessors) if predecessors else ([], {})
++        if predecessors:
++            packet["prior_books"] = prior_rows
+         user = json.dumps(packet, ensure_ascii=False, sort_keys=True)
+         settings = {
+             "book_number": book_number,
+             "series_request_sha256": series["request_sha256"],
+             "source_sha256": _digest(source),
+             "freshness_format": 1,
++            # Version 2 of the develop instruction (2026-11-28). Requests from before it carry no such key.
++            "develop_instruction": 2,
+         }
+         if proposals:
+             settings["series_proposals"] = sorted(proposals)
++        if creative:
++            settings["series_creative_proposals"] = sorted(creative)
++        if predecessors:
++            settings["prior_books"] = prior_shas
+         request = build_host_agent_request(
+             candidate_id=f"book-{book_number}-" + _digest({"user": user})[:16],
+             role=ROLE, system=_BOOK_SYSTEM, user=user, settings=settings,
+@@ -890,6 +945,114 @@ def _prepare_develop(store: CanvasStore, book_number: int, proposals: tuple[str,
+     return book_project(store, book_number)
+ 
+ 
++_MAX_PREDECESSORS = 4
++# Inheritance a Book's accepted record carries forward through every applied revision (2026-11-28).
++_CARRIED_RECORD_KEYS = ("series_proposals", "series_creative_proposals", "prior_books")
++_CARRIED_LINEAGE_KINDS = ("series_proposal", "creative_proposal", "prior_book_element")
++
++
++def _predecessor_numbers(book_number: int, numbers: tuple[int, ...]) -> tuple[int, ...]:
++    ordered = tuple(sorted(dict.fromkeys(numbers)))
++    for number in ordered:
++        _check_number(number)
++    if book_number in ordered:
++        raise ValueError(f"Book {book_number} cannot inherit from itself")
++    if len(ordered) > _MAX_PREDECESSORS:
++        raise ValueError(f"a Book inherits from at most four predecessor Books, not {len(ordered)}")
++    return ordered
++
++
++def _prior_books(store: CanvasStore, numbers: tuple[int, ...]) -> tuple[list[dict], dict[str, str]]:
++    """Accepted working records of predecessor Books, as a develop request carries them: noncanonical, never realized prose."""
++    rows: list[dict] = []
++    shas: dict[str, str] = {}
++    for number in numbers:
++        record = _read(_book_root(store, number) / "current.json")
++        if record is None:
++            raise ValueError(f"Book {number} has no accepted working record to inherit")
++        artifact = WorkingBookArchitecture.model_validate_json(json.dumps(record["artifact"]))
++        rows.append({
++            "book_number": number,
++            "title": artifact.title,
++            "revision_number": record.get("revision_number", 0),
++            "request_sha256": record["request_sha256"],
++            "content_sha256": record["content_sha256"],
++            "authority": "accepted_noncanonical_working_record",
++            "realization": "not_realized_prose",
++            "elements": [{
++                "ref": f"book-{number}#{element.id}",
++                "id": element.id,
++                "text": element.text,
++                "attribution": getattr(element, "attribution", None),
++                "epistemic_status": getattr(element, "epistemic_status", None),
++            } for element in _elements(artifact)],
++        })
++        shas[str(number)] = record["content_sha256"]
++    return rows, shas
++
++
++def _prior_changed(store: CanvasStore, settings: dict) -> list[int]:
++    """Predecessor Books whose accepted record has changed since the request was prepared."""
++    changed = []
++    for key, sha in sorted((settings.get("prior_books") or {}).items(), key=lambda pair: int(pair[0])):
++        record = _read(_book_root(store, int(key)) / "current.json")
++        if record is None or record["content_sha256"] != sha:
++            changed.append(int(key))
++    return changed
++
++
++def _carried_refs(packet: dict) -> tuple[frozenset[str], frozenset[str], frozenset[str]]:
++    """The references a packet lists, by kind: synthesis stages, creative proposals and predecessor elements."""
++    proposal_refs = frozenset(
++        row["id"] for synthesis in (packet.get("series_proposals") or {}).get("syntheses", [])
++        for row in synthesis["trajectory"]
++    )
++    creative_refs = frozenset(row["ref"] for row in (packet.get("series_creative_proposals") or {}).get("proposals", []))
++    prior_refs = frozenset(element["ref"] for book in packet.get("prior_books") or [] for element in book["elements"])
++    return proposal_refs, creative_refs, prior_refs
++
++
++def _carried_inheritance(
++    store: CanvasStore, current: dict, newly_engaged: tuple[str, ...] = (), newly_predecessors: tuple[int, ...] = (),
++) -> tuple[dict, dict]:
++    """The inheritance a Book's accepted record carries, rebuilt for a revision request: its packet sections and settings.
++
++    Creative proposals and predecessor records the record carries are kept; ``newly_engaged`` and ``newly_predecessors``
++    add the ones this revision names.
++    """
++    packet: dict = {}
++    settings: dict = {}
++    if current.get("series_proposals"):
++        packet["series_proposals"] = _series_proposals(store, tuple(current["series_proposals"]))
++        settings["series_proposals"] = sorted(current["series_proposals"])
++    creative = tuple(sorted(set(current.get("series_creative_proposals") or ()) | set(newly_engaged)))
++    if creative:
++        packet["series_creative_proposals"] = creative_packet(store, creative)
++        settings["series_creative_proposals"] = list(creative)
++    predecessors = tuple(sorted(set(int(key) for key in (current.get("prior_books") or {})) | set(newly_predecessors)))
++    if predecessors:
++        rows, shas = _prior_books(store, predecessors)
++        packet["prior_books"] = rows
++        settings["prior_books"] = shas
++    return packet, settings
++
++
++def _carried_lineage(before: WorkingBookArchitecture, after: WorkingBookArchitecture) -> list[dict]:
++    """How each carried reference the baseline cited stands in the revision: continued, released or introduced."""
++    cited_before = {(ref.kind, ref.id) for _, ref in _all_refs(before) if ref.kind in _CARRIED_LINEAGE_KINDS}
++    cited_after = {(ref.kind, ref.id) for _, ref in _all_refs(after) if ref.kind in _CARRIED_LINEAGE_KINDS}
++    rows = []
++    for kind, identifier in sorted(cited_before | cited_after):
++        if (kind, identifier) in cited_before and (kind, identifier) in cited_after:
++            state = "continued"
++        elif (kind, identifier) in cited_before:
++            state = "released"
++        else:
++            state = "introduced"
++        rows.append({"kind": kind, "ref": identifier, "state": state})
++    return rows
++
++
+ def book_project(store: CanvasStore, book_number: int) -> dict:
+     _check_number(book_number)
+     base = _book_root(store, book_number)
+@@ -949,17 +1112,20 @@ def book_complete(store: CanvasStore, book_number: int, payload: dict) -> dict:
+                 "the Series architecture or the Book's source changed after this request; "
+                 "response retained as stale evidence"
+             )
++        changed = _prior_changed(store, settings)
++        if changed:
++            write_host_agent_response(base / "requests" / sha / "stale_response.json", response)
++            raise BeginnerConcurrencyError(
++                f"predecessor Book {changed[0]} changed after this request; response retained as stale evidence"
++            )
+         packet = json.loads(request.user)
+         artifact = WorkingBookArchitecture.model_validate_json(response.text)
+         if artifact.book_number != book_number:
+             raise ValueError("the artifact's book_number does not match the request")
+-        proposal_refs = frozenset(
+-            row["id"] for synthesis in (packet.get("series_proposals") or {}).get("syntheses", [])
+-            for row in synthesis["trajectory"]
+-        )
++        proposal_refs, creative_refs, prior_refs = _carried_refs(packet)
+         _check_references(
+             artifact, packet["series_architecture"]["candidate"], set(packet["visible_source_ids"]),
+-            proposal_refs=proposal_refs,
++            proposal_refs=proposal_refs, creative_refs=creative_refs, prior_refs=prior_refs,
+         )
+         _check_semantics(artifact)
+         _stamp_decision_versions(
+@@ -987,6 +1153,9 @@ def book_complete(store: CanvasStore, book_number: int, payload: dict) -> dict:
+             "artifact": artifact_json,
+             # The Series proposals this Book was developed from, by synthesis request, so the lineage stays inspectable.
+             **({"series_proposals": settings["series_proposals"]} if "series_proposals" in settings else {}),
++            **({"series_creative_proposals": settings["series_creative_proposals"]}
++               if "series_creative_proposals" in settings else {}),
++            **({"prior_books": settings["prior_books"]} if "prior_books" in settings else {}),
+             # The Book's own source, verbatim, so recovery does not depend on the canvas item still existing.
+             "source_items": packet["author_source"]["book_source"],
+         })
+@@ -1195,6 +1364,7 @@ def book_resume(store: CanvasStore, book_number: int) -> dict:
+         "inherited_provenance": _inherited_provenance(
+             artifact, (series or {}).get("candidate", {}),
+             set(_visible_source_ids(source)),
++            placeholder_ids=frozenset(item["id"] for item in source["book_source"] if item.get("source_authority")),
+         ),
+         "responsibility": responsibility,
+         "artifact": record["artifact"],
+@@ -2390,6 +2560,7 @@ def _check_expectation(store: CanvasStore, book_number: int, base: Path, current
+ def _prepare_revision(
+     store: CanvasStore, book_number: int, instruction: str, targets: tuple[str, ...], holistic: bool,
+     expect: RevisionExpectation | None = None, associations: tuple[dict, ...] = (),
++    creative: tuple[str, ...] = (), predecessors: tuple[int, ...] = (),
+ ) -> dict:
+     if not instruction.strip() and not associations:
+         raise ValueError("a revision needs a non-empty instruction")
+@@ -2427,6 +2598,9 @@ def _prepare_revision(
+         source = _author_source(store, book_number)
+         packet = _revision_packet(artifact, index, book_number, current, series, source,
+                                   target_set, dependents, holistic, instruction, requested)
++        # The inheritance the Book was developed from stays citable through a revision (2026-11-28 lineage increment).
++        carried_packet, carried_settings = _carried_inheritance(store, current, creative, predecessors)
++        packet.update(carried_packet)
+         user = json.dumps(packet, ensure_ascii=False, sort_keys=True)
+         settings = {
+             "book_number": book_number,
+@@ -2446,6 +2620,7 @@ def _prepare_revision(
+                 {"element_id": row["element_id"], "question_id": row["question_id"]} for row in requested]}
+                if requested else {}),
+         }
++        settings.update(carried_settings)
+         request = build_host_agent_request(
+             candidate_id=f"book-{book_number}-rev{settings['baseline_revision_number'] + 1}-"
+                          + _digest({"user": user})[:16],
+@@ -2485,14 +2660,22 @@ def _complete_revision(
+             "the Series architecture or the Book's source changed after this request; "
+             "response retained as stale evidence"
+         )
++    changed = _prior_changed(store, settings)
++    if changed:
++        write_host_agent_response(base / "requests" / sha / "stale_response.json", response)
++        raise BeginnerConcurrencyError(
++            f"predecessor Book {changed[0]} changed after this request; response retained as stale evidence"
++        )
+     packet = json.loads(request.user)
+     candidate = WorkingBookArchitecture.model_validate_json(response.text)
+     if candidate.book_number != book_number:
+         raise ValueError("the artifact's book_number does not match the request")
+     baseline = WorkingBookArchitecture.model_validate_json(json.dumps(current["artifact"]))
+     series_view = _series_view(packet)
++    proposal_refs, creative_refs, prior_refs = _carried_refs(packet)
+     _check_references(
+         candidate, series_view, set(packet["visible_source_ids"]), baseline=baseline,
++        proposal_refs=proposal_refs, creative_refs=creative_refs, prior_refs=prior_refs,
+     )
+     _check_semantics(candidate)
+     _stamp_question_references(
+@@ -2703,12 +2886,18 @@ def book_apply_review(store: CanvasStore, book_number: int, request_sha256: str)
+             "revision": 0, "request_sha256": current["request_sha256"],
+             "content_sha256": current["content_sha256"], "operation": "develop",
+         }]
++        baseline_artifact = WorkingBookArchitecture.model_validate_json(json.dumps(current["artifact"]))
+         lineage = [*lineage, {
+             "revision": review["revision_number"], "request_sha256": request_sha256,
+             "content_sha256": _digest(artifact_json), "operation": "revise",
+             "baseline_request_sha256": review["baseline"]["request_sha256"],
+             "currentness": currentness,
++            # Each carried reference the baseline cited: continued, released (not classified as accidental or deliberate) or introduced.
++            "carried_lineage": _carried_lineage(baseline_artifact, artifact),
+         }]
++        # The inheritance the record was developed from is carried forward; the revision's own settings take precedence.
++        carried = {key: current[key] for key in _CARRIED_RECORD_KEYS if key in current}
++        carried.update({key: settings[key] for key in _CARRIED_RECORD_KEYS if key in settings})
+         changed_ids = [entry["id"] for entry in review["changes"]["changed"]]
+         _atomic_json_write(base / "current.json", {
+             "book_number": book_number,
+@@ -2722,6 +2911,7 @@ def book_apply_review(store: CanvasStore, book_number: int, request_sha256: str)
+             "authority": "working_noncanonical",
+             "artifact": artifact_json,
+             "source_items": current.get("source_items", []),
++            **carried,
+             "revision_number": review["revision_number"],
+             "lineage": lineage,
+             "applied_review": {
+@@ -2798,7 +2988,8 @@ def main(argv: list[str] | None = None) -> int:
+     return 0
+ 
+ 
+-_BOOK_SYSTEM = """You are developing ONE Book's working architecture for a long-form Series. Output exactly one JSON object, schema_version 1, and nothing else. This is a noncanonical proposal: never accept, never write prose or chapters, never create character identities, character commitments or relationship states.
++# Version 1 of the develop instruction. Stored requests keep the text they were built with; it is not rebound.
++_BOOK_SYSTEM_V1 = """You are developing ONE Book's working architecture for a long-form Series. Output exactly one JSON object, schema_version 1, and nothing else. This is a noncanonical proposal: never accept, never write prose or chapters, never create character identities, character commitments or relationship states.
+ 
+ Top level: schema_version, book_number, title, function, inherited, engines, agents, choice, local_resolution, series_consequences, later_possibilities, assumptions, alternatives, unresolved, open_author_decisions, typed_edges.
+ Every element: id (lowercase, starts with a letter), attribution, epistemic_status, text (the substance, as long as it needs to be, under 8000 characters), refs, and interpretation only where the element is source-derived.
+@@ -2819,6 +3010,35 @@ Every element: id (lowercase, starts with a letter), attribution, epistemic_stat
+ - typed_edges: {id, source (a Book element id), target (a ref), dependency (sets_up, pays_off, depends_on, pressures, contradicts or transforms), function}.
+ Preserve the source's causal, motivational and prospective substance; do not compress it into labels. Do not fabricate attribution, reversal conditions or references to make the object valid. Cite what the source says and mark what it does not say."""
+ 
++# Version 2 of the develop instruction (2026-11-28). It states the rules the owner enforces on a first-pass answer, the
++# reference kinds the packet carries, and the honest status of a construction placeholder. Every new develop request
++# records `develop_instruction: 2`.
++_BOOK_SYSTEM = """You are developing ONE Book's working architecture for a long-form Series. Output exactly one JSON object, schema_version 1, and nothing else. This is a noncanonical proposal: never accept, never write prose or chapters, never create character identities, character commitments or relationship states.
++
++Top level: schema_version, book_number, title, function, inherited, engines, agents, choice, local_resolution, series_consequences, later_possibilities, assumptions, alternatives, unresolved, open_author_decisions, typed_edges.
++Every element: id (lowercase, starts with a letter), attribution, epistemic_status, text (the substance, as long as it needs to be, under 8000 characters), refs, and interpretation only where the element is source-derived.
++- attribution: derived (cite the source in refs; put your own contribution in interpretation), agent_proposed (your own working inference), or unattributed (the source asserts it without naming a source; do not guess one). Never author_fixed, accepted, unlabelled, author-declared or author-supplied.
++- epistemic_status: asserted (the working proposal states it), hypothetical (an alternative not taken), unresolved (a genuinely open question or missing information), conditional (depends on an assumption or author decision you cite in refs; never assert a claim that depends on an author decision), rejected.
++- Conditional: a conditional element cites the assumption or author decision it depends on in refs, as a book_element reference to an assumption or to an open_author_decisions item of this Book.
++- An assumption may state no reversal (reversal null) when none is known. That leaves the reversal unknown; it does not make the assumption unresolved.
++- Unresolved: every element listed under unresolved has epistemic_status unresolved.
++- refs: {kind, id}. kind series_node (an id in series_architecture.candidate.nodes), book_element (an id you define in this object), source_item (an id listed in visible_source_ids), series_proposal (a trajectory id listed in series_proposals), creative_proposal (a ref listed in series_creative_proposals), prior_book_element (a ref listed in prior_books). Every ref must resolve; cite a kind only from the list the packet carries for it.
++- refs of kind series_question: {kind, id} where id is the identity of an open question (the id of an entry in series_architecture.open_questions; a version without identities offers none). Use it only when this element itself engages that continuing question. It records an association, not an answer: it does not say the element settles, develops, inherits from or agrees with the question. Place it on an element's refs (not on open_author_decisions, a typed edge target or a name source). Give only kind and id: the owner records the question's position, wording and Series version.
++- function: question, pressure, and at least one series_node ref.
++- engines: condition, consequence, changed_state (required); choice, new_possibility (optional).
++- agents: motives, institutions and constraints. Give a proper name only when a visible source item states it; then name_source must be a source_item or series_node ref. Never invent a name.
++- choice: two to six options (each an element), chosen_option_id, costs_kept_visible (one or more elements), transformation (an element).
++- local_resolution: items with closure true or false. series_consequences: items with kind changes, preserves or complicates. later_possibilities: items with kind enabled or closed.
++- assumptions: agent_proposed assumptions MUST state a reversal condition. If you cannot state one, mark the assumption unresolved with reversal null.
++- alternatives: title, status "hypothetical", rationale, attribution "agent_proposed", epistemic_status "hypothetical".
++- unresolved: missing information and author-reserved decisions.
++- open_author_decisions: attribution derived and epistemic_status unresolved; series_question_index and series_question_sha256 copied exactly from series_architecture.open_questions. Use them only for a Series open question this Book must leave to the author. A working Book does not settle an author decision.
++- typed_edges: {id, source (a Book element id), target (a ref), dependency (sets_up, pays_off, depends_on, pressures, contradicts or transforms), function}; a typed edge target is a Book element or a Series node, never a series_question.
++- A source_item whose source_authority is operator_placeholder is a construction placeholder, never author material. Cite it for what its text says, label your use of it as your own inference or derivation, and never describe its text as the author's words.
++- A creative_proposal is a noncanonical working idea from a Series construction. When this element develops it, say in interpretation what this Book makes of it. Do not describe it as already in the Book, and do not describe it as author-adopted.
++- A prior_book_element is an accepted noncanonical working record of an earlier Book, not realized prose. Build on it, and do not describe it as shown on the page.
++Preserve the source's causal, motivational and prospective substance; do not compress it into labels. Do not fabricate attribution, reversal conditions or references to make the object valid. Cite what the source says and mark what it does not say."""
++
+ 
+ _BOOK_REVISION_SYSTEM = """You are revising ONE existing working Book architecture. Output exactly one JSON object with schema_version 1 and nothing else. It is the COMPLETE revised Book object, not a patch. This is a noncanonical working proposal: never accept, never write prose or chapters, never create character identities, character commitments or relationship states.
+ 
+@@ -2831,6 +3051,8 @@ Fixed. Open questions and author decisions stay unresolved and keep their Series
+ Question associations. An element may carry a series_question reference (kind series_question, id = a question identity from series_architecture.open_questions) when it engages that continuing question. Keep an association a fact of engagement: it never means the element answers, settles or inherits from the question. Keep each existing association unchanged unless the instruction changes that element's engagement. Give only kind and id; the owner records the position, wording and version. Do not add one for a question the element does not engage, and do not use a position number in prose as a reference.
+ 
+ Instruction. The instruction is a working revision requested by the operator. Treat it as a hypothetical working change to develop and test, not as canon or an author decision. When it changes a mechanism, state the changed condition as an assumption, and record the condition it replaces as its reversal where you know it. Reflect the consequences inside the permitted elements, and record each dependency you establish as a typed edge. Do not rewrite the Series architecture and do not choose an accepted ending.
++
++Carried citations. The packet lists the series_proposal, creative_proposal and prior_book_element references this Book was developed from. Cite those kinds only from the lists the packet carries. Keep an existing citation on an element that still engages what it cites; a citation you remove is recorded as released, and you should say in the element's text why it no longer applies. Do not attach a proposal's citation to a new element merely because the two resemble each other.
+ """
+ 
+ if __name__ == "__main__":
+diff --git a/tests/test_creative_proposals.py b/tests/test_creative_proposals.py
+new file mode 100644
+index 00000000..0c61e5c6
+--- /dev/null
++++ b/tests/test_creative_proposals.py
+@@ -0,0 +1,171 @@
++"""Series creative proposals carried into a Working Book (2026-11-28, Series-scale inheritance increment).
++
++A Series-level construction is recorded as a noncanonical set of source-qualified creative proposals. A Book develop names the
++proposals it needs; the owner carries only those into the packet, and a Book element cites one with a `creative_proposal`
++reference that the owner checks against the packet. Proposals are never author material and never accepted.
++"""
++import json
++
++import pytest
++
++from auteur.host_agent import HostAgentRequest, build_host_agent_response
++from auteur.series import creative_proposals as cp
++from auteur.series import working_book_architecture as wba
++from auteur.series.working_book_architecture import book_complete, book_prepare
++
++from test_series_working_book_architecture import book_artifact, make_store  # noqa: F401
++
++
++def proposal(pid: str = "d-ctg", **overrides) -> dict:
++    data = {
++        "id": pid,
++        "label": "Counter-gift token and notation",
++        "statement": "A relay community returns a carved token in a notation neither side reads.",
++        "artistic_purpose": "Generosity performed across uncertainty whose answer is ambiguous rather than failed.",
++        "placement": {"kind": "book", "book": 2},
++        "source": {"section": "stage-a section D, Book 2; section F.2", "label": "proposed"},
++        "depends_on": [],
++        "relationships": ["The relay community holds contact it does not disclose."],
++        "alternatives": ["A plain acknowledgement with no token."],
++        "future_significance": "The notation is read differently in later Books.",
++        "unresolved": ["Whether the relay had contact with the island's people."],
++    }
++    data.update(overrides)
++    return data
++
++
++def construction(*rows: dict) -> dict:
++    return {"schema_version": 1, "construction": "The Wandering Islands: initial series construction",
++            "proposals": list(rows) or [proposal()]}
++
++
++def test_a_creative_set_is_recorded_once_under_its_own_digest(tmp_path):
++    store = make_store(tmp_path)
++    first = cp.record_creative_proposals(store, construction(proposal()))
++    again = cp.record_creative_proposals(store, construction(proposal()))
++    assert first == again
++    assert first["authority"] == "noncanonical_creative_proposal"
++    assert first["refs"] == [f"{first['set_sha256']}#d-ctg"]
++    stored = json.loads((store.directory / "architecture" / "creative" / f"{first['set_sha256']}.json")
++                        .read_text(encoding="utf-8"))
++    assert stored["authority"] == "noncanonical_creative_proposal"
++    assert stored["set"]["proposals"][0]["id"] == "d-ctg"
++
++
++def test_a_different_construction_has_a_different_digest(tmp_path):
++    store = make_store(tmp_path)
++    first = cp.record_creative_proposals(store, construction(proposal()))
++    other = cp.record_creative_proposals(store, construction(proposal(statement="A different token.")))
++    assert first["set_sha256"] != other["set_sha256"]
++
++
++@pytest.mark.parametrize("mutate, message", [
++    (lambda c: c["proposals"].append(proposal()), "duplicate proposal id"),
++    (lambda c: c["proposals"][0].update(depends_on=["d-missing"]), "d-missing, which is not in this set"),
++    (lambda c: c["proposals"][0].update(depends_on=["d-ctg"]), "depends on itself"),
++    (lambda c: c["proposals"][0].update(placement={"kind": "sometime"}), "placement"),
++    (lambda c: c["proposals"][0].update(placement={"kind": "after", "stage": "s1"}), "relative placement"),
++    (lambda c: c["proposals"][0]["source"].update(label="author-decided"), "Input should be"),
++    (lambda c: c.update(authority="author_fixed"), "Extra inputs are not permitted"),
++    (lambda c: c["proposals"][0].update(id="Bad Id"), "pattern"),
++])
++def test_a_malformed_set_is_refused_and_nothing_is_recorded(tmp_path, mutate, message):
++    store = make_store(tmp_path)
++    payload = construction(proposal())
++    mutate(payload)
++    with pytest.raises(ValueError, match=message):
++        cp.record_creative_proposals(store, payload)
++    folder = store.directory / "architecture" / "creative"
++    assert not folder.exists() or not any(folder.iterdir())
++
++
++def test_a_book_develop_carries_only_the_creative_proposals_it_names(tmp_path):
++    store = make_store(tmp_path)
++    recorded = cp.record_creative_proposals(store, construction(proposal("d-ctg"), proposal("d-gap", label="Marked gap")))
++    wanted, unwanted = recorded["refs"]
++    status = book_prepare(store, 2, creative=(wanted,))
++    carried = json.loads(status["request"]["user"])["series_creative_proposals"]
++    assert carried["authority"] == "noncanonical_creative_proposal"
++    assert [row["ref"] for row in carried["proposals"]] == [wanted]
++    assert unwanted not in status["request"]["user"]
++    assert status["request"]["settings"]["series_creative_proposals"] == [wanted]
++
++
++def test_the_order_of_named_creative_proposals_does_not_change_the_request(tmp_path):
++    store = make_store(tmp_path)
++    recorded = cp.record_creative_proposals(store, construction(proposal("d-ctg"), proposal("d-gap", label="Marked gap")))
++    forward = book_prepare(store, 2, creative=tuple(recorded["refs"]))["request"]["request_sha256"]
++    backward = book_prepare(store, 2, creative=tuple(reversed(recorded["refs"])))["request"]["request_sha256"]
++    assert forward == backward
++
++
++def test_a_book_cites_a_carried_creative_proposal_and_its_record_keeps_the_lineage(tmp_path):
++    store = make_store(tmp_path)
++    ref = cp.record_creative_proposals(store, construction(proposal()))["refs"][0]
++    status = book_prepare(store, 2, creative=(ref,))
++    artifact = book_artifact(2)
++    artifact["inherited"][0]["refs"].append({"kind": "creative_proposal", "id": ref})
++    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(artifact),
++                                         runtime="test", model="UNAVAILABLE").model_dump()
++    book_complete(store, 2, response)
++    record = json.loads((store.directory / "architecture" / "books" / "2" / "current.json").read_text(encoding="utf-8"))
++    assert record["series_creative_proposals"] == [ref]
++
++
++def test_a_creative_reference_the_packet_does_not_carry_is_refused(tmp_path):
++    store = make_store(tmp_path)
++    ref = cp.record_creative_proposals(store, construction(proposal()))["refs"][0]
++    status = book_prepare(store, 2)
++    artifact = book_artifact(2)
++    artifact["inherited"][0]["refs"].append({"kind": "creative_proposal", "id": ref})
++    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(artifact),
++                                         runtime="test", model="UNAVAILABLE").model_dump()
++    with pytest.raises(ValueError, match="creative_proposal reference"):
++        book_complete(store, 2, response)
++
++
++def test_a_creative_proposal_is_reported_as_a_proposal_and_never_as_author_source(tmp_path):
++    artifact = wba.WorkingBookArchitecture.model_validate_json(json.dumps(book_artifact(2)))
++    artifact.inherited[0].refs = [wba.Ref(kind="creative_proposal", id="a" * 64 + "#d-ctg")]
++    provenance = wba._inherited_provenance(artifact, {"nodes": []}, {"book-2-source"})
++    item = provenance["items"][0]
++    assert item["source_basis"] == "creative_proposal"
++    assert item["author_grounded"] is False
++    assert item["creative_proposal_cited"] is True
++
++
++def test_a_revision_may_newly_engage_a_creative_proposal_and_the_packet_carries_it(tmp_path):
++    store = make_store(tmp_path)
++    book_prepare_then_complete(store)  # the Book is developed first, without proposals
++    ref = cp.record_creative_proposals(store, construction(proposal()))["refs"][0]
++    revision = book_prepare(store, 2, instruction="Engage the counter-gift as a hypothetical working change.",
++                            targets=("inh-ledger",), creative=(ref,))
++    packet = json.loads(revision["request"]["user"])
++    assert [row["ref"] for row in packet["series_creative_proposals"]["proposals"]] == [ref]
++    assert revision["request"]["settings"]["series_creative_proposals"] == [ref]
++
++
++def book_prepare_then_complete(store) -> dict:
++    status = book_prepare(store, 2)
++    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(book_artifact(2)),
++                                         runtime="test", model="UNAVAILABLE").model_dump()
++    return book_complete(store, 2, response)
++
++
++def test_synthesis_proposals_stay_refused_on_a_revision_request(tmp_path):
++    store = make_store(tmp_path)
++    with pytest.raises(ValueError, match="carried into a develop request only"):
++        book_prepare(store, 2, instruction="Tighten the reading rights.", proposals=("a" * 64,))
++
++
++def test_an_unknown_creative_set_cannot_inform_a_book(tmp_path):
++    store = make_store(tmp_path)
++    with pytest.raises(ValueError, match="no Series creative proposal set is recorded"):
++        book_prepare(store, 2, creative=("b" * 64 + "#d-ctg",))
++
++
++def test_a_name_the_packet_does_not_hold_is_refused(tmp_path):
++    store = make_store(tmp_path)
++    recorded = cp.record_creative_proposals(store, construction(proposal()))
++    with pytest.raises(ValueError, match="no creative proposal d-gap"):
++        book_prepare(store, 2, creative=(recorded["set_sha256"] + "#d-gap",))
+diff --git a/tests/test_placeholder_provenance.py b/tests/test_placeholder_provenance.py
+new file mode 100644
+index 00000000..38479b2e
+--- /dev/null
++++ b/tests/test_placeholder_provenance.py
+@@ -0,0 +1,88 @@
++"""Honest provenance for construction placeholders (2026-11-28, Series-scale inheritance increment).
++
++An operator-supplied construction placeholder is a working note that declares `source_authority: operator_placeholder`. It may
++stand in for a Book's source only as itself: the packet labels it as a construction placeholder, a claim grounded only in it is
++never reported as author source, and adding it does not stale the Series architecture.
++"""
++import json
++
++from auteur.beginner.studio_architecture import _candidate, _current_candidate_freshness
++from auteur.beginner.studio_store import CanvasItem
++from auteur.series import working_book_architecture as wba
++from auteur.series.working_book_architecture import book_prepare
++
++from test_series_working_book_architecture import book_artifact, make_store
++
++PLACEHOLDER = "Construction placeholder for Book 3: the voyage beyond known routes. Not author material."
++
++
++def add_placeholder(store, number: int = 3) -> None:
++    store.apply(
++        "create-item", expected_revision=store.load().revision, command_id=f"placeholder-{number}",
++        payload={"item": {"id": f"book-{number}-placeholder", "kind": "note", "title": f"Book {number} placeholder",
++                          "group": f"book-{number}", "content": PLACEHOLDER, "source_authority": "operator_placeholder"},
++                 "position": {"x": 80, "y": 260}},
++    )
++
++
++def test_an_item_without_a_source_authority_serializes_exactly_as_before():
++    item = CanvasItem(id="book-2-source", kind="note", title="Book 2 source", group="book-2", content="Author text.")
++    assert "source_authority" not in item.model_dump(mode="json")
++
++
++def test_a_placeholder_declares_its_source_authority_in_the_canvas():
++    item = CanvasItem(id="book-3-placeholder", kind="note", title="Book 3", group="book-3", content=PLACEHOLDER,
++                      source_authority="operator_placeholder")
++    assert item.model_dump(mode="json")["source_authority"] == "operator_placeholder"
++
++
++def test_a_placeholder_is_presented_as_a_construction_placeholder_and_never_as_author_direction(tmp_path):
++    store = make_store(tmp_path)
++    add_placeholder(store)
++    status = book_prepare(store, 3)
++    (source,) = json.loads(status["request"]["user"])["author_source"]["book_source"]
++    assert source["id"] == "book-3-placeholder"
++    assert source["source_authority"] == "operator_placeholder"
++    assert json.loads(status["request"]["user"])["author_source"]["creative_intentions"] == []
++
++
++def test_a_claim_grounded_only_in_a_placeholder_is_not_author_source():
++    artifact = wba.WorkingBookArchitecture.model_validate_json(json.dumps(book_artifact(3)))
++    artifact.inherited[0].refs = [wba.Ref(kind="source_item", id="book-3-placeholder")]
++    provenance = wba._inherited_provenance(artifact, {"nodes": []}, {"book-3-placeholder"},
++                                           placeholder_ids=frozenset({"book-3-placeholder"}))
++    item = provenance["items"][0]
++    assert item["source_basis"] == "operator_construction_placeholder"
++    assert item["author_grounded"] is False
++    assert item["placeholder_cited"] is True
++
++
++def test_a_claim_grounded_in_author_source_is_still_author_source():
++    artifact = wba.WorkingBookArchitecture.model_validate_json(json.dumps(book_artifact(2)))
++    artifact.inherited[0].refs = [wba.Ref(kind="source_item", id="book-2-source")]
++    provenance = wba._inherited_provenance(artifact, {"nodes": []}, {"book-2-source"},
++                                           placeholder_ids=frozenset({"book-3-placeholder"}))
++    assert provenance["items"][0]["source_basis"] == "author_source"
++
++
++def test_a_placeholder_recorded_as_an_intention_is_still_not_an_author_directed_intention(tmp_path):
++    from auteur.beginner.studio_architecture import _creative_intentions
++
++    store = make_store(tmp_path)
++    store.apply(
++        "create-item", expected_revision=store.load().revision, command_id="placeholder-intention",
++        payload={"item": {"id": "book-4-placeholder", "kind": "note", "title": "Book 4", "group": "book-4",
++                          "content": PLACEHOLDER, "intention_status": "provisional",
++                          "source_authority": "operator_placeholder"},
++                 "position": {"x": 90, "y": 280}},
++    )
++    assert [row["id"] for row in _creative_intentions(store)] == []
++
++
++def test_adding_a_placeholder_does_not_stale_the_series_architecture(tmp_path):
++    store = make_store(tmp_path)
++    before = _candidate(store)
++    add_placeholder(store)
++    after = _candidate(store)
++    assert _current_candidate_freshness(store, before) == "ready"
++    assert after["request_sha256"] == before["request_sha256"]
+diff --git a/tests/test_prior_book_inheritance.py b/tests/test_prior_book_inheritance.py
+new file mode 100644
+index 00000000..037d42d3
+--- /dev/null
++++ b/tests/test_prior_book_inheritance.py
+@@ -0,0 +1,136 @@
++"""Predecessor Books inherited by a later Book's develop request (2026-11-28, Series-scale inheritance increment).
++
++A develop request may name predecessor Books. Their accepted working records enter the packet as noncanonical working record,
++not realized prose, and a later element cites one of their elements with a `prior_book_element` reference. A completion whose
++predecessor has changed since the request was prepared is refused and its response kept as stale evidence.
++"""
++import json
++
++import pytest
++
++from auteur.beginner.studio_store import CanvasStore  # noqa: F401
++from auteur.host_agent import HostAgentRequest, build_host_agent_response
++from auteur.series import working_book_architecture as wba
++from auteur.series.working_book_architecture import book_complete, book_prepare
++
++from test_series_working_book_architecture import book_artifact, make_store
++
++BOOK_ONE_SOURCE = "Book one opens the market year on a round of islands and registers the first absence."
++
++
++def book_one_artifact() -> dict:
++    artifact = book_artifact(1)
++    artifact["function"]["refs"] = [{"kind": "series_node", "id": "str_long_return"},
++                                    {"kind": "source_item", "id": "book-1-source"}]
++    return artifact
++
++
++def develop_book_one(store) -> None:
++    store.apply(
++        "create-item", expected_revision=store.load().revision, command_id="book-one-source",
++        # A declared construction placeholder: a Book source that is not author material leaves the Series architecture current.
++        payload={"item": {"id": "book-1-source", "kind": "note", "title": "Book 1 source", "group": "book-1",
++                          "content": BOOK_ONE_SOURCE, "source_authority": "operator_placeholder"},
++                 "position": {"x": 60, "y": 200}},
++    )
++    status = book_prepare(store, 1)
++    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(book_one_artifact()),
++                                         runtime="test", model="UNAVAILABLE").model_dump()
++    book_complete(store, 1, response)
++
++
++def test_a_predecessor_record_enters_the_packet_as_noncanonical_working_record(tmp_path):
++    store = make_store(tmp_path)
++    develop_book_one(store)
++    status = book_prepare(store, 2, prior=(1,))
++    prior = json.loads(status["request"]["user"])["prior_books"]
++    (row,) = prior
++    assert row["book_number"] == 1
++    assert row["authority"] == "accepted_noncanonical_working_record"
++    assert row["realization"] == "not_realized_prose"
++    assert "book-1#fn-question" in [element["ref"] for element in row["elements"]]
++    assert status["request"]["settings"]["prior_books"] == {"1": row["content_sha256"]}
++
++
++def test_a_later_book_cites_a_predecessor_element_only_by_a_listed_reference(tmp_path):
++    store = make_store(tmp_path)
++    develop_book_one(store)
++    status = book_prepare(store, 2, prior=(1,))
++    artifact = book_artifact(2)
++    artifact["inherited"][0]["refs"].append({"kind": "prior_book_element", "id": "book-1#fn-question"})
++    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(artifact),
++                                         runtime="test", model="UNAVAILABLE").model_dump()
++    book_complete(store, 2, response)
++    record = json.loads((store.directory / "architecture" / "books" / "2" / "current.json").read_text(encoding="utf-8"))
++    assert set(record["prior_books"]) == {"1"}
++
++
++def test_an_unlisted_predecessor_element_is_refused(tmp_path):
++    store = make_store(tmp_path)
++    develop_book_one(store)
++    status = book_prepare(store, 2, prior=(1,))
++    artifact = book_artifact(2)
++    artifact["inherited"][0]["refs"].append({"kind": "prior_book_element", "id": "book-1#no-such-element"})
++    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(artifact),
++                                         runtime="test", model="UNAVAILABLE").model_dump()
++    with pytest.raises(ValueError, match="prior_book_element reference"):
++        book_complete(store, 2, response)
++
++
++def test_a_predecessor_without_an_accepted_record_cannot_be_inherited(tmp_path):
++    store = make_store(tmp_path)
++    with pytest.raises(ValueError, match="has no accepted working record to inherit"):
++        book_prepare(store, 2, prior=(1,))
++
++
++def test_a_predecessor_that_changes_after_the_request_refuses_its_completion(tmp_path):
++    store = make_store(tmp_path)
++    develop_book_one(store)
++    status = book_prepare(store, 2, prior=(1,))
++    record_path = store.directory / "architecture" / "books" / "1" / "current.json"
++    record = json.loads(record_path.read_text(encoding="utf-8"))
++    record["content_sha256"] = "f" * 64
++    record_path.write_text(json.dumps(record), encoding="utf-8")
++    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(book_artifact(2)),
++                                         runtime="test", model="UNAVAILABLE").model_dump()
++    with pytest.raises(Exception, match="predecessor Book 1 changed"):
++        book_complete(store, 2, response)
++    assert (store.directory / "architecture" / "books" / "2" / "requests" / status["request"]["request_sha256"]
++            / "stale_response.json").exists()
++
++
++def test_a_revision_may_newly_engage_a_predecessor_record(tmp_path):
++    store = make_store(tmp_path)
++    develop_book_one(store)
++    status = book_prepare(store, 2)
++    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(book_artifact(2)),
++                                         runtime="test", model="UNAVAILABLE").model_dump()
++    book_complete(store, 2, response)
++    revision = book_prepare(store, 2, instruction="Build on the first Book's observances.", targets=("inh-ledger",),
++                            prior=(1,))
++    packet = json.loads(revision["request"]["user"])
++    assert [row["book_number"] for row in packet["prior_books"]] == [1]
++    assert revision["request"]["settings"]["prior_books"] == {"1": packet["prior_books"][0]["content_sha256"]}
++
++
++def test_a_revision_cannot_inherit_from_its_own_book(tmp_path):
++    store = make_store(tmp_path)
++    with pytest.raises(ValueError, match="cannot inherit from itself"):
++        book_prepare(store, 2, instruction="Tighten the reading rights.", targets=("inh-ledger",), prior=(2,))
++
++
++def test_a_book_cannot_inherit_from_itself(tmp_path):
++    store = make_store(tmp_path)
++    with pytest.raises(ValueError, match="cannot inherit from itself"):
++        book_prepare(store, 2, prior=(2,))
++
++
++def test_at_most_four_predecessors_may_be_inherited(tmp_path):
++    store = make_store(tmp_path)
++    with pytest.raises(ValueError, match="at most four predecessor Books"):
++        book_prepare(store, 12, prior=(1, 2, 3, 4, 5))
++
++
++def test_the_develop_instruction_states_how_predecessor_records_may_be_cited():
++    assert "prior_book_element" in wba._BOOK_SYSTEM
++    assert "not realized prose" in wba._BOOK_SYSTEM.lower() or "not_realized_prose" in wba._BOOK_SYSTEM
+diff --git a/tests/test_working_book_develop_instruction.py b/tests/test_working_book_develop_instruction.py
+new file mode 100644
+index 00000000..8496c4c7
+--- /dev/null
++++ b/tests/test_working_book_develop_instruction.py
+@@ -0,0 +1,44 @@
++"""Develop instruction version 2 (2026-11-28, Series-scale inheritance increment).
++
++The version-1 develop instruction named no rule that the owner enforces on first-pass answers, so the four Books that were
++developed each needed correction rounds. Version 2 states those rules, the reference kinds the packet carries, and the honest
++classification of a construction placeholder. Version 1 is kept, and a new develop request records its instruction version.
++"""
++from auteur.series import working_book_architecture as wba
++
++from test_series_working_book_architecture import make_store
++
++OWNER_RULES = (
++    "open_author_decisions: attribution derived and epistemic_status unresolved",
++    "every element listed under unresolved has epistemic_status unresolved",
++    "a conditional element cites the assumption or author decision it depends on",
++    "a typed edge target is a Book element or a Series node, never a series_question",
++)
++REFERENCE_KINDS = ("series_proposal", "creative_proposal", "prior_book_element")
++
++
++def test_the_develop_instruction_states_each_owner_rule_a_first_pass_answer_was_refused_for():
++    for rule in OWNER_RULES:
++        assert rule in wba._BOOK_SYSTEM, rule
++
++
++def test_the_develop_instruction_names_every_reference_kind_the_packet_carries():
++    for kind in REFERENCE_KINDS:
++        assert kind in wba._BOOK_SYSTEM, kind
++
++
++def test_the_develop_instruction_says_a_placeholder_is_not_author_material():
++    assert "source_authority is operator_placeholder" in wba._BOOK_SYSTEM
++    assert "never author material" in wba._BOOK_SYSTEM
++
++
++def test_version_one_is_kept_for_historical_requests_and_differs_from_version_two():
++    assert "schema_version 1" in wba._BOOK_SYSTEM_V1
++    assert wba._BOOK_SYSTEM_V1 != wba._BOOK_SYSTEM
++
++
++def test_a_new_develop_request_records_its_instruction_version(tmp_path):
++    store = make_store(tmp_path)
++    status = wba.book_prepare(store, 2)
++    assert status["request"]["settings"]["develop_instruction"] == 2
++    assert status["request"]["system"] == wba._BOOK_SYSTEM
+diff --git a/tests/test_working_book_lineage.py b/tests/test_working_book_lineage.py
+new file mode 100644
+index 00000000..38f2ebef
+--- /dev/null
++++ b/tests/test_working_book_lineage.py
+@@ -0,0 +1,73 @@
++"""Lineage through a Working Book revision (2026-11-28, Series-scale inheritance increment).
++
++An applied revision keeps the proposal and predecessor records its Book was developed from, and the review states, for each
++creative proposal the baseline cited, whether the revision still cites it (continued), no longer does (released), or newly does
++(introduced). The owner cannot tell an accidental release from a deliberate one, so it records the release and does not judge it.
++"""
++import json
++
++from auteur.host_agent import HostAgentRequest, build_host_agent_response
++from auteur.series import creative_proposals as cp
++from auteur.series.working_book_architecture import book_apply_review, book_complete, book_prepare
++
++from test_creative_proposals import construction, proposal
++from test_series_working_book_architecture import book_artifact, make_store
++
++
++def developed_with_creative_citation(store) -> str:
++    ref = cp.record_creative_proposals(store, construction(proposal()))["refs"][0]
++    status = book_prepare(store, 2, creative=(ref,))
++    artifact = book_artifact(2)
++    artifact["inherited"][0]["refs"].append({"kind": "creative_proposal", "id": ref})
++    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(artifact),
++                                         runtime="test", model="UNAVAILABLE").model_dump()
++    book_complete(store, 2, response)
++    return ref
++
++
++def revised_ledger(refs: list[dict]) -> dict:
++    """The revised element, in explicit form (a changed element must use attribution and epistemic_status)."""
++    return {"id": "inh-ledger", "attribution": "agent_proposed", "epistemic_status": "asserted",
++            "text": "The ledger keeps every withdrawal open to dispute and names its carriers.", "refs": refs}
++
++
++def revise(store, artifact: dict) -> str:
++    status = book_prepare(store, 2, instruction="Reword the ledger's carriers.", targets=("inh-ledger",))
++    response = build_host_agent_response(HostAgentRequest(**status["request"]), json.dumps(artifact),
++                                         runtime="test", model="UNAVAILABLE").model_dump()
++    book_complete(store, 2, response)
++    return status["request"]["request_sha256"]
++
++
++def test_a_revision_request_carries_the_proposals_its_baseline_cites(tmp_path):
++    store = make_store(tmp_path)
++    ref = developed_with_creative_citation(store)
++    status = book_prepare(store, 2, instruction="Reword the ledger's carriers.", targets=("inh-ledger",))
++    packet = json.loads(status["request"]["user"])
++    assert [row["ref"] for row in packet["series_creative_proposals"]["proposals"]] == [ref]
++    assert status["request"]["settings"]["series_creative_proposals"] == [ref]
++
++
++def test_an_applied_revision_keeps_the_creative_lineage_and_reports_a_continued_citation(tmp_path):
++    store = make_store(tmp_path)
++    ref = developed_with_creative_citation(store)
++    artifact = book_artifact(2)
++    artifact["inherited"][0] = revised_ledger([{"kind": "series_node", "id": "eng_ledger"},
++                                               {"kind": "creative_proposal", "id": ref}])
++    sha = revise(store, artifact)
++    assert book_apply_review(store, 2, sha)["result"] == "applied"
++    record = json.loads((store.directory / "architecture" / "books" / "2" / "current.json").read_text(encoding="utf-8"))
++    assert record["series_creative_proposals"] == [ref]
++    assert record["lineage"][-1]["carried_lineage"] == [{"kind": "creative_proposal", "ref": ref, "state": "continued"}]
++
++
++def test_a_revision_that_drops_a_citation_records_it_as_released_without_judging_why(tmp_path):
++    store = make_store(tmp_path)
++    ref = developed_with_creative_citation(store)
++    artifact = book_artifact(2)
++    artifact["inherited"][0] = revised_ledger([{"kind": "series_node", "id": "eng_ledger"}])  # no longer cites the proposal
++    sha = revise(store, artifact)
++    assert book_apply_review(store, 2, sha)["result"] == "applied"
++    record = json.loads((store.directory / "architecture" / "books" / "2" / "current.json").read_text(encoding="utf-8"))
++    assert record["lineage"][-1]["carried_lineage"] == [{"kind": "creative_proposal", "ref": ref, "state": "released"}]
++    assert record["series_creative_proposals"] == [ref]

@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "H:\GithubRepositories\auteur\.worktrees\series-scale-inheritance\docs\qualification-evidence\series-scale-inheritance-20261128\tools\sw.py", line 157, in <module>
+    main(sys.argv[1:])
+    ~~~~^^^^^^^^^^^^^^
+  File "H:\GithubRepositories\auteur\.worktrees\series-scale-inheritance\docs\qualification-evidence\series-scale-inheritance-20261128\tools\sw.py", line 140, in main
+    view = book_complete(store_for(project), int(number), reply_for(load_prep(prep)["request"], answer))
+  File "H:\GithubRepositories\auteur\.worktrees\series-scale-inheritance\src\auteur\series\working_book_architecture.py", line 1105, in book_complete
+    return _complete_revision(store, book_number, base, sha, request, response)
+  File "H:\GithubRepositories\auteur\.worktrees\series-scale-inheritance\src\auteur\series\working_book_architecture.py", line 2676, in _complete_revision
+    _check_references(
+    ~~~~~~~~~~~~~~~~~^
+        candidate, series_view, set(packet["visible_source_ids"]), baseline=baseline,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        proposal_refs=proposal_refs, creative_refs=creative_refs, prior_refs=prior_refs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "H:\GithubRepositories\auteur\.worktrees\series-scale-inheritance\src\auteur\series\working_book_architecture.py", line 616, in _check_references
+    raise ValueError("; ".join(problems[:20]))
+ValueError: inh-reserved-place-origin: inherited claim marked derived is grounded only in agent-proposed Series material; mark it agent_proposed or cite the author's source; inh-shared-cost-debt: inherited claim marked derived is grounded only in agent-proposed Series material; mark it agent_proposed or cite the author's source; inh-open-entry: inherited claim marked derived is grounded only in agent-proposed Series material; mark it agent_proposed or cite the author's source
