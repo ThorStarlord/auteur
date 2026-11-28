@@ -433,3 +433,45 @@ Status: decided for the Series-scale increment on `feat/series-scale-development
 - Any new author working item (not a creative intention) changes the Series architecture's author-source fingerprint, so the architecture becomes stale. The Book develop route needs a Book source record, so an author who adds Book source after the architecture must re-prepare the architecture, and every synthesis evidenced by it becomes stale. This is the owner's intended behaviour, and it is recorded here rather than worked around.
 - The study placed its Book source records as creative-intention items (`intention_status: provisional`, group `book-N`). Intention items are excluded from the architecture's author-source fingerprint, so the architecture stayed current. The Book develop packet still reads them as its source. This is a provenance weakness: the owner treats a placeholder recorded as an intention as the Book's source, and the packet does not distinguish a placeholder from author writing. Recorded as an open gap; the study's placeholders say they are not author material.
 - The Series synthesis instruction named `schema_version (1)` while its contract requires `2`. Two of the three fresh agents reported the conflict and followed the contract (`schema_version` 2), and all three completed on first pass. The instruction is corrected in this increment (not in the stored requests, which keep their earlier wording).
+
+## 15. Cross-scale creative inheritance (decision recorded 2026-11-28, second Series-scale increment)
+
+### 15.1 Findings this increment answers
+
+- The Series construction's counter-gift token (d-CTG) reached no Book. The develop packet carried syntheses (placements and culmination statements), not the creative content of the construction. The creative substance was lost at the Series-to-Book boundary.
+- Books were developed in parallel, so no Book inherited an accepted earlier Book's record. Book 3 cannot be developed from Book 2 without a route for the accepted Book 2 record to reach it.
+- A Working Book revision drops its proposal lineage. `book_apply_review` rebuilds `current.json` from the review and keeps neither `series_proposals` nor `source_items` of the develop request, so an applied revision loses the citations its elements made to Series proposals. The revision request also refuses proposals.
+- A study placeholder is typed as author-directed: `CanvasItem.intention_status` is "author-directed", so the Book packet and the Series architecture both present a construction placeholder as author material.
+- The develop instruction names no `series_proposal` reference and states none of the four owner rules that refused the first-pass answers (author decisions are `derived` and `unresolved`; a conditional element cites its assumption or decision; every listed unresolved item is `unresolved`; a typed edge targets a Book element or Series node, never a Series question).
+
+### 15.2 Decisions (owner-level, inside the delegation envelope)
+
+**D1. Creative proposal set.** A Series-level construction is recorded as a `CreativeProposalSet` owned by the Series architecture (`series/creative_proposals.py`). Each proposal is one source-qualified creative proposal: an id, a short label, its statement, its artistic purpose, a placement (the synthesis placement union, reused), dependencies on other proposals in the same set, relationships, alternatives, future significance and unresolved assumptions. Each proposal records a `source` (the construction section it came from, and its label: `proposed`, `recorded`, `author-fixed` or `inferred`). The set's authority is `noncanonical_creative_proposal`. Proposals are stored as one immutable file per set, identified by the sha256 of its canonical JSON. A proposal is cited as `<set sha>#<proposal id>`.
+- Why not a synthesis: a synthesis is a judgement about placement and culmination; it has no field for artistic purpose, relationships or alternatives, and widening it would change the verdict schema that completed syntheses are stored under.
+- Why not Series architecture nodes: that would change the Series candidate's identity and stale every Book that was developed against it.
+- A Book develop names the proposal references it needs. The owner carries only those into the packet, so a Book does not receive the whole construction.
+
+**D2. Prior Book inheritance.** A develop request may name predecessor Books. Each one's accepted working record (`current.json` artifact) enters the packet as `prior_books`, labelled `accepted_noncanonical_working_record` and `not_realized_prose`, with the revision number and content sha256 of the record. A reference is `prior_book_element` with id `book-<n>#<element id>`. The owner refuses a completion whose predecessor has changed since the request was prepared (the develop request records each predecessor's content sha256).
+
+**D3. Placeholder provenance.** `CanvasItem` gains `source_authority: "operator_placeholder" | None`, serialized only when set, so every existing digest is unchanged. A placeholder:
+- is presented as `authority: operator_construction_placeholder`, never `author_directed_working_intention` and never author source;
+- is grounded as `operator_construction_placeholder` in the inherited-provenance projection, so a claim grounded only in it is not reported as `author_source`;
+- is excluded from the Series architecture's governing and intention sources, so adding a placeholder does not stale unrelated Series understanding;
+- may satisfy a Book's source requirement only when it is declared (`source_authority` on the item), and the packet says so.
+A change to a placeholder still changes the Book's own source fingerprint, so a Book stays honest about what it was built on.
+
+**D4. Develop instruction version 2.** `_BOOK_SYSTEM` is versioned. The version-1 text is kept as `_BOOK_SYSTEM_V1`, and new develop requests record `develop_instruction: 2` in their settings. Stored requests keep the text they were built with and are not rebound. Version 2 states the four owner rules, the `series_proposal`, `creative_proposal` and `prior_book_element` reference kinds, and the placeholder rule.
+
+**D5. Lineage through revision.** A revision packet carries the baseline's `series_proposals`, `creative_proposals` and `prior_books`, and its completion accepts the references they list. `book_apply_review` carries these keys and `source_items` forward, so an applied revision keeps them. A derived lineage projection, stored in the review and not in the artifact digest, classifies each proposal the baseline cited as `continued` (still cited), `released` (no element cites it now) or `introduced`. The owner cannot tell an accidental release from a deliberate replacement; it records `released` and leaves the judgement to the author's review.
+
+### 15.3 Identity and compatibility
+
+- Stored requests, responses and records are not rebound. A develop request without the new settings keeps its identity. A new develop request has a new identity because its system text changes.
+- The new reference kinds extend the output contract. Historical responses still validate under their stored contract.
+- The Series architecture's identity does not change: creative proposals are not Series nodes.
+
+### 15.4 Not decided here (recorded as open)
+
+- Whether a creative proposal ever becomes an author-adopted commitment. The owner keeps proposals noncanonical; adoption is an author action that this increment does not add.
+- Deliberate replacement as distinct from accidental release. The owner reports `released`; a stated reason in the instruction is the only current evidence of intent.
+- Relevance selection. The caller names the proposal references a Book needs; an automatic selector is not built.

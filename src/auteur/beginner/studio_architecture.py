@@ -411,10 +411,11 @@ def _intention_view(item, *, excerpt: bool = False) -> dict:
 
 
 def _creative_intentions(store: CanvasStore) -> list[dict]:
+    # A construction placeholder is never an author-directed intention (2026-11-28 provenance increment).
     return [
         _intention_view(item)
         for item in store.load().items
-        if item.intention_status is not None
+        if item.intention_status is not None and item.source_authority is None
     ]
 
 
@@ -431,13 +432,15 @@ def _source(
     if source_format not in (1, 2):
         raise ValueError("unsupported Studio working-source format")
     canvas = store.load()
+    # A construction placeholder belongs to one Book's working source, never to the Series architecture: adding one must
+    # not stale unrelated Series understanding (2026-11-28 provenance increment).
     intention_items = [
-        item for item in canvas.items if item.intention_status is not None
+        item for item in canvas.items if item.intention_status is not None and item.source_authority is None
     ]
     all_items = [
         item for item in canvas.items
         if item.id != "story-vision" and item.group != _PROVISIONAL_CONCEPT_GROUP
-        and item.intention_status is None
+        and item.intention_status is None and item.source_authority is None
     ]
     provisional_items = [
         item for item in canvas.items if item.group == _PROVISIONAL_CONCEPT_GROUP
@@ -540,7 +543,7 @@ def _dependency_parts(
     governing, scenes, downstream = [], {}, []
     for item in canvas.items:
         if (item.id == "story-vision" or item.group == _PROVISIONAL_CONCEPT_GROUP
-                or item.intention_status is not None):
+                or item.intention_status is not None or item.source_authority is not None):
             continue
         origin = item.proposal_origin
         if origin is not None and origin.source_kind == _REALIZATION_COPY_KIND:
