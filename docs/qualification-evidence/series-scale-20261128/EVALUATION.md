@@ -88,14 +88,14 @@ Reviewer: a fresh agent given the feature diff only (`critics/implementation-rev
 2. Medium, mixed grounding: **repaired.** An element that cites both an author source and a Series proposal now reports `author_source_and_series_synthesis_proposal` with `series_proposal_cited: true`. Test added.
 3. Medium, instruction versus validator: **repaired.** An existing_book stage with basis `proposed` is refused; an existing Book number above the declared horizon is refused; the instruction now says "a stage whose horizon is proposed_book" where it meant that, and states the existing_book rule. The Spring Ledger study's existing Books are 24 and 25, so the placement tests and the served test now declare a 25-Book horizon.
 4. Low, revision cannot keep a proposal citation: **not repaired.** A revision that keeps a `series_proposal` reference is refused loudly; no data is corrupted. Recorded as a limit.
-5. Low, horizon parsing: **repaired.** A non-numeric entry is passed unchanged so that the owner refuses it; the page no longer truncates `12.5` to 12.
+5. Low, horizon parsing: **repaired, then re-repaired.** The first repair passed a non-numeric entry to the owner. A focused re-review found that `1e400` parses to Infinity, which serialises to null and drops the horizon, and that a number input sanitises an overflowing entry to empty before the page reads it. The horizon field is now a text field, any non-finite entry is sent as typed, and a served test checks that the owner refuses `1e400` and that nothing is prepared without the declared horizon.
 6. Low, whitespace-only culmination with an origin: **repaired** (the page trims before it sends the origin).
 7. Low, follow-up culmination reachable only through the owner: **recorded, not changed.** The page sends no culmination on a follow-up (as in PR #656); the follow-up culmination path is owner-only. The test is renamed to say so.
 8. Low, proposal order: **repaired.** Proposals are sorted before the packet is built; a test checks that order does not change the request.
 9. Low, superseded syntheses as proposals: **repaired by labelling.** Each proposal reports `standing: current | superseded`, and a test checks both. A superseded synthesis is not refused, because a Book may legitimately be developed from it.
 10. Low, test names and assertions: **repaired.** Renamed the origin test to what it asserts; the not_recorded test now exercises the branch; the instruction test asserts exact sentences; a precondition asserts Book 25 is on record.
 
-After these repairs: L1 (see the run record below) and L2 (served synthesis suite, 7 tests) were re-run. The review was not re-run; its findings are dispositioned above, and the un-repaired items are the ones the record states.
+After these repairs: focused L1 (320 passed) and the served synthesis suite (8 passed) were re-run. A focused re-review of the repair commit (`critics/re-review-repair-commit.md`) found one disposition not as claimed (finding 5, now repaired as above) and no other defect. Items 4 and 7 are not repaired, and the record states them as limits.
 
 ## 11. What this increment does not establish
 

@@ -222,7 +222,8 @@
         section.appendChild(origin);
         var horizon = el('input', 'synthesis-horizon');
         horizon.id = 'synthesis-horizon-input';
-        horizon.type = 'number'; horizon.min = 1; horizon.max = 60; horizon.step = 1;
+        // A text field, not a number field: a number field sanitises an overflowing entry to empty, which would drop the horizon silently.
+        horizon.type = 'text'; horizon.inputMode = 'numeric'; horizon.maxLength = 3;
         horizon.value = view.horizonBooks;
         horizon.setAttribute('data-synthesis', 'horizon');
         horizon.addEventListener('input', function () { view.horizonBooks = horizon.value; });
@@ -290,7 +291,8 @@
       if (!text) return null;
       // Passed exactly as entered when it is not a number, so that the owner refuses it rather than the page truncating it.
       var entered = Number(text);
-      return isNaN(entered) ? text : entered;
+      // Infinity serialises to null, which would drop the horizon silently: any non-finite entry is sent as typed.
+      return isFinite(entered) ? entered : text;
     }
 
     function prepare() {

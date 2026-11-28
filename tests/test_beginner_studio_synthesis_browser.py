@@ -200,3 +200,16 @@ def test_the_served_page_declares_a_horizon_records_a_culmination_origin_and_sho
         assert "Not adopted." in text, "the page says that no owner has adopted the culmination"
         assert "Nothing is applied" in page.locator("#architecture-synthesis-status").inner_text()
     assert not [error for error in errors if error.strip()]
+
+
+def test_a_horizon_entry_that_is_not_a_finite_whole_number_is_refused_and_not_silently_dropped(browser, identified, tmp_path):
+    project = copy_of(identified, tmp_path)
+    with served_studio(browser, project) as (_server, page, errors):
+        open_panel(page)
+        page.locator(f'input[data-development="question:{COMPACT_QUESTION}"]').check()
+        page.locator('textarea[data-synthesis="question"]').fill(QUESTION)
+        page.locator('input[data-synthesis="horizon"]').fill("1e400")
+        page.locator('button[data-synthesis="prepare"]').click()
+        page.wait_for_selector("text=a declared Series horizon is from 1 to 60 Books", timeout=20000)
+        assert page.locator("textarea.synthesis-request").count() == 0, "nothing was prepared without the declared horizon"
+    assert not [error for error in errors if error.strip()]
