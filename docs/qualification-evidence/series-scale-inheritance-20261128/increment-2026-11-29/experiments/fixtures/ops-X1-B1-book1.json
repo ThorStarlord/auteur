@@ -1,0 +1,9 @@
+{
+  "remove": [
+    "eng-waiting-debt",
+    "unr-debt-due-season",
+    "sc-complicates-debt",
+    "lp-held-account-seeded"
+  ],
+  "log": "book1: withhold the waiting-debt record and its direct consequences"
+}

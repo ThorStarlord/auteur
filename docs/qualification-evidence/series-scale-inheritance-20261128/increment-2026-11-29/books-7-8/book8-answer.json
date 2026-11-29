@@ -1,0 +1,1169 @@
+{
+  "schema_version": 1,
+  "book_number": 8,
+  "title": "Book 8: The Far End of the Route (working)",
+  "function": {
+    "id": "fn-book-8",
+    "attribution": "agent_proposed",
+    "epistemic_status": "conditional",
+    "text": "Working function, an agent inference read from the Book 8 construction placeholder, which is operator construction material and not author material. The placeholder's promise is the far end of the route: the circuit asks the relay what its landing has received, and the keeper of the relay landing must decide whether knowledge of the absence can be given without becoming a claim. This Book's artistic job is to let the reader meet the absence through the people who stood between the communities and the drowned side, rather than through a voyage, a revelation or a reading of the token. Every earlier Book has had the absence turned into something the circuit can hold: a marked gap (Book 2), an open entry and a cairn (Book 3), three readings and a trade in claims (Book 5), a seat that cannot be given (Book 7). Book 8 asks whether there is any way to know something about the absence that does not become one of those holdings, a tally, a priced position or a reading. The placeholder gives as the Book's reason to exist that knowing costs a friendship's trust; this Book carries that as its working function. Its own question, choice and closure are complete inside Book 8 and do not wait on a later Book, and the placeholder gives no forecast, so none is made here.",
+    "refs": [
+      {"kind": "source_item", "id": "book-8-source"},
+      {"kind": "book_element", "id": "asm-placeholder-basis"},
+      {"kind": "series_node", "id": "thr-series-question"},
+      {"kind": "series_node", "id": "en-interpretation-opportunity"},
+      {"kind": "series_node", "id": "th-belonging-across-distance"},
+      {"kind": "series_node", "id": "tr-vanished-place"},
+      {"kind": "series_node", "id": "st-book-dual-question"}
+    ],
+    "question": "Can knowledge of the absence that has reached the far end of the route be given to anyone without becoming a claim, a tally or a priced position, and what does giving it cost the people who stand between?",
+    "pressure": "The Book 5 passage trade's claims on the island's last reported position were recorded but never adjudicated, and they revive on a rumour that the relay has contact. The Book 3 cairn's notation is said to match the unread token the relay returned in Book 2, which makes the token look like evidence without anyone reading it. The circuit therefore asks the relay, in public, what its landing has received. Any public answer would fix the landing as a point in a moving sea, which is exactly what the trade sells and what the communities that refuse prediction condemn; silence leaves the rumour to be read under the Book 5 readings as complicity, kinship or merchandise."
+  },
+  "inherited": [
+    {
+      "id": "inh-author-constraints",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Story Vision constraints carried into Book 8 as the author states them: the islands genuinely change geographical position; the migrations are not currently predictable by the communities; communities have developed social and cultural practices around the migrations; one inhabited island has failed to return when expected; the intended emotional experience includes wonder, warmth, belonging, consequential heroism and earned hope; the target is a twelve-Book series.",
+      "refs": [{"kind": "source_item", "id": "story-vision"}, {"kind": "series_node", "id": "wr-genuine-migration"}],
+      "interpretation": "Book 8 keeps these intact by making its disclosure carry no position, timing or reachability: what reaches the landing tells no one where anything is or will be, so nothing in this Book makes the migrations predictable."
+    },
+    {
+      "id": "inh-bond-customs",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "The Story Vision states that families maintain friendships across changing seas, and that traveling markets, seasonal celebrations, shared craftsmanship and acts of generosity help people sustain relationships even when familiar places become distant.",
+      "refs": [{"kind": "source_item", "id": "story-vision"}, {"kind": "series_node", "id": "en-bond-maintenance"}],
+      "interpretation": "In Book 8 the bond practice under test is the smallest one the Vision names: a friendship sustained across a changing sea, here the working friendship at the two ends of the carrier's route."
+    },
+    {
+      "id": "inh-earned-hope",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "The Story Vision asks for earned hope rather than predetermined victory, together with mystery, exploration and changing understandings of the world, and a growing sense of scale without abandoning intimate human concerns.",
+      "refs": [{"kind": "source_item", "id": "story-vision"}, {"kind": "series_node", "id": "rx-earned-hope"}, {"kind": "series_node", "id": "rx-scale-with-intimacy"}],
+      "interpretation": "Book 8 takes the widening of scale (something reaching the landing from the drowned side) and grounds it in two people and one trust, and it gives the Book's hope a cost that could have failed: the disclosure is kept, but only by spending trust."
+    },
+    {
+      "id": "inh-relay-reply",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 2 record has the relay, at the far end of the carrier's route, receive the gap's share of shared goods and return a small object in a notation no one in the Book reads. The reply answers the goods and carries no place, timing or account, and its sender is left open between people with contact and a community keeping its own gap. Book 8 inherits the object as unread and its sender as open. The placeholder calls it the unread token; this Book carries that as the Book 2 reply object under asm-token-working-identity, with the identity itself left open.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-2#eng-reply-turn"},
+        {"kind": "prior_book_element", "id": "book-2#ag-relay"},
+        {"kind": "prior_book_element", "id": "book-2#un-reply-sender"},
+        {"kind": "prior_book_element", "id": "book-7#un-counter-gift-identity"},
+        {"kind": "book_element", "id": "asm-prior-records"},
+        {"kind": "book_element", "id": "asm-token-working-identity"}
+      ]
+    },
+    {
+      "id": "inh-carrier-route",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 2 record has a carrier take the gap's share of shared goods to the relay along a route that exists only because the reach has changed, and pay a cost beyond what the hospitality ledger requires: the ledger requires only that goods are tallied. The carrier's payment has no due date and stays unclosed through Book 7. The Book 2 record holds the carrier route as a working change, so Book 8 carries it as a working condition and not as settled record.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-2#ag-carrier"},
+        {"kind": "prior_book_element", "id": "book-2#as-working-carrier-route"},
+        {"kind": "prior_book_element", "id": "book-2#un-book1-debt-due-season"},
+        {"kind": "prior_book_element", "id": "book-7#lr-held-debts-stand"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ]
+    },
+    {
+      "id": "inh-cairn-notation",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 3 record has the crew reach a cairn set by people who wait, in the drift zone where the missing island was last reported, and the cairn's inscription is in a tally notation that matches the counter-gift's notation according to the Book 3 placeholder. The reading of the notation is not given, and who set the cairn is not stated. Book 8's placeholder says only that the cairn notation is said to match the unread token, so this Book carries the match as a thing said in the circuit and not as a verified fact.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-3#eng-b3-notation"},
+        {"kind": "prior_book_element", "id": "book-3#lr-b3-notation-open"},
+        {"kind": "prior_book_element", "id": "book-3#un-b3-cairn-setters"},
+        {"kind": "book_element", "id": "asm-match-is-said"}
+      ]
+    },
+    {
+      "id": "inh-no-island-at-position",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 3 crossing found no island at the drift zone where it was last reported, and showed residues of past movement: the sea is known to have moved before, and the charts no longer hold the zone as fixed. Book 5 records that the passage trade sold claims over that last reported position although the Book 3 record finds no island there. Book 8 inherits a position that is sold, unverified and empty on the record.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-3#lr-b3-no-island-open"},
+        {"kind": "prior_book_element", "id": "book-3#sc-b3-changes-known-world"},
+        {"kind": "prior_book_element", "id": "book-3#lp-b3-closed-static-chart"},
+        {"kind": "prior_book_element", "id": "book-5#unr-trade-claims"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ]
+    },
+    {
+      "id": "inh-trade-claims",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 5 record has the Gathering condemn the passage-rights trade's conduct, while the claims it sold over the missing island's last reported position stay on record as entries that are not adjudicated. Later Books must answer, retire or sell them again. Book 5 keeps the trade a faction without a villain and names none. Book 8 inherits the claims as open and the trade as condemned but not dissolved.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-5#loc-trade-judgment"},
+        {"kind": "prior_book_element", "id": "book-5#loc-vacancy-claim"},
+        {"kind": "prior_book_element", "id": "book-5#cons-trade-claims"},
+        {"kind": "prior_book_element", "id": "book-5#unr-antagonist"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-psg"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ]
+    },
+    {
+      "id": "inh-reply-readings",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 5 record reads the Book 2 reply in three ways and adopts none: it comes from people with contact, so the window is a channel for answers; it comes from a community keeping its own gap, a counterpart to the held place; or it is a token the passage trade could claim as a title to the last reported position. Its notation is not read. Book 8 inherits all three readings as live and unchosen. The rumour that the relay has contact is reading one spoken aloud.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-5#eng-reply-readings"},
+        {"kind": "prior_book_element", "id": "book-5#unr-reply-readings"},
+        {"kind": "prior_book_element", "id": "book-5#asm-reply-readings"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ]
+    },
+    {
+      "id": "inh-prediction-refusal",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 5 record has communities keep the refusal of prediction as an ethic of the Gathering: they will not name where a neighbouring or missing island is or will be, and they refuse to sell a position as if it were known. Book 5 also puts on record one community's account of a past reckoning used to sell landing rights, with its evidence not recorded, and that account complicates the refusal. Book 8 inherits an ethic under which any statement that fixes a place is suspect.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-5#agt-prediction-refusers"},
+        {"kind": "prior_book_element", "id": "book-5#cons-reckoning-account"},
+        {"kind": "prior_book_element", "id": "book-5#asm-reckoning-account"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ]
+    },
+    {
+      "id": "inh-readings-parallel",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Books 5 and 7 keep three readings of the absence as parallel accounts (that the drift took the island, that someone took it, that its people chose to go) and adjudicate none. Book 7's placement of the rescued community settles belonging, not the meaning of the absence. Book 8 inherits the readings as parallel.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-5#loc-readings-open"},
+        {"kind": "prior_book_element", "id": "book-7#lr-readings-open"},
+        {"kind": "prior_book_element", "id": "book-7#sc-readings-preserved"}
+      ]
+    },
+    {
+      "id": "inh-placed-community",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 7 record places the community the Book 6 rescue brought out under a new name in the recitation of returns, beside a formal seat for the missing island that cannot be given, and the rescue entry closes. The community holds a reading that denies the absence any claim, and it accepted placement over the dissent of its elders, so it leaves Book 7 placed and divided. Book 7 treats it as not the missing island's people. Book 8 inherits the placed community as a member of the circuit that disagrees with the circuit's central observance and refuses that the absence is owed anything.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-7#tf-placement-closes"},
+        {"kind": "prior_book_element", "id": "book-7#ag-rescued-community"},
+        {"kind": "prior_book_element", "id": "book-7#lr-elders-dissent-open"},
+        {"kind": "prior_book_element", "id": "book-7#cost-reading-beside-seat"},
+        {"kind": "prior_book_element", "id": "book-7#asm-rescued-not-missing"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ]
+    },
+    {
+      "id": "inh-ledger-state",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The ledger reaches Book 8 with one closed debt, the Book 7 rescue entry met by placement, and with earlier costs carried forward unreversed: the Book 1 waiting debt, the Book 2 carrier's payment, the Book 4 held debts whose sunset is not voted, and the Book 6 crossing death, which carries no entry. Holding a debt open is now visible as a choice rather than a necessity. Book 8 inherits a ledger in which closure has a precedent and much is still open.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-7#sc-first-closed-debt"},
+        {"kind": "prior_book_element", "id": "book-7#sc-earlier-costs-kept"},
+        {"kind": "prior_book_element", "id": "book-7#sc-hold-open-complicated"},
+        {"kind": "prior_book_element", "id": "book-7#lr-death-unentered"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ]
+    },
+    {
+      "id": "inh-seat-and-gap",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 2 marked gap became in Book 7 a formal seat that cannot be given, read at every gathering for the island that did not return, and the recitation passed to a younger speaker. Book 8 inherits the seat as the circuit's standing form of the absence. The seat is the circuit's way of holding the absence by rule; the relay landing is a place where something of the absence may arrive without any rule.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-7#sc-seat-formalised"},
+        {"kind": "prior_book_element", "id": "book-7#lr-recitation-passes"},
+        {"kind": "prior_book_element", "id": "book-2#transform-kept-place"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ]
+    },
+    {
+      "id": "inh-drowned-water",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 7 record carries from Book 6 a crossing of the drowned water in which one crew member died, and a neighbouring island that shifted into the closed channel. Book 7 states that the channel stays closed through Book 7 and gives no cause for the shift. The Book 6 record itself is not in this packet. The placeholder's phrase the drowned side is carried here as the far side of that water, under asm-drowned-side-working, without identifying it with the missing island or its people.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-7#inh-crew-death"},
+        {"kind": "prior_book_element", "id": "book-7#inh-closed-channel"},
+        {"kind": "prior_book_element", "id": "book-7#lr-channel-closed"},
+        {"kind": "book_element", "id": "asm-drowned-side-working"}
+      ]
+    },
+    {
+      "id": "inh-alliance-claim",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 6 rescue proposal (creative proposal d-rsc) says the rescue makes possible an alliance on which Books 8 and 10 depend, and the Book 7 record keeps its placed community as one possible route to it, as a working claim with no record of those Books. Book 8 takes up the alliance as the placeholder states it: the placed community and the relay, both refusing lasting debt, form an alliance owed to no one. This Book makes of the proposal an alliance between two refusals of debt rather than an alliance bought by the rescue's generosity; it does not describe the proposal as already in the Book or as author-adopted.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rsc"},
+        {"kind": "prior_book_element", "id": "book-7#lp-alliance"},
+        {"kind": "prior_book_element", "id": "book-7#un-alliance"},
+        {"kind": "source_item", "id": "book-8-source"},
+        {"kind": "book_element", "id": "asm-placeholder-basis"}
+      ]
+    },
+    {
+      "id": "inh-cause-and-fate-open",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "No accepted record gives the cause of the non-return or of the shift that closed the channel, and no record decides the missing island's fate or whether its people survive, can be reached, or keep a record. Book 8 inherits cause and fate as withheld.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-7#inh-no-cause"},
+        {"kind": "prior_book_element", "id": "book-7#lr-fate-open"},
+        {"kind": "prior_book_element", "id": "book-5#unr-island-people-state"},
+        {"kind": "book_element", "id": "dec-fate"},
+        {"kind": "book_element", "id": "dec-explicability"},
+        {"kind": "series_question", "id": "q-missing-island-fate"}
+      ]
+    }
+  ],
+  "engines": [
+    {
+      "id": "eng-circuit-asks-relay",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Primary engine in Book form: the broken pattern reaches the far end of the route. For seven Books the relay has stood at the edge of the circuit's account, receiving the gap's goods and returning an unread answer. Now the circuit turns toward it and asks, as the placeholder states, what its landing has received. The question is asked because the absence has become something the circuit can trade in, and any answer will be measured against the claims, the readings and the refusal of prediction.",
+      "refs": [
+        {"kind": "source_item", "id": "book-8-source"},
+        {"kind": "series_node", "id": "en-unreturned-island"},
+        {"kind": "book_element", "id": "inh-relay-reply"},
+        {"kind": "book_element", "id": "asm-placeholder-basis"}
+      ],
+      "condition": "The relay's landing is the one place in the working record where something has come back from the direction of the absence (the Book 2 reply), and a rumour now says the relay has contact.",
+      "choice": "The circuit asks in public rather than waiting for the carrier's route to bring word.",
+      "consequence": "The relay is drawn from the far end of a route into the centre of the circuit's interpretive contest, and its keeper must answer, refuse or answer elsewhere.",
+      "changed_state": "The landing is no longer only a recipient of goods; it is a place the circuit believes may know something, whatever its keeper says.",
+      "new_possibility": "Knowledge about the absence may exist outside every account the circuit keeps."
+    },
+    {
+      "id": "eng-claims-revive",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Interpretation and opportunity in Book form: the Book 5 trade's unadjudicated claims on the last reported position revive on the rumour of contact, as the placeholder states. The claims were sold as fixed points in a moving sea; the Book 3 record found no island at that position. A landing with contact would be a better fixed point than an empty position, so the rumour does not only revive the old claims, it offers them a new object. Creative proposal d-psg places the trade's market back in Book 11; this Book does not adopt that placement and keeps the revival short of a restored market.",
+      "refs": [
+        {"kind": "source_item", "id": "book-8-source"},
+        {"kind": "book_element", "id": "inh-trade-claims"},
+        {"kind": "book_element", "id": "inh-no-island-at-position"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-psg"},
+        {"kind": "series_node", "id": "en-interpretation-opportunity"},
+        {"kind": "book_element", "id": "asm-placeholder-basis"},
+        {"kind": "book_element", "id": "asm-trade-no-villain"}
+      ],
+      "condition": "The claims stand on record unadjudicated, and the trade is condemned but its holders remain.",
+      "choice": null,
+      "consequence": "Any public word from the landing could be priced: a disclosure at the gathering would let the claims attach to the landing as a place where the absence can be reached.",
+      "changed_state": "At the Book's end the claims stay unpriced, because what is known is held outside the gathering, the ledger and the trade.",
+      "new_possibility": "The claims can later be answered or retired against a disclosure they could not price, or revived again if the disclosure breaks."
+    },
+    {
+      "id": "eng-notation-said-to-match",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Interpretation in Book form: the Book 3 cairn notation is said to match the unread token, as the placeholder states. The match makes the token look like evidence of contact without anyone reading it: if the people who set the cairn and the hand that made the token share a notation, the relay looks like a channel. The match is carried only as something said, and the token stays unread.",
+      "refs": [
+        {"kind": "source_item", "id": "book-8-source"},
+        {"kind": "book_element", "id": "inh-cairn-notation"},
+        {"kind": "book_element", "id": "inh-reply-readings"},
+        {"kind": "book_element", "id": "asm-match-is-said"},
+        {"kind": "series_node", "id": "tr-rival-interpretations"}
+      ],
+      "condition": "A notation no one reads appears in two places on the record, at the cairn and on the token.",
+      "choice": null,
+      "consequence": "Reading one of the Book 5 reply readings (people with contact) gains weight in the circuit without being tested, and the trade gains a reason to treat the token as a title.",
+      "changed_state": "The token is more valuable and more dangerous than before, and still unread.",
+      "new_possibility": "A later reading of the notation, which the Book 3 record places as a possibility for Book 9, would bear on the relay as well as on the cairn."
+    },
+    {
+      "id": "eng-knowledge-not-claim",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book's central mechanism: every channel the circuit has for knowledge turns knowledge into a holding. The ledger turns acts into tallies (Book 2's ledger tallies the carrier's goods). The trade turns readings into priced claims (Book 5). The Gathering's refusal of prediction treats any statement that fixes a place as a sale. The recitation turns belonging into an order of names (Book 7). So the keeper of the relay landing, holding a partial knowledge of what came to her landing, has no public channel through which it can pass as knowledge and not as a claim. The placeholder's question, whether knowledge of the absence can be given without becoming a claim, is this mechanism stated as a choice.",
+      "refs": [
+        {"kind": "source_item", "id": "book-8-source"},
+        {"kind": "prior_book_element", "id": "book-2#ag-carrier"},
+        {"kind": "book_element", "id": "inh-trade-claims"},
+        {"kind": "book_element", "id": "inh-prediction-refusal"},
+        {"kind": "book_element", "id": "inh-seat-and-gap"},
+        {"kind": "series_node", "id": "th-humility-of-understanding"},
+        {"kind": "book_element", "id": "asm-placeholder-basis"}
+      ],
+      "condition": "The circuit's institutions (ledger, trade, Gathering, recitation) are built to hold the absence, not to receive word of it.",
+      "choice": "Keep silence, disclose at the gathering, or disclose in trust to the carrier.",
+      "consequence": "Only a channel outside the institutions can carry the knowledge without converting it, and the only such channel at hand is the friendship along the route.",
+      "changed_state": "A knowing about the absence now exists that no institution holds.",
+      "new_possibility": "The Series gains a form of keeping that is neither a tally nor a claim: a disclosure held in trust."
+    },
+    {
+      "id": "eng-trust-as-channel",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Bond-keeping in Book form: the bond practice tested here is a friendship across the changed route, at the two ends of which stand the carrier and the keeper of the landing. Creative proposal rel-carrier-relay-route proposes their relationship as a wary respect between a giver who pays more than the bargain and a receiver who answers every gift at once to owe nothing. This Book adopts no relationship state from it; it makes of the proposal only the structural point that the route is the one bond in the record that runs to the far end, so it is the one bond that can carry what reaches the landing. Using it for a disclosure changes what the bond carries: no longer goods and a counter-gift, but a thing that cannot be given back.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#rel-carrier-relay-route"},
+        {"kind": "book_element", "id": "inh-carrier-route"},
+        {"kind": "book_element", "id": "inh-bond-customs"},
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_node", "id": "thr-practices-tested"},
+        {"kind": "book_element", "id": "asm-placeholder-basis"},
+        {"kind": "book_element", "id": "asm-names-from-placeholder"}
+      ],
+      "condition": "The route exists only because the reach changed, and the ledger books the carrier's side of it but no record makes the relay a party to the hospitality tallies.",
+      "choice": "The keeper discloses to the carrier in trust, outside the ledger.",
+      "consequence": "The bond becomes the container of a knowledge neither end can return or settle, which is a lasting obligation of a kind the ledger does not book.",
+      "changed_state": "The route carries something unbooked, and its continuation now matters to what the circuit does not know.",
+      "new_possibility": "A held disclosure is a candidate new action family for the bond engine, beyond reaching out, keeping faith and repairing; whether it meets the renewal test is for the owner to judge."
+    },
+    {
+      "id": "eng-carrier-refuses",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The carrier refuses to carry the disclosure to the gathering or to his own table, as the placeholder states. The carrier's whole role in the record is carrying: goods to the relay, the reply object home. This Book makes the refusal the inverse of that role. What he will not carry stays where it was given, at the far end of the route, held between two people. The placeholder gives no grounds for the refusal, and none are invented; un-carrier-grounds holds them open.",
+      "refs": [
+        {"kind": "source_item", "id": "book-8-source"},
+        {"kind": "prior_book_element", "id": "book-2#ag-carrier"},
+        {"kind": "prior_book_element", "id": "book-2#eng-reply-turn"},
+        {"kind": "book_element", "id": "asm-placeholder-basis"}
+      ],
+      "condition": "The carrier is the only person through whom the relay's knowledge could reach the circuit or a household.",
+      "choice": "He refuses to take it to the gathering or to his own table.",
+      "consequence": "The disclosure does not enter the gathering, the ledger, the trade or a household's reading; the claims cannot attach to it.",
+      "changed_state": "The disclosure is held, not circulated. Knowing is confined to the two ends of the route.",
+      "new_possibility": "A later Book can have the disclosure carried after all, kept, or broken by someone else."
+    },
+    {
+      "id": "eng-alliance-unowed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The placed community of Book 7 and the relay, both refusing lasting debt, form an alliance owed to no one, as the placeholder states. The placed community's reading denies the absence any claim; the relay, under creative proposal p-sefa, answers every gift at once so that no account stays open. This Book makes of these two refusals one shared position: a relation between parties that neither books what it gives nor holds the other in debt. Against a circuit whose belonging is recorded as tallies, held debts and an order of names, the alliance is a bond kept without an account. It is not a reunion, and it does not make either party a reader of the absence.",
+      "refs": [
+        {"kind": "source_item", "id": "book-8-source"},
+        {"kind": "book_element", "id": "inh-placed-community"},
+        {"kind": "book_element", "id": "inh-alliance-claim"},
+        {"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#p-sefa"},
+        {"kind": "series_node", "id": "th-belonging-across-distance"},
+        {"kind": "book_element", "id": "asm-placeholder-basis"},
+        {"kind": "book_element", "id": "asm-alliance-unentered"}
+      ],
+      "condition": "Two parties at the edges of the circuit refuse lasting debt, one by its reading and one by its practice.",
+      "choice": "They ally without entering the alliance in any ledger.",
+      "consequence": "The disclosure, the relay and the placed community stand together outside the circuit's accounts while remaining inside its geography.",
+      "changed_state": "The circuit contains an alliance its ledger cannot see and its trade cannot price.",
+      "new_possibility": "The alliance the Book 6 proposal says Books 8 and 10 depend on exists in a form that owes no one; Book 10's use of it is not designed here."
+    },
+    {
+      "id": "eng-route-lent",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Shifting proximity in Book form: the route between the carrier and the landing exists only because the reach changed, and the record already shows a channel closing (Books 6 and 7). Everything Book 8 holds in trust is held on a route the sea can unmake. The disclosure, the friendship and the alliance are all bound to a geography that is lent, not given.",
+      "refs": [
+        {"kind": "book_element", "id": "inh-carrier-route"},
+        {"kind": "book_element", "id": "inh-drowned-water"},
+        {"kind": "series_node", "id": "en-migration-uncertainty"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ],
+      "condition": "The migrations cannot be predicted, and the route depends on a reach that may change again.",
+      "choice": null,
+      "consequence": "No one can promise that the two people who hold the disclosure will be within reach of each other next season.",
+      "changed_state": "The held disclosure is fragile by geography as well as by trust.",
+      "new_possibility": "A later movement could close the route and leave the disclosure held at one end only."
+    }
+  ],
+  "agents": [
+    {
+      "id": "ag-landing-keeper",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "name": "Sefa Dunmore",
+      "name_source": {"kind": "source_item", "id": "book-8-source"},
+      "text": "The keeper of the relay landing, named in the placeholder, who must decide whether knowledge of the absence can be given without becoming a claim. Role: she stands in the Book 2 relay role at the far end of the carrier's route. Motive (working inference, role-level): answer what the circuit asks without making her landing a fixed point that the claims can price. Constraint: what she knows is partial; things came to her landing from the drowned side by hands she did not see, so she cannot name a sender, a position, a fate or a way to reach anyone, and she does not read the token. Creative proposal p-sefa offers a fuller person for this role; this Book adopts only the name the placeholder states and the role-level refusal of lasting debt the placeholder gives the relay, and creates no further identity.",
+      "refs": [
+        {"kind": "source_item", "id": "book-8-source"},
+        {"kind": "prior_book_element", "id": "book-2#ag-relay"},
+        {"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#p-sefa"},
+        {"kind": "book_element", "id": "asm-names-from-placeholder"}
+      ]
+    },
+    {
+      "id": "ag-carrier",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "name": "Maro Ithen",
+      "name_source": {"kind": "source_item", "id": "book-8-source"},
+      "text": "The carrier, named in the placeholder, to whom the disclosure is made in trust. Role: he stands in the Book 2 carrier role, taking goods along the changed route and bringing the reply object home. Motive (role-level): keep the route and what it carries his own act. Constraint: he is the only person who could take the disclosure to the gathering or to a household, and he refuses both, as the placeholder states. Creative proposal p-maro offers a fuller person for this role; this Book adopts only the name and the refusal the placeholder states, and creates no further identity.",
+      "refs": [
+        {"kind": "source_item", "id": "book-8-source"},
+        {"kind": "prior_book_element", "id": "book-2#ag-carrier"},
+        {"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#p-maro"},
+        {"kind": "book_element", "id": "asm-names-from-placeholder"}
+      ]
+    },
+    {
+      "id": "ag-relay-community",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The relay community, named by role, whose landing receives what comes along the route. Motive: keep out of anyone's lasting debt, as the placeholder's phrase both refusing lasting debt states. Constraint: it is not shown as a party to the hospitality ledger in any record, and whether it has contact with the missing island's people is not established; the rumour that it does is what draws it into the circuit.",
+      "refs": [
+        {"kind": "source_item", "id": "book-8-source"},
+        {"kind": "prior_book_element", "id": "book-2#ag-relay"},
+        {"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#rel-carrier-relay-route"},
+        {"kind": "book_element", "id": "asm-relay-outside-ledger"}
+      ]
+    },
+    {
+      "id": "ag-circuit",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The circuit and its gathering, as an institution, which asks the relay what its landing has received. Motive: know whether the rumour of contact is true, and keep the circuit's accounts of the absence (the seat, the readings, the ledger) answerable to what is known. Constraint: whatever it hears in public becomes a claim, a reading or a priced position; it has no way to receive knowledge that is not also a holding. Which body puts the question is not stated.",
+      "refs": [
+        {"kind": "source_item", "id": "book-8-source"},
+        {"kind": "prior_book_element", "id": "book-7#ag-gathering"},
+        {"kind": "book_element", "id": "asm-placeholder-basis"}
+      ]
+    },
+    {
+      "id": "ag-claim-holders",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The holders of the Book 5 passage-rights claims, a faction and not a villain. Motive: give their unadjudicated claims a value again, which a landing with contact would supply. Constraint: the Gathering condemned the trade's conduct, the Book 3 record finds no island at the position they sold, and the generosity customs make open exploitation costly.",
+      "refs": [
+        {"kind": "book_element", "id": "inh-trade-claims"},
+        {"kind": "prior_book_element", "id": "book-5#agt-vacancy-claimants"},
+        {"kind": "book_element", "id": "asm-trade-no-villain"}
+      ]
+    },
+    {
+      "id": "ag-prediction-refusers",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The communities that keep the refusal of prediction. Motive: refuse to let any place be named or sold as if its position were known. Constraint: a disclosure at the gathering would put them in the position of judging a statement that fixes the landing, after Book 5 left them weighing a past failed reckoning they cannot check.",
+      "refs": [
+        {"kind": "book_element", "id": "inh-prediction-refusal"},
+        {"kind": "prior_book_element", "id": "book-5#agt-prediction-refusers"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ]
+    },
+    {
+      "id": "ag-placed-community",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The community placed in the recitation in Book 7, named by role only. Motive: keep its own reading, which denies the absence any claim, and hold its belonging in the circuit without owing it. Constraint: it is divided by its elders' dissent, its own place is out of reach while the channel stays closed, and it is read each gathering beside a seat it does not believe in. In Book 8 it allies with the relay in a relation owed to no one.",
+      "refs": [
+        {"kind": "book_element", "id": "inh-placed-community"},
+        {"kind": "prior_book_element", "id": "book-7#ag-rescued-community"},
+        {"kind": "source_item", "id": "book-8-source"},
+        {"kind": "book_element", "id": "asm-placeholder-basis"}
+      ]
+    },
+    {
+      "id": "ag-unseen-hands",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whoever brought things to the landing from the drowned side. The placeholder states only that the keeper did not see their hands. Who they are, whether they are of the missing island, of the community that set the cairn, of the community stranded beyond the closed channel, or of no one known, is not stated and is not decided here.",
+      "refs": [
+        {"kind": "source_item", "id": "book-8-source"},
+        {"kind": "prior_book_element", "id": "book-3#ag-b3-cairn-setters"},
+        {"kind": "prior_book_element", "id": "book-2#un-reply-sender"}
+      ]
+    },
+    {
+      "id": "ag-absent-islanders",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The people of the island that did not return. They are not present in Book 8. The disclosure establishes nothing about them: whether they survive, can be reached or keep a record stays as open as the prior records hold it.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-7#ag-absent-islanders"},
+        {"kind": "prior_book_element", "id": "book-5#unr-island-people-state"},
+        {"kind": "series_question", "id": "q-missing-island-fate"}
+      ]
+    },
+    {
+      "id": "ag-households",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Families and households that maintain friendships across changing seas, through traveling markets, seasonal celebrations, shared craft and acts of generosity. Motive: keep relationships alive when familiar places become distant. Constraint: the distances are not predictable.",
+      "refs": [{"kind": "source_item", "id": "story-vision"}],
+      "interpretation": "In Book 8 households are where the disclosure does not go: the carrier refuses to bring it to his own table, so the household remains outside what is known at the landing."
+    }
+  ],
+  "choice": {
+    "id": "ch-disclosure",
+    "attribution": "agent_proposed",
+    "epistemic_status": "conditional",
+    "text": "The consequential choice, as the placeholder states it: the keeper of the relay landing, asked by the circuit what her landing has received, must decide whether and to whom to give a partial knowledge of the absence, when every public channel would turn it into a claim.",
+    "refs": [
+      {"kind": "source_item", "id": "book-8-source"},
+      {"kind": "series_node", "id": "rx-consequential-choice"},
+      {"kind": "book_element", "id": "asm-placeholder-basis"}
+    ],
+    "options": [
+      {
+        "id": "opt-keep-silence",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "text": "Keep silence. The landing stays unpriced, but the rumour of contact stands unanswered and the relay's silence is read under the Book 5 readings as complicity, kinship or merchandise, none of which its keeper controls. The claims may still attach to the landing by rumour alone.",
+        "refs": [{"kind": "book_element", "id": "inh-reply-readings"}, {"kind": "source_item", "id": "book-8-source"}]
+      },
+      {
+        "id": "opt-disclose-at-gathering",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "text": "Disclose at the gathering. The knowledge becomes public and the landing becomes a fixed point, as the placeholder puts it, pricing her landing: the claims attach to it, the communities that refuse prediction must judge it as a statement of position, and the knowledge enters the ledger and the readings as a holding.",
+        "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "inh-prediction-refusal"}, {"kind": "book_element", "id": "inh-trade-claims"}]
+      },
+      {
+        "id": "opt-disclose-in-trust",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "Disclose in trust to the carrier. The knowledge leaves the keeper but stays outside the gathering, the ledger and the trade, held by the one person who travels the route. This is the working choice the placeholder states.",
+        "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "eng-trust-as-channel"}, {"kind": "book_element", "id": "asm-placeholder-basis"}]
+      }
+    ],
+    "chosen_option_id": "opt-disclose-in-trust",
+    "costs_kept_visible": [
+      {
+        "id": "cost-trust-spent",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "Knowing costs a friendship's trust, as the placeholder states the Book's reason to exist. A friendship that ran on goods given and answered is made to hold something that can be neither given back nor settled. Whatever form the cost takes, the trust between the two ends of the route is now spent on carrying the absence, and it can be strained or broken by what it holds. The form of the cost is left open in un-trust-cost.",
+        "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "eng-trust-as-channel"}, {"kind": "book_element", "id": "asm-placeholder-basis"}, {"kind": "book_element", "id": "dec-darkness"}]
+      },
+      {
+        "id": "cost-account-opened",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "The relay refuses lasting debt, and a disclosure in trust is itself a lasting obligation: the one who receives it must keep it, and the one who gives it depends on that keeping. Creative proposal p-sefa proposes a keeper whose answer to the Book 2 goods opened exactly the open account she refuses; this Book makes of that proposal only its structural form at role level, a refusal of debt that can protect its knowledge only by opening a trust.",
+        "refs": [{"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#p-sefa"}, {"kind": "book_element", "id": "ag-relay-community"}, {"kind": "book_element", "id": "asm-relay-outside-ledger"}]
+      },
+      {
+        "id": "cost-rumour-unanswered",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "The circuit's public question receives no public answer. The rumour of contact stands, the readings keep their hold on the relay's silence, and the circuit is left knowing that it was not told.",
+        "refs": [{"kind": "book_element", "id": "ag-circuit"}, {"kind": "book_element", "id": "inh-reply-readings"}, {"kind": "book_element", "id": "asm-placeholder-basis"}]
+      },
+      {
+        "id": "cost-carrier-burden",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "The carrier, whose role is to carry, now holds a thing he refuses to carry: he goes home along the route with something he keeps from the gathering and from his own table. Creative proposal rel-ithen-table proposes a household argument about a kept place at that table; this Book stages no household and adopts no relationship from it, and keeps only the placeholder's statement that the disclosure does not reach his table.",
+        "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#rel-ithen-table"}, {"kind": "book_element", "id": "asm-placeholder-basis"}]
+      },
+      {
+        "id": "cost-claims-not-retired",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "The claims stay unpriced, but they are not answered or retired. Keeping the disclosure out of the gathering protects the landing from the trade without settling what the trade sold, so the open entries of Book 5 carry on.",
+        "refs": [{"kind": "book_element", "id": "inh-trade-claims"}, {"kind": "book_element", "id": "asm-prior-records"}]
+      },
+      {
+        "id": "cost-disputed-knowledge",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "The disclosure is partial and disputed, as the placeholder states. It cannot be checked: the keeper did not see the hands, and no one reads the token. Like the Book 5 reckoning account, it is a knowledge on the record of two people without evidence the circuit could weigh.",
+        "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "prior_book_element", "id": "book-5#cons-reckoning-account"}, {"kind": "book_element", "id": "asm-placeholder-basis"}]
+      }
+    ],
+    "transformation": {
+      "id": "tf-held-disclosure",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "By the Book's end there is a disclosure held outside the ledger and the trade, partial and disputed: things came to the landing from the drowned side by hands the keeper did not see. No sender, position, fate or reachability is established, and the token stays unread. The disclosure is held between the two ends of the route and goes no further, because the carrier refuses to carry it to the gathering or to his own table. The claims stay unpriced, and the placed community of Book 7 and the relay form an alliance owed to no one. The absence has been met, for the first time in the record, by people rather than by an institution, and the meeting cost a trust.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "asm-placeholder-basis"}, {"kind": "book_element", "id": "asm-disclosure-not-contact"}]
+    }
+  },
+  "local_resolution": [
+    {
+      "id": "lr-disclosure-made",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": true,
+      "text": "The Book's local question closes within Book 8: the keeper of the landing discloses in trust to the carrier, and the knowledge is given without becoming a claim. The closure is the Book's own and is proposed pending the author's decision on whether Books close their own local questions.",
+      "refs": [{"kind": "book_element", "id": "dec-book-autonomy"}, {"kind": "source_item", "id": "book-8-source"}, {"kind": "series_question", "id": "q-book-autonomy"}]
+    },
+    {
+      "id": "lr-carrier-refusal",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": true,
+      "text": "The carrier refuses to carry the disclosure to the gathering or to his own table, and the disclosure stays held between the two ends of the route.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "asm-placeholder-basis"}]
+    },
+    {
+      "id": "lr-claims-unpriced",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": true,
+      "text": "The revival of the claims fails within Book 8: the claims find nothing at the landing they can price, and they stay unpriced.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "asm-placeholder-basis"}]
+    },
+    {
+      "id": "lr-claims-unadjudicated",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false,
+      "text": "The claims themselves are not adjudicated, answered or retired. They stay on record as Book 5 left them.",
+      "refs": [{"kind": "book_element", "id": "inh-trade-claims"}, {"kind": "book_element", "id": "asm-prior-records"}]
+    },
+    {
+      "id": "lr-alliance-formed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": true,
+      "text": "The placed community and the relay form an alliance owed to no one, and the alliance carries no ledger entry.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "asm-alliance-unentered"}]
+    },
+    {
+      "id": "lr-token-unread",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false,
+      "text": "The token stays unread, and the said match with the cairn notation is neither confirmed nor refuted.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "asm-match-is-said"}]
+    },
+    {
+      "id": "lr-nothing-established",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false,
+      "text": "No sender, position, fate or reachability is established. The disclosure says that things came, not who sent them, where from in any chartable sense, what became of anyone, or whether anyone can be reached.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "asm-disclosure-not-contact"}, {"kind": "book_element", "id": "dec-fate"}, {"kind": "series_question", "id": "q-missing-island-fate"}]
+    },
+    {
+      "id": "lr-dispute-open",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false,
+      "text": "The disclosure stays partial and disputed at the Book's end. Who disputes it, and on what grounds, is not settled.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "asm-placeholder-basis"}]
+    },
+    {
+      "id": "lr-trust-open",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false,
+      "text": "What the disclosure has cost the trust between the two ends of the route is not closed. The trust holds the disclosure at the Book's end; whether it is strained, kept or later broken stays open, within the author's darkness decision.",
+      "refs": [{"kind": "book_element", "id": "dec-darkness"}, {"kind": "book_element", "id": "asm-darkness-held"}]
+    },
+    {
+      "id": "lr-readings-cause-open",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false,
+      "text": "The three readings stay parallel and no cause is given for the non-return. Things arriving from the drowned side by unseen hands fit more than one reading and adjudicate none.",
+      "refs": [{"kind": "book_element", "id": "inh-readings-parallel"}, {"kind": "book_element", "id": "dec-explicability"}, {"kind": "series_question", "id": "q-migration-explicability"}]
+    }
+  ],
+  "series_consequences": [
+    {
+      "id": "sc-held-disclosure",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes",
+      "text": "The Series gains a knowing about the absence that no institution holds. Every earlier form of the absence on the record is a holding (gap, entry, readings, claims, seat); after Book 8 there is also a disclosure held in trust, outside the ledger and the trade. Later Books inherit a knowledge that exists but is not on the record.",
+      "refs": [{"kind": "book_element", "id": "tf-held-disclosure"}, {"kind": "series_node", "id": "thr-series-question"}, {"kind": "book_element", "id": "asm-placeholder-basis"}]
+    },
+    {
+      "id": "sc-alliance-unowed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes",
+      "text": "The circuit contains an alliance owed to no one, between the placed community and the relay. Belonging in the Series has so far been recorded (tallies, held debts, an order of names); this alliance is a bond kept without any account, between two parties that refuse lasting debt.",
+      "refs": [{"kind": "book_element", "id": "eng-alliance-unowed"}, {"kind": "series_node", "id": "th-belonging-across-distance"}, {"kind": "book_element", "id": "asm-alliance-unentered"}]
+    },
+    {
+      "id": "sc-relay-drawn-in",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes",
+      "text": "The relay is no longer only the far end of a route. It has been asked in public, it is believed by some to have contact, and it is allied with a placed member of the circuit. Later Books inherit the relay as a party the circuit must reckon with.",
+      "refs": [{"kind": "book_element", "id": "eng-circuit-asks-relay"}, {"kind": "book_element", "id": "asm-placeholder-basis"}]
+    },
+    {
+      "id": "sc-readings-complicated",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "complicates",
+      "text": "The readings are complicated without being adjudicated. Something came from the drowned side by unseen hands: reading one (contact) gains a fragment that looks like fact, but the fragment fits a community keeping its own gap, or hands with no relation to the island, as well. Because the disclosure is held outside the circuit, the readings are argued without the fragment the relay holds.",
+      "refs": [{"kind": "book_element", "id": "inh-reply-readings"}, {"kind": "series_node", "id": "tr-rival-interpretations"}, {"kind": "book_element", "id": "asm-disclosure-not-contact"}]
+    },
+    {
+      "id": "sc-prediction-refusal-complicated",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "complicates",
+      "text": "The refusal of prediction is complicated: the one knowledge of the absence that reaches anyone in Book 8 is kept from the Gathering precisely so that it cannot be treated as a position. The ethic that protects the absence from being sold also keeps the circuit from knowing what its far end has received.",
+      "refs": [{"kind": "book_element", "id": "inh-prediction-refusal"}, {"kind": "series_node", "id": "th-humility-of-understanding"}, {"kind": "book_element", "id": "asm-prior-records"}]
+    },
+    {
+      "id": "sc-trust-carries-absence",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "complicates",
+      "text": "Warm belonging is complicated: a friendship is made to carry the absence, and its trust is the price. The bond engine gains a practice whose failure would not be a lost custom but a broken confidence.",
+      "refs": [{"kind": "book_element", "id": "cost-trust-spent"}, {"kind": "series_node", "id": "rx-warm-belonging"}, {"kind": "book_element", "id": "dec-darkness"}]
+    },
+    {
+      "id": "sc-claims-preserved",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "preserves",
+      "text": "The Book 5 claims are preserved as open entries: unpriced in Book 8, not answered or retired, so later Books still inherit them to answer, retire or sell again.",
+      "refs": [{"kind": "book_element", "id": "inh-trade-claims"}, {"kind": "book_element", "id": "asm-prior-records"}]
+    },
+    {
+      "id": "sc-fate-explanation-preserved",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "preserves",
+      "text": "The series question stays open: Book 8 decides neither the missing island's fate nor the cause of the migrations, and the disclosure is not an explanation. No sender, position, fate or reachability is established.",
+      "refs": [{"kind": "book_element", "id": "dec-fate"}, {"kind": "book_element", "id": "dec-explicability"}, {"kind": "series_question", "id": "q-missing-island-fate"}, {"kind": "series_question", "id": "q-migration-explicability"}]
+    },
+    {
+      "id": "sc-earlier-costs-kept",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "preserves",
+      "text": "Earlier costs carry forward unreversed: the Book 1 waiting debt, the Book 2 carrier's payment, the Book 3 lost boat and credit past its term, the Book 4 held debts, the Book 5 split custom and claims, the Book 6 crossing death with no entry, and the Book 7 division within the placed community.",
+      "refs": [{"kind": "book_element", "id": "inh-ledger-state"}, {"kind": "prior_book_element", "id": "book-3#sc-b3-preserves-costs"}, {"kind": "prior_book_element", "id": "book-7#sc-division-carried"}, {"kind": "book_element", "id": "asm-prior-records"}]
+    }
+  ],
+  "later_possibilities": [
+    {
+      "id": "lp-later-contact",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "A later contact, as the placeholder names it: the landing is now known to some as a place where things arrive from the drowned side, so a later Book can follow that arrival toward its source. Whether any contact is with the missing island's people depends on the fate decision.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "dec-fate"}]
+    },
+    {
+      "id": "lp-held-account",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "A held account, as the placeholder names it: the disclosure is a knowledge held for the absence outside the ledger, which a later Book could form into an account of what the communities owe the island, of the kind the Book 2 and Book 5 records leave possible. It is not formed here.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "prior_book_element", "id": "book-2#lp-held-account"}, {"kind": "prior_book_element", "id": "book-5#pos-held-account"}, {"kind": "book_element", "id": "asm-placeholder-basis"}]
+    },
+    {
+      "id": "lp-broken-trust",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "A broken trust, as the placeholder names it: the disclosure could be carried, sold or revealed against the keeper's wish, which would turn the held knowledge into exactly the claim it was kept from becoming. How dark that may be is the author's.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "dec-darkness"}]
+    },
+    {
+      "id": "lp-notation-reading",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "A later reading of the notation would now bear on the relay's landing as well as the cairn. The Book 3 record keeps a retrospective reading possible for Book 9 under its placeholder; creative proposal d-ctg proposes the token's meanings changing across later Books. Book 8 adopts neither and keeps the token unread.",
+      "refs": [{"kind": "prior_book_element", "id": "book-3#lp-b3-notation-retrodiction"}, {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"}, {"kind": "book_element", "id": "asm-match-is-said"}]
+    },
+    {
+      "id": "lp-alliance-later",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "The alliance owed to no one is available to later Books; the Book 6 rescue proposal says Book 10 also depends on an alliance. Book 10 is not designed here, and the alliance's use there is not presumed.",
+      "refs": [{"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rsc"}, {"kind": "book_element", "id": "asm-alliance-unentered"}]
+    },
+    {
+      "id": "lp-claims-answered",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "The claims can later be answered or retired against a knowledge they failed to price, or revived again if the disclosure becomes public.",
+      "refs": [{"kind": "book_element", "id": "inh-trade-claims"}, {"kind": "book_element", "id": "asm-prior-records"}]
+    },
+    {
+      "id": "lp-public-disclosure-closed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "closed",
+      "text": "A public disclosure at the gathering is closed as Book 8's outcome: the landing is not priced as a fixed point in this Book.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "asm-placeholder-basis"}]
+    },
+    {
+      "id": "lp-contact-settled-closed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "closed",
+      "text": "Reading Book 8 as establishing contact with the missing island's people, or their sender, position, fate or reachability, is closed: the disclosure establishes none of them.",
+      "refs": [{"kind": "book_element", "id": "asm-disclosure-not-contact"}]
+    },
+    {
+      "id": "lp-alliance-as-debt-closed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "closed",
+      "text": "Reading the alliance as a debt the placed community owes the relay, or the reverse, is closed: it is owed to no one.",
+      "refs": [{"kind": "book_element", "id": "asm-alliance-unentered"}]
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "asm-placeholder-basis",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Book 8 is developed from the Book 8 construction placeholder, the Story Vision, the Series architecture, the creative proposals listed in the packet and the accepted working records of Books 2, 3, 5 and 7. The placeholder is operator construction material, not author material; its statements are used as working inferences and never described as the author's words.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "source_item", "id": "story-vision"}],
+      "reversal": "An author-written Book 8 source, or a revised placeholder, that states a different question, choice or outcome replaces this basis, and every element conditional on it must be redeveloped."
+    },
+    {
+      "id": "asm-prior-records",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Books 2, 3, 5 and 7 are accepted noncanonical working records, inherited as recorded; an element they mark conditional or hypothetical stays so here. The Book 1, 4 and 6 records are not in the packet, so what they hold is carried only as the visible records state it.",
+      "refs": [{"kind": "prior_book_element", "id": "book-7#asm-prior-records"}, {"kind": "prior_book_element", "id": "book-5#asm-earlier-books"}],
+      "reversal": "The owner revises or withdraws an inherited element, or a Book 1, 4 or 6 record contradicts what the visible records say of it."
+    },
+    {
+      "id": "asm-names-from-placeholder",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The names Sefa Dunmore and Maro Ithen are used only because the Book 8 placeholder states them, for the keeper of the relay landing and the carrier. No further identity, history or relationship state is taken from creative proposals p-sefa, p-maro or rel-carrier-relay-route.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}],
+      "reversal": "The owner or author withdraws or changes the names, in which case the agents revert to the relay-keeper and carrier roles."
+    },
+    {
+      "id": "asm-token-working-identity",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The placeholder's unread token is read as the small object the relay returned in Book 2, for working purposes only, as Book 3 and Book 7 read the counter-gift. The identity is not established.",
+      "refs": [{"kind": "prior_book_element", "id": "book-3#asm-b3-counter-gift-working"}, {"kind": "prior_book_element", "id": "book-7#un-counter-gift-identity"}],
+      "reversal": "A record establishes that the token is a different object from the Book 2 reply object."
+    },
+    {
+      "id": "asm-match-is-said",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The match between the cairn notation and the token is carried as something said in the circuit, as the placeholder phrases it, and not as verified. No one in Book 8 reads either notation.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "prior_book_element", "id": "book-3#un-b3-notation-reading"}],
+      "reversal": "A reading of the notation in a later Book confirms or refutes the match."
+    },
+    {
+      "id": "asm-drowned-side-working",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The drowned side is read as the far side of the drowned water that Book 7 carries from Book 6, beyond the closed channel or the drowned routes. It is not identified with the missing island, its position, or its people.",
+      "refs": [{"kind": "prior_book_element", "id": "book-7#inh-crew-death"}, {"kind": "source_item", "id": "book-8-source"}],
+      "reversal": "A record or author source identifies the drowned side differently, for example with the island's last reported position."
+    },
+    {
+      "id": "asm-disclosure-not-contact",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The disclosure establishes no contact with the missing island's people and no sender, position, fate or reachability, as the placeholder states. It is a partial, disputed account that things came to the landing by unseen hands.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}],
+      "reversal": "The owner reads the disclosure as establishing contact, or a later record identifies who sent what came."
+    },
+    {
+      "id": "asm-relay-outside-ledger",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The relay is not a party to the hospitality ledger. No accepted record states that it is, and creative proposal rel-carrier-relay-route notes that the ledger books the carrier's side and not the relay's.",
+      "refs": [{"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#rel-carrier-relay-route"}, {"kind": "prior_book_element", "id": "book-2#ag-relay"}],
+      "reversal": "A record makes the relay a party to the hospitality tallies, in which case the disclosure cannot be held wholly outside the ledger."
+    },
+    {
+      "id": "asm-alliance-unentered",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The alliance owed to no one carries no ledger entry and no due season, and neither party is creditor or debtor in it.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}],
+      "reversal": "The keeping house or the gathering enters the alliance as an obligation, or either party claims the other owes it."
+    },
+    {
+      "id": "asm-trade-no-villain",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The revived claims are held by the Book 5 faction without a person-antagonist, as Book 5 keeps it; no villain is named.",
+      "refs": [{"kind": "prior_book_element", "id": "book-5#unr-antagonist"}],
+      "reversal": "The author decides that a person-antagonist stands behind the passage trade."
+    },
+    {
+      "id": "asm-darkness-held",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 8 adds no death, no broken community and no broken trust. The trust is spent and strained, not broken, within this Book.",
+      "refs": [{"kind": "book_element", "id": "dec-darkness"}, {"kind": "prior_book_element", "id": "book-7#asm-darkness-held"}],
+      "reversal": "The author's darkness decision calls for the trust to break within Book 8, or for a harsher cost to the keeper or the carrier."
+    },
+    {
+      "id": "asm-channel-state",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whether the channel that Book 7 keeps closed is still closed in Book 8 is not stated by the placeholder. Book 8 relies on neither state: the disclosure concerns arrivals at the landing, not a crossing.",
+      "refs": [{"kind": "prior_book_element", "id": "book-7#asm-channel-closed"}],
+      "reversal": null
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "alt-silence",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "The keeper keeps silence",
+      "text": "The keeper of the landing tells no one, and the Book ends with the rumour of contact unanswered and the relay's silence read under the three readings.",
+      "rationale": "Not taken because it leaves the Book's question unanswered by any act and lets the readings decide what the relay is; the placeholder's working choice is in trust.",
+      "refs": [{"kind": "book_element", "id": "opt-keep-silence"}]
+    },
+    {
+      "id": "alt-public-disclosure",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "The keeper discloses at the gathering",
+      "text": "The keeper discloses at the gathering, the landing is priced as a fixed point, and the claims attach to it.",
+      "rationale": "Not taken because it turns the Book into a second trade Book and spends the Book 5 condemnation; it remains available as the form a later broken trust could take.",
+      "refs": [{"kind": "book_element", "id": "opt-disclose-at-gathering"}]
+    },
+    {
+      "id": "alt-carrier-carries",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "The carrier takes the disclosure home or to the gathering",
+      "text": "The carrier accepts the disclosure and carries it to the gathering or to his household, so the knowledge circulates.",
+      "rationale": "Not taken because the placeholder has him refuse, and because carrying it would convert the trust back into a claim.",
+      "refs": [{"kind": "book_element", "id": "eng-carrier-refuses"}]
+    },
+    {
+      "id": "alt-contact-established",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "Book 8 decides that the relay has contact",
+      "text": "The disclosure establishes that the relay has contact with the missing island's people. Creative proposal p-sefa records that a checkpoint places such a decision at Book 8.",
+      "rationale": "Not taken because the placeholder states that no sender, position, fate or reachability is established, and the decision would bear on the author's fate question.",
+      "refs": [{"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#p-sefa"}]
+    },
+    {
+      "id": "alt-twin-token",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "A twin token reaches the landing",
+      "text": "Creative proposal d-ctg proposes that by Book 8 the token's meaning is half of a pair, with a twin token from stranded people. Book 8 would have the second token reach the landing.",
+      "rationale": "Not taken because the proposal's dependency is not in the packet and the placeholder keeps the token unread and singular.",
+      "refs": [{"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"}]
+    },
+    {
+      "id": "alt-partial-fate",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "A partial disclosure of position and fate",
+      "text": "As a proposal the Book 5 record cites places it, Book 8 discloses part of the island's position and fate.",
+      "rationale": "Not taken because the placeholder establishes neither, and fate is an author decision.",
+      "refs": [{"kind": "prior_book_element", "id": "book-5#loc-position-undisclosed"}]
+    },
+    {
+      "id": "alt-keeper-reads",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "The keeper can read part of the notation",
+      "text": "The keeper can read part of the token's notation and keeps it to herself, as an alternative creative proposal p-sefa lists and marks not adopted.",
+      "rationale": "Not taken because it would contradict the Book 2 record that no one reads the notation and would need a revision.",
+      "refs": [{"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#p-sefa"}, {"kind": "prior_book_element", "id": "book-2#eng-reply-turn"}]
+    },
+    {
+      "id": "alt-alliance-entered",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "The alliance is entered in the ledger",
+      "text": "The alliance between the placed community and the relay is entered as a mutual obligation with a due season.",
+      "rationale": "Not taken because both parties refuse lasting debt and the placeholder makes the alliance owed to no one.",
+      "refs": [{"kind": "book_element", "id": "eng-alliance-unowed"}]
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "un-placeholder-only",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "No author-written Book 8 source exists. The Book's specifics rest on an operator placeholder and prior working records, and none of it is author-established.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}]
+    },
+    {
+      "id": "un-what-came",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "What the things were that came to the landing from the drowned side, how many, and over what time, is not stated.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}]
+    },
+    {
+      "id": "un-drowned-side",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "What the drowned side is, and whether it is the far side of the Book 6 drowned water, is not stated. The working reading is asm-drowned-side-working.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}, {"kind": "book_element", "id": "asm-drowned-side-working"}]
+    },
+    {
+      "id": "un-unseen-hands",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whose hands brought the things, and whether they are those of the missing island's people, the cairn setters, the stranded community or others, is not stated.",
+      "refs": [{"kind": "book_element", "id": "ag-unseen-hands"}]
+    },
+    {
+      "id": "un-dispute",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The placeholder calls the disclosure disputed but does not say who disputes it (the carrier, the keeper herself, the relay community, or others who later hear of it) or on what grounds.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}]
+    },
+    {
+      "id": "un-rumour-source",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Where the rumour that the relay has contact begins, and who says the cairn notation matches the token, is not stated.",
+      "refs": [{"kind": "source_item", "id": "book-8-source"}]
+    },
+    {
+      "id": "un-who-asks",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Which body of the circuit asks the relay (the gathering, the keeping house, the claim holders or the communities that keep the seat), and where it asks, is not stated.",
+      "refs": [{"kind": "book_element", "id": "ag-circuit"}]
+    },
+    {
+      "id": "un-carrier-grounds",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Why the carrier refuses to carry the disclosure to the gathering or his own table is not stated, and no motive is invented.",
+      "refs": [{"kind": "book_element", "id": "eng-carrier-refuses"}]
+    },
+    {
+      "id": "un-trust-cost",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "What form the cost to the friendship's trust takes (a burden carried, a strain between the two, a confidence the carrier resents) is not stated by the placeholder.",
+      "refs": [{"kind": "book_element", "id": "cost-trust-spent"}]
+    },
+    {
+      "id": "un-alliance-terms",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "What the alliance owed to no one does, who agrees to it on each side, whether the placed community's dissenting elders join it, and whether it knows of the disclosure, is not stated.",
+      "refs": [{"kind": "book_element", "id": "eng-alliance-unowed"}, {"kind": "prior_book_element", "id": "book-7#un-elders-grounds"}]
+    },
+    {
+      "id": "un-relay-contact",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whether the relay community has contact with the missing island's people is not decided. Creative proposal p-sefa says a checkpoint places that decision at Book 8; the placeholder establishes no contact, and this Book does not make the decision.",
+      "refs": [{"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#p-sefa"}, {"kind": "series_question", "id": "q-missing-island-fate"}]
+    },
+    {
+      "id": "un-token-identity",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whether the placeholder's unread token is the Book 2 reply object is not established; the working identity is asm-token-working-identity.",
+      "refs": [{"kind": "prior_book_element", "id": "book-7#un-counter-gift-identity"}, {"kind": "book_element", "id": "asm-token-working-identity"}]
+    },
+    {
+      "id": "un-viewpoint-inside",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whether the keeper of the landing or the carrier is seen from inside depends on the viewpoint decision.",
+      "refs": [{"kind": "book_element", "id": "dec-viewpoint"}, {"kind": "series_question", "id": "q-viewpoint-organization"}]
+    },
+    {
+      "id": "un-renewal-judgement",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whether a disclosure held in trust counts as a renewed bond practice under the renewal test the Book 5 record sets is for the owner to judge.",
+      "refs": [{"kind": "prior_book_element", "id": "book-5#eng-bond-renewal"}, {"kind": "book_element", "id": "eng-trust-as-channel"}]
+    },
+    {
+      "id": "un-books-1-4-6",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The Book 1, 4 and 6 records are not in the packet; their content is known here only through what the Books 2, 3, 5 and 7 records say of it.",
+      "refs": [{"kind": "book_element", "id": "asm-prior-records"}]
+    }
+  ],
+  "open_author_decisions": [
+    {
+      "id": "dec-fate",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 0,
+      "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+      "text": "Series question 0: Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion? Book 8 depends on it for what any later contact could mean, and so for keeping the disclosure free of sender, fate and reachability.",
+      "refs": [{"kind": "series_node", "id": "thr-series-question"}]
+    },
+    {
+      "id": "dec-explicability",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 1,
+      "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+      "text": "Series question 1: How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious? Book 8 depends on it for giving no cause and for keeping the disclosure from counting as explanation.",
+      "refs": [{"kind": "series_node", "id": "g-mystery"}]
+    },
+    {
+      "id": "dec-viewpoint",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 2,
+      "series_question_sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc",
+      "text": "Series question 2: Does the author prefer a single central viewpoint, a small set of linked viewpoints, or a broad ensemble across communities? Book 8 depends on it for whether the keeper of the landing, the carrier or the circuit is seen from inside.",
+      "refs": [{"kind": "series_node", "id": "rx-scale-with-intimacy"}]
+    },
+    {
+      "id": "dec-book-autonomy",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 3,
+      "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626",
+      "text": "Series question 3: Should each Book resolve its own local question, or may some Books end on open turns of the series question? Book 8's local closure of the disclosure depends on it.",
+      "refs": [{"kind": "series_node", "id": "st-book-dual-question"}]
+    },
+    {
+      "id": "dec-darkness",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 4,
+      "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+      "text": "Series question 4: How dark may consequences become (lasting harm, deaths, broken communities) while keeping the warm, hopeful promise? Book 8 depends on it for how far the cost to the friendship's trust may go, and for a later broken trust.",
+      "refs": [{"kind": "series_node", "id": "rx-earned-hope"}]
+    }
+  ],
+  "typed_edges": [
+    {"id": "te-claims-pressure-choice", "source": "eng-claims-revive", "target": {"kind": "book_element", "id": "ch-disclosure"}, "dependency": "pressures", "function": "the revived claims make any public answer a priced position"},
+    {"id": "te-match-pressure-choice", "source": "eng-notation-said-to-match", "target": {"kind": "book_element", "id": "ch-disclosure"}, "dependency": "pressures", "function": "the said match makes the token look like evidence of contact"},
+    {"id": "te-ask-sets-up-choice", "source": "eng-circuit-asks-relay", "target": {"kind": "book_element", "id": "ch-disclosure"}, "dependency": "sets_up", "function": "the circuit's public question forces the keeper's decision"},
+    {"id": "te-mechanism-sets-up-trust", "source": "eng-knowledge-not-claim", "target": {"kind": "book_element", "id": "opt-disclose-in-trust"}, "dependency": "sets_up", "function": "every institutional channel converts knowledge, leaving only the trust"},
+    {"id": "te-trust-transforms-bond", "source": "eng-trust-as-channel", "target": {"kind": "series_node", "id": "en-bond-maintenance"}, "dependency": "transforms", "function": "a friendship becomes the container of a disclosure"},
+    {"id": "te-refusal-pays-trust", "source": "eng-carrier-refuses", "target": {"kind": "book_element", "id": "tf-held-disclosure"}, "dependency": "sets_up", "function": "the refusal keeps the disclosure held at the route's ends"},
+    {"id": "te-held-pays-unpriced", "source": "tf-held-disclosure", "target": {"kind": "book_element", "id": "lr-claims-unpriced"}, "dependency": "pays_off", "function": "a held disclosure leaves the claims nothing to price"},
+    {"id": "te-placed-sets-up-alliance", "source": "inh-placed-community", "target": {"kind": "book_element", "id": "eng-alliance-unowed"}, "dependency": "sets_up", "function": "the placed community's refusal of claim is one half of the alliance"},
+    {"id": "te-alliance-pays-claim", "source": "eng-alliance-unowed", "target": {"kind": "book_element", "id": "inh-alliance-claim"}, "dependency": "pays_off", "function": "gives the Book 6 alliance claim a working form owed to no one"},
+    {"id": "te-alliance-contradicts-ledger", "source": "sc-alliance-unowed", "target": {"kind": "book_element", "id": "inh-ledger-state"}, "dependency": "contradicts", "function": "a bond kept without an account against a circuit that records belonging"},
+    {"id": "te-trust-cost-depends-darkness", "source": "cost-trust-spent", "target": {"kind": "book_element", "id": "dec-darkness"}, "dependency": "depends_on", "function": "how far the trust may be strained is the author's"},
+    {"id": "te-account-opened-contradicts-refusal", "source": "cost-account-opened", "target": {"kind": "book_element", "id": "ag-relay-community"}, "dependency": "contradicts", "function": "a refusal of lasting debt protects its knowledge only by opening a trust"},
+    {"id": "te-refusers-pressure-public", "source": "inh-prediction-refusal", "target": {"kind": "book_element", "id": "opt-disclose-at-gathering"}, "dependency": "pressures", "function": "a public disclosure would be judged as naming a position"},
+    {"id": "te-reply-sets-up-ask", "source": "inh-relay-reply", "target": {"kind": "book_element", "id": "eng-circuit-asks-relay"}, "dependency": "sets_up", "function": "the Book 2 reply is why the circuit thinks the landing knows something"},
+    {"id": "te-cairn-sets-up-match", "source": "inh-cairn-notation", "target": {"kind": "book_element", "id": "eng-notation-said-to-match"}, "dependency": "sets_up", "function": "the cairn's notation is the second appearance the match depends on"},
+    {"id": "te-readings-complicated", "source": "sc-readings-complicated", "target": {"kind": "series_node", "id": "tr-rival-interpretations"}, "dependency": "pressures", "function": "a fact-shaped fragment presses the readings without settling them"},
+    {"id": "te-held-sets-up-contact", "source": "tf-held-disclosure", "target": {"kind": "book_element", "id": "lp-later-contact"}, "dependency": "sets_up", "function": "the landing is now known as a place where things arrive"},
+    {"id": "te-held-sets-up-account", "source": "tf-held-disclosure", "target": {"kind": "book_element", "id": "lp-held-account"}, "dependency": "sets_up", "function": "a knowledge held for the absence outside the ledger"},
+    {"id": "te-trust-sets-up-broken", "source": "cost-trust-spent", "target": {"kind": "book_element", "id": "lp-broken-trust"}, "dependency": "sets_up", "function": "a spent trust can later break"},
+    {"id": "te-route-pressures-held", "source": "eng-route-lent", "target": {"kind": "book_element", "id": "tf-held-disclosure"}, "dependency": "pressures", "function": "what is held in trust is held on a route the sea can unmake"},
+    {"id": "te-held-series-question", "source": "sc-held-disclosure", "target": {"kind": "series_node", "id": "thr-series-question"}, "dependency": "transforms", "function": "the absence is met by people, not only held by institutions"},
+    {"id": "te-fate-depends", "source": "lr-nothing-established", "target": {"kind": "book_element", "id": "dec-fate"}, "dependency": "depends_on", "function": "no fate or reachability is established pending the author"}
+  ]
+}

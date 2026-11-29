@@ -1,0 +1,21 @@
+##### BOOK 1 CHOICE BLOCK (complete): ch-first-response | chosen_option_id=opt-share-the-cost
+  text: The first decision the communities face when the expected return fails: keep the customs as they are, share the cost of keeping faith with the absent island, or claim the vacated place. The choice is made before the cause is known, so it commits the communities without full understanding.
+  transformation: {"id": "tf-observance-to-debt", "text": "Sharing turns an observance into an obligation with a cost on record. The custom of return now carries a debt the communities must honor or renegotiate, and that record carries forward into later Books rather than resetting at the end of this one.", "refs": [{"kind": "book_element", "id": "dec-viewpoint"}, {"kind": "series_node", "id": "thr-practices-tested"}], "provenance": null, "attribution": "agent_proposed", "epistemic_status": "conditional", "interpretation": null}
+  - option opt-keep-the-custom: Keep the customs as they are: perform the observances for the absent island and wait for its return, changing nothing.  [agent_proposed hypothetical]
+  - option opt-share-the-cost: Share the cost of waiting: pool stores and labor so that the households who keep ties with the absent island are not left to carry the absence alone, though no one knows whether the island will return.  [agent_proposed conditional]
+  - option opt-claim-the-gap: Claim the vacated place: take the absent island's standing, grounds or market slot for one's own community while the island is away.  [agent_proposed hypothetical]
+  - cost cost-thinner-margin: The pooled stores leave each sharing household a thinner margin for its own needs.
+  - cost cost-unanswered-waiting: Sharing commits the communities to a waiting that may buy nothing, because the choice is made before anyone knows whether the island's people can be reached.
+  - cost cost-options-left-open: The options not taken stay in circulation. Keeping the custom leaves the vacancy to others, and claiming the gap gives others a model to follow.
+
+##### BOOK 2 CHOICE BLOCK (complete): choice-kept-place | chosen_option_id=opt-marked-gap
+  text: The communities decide what the island's customary place means in the gathering season after its expected return has passed.
+  transformation: {"id": "transform-kept-place", "text": "By the end of the Book the island's customary place has changed from an expectation into a marked gap the communities keep. That marked gap is the form later Books can inherit, reframe or give up.", "refs": [{"kind": "series_node", "id": "en-bond-maintenance"}, {"kind": "series_node", "id": "thr-practices-tested"}, {"kind": "series_node", "id": "rx-consequential-choice"}], "provenance": null, "attribution": "agent_proposed", "epistemic_status": "asserted", "interpretation": null}
+  - option opt-hold-expectation: Hold the expectation: perform the custom as before and reserve the island's place as if it returns within its cycle.  [agent_proposed hypothetical]
+  - option opt-reassign-place: Reassign the place: give the island's customary role to a neighbouring community or to the traveling market.  [agent_proposed hypothetical]
+  - option opt-divide-readings: Divide by reading: each community keeps the custom its own reading implies, so the gatherings stop being shared.  [agent_proposed hypothetical]
+  - option opt-marked-gap: Keep a marked gap: perform the custom with the island's place held open and named as not known to be returning, shared by every community that reserved it.  [agent_proposed asserted]
+  - cost cost-shared-space: The held gap takes a seat and a share of goods from gatherings that other communities might use, so shared generosity is spent on an absence.
+  - cost cost-expectation-thins: Because the place is no longer expected back on schedule, the rite that assumed a return loses some of its certainty, and the gathering feels smaller to some of the communities that keep it.
+  - cost cost-reading-contest: A marked gap can be read by others as a claim on the place or as a sign of weakness, so the choice itself can be contested in public.
+

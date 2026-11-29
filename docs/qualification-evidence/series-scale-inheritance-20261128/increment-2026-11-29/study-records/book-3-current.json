@@ -1,0 +1,1924 @@
+{
+  "book_number": 3,
+  "request_sha256": "629bc5d86f312c7f718a117f0f3957faacbd25d5ba2c323df14b3702e1f8303e",
+  "series_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+  "source_sha256": "fd8bc4f42ad1764a7b9c7b5edea38865909d411d344d68bb990ad11ad88ac545",
+  "series_nodes": {
+    "en-bond-maintenance": "f174e251bcbf6a7e2accddde728f8a66597c851192dced57fd019e1176e831e8",
+    "en-interpretation-opportunity": "b8702dc8652e03bd786306c1b7f016fa668b5e564c1aa50dba8f4df49560cf2b",
+    "en-migration-uncertainty": "d78911163d792107b48d540a19cb0f86454e8ed685b11ad40be4f3955aca05e2",
+    "en-unreturned-island": "830952f528f2718f1a6d45e0a6796997f1b66359adf12e38f6a3ba43d46561c7",
+    "g-exploration-adventure": "b9e6b51d29fa7609074328851fe7217bde5aeff8db979734270566983f2672ae",
+    "rx-consequential-choice": "4987c2306f16e10038b0f5e19ba6981a219e3df6e572d01bffaacd42673faadd",
+    "rx-earned-hope": "78a6ef728091ded1f7139194fef821e9bcd9853b425aa130f2c0f8b18a011c6b",
+    "rx-warm-belonging": "9867e2999a0e326773a7764bbe0e617ad89a7a7383bb29700a95cbcd224aaa70",
+    "th-belonging-across-distance": "14b4cd49574fc74f4d45b16f268bb80042937e359e2bcea89bdb03bf310223c6",
+    "thr-series-question": "7972580e5f0e661a146b1ffd5ed54c93827130f0575d7b6a0528259f464fe196",
+    "tr-voyage-beyond-routes": "b9fade58503d1323b0862b5f4172607cda000115bebc9c876909c8b8b9a7fe33",
+    "wr-genuine-migration": "83d9471f9d8814c0dc669bf2e96da0e357a81265ba3656fc4dc981f4014565c3"
+  },
+  "content_sha256": "8b9d155072d809cf48005f158f41f3c9f91ae9d52fa08e50ac24251592130caa",
+  "authority": "working_noncanonical",
+  "artifact": {
+    "schema_version": 1,
+    "book_number": 3,
+    "title": "Book 3: The Drift Zone (working title)",
+    "function": {
+      "id": "fn-book-3",
+      "text": "Artistic function: Book 3 takes the Series beyond the familiar migration cycle, so that the scale of the sea and the cost of crossing it are felt as the Book's own matter. The construction placeholder states that its promise is a voyage beyond known routes into the drift zone where the missing island was last reported, and that its reason to exist is the scale of the sea and the cost of crossing it, not a clue plot. This Book works from that statement as its own inference, not as author material. The voyage proposal (creative proposal d-voy) places a crossing at Book 3; this Book takes it up as a working proposal. It is not already in the Book and is not author-adopted.",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "g-exploration-adventure"
+        },
+        {
+          "kind": "series_node",
+          "id": "tr-voyage-beyond-routes"
+        },
+        {
+          "kind": "series_node",
+          "id": "en-unreturned-island"
+        },
+        {
+          "kind": "source_item",
+          "id": "book-3-source"
+        },
+        {
+          "kind": "creative_proposal",
+          "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-voy"
+        },
+        {
+          "kind": "prior_book_element",
+          "id": "book-2#lp-voyage"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "interpretation": null,
+      "question": "What does crossing beyond known routes cost, and what does the sea show about its own movement?",
+      "pressure": "The crew sails on credit drawn from the ledger, the season limit is fixed, and the drift zone is where the missing island was last reported, so the crossing carries the unanswered absence into the sea."
+    },
+    "inherited": [
+      {
+        "id": "inh-author-constraints-b3",
+        "text": "Story Vision constraints carried into Book 3 as stated: islands genuinely change position; migrations are not currently predictable to the communities; communities have developed social and cultural practices around the migrations; one inhabited island has failed to return when expected; the intended experience combines wonder, warmth, belonging, consequential heroism and earned hope; the target is a twelve-Book series.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "story-vision"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": "Book 3 keeps each constraint as stated. Because migrations stay unpredictable to the communities, this Book does not supply a forecast of where any island will be, and the crossing is shown as a search through unpredictability rather than as a solved route."
+      },
+      {
+        "id": "inh-regularity-b3",
+        "text": "Every inhabited island known to the communities has eventually reappeared within its expected migration cycle. This year one inhabited island does not return when expected.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "story-vision"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": "Book 3 treats the non-return as real and does not reopen whether the regularity held. The break stands as the Story Vision states it, and no part of this Book treats it as a counting error."
+      },
+      {
+        "id": "inh-scale-intimacy-b3",
+        "text": "The intended experience includes mystery, exploration and changing understandings of the world, together with a growing sense of scale without abandoning intimate human concerns.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "story-vision"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": "Scale in this Book is measured by what the widening costs the people who keep bonds across distance, not by the size of the map alone. Any widening here has to return to intimate concerns rather than replace them."
+      },
+      {
+        "id": "inh-kept-place-b3",
+        "text": "Book 3 does not depend on the Book 2 record of the marked gap, and it does not inherit the marked gap as a staged condition. No event, choice, cost or closure in this Book uses it, so the citations to Book 2's transform-kept-place and sc-costs-carry-forward records are released here: the first is used by no Book 3 element that stages an event, and the second is applied where Book 3 preserves its own costs (sc-b3-preserves-costs). A later reading of the cairn against a marked gap stays a possibility (lp-b3-cairn-marked-place), and this element claims no inherited place.",
+        "refs": [],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null
+      },
+      {
+        "id": "inh-open-entry-b3",
+        "text": "Inherited open entry: at the close of Book 1 the absence is entered in the accounts as an open entry that records neither the cause of the absence nor the fate of the island's people. The construction placeholder states that this Book inherits the open entry. The Book 1 record holds that registration as hypothetical, and the Book 2 record restates it as hypothetical and carries it as unresolved, so this Book depends on the working basis in asm-b3-open-entry-from-book1. The entry proposal (creative proposal d-isl) places the entry at the close of the first Book; this Book takes it up as a working proposal, not as material already in the Book.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "asm-b3-open-entry-from-book1"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#lr-absence-open-entry"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#inh-open-entry"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#un-book1-open-entry"
+          },
+          {
+            "kind": "creative_proposal",
+            "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-isl"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null
+      },
+      {
+        "id": "inh-shared-debt-b3",
+        "text": "Inherited shared-cost debt: Book 1 records the waiting's cost as a debt in the hospitality ledger, carried forward unreversed, with the communities as holder. The record states no due season, and this Book sets none.",
+        "refs": [
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#eng-waiting-debt"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#unr-debt-due-season"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#inh-shared-cost-debt"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null
+      },
+      {
+        "id": "inh-counter-gift-b3",
+        "text": "Inherited counter-gift: the construction placeholder states that this Book inherits the counter-gift and its notation. The packet does not identify the counter-gift. Book 2's relay returns a small object in a notation no one in the Book reads, which is the nearest recorded object. The inquiry proposal (creative proposal d-inq) lists the counter-gift and its notation among its relationships, so this Book takes the inquiry's tokens as the point where the inheritance meets it. The inheritance depends on the working reading in asm-b3-counter-gift-working.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "asm-b3-counter-gift-working"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#eng-reply-turn"
+          },
+          {
+            "kind": "creative_proposal",
+            "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-inq"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null
+      }
+    ],
+    "engines": [
+      {
+        "id": "eng-b3-primary-break",
+        "text": "Primary engine in Book form: the crew continues toward the drift zone where the missing island was last reported, past the fixed season limit, to reach the cairn. The construction placeholder states that the local outcome is that the cairn is found and that no island is there, and that the crew loses a boat in continuing. This Book carries the break into a place, so the absence is tested at its last reported location and not only against its expected cycle. The voyage proposal (creative proposal d-voy) places a crossing into the drift zone at Book 3; this Book takes it up as a working proposal.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "en-unreturned-island"
+          },
+          {
+            "kind": "series_node",
+            "id": "tr-voyage-beyond-routes"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          },
+          {
+            "kind": "creative_proposal",
+            "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-voy"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#lp-single-miscount-closed"
+          },
+          {
+            "kind": "book_element",
+            "id": "ch-b3-season-limit"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-b3-viewpoint"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-b3-explicability"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-b3-fate"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "condition": "The crew continues toward the drift zone where the missing island was last reported, past the fixed season limit.",
+        "choice": "Continue past the season limit to reach the cairn.",
+        "consequence": "The crossing reaches the cairn, finds no island at the place where it was last reported, and costs the crew a boat.",
+        "changed_state": "The absence has been tested at its last reported place and the island is not there. The break stands, and its cause and fate are not given.",
+        "new_possibility": "The cairn's setters may be read as witnesses to the absence if the viewpoint decision admits them."
+      },
+      {
+        "id": "eng-b3-residues",
+        "text": "Shifting proximity in Book form: the construction placeholder states that the drift has left residues, including reefs that were channels, a closed passage, and a cairn set by people who wait. Reach across the crossing is therefore not the reach the charts would give. The residues are retrospective evidence that the sea has moved before, and the drift leaves residues across seasons. Under the revised assumption this Book builds on the overnight shift that Book 1 stages (book-1#eng-neighbour-shift) and does not begin shifting proximity: the residues carry the Book 1 change across seasons. The Book 2 synthesis placement of proximity from Book 3 (book-2#sc-proximity-tested) is released, because that placement no longer applies to this Book. The drift proposal (creative proposal d-drf) records that each shift leaves residues such as drowned routes and abandoned landings, and this Book engages that record as a working proposal.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "asm-b3-proximity-from-book3"
+          },
+          {
+            "kind": "series_node",
+            "id": "en-migration-uncertainty"
+          },
+          {
+            "kind": "series_node",
+            "id": "tr-voyage-beyond-routes"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          },
+          {
+            "kind": "creative_proposal",
+            "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-drf"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#asm-drift-shift"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#eng-neighbour-shift"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "condition": "The drift has left residues across the crossing: reefs where channels were, a closed passage, and a cairn set by people who wait.",
+        "choice": null,
+        "consequence": "Known routes no longer match the sea. Where a channel was charted there is now a reef, so the crew's route follows the residues and not the old reach.",
+        "changed_state": "The sea is known to have moved before. The residues are evidence of movement across seasons, not an explanation of the non-return.",
+        "new_possibility": null
+      },
+      {
+        "id": "eng-b3-ledger-credit",
+        "text": "Bond-keeping in Book form: the crew sails on credit drawn from the ledger, and the season limit is fixed. The obligation the ledger carries therefore goes past the known routes with the crew. The placeholder does not say whether the credit is settled on return or renegotiated, so this Book does not decide it. Book 2's record states that the earliest bond strain is tested at Books 2 to 4 under one synthesis; this crossing is one place that test could land, not a decision of it. The working record has no earlier case of a ledger credit running past a fixed term.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "en-bond-maintenance"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#eng-waiting-debt"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#sc-placement-conditions"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "condition": "The crew sails on credit drawn from the ledger, and the season limit is fixed.",
+        "choice": null,
+        "consequence": "Credit runs past its fixed term when the crew continues, so the ledger's obligation is carried into the sea.",
+        "changed_state": "A ledger obligation now runs beyond the known routes, and its settlement falls to the crew's return, which the record does not yet specify.",
+        "new_possibility": null
+      },
+      {
+        "id": "eng-b3-notation",
+        "text": "Interpretation and opportunity in Book form: the cairn's inscription is in a tally notation that matches the counter-gift's notation, according to the construction placeholder. This Book makes that notation possible as something the Series can return to. The placeholder states that the notation serves retrodiction in Book 9; this Book does not design that use, and the reading of the notation is not given here. The inquiry proposal (creative proposal d-inq) relates the inquiry to the counter-gift and its notation, and the voyage proposal (creative proposal d-voy) states that its notation makes a later retrospective reading possible. Both are engaged as working proposals.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "asm-b3-counter-gift-working"
+          },
+          {
+            "kind": "series_node",
+            "id": "en-interpretation-opportunity"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          },
+          {
+            "kind": "creative_proposal",
+            "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-inq"
+          },
+          {
+            "kind": "creative_proposal",
+            "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-voy"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#eng-reply-turn"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "condition": "The cairn's inscription is in a tally notation that matches the counter-gift's notation.",
+        "choice": null,
+        "consequence": "The crossing supplies a token whose notation matches the counter-gift's, a possible link between the voyage and an earlier exchange whose reading is still not given.",
+        "changed_state": "A tally notation is made possible in Book 3, and its retrospective use is placed at Book 9 by the placeholder rather than designed here.",
+        "new_possibility": null
+      }
+    ],
+    "agents": [
+      {
+        "id": "ag-b3-crew",
+        "text": "The crew of the crossing, a role and not a named character. Motive: reach the cairn in the drift zone where the missing island was last reported, which the construction placeholder names as the consequential choice. Constraints: the crew sails on credit drawn from the ledger, the season limit is fixed, and the crossing costs a boat.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          },
+          {
+            "kind": "series_node",
+            "id": "g-exploration-adventure"
+          },
+          {
+            "kind": "book_element",
+            "id": "eng-b3-ledger-credit"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "name": null,
+        "name_source": null
+      },
+      {
+        "id": "ag-b3-ledger",
+        "text": "The ledger as an institution: the account from which the crew draws credit. Motive: keep obligations tallied. Constraint in this Book: Book 2's record states that the ledger requires only that goods are tallied, so the ledger carries credit and records it. Whether this is the hospitality ledger in which Book 1 records the waiting's debt is the working basis in asm-b3-ledger-identity, and it is unresolved.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "asm-b3-ledger-identity"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#ag-carrier"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#eng-waiting-debt"
+          },
+          {
+            "kind": "series_node",
+            "id": "en-bond-maintenance"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "name": null,
+        "name_source": null
+      },
+      {
+        "id": "ag-b3-cairn-setters",
+        "text": "The people who set the cairn and wait, as the construction placeholder describes them. Motive: not stated; the placeholder says only that they wait. Constraint: their community and their relation to the island's people are not stated. Whether they are the absent island's people is unresolved, and it depends on the viewpoint organisation the author chooses.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          },
+          {
+            "kind": "series_node",
+            "id": "th-belonging-across-distance"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-b3-viewpoint"
+          },
+          {
+            "kind": "series_question",
+            "id": "q-viewpoint-organization",
+            "series_question_index": 2,
+            "series_question_sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc",
+            "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#ag-absent-islanders"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null,
+        "name": null,
+        "name_source": null
+      },
+      {
+        "id": "ag-b3-absent-people",
+        "text": "The island's own people, who are presented in this Book neither as lost nor as safe. They receive no viewpoint here, and the Book 1 and Book 2 records hold the same condition open. Whether the crossing reaches any trace of them depends on the viewpoint and fate decisions, which this Book does not make.",
+        "refs": [
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#ag-absent-islanders"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#ag-absent-island-people"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-b3-viewpoint"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-b3-fate"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null,
+        "name": null,
+        "name_source": null
+      }
+    ],
+    "choice": {
+      "id": "ch-b3-season-limit",
+      "text": "The consequential choice of Book 3 is whether the crew continues past the fixed season limit toward the cairn, with its debts still drawn on the ledger.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "book-3-source"
+        },
+        {
+          "kind": "series_node",
+          "id": "rx-consequential-choice"
+        },
+        {
+          "kind": "series_node",
+          "id": "en-unreturned-island"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "interpretation": null,
+      "options": [
+        {
+          "id": "opt-b3-continue",
+          "text": "Continue past the season limit to reach the cairn.",
+          "refs": [
+            {
+              "kind": "source_item",
+              "id": "book-3-source"
+            }
+          ],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "asserted",
+          "interpretation": null
+        },
+        {
+          "id": "opt-b3-turn-back",
+          "text": "Turn back at the season limit: the cairn stays unreached, the boats and credit stay within their term, and no residue is read.",
+          "refs": [],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "hypothetical",
+          "interpretation": null
+        },
+        {
+          "id": "opt-b3-return-next-season",
+          "text": "Return in a later season with fresh credit, when the residues may have moved again and the drift zone can be read against a new season limit.",
+          "refs": [],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "hypothetical",
+          "interpretation": null
+        }
+      ],
+      "chosen_option_id": "opt-b3-continue",
+      "costs_kept_visible": [
+        {
+          "id": "cost-b3-lost-boat",
+          "text": "The crossing costs a boat. The placeholder does not say how that loss is settled against the crew's credit.",
+          "refs": [
+            {
+              "kind": "source_item",
+              "id": "book-3-source"
+            },
+            {
+              "kind": "book_element",
+              "id": "un-b3-lost-boat-settlement"
+            }
+          ],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "asserted",
+          "interpretation": null
+        },
+        {
+          "id": "cost-b3-past-term",
+          "text": "Continuing past the season limit runs the crew's credit past its term. The debt stays on the ledger after the crossing, and the record does not say when it falls due. The ceiling on how hard such costs may fall is an open author question.",
+          "refs": [
+            {
+              "kind": "source_item",
+              "id": "book-3-source"
+            },
+            {
+              "kind": "book_element",
+              "id": "eng-b3-ledger-credit"
+            },
+            {
+              "kind": "series_question",
+              "id": "q-darkness-ceiling",
+              "series_question_index": 4,
+              "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+              "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+            },
+            {
+              "kind": "book_element",
+              "id": "dec-b3-darkness"
+            }
+          ],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "conditional",
+          "interpretation": null
+        }
+      ],
+      "transformation": {
+        "id": "transform-b3-widened-world",
+        "text": "By the end of the Book the known world is wider and the sea is known to have moved before, so the charts no longer hold the drift zone as fixed.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          },
+          {
+            "kind": "series_node",
+            "id": "en-migration-uncertainty"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null
+      }
+    },
+    "local_resolution": [
+      {
+        "id": "lr-b3-cairn-reached",
+        "text": "The local question of the crossing, whether the crew reaches the cairn past the season limit, is answered: it is reached, at the cost of a boat. This closure is local to Book 3, and it holds only if the author decides that this Book may resolve its own question.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "dec-b3-book-autonomy"
+          },
+          {
+            "kind": "book_element",
+            "id": "ch-b3-season-limit"
+          },
+          {
+            "kind": "series_question",
+            "id": "q-book-autonomy",
+            "series_question_index": 3,
+            "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626",
+            "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "closure": true
+      },
+      {
+        "id": "lr-b3-no-island-open",
+        "text": "No island is found at the drift zone where it was last reported. The Book does not close what that means: the island may have moved beyond the zone, may never have been there, or may be lost. The cause and the fate stay open.",
+        "refs": [
+          {
+            "kind": "series_question",
+            "id": "q-missing-island-fate",
+            "series_question_index": 0,
+            "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+            "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+          },
+          {
+            "kind": "series_question",
+            "id": "q-migration-explicability",
+            "series_question_index": 1,
+            "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+            "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-b3-fate"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-b3-explicability"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "closure": false
+      },
+      {
+        "id": "lr-b3-open-entry-tested",
+        "text": "The crossing tests the open entry that Book 1 is said to register (creative proposal d-isl). The entry stays open: it records neither the cause nor the fate. This is not closed, and it holds only on the Book 1 registration.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "asm-b3-open-entry-from-book1"
+          },
+          {
+            "kind": "creative_proposal",
+            "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-isl"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "closure": false
+      },
+      {
+        "id": "lr-b3-notation-open",
+        "text": "The reading of the tally notation is not closed. The inscription matches the counter-gift's notation according to the placeholder, but its reading is not given in Book 3, and it holds only on the working reading of the counter-gift.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "asm-b3-counter-gift-working"
+          },
+          {
+            "kind": "book_element",
+            "id": "eng-b3-notation"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "closure": false
+      }
+    ],
+    "series_consequences": [
+      {
+        "id": "sc-b3-changes-known-world",
+        "text": "Book 3 changes the charts: the known world is wider, and the communities' routes now meet a sea known to have moved before. Later Books inherit the wider map as a fact of the working record, not as a forecast.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#lp-voyage"
+          },
+          {
+            "kind": "series_node",
+            "id": "g-exploration-adventure"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "kind": "changes"
+      },
+      {
+        "id": "sc-b3-changes-evidence",
+        "text": "Book 3 is the first Book in the working record that shows residues of past movement. The drift proposal (creative proposal d-drf) records residues of each shift, and this Book supplies the first. That evidence is retrospective and does not dissolve the break: the non-return still stands as Book 1 left it, and the residues do not say why the island did not return.",
+        "refs": [
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#lp-single-miscount-closed"
+          },
+          {
+            "kind": "series_question",
+            "id": "q-migration-explicability",
+            "series_question_index": 1,
+            "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+            "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+          },
+          {
+            "kind": "creative_proposal",
+            "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-drf"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-b3-explicability"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "kind": "changes"
+      },
+      {
+        "id": "sc-b3-preserves-open-entry",
+        "text": "Preserves the open entry for the island: the crossing tests the entry under the entry proposal (creative proposal d-isl) and leaves its account unstated. The fate of the island stays a live series question. This consequence depends on the Book 1 registration of the open entry.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "asm-b3-open-entry-from-book1"
+          },
+          {
+            "kind": "creative_proposal",
+            "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-isl"
+          },
+          {
+            "kind": "series_question",
+            "id": "q-missing-island-fate",
+            "series_question_index": 0,
+            "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+            "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "kind": "preserves"
+      },
+      {
+        "id": "sc-b3-preserves-costs",
+        "text": "Preserves the costs: the lost boat and the credit past its term are carried forward unreversed. Any reversal waits until understanding changes in a later Book, as the Book 2 record states for costs under its synthesis.",
+        "refs": [
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#sc-costs-carry-forward"
+          },
+          {
+            "kind": "book_element",
+            "id": "cost-b3-lost-boat"
+          },
+          {
+            "kind": "book_element",
+            "id": "cost-b3-past-term"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "kind": "preserves"
+      },
+      {
+        "id": "sc-b3-complicates-debt",
+        "text": "Complicates the ledger's warmth: if the crew's credit is drawn from the same ledger in which the waiting's debt stands, the overrun adds to a debt the communities already hold. If it is a separate account, the two debts stay apart. This consequence holds only on the working reading of the ledger.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "asm-b3-ledger-identity"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#eng-waiting-debt"
+          },
+          {
+            "kind": "series_node",
+            "id": "rx-warm-belonging"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "kind": "complicates"
+      },
+      {
+        "id": "sc-b3-complicates-proximity",
+        "text": "Complicates the proximity record: the residues are a second reach-changing condition after the Book 1 overnight shift, and the one reach change registered in Book 2. Under the revised assumption this Book carries the Book 1 change forward and does not begin it. The synthesis-3 placement that begins shifting proximity at Book 3 is therefore not followed in this revision, and the owner decides whether to move it. The Book 1 record's placement conflict (book-1#unr-drift-placement-conflict) is resolved for this Book only; the synthesis placement remains for the owner.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "asm-b3-proximity-from-book3"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#unr-drift-placement-conflict"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#sc-proximity-tested"
+          },
+          {
+            "kind": "series_node",
+            "id": "en-migration-uncertainty"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "kind": "complicates"
+      },
+      {
+        "id": "sc-b3-preserves-question",
+        "text": "Preserves the series question: what happened, what it means and what the communities owe the island and its people all remain live. The crossing answers none of them, and it leaves the migrations' explicability and the island's fate to the author.",
+        "refs": [
+          {
+            "kind": "series_question",
+            "id": "q-missing-island-fate",
+            "series_question_index": 0,
+            "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+            "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+          },
+          {
+            "kind": "series_question",
+            "id": "q-migration-explicability",
+            "series_question_index": 1,
+            "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+            "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+          },
+          {
+            "kind": "series_node",
+            "id": "thr-series-question"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-b3-explicability"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-b3-fate"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "kind": "preserves"
+      }
+    ],
+    "later_possibilities": [
+      {
+        "id": "lp-b3-notation-retrodiction",
+        "text": "The tally notation makes a later retrospective reading possible, which the construction placeholder places in Book 9, and the voyage proposal (creative proposal d-voy) states the same use. Book 9 is not designed here, and the possibility holds only as far as the counter-gift working reading holds.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "asm-b3-counter-gift-working"
+          },
+          {
+            "kind": "book_element",
+            "id": "eng-b3-notation"
+          },
+          {
+            "kind": "creative_proposal",
+            "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-voy"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "kind": "enabled"
+      },
+      {
+        "id": "lp-b3-cairn-marked-place",
+        "text": "The cairn set by people who wait can later be read against Book 2's marked gap. Whether the cairn's setters and the communities keeping a marked gap are the same people is unresolved, so this is a possibility and not a link.",
+        "refs": [
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#transform-kept-place"
+          },
+          {
+            "kind": "book_element",
+            "id": "ag-b3-cairn-setters"
+          },
+          {
+            "kind": "series_node",
+            "id": "th-belonging-across-distance"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "kind": "enabled"
+      },
+      {
+        "id": "lp-b3-witness-record",
+        "text": "If the viewpoint decision admits the island's people or the cairn's setters, a later Book can carry the cairn as their record of waiting and set it against the held account that Book 2 keeps open. This possibility depends on that decision.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "dec-b3-viewpoint"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#lp-stranded-record"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "kind": "enabled"
+      },
+      {
+        "id": "lp-b3-closed-static-chart",
+        "text": "Closed: later Books cannot present the drift zone as an unchanging chart. The drift proposal (creative proposal d-drf) records residues of each shift, and the residues here record past movement, so a later Book that treats the zone as fixed must explain the residues rather than leave them out.",
+        "refs": [
+          {
+            "kind": "creative_proposal",
+            "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-drf"
+          },
+          {
+            "kind": "series_node",
+            "id": "en-migration-uncertainty"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "kind": "closed"
+      }
+    ],
+    "assumptions": [
+      {
+        "id": "asm-b3-placeholder-basis",
+        "text": "No author-written Book 3 source exists. This Book develops its working content from the construction placeholder, the Series architecture, the Book 1 and Book 2 records and four creative proposals. Every element grounded in the placeholder is attributed agent_proposed.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "reversal": "An author-written Book 3 source replaces the placeholder, and each element grounded in the placeholder is then re-read against that source."
+      },
+      {
+        "id": "asm-b3-open-entry-from-book1",
+        "text": "The open entry that Book 1 is said to register at its close is taken as the account this Book inherits, although the Book 1 record holds that registration as hypothetical.",
+        "refs": [
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#lr-absence-open-entry"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#un-book1-open-entry"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "reversal": "If Book 1 does not register the open entry at its close, this Book has no entry for the crossing to test, and the open-entry elements (inh-open-entry-b3, lr-b3-open-entry-tested, sc-b3-preserves-open-entry) are withdrawn."
+      },
+      {
+        "id": "asm-b3-proximity-from-book3",
+        "text": "Changed condition for this revision, resolving the contradiction in favour of the accepted record: shifting proximity first changes in Book 1, in the overnight shift of a neighbouring island that Book 1 stages (book-1#eng-neighbour-shift). This Book builds on that change and does not claim to begin it; its residues extend the Book 1 change across seasons. The Book 1 record holds the shift as hypothetical and records its conflict with the shifting-proximity placements (book-1#unr-drift-placement-conflict). The Book 2 citation to the synthesis-3 placement that begins shifting proximity at Book 3 (book-2#sc-proximity-tested) is released here, because this Book no longer begins proximity at Book 3.",
+        "refs": [
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#eng-neighbour-shift"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#asm-drift-shift"
+          },
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#unr-drift-placement-conflict"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "reversal": "If Book 1 does not stage the overnight shift (book-1#eng-neighbour-shift stays hypothetical or is withdrawn), this Book has no earlier proximity change to build on. The condition this replaces is the Book 2 record's statement that shifting proximity begins at Book 3 under the synthesis-3 placement; under that condition the residues would begin the change here, and eng-b3-residues and sc-b3-complicates-proximity would be reframed."
+      },
+      {
+        "id": "asm-b3-ledger-identity",
+        "text": "The ledger from which the crew draws credit is treated as the hospitality ledger in which Book 1 records the waiting's debt, with the communities as holder. The placeholder says only the ledger, so this is a working identity and not a stated fact.",
+        "refs": [
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#eng-waiting-debt"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "reversal": "If the crew's credit is drawn from a separate account, the two debts have separate holders and carry-forwards, and sc-b3-complicates-debt is withdrawn."
+      },
+      {
+        "id": "asm-b3-counter-gift-working",
+        "text": "For the notation link only, this Book reads the placeholder's counter-gift as the small object that Book 2's relay returns. It does not claim that the Book 2 notation is the tally notation.",
+        "refs": [
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#eng-reply-turn"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "reversal": "If the counter-gift is a different object, or the Book 2 reply's notation is not the tally notation, the notation link and the Book 9 retrospective placement are withdrawn."
+      },
+      {
+        "id": "asm-b3-residues-not-cause",
+        "text": "The residues are read as evidence that the sea has moved before, not as an explanation of the non-return. This Book does not explain the break, which stands as Book 1 closed the miscount option.",
+        "refs": [
+          {
+            "kind": "prior_book_element",
+            "id": "book-1#lp-single-miscount-closed"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-b3-explicability"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "reversal": "If the owner decides the residues explain the non-return, the break's status changes and this Book's residue evidence must be reframed as explanation."
+      }
+    ],
+    "alternatives": [
+      {
+        "id": "alt-b3-turn-back",
+        "text": "The crew turns back at the season limit, so the cairn is not reached and no residue is read.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "opt-b3-turn-back"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "interpretation": null,
+        "title": "Turn back at the season limit",
+        "status": "hypothetical",
+        "rationale": "Keeps the crew's margin within the fixed term and leaves the open entry without a new test. That lowers the crossing's cost but leaves the scale of the sea unfelt.",
+        "responsibility": "in_service"
+      },
+      {
+        "id": "alt-b3-island-viewpoint",
+        "text": "The crossing is shown from the viewpoint of the island's people at the cairn, which would make the voyage reciprocal.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "dec-b3-viewpoint"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "interpretation": null,
+        "title": "Show the crossing from the island's people",
+        "status": "hypothetical",
+        "rationale": "Would test the viewpoint decision directly, but the packet gives no content for that viewpoint, so it would add material the author has not established.",
+        "responsibility": "in_service"
+      },
+      {
+        "id": "alt-b3-open-turn-notation",
+        "text": "The Book ends on the cairn's notation as an open turn, rather than on the local closure of the crossing.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "dec-b3-book-autonomy"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "interpretation": null,
+        "title": "End on the unread notation",
+        "status": "hypothetical",
+        "rationale": "Would test the book-autonomy decision and keep the notation unread for its later use, at the cost of leaving the crossing's local question open.",
+        "responsibility": "in_service"
+      }
+    ],
+    "unresolved": [
+      {
+        "id": "un-b3-no-author-source",
+        "text": "No author-written Book 3 source exists. The only Book 3 source is the construction placeholder, which is not author material, so no element is attributed to the author from it.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "book-3-source"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "un-b3-season-limit",
+        "text": "The length of the season limit and the season it falls in are not stated, so the cost of going past it cannot be measured in this Book.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "ch-b3-season-limit"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "un-b3-crew-and-boats",
+        "text": "The number of crew, the number of boats, and which boat is lost are not stated.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "cost-b3-lost-boat"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "un-b3-cairn-setters",
+        "text": "Who set the cairn, and whether they are the island's people or another community, is not stated. The placeholder says only that they wait.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "ag-b3-cairn-setters"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "un-b3-no-island-meaning",
+        "text": "No island is found where it was last reported. The placeholder does not say whether the island moved beyond the zone, was never there, or is lost.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "lr-b3-no-island-open"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "un-b3-residue-span",
+        "text": "The number of seasons the residues span, and which seasons they record, are not stated.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "eng-b3-residues"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "un-b3-counter-gift-identity",
+        "text": "The counter-gift the placeholder names is not identified in the packet. Book 2's relay reply, in a notation no one in the Book reads, is the nearest recorded object, and whether it is the counter-gift is not settled.",
+        "refs": [
+          {
+            "kind": "prior_book_element",
+            "id": "book-2#eng-reply-turn"
+          },
+          {
+            "kind": "book_element",
+            "id": "asm-b3-counter-gift-working"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "un-b3-notation-reading",
+        "text": "The reading of the tally notation is not given, and the packet does not say who in Book 3 can read it.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "eng-b3-notation"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "un-b3-lost-boat-settlement",
+        "text": "How the lost boat is settled against the crew's credit is not stated.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "cost-b3-lost-boat"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "un-b3-ledger-identity",
+        "text": "Whether the crew's credit ledger is the hospitality ledger in which Book 1 records the waiting's debt is not stated. The proposal that names the ledger obligation (d-led) is not carried in the packet, so this Book does not cite it.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "asm-b3-ledger-identity"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "un-b3-viewpoint",
+        "text": "The viewpoint from which the crossing is shown is not decided. The crossing's perspective depends on the viewpoint decision.",
+        "refs": [
+          {
+            "kind": "book_element",
+            "id": "dec-b3-viewpoint"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      }
+    ],
+    "open_author_decisions": [
+      {
+        "id": "dec-b3-fate",
+        "text": "Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion?",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "story-vision"
+          },
+          {
+            "kind": "series_node",
+            "id": "rx-earned-hope"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "unresolved",
+        "interpretation": "Book 3 leaves this open. Its finding of no island at the last reported zone does not decide it, and the Book does not presume a return.",
+        "series_question_index": 0,
+        "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+        "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+      },
+      {
+        "id": "dec-b3-explicability",
+        "text": "How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious?",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "story-vision"
+          },
+          {
+            "kind": "series_node",
+            "id": "wr-genuine-migration"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "unresolved",
+        "interpretation": "Book 3 gives residues as evidence that the sea has moved before, not as an explanation of the non-return, so this Book forecloses none of the three answers.",
+        "series_question_index": 1,
+        "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+        "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+      },
+      {
+        "id": "dec-b3-viewpoint",
+        "text": "Does the author prefer a single central viewpoint, a small set of linked viewpoints, or a broad ensemble across communities?",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "story-vision"
+          },
+          {
+            "kind": "series_node",
+            "id": "th-belonging-across-distance"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "unresolved",
+        "interpretation": "The Story Vision names friendships maintained across changing seas and consequences for people whose lives depend on the shifting geography. The crossing's viewpoint and the identity of the cairn's setters depend on which viewpoint organisation the author chooses.",
+        "series_question_index": 2,
+        "series_question_sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc",
+        "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+      },
+      {
+        "id": "dec-b3-book-autonomy",
+        "text": "Should each Book resolve its own local question, or may some Books end on open turns of the series question?",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "story-vision"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "unresolved",
+        "interpretation": "The Story Vision describes an ambitious twelve-Book series, so closure per Book is a design choice for the author. This Book proposes local closure on the cairn, conditional on that choice.",
+        "series_question_index": 3,
+        "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626",
+        "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+      },
+      {
+        "id": "dec-b3-darkness",
+        "text": "How dark may consequences become (lasting harm, deaths, broken communities) while keeping the warm, hopeful promise?",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "story-vision"
+          },
+          {
+            "kind": "series_node",
+            "id": "rx-consequential-choice"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "unresolved",
+        "interpretation": "The Story Vision asks for complicated choices whose consequences matter, and for earned hope. This Book proposes only the lost boat and the credit past its term as costs, and it sets no ceiling on how hard costs may fall.",
+        "series_question_index": 4,
+        "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+        "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+      }
+    ],
+    "typed_edges": [
+      {
+        "id": "te-b3-1",
+        "source": "eng-b3-primary-break",
+        "target": {
+          "kind": "book_element",
+          "id": "ch-b3-season-limit"
+        },
+        "dependency": "pressures",
+        "function": "The break pushes the crew past the fixed season limit toward the cairn."
+      },
+      {
+        "id": "te-b3-2",
+        "source": "eng-b3-ledger-credit",
+        "target": {
+          "kind": "book_element",
+          "id": "ch-b3-season-limit"
+        },
+        "dependency": "pressures",
+        "function": "Credit drawn on the ledger makes going past the limit a debt as well as a choice."
+      },
+      {
+        "id": "te-b3-3",
+        "source": "eng-b3-residues",
+        "target": {
+          "kind": "book_element",
+          "id": "asm-b3-proximity-from-book3"
+        },
+        "dependency": "depends_on",
+        "function": "The residue proximity element holds only under the revised proximity assumption, which places the first proximity change in Book 1."
+      },
+      {
+        "id": "te-b3-4",
+        "source": "ch-b3-season-limit",
+        "target": {
+          "kind": "book_element",
+          "id": "transform-b3-widened-world"
+        },
+        "dependency": "transforms",
+        "function": "Going past the limit transforms the known world into a wider one that the sea is known to have moved in."
+      },
+      {
+        "id": "te-b3-5",
+        "source": "eng-b3-notation",
+        "target": {
+          "kind": "book_element",
+          "id": "lp-b3-notation-retrodiction"
+        },
+        "dependency": "sets_up",
+        "function": "The notation sets up the later retrospective use that the placeholder names for Book 9."
+      },
+      {
+        "id": "te-b3-6",
+        "source": "eng-b3-primary-break",
+        "target": {
+          "kind": "series_node",
+          "id": "thr-series-question"
+        },
+        "dependency": "pressures",
+        "function": "The crossing presses the series question with a place where the island was last reported and is not found."
+      },
+      {
+        "id": "te-b3-7",
+        "source": "lr-b3-open-entry-tested",
+        "target": {
+          "kind": "book_element",
+          "id": "asm-b3-open-entry-from-book1"
+        },
+        "dependency": "depends_on",
+        "function": "The open-entry test holds only if Book 1 registers the entry."
+      },
+      {
+        "id": "te-b3-8",
+        "source": "ag-b3-cairn-setters",
+        "target": {
+          "kind": "book_element",
+          "id": "dec-b3-viewpoint"
+        },
+        "dependency": "depends_on",
+        "function": "Whether the cairn's setters appear as a viewpoint depends on the viewpoint decision."
+      },
+      {
+        "id": "te-b3-9",
+        "source": "sc-b3-complicates-proximity",
+        "target": {
+          "kind": "series_node",
+          "id": "en-migration-uncertainty"
+        },
+        "dependency": "pressures",
+        "function": "The residues add reach-changing pressure to the shifting-proximity engine."
+      },
+      {
+        "id": "te-b3-10",
+        "source": "inh-counter-gift-b3",
+        "target": {
+          "kind": "book_element",
+          "id": "asm-b3-counter-gift-working"
+        },
+        "dependency": "depends_on",
+        "function": "The counter-gift inheritance is carried only under the working reading."
+      },
+      {
+        "id": "te-b3-11",
+        "source": "sc-b3-complicates-proximity",
+        "target": {
+          "kind": "book_element",
+          "id": "asm-b3-proximity-from-book3"
+        },
+        "dependency": "depends_on",
+        "function": "The proximity complication holds only under the revised assumption that the first proximity change is in Book 1."
+      }
+    ]
+  },
+  "source_items": [
+    {
+      "content": "[proposed] Its promise is a voyage beyond known routes into the drift zone where the missing island was last reported. Its pressure is the crew's debts: they sail on credit drawn from the ledger, and a season limit is fixed. The drift has left residues, including reefs that were channels, a closed passage, and a cairn set by people who wait. The consequential choice is whether to continue past the season limit to reach the cairn. They continue and lose a boat. The changed state is a widened known world and the discovery that the drift leaves residues across seasons, which is retrospective evidence that the sea has moved before. The local outcome is that the cairn is found, with an inscription in a tally notation that matches the counter-gift's notation, and no island. The Book inherits the open entry and the counter-gift. It makes possible the notation, which serves retrodiction in Book 9. Its reason to exist is the scale of the sea and the cost of crossing it, not a clue plot.",
+      "group": "book-3",
+      "id": "book-3-source",
+      "source_authority": "operator_placeholder",
+      "title": "Book 3 construction placeholder"
+    }
+  ],
+  "series_creative_proposals": [
+    "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-drf",
+    "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-inq",
+    "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-isl",
+    "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-voy"
+  ],
+  "prior_books": {
+    "1": "98226d6ca970dc16155ef30e64d856ba35d67c3df60208ad765116a447fea6b8",
+    "2": "bd96545a87e0c15423b7350b7417355245029212704887a9d9e82c92c07d314b"
+  },
+  "revision_number": 1,
+  "lineage": [
+    {
+      "revision": 0,
+      "request_sha256": "d2fca6491d3e4eef61255ad77539745842793d7fc6920bc0e3721de4b18e9772",
+      "content_sha256": "c46f2e20e77c4468d6d6e0dc49eea4cda406ee1cfb7ded1d2ff2302ed58573ca",
+      "operation": "develop"
+    },
+    {
+      "revision": 1,
+      "request_sha256": "629bc5d86f312c7f718a117f0f3957faacbd25d5ba2c323df14b3702e1f8303e",
+      "content_sha256": "8b9d155072d809cf48005f158f41f3c9f91ae9d52fa08e50ac24251592130caa",
+      "operation": "revise",
+      "baseline_request_sha256": "d2fca6491d3e4eef61255ad77539745842793d7fc6920bc0e3721de4b18e9772",
+      "currentness": "current",
+      "carried_lineage": [
+        {
+          "kind": "creative_proposal",
+          "ref": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-drf",
+          "state": "continued"
+        },
+        {
+          "kind": "creative_proposal",
+          "ref": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-inq",
+          "state": "continued"
+        },
+        {
+          "kind": "creative_proposal",
+          "ref": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-isl",
+          "state": "continued"
+        },
+        {
+          "kind": "creative_proposal",
+          "ref": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-voy",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-1#ag-absent-islanders",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-1#asm-drift-shift",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-1#eng-neighbour-shift",
+          "state": "introduced"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-1#eng-waiting-debt",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-1#lp-single-miscount-closed",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-1#lr-absence-open-entry",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-1#unr-debt-due-season",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-1#unr-drift-placement-conflict",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-2#ag-absent-island-people",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-2#ag-carrier",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-2#eng-reply-turn",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-2#inh-open-entry",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-2#inh-shared-cost-debt",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-2#lp-stranded-record",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-2#lp-voyage",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-2#sc-costs-carry-forward",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-2#sc-placement-conditions",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-2#sc-proximity-tested",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-2#transform-kept-place",
+          "state": "continued"
+        },
+        {
+          "kind": "prior_book_element",
+          "ref": "book-2#un-book1-open-entry",
+          "state": "continued"
+        }
+      ]
+    }
+  ],
+  "applied_review": {
+    "mode": "holistic",
+    "decision_versions": [],
+    "added": [
+      "te-b3-11"
+    ],
+    "changed": [
+      "asm-b3-proximity-from-book3",
+      "eng-b3-residues",
+      "inh-kept-place-b3",
+      "sc-b3-complicates-proximity",
+      "te-b3-3"
+    ],
+    "removed": [],
+    "preserved_count": 68,
+    "representation_only": [],
+    "consequence_candidates": [
+      "te-b3-9",
+      "un-b3-residue-span"
+    ],
+    "author_decisions": [],
+    "question_associations": {
+      "added": [],
+      "removed": [],
+      "retained": [
+        {
+          "element_id": "ag-b3-cairn-setters",
+          "collection": "agents",
+          "question_id": "q-viewpoint-organization",
+          "recorded_index": 2,
+          "recorded_sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc",
+          "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+          "question_text": "Does the author prefer a single central viewpoint, a small set of linked viewpoints, or a broad ensemble across communities?",
+          "attribution": "agent_proposed",
+          "epistemic_status": "unresolved",
+          "commitment_authority": "undecided",
+          "standing": {
+            "state": "current_wording",
+            "question_id": "q-viewpoint-organization",
+            "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+            "recorded_index": 2,
+            "recorded_text": "Does the author prefer a single central viewpoint, a small set of linked viewpoints, or a broad ensemble across communities?",
+            "current_index": 2,
+            "current_text": "Does the author prefer a single central viewpoint, a small set of linked viewpoints, or a broad ensemble across communities?"
+          }
+        },
+        {
+          "element_id": "cost-b3-past-term",
+          "collection": "choice.costs_kept_visible",
+          "question_id": "q-darkness-ceiling",
+          "recorded_index": 4,
+          "recorded_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+          "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+          "question_text": "How dark may consequences become (lasting harm, deaths, broken communities) while keeping the warm, hopeful promise?",
+          "attribution": "agent_proposed",
+          "epistemic_status": "conditional",
+          "commitment_authority": "agent_working",
+          "standing": {
+            "state": "current_wording",
+            "question_id": "q-darkness-ceiling",
+            "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+            "recorded_index": 4,
+            "recorded_text": "How dark may consequences become (lasting harm, deaths, broken communities) while keeping the warm, hopeful promise?",
+            "current_index": 4,
+            "current_text": "How dark may consequences become (lasting harm, deaths, broken communities) while keeping the warm, hopeful promise?"
+          }
+        },
+        {
+          "element_id": "lr-b3-cairn-reached",
+          "collection": "local_resolution",
+          "question_id": "q-book-autonomy",
+          "recorded_index": 3,
+          "recorded_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626",
+          "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+          "question_text": "Should each Book resolve its own local question, or may some Books end on open turns of the series question?",
+          "attribution": "agent_proposed",
+          "epistemic_status": "conditional",
+          "commitment_authority": "agent_working",
+          "standing": {
+            "state": "current_wording",
+            "question_id": "q-book-autonomy",
+            "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+            "recorded_index": 3,
+            "recorded_text": "Should each Book resolve its own local question, or may some Books end on open turns of the series question?",
+            "current_index": 3,
+            "current_text": "Should each Book resolve its own local question, or may some Books end on open turns of the series question?"
+          }
+        },
+        {
+          "element_id": "lr-b3-no-island-open",
+          "collection": "local_resolution",
+          "question_id": "q-migration-explicability",
+          "recorded_index": 1,
+          "recorded_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+          "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+          "question_text": "How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious?",
+          "attribution": "agent_proposed",
+          "epistemic_status": "conditional",
+          "commitment_authority": "agent_working",
+          "standing": {
+            "state": "current_wording",
+            "question_id": "q-migration-explicability",
+            "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+            "recorded_index": 1,
+            "recorded_text": "How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious?",
+            "current_index": 1,
+            "current_text": "How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious?"
+          }
+        },
+        {
+          "element_id": "lr-b3-no-island-open",
+          "collection": "local_resolution",
+          "question_id": "q-missing-island-fate",
+          "recorded_index": 0,
+          "recorded_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+          "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+          "question_text": "Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion?",
+          "attribution": "agent_proposed",
+          "epistemic_status": "conditional",
+          "commitment_authority": "agent_working",
+          "standing": {
+            "state": "current_wording",
+            "question_id": "q-missing-island-fate",
+            "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+            "recorded_index": 0,
+            "recorded_text": "Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion?",
+            "current_index": 0,
+            "current_text": "Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion?"
+          }
+        },
+        {
+          "element_id": "sc-b3-changes-evidence",
+          "collection": "series_consequences",
+          "question_id": "q-migration-explicability",
+          "recorded_index": 1,
+          "recorded_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+          "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+          "question_text": "How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious?",
+          "attribution": "agent_proposed",
+          "epistemic_status": "conditional",
+          "commitment_authority": "agent_working",
+          "standing": {
+            "state": "current_wording",
+            "question_id": "q-migration-explicability",
+            "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+            "recorded_index": 1,
+            "recorded_text": "How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious?",
+            "current_index": 1,
+            "current_text": "How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious?"
+          }
+        },
+        {
+          "element_id": "sc-b3-preserves-open-entry",
+          "collection": "series_consequences",
+          "question_id": "q-missing-island-fate",
+          "recorded_index": 0,
+          "recorded_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+          "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+          "question_text": "Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion?",
+          "attribution": "agent_proposed",
+          "epistemic_status": "conditional",
+          "commitment_authority": "agent_working",
+          "standing": {
+            "state": "current_wording",
+            "question_id": "q-missing-island-fate",
+            "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+            "recorded_index": 0,
+            "recorded_text": "Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion?",
+            "current_index": 0,
+            "current_text": "Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion?"
+          }
+        },
+        {
+          "element_id": "sc-b3-preserves-question",
+          "collection": "series_consequences",
+          "question_id": "q-migration-explicability",
+          "recorded_index": 1,
+          "recorded_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+          "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+          "question_text": "How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious?",
+          "attribution": "agent_proposed",
+          "epistemic_status": "conditional",
+          "commitment_authority": "agent_working",
+          "standing": {
+            "state": "current_wording",
+            "question_id": "q-migration-explicability",
+            "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+            "recorded_index": 1,
+            "recorded_text": "How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious?",
+            "current_index": 1,
+            "current_text": "How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious?"
+          }
+        },
+        {
+          "element_id": "sc-b3-preserves-question",
+          "collection": "series_consequences",
+          "question_id": "q-missing-island-fate",
+          "recorded_index": 0,
+          "recorded_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+          "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+          "question_text": "Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion?",
+          "attribution": "agent_proposed",
+          "epistemic_status": "conditional",
+          "commitment_authority": "agent_working",
+          "standing": {
+            "state": "current_wording",
+            "question_id": "q-missing-island-fate",
+            "version_request_sha256": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a",
+            "recorded_index": 0,
+            "recorded_text": "Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion?",
+            "current_index": 0,
+            "current_text": "Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion?"
+          }
+        }
+      ],
+      "authority": "association_only",
+      "note": "An association records that an element engages a question. It does not establish that the element answers, settles, develops or inherits from the question, and it changes no element's authority."
+    },
+    "requested_question_associations": null,
+    "withdrawal": null,
+    "currentness": "current"
+  }
+}

@@ -1,0 +1,117 @@
+# Complete Series creative proposal set (23 proposals), set sha f27841df...
+
+- d-isl | The unreturned island's absence | placement={"kind": "book", "book": 1} | source=proposed
+  statement: The island that does not return when expected is absent. The absence is registered at the close of the first Book. At the end of Book 1 the absence is entered in the accounts as an open entry, and the waiting becomes a shared act.
+  artistic_purpose: Gives the first Book its pressure and its last beat. The construction's stated reason for Book 1 is a complete market year worth reading even if no absence had happened; the absence arrives last. The open entry is what the series carries forward, and the waiting is the shared act the first Book closes on.
+  relationships: ['the waiting communities, whose expectation of return is broken', 'the open entry in the accounts (d-led)', 'a neighbouring island that shifts overnight and reshapes a market route in Book 1 (d-drf)']
+  depends_on: []
+- d-bnd | Bonds sustained across distance | placement={"kind": "range", "first": 1, "last": 12} | source=proposed
+  statement: Bonds are sustained across distance. The practices are shown working in Book 1 and are tested throughout the Books, from Book 1 to Book 12.
+  artistic_purpose: Belonging, which the construction's section A.1 names as part of the reader promise: people who keep faith with one another across water that moves. The bonds are what the waiting and the ledger carry through the changing geography.
+  relationships: ['households and their friendships across changing seas', 'keeping houses and carriers who sustain the practices', 'the ledger, which holds the bonds as tallies (d-led)']
+  depends_on: []
+- d-led | The hospitality ledger | placement={"kind": "range", "first": 1, "last": 12} | source=proposed
+  statement: The hospitality ledger, an inherited practice of hospitality tallies held by households and certified at markets and celebrations, is the continuous account on which the other developments are recorded. Each debt has a holder, a due season and eventually an heir. The ledger generates debts from every gift, hosting, rescue and marriage guest.
+  artistic_purpose: Warmth in the everyday economy of gifts, and the moral texture of consequence. Section B.1 states the reader experience of the drift and the ledger together as wonder at a moving world, warmth in the everyday economy of gifts, and the moral texture of consequence.
+  relationships: ["each debt's holder, creditor and heir", 'trusted carriers, letters and tallies held in trust (section B.1)', 'the drift, which makes debts unpayable in kind (d-drf)']
+  depends_on: []
+- d-drf | Drift shifts that reshape neighbourhoods | placement={"kind": "range", "first": 1, "last": 12} | source=proposed
+  statement: The drift's shifts reshape neighbourhoods. The drift is the non-character physical circulation that carries the islands in a long cycle, with unpredictable individual shifts. Shifts recur at different scales and differ in size, direction and neighbourhood, and each shift changes who can reach whom and re-tests the obligations of the ledger.
+  artistic_purpose: Wonder at a moving world. The construction's stated reader experience for the drift is wonder, with the example of a neighbouring island that shifts overnight and reshapes a market route.
+  relationships: ['the ledger, whose obligations each shift re-tests (d-led)', 'the open entry for the missing island (d-isl)', 'the closed channel and the stranded people beyond it (d-str, d-long)']
+  depends_on: []
+- d-gap | The gap in the recitation of returns | placement={"kind": "book", "book": 1} | source=proposed
+  statement: The recitation of returns stops before the year's island, and its seat is formalised later. The gap is introduced in Book 1, where the recitation reaches the year's island and no one speaks the next name. It is formalised in Book 7, where the recitation is said with the gap formalised as a seat.
+  artistic_purpose: Makes the waiting audible as a formal act. Book 1's reason to exist is a complete year worth reading; the stopped recitation is where the absence becomes a shared act, and the seat carries that waiting forward toward the homecoming practice.
+  relationships: ['the recitation of returns, a household act of remembering', 'the seat formalised in Book 7 (d-hom)', 'the seat taken by a returned person in Book 12 (d-rec)']
+  depends_on: []
+- d-ctg | The counter-gift and its notation | placement={"kind": "book", "book": 2} | source=proposed
+  statement: The counter-gift and its notation. In Book 2 the relay community accepts the gift and returns a counter-gift, a small carved token in a notation neither side can read, and it gives no account of where the gift is needed. The token's notation is the object whose meanings are revised later.
+  artistic_purpose: Faith under uncertainty: a costly, generous act early in the series whose outcome is ambiguous rather than failed. The counter-gift's ambiguity is the Book's closing note, and nothing in the Book promises a reunion. Its significance accumulates, so that the token becomes the series' first unexplained object.
+  relationships: ["the household that sends a first gift and then a second, giving up a season's stock (d-led)", 'the carrier who crosses the changed water', "the relay community, which has had contact with the island's people without saying so", "the notation matched by the cairn's inscription in Book 3 (d-voy)", "the stranded people's twin token in Book 8 (d-str)"]
+  depends_on: []
+- d-voy | The voyage beyond known routes | placement={"kind": "book", "book": 3} | source=proposed
+  statement: A voyage beyond known routes goes into the drift zone where the missing island was last reported. It finds the cairn and the residues of the drift: reefs that were channels, a closed passage, and a cairn set by people who wait. The discovery that the drift leaves residues across seasons is retrospective evidence that the sea has moved before.
+  artistic_purpose: Exploration and the scale of the sea. The construction's reason to exist for Book 3 is the scale of the sea and the cost of crossing it, not a clue plot; the voyage widens the known world, and its crew sails on credit drawn from the ledger.
+  relationships: ['the crew, who sail on credit drawn from the ledger (d-led)', "the cairn's inscription, in a notation that matches the counter-gift (d-ctg)", 'the open entry that the voyage tests (d-isl)']
+  depends_on: []
+- d-opn | The open tally and held debt | placement={"kind": "book", "book": 4} | source=proposed
+  statement: A new institution holds debts open without closing them. Direct repayment is impossible, so the keeping house adopts an institution that holds debts open without closing them, with a sunset whose length is to be voted. The changed state is a new class of entry, the held debt, which the house holds by a narrow vote.
+  artistic_purpose: An institutional drama about fairness across generations: the keeping house must decide how to hold a debt no one can pay. The consequential choice is between closing the debts, which ends the faith, and holding them, which burdens the young.
+  relationships: ['the keeping house that adopts it', 'the household from Book 2, whose debt passes to a child who is named heir', 'the held debt inherited in Book 7 (d-hom)', 'the political contest over the sunset in Book 5 (d-rdg)']
+  depends_on: []
+- d-rdg | Competing readings of the absence | placement={"kind": "book", "book": 5} | source=proposed
+  statement: Competing readings of the absence split the community's accounts. One reading holds that the drift took the island; another that someone took it; a third that its people chose to go. Each reading claims different entries in the ledger. A Gathering must adjudicate the readings and cannot settle them, so the readings are kept as parallel accounts and no single account holds the absence.
+  artistic_purpose: A political drama of interpretation, with a tragedy's lesson at its centre. The readings let the reader hold changing understandings of the world without a settled answer, and make the community's argument about the absence the drama.
+  relationships: ['the passage-rights trade, which needs these readings to exist as claims (d-psg)', 'the revealed reckoning that sold landing rights (d-prd)', 'the held debt and the counter-gift, which each reading claims differently (d-opn, d-ctg)', 'the parallel accounts that Book 12 joins (d-rec)']
+  depends_on: []
+- d-prd | The revealed failed prediction | placement={"kind": "book", "book": 5} | source=proposed
+  statement: A generation ago a keeper's reckoning was used to sell landing rights, and a community was stranded when the reckoning failed. The event sits in the community's past, and its revelation is placed in Book 5, where a Gathering must adjudicate the readings and in doing so reveals it.
+  artistic_purpose: Gives the later prohibition on coordinates a cost-bearing history, so that the rule is intelligible rather than an arbitrary taboo. Book 5's reason to exist is a political drama of interpretation with a tragedy's lesson at its centre.
+  relationships: ['the passage-rights trade in the same Book (d-psg)', 'the coordinate-loss practice that this history makes intelligible (section H.4)', 'the community stranded in the past']
+  depends_on: []
+- d-psg | The passage-rights trade | placement={"kind": "book", "book": 5} | source=proposed
+  statement: A faction sells claims over the missing island's last reported position, a passage-rights trade that sells fixed points in a moving sea. The trade happens after the readings split in Book 5, not before, because it needs the readings to exist as claims.
+  artistic_purpose: The exploit response to the absence, and a social antagonist without a villain. It gives Book 5's political drama a concrete trade in which the readings become a market, and the consequence falls on people rather than on a single person-antagonist.
+  relationships: ['the three readings, which the trade needs as claims (d-rdg)', 'the revealed reckoning that once sold landing rights (d-prd)', 'the market the trade wants back, pressed again in Book 11 (section D)']
+  depends_on: ['d-rdg']
+- d-rsc | Rescue across rival readings | placement={"kind": "book", "book": 6} | source=proposed
+  statement: A neighbouring island shifts into the closed channel and strands a community that holds one of the rival readings. The rescue can only be made through the drowned water. The consequential choice is between rescue and refusal on reading grounds. The rescue is made, and one crew member dies. The changed state is the first cross-reading entry in the ledger: the rivals hold a tally against the rescuers' house.
+  artistic_purpose: Consequential heroism with real cost, which does not depend on solving the mystery. The construction defines heroism here as generosity that exceeds obligation, and the rescuers' generosity places the rival community in their debt.
+  relationships: ['the rival-reading community stranded in the channel (d-rdg)', "the rescuers' house, which the rivals now hold a tally against", 'the alliance on which Books 8 and 10 depend (d-str, d-long)']
+  depends_on: []
+- d-hom | The homecoming held for an absence | placement={"kind": "book", "book": 7} | source=proposed
+  statement: A homecoming is held for an absence. It begins as a household practice: a place kept empty at the midsummer table for the missing island's people. It cannot precede the inheritance that gives it a holder. In Book 7 the Book 2 child inherits the held debt, and the practice has begun in one household.
+  artistic_purpose: Loss and adaptation in a family story: the household invents a practice that holds mourning without requiring a return. The construction's practice-hope form holds a homecoming for an absence without any return inside the Series.
+  relationships: ['the Book 2 child, who inherits the held debt (d-opn)', 'the recitation of returns, with its gap formalised as a seat (d-gap)', 'the carriers who once made the crossing, now ageing']
+  depends_on: []
+- d-str | The stranger shore and the stranded people | placement={"kind": "book", "book": 8} | source=proposed
+  statement: The relay community from Book 2 leads the company to the stranded people: the missing island's own, alive and on a stranded course beyond the closed channel. Their own tally holds the twin of the counter-gift, and the debt reverses, since they say they owe the waiting communities for keeping the empty seat. Their people chose to wait for the current rather than force the channel.
+  artistic_purpose: Discovery read from two sides of one account: a reunion in which the waiting communities are creditors, and the stranded people are creditors in turn. Book 8's reason to exist is a reunion read from two sides of one account.
+  relationships: ['the relay community from Book 2 (d-ctg)', "the twin of the counter-gift in the stranded people's tally (d-ctg)", 'the empty seat that the stranded people say the communities kept (d-gap)', 'the alliance from Book 6 (d-rsc)']
+  depends_on: []
+- d-isl-fate | Partial disclosure of the island's position and fate | placement={"kind": "book", "book": 8} | source=proposed
+  statement: The island's position and fate are disclosed in part, in Book 8. The island was carried into a sea where return passes through a closed channel, and its people chose to wait for the current rather than force the channel. Its return is not disclosed.
+  artistic_purpose: Mystery and changing understandings of the world, answered in part: the investigation yields understanding in Book 8 rather than a complete solution, and the return stays open.
+  relationships: ["the stranded people, who carry the island's fate (d-str)", 'the open entry that this partly answers (d-isl)']
+  depends_on: []
+- d-ret | Retrodiction recognised | placement={"kind": "book", "book": 9} | source=proposed
+  statement: Retrodiction is recognised in Book 9. What the community took for warmth and custom is a historical record of past returns. The counter-gift and the recitation record who came back, in what order, and what they owed, but not where any island will be. The community publishes the reading and, by a majority, refuses to use it to forecast the next window.
+  artistic_purpose: An intellectual Book in which the earlier Books' warmth gains meaning without being betrayed: the same text changes meaning without changing its words. Book 9's reason to exist is that intellectual reread.
+  relationships: ['the counter-gift and its notation (d-ctg)', 'the recitation and its seat (d-gap)', "the stranded people's record and the stranger shore (d-str)"]
+  depends_on: []
+- d-long | The long carry | placement={"kind": "book", "book": 10} | source=proposed
+  statement: An archipelago-level mobilisation carries debts across the closed channel to the stranded people, pooling many households' entries. The crossing must pass the channel the stranded people chose to avoid, and it costs the communities their old market route, a shared practice given up. The communities split, and a partial crossing with a fraction of the fleet is the compromise. The partial crossing succeeds, and a relative of the Book 2 household dies.
+  artistic_purpose: A scale Book whose cost is intimate. The construction allows spectacle only where it costs an intimate relationship something, and the pooled effort of the archipelago is made personal by the death of a relative of the Book 2 household.
+  relationships: ['the alliance from Book 6 (d-rsc)', 'the parallel accounts from Book 5 (d-rdg)', 'the Book 2 household, whose relative dies (d-ctg)', 'the old market route given up (d-bnd)']
+  depends_on: []
+- d-pred | A partial forecast | placement={"kind": "open"} | source=proposed
+  statement: A partial forecast, deliberately left undecided, because whether any forecast exists is an author decision. The construction sketches the option: a partial predictive method, assembled from the notation, the stranded people's own record and the recitation, becomes available to one keeping house. If a forecast exists, the construction proposes that it be shown partially failing.
+  artistic_purpose: An ethical crisis about who may know, which is Book 11's stated reason to exist if the option is taken. If a forecast exists and fails convincingly, the Vision's unpredictability is preserved while investigation is rewarded.
+  relationships: ["the stranded people's own record (d-str)", 'the notation of the counter-gift (d-ctg)', 'the recitation of returns (d-ret)']
+  depends_on: []
+- d-exp | The final degree of explicability | placement={"kind": "open"} | source=proposed
+  statement: The final degree of explicability: how far the migrations are explained by the end of the series. The author's end-state is not decided here. The construction's sketch (section H.6) is a bounded retrospective understanding: at the end the rhythm is explained in retrospect, the cause is partly known as a current that has changed, the trigger remains hidden, and the next move is unforecast.
+  artistic_purpose: Changing understandings of the world, in an ending that is neither full explanation nor enduring mystery: a bounded retrospective understanding together with a kept refusal to forecast.
+  relationships: ['the in-world inquiry into the migrations, kept distinct from this (d-inq)', 'the retrospective reading of the recitation (d-ret)', 'the ecological current with a hidden trigger, one option for the cause (section H.6)']
+  depends_on: []
+- d-inq | In-world inquiry into the migrations | placement={"kind": "range", "first": 3, "last": 11} | source=proposed
+  statement: The characters' in-world inquiry into the migrations, placed across Books 3 to 11. It is kept distinct from d-EXP, the author's disclosure question.
+  artistic_purpose: Mystery in service of the reader promise, without a separate spine. The open entry is posed as an accounts question, so the clues are debts, gifts and tokens rather than puzzle pieces, and investigation is one response among several.
+  relationships: ['the charted edge, where the voyage finds residues (d-voy)', 'the counter-gift and its notation (d-ctg)', "the author's disclosure question, kept distinct from this inquiry (d-exp)"]
+  depends_on: []
+- d-rec | The ledger meets the ledger | placement={"kind": "book", "book": 12} | source=proposed
+  statement: In Book 12 the ledger meets the ledger. The communities' held account and the stranded people's own record are shown to be two sides of one set of debts, joined by the token pair. The stranded people come back across the channel, owing the communities for the waiting and owed by them for the absence. The seat begun in Book 7 is taken by a returned person, and the island stays where the current left it. This is a proposed payoff; no effect is claimed for it.
+  artistic_purpose: A closure with its own warmth, in which the homecoming becomes a settlement rather than only a ritual of mourning. The construction's reason to exist for Book 12 is that closure, and the payoff uses the Book 2 object and the Book 5 parallel accounts.
+  relationships: ['the token pair, half held by the communities and half by the stranded people (d-ctg, d-str)', 'the parallel accounts from Book 5 (d-rdg)', 'the seat begun in Book 7 (d-hom, d-gap)', 'the held debts, some forgiven and some kept open (d-opn)']
+  depends_on: []
+- d-hope | The form of earned hope | placement={"kind": "book", "book": 12} | source=proposed
+  statement: The form of earned hope at Book 12 is the working reconstitution with a settled account. Reconstitution: the island's people come home while the island stays away, and belonging is re-formed around a kept absence. Settled account: the debts are closed honestly, with some forgiven and some kept open. The provisional working configuration combines the two.
+  artistic_purpose: Earned hope rather than predetermined victory. The construction proposes that the hope is carried by the occasion and its costs, not by a return or a reunion, so that the costs the series has already made are not reversed by the ending.
+  relationships: ['the ledger meets the ledger (d-rec)', "the costs carried forward unreversed: the held debt, the rescue death, the relative's death and the sealed forecast (section F.4)", "the island's own return, which stays outside the Series (d-isl-rtn)"]
+  depends_on: []
+- d-isl-rtn | The island's own return | placement={"kind": "open"} | source=proposed
+  statement: The island's own return is open. The working default is that the return falls outside the Series, since the stranded cycle of the missing island is proposed to be longer than the series itself. The decision is the author's.
+  artistic_purpose: Earned hope without a reunion. A return, if the author allows one, must be paid for by the costs of Books 10 and 11 rather than by a new explanation; under the default, the island's absence stays an open future.
+  relationships: ['the stranded people (d-str)', 'the costs of Books 10 and 11 that any return must be paid for by (d-long, d-pred)']
+  depends_on: []

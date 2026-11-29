@@ -1,0 +1,1014 @@
+{
+  "schema_version": 1,
+  "book_number": 2,
+  "title": "Book 2: The Gift Across the Changed Water",
+  "function": {
+    "id": "fn-book-2",
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted",
+    "text": "Artistic function: Book 2 takes the obligation Book 1 put on record and asks it to travel. Book 1 showed how far the communities' existing customs reach toward the absent island: to the empty place and no further. Book 2 asks what happens when keeping faith has to leave home, cross the water that the Book 1 shift left where shore used to be, and pass through people who are not the island's people. Its job is to let generosity cost something larger than a shared margin, to let the bond practices begin to strain under that cost, and to let something come back that warms the waiting without answering it. Local promise: by the end of the Book the reader knows that the communities' giving can reach past the changed water as far as one other community, and that what returns is an object, not an account. Reason to exist: the Book is the first test of bond-keeping under strain, placed from Book 2 in the current culmination synthesis, and it stages the series' first exchange across the absence. It does not wait for a later revelation to be worth reading: its question, its choice and its cost close inside it, while the meaning of what returns stays open.",
+    "refs": [
+      {"kind": "series_node", "id": "en-bond-maintenance"},
+      {"kind": "series_node", "id": "thr-practices-tested"},
+      {"kind": "series_node", "id": "en-unreturned-island"},
+      {"kind": "series_node", "id": "tr-ordinary-generous-heroism"},
+      {"kind": "series_node", "id": "st-book-dual-question"},
+      {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+      {"kind": "prior_book_element", "id": "book-1#lr-first-response-limit"},
+      {"kind": "prior_book_element", "id": "book-1#tf-observance-to-debt"},
+      {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"},
+      {"kind": "source_item", "id": "book-2-placeholder"}
+    ],
+    "interpretation": "The Book takes the counter-gift proposal (d-ctg) as its central means: the proposal is a noncanonical working idea, and this Book makes of it the first test of giving beyond the circuit. The placeholder source supplies no Book 2 content; the function is this agent's inference from the Series architecture, the Book 1 record and the proposals.",
+    "question": "Can the communities' bond-keeping practices reach past the changed water toward the absent island, and what does a household give up when it keeps giving without being told where its gift is needed?",
+    "pressure": "Book 1 left an obligation with a cost on record: pooled stores, thinner household margins and an open entry for the missing island. The shifted landing now faces open water, so any reach toward the island must cross it and pass through a relay community that accepts what is sent but gives no account of where it goes. Each further gift deepens a margin that is already thin, asks carriers to cross water that moved, and tests whether the pooling households can keep giving on equal terms. The pressure is that faith must be kept in the dark and paid for in stock the households need for their own season."
+  },
+  "inherited": [
+    {
+      "id": "inh-author-constraints",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Inherited author constraints that Book 2 keeps intact: the islands genuinely change geographical position; the migrations are not currently predictable by the communities; communities have social and cultural practices built around the migrations; one inhabited island has failed to return when expected; the intended emotional experience includes wonder, warmth, belonging, consequential heroism and earned hope; the target is a twelve-Book series.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "prior_book_element", "id": "book-1#inh-author-constraints"},
+        {"kind": "series_node", "id": "wr-genuine-migration"}
+      ],
+      "interpretation": "Book 2 is the first Book that opens after the break rather than before it, so constraint four is inherited as a standing condition rather than staged as an event."
+    },
+    {
+      "id": "inh-regularity-in-doubt",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Book 2 inherits a world in which the trusted regularity of return is already in doubt for one island. Book 1 changed that regularity from a premise the communities rely on to a question they must answer, and closed the option that the failed return was a simple miscount of the cycle.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#sc-changes-regularity"},
+        {"kind": "prior_book_element", "id": "book-1#lp-single-miscount-closed"},
+        {"kind": "prior_book_element", "id": "book-1#inh-world-rule"}
+      ],
+      "interpretation": "Book 2 treats the doubt as settled background: no one in Book 2 argues that the island is merely late by miscount."
+    },
+    {
+      "id": "inh-debt",
+      "attribution": "derived",
+      "epistemic_status": "conditional",
+      "text": "Book 2 inherits the outcome of Book 1's first choice: the communities pooled stores and labor so that the households keeping ties with the absent island would not carry the absence alone. That sharing turned an observance into an obligation with a cost on record, and each sharing household now has a thinner margin for its own needs. The obligation carries forward rather than resetting, and whether the shared cost buys anything is still unknown when Book 2 opens.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#opt-share-the-cost"},
+        {"kind": "prior_book_element", "id": "book-1#tf-observance-to-debt"},
+        {"kind": "prior_book_element", "id": "book-1#cost-thinner-margin"},
+        {"kind": "prior_book_element", "id": "book-1#lr-choice-outcome"},
+        {"kind": "book_element", "id": "asm-book1-record-held"}
+      ],
+      "interpretation": "Book 2 builds its own choice on this debt: a second gift is costly precisely because the margin it draws on was already thinned in Book 1."
+    },
+    {
+      "id": "inh-open-entry",
+      "attribution": "derived",
+      "epistemic_status": "conditional",
+      "text": "Book 2 inherits the open entry: at the close of Book 1 the absence was entered in the accounts as an open entry, and the waiting became a shared act. The entry records neither the cause of the absence nor the fate of the island's people.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#lr-absence-open-entry"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-isl"},
+        {"kind": "book_element", "id": "asm-book1-record-held"}
+      ],
+      "interpretation": "The Book 1 record labels this element hypothetical while describing it as the registration its revision keeps. Book 2 builds on it under asm-book1-record-held and records the dependency rather than treating the entry as settled."
+    },
+    {
+      "id": "inh-shifted-landing",
+      "attribution": "derived",
+      "epistemic_status": "conditional",
+      "text": "Book 2 inherits one shifted landing alongside the one missing island. In Book 1 a neighbouring island moved overnight, and the market circuit's usual stop now faces open water where the traders' charts showed shore, with the seasonal stalls standing at the new edge. The shift was staged as a condition and was not explained.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#eng-neighbour-shift"},
+        {"kind": "prior_book_element", "id": "book-1#asm-drift-shift"},
+        {"kind": "prior_book_element", "id": "book-1#sc-changes-adjacency"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-drf"},
+        {"kind": "book_element", "id": "asm-book1-record-held"}
+      ],
+      "interpretation": "Book 2 makes of the d-drf residue a route: the open water at the old stop is the changed water the carriers cross. The Book 1 record labels the shift hypothetical and records a placement conflict; Book 2 inherits both."
+    },
+    {
+      "id": "inh-recitation-gap",
+      "attribution": "derived",
+      "epistemic_status": "conditional",
+      "text": "Book 2 inherits the gap in the market's recitation of returns: the names of returned islands are read in circuit order, and the recitation reaches the year's island and no further. The place stays reserved, not taken by any community, and the gap is not formalised as a seat.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#eng-marked-place"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-gap"},
+        {"kind": "book_element", "id": "asm-book1-record-held"}
+      ],
+      "interpretation": "Book 2 keeps the gap as it stands and does not formalise it; the d-gap proposal places formalisation in Book 7."
+    },
+    {
+      "id": "inh-single-reading",
+      "attribution": "derived",
+      "epistemic_status": "conditional",
+      "text": "Book 2 inherits one first reading of the absence, held as a guess and not acted on in conflicting ways. The vacancy is visible but no one has been staged exploiting it, and the option of claiming the vacated place remains in circulation as a model others could follow.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#eng-first-reading"},
+        {"kind": "prior_book_element", "id": "book-1#cost-options-left-open"},
+        {"kind": "book_element", "id": "asm-book1-record-held"}
+      ],
+      "interpretation": "Book 2 lets this single reading carry a question it cannot answer (the relay community's silence) without splitting it."
+    },
+    {
+      "id": "inh-cause-withheld",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Book 2 inherits no cause for the non-return. Book 1 gave no explanation and no partial explanation, and its record leaves part of the cause open for the stages the explicability synthesis places later.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#lr-cause-unstated"},
+        {"kind": "prior_book_element", "id": "book-1#asm-cause-withheld"}
+      ],
+      "interpretation": "Book 2 continues to withhold the cause; see asm-token-not-explanation."
+    }
+  ],
+  "engines": [
+    {
+      "id": "eng-unreturned-island",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Primary engine (series engine en-unreturned-island) in its second development. Book 2 opens with the island still absent and its open entry still open; how long after Book 1 the Book opens is not given. The engine's pressure turns outward: the waiting, which Book 1 held at home as a shared act, now reaches beyond the market circuit toward the island's customary direction. Book 2 supplies an outward reach and a returned object. It does not supply the cause, and it does not decide whether the island or its people can be reached.",
+      "refs": [
+        {"kind": "series_node", "id": "en-unreturned-island"},
+        {"kind": "series_node", "id": "thr-series-question"},
+        {"kind": "series_node", "id": "tr-vanished-place"},
+        {"kind": "prior_book_element", "id": "book-1#eng-unreturned-island"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s1"},
+        {"kind": "series_question", "id": "q-missing-island-fate"}
+      ],
+      "interpretation": "The series node calls this engine renewable because each partial answer reopens what else was assumed stable. Book 2 renews it without a partial answer: it adds a new party and a new object to the absence rather than new knowledge.",
+      "condition": "The island has not returned, the open entry stands, and the communities' customs have already reached as far as the empty place.",
+      "choice": "Whether to keep reaching toward the absent island beyond the circuit the communities know, through people who are not the island's own.",
+      "consequence": "Gifts go out across the changed water through a relay community, and something comes back that no one can read.",
+      "changed_state": "The open entry is no longer only an absence held at home: something has gone out from it and something has come back into it, and neither reduces the absence or explains it.",
+      "new_possibility": "The returned object can become the first thing the series question attaches to, so later Books can revise what it means."
+    },
+    {
+      "id": "eng-bond-strain",
+      "attribution": "derived",
+      "epistemic_status": "conditional",
+      "text": "Bond maintenance (series engine en-bond-maintenance) enters its strain in Book 2. Book 1 showed the practices working; Book 2 shows them working at a cost they were not built to carry. The pooling from Book 1 has already thinned household margins, and the giving household's second gift costs a season's stock. The market's custom of returning gifts assumes the receiver stands at the market; now the receiver is absent and the gift must be passed through an intermediary who returns no word. Not every pooling household can match the giving, so the pool's equal footing begins to give way. The action families the series node names, reaching out, keeping faith and repairing, are all in play, and the Book shows reaching out and keeping faith at their price, with repair not yet needed and not yet possible.",
+      "refs": [
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_node", "id": "thr-practices-tested"},
+        {"kind": "series_node", "id": "ae-domestic-craft-texture"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+        {"kind": "prior_book_element", "id": "book-1#eng-bond-practices"},
+        {"kind": "prior_book_element", "id": "book-1#lp-strain-enabled"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-bnd"},
+        {"kind": "book_element", "id": "asm-strain-begins"}
+      ],
+      "interpretation": "The current culmination synthesis places bond-keeping under strain from Book 2 to Book 4; the superseded synthesis placed the bond layer from Book 4. Book 2 follows the current placement under asm-strain-begins. The d-bnd proposal asks that the practices be tested throughout; Book 2 makes of it the first point where the test costs a household something it needs.",
+      "condition": "The bond practices are intact but already carrying the cost of Book 1's pooling, and their customary meeting place with the absent island is empty.",
+      "choice": "Whether the practices extend to giving through a third party at a season's cost, or contract back to what each household can bear.",
+      "consequence": "One household gives beyond its share, others cannot follow, and the pooling becomes uneven.",
+      "changed_state": "The bond practices are no longer simply intact: they work, but unequally, and the cost of keeping faith now falls more heavily on some households than others.",
+      "new_possibility": "An uneven pool gives later Books a strain that can deepen, be repaired or be reinvented as a new custom."
+    },
+    {
+      "id": "eng-changed-water",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Shifting proximity (series engine en-migration-uncertainty) works in Book 2 only through what Book 1 left: the one shifted landing. The circuit's usual stop now faces open water, and that water is the route the carriers cross to reach the relay community. Book 2 stages no new overnight shift and no new rearrangement of adjacency. The changed water is rendered as both beauty and risk: the stalls at the new edge, the open water where the charts showed shore, the carriers setting out from a landing that was not a departure point a season before. Whether the relay community could be reached before the Book 1 shift is not stated.",
+      "refs": [
+        {"kind": "series_node", "id": "en-migration-uncertainty"},
+        {"kind": "series_node", "id": "ae-luminous-mutable-geography"},
+        {"kind": "series_node", "id": "rx-wonder-beauty"},
+        {"kind": "book_element", "id": "inh-shifted-landing"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-drf"},
+        {"kind": "book_element", "id": "asm-adjacency-inherited"},
+        {"kind": "book_element", "id": "asm-book1-record-held"}
+      ],
+      "interpretation": "The d-drf proposal says each shift leaves residues such as drowned routes, new neighbours and abandoned landings that alter later debts. Book 2 makes of that the first residue in use: the shifted landing becomes the departure point of a debt-bearing route.",
+      "condition": "One landing on the market circuit faces open water after the Book 1 shift; no further shift has been staged.",
+      "consequence": "Reaching the relay community requires carriers to cross water that moved, so every gift carries a crossing and its risk.",
+      "changed_state": "The shifted landing is no longer only a wonder or a loss on the circuit: it is a working departure point for the communities' giving.",
+      "new_possibility": "A later shift, placed from Book 3 in the current synthesis, can close, lengthen or move this route and so re-test the debts that travel along it."
+    },
+    {
+      "id": "eng-relay-silence",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Interpretation and opportunity (series engine en-interpretation-opportunity) enters Book 2 as a silence. The relay community accepts the first gift and gives no account of where it goes or where it is needed. The single first reading the communities hold has to carry a question it cannot answer: is the silence the relay community's custom, its discretion, or something it is keeping back? Book 2 lets households hold these possibilities as unease and does not let them harden into rival readings acted on in conflict. The vacancy also stays live: the absent island's reserved place on the circuit is untaken, and the Book 1 model of claiming it is still in circulation, but Book 2 stages no one taking it.",
+      "refs": [
+        {"kind": "series_node", "id": "en-interpretation-opportunity"},
+        {"kind": "series_node", "id": "tr-rival-interpretations"},
+        {"kind": "series_node", "id": "th-humility-of-understanding"},
+        {"kind": "book_element", "id": "inh-single-reading"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s2"},
+        {"kind": "book_element", "id": "asm-single-reading-holds"},
+        {"kind": "book_element", "id": "asm-relay-contact-withheld"}
+      ],
+      "condition": "A third community now stands between the households and the absent island, and it accepts gifts without explaining what happens to them.",
+      "choice": "Whether to keep giving into the silence, to make giving depend on an account, or to stop.",
+      "consequence": "The households give without knowing, and the relay community holds both what they gave and what they do not know.",
+      "changed_state": "The first reading is still single but strained: an unexplained answer now sits beside it, and the gap in knowledge is one that later readings can fill in different ways.",
+      "new_possibility": "The silence gives the competing readings placed after the primary stage a concrete object to dispute."
+    },
+    {
+      "id": "eng-counter-gift",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The counter-gift. After the second gift, the relay community accepts it and returns a counter-gift: a small carved token in a notation neither side can read. It gives no account of where the gift is needed. The token is the first thing that has ever come back into the open entry. In Book 2 it is received as a warm surprise: an answer of a kind, made by hand, from somewhere past the changed water. It is not a clue in Book 2, it is not read, and it explains nothing about the absence or its cause. The Book's closing note is its ambiguity, and nothing in the Book promises a reunion.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"},
+        {"kind": "series_node", "id": "tr-vanished-place"},
+        {"kind": "series_node", "id": "rx-earned-hope"},
+        {"kind": "series_node", "id": "g-mystery"},
+        {"kind": "book_element", "id": "asm-counter-gift-in-book-2"},
+        {"kind": "book_element", "id": "asm-token-not-explanation"},
+        {"kind": "series_question", "id": "q-migration-explicability"}
+      ],
+      "interpretation": "The d-ctg proposal places the counter-gift in Book 2 and gives the token a changing meaning across later Books, beginning as a warm surprise here. Book 2 makes of it only that first meaning. The proposal also says the relay community has had contact with the island's people without saying so; Book 2 does not state that on the page, because it depends on the fate decision (see asm-relay-contact-withheld). The proposal's critic notes that no earlier Book record carried the token; Book 2 is where it would first enter, if the owner keeps it.",
+      "condition": "The second gift has crossed the changed water and been accepted by the relay community.",
+      "consequence": "A carved token in an unreadable notation comes back, with no account attached.",
+      "changed_state": "The communities hold an object from beyond the circuit that answers their giving without telling them anything they can use.",
+      "new_possibility": "The token can be revised in meaning by later Books without the Book 2 warmth being cancelled."
+    }
+  ],
+  "agents": [
+    {
+      "id": "ag-keeping-households",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Households and families who keep friendships across changing seas. Their motive is to keep ties with people whose places have moved out of reach. Their constraint in Book 2 is double: the ties run through markets, celebrations, shared craft and generosity whose meeting place with the absent island is empty, and they are already carrying the thinner margins of the Book 1 pooling.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "prior_book_element", "id": "book-1#ag-keeping-households"},
+        {"kind": "series_node", "id": "rx-warm-belonging"}
+      ],
+      "interpretation": "The Story Vision states that families maintain friendships across changing seas. Book 2 adds the inherited constraint of the Book 1 debt; that addition is this agent's inference from the Book 1 record."
+    },
+    {
+      "id": "ag-giving-household",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The household that sends a first gift toward the absent island through the relay community and then a second, giving up a season's stock. It is a collective motive-holder, not an individual character: no member is named, characterised or given a viewpoint here. Its motive is to keep faith with friends on the absent island beyond what the pooling asks. Its constraint is that it gives from a margin Book 1 already thinned, and that it cannot learn whether its gift reaches anyone.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"},
+        {"kind": "series_node", "id": "tr-ordinary-generous-heroism"},
+        {"kind": "book_element", "id": "asm-counter-gift-in-book-2"},
+        {"kind": "series_question", "id": "q-viewpoint-organization"}
+      ],
+      "interpretation": "The d-ctg proposal names this household among its relationships. Book 2 makes of it the place where generous heroism is first paid for in a household's own stock. Who in the household carries the act depends on the viewpoint decision and is not given."
+    },
+    {
+      "id": "ag-carriers",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Carriers who cross the changed water from the shifted landing to the relay community. Their motive is to carry the communities' gifts where the circuit no longer goes. Their constraint is the water itself: they set out from a landing that faces open water where shore used to be, and each gift asks them to cross it and return. Their courage is ordinary and practical, rooted in a community practice rather than in destiny. No carrier is named or individuated.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-bnd"},
+        {"kind": "series_node", "id": "tr-ordinary-generous-heroism"},
+        {"kind": "book_element", "id": "eng-changed-water"},
+        {"kind": "book_element", "id": "dec-darkness"}
+      ],
+      "interpretation": "The d-ctg and d-bnd proposals name carriers among their relationships. Book 2 makes of them the bearers of the crossing's risk; how severe that risk may become depends on the darkness decision."
+    },
+    {
+      "id": "ag-relay-community",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The relay community past the changed water, which accepts gifts sent toward the absent island and returns a counter-gift. Its motive is not stated: Book 2 shows only that it accepts, that it answers with a token, and that it gives no account of where the gift is needed. Its institution and customs are not given. Its constraint, if it has one, is unknown. It is the first community outside the circuit to hold a stake in the absence.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"},
+        {"kind": "series_node", "id": "en-interpretation-opportunity"},
+        {"kind": "book_element", "id": "asm-relay-contact-withheld"}
+      ],
+      "interpretation": "The d-ctg proposal says the relay community has had contact with the island's people without saying so. Book 2 keeps that out of what the Book states, because contact presumes the island's people are alive and reachable, which is the author's fate decision."
+    },
+    {
+      "id": "ag-market-institutions",
+      "attribution": "derived",
+      "epistemic_status": "conditional",
+      "text": "Traveling markets, seasonal celebrations and shared craftsmanship as institutions that carry bonds. In Book 2 their calendars run on a circuit with one shifted landing and one reserved place; the recitation still stops before the year's island; and the market's custom of returning gifts must now be performed through an intermediary who returns no word. Their constraint is that no rule they hold covers giving to a community that is absent through a community that is not one of their own.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#ag-market-and-craft-institutions"},
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "book_element", "id": "inh-recitation-gap"},
+        {"kind": "book_element", "id": "asm-book1-record-held"}
+      ],
+      "interpretation": "The Story Vision names traveling markets, seasonal celebrations, shared craftsmanship and acts of generosity. Book 2's constraint on them is this agent's inference from the Book 1 record and the counter-gift proposal."
+    },
+    {
+      "id": "ag-absent-islanders",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The people of the island that did not return. Book 2 holds their condition open as Book 1 did: they are neither presented as lost nor as safe, they receive no viewpoint, and the Book does not say whether any gift reaches them or whether the token comes from them.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#ag-absent-islanders"},
+        {"kind": "book_element", "id": "dec-fate"},
+        {"kind": "book_element", "id": "dec-viewpoint"}
+      ]
+    }
+  ],
+  "choice": {
+    "id": "ch-second-gift",
+    "attribution": "agent_proposed",
+    "epistemic_status": "conditional",
+    "text": "The first gift has crossed the changed water and been accepted by the relay community, and no word has come back about where it went or whether it was needed. The giving household, and the households pooling with it, must decide whether to give again. The decision is made in the dark: no one knows whether the island's people can be reached, whether the relay community passes anything on, or what a second gift would buy. It is also made from a margin Book 1 already thinned.",
+    "refs": [
+      {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"},
+      {"kind": "series_node", "id": "rx-consequential-choice"},
+      {"kind": "book_element", "id": "inh-debt"},
+      {"kind": "book_element", "id": "asm-counter-gift-in-book-2"}
+    ],
+    "interpretation": "The d-ctg proposal states that the household sends a first gift and then a second, giving up a season's stock. Book 2 makes of that sequence its choice: the first gift is the setup, and the second is the decision whose cost the Book keeps visible.",
+    "options": [
+      {
+        "id": "opt-second-gift",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "Give again: send a second gift through the relay community, giving up a season's stock, without being told where the gift is needed and without any assurance that it reaches the island's people.",
+        "refs": [
+          {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"},
+          {"kind": "book_element", "id": "asm-counter-gift-in-book-2"}
+        ],
+        "interpretation": "This is the option the d-ctg proposal describes; Book 2 takes it as the chosen option."
+      },
+      {
+        "id": "opt-withdraw",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "text": "Stop giving: keep the open entry and the recitation's gap, but end the household's outward giving and let the cost of waiting fall back on what each household can bear at home.",
+        "refs": [
+          {"kind": "prior_book_element", "id": "book-1#opt-keep-the-custom"}
+        ]
+      },
+      {
+        "id": "opt-demand-account",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "text": "Give only for an account: make any further gift depend on the relay community saying where the first one went and whether the island's people are reachable, turning the gift into an exchange.",
+        "refs": [
+          {"kind": "series_node", "id": "en-interpretation-opportunity"}
+        ]
+      },
+      {
+        "id": "opt-cross-beyond",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "text": "Go past the relay: send a carrier beyond the relay community to look for the island directly instead of giving through an intermediary.",
+        "refs": [
+          {"kind": "series_node", "id": "tr-voyage-beyond-routes"}
+        ]
+      }
+    ],
+    "chosen_option_id": "opt-second-gift",
+    "costs_kept_visible": [
+      {
+        "id": "cost-season-stock",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "The giving household gives up a season's stock, on top of the thinner margin it already carries from the Book 1 pooling. The cost is material: what the household would have used, traded or kept for its own season goes across the water instead.",
+        "refs": [
+          {"kind": "prior_book_element", "id": "book-1#cost-thinner-margin"},
+          {"kind": "book_element", "id": "asm-material-costs"},
+          {"kind": "book_element", "id": "dec-darkness"},
+          {"kind": "series_question", "id": "q-darkness-ceiling"}
+        ]
+      },
+      {
+        "id": "cost-given-blind",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "The gift is given without an account. The household cannot know whether it reached anyone, whether it was needed, or whether the relay community kept it, and the counter-gift that comes back does not tell them.",
+        "refs": [
+          {"kind": "book_element", "id": "eng-relay-silence"},
+          {"kind": "book_element", "id": "asm-relay-contact-withheld"}
+        ]
+      },
+      {
+        "id": "cost-uneven-pool",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "Not every pooling household can match the second gift. The equal footing of the Book 1 pooling gives way to unequal giving, and the cost of keeping faith now falls more heavily on one household than on its neighbours. The Book shows the strain without turning it into a quarrel.",
+        "refs": [
+          {"kind": "book_element", "id": "eng-bond-strain"},
+          {"kind": "book_element", "id": "asm-strain-begins"}
+        ]
+      },
+      {
+        "id": "cost-crossing-risk",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "Each gift asks carriers to cross the changed water and return. The crossing is a risk taken on others' behalf, which gives the generosity its weight. The Book proposes risk without loss of life.",
+        "refs": [
+          {"kind": "book_element", "id": "ag-carriers"},
+          {"kind": "series_node", "id": "tr-ordinary-generous-heroism"},
+          {"kind": "book_element", "id": "dec-darkness"}
+        ]
+      },
+      {
+        "id": "cost-relay-holds",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "The relay community now holds what the households gave and what they do not know. The households have made themselves dependent on a community whose motives Book 2 does not state, and that dependence stays on record.",
+        "refs": [
+          {"kind": "book_element", "id": "ag-relay-community"},
+          {"kind": "book_element", "id": "asm-relay-contact-withheld"}
+        ]
+      }
+    ],
+    "transformation": {
+      "id": "tf-debt-to-exchange",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 1 turned an observance into an obligation with a cost on record, owed by the communities toward the absent island. Book 2 turns that one-way obligation into an exchange with a third party: the open entry now carries an outgoing gift and an incoming counter-gift, passed through people who answered without explaining. The debt is no longer only something the communities hold; it has a counterpart they cannot read, and the waiting has become a relation with someone beyond the circuit.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#tf-observance-to-debt"},
+        {"kind": "book_element", "id": "inh-open-entry"},
+        {"kind": "book_element", "id": "eng-counter-gift"},
+        {"kind": "book_element", "id": "asm-counter-gift-in-book-2"}
+      ]
+    }
+  },
+  "local_resolution": [
+    {
+      "id": "lr-reach-answered",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 2's local question is answered: the communities' giving reaches past the changed water as far as the relay community, and something comes back. The closure shows how far keeping faith can travel and what it costs to send it. It does not show where the gift went, what the token means, the cause or the fate.",
+      "refs": [
+        {"kind": "book_element", "id": "fn-book-2"},
+        {"kind": "book_element", "id": "dec-book-closure"},
+        {"kind": "series_question", "id": "q-book-autonomy"}
+      ],
+      "closure": true
+    },
+    {
+      "id": "lr-second-gift-made",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The second gift is made and its cost is recorded in the Book's own terms: a season's stock, an uneven pool and a crossing. Closure means the decision is final within Book 2, not that its outcome is known.",
+      "refs": [
+        {"kind": "book_element", "id": "ch-second-gift"},
+        {"kind": "book_element", "id": "asm-counter-gift-in-book-2"}
+      ],
+      "closure": true
+    },
+    {
+      "id": "lr-token-unread",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The token's notation is not read in Book 2, and no one in Book 2 learns what it records, who made it or for whom.",
+      "refs": [
+        {"kind": "book_element", "id": "eng-counter-gift"},
+        {"kind": "book_element", "id": "asm-token-not-explanation"},
+        {"kind": "series_question", "id": "q-migration-explicability"}
+      ],
+      "closure": false
+    },
+    {
+      "id": "lr-gift-destination-open",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Whether either gift reaches the island's people, and whether the token comes from them, is left open. Book 2 does not decide between permanent loss and some form of return, and does not let the counter-gift stand as proof that the island's people are alive.",
+      "refs": [
+        {"kind": "book_element", "id": "ag-absent-islanders"},
+        {"kind": "book_element", "id": "dec-fate"},
+        {"kind": "series_question", "id": "q-missing-island-fate"}
+      ],
+      "closure": false
+    },
+    {
+      "id": "lr-cause-still-withheld",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The cause of the non-return is still not stated. Book 2 gives no explanation and no partial explanation of the absence or of the Book 1 shift.",
+      "refs": [
+        {"kind": "book_element", "id": "inh-cause-withheld"},
+        {"kind": "book_element", "id": "asm-token-not-explanation"},
+        {"kind": "book_element", "id": "dec-explicability"}
+      ],
+      "closure": false
+    },
+    {
+      "id": "lr-closing-ambiguity",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 2 ends on the token's ambiguity: a warm, made thing has come back from past the changed water, and it promises nothing. The Book's last beat holds the warmth and the not-knowing together without converting either into a promise of reunion.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"},
+        {"kind": "series_node", "id": "ce-bittersweet-longing"},
+        {"kind": "book_element", "id": "dec-book-closure"}
+      ],
+      "interpretation": "The d-ctg proposal says the counter-gift's ambiguity is the Book's closing note and that nothing in the Book promises a reunion. Book 2 makes of it a closing beat paired with the closed local question, so the Book ends both answered and open.",
+      "closure": false
+    }
+  ],
+  "series_consequences": [
+    {
+      "id": "sc-ledger-two-sided",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 2 changes the open entry from a one-sided record of absence into a record with an incoming item. Later Books inherit an account with something on the other side of it, a counter-gift nobody can read.",
+      "refs": [
+        {"kind": "book_element", "id": "inh-open-entry"},
+        {"kind": "book_element", "id": "tf-debt-to-exchange"},
+        {"kind": "book_element", "id": "asm-counter-gift-in-book-2"}
+      ],
+      "kind": "changes"
+    },
+    {
+      "id": "sc-strain-begins",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 2 changes the bond practices from an intact baseline to practices under strain. The pooling is uneven, one household has given beyond its share, and the gift-return custom is being performed through an intermediary. Later Books inherit a strain they can deepen, repair or reinvent.",
+      "refs": [
+        {"kind": "book_element", "id": "eng-bond-strain"},
+        {"kind": "prior_book_element", "id": "book-1#sc-preserves-baseline"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+        {"kind": "book_element", "id": "asm-strain-begins"}
+      ],
+      "kind": "changes"
+    },
+    {
+      "id": "sc-preserves-cause",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 2 preserves the cause as withheld. Partial answers, placed from Book 3 in the explicability synthesis, still have a question to reopen, and part of the cause can still be left unstated for good.",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s5"},
+        {"kind": "book_element", "id": "asm-token-not-explanation"}
+      ],
+      "kind": "preserves"
+    },
+    {
+      "id": "sc-preserves-adjacency",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 2 preserves the adjacency Book 1 left: one missing island and one shifted landing, with no new rearrangement. It adds no further conflict to the shifting-proximity placements beyond the one Book 1 already records.",
+      "refs": [
+        {"kind": "book_element", "id": "eng-changed-water"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "prior_book_element", "id": "book-1#unr-drift-placement-conflict"},
+        {"kind": "book_element", "id": "asm-adjacency-inherited"}
+      ],
+      "kind": "preserves"
+    },
+    {
+      "id": "sc-preserves-single-reading",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 2 preserves the communities' single first reading, now strained by an unexplained answer but not split. The divide between readings stays for a later Book.",
+      "refs": [
+        {"kind": "book_element", "id": "eng-relay-silence"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s2"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rdg"},
+        {"kind": "book_element", "id": "asm-single-reading-holds"}
+      ],
+      "interpretation": "The d-rdg proposal places competing readings in Book 5. Book 2 makes of it only the condition that the readings will later have an object to claim: the token and the silence.",
+      "kind": "preserves"
+    },
+    {
+      "id": "sc-complicates-reversal",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 1 left a cost on record that any later reversal must undo. Book 2 adds a second cost, and this one has passed into another community's hands. A later reversal of understanding must now reckon with gifts given to a third party, not only with stores pooled at home.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#sc-complicates-reversal"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s4"},
+        {"kind": "book_element", "id": "asm-book1-record-held"}
+      ],
+      "kind": "complicates"
+    },
+    {
+      "id": "sc-complicates-third-party",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 2 gives the absence a third party. A community outside the circuit now holds a stake in it, has received its gifts and has answered without explaining. The series question can no longer be asked only between the waiting communities and the island.",
+      "refs": [
+        {"kind": "book_element", "id": "ag-relay-community"},
+        {"kind": "series_node", "id": "thr-series-question"},
+        {"kind": "book_element", "id": "asm-relay-contact-withheld"}
+      ],
+      "kind": "complicates"
+    }
+  ],
+  "later_possibilities": [
+    {
+      "id": "lp-token-clue",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The token can become a clue in a later Book. The counter-gift proposal gives it a later meaning as a clue matching an inscription found on a voyage in Book 3; Book 2 neither places nor settles that.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"},
+        {"kind": "book_element", "id": "asm-counter-gift-in-book-2"}
+      ],
+      "interpretation": "The d-ctg proposal's future significance names the token's changing meanings across Books 2, 3, 5, 8 and 9. Book 2 makes only the first of these and leaves the rest as possibilities.",
+      "kind": "enabled"
+    },
+    {
+      "id": "lp-token-readings",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The relay community's silence and the unread token give the later competing readings something concrete to claim differently: whether the token is a thanks, a sign from the island's people, or something the relay community made for its own purposes.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rdg"},
+        {"kind": "book_element", "id": "eng-relay-silence"},
+        {"kind": "book_element", "id": "asm-single-reading-holds"}
+      ],
+      "interpretation": "The d-rdg proposal says each reading claims the counter-gift differently. Book 2 makes that possible by leaving the token unread.",
+      "kind": "enabled"
+    },
+    {
+      "id": "lp-paired-token",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "If the island's people are alive and keep a record, the token can later prove to be one half of a pair, and the communities' account can later be set against the stranded people's own. This depends on the fate decision and Book 2 asserts none of it.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rec"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-isl-fate"},
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s5"},
+        {"kind": "book_element", "id": "dec-fate"}
+      ],
+      "interpretation": "The d-rec proposal joins the two accounts by a token pair in Book 12, recorded as not adopted. Book 2 makes of it only that the token exists to be paired, if the author allows the island's people to be alive.",
+      "kind": "enabled"
+    },
+    {
+      "id": "lp-held-debt-inherited",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "text": "The debt the giving household now holds can later be inherited within that household, and a homecoming practice for the absence can later begin there. The homecoming proposal names an inheritor from this Book's household in Book 7; Book 2 creates no such person and places no inheritance.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-hom"},
+        {"kind": "book_element", "id": "ag-giving-household"}
+      ],
+      "interpretation": "The d-hom proposal refers to a Book 2 child who inherits the held debt. Book 2 does not create that character; it only leaves a household debt that could be inherited.",
+      "kind": "enabled"
+    },
+    {
+      "id": "lp-route-departure",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The carriers' route from the shifted landing gives a later voyage beyond known routes a departure point the communities already use, and gives a later shift a route it can close or move.",
+      "refs": [
+        {"kind": "series_node", "id": "tr-voyage-beyond-routes"},
+        {"kind": "book_element", "id": "eng-changed-water"},
+        {"kind": "book_element", "id": "asm-adjacency-inherited"}
+      ],
+      "kind": "enabled"
+    },
+    {
+      "id": "lp-unanswered-closed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 2 closes the option that the communities' outward reach goes wholly unanswered. Something has come back, so later Books must account for the token rather than treat the giving as having vanished.",
+      "refs": [
+        {"kind": "book_element", "id": "eng-counter-gift"},
+        {"kind": "book_element", "id": "asm-counter-gift-in-book-2"}
+      ],
+      "kind": "closed"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "asm-no-book-source",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Book 2 is developed from the Series architecture, the Book 1 working record and the Series proposals only. The Book 2 source record is an operator placeholder that states no Book 2 content. Every Book 2 specific those inputs do not supply (the relay community's location and customs, the gifts, the token's notation, the carriers, the time since Book 1, any names) stays unstated.",
+      "refs": [
+        {"kind": "source_item", "id": "book-2-placeholder"}
+      ],
+      "reversal": "If an author-written Book 2 source arrives, its specifics replace this working proposal wherever they differ, and any element built only on the proposals is re-examined against it."
+    },
+    {
+      "id": "asm-book1-record-held",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Book 2 builds on the Book 1 working record as it stands, including its conditional choice outcome and the revision elements (the overnight shift, the recitation gap and the open entry) that the record labels hypothetical while describing them as staged.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#eng-neighbour-shift"},
+        {"kind": "prior_book_element", "id": "book-1#eng-marked-place"},
+        {"kind": "prior_book_element", "id": "book-1#lr-absence-open-entry"},
+        {"kind": "prior_book_element", "id": "book-1#opt-share-the-cost"}
+      ],
+      "reversal": "If the owner reads the Book 1 revision elements as alternatives not taken, or revises the Book 1 choice, Book 2 inherits only the bare absence and whatever choice replaces the pooling; the changed water, the open entry and the recitation gap must then be re-grounded or dropped."
+    },
+    {
+      "id": "asm-counter-gift-in-book-2",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Book 2 develops the counter-gift proposal as its central event: a household sends a first gift and then a second through a relay community, and the relay community returns a carved token in a notation neither side can read, without any account of where the gift is needed.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"}
+      ],
+      "reversal": "If the owner declines the counter-gift proposal or moves it to another Book, Book 2's choice, transformation and closing beat must be rebuilt around another outward act of keeping faith."
+    },
+    {
+      "id": "asm-strain-begins",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Bond-keeping practices begin to strain in Book 2, following the current culmination synthesis, which places that strain from Book 2 to Book 4, rather than the superseded synthesis, which placed the bond layer from Book 4.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s2"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s3"},
+        {"kind": "prior_book_element", "id": "book-1#lp-strain-enabled"}
+      ],
+      "reversal": "If the owner places the earliest strain later than Book 2, Book 2 shows the practices extending without strain, and the uneven pool becomes a risk rather than a cost."
+    },
+    {
+      "id": "asm-adjacency-inherited",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Book 2 stages no new rearrangement of adjacency. It uses only the one shifted landing Book 1 left, which keeps Book 2 consistent with the current synthesis's placement of shifting proximity from Book 3 and adds no new conflict to the one Book 1 records.",
+      "refs": [
+        {"kind": "series_proposal", "id": "04f0dfef42a949471d297e4f69ead70241d06184b9acd4936a50fff4ebe37574#s3"},
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"},
+        {"kind": "prior_book_element", "id": "book-1#unr-drift-placement-conflict"}
+      ],
+      "reversal": "If the owner resolves the Book 1 placement conflict by beginning shifting proximity in Book 2, as the superseded synthesis placed it, Book 2 may stage a further shift, for example one that changes the carriers' route after the second gift."
+    },
+    {
+      "id": "asm-token-not-explanation",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The token explains nothing in Book 2: no partial answer to the absence or to the Book 1 shift enters this Book. This follows the explicability synthesis, which places partial answers from Book 3 and leaves part of the cause withheld.",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"},
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s5"},
+        {"kind": "prior_book_element", "id": "book-1#unr-partial-explanation"}
+      ],
+      "reversal": "If the owner places a partial answer in Book 2, the token or the relay community's account may carry it, and lr-token-unread and sc-preserves-cause must be revised."
+    },
+    {
+      "id": "asm-single-reading-holds",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The communities' single first reading holds through Book 2: the relay community's silence creates unease but no rival readings acted on in conflict. The divide is placed after the primary stage, and the competing-readings proposal places it in Book 5.",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s2"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rdg"},
+        {"kind": "prior_book_element", "id": "book-1#eng-first-reading"}
+      ],
+      "reversal": "If the owner places the first divide in Book 2, the relay community's silence becomes the point of division, and the choice to give again becomes a contested act rather than one household's generosity."
+    },
+    {
+      "id": "asm-relay-contact-withheld",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The counter-gift proposal says the relay community has had contact with the island's people without saying so. Book 2 does not state that contact, and the Book is built so that it works whether or not the contact exists, because contact presumes the island's people are alive and reachable.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"},
+        {"kind": "book_element", "id": "dec-fate"}
+      ],
+      "reversal": "If the author's fate decision rules that the island's people cannot have been reached, the proposed contact is dropped and the token must have another origin; if the author allows it, later Books may disclose it."
+    },
+    {
+      "id": "asm-material-costs",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 2's costs are material and social: a season's stock, an uneven pool, a risky crossing and a dependence on the relay community. No deaths and no broken households.",
+      "refs": [
+        {"kind": "book_element", "id": "dec-darkness"},
+        {"kind": "prior_book_element", "id": "book-1#dec-darkness"}
+      ],
+      "reversal": "If the author's darkness decision allows heavier costs this early, the crossing may carry a loss; if it demands lighter ones, the uneven pool may be carried without visible hardship."
+    },
+    {
+      "id": "asm-proposals-prospective",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The Series syntheses and creative proposals are prospective and noncanonical. Their placements are conditions this Book keeps, tests or leaves open, not commitments already in this Book and not author decisions.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#asm-proposals-prospective"}
+      ],
+      "reversal": "If the owner adopts or rejects a proposal, the Book elements that develop it are revised to match."
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "alt-divide-now",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "title": "The silence splits the communities in Book 2",
+      "status": "hypothetical",
+      "text": "The relay community's silence becomes the occasion of the first divide: some households read it as concealment and refuse to give, others as custom and give anyway, and the pool breaks along that line.",
+      "rationale": "Brings interpretive conflict forward, but stages the divide before the readings have an object worth claiming and crowds the Book 5 placement of competing readings.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rdg"}
+      ]
+    },
+    {
+      "id": "alt-token-legible",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "title": "The counter-gift carries a readable message",
+      "status": "hypothetical",
+      "text": "The relay community returns a message the households can read, giving a first partial account of where the gift went.",
+      "rationale": "Offers an early partial answer, but contradicts the explicability synthesis's placement of partial answers from Book 3 and spends the token's later revisions.",
+      "refs": [
+        {"kind": "series_proposal", "id": "7a625166c74abc88e65be8185a059f8219b3f3573b866df7953bbccf05b6ff8e#s3"}
+      ]
+    },
+    {
+      "id": "alt-gift-unanswered",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "title": "Nothing comes back",
+      "status": "hypothetical",
+      "text": "The relay community accepts both gifts and returns nothing, and the Book closes on silence.",
+      "rationale": "Sharpens the cost of giving in the dark, but loses the warm surprise and leaves the Book with the same closing grammar as Book 1.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"}
+      ]
+    },
+    {
+      "id": "alt-scout-past-relay",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "title": "A carrier goes past the relay community",
+      "status": "hypothetical",
+      "text": "Instead of giving through the relay, a carrier is sent beyond it to look for the island directly.",
+      "rationale": "Starts exploration early, but moves the voyage beyond known routes ahead of the division at home that the phases place before it.",
+      "refs": [
+        {"kind": "series_node", "id": "tr-voyage-beyond-routes"}
+      ]
+    },
+    {
+      "id": "alt-new-shift",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "title": "A fresh shift closes the route",
+      "status": "hypothetical",
+      "text": "After the second gift a further overnight shift moves the relay community out of reach, so the counter-gift arrives by a route that no longer exists.",
+      "rationale": "Follows the superseded placement of shifting proximity from Book 2, but adds to the placement conflict Book 1 already records.",
+      "refs": [
+        {"kind": "series_proposal", "id": "072aca9eaf87c769afccb1c40f5c3edfcd2eeca6f042d16dcebf1a00aab72c34#s2"}
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "unr-no-author-source",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "No author-written Book 2 source exists. The relay community, the gifts, the token's notation, the carriers, the time since Book 1 and any names are missing, and none may be presented as established.",
+      "refs": [
+        {"kind": "source_item", "id": "book-2-placeholder"}
+      ]
+    },
+    {
+      "id": "unr-token-notation",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "What the token's notation is, who made it, and what it records are not given. The Book needs only that neither side can read it.",
+      "refs": [
+        {"kind": "book_element", "id": "eng-counter-gift"}
+      ]
+    },
+    {
+      "id": "unr-relay-community",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The relay community's location, customs, motives and its relation to the circuit are not given, nor whether it could be reached before the Book 1 shift.",
+      "refs": [
+        {"kind": "book_element", "id": "ag-relay-community"}
+      ]
+    },
+    {
+      "id": "unr-relay-contact",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whether the relay community has had contact with the island's people, as the counter-gift proposal says, is open. It depends on the fate decision and is not stated in Book 2.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"},
+        {"kind": "book_element", "id": "dec-fate"}
+      ]
+    },
+    {
+      "id": "unr-gifts",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "What the first and second gifts are, and what a season's stock amounts to for the giving household, are not given.",
+      "refs": [
+        {"kind": "book_element", "id": "cost-season-stock"}
+      ]
+    },
+    {
+      "id": "unr-bearer",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Who bears the giving and the crossing is not decided. Households and carriers are collective motive-holders here; the construction's critic notes that belonging then has no single bearer for the reader to miss. Who carries the act depends on the viewpoint decision.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-bnd"},
+        {"kind": "book_element", "id": "dec-viewpoint"}
+      ]
+    },
+    {
+      "id": "unr-time-since-book-1",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "How long after the close of Book 1 Book 2 opens, and how that relates to the missing island's expected cycle, is not given.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#unr-cycle-length"}
+      ]
+    },
+    {
+      "id": "unr-drift-conflict-carried",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Book 1's overnight shift conflicts with the shifting-proximity placements from Book 2 and from Book 3. Book 2 inherits the shifted landing and adds no further shift, but does not resolve the conflict.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#unr-drift-placement-conflict"}
+      ]
+    },
+    {
+      "id": "unr-repeated-compromise",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The construction's critic reads the Book 1 choice as a shared-cost compromise chosen again in Book 2 and later Books, so the shape risks being predictable. Book 2's choice is a single household giving beyond the pool rather than a new pooling, but whether that difference is enough is not settled here.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-isl"},
+        {"kind": "book_element", "id": "ch-second-gift"}
+      ]
+    }
+  ],
+  "open_author_decisions": [
+    {
+      "id": "dec-fate",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "text": "Whether the series allows permanent loss of the missing island and its people, or whether earned hope includes some form of return or reunion, is left to the author. Book 2 sends gifts toward the island's people without knowing whether any reach them, and withholds the relay community's proposed contact with them because that depends on this decision.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#dec-fate"}
+      ],
+      "interpretation": "Bound to the Series open question on the missing island's fate. Book 2's use of it is this agent's inference.",
+      "series_question_index": 0,
+      "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998"
+    },
+    {
+      "id": "dec-explicability",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "text": "How far the migrations are explained by the end of the series (fully explicable, partially understood or enduringly mysterious) is left to the author. Book 2 gives no cause and leaves the token unread, so none of the three is foreclosed.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#dec-explicability"}
+      ],
+      "interpretation": "Bound to the Series open question on explicability.",
+      "series_question_index": 1,
+      "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be"
+    },
+    {
+      "id": "dec-viewpoint",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "text": "Whether the series uses a single central viewpoint, a small set of linked viewpoints or a broad ensemble is left to the author. Who in the giving household and among the carriers bears the Book's act, and whether the absent islanders are ever seen from inside, depend on it.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#dec-viewpoint"}
+      ],
+      "interpretation": "Bound to the Series open question on viewpoint organization.",
+      "series_question_index": 2,
+      "series_question_sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc"
+    },
+    {
+      "id": "dec-book-closure",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "text": "Whether each Book resolves its own local question or may end on an open turn of the series question is left to the author. Book 2 proposes local closure on how far giving can reach, paired with a closing beat of open ambiguity, conditional on this decision.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#dec-book-closure"}
+      ],
+      "interpretation": "Bound to the Series open question on Book autonomy.",
+      "series_question_index": 3,
+      "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626"
+    },
+    {
+      "id": "dec-darkness",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "text": "How dark consequences may become while keeping the warm, hopeful promise is left to the author. Book 2 proposes material and social costs and a risky crossing without loss of life, conditional on this decision.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#dec-darkness"}
+      ],
+      "interpretation": "Bound to the Series open question on the darkness ceiling.",
+      "series_question_index": 4,
+      "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2"
+    }
+  ],
+  "typed_edges": [
+    {"id": "te-debt-to-choice", "source": "opt-second-gift", "target": {"kind": "book_element", "id": "inh-debt"}, "dependency": "depends_on", "function": "the second gift is costly because it draws on the margin the Book 1 pooling already thinned"},
+    {"id": "te-tf-transforms-debt", "source": "tf-debt-to-exchange", "target": {"kind": "book_element", "id": "inh-debt"}, "dependency": "transforms", "function": "turns the one-way obligation of Book 1 into an exchange with a third party"},
+    {"id": "te-ledger-transforms-entry", "source": "sc-ledger-two-sided", "target": {"kind": "book_element", "id": "inh-open-entry"}, "dependency": "transforms", "function": "gives the open entry its first incoming item"},
+    {"id": "te-route-depends-landing", "source": "eng-changed-water", "target": {"kind": "book_element", "id": "inh-shifted-landing"}, "dependency": "depends_on", "function": "the carriers' route departs from the landing the Book 1 shift left facing open water"},
+    {"id": "te-gift-depends-route", "source": "eng-counter-gift", "target": {"kind": "book_element", "id": "eng-changed-water"}, "dependency": "depends_on", "function": "the gifts and the counter-gift travel by the crossing of the changed water"},
+    {"id": "te-strain-pressures-thread", "source": "eng-bond-strain", "target": {"kind": "series_node", "id": "thr-practices-tested"}, "dependency": "pressures", "function": "begins the strain of migration-era customs that the thread tracks"},
+    {"id": "te-silence-pressures-reading", "source": "eng-relay-silence", "target": {"kind": "book_element", "id": "inh-single-reading"}, "dependency": "pressures", "function": "makes the single first reading carry a question it cannot answer"},
+    {"id": "te-token-sets-up-clue", "source": "eng-counter-gift", "target": {"kind": "book_element", "id": "lp-token-clue"}, "dependency": "sets_up", "function": "plants the unread object a later Book can revise into a clue"},
+    {"id": "te-silence-sets-up-readings", "source": "eng-relay-silence", "target": {"kind": "book_element", "id": "lp-token-readings"}, "dependency": "sets_up", "function": "gives later competing readings a concrete object to claim"},
+    {"id": "te-engine-pressures-question", "source": "eng-unreturned-island", "target": {"kind": "series_node", "id": "thr-series-question"}, "dependency": "pressures", "function": "advances the series question one step by adding a third party and an object to the absence"},
+    {"id": "te-crossing-sets-up-heroism", "source": "cost-crossing-risk", "target": {"kind": "series_node", "id": "tr-ordinary-generous-heroism"}, "dependency": "sets_up", "function": "roots courage in a community practice of carrying gifts across changed water"},
+    {"id": "te-uneven-pressures-households", "source": "cost-uneven-pool", "target": {"kind": "book_element", "id": "ag-keeping-households"}, "dependency": "pressures", "function": "puts the first inequality into the pooling households' shared waiting"},
+    {"id": "te-reach-pays-off-function", "source": "lr-reach-answered", "target": {"kind": "book_element", "id": "fn-book-2"}, "dependency": "pays_off", "function": "answers the Book's local question about how far giving can reach"},
+    {"id": "te-closing-depends-decision", "source": "lr-closing-ambiguity", "target": {"kind": "book_element", "id": "dec-book-closure"}, "dependency": "depends_on", "function": "the open closing beat depends on whether Books may end on an open turn"},
+    {"id": "te-choice-pressures-consequence", "source": "ch-second-gift", "target": {"kind": "series_node", "id": "rx-consequential-choice"}, "dependency": "pressures", "function": "a choice made in the dark whose cost carries into later Books"},
+    {"id": "te-token-sets-up-hope", "source": "lr-closing-ambiguity", "target": {"kind": "series_node", "id": "rx-earned-hope"}, "dependency": "sets_up", "function": "offers warmth that is paid for and promises nothing, keeping hope earned rather than owed"}
+  ]
+}

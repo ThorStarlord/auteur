@@ -1,0 +1,839 @@
+{
+  "schema_version": 1,
+  "book_number": 4,
+  "title": "Book 4: The Held Debt (working)",
+  "function": {
+    "id": "fn-book4",
+    "attribution": "derived",
+    "epistemic_status": "asserted",
+    "text": "Artistic function: this Book turns the communities' faith toward absent households into an institution, so that keeping faith becomes something a house must vote on, record and pass to the young. Local promise: the keeping house must decide how to hold debts no one can pay, and by the end of the Book it has decided, by a narrow vote, and the reader has seen who carries the decision. Reason to exist: an institutional drama about fairness across generations. Its choice between closing the debts, which ends the faith, and holding them, which burdens the young, is made and costed inside this Book. The length of the sunset, the island's fate and the cause of the migrations are left to later Books and to the author.",
+    "interpretation": "The promise, pressure, choice and reason to exist follow the Book 4 construction placeholder, which is operator construction material and not the author's words; the framing as faith made institutional is this Book's own inference. The Book develops the d-opn creative proposal (the open tally and held debt) as a working idea: here it becomes the Book's central decision. It also takes up d-led, the hospitality ledger, as the account the decision is recorded on. Neither proposal is author-adopted.",
+    "question": "How does the keeping house hold debts that no one can pay, when closing them ends the faith kept toward households the drift has carried out of reach, and holding them passes the burden to the young?",
+    "pressure": "Open entries mount in the hospitality ledger as gifts, hostings and the gap's share of goods are owed to or by households whose places have drifted out of reach, so repayment in kind is impossible. Households are asked to pass those debts to heirs, and a household that gave toward the kept gap in Book 2 faces a debt that will pass to a child. The house cannot leave the entries as they are, because an open entry with no holder and no due season is neither faith nor account.",
+    "refs": [
+      {"kind": "source_item", "id": "book-4-source"},
+      {"kind": "series_node", "id": "en-bond-maintenance"},
+      {"kind": "series_node", "id": "en-interpretation-opportunity"},
+      {"kind": "series_node", "id": "thr-practices-tested"},
+      {"kind": "series_node", "id": "rx-consequential-choice"},
+      {"kind": "series_node", "id": "st-book-dual-question"},
+      {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn"},
+      {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-led"},
+      {"kind": "series_question", "id": "q-darkness-ceiling"}
+    ]
+  },
+  "inherited": [
+    {
+      "id": "inh-author-constraints",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Story Vision constraints carried in unchanged: the islands genuinely change position; the migrations are not currently predictable to the communities; communities have developed practices around them; one inhabited island has failed to return when expected; the intended experience includes wonder, warmth, belonging, consequential heroism and earned hope; the target is a twelve-Book series.",
+      "interpretation": "Book 4 relies most on constraints 2 and 3: because the migrations cannot be predicted, no one can say when a drifted household will be in reach to settle, and the ledger is one of the practices built around migration.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "prior_book_element", "id": "book-1#inh-author-constraints"},
+        {"kind": "series_node", "id": "wr-genuine-migration"}
+      ]
+    },
+    {
+      "id": "inh-forgiven-waiting",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Inherited from the Book 1 record: the waiting's cost was recorded in the hospitality ledger and cancelled at the close of the first season by the communities' own act. No balance was carried forward, and no holder keeps a claim on anyone. Book 2 inherited it in the same form. Book 4 does not reopen that cost: the debts it must hold are entries made after the forgiveness, not the waiting's cost returned.",
+      "interpretation": "The Book 4 placeholder says the Book inherits 'the waiting'. This Book reads that as the waiting as a continuing practice, not as a balance, because the accepted Book 1 record carries none. The difference matters: Book 1's warmth was forgiveness, and Book 4's question is why the same communities cannot forgive again. The tension is recorded in unr-forgiveness-tension.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#eng-waiting-debt"},
+        {"kind": "prior_book_element", "id": "book-1#sc-complicates-debt"},
+        {"kind": "prior_book_element", "id": "book-2#inh-shared-cost-debt"},
+        {"kind": "source_item", "id": "book-4-source"}
+      ]
+    },
+    {
+      "id": "inh-open-entry",
+      "attribution": "derived",
+      "epistemic_status": "conditional",
+      "text": "Inherited open entry: at the close of Book 1 the absence was entered in the accounts as an open entry that records neither the cause of the absence nor the fate of the island's people. Book 4 treats it as the first open entry, the precedent for the many that now mount.",
+      "interpretation": "The Book 1 record holds this registration as hypothetical, and Book 2 carried it as unresolved. Book 4 depends on it only conditionally, through asm-open-entry-registered. If it is not adopted, the mounting entries begin with the gap's share in Book 2 instead.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#lr-absence-open-entry"},
+        {"kind": "book_element", "id": "asm-open-entry-registered"}
+      ]
+    },
+    {
+      "id": "inh-marked-gap",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Inherited from Book 2: the island's customary place has changed from an expectation into a marked gap the communities keep, and the held gap takes a seat and a share of goods from gatherings that others might use. Book 2 kept that gap as an expectation carried by practice, not as a formal record held by any institution.",
+      "interpretation": "Book 4 makes the marked gap's cost accountable. The share of goods spent on the gap is among the entries that cannot be settled, and the house's decision is the first time the gap's obligations are given formal standing.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-2#transform-kept-place"},
+        {"kind": "prior_book_element", "id": "book-2#cost-shared-space"},
+        {"kind": "prior_book_element", "id": "book-2#as-expectation-custom"}
+      ]
+    },
+    {
+      "id": "inh-unread-object",
+      "attribution": "derived",
+      "epistemic_status": "conditional",
+      "text": "Inherited from Book 2: the relay returned a small object in a notation no one reads. It answers the goods and carries no place, timing or account, so the account the goods would settle is still unstated, and its sender is left open.",
+      "interpretation": "The placeholder names this as 'the counter-gift'. The d-ctg creative proposal describes it as a carved token; this Book uses only what the Book 2 record carries, an unread object, and makes of it an entry the house cannot value. It depends on asm-counter-gift-unread.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-2#eng-reply-turn"},
+        {"kind": "prior_book_element", "id": "book-2#cl-reply-turn"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"},
+        {"kind": "source_item", "id": "book-4-source"},
+        {"kind": "book_element", "id": "asm-counter-gift-unread"}
+      ]
+    },
+    {
+      "id": "inh-changed-reach",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Inherited changes in reach: Book 1 records one shifted landing on the market circuit alongside the one missing island, and Book 2 records one reach a gathering relied on as changed. These are the drift that makes debts unpayable in kind: a creditor or debtor whose place has moved cannot be visited, hosted or repaid in the customary way.",
+      "interpretation": "Book 4 uses the changed reach only as the cause of unpayable entries, not as a new staged migration. The placement conflict between Book 1's shift and the Book 2 and Book 3 placements is inherited unresolved.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#sc-changes-adjacency"},
+        {"kind": "prior_book_element", "id": "book-2#eng-proximity-shift"},
+        {"kind": "prior_book_element", "id": "book-1#unr-drift-placement-conflict"},
+        {"kind": "series_node", "id": "en-migration-uncertainty"}
+      ]
+    }
+  ],
+  "engines": [
+    {
+      "id": "eng-unpayable-ledger",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Bond-keeping in Book form, under the drift: the hospitality ledger, which records a tally for every gift and hosting, fills with entries that cannot be closed because the other party is out of reach. The ledger transforms under the drift rather than breaking.",
+      "interpretation": "Develops d-led as a working idea: the ledger is the account on which the waiting and the kept gap are recorded, and here its own logic produces the crisis. The placeholder supplies the mechanism (direct repayment impossible, an institution that holds debts open with a voted sunset); the framing of the open entry as neither faith nor account is this Book's.",
+      "condition": "Open entries mount: gifts, hostings and the gap's share of goods are owed to or by households whose places the drift has moved out of reach, and households are asked to pass such debts to heirs.",
+      "choice": "Close the unpayable debts, which ends the faith they record, or hold them, which burdens the young who inherit them.",
+      "consequence": "Direct repayment is impossible, so the keeping house adopts an institution that holds debts open without closing them, with a sunset whose length is still to be voted.",
+      "changed_state": "A new class of entry exists in the ledger: the held debt, open by decision rather than by neglect, with an heir and a sunset not yet fixed.",
+      "new_possibility": "The length of the sunset becomes a political question, and held debts can pass across generations.",
+      "refs": [
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_node", "id": "en-migration-uncertainty"},
+        {"kind": "series_node", "id": "thr-practices-tested"},
+        {"kind": "source_item", "id": "book-4-source"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-led"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn"}
+      ]
+    },
+    {
+      "id": "eng-absence-on-record",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Primary engine in Book form: the missing island enters the ledger as a party. Entries owed to or by its households are the clearest case of a debt no one can pay, and holding them keeps a claim pointing toward the island. The absence becomes an accounting fact that the house must decide about, not only a gap that gatherings perform around.",
+      "condition": "Some open entries name households of the island that did not return, and the house cannot know whether those households can still be reached.",
+      "choice": "Treat the island's entries like any drifted household's, or set them apart.",
+      "consequence": "Whatever the house decides for drifted households it decides for the absent island too, so the vote on holding is also, for some members, a vote on whether the island is still owed faith.",
+      "changed_state": "The absence has standing in a formal record for the first time: the held debt keeps the island's households in the ledger without saying whether they are alive, reachable or returning.",
+      "new_possibility": "If the author's fate decision allows contact or return, a held debt is a place where repayment or reunion could be recorded.",
+      "refs": [
+        {"kind": "series_node", "id": "en-unreturned-island"},
+        {"kind": "series_node", "id": "tr-vanished-place"},
+        {"kind": "prior_book_element", "id": "book-1#ag-absent-islanders"},
+        {"kind": "book_element", "id": "dec-island-fate"},
+        {"kind": "book_element", "id": "asm-island-entries"},
+        {"kind": "series_question", "id": "q-missing-island-fate"}
+      ]
+    },
+    {
+      "id": "eng-readings-of-the-hold",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Interpretation in Book form: the rival readings of the gap that began in Book 2 become rival readings of the debt. To some, holding is faith kept; to others it is a burden laid on children who did not give or receive; to others it is a claim, a way of keeping standing over absent households' places. The narrow vote makes these readings into a divided house.",
+      "condition": "The rival readings of the gap from Book 2 persist, and a marked gap can already be read as a claim or as weakness.",
+      "choice": "Members vote by the reading they hold.",
+      "consequence": "The hold passes narrowly, so the losing side remains inside the house and the decision is contested from the moment it is made.",
+      "changed_state": "The interpretive divide has an institutional form: a recorded vote with a majority and a minority.",
+      "new_possibility": "The minority can reopen the question through the sunset, which is still to be voted.",
+      "refs": [
+        {"kind": "series_node", "id": "en-interpretation-opportunity"},
+        {"kind": "series_node", "id": "tr-rival-interpretations"},
+        {"kind": "prior_book_element", "id": "book-2#eng-rival-readings"},
+        {"kind": "prior_book_element", "id": "book-2#cost-reading-contest"}
+      ]
+    },
+    {
+      "id": "eng-unvalued-answer",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The unread object as an entry: the relay's object answered the gap's goods, but it carries no account, so the house cannot enter it as settlement, and cannot enter it as nothing. It sits against the gap's share as an answer of unknown value.",
+      "condition": "The gap's share of goods went to the relay, and the relay's answer is in a notation no one reads.",
+      "choice": "Count the object as repayment and close the gap's entry, or hold the entry open beside the object.",
+      "consequence": "The house holds the gap's entry open beside the object, because counting an unread answer as payment would decide what it means.",
+      "changed_state": "The held debt class includes an entry that has been answered but not settled.",
+      "new_possibility": "If the notation is later read, the house will have to decide whether the answer settles the entry.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-2#eng-reply-turn"},
+        {"kind": "prior_book_element", "id": "book-2#ag-relay"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"},
+        {"kind": "book_element", "id": "asm-counter-gift-unread"},
+        {"kind": "series_node", "id": "th-humility-of-understanding"}
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "ag-keeping-house",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "The keeping house, the institution that keeps and certifies the hospitality tallies. Motive: keep the ledger trustworthy, so that a tally still means something. Constraint: it cannot collect or close in kind any entry whose other party has drifted out of reach, and it decides by vote, so a divided membership can only produce a narrow decision. It is an institution, not a named character.",
+      "interpretation": "The placeholder and d-opn name a 'keeping house' as a role, not a proper name, so no name is given. d-led describes tallies certified at markets and celebrations; this Book places the certifying role in the keeping house as a working inference.",
+      "refs": [
+        {"kind": "source_item", "id": "book-4-source"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-led"},
+        {"kind": "series_node", "id": "en-bond-maintenance"}
+      ]
+    },
+    {
+      "id": "ag-indebted-household",
+      "attribution": "derived",
+      "epistemic_status": "conditional",
+      "text": "A household that gave toward the kept gap in Book 2 and now holds an entry it cannot close. Motive: keep faith with what it gave toward. Constraint: its debt will pass to a child, so its faith is paid for by an heir. This is a role, not a named household or character, and no relationship within it is fixed beyond the heir role the placeholder states.",
+      "interpretation": "The placeholder speaks of 'the household from Book 2'. The accepted Book 2 record has only collective households and a carrier role, so this Book reads the household as one among those whose goods went to the gap. It depends on asm-book2-household.",
+      "refs": [
+        {"kind": "source_item", "id": "book-4-source"},
+        {"kind": "prior_book_element", "id": "book-2#ag-households"},
+        {"kind": "prior_book_element", "id": "book-2#cost-shared-space"},
+        {"kind": "book_element", "id": "asm-book2-household"}
+      ]
+    },
+    {
+      "id": "ag-heirs",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The young who will inherit held debts. Their constraint is that they inherit an obligation from gifts they did not give and hostings they did not receive. Their own motives are not given in any source, and whether they have a voice in the house's vote is not stated. They are a collective role; the one heir named in the Book is a role, not a character identity.",
+      "refs": [
+        {"kind": "source_item", "id": "book-4-source"},
+        {"kind": "series_node", "id": "rx-consequential-choice"},
+        {"kind": "book_element", "id": "dec-darkness"},
+        {"kind": "book_element", "id": "unr-heir-voice"}
+      ]
+    },
+    {
+      "id": "ag-closers",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Members of the house who would close the debts. Motive: spare the young an inheritance of obligations no one can discharge, and keep the ledger to what can be settled. Constraint: closing ends the faith the entries record, and in Book 1 the communities' forgiveness was their own act of warmth, so closing now can look like forgiving what is not theirs to forgive.",
+      "refs": [
+        {"kind": "source_item", "id": "book-4-source"},
+        {"kind": "prior_book_element", "id": "book-1#eng-waiting-debt"}
+      ]
+    },
+    {
+      "id": "ag-holders",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Members of the house who would hold the debts. Motive: keep faith with households the drift has carried away, including the absent island's, so that distance does not cancel belonging. Constraint: holding burdens the young, and some holders may value the hold as standing over absent households' places, which mixes faith with advantage.",
+      "refs": [
+        {"kind": "source_item", "id": "book-4-source"},
+        {"kind": "series_node", "id": "th-belonging-across-distance"},
+        {"kind": "prior_book_element", "id": "book-2#cost-reading-contest"}
+      ]
+    },
+    {
+      "id": "ag-relay",
+      "attribution": "derived",
+      "epistemic_status": "conditional",
+      "text": "The relay, recipient of the gap's goods in Book 2, which returned the unread object. In Book 4 it is not a party to the vote; it is present only as the other side of an entry that was answered without account. Its sender remains open.",
+      "interpretation": "Carried from the Book 2 record without development. d-ctg proposes that the relay has had contact with the island's people; this Book does not adopt that.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-2#ag-relay"},
+        {"kind": "prior_book_element", "id": "book-2#un-reply-sender"},
+        {"kind": "book_element", "id": "asm-counter-gift-unread"}
+      ]
+    },
+    {
+      "id": "ag-absent-islanders",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The people of the island that did not return, present in Book 4 only as parties to entries. Their condition, motives and reach are unknown, and whether they ever become a viewpoint is an author decision.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#ag-absent-islanders"},
+        {"kind": "series_node", "id": "en-unreturned-island"}
+      ]
+    }
+  ],
+  "choice": {
+    "id": "ch-hold-or-close",
+    "attribution": "derived",
+    "epistemic_status": "asserted",
+    "text": "The keeping house decides what to do with debts no one can pay: close them, which ends the faith they record, or hold them, which burdens the young. The decision is made before anyone knows whether the drifted households, or the absent island's, can ever be reached.",
+    "interpretation": "The two poles and the outcome follow the placeholder; the further options are this Book's, two of them taken from the alternatives the d-opn proposal lists (forgiveness or transfer).",
+    "refs": [
+      {"kind": "source_item", "id": "book-4-source"},
+      {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn"},
+      {"kind": "series_node", "id": "rx-consequential-choice"}
+    ],
+    "options": [
+      {
+        "id": "opt-close-debts",
+        "attribution": "derived",
+        "epistemic_status": "hypothetical",
+        "text": "Close the debts: strike unpayable entries from the ledger, so no heir inherits them. This ends the faith the entries record and removes the absent households from the account.",
+        "interpretation": "One pole of the placeholder's choice.",
+        "refs": [{"kind": "source_item", "id": "book-4-source"}]
+      },
+      {
+        "id": "opt-hold-debts",
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "text": "Hold the debts: create an institution that keeps unpayable entries open without closing them, passes them to heirs, and ends them only at a sunset whose length is still to be voted.",
+        "interpretation": "The placeholder's chosen pole. This Book adds that the hold is a decision of the house, so the entries are open by choice and not by neglect.",
+        "refs": [
+          {"kind": "source_item", "id": "book-4-source"},
+          {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn"}
+        ]
+      },
+      {
+        "id": "opt-forgive-again",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "text": "Forgive again, as in Book 1: cancel the mounting entries by the communities' own act at a season's close. This repeats the Book 1 warmth but asks creditors to give up claims that are not the communities' to give, and leaves nothing on record toward the absent households.",
+        "refs": [
+          {"kind": "prior_book_element", "id": "book-1#eng-waiting-debt"},
+          {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn"}
+        ]
+      },
+      {
+        "id": "opt-transfer-to-house",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "text": "Transfer the debts to the house: the keeping house takes the unpayable entries as its own, so no household or heir carries them. This spares the young but turns faith between households into the obligation of an institution, and makes the house a holder of claims over absent households' places.",
+        "refs": [
+          {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn"},
+          {"kind": "series_node", "id": "en-interpretation-opportunity"}
+        ]
+      },
+      {
+        "id": "opt-hold-without-end",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "text": "Hold the debts without a sunset: entries pass from heir to heir until settled. This keeps faith most fully and burdens the young without limit.",
+        "refs": [{"kind": "source_item", "id": "book-4-source"}]
+      }
+    ],
+    "chosen_option_id": "opt-hold-debts",
+    "costs_kept_visible": [
+      {
+        "id": "cost-burdens-young",
+        "attribution": "derived",
+        "epistemic_status": "conditional",
+        "text": "Holding burdens the young: heirs inherit obligations from gifts they did not give, and their standing in the ledger begins in debt to households they may never meet. How heavy the burden may become is bounded by the author's darkness decision.",
+        "interpretation": "The burden is stated by the placeholder; its weight depends on dec-darkness.",
+        "refs": [
+          {"kind": "source_item", "id": "book-4-source"},
+          {"kind": "book_element", "id": "dec-darkness"}
+        ]
+      },
+      {
+        "id": "cost-divided-house",
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "text": "The vote is narrow, so the house that holds the debts is divided over holding them, and the minority stays inside it with the sunset still to fight over.",
+        "interpretation": "The narrow vote is the placeholder's; the continuing division is this Book's inference.",
+        "refs": [{"kind": "source_item", "id": "book-4-source"}]
+      },
+      {
+        "id": "cost-faith-made-liability",
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "text": "What Book 2 kept as an expectation carried by practice now has formal standing as a liability. The kept gap's goodwill is recorded as debt, which can be counted, inherited and contested in ways a custom could not be.",
+        "refs": [
+          {"kind": "prior_book_element", "id": "book-2#as-expectation-custom"},
+          {"kind": "prior_book_element", "id": "book-2#transform-kept-place"}
+        ]
+      },
+      {
+        "id": "cost-forgiveness-withheld",
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "text": "Book 1's communities forgave the waiting's cost by their own act; the house now declines to forgive. The warmth of Book 1 is not undone, but it is shown to have had a limit, and some will read the hold as the end of that generosity.",
+        "refs": [
+          {"kind": "prior_book_element", "id": "book-1#eng-waiting-debt"},
+          {"kind": "prior_book_element", "id": "book-1#sc-complicates-debt"},
+          {"kind": "series_node", "id": "rx-warm-belonging"}
+        ]
+      }
+    ],
+    "transformation": {
+      "id": "tf-held-debt",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "By the end of the Book the ledger holds a new class of entry, the held debt: an obligation kept open by decision, with an heir and a sunset whose length is still to be voted. Faith toward drifted and absent households has changed from a custom into an institution, and that institution is what later Books inherit, contest or end.",
+      "interpretation": "The changed state is the placeholder's and d-opn's; the reading as faith turned institution is this Book's.",
+      "refs": [
+        {"kind": "source_item", "id": "book-4-source"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn"},
+        {"kind": "series_node", "id": "thr-practices-tested"}
+      ]
+    }
+  },
+  "local_resolution": [
+    {
+      "id": "lr-hold-voted",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "closure": true,
+      "text": "The local question is answered: the house holds the debts by a narrow vote, and the held debt exists as an entry class by the Book's end.",
+      "interpretation": "Closure follows the placeholder's outcome.",
+      "refs": [{"kind": "source_item", "id": "book-4-source"}]
+    },
+    {
+      "id": "lr-heir-named",
+      "attribution": "derived",
+      "epistemic_status": "conditional",
+      "closure": true,
+      "text": "The local outcome: a child of the household from Book 2 is entered as heir to a held debt. This is an entry in the ledger, an institutional naming of an heir role, not a character identity or a relationship state fixed by this Book.",
+      "interpretation": "The outcome is the placeholder's. It depends on asm-book2-household for which household, and on dec-darkness for how heavily the heir is burdened.",
+      "refs": [
+        {"kind": "source_item", "id": "book-4-source"},
+        {"kind": "book_element", "id": "asm-book2-household"},
+        {"kind": "book_element", "id": "dec-darkness"}
+      ]
+    },
+    {
+      "id": "lr-sunset-open",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "closure": false,
+      "text": "The length of the sunset is not voted in this Book. The hold has an end in principle and none in fact.",
+      "interpretation": "The placeholder places the contest over the sunset in Book 5.",
+      "refs": [{"kind": "source_item", "id": "book-4-source"}]
+    },
+    {
+      "id": "lr-answer-unsettled",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false,
+      "text": "The gap's entry stays open beside the relay's unread object; whether the object settles it is not decided.",
+      "refs": [{"kind": "book_element", "id": "asm-counter-gift-unread"}]
+    },
+    {
+      "id": "lr-fate-cause-open",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false,
+      "text": "The island's fate and the cause of the migrations are left open. Holding the island's entries does not presume the island will return, and the Book gives no explanation of the drift.",
+      "refs": [
+        {"kind": "book_element", "id": "dec-island-fate"},
+        {"kind": "book_element", "id": "dec-explicability"}
+      ]
+    }
+  ],
+  "series_consequences": [
+    {
+      "id": "sc-changes-ledger",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "kind": "changes",
+      "text": "Changes the ledger: the held debt is a new class of entry, so later Books inherit an account in which some obligations are open by decision, with heirs and a sunset still to be fixed.",
+      "interpretation": "From the placeholder and d-opn.",
+      "refs": [
+        {"kind": "source_item", "id": "book-4-source"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn"}
+      ]
+    },
+    {
+      "id": "sc-changes-generations",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes",
+      "text": "Changes the time-scale of the bond practices: obligations now pass across generations, so the series' faith toward the absent can outlast the people who first kept it.",
+      "refs": [
+        {"kind": "series_node", "id": "th-belonging-across-distance"},
+        {"kind": "book_element", "id": "asm-book2-household"}
+      ]
+    },
+    {
+      "id": "sc-changes-gap-formal",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "kind": "changes",
+      "text": "Changes the kept gap from a custom carried by practice into an obligation held by an institution. The Book 2 assumption that no institution holds a formal record of the place is superseded for the gap's goods.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-2#as-expectation-custom"},
+        {"kind": "prior_book_element", "id": "book-2#transform-kept-place"}
+      ]
+    },
+    {
+      "id": "sc-complicates-forgiveness",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "kind": "complicates",
+      "text": "Complicates the warmth recorded in Book 1: the communities that once forgave the waiting's cost now decline to forgive, so generosity is shown to have limits and to be contested when it would fall on others.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#sc-complicates-debt"},
+        {"kind": "series_node", "id": "rx-warm-belonging"}
+      ]
+    },
+    {
+      "id": "sc-complicates-bond-placement",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "kind": "complicates",
+      "text": "Complicates the bond-practice placements: Book 2 tested the earlier strain placement and left the fuller practice arc, placed from Book 4, to later Books. Book 4 begins that fuller arc institutionally, so the placement conflict Book 2 recorded is now pressed from both ends; which placement the owner keeps is still not decided.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-2#sc-bond-placement"},
+        {"kind": "prior_book_element", "id": "book-2#un-placement-conflict"},
+        {"kind": "series_node", "id": "thr-practices-tested"}
+      ]
+    },
+    {
+      "id": "sc-preserves-fate-open",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "preserves",
+      "text": "Preserves the island's fate as open and earned hope as unpresumed: a held debt keeps faith without a promise of return, and the sunset means the faith has an end the house will set, not a reunion it expects.",
+      "refs": [
+        {"kind": "book_element", "id": "dec-island-fate"},
+        {"kind": "series_node", "id": "rx-earned-hope"},
+        {"kind": "series_question", "id": "q-missing-island-fate"}
+      ]
+    },
+    {
+      "id": "sc-preserves-explanation",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "preserves",
+      "text": "Preserves the withheld explanation: the drift is the cause of unpayable entries in the Book, but the Book does not explain the drift, and the unread object stays unread.",
+      "refs": [
+        {"kind": "book_element", "id": "dec-explicability"},
+        {"kind": "book_element", "id": "asm-counter-gift-unread"}
+      ]
+    },
+    {
+      "id": "sc-preserves-costs-forward",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "kind": "preserves",
+      "text": "Preserves the principle that costs carry forward unreversed: the gap's costs from Book 2 are not cancelled here; they are held.",
+      "refs": [{"kind": "prior_book_element", "id": "book-2#sc-costs-carry-forward"}]
+    }
+  ],
+  "later_possibilities": [
+    {
+      "id": "lp-sunset-contest",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "kind": "enabled",
+      "text": "The political contest over the sunset's length, which the placeholder places in Book 5. The narrow vote leaves a minority ready to contest it.",
+      "interpretation": "The Book 5 placement is the placeholder's and d-opn's, not settled by this Book.",
+      "refs": [
+        {"kind": "source_item", "id": "book-4-source"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn"}
+      ]
+    },
+    {
+      "id": "lp-inheritance-generations",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "kind": "enabled",
+      "text": "Inheritance across generations, which the placeholder places in Book 7: the heir named here can later carry the held debt.",
+      "interpretation": "Placement from the placeholder; this Book does not depend on it.",
+      "refs": [{"kind": "source_item", "id": "book-4-source"}]
+    },
+    {
+      "id": "lp-held-account",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "kind": "enabled",
+      "text": "The held account seeded in Book 1 and Book 2 now has an institution to keep it: later Books can record what the communities keep toward the island as held debts.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#lp-held-account-seeded"},
+        {"kind": "prior_book_element", "id": "book-2#lp-held-account"}
+      ]
+    },
+    {
+      "id": "lp-answer-read",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "If the notation is read in a later Book, the house must decide whether the answer settles the gap's entry, so a partial explanation would also be an accounting decision.",
+      "refs": [
+        {"kind": "book_element", "id": "asm-counter-gift-unread"},
+        {"kind": "book_element", "id": "dec-explicability"}
+      ]
+    },
+    {
+      "id": "lp-repayment-recorded",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "If the fate decision allows contact or return, a held debt is where repayment or reunion could be recorded.",
+      "refs": [{"kind": "book_element", "id": "dec-island-fate"}]
+    },
+    {
+      "id": "lp-silent-forgiveness-closed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "kind": "closed",
+      "text": "A season-end forgiveness of the kind Book 1 recorded is closed for held entries while the hold stands: they can end only by settlement, by the sunset or by reversing the vote.",
+      "refs": [{"kind": "prior_book_element", "id": "book-1#eng-waiting-debt"}]
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "asm-forgiveness-stands",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The Book 1 forgiveness stands: no part of the waiting's cost returns as a held debt. The debts Book 4 must hold are entries made after Book 1.",
+      "reversal": "If the owner revises the Book 1 record so that the waiting's cost carries a balance forward, the held debt includes that cost, the 'inherits the waiting' of the placeholder becomes literal, and cost-forgiveness-withheld must be rewritten.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#eng-waiting-debt"},
+        {"kind": "prior_book_element", "id": "book-1#unr-debt-due-season"}
+      ]
+    },
+    {
+      "id": "asm-ledger-institution",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The hospitality ledger named in the Book 1 record is kept and certified by a keeping house that decides by vote. No prior record states how the ledger is kept.",
+      "reversal": "If the ledger is shown to be kept only by households without a common house, the decision must be reframed as many household decisions, and the narrow vote becomes a count of households rather than a vote of an institution.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#eng-waiting-debt"},
+        {"kind": "source_item", "id": "book-4-source"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-led"}
+      ]
+    },
+    {
+      "id": "asm-book2-household",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "'The household from Book 2' is read as one of the households whose goods went to the kept gap; the Book 2 record names no single household and no child.",
+      "reversal": "If Book 2 is revised to carry a specific gifting household (as the d-ctg proposal describes), that household takes this role; if no household in Book 2 gave toward the gap, the heir comes from a household new to Book 4 and the link to Book 2 is lost.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-2#ag-households"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-ctg"}
+      ]
+    },
+    {
+      "id": "asm-open-entry-registered",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The open entry registered at the close of Book 1 is adopted as the first open entry and the precedent for the entries that now mount.",
+      "reversal": "If the Book 1 open-entry registration is not adopted, the mounting entries begin with the gap's share in Book 2, and the absence first enters the ledger in Book 4.",
+      "refs": [{"kind": "prior_book_element", "id": "book-1#lr-absence-open-entry"}]
+    },
+    {
+      "id": "asm-counter-gift-unread",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The relay's object is still unread in Book 4, so it cannot be valued as repayment.",
+      "reversal": "If a Book 3 record or a revision gives the notation a reading before Book 4, the house must decide in this Book whether the object settles the gap's entry, and eng-unvalued-answer changes from an open entry to a settlement question.",
+      "refs": [{"kind": "prior_book_element", "id": "book-2#eng-reply-turn"}]
+    },
+    {
+      "id": "asm-island-entries",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Some of the mounting entries name households of the island that did not return, as well as households only drifted out of reach.",
+      "reversal": "If the ledger records no entry with the absent island's households, the hold concerns only drifted households, and the primary engine enters Book 4 only through the gap's share.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#lr-absence-open-entry"},
+        {"kind": "series_node", "id": "en-unreturned-island"}
+      ]
+    },
+    {
+      "id": "asm-no-book3",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "No Book 3 record is in the packet, so Book 4 builds only on Books 1 and 2 and the placeholder, and does not develop the cairn the placeholder says it inherits.",
+      "reversal": "When a Book 3 record is accepted, the cairn and any partial answer it carries are rebuilt into Book 4's inheritance, and asm-counter-gift-unread is checked against it.",
+      "refs": [{"kind": "source_item", "id": "book-4-source"}]
+    },
+    {
+      "id": "asm-sunset-deferred",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "The sunset's length is to be voted, and that vote is not taken in Book 4.",
+      "interpretation": "The placeholder places the contest over the sunset in Book 5.",
+      "reversal": "If the Book 5 contest is moved into Book 4, the Book closes on the sunset's length and lr-sunset-open becomes a closure.",
+      "refs": [{"kind": "source_item", "id": "book-4-source"}]
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "alt-close-with-memorial",
+      "title": "Close the debts and keep a memorial",
+      "status": "hypothetical",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "text": "The house closes the debts but keeps a memorial entry for each absent household, so the faith is honored without burdening heirs.",
+      "rationale": "Spares the young and keeps warmth, but removes the cross-generational inheritance the Book 5 and Book 7 placements need."
+    },
+    {
+      "id": "alt-heirs-vote",
+      "title": "Heirs vote on their own inheritance",
+      "status": "hypothetical",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "text": "The young who would inherit held debts are given a voice in the vote.",
+      "rationale": "Sharpens fairness across generations, but no source says who votes, and it would fix heir characters' commitments this Book should not create."
+    },
+    {
+      "id": "alt-sunset-now",
+      "title": "Vote the sunset in Book 4",
+      "status": "hypothetical",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "text": "The house votes both the hold and the sunset's length in this Book.",
+      "rationale": "Gives fuller local closure, but takes the Book 5 contest's question away."
+    },
+    {
+      "id": "alt-absent-viewpoint",
+      "title": "The absent island's view of the debt",
+      "status": "hypothetical",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "text": "The absent island's people are shown keeping their own record of what they owe and are owed.",
+      "rationale": "Would make the debt reciprocal, but depends on the viewpoint and fate decisions and on the stranded-record placement, all left open."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "unr-forgiveness-tension",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The placeholder says the Book inherits 'the waiting' and that households pass debts to heirs, while the accepted Book 1 record forgives the waiting's cost with no balance carried forward. This Book reads the held debts as later entries; whether the owner intends the waiting's cost to return is not decided.",
+      "refs": [
+        {"kind": "source_item", "id": "book-4-source"},
+        {"kind": "prior_book_element", "id": "book-1#eng-waiting-debt"}
+      ]
+    },
+    {
+      "id": "unr-no-book3",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "No Book 3 record is in the packet. The cairn the placeholder says Book 4 inherits is not described in any visible record, so it is not developed here.",
+      "refs": [{"kind": "source_item", "id": "book-4-source"}]
+    },
+    {
+      "id": "unr-household-identity",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The Book 2 record names no single household and no child. Which household faces the debt, and who the heir is, are not settled, and this Book creates no character identity for them.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-2#ag-households"},
+        {"kind": "source_item", "id": "book-4-source"}
+      ]
+    },
+    {
+      "id": "unr-debt-content",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "What the held debts consist of (goods, hostings, labor), how large they are and how many entries mount is not stated in any source.",
+      "refs": [{"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-led"}]
+    },
+    {
+      "id": "unr-heir-voice",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Who votes in the keeping house, and whether heirs have any voice or consent in the debts they inherit, is not stated.",
+      "refs": [{"kind": "source_item", "id": "book-4-source"}]
+    },
+    {
+      "id": "unr-sunset-length",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The sunset's length, and what happens to a held debt when it is reached, are not stated.",
+      "refs": [{"kind": "source_item", "id": "book-4-source"}]
+    },
+    {
+      "id": "unr-house-origin",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Neither prior record mentions the keeping house. Whether it existed before Book 4 or how it came to certify tallies is not settled.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn"},
+        {"kind": "prior_book_element", "id": "book-2#as-expectation-custom"}
+      ]
+    },
+    {
+      "id": "unr-shift-placement",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The conflict between Book 1's overnight shift and the shifting-proximity placements from Book 2 and Book 3 is inherited unresolved; Book 4 uses the changed reach only as a cause of unpayable entries.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#unr-drift-placement-conflict"},
+        {"kind": "prior_book_element", "id": "book-2#un-book1-shift-placement"}
+      ]
+    },
+    {
+      "id": "unr-placeholder-only",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "text": "No author-written source exists for Book 4. Its promise, choice and outcome come from an operator construction placeholder and a noncanonical creative proposal, neither of which is author material.",
+      "interpretation": "Recorded so that no Book 4 element is read as author-adopted.",
+      "refs": [{"kind": "source_item", "id": "book-4-source"}]
+    }
+  ],
+  "open_author_decisions": [
+    {
+      "id": "dec-island-fate",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "text": "Whether the series allows permanent loss of the missing island and its people, or whether earned hope includes some form of return or reunion. Holding the island's entries must not presume either.",
+      "interpretation": "Book 4's held debts point toward the island, so this decision governs whether they can ever be settled.",
+      "series_question_index": 0,
+      "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+      "refs": [{"kind": "series_node", "id": "thr-series-question"}]
+    },
+    {
+      "id": "dec-explicability",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "text": "How far the migrations are explained by the end of the series: fully explicable, partially understood or enduringly mysterious. Book 4 gives no explanation of the drift.",
+      "series_question_index": 1,
+      "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+      "refs": [{"kind": "series_node", "id": "en-unreturned-island"}]
+    },
+    {
+      "id": "dec-viewpoint",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "text": "Whether the series uses a single central viewpoint, a small set of linked viewpoints or a broad ensemble. Whether the vote is seen through the house, the indebted household or the heir depends on it.",
+      "series_question_index": 2,
+      "series_question_sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc",
+      "refs": [{"kind": "series_node", "id": "rx-scale-with-intimacy"}]
+    },
+    {
+      "id": "dec-book-autonomy",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "text": "Whether each Book must resolve its own local question, or may end on an open turn. This Book proposes local closure on the vote, with the sunset left open.",
+      "series_question_index": 3,
+      "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626",
+      "refs": [{"kind": "series_node", "id": "st-book-dual-question"}]
+    },
+    {
+      "id": "dec-darkness",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "text": "How dark consequences may become while keeping the warm, hopeful promise. In Book 4 this bounds how heavily the held debt may burden the young.",
+      "series_question_index": 4,
+      "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+      "refs": [{"kind": "series_node", "id": "rx-earned-hope"}]
+    }
+  ],
+  "typed_edges": [
+    {"id": "te-ledger-pressures-choice", "source": "eng-unpayable-ledger", "target": {"kind": "book_element", "id": "ch-hold-or-close"}, "dependency": "pressures", "function": "Mounting unpayable entries force the house to choose between closing and holding."},
+    {"id": "te-hold-transforms-ledger", "source": "opt-hold-debts", "target": {"kind": "book_element", "id": "tf-held-debt"}, "dependency": "transforms", "function": "The chosen hold creates the held debt as a new class of entry."},
+    {"id": "te-gap-sets-up-entry", "source": "inh-marked-gap", "target": {"kind": "book_element", "id": "eng-unpayable-ledger"}, "dependency": "sets_up", "function": "The gap's share of goods from Book 2 is among the entries that cannot be settled."},
+    {"id": "te-forgiveness-contradicted", "source": "cost-forgiveness-withheld", "target": {"kind": "book_element", "id": "inh-forgiven-waiting"}, "dependency": "pressures", "function": "Declining to forgive presses against the Book 1 forgiveness without undoing it."},
+    {"id": "te-readings-pressure-vote", "source": "eng-readings-of-the-hold", "target": {"kind": "book_element", "id": "cost-divided-house"}, "dependency": "sets_up", "function": "Rival readings of the debt produce the narrow, divided vote."},
+    {"id": "te-object-depends", "source": "eng-unvalued-answer", "target": {"kind": "book_element", "id": "inh-unread-object"}, "dependency": "depends_on", "function": "The unvalued entry depends on the relay's object remaining unread."},
+    {"id": "te-heir-depends-household", "source": "lr-heir-named", "target": {"kind": "book_element", "id": "asm-book2-household"}, "dependency": "depends_on", "function": "Which household's child is named heir depends on reading the Book 2 household."},
+    {"id": "te-sunset-sets-up-contest", "source": "lr-sunset-open", "target": {"kind": "book_element", "id": "lp-sunset-contest"}, "dependency": "sets_up", "function": "The unvoted sunset sets up the later contest over its length."},
+    {"id": "te-heir-sets-up-inheritance", "source": "lr-heir-named", "target": {"kind": "book_element", "id": "lp-inheritance-generations"}, "dependency": "sets_up", "function": "The named heir can later carry the held debt across generations."},
+    {"id": "te-absence-engine-node", "source": "eng-absence-on-record", "target": {"kind": "series_node", "id": "en-unreturned-island"}, "dependency": "depends_on", "function": "The absence on record is the primary engine's Book 4 form."},
+    {"id": "te-tf-practices", "source": "tf-held-debt", "target": {"kind": "series_node", "id": "thr-practices-tested"}, "dependency": "transforms", "function": "A custom of faith becomes an institution, a step in the practices-tested thread."},
+    {"id": "te-burden-young-pressures", "source": "cost-burdens-young", "target": {"kind": "series_node", "id": "rx-consequential-choice"}, "dependency": "pressures", "function": "The burden on heirs gives the choice a cost readers can weigh."},
+    {"id": "te-gap-formal-transforms", "source": "sc-changes-gap-formal", "target": {"kind": "book_element", "id": "inh-marked-gap"}, "dependency": "transforms", "function": "The kept gap's goodwill gains formal standing as a held obligation."},
+    {"id": "te-held-account-payoff", "source": "lp-held-account", "target": {"kind": "book_element", "id": "inh-open-entry"}, "dependency": "pays_off", "function": "The open entry of Book 1 gains an institution that can hold accounts of it."}
+  ]
+}

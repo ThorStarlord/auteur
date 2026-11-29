@@ -1,0 +1,1940 @@
+{
+ "schema_version": 1,
+ "book_number": 6,
+ "title": "Book 6: The Rescue Through the Drowned Water (working)",
+ "function": {
+  "id": "fn-book-6",
+  "text": "Working function, an agent proposal read from the Book 6 construction placeholder, which is not author material. The placeholder's promise is a rescue: a neighbouring island shifts into the closed channel and strands a community that holds one of the rival readings, and the rescue can be made only through the drowned water. The placeholder gives as the Book's reason to exist a heroism with real cost that does not depend on solving the mystery. This Book carries that reason as its own working function.",
+  "refs": [
+   {
+    "kind": "source_item",
+    "id": "book-6-source"
+   },
+   {
+    "kind": "creative_proposal",
+    "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rsc"
+   },
+   {
+    "kind": "series_node",
+    "id": "rx-consequential-choice"
+   },
+   {
+    "kind": "series_node",
+    "id": "tr-ordinary-generous-heroism"
+   }
+  ],
+  "provenance": null,
+  "attribution": "agent_proposed",
+  "epistemic_status": "asserted",
+  "interpretation": null,
+  "question": "Will the communities cross the drowned water to reach a community whose reading denies the absence any claim on them?",
+  "pressure": "The crossing risks the rescuers' lives, and the first entry across the reading divide is opened by the generosity itself, so the rescue both spends and creates obligation."
+ },
+ "inherited": [
+  {
+   "id": "inh-author-constraints",
+   "text": "Story Vision fixed constraints carried into Book 6: islands genuinely change geographical position; migrations are not currently predictable to the communities; communities have developed social and cultural practices around them; one inhabited island has failed to return when expected; the intended experience includes wonder, warmth, belonging, consequential heroism and earned hope; the target is a twelve-Book series.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "story-vision"
+    }
+   ],
+   "provenance": null,
+   "attribution": "derived",
+   "epistemic_status": "asserted",
+   "interpretation": "Book 6 keeps the first constraint literal: the shift it stages moves a real island into a real channel, so the rescue is a crossing of actual water and not a rumour."
+  },
+  {
+   "id": "ev-story-experience",
+   "text": "The Story Vision names generous and courageous acts of heroism and complicated choices whose consequences matter among the intended reader experiences, and it asks for earned hope rather than predetermined victory.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "story-vision"
+    }
+   ],
+   "provenance": null,
+   "attribution": "derived",
+   "epistemic_status": "asserted",
+   "interpretation": "Book 6 supplies one costed act of generosity. It does not by itself supply the earned hope the series is to build over twelve Books."
+  },
+  {
+   "id": "inh-broken-regularity",
+   "text": "The trusted regularity that every known inhabited island returns within its expected cycle is in doubt for one island. Book 1 turned it from a premise into a question and Book 4 carries that doubt forward. Book 6 neither restores the regularity nor explains the break.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-1#inh-world-rule"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-4#inh-broken-regularity"
+    },
+    {
+     "kind": "series_node",
+     "id": "en-unreturned-island"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null
+  },
+  {
+   "id": "inh-readings",
+   "text": "The absence is read three ways, which Book 5 keeps as parallel accounts: that the drift took the island, that someone took it, and that its people chose to go. No reading is adjudicated. Book 6 inherits the readings side by side, and the rescue falls across one of them.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#loc-readings-open"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#asm-readings-parallel"
+    },
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rdg"
+    },
+    {
+     "kind": "series_node",
+     "id": "tr-rival-interpretations"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null
+  },
+  {
+   "id": "inh-held-debts",
+   "text": "Book 4 leaves open entries held as a class that stays open until a sunset vote whose length the record does not set: the held debt. Book 6 inherits that class as recorded and does not reopen the Book 4 vote.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-4#tf-held-debt"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-4#eng-hold-open"
+    },
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null
+  },
+  {
+   "id": "inh-debts-without-due-season",
+   "text": "The accepted record carries debts without a due season: the Book 1 waiting debt, with the communities as holder; the carrier's payment that Book 2 notes has no due date; and the Book 4 inherited debt. No accepted record sets a due season for any of them.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-1#eng-waiting-debt"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-2#un-book1-debt-due-season"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-4#inh-waiting-debt"
+    },
+    {
+     "kind": "book_element",
+     "id": "asm-prior-records"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null
+  },
+  {
+   "id": "inh-stranded-closed",
+   "text": "Book 5 keeps the stranded people's own record closed and opens no channel to them. The community Book 6 rescues is described by the placeholder only as a community that holds one of the rival readings and is stranded by a shift. No visible source identifies it with the missing island's people, so Book 6 does not treat the rescue as contact with them.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#cons-stranded-closed"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#pos-stranded-early"
+    },
+    {
+     "kind": "book_element",
+     "id": "asm-prior-records"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null
+  },
+  {
+   "id": "inh-renewal-test",
+   "text": "Book 5's record closes the bond-practice renewal test as not renewed: the split custom recombines two families and yields none beyond the three that the bond-maintenance node names. The exhaustion risk stays open. Book 6 inherits practices that have not renewed beyond those three.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#loc-renewal-test"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#cons-exhaustion-open"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#eng-exhaustion-risk"
+    },
+    {
+     "kind": "book_element",
+     "id": "asm-prior-records"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null
+  },
+  {
+   "id": "inh-trade-claims",
+   "text": "Book 5's record condemns the passage-rights trade. The claims it sold over the island's last reported position are recorded but not adjudicated, and the grievance carries forward as an open account. The rescue does not change those claims.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#loc-trade-judgment"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#loc-vacancy-claim"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#cons-trade-claims"
+    },
+    {
+     "kind": "book_element",
+     "id": "asm-prior-records"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null
+  },
+  {
+   "id": "inh-window-proximity",
+   "text": "Book 5's record gives a window in which a neighbouring inhabited island comes within crossing reach for a season of unknown length, a new configuration of the overnight shift that Book 1 stages. Book 6 records a further shift that closes a channel. Whether it is the same neighbouring island is unresolved (un-window-link).",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#eng-proximity-window"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#inh-earlier-proximity"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-1#eng-neighbour-shift"
+    },
+    {
+     "kind": "book_element",
+     "id": "asm-prior-records"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null
+  },
+  {
+   "id": "inh-no-cause",
+   "text": "No accepted record gives the cause of the non-return. Book 1 leaves the cause unstated, Book 2 adds no cause, and Book 4 gives none. Book 5 records its explanation as partial, with the readings as parallel accounts, and adopts no cause.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-1#lr-cause-unstated"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-2#cl-cause"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-4#inh-no-cause-given"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#loc-explanation"
+    },
+    {
+     "kind": "book_element",
+     "id": "asm-prior-records"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null
+  }
+ ],
+ "engines": [
+  {
+   "id": "eng-shift-closes-channel",
+   "text": "Engine: the overnight shift and the stranding, as the placeholder states them, read with creative proposal d-drf, which places drift shifts that reshape neighbourhoods. The placeholder calls this shift the drift's; that label is not an explanation of the migrations (see asm-drift-label).",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "book-6-source"
+    },
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-drf"
+    },
+    {
+     "kind": "series_node",
+     "id": "en-migration-uncertainty"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "condition": "Overnight a neighbouring island shifts into the closed channel.",
+   "choice": null,
+   "consequence": "A community that holds one of the rival readings is stranded beyond the drowned water.",
+   "changed_state": "The channel is closed to ordinary passage, and the stranded community can be reached only by a crossing through drowned water.",
+   "new_possibility": "Further shifts could close further channels; none is placed in this Book."
+  },
+  {
+   "id": "eng-drowned-crossing",
+   "text": "Engine: the cost of the only route. The crossing is where generosity becomes costly, and it is the placeholder's source of pressure.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "book-6-source"
+    },
+    {
+     "kind": "series_node",
+     "id": "en-bond-maintenance"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "condition": "The stranded community can be reached only through drowned water.",
+   "choice": null,
+   "consequence": "Each crossing risks the rescuers' lives for a community whose reading denies the absence any claim on them.",
+   "changed_state": "The rescue is a costed crossing, decided under the rival readings and not settled by them.",
+   "new_possibility": null
+  },
+  {
+   "attribution": "agent_proposed",
+   "changed_state": "The rescuers' house carries an entry owed to the stranded community for its keeping, which falls due at the next gathering season after the rescue.",
+   "choice": null,
+   "condition": "The rescue creates an obligation between the rescuers' house and the stranded community, across the reading divide.",
+   "consequence": "The ledger records the first cross-reading entry: the rescuers' house as debtor, the stranded community as creditor, the keeping of the rescued community as its content, and a due season, the next gathering season after the rescue.",
+   "epistemic_status": "conditional",
+   "id": "eng-cross-reading-tally",
+   "interpretation": null,
+   "new_possibility": "The entry could later be cited by either reading, which would make it a term in the dispute between the readings.",
+   "provenance": null,
+   "refs": [
+    {
+     "id": "book-6-source",
+     "kind": "source_item"
+    },
+    {
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-led",
+     "kind": "creative_proposal"
+    },
+    {
+     "id": "asm-debt-direction",
+     "kind": "book_element"
+    },
+    {
+     "id": "asm-due-season-suggestion",
+     "kind": "book_element"
+    },
+    {
+     "id": "th-belonging-across-distance",
+     "kind": "series_node"
+    },
+    {
+     "id": "un-debt-direction",
+     "kind": "book_element"
+    },
+    {
+     "id": "un-holder-name",
+     "kind": "book_element"
+    }
+   ],
+   "text": "Engine: the first ledger entry across the reading divide, which creative proposal d-led would record as a debt with a holder, a due season and an heir, and which distinguishes a debt's holder from its creditor. This Book states the roles: creditor, the stranded community (by role; un-holder-name stands); debtor, the rescuers' house; content, the keeping of the rescued community; due season, the next gathering season after the rescue. No heir is set. This entry runs from the giver to the receiver, the reverse of the ledger's rule that a gift places the receiver in debt. The direction is the working direction of asm-debt-direction and the due season follows asm-due-season-suggestion."
+  },
+  {
+   "attribution": "agent_proposed",
+   "changed_state": "The hold-open move is tested on record; its outcome is not decided in Book 6.",
+   "choice": null,
+   "condition": "A debt with a named creditor and a due season enters a ledger whose inherited class holds entries open until a vote.",
+   "consequence": "At the due season the entry falls due: it closes if the keeping has been given; otherwise the keeping house must decide whether to hold it open by vote (un-debt-class).",
+   "epistemic_status": "conditional",
+   "id": "eng-hold-open-test",
+   "interpretation": null,
+   "new_possibility": "A later Book can stage the due season and the house's vote on the entry.",
+   "provenance": null,
+   "refs": [
+    {
+     "id": "book-4#eng-hold-open",
+     "kind": "prior_book_element"
+    },
+    {
+     "id": "book-4#tf-held-debt",
+     "kind": "prior_book_element"
+    },
+    {
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn",
+     "kind": "creative_proposal"
+    },
+    {
+     "id": "asm-due-season-suggestion",
+     "kind": "book_element"
+    },
+    {
+     "id": "eng-cross-reading-tally",
+     "kind": "book_element"
+    },
+    {
+     "id": "un-debt-class",
+     "kind": "book_element"
+    }
+   ],
+   "text": "Engine: Book 4's hold-open institution meets a debt that can close. The operator note asks that the hold-open move be tested against a debt that can close; the rescue entry is that test case."
+  }
+ ],
+ "agents": [
+  {
+   "id": "ag-rescue-crew",
+   "text": "The crew that crosses the drowned water to reach the stranded community. Motive: bring the stranded people out. Constraint: the only route runs through drowned water, so each crossing risks the crew's lives for people whose reading denies the absence any claim on them. Named by role only; no visible source gives a name.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "book-6-source"
+    },
+    {
+     "kind": "series_node",
+     "id": "tr-ordinary-generous-heroism"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "name": null,
+   "name_source": null
+  },
+  {
+   "id": "ag-stranded-community",
+   "text": "The community stranded beyond the closed channel, which holds one of the rival readings of the absence. Motive: survive, and keep its own account of the absence. Constraint: its reading denies the absence any claim on the rescuers, so the rescue must be made on other grounds. Named by role only.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "book-6-source"
+    },
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rdg"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#agt-rival-readers"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "name": null,
+   "name_source": null
+  },
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "id": "ag-rescuers-house",
+   "interpretation": null,
+   "name": null,
+   "name_source": null,
+   "provenance": null,
+   "refs": [
+    {
+     "id": "book-6-source",
+     "kind": "source_item"
+    },
+    {
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-led",
+     "kind": "creative_proposal"
+    },
+    {
+     "id": "asm-debt-direction",
+     "kind": "book_element"
+    }
+   ],
+   "text": "The rescuers' house, the house against which the first cross-reading tally is held under the changed-state wording. Motive: keep faith with the rescue it made. Constraint: it carries an entry it did not expect and must carry it across the reading divide."
+  },
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "id": "ag-keeping-house-test",
+   "interpretation": null,
+   "name": null,
+   "name_source": null,
+   "provenance": null,
+   "refs": [
+    {
+     "id": "book-4#ag-keeping-house",
+     "kind": "prior_book_element"
+    },
+    {
+     "id": "book-4#eng-hold-open",
+     "kind": "prior_book_element"
+    },
+    {
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn",
+     "kind": "creative_proposal"
+    },
+    {
+     "id": "asm-due-season-suggestion",
+     "kind": "book_element"
+    }
+   ],
+   "text": "The keeping house of Book 4, which holds debts open by a narrow vote. Motive: keep faith with holders and heirs without closing the entries that carry it. Constraint: the institution was set up in Book 4 for entries that carry no due season, and it must now decide how to hold one that does."
+  },
+  {
+   "id": "ag-generous-customs",
+   "text": "Acts of generosity, together with traveling markets, seasonal celebrations and shared craft, help people sustain relationships across changing seas. Motive: keep ties alive. Constraint: the custom runs on reciprocity, and the rescue has to carry it across a reading divide that denies the rescuers a claim.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "story-vision"
+    }
+   ],
+   "provenance": null,
+   "attribution": "derived",
+   "epistemic_status": "asserted",
+   "interpretation": "In Book 6 the custom reaches a community its own readings place outside any claim, so the custom carries a cost it does not normally bear.",
+   "name": null,
+   "name_source": null
+  }
+ ],
+ "choice": {
+  "id": "ch-rescue-or-refuse",
+  "text": "The consequential choice, as the placeholder states it and creative proposal d-rsc names it: rescue the stranded community through the drowned water, or refuse on reading grounds.",
+  "refs": [
+   {
+    "kind": "source_item",
+    "id": "book-6-source"
+   },
+   {
+    "kind": "creative_proposal",
+    "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rsc"
+   }
+  ],
+  "provenance": null,
+  "attribution": "agent_proposed",
+  "epistemic_status": "asserted",
+  "interpretation": null,
+  "options": [
+   {
+    "id": "opt-rescue",
+    "text": "Rescue: cross the drowned water and bring the stranded community out, at the cost the crossing carries.",
+    "refs": [
+     {
+      "kind": "source_item",
+      "id": "book-6-source"
+     }
+    ],
+    "provenance": null,
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted",
+    "interpretation": null
+   },
+   {
+    "id": "opt-refuse",
+    "text": "Refuse on reading grounds: leave the stranded community beyond the water, because its reading denies the rescuers any claim on it.",
+    "refs": [
+     {
+      "kind": "creative_proposal",
+      "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rsc"
+     }
+    ],
+    "provenance": null,
+    "attribution": "agent_proposed",
+    "epistemic_status": "hypothetical",
+    "interpretation": null
+   }
+  ],
+  "chosen_option_id": "opt-rescue",
+  "costs_kept_visible": [
+   {
+    "id": "cost-crew-death",
+    "text": "One crew member dies in the crossing, and the cost is carried on the record.",
+    "refs": [
+     {
+      "kind": "source_item",
+      "id": "book-6-source"
+     },
+     {
+      "kind": "book_element",
+      "id": "dec-darkness"
+     },
+     {
+      "kind": "series_question",
+      "id": "q-darkness-ceiling",
+      "series_question_index": 4,
+      "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+      "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+     }
+    ],
+    "provenance": null,
+    "attribution": "agent_proposed",
+    "epistemic_status": "conditional",
+    "interpretation": null
+   },
+   {
+    "id": "cost-route-risk",
+    "text": "The crossing risks the crew's lives through the drowned water, whatever the outcome.",
+    "refs": [
+     {
+      "kind": "source_item",
+      "id": "book-6-source"
+     }
+    ],
+    "provenance": null,
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted",
+    "interpretation": null
+   },
+   {
+    "attribution": "agent_proposed",
+    "epistemic_status": "conditional",
+    "id": "cost-tally-on-house",
+    "interpretation": null,
+    "provenance": null,
+    "refs": [
+     {
+      "id": "book-6-source",
+      "kind": "source_item"
+     },
+     {
+      "id": "asm-debt-direction",
+      "kind": "book_element"
+     }
+    ],
+    "text": "The rescuers' house carries an entry across the reading divide that it owes to the stranded community, whose reading claims nothing from the absence."
+   },
+   {
+    "id": "cost-reading-unchanged",
+    "text": "The rescue does not concede the rival reading: the stranded community keeps its reading and its ground for refusing a claim.",
+    "refs": [
+     {
+      "kind": "source_item",
+      "id": "book-6-source"
+     },
+     {
+      "kind": "creative_proposal",
+      "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rdg"
+     }
+    ],
+    "provenance": null,
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted",
+    "interpretation": null
+   },
+   {
+    "attribution": "agent_proposed",
+    "epistemic_status": "conditional",
+    "id": "cost-due-season",
+    "interpretation": null,
+    "provenance": null,
+    "refs": [
+     {
+      "id": "asm-due-season-suggestion",
+      "kind": "book_element"
+     },
+     {
+      "id": "un-cycle-length",
+      "kind": "book_element"
+     }
+    ],
+    "text": "The due season makes the entry closable, so the house must act at a season whose length in calendar time the packet does not give."
+   }
+  ],
+  "transformation": {
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "id": "tf-cross-reading-entry",
+   "interpretation": null,
+   "provenance": null,
+   "refs": [
+    {
+     "id": "asm-debt-direction",
+     "kind": "book_element"
+    },
+    {
+     "id": "asm-due-season-suggestion",
+     "kind": "book_element"
+    }
+   ],
+   "text": "By the Book's end the reading divide carries one entry in the ledger: an entry carried by the rescuers' house, with the stranded community as creditor, with a due season. The rescue does not settle which reading is true."
+  }
+ },
+ "local_resolution": [
+  {
+   "id": "loc-rescue-closed",
+   "text": "The Book's local question, whether the communities cross the drowned water to rescue the stranded community or refuse on reading grounds, closes within Book 6 with the rescue made. The closure is the Book's own; it does not settle the readings or the island's fate.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "dec-book-autonomy"
+    },
+    {
+     "kind": "book_element",
+     "id": "ch-rescue-or-refuse"
+    },
+    {
+     "kind": "series_question",
+     "id": "q-book-autonomy",
+     "series_question_index": 3,
+     "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626",
+     "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null,
+   "closure": true
+  },
+  {
+   "id": "loc-stranded-saved",
+   "text": "The stranded community is brought out and saved, at the cost the choice records.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "book-6-source"
+    },
+    {
+     "kind": "book_element",
+     "id": "ch-rescue-or-refuse"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "closure": true
+  },
+  {
+   "attribution": "agent_proposed",
+   "closure": true,
+   "epistemic_status": "conditional",
+   "id": "loc-debt-entered",
+   "interpretation": null,
+   "provenance": null,
+   "refs": [
+    {
+     "id": "asm-due-season-suggestion",
+     "kind": "book_element"
+    },
+    {
+     "id": "asm-debt-direction",
+     "kind": "book_element"
+    }
+   ],
+   "text": "The first cross-reading entry is made in the ledger, with the stranded community as creditor and the rescuers' house as debtor, falling due at the next gathering season."
+  },
+  {
+   "id": "loc-debt-class-open",
+   "text": "Whether the entry is held open under Book 4's institution or closes at its due season is not decided within Book 6.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "eng-hold-open-test"
+    },
+    {
+     "kind": "book_element",
+     "id": "un-debt-class"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "interpretation": null,
+   "closure": false
+  },
+  {
+   "id": "loc-readings-open",
+   "text": "The readings stay parallel. The rescue adjudicates none of them, and no reading is adopted as the working account.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "asm-readings-parallel"
+    },
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rdg"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "closure": false
+  },
+  {
+   "id": "loc-cause-open",
+   "text": "No cause of the shift or of the absence is given, and the explanation of the migrations stays open.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "dec-explicability"
+    },
+    {
+     "kind": "series_question",
+     "id": "q-migration-explicability",
+     "series_question_index": 1,
+     "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+     "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null,
+   "closure": false
+  },
+  {
+   "id": "loc-fate-open",
+   "text": "The missing island's fate is not decided. Book 6 presumes no return and sets none.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "dec-fate"
+    },
+    {
+     "kind": "series_question",
+     "id": "q-missing-island-fate",
+     "series_question_index": 0,
+     "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+     "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null,
+   "closure": false
+  }
+ ],
+ "series_consequences": [
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "id": "sc-first-due-debt",
+   "interpretation": null,
+   "kind": "changes",
+   "provenance": null,
+   "refs": [
+    {
+     "id": "asm-due-season-suggestion",
+     "kind": "book_element"
+    },
+    {
+     "id": "book-1#eng-waiting-debt",
+     "kind": "prior_book_element"
+    }
+   ],
+   "text": "The record gains its first debt with a named creditor, a debtor and a due season. Books 1, 2 and 4 carry none."
+  },
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "id": "sc-cross-reading-entry",
+   "interpretation": null,
+   "kind": "changes",
+   "provenance": null,
+   "refs": [
+    {
+     "id": "asm-debt-direction",
+     "kind": "book_element"
+    },
+    {
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-led",
+     "kind": "creative_proposal"
+    }
+   ],
+   "text": "The first entry across the reading divide is on record, so later Books inherit a ledger entry that crosses a reading."
+  },
+  {
+   "id": "sc-crew-death",
+   "text": "One crew member dies in the crossing, and the death is carried forward on the record rather than undone.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "dec-darkness"
+    },
+    {
+     "kind": "book_element",
+     "id": "asm-death-count"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null,
+   "kind": "changes"
+  },
+  {
+   "id": "sc-warmth-cost",
+   "text": "Warm belonging must carry a death as the price of a rescue. The warmth holds only if the darkness decision allows that cost.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "dec-darkness"
+    },
+    {
+     "kind": "series_question",
+     "id": "q-darkness-ceiling",
+     "series_question_index": 4,
+     "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+     "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null,
+   "kind": "complicates"
+  },
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "id": "sc-hold-open-tested",
+   "interpretation": null,
+   "kind": "complicates",
+   "provenance": null,
+   "refs": [
+    {
+     "id": "asm-due-season-suggestion",
+     "kind": "book_element"
+    },
+    {
+     "id": "eng-hold-open-test",
+     "kind": "book_element"
+    }
+   ],
+   "text": "Book 4's hold-open institution faces a debt that can close, so its treatment of held entries is tested rather than assumed."
+  },
+  {
+   "id": "sc-readings-preserved",
+   "text": "The three readings remain parallel accounts. The rescue neither confirms nor refutes any of them.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#asm-readings-parallel"
+    },
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rdg"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "kind": "preserves"
+  },
+  {
+   "id": "sc-earlier-costs-kept",
+   "text": "Earlier costs carry forward unreversed: the Book 1 waiting debt, the Book 2 carrier's payment, the Book 4 held debts, and the Book 5 split custom and open claims.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-4#sc-preserves-open-tally"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#inh-earlier-consequences"
+    },
+    {
+     "kind": "book_element",
+     "id": "asm-prior-records"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null,
+   "kind": "preserves"
+  },
+  {
+   "id": "sc-trade-contrast",
+   "text": "The rescue does not reverse the claims the Book 5 trade sold. The condemned conduct and the rescue stand on the record as different acts.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#loc-trade-judgment"
+    },
+    {
+     "kind": "book_element",
+     "id": "asm-prior-records"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null,
+   "kind": "preserves"
+  },
+  {
+   "id": "sc-hope-local",
+   "text": "Earned hope gains a local instance in the rescue that presumes no return for the missing island.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "dec-fate"
+    },
+    {
+     "kind": "series_question",
+     "id": "q-missing-island-fate",
+     "series_question_index": 0,
+     "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+     "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null,
+   "kind": "preserves"
+  },
+  {
+   "id": "sc-series-question",
+   "text": "The series question stays open: Book 6 decides neither the fate of the missing island nor the cause of the migrations.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "dec-fate"
+    },
+    {
+     "kind": "book_element",
+     "id": "dec-explicability"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null,
+   "kind": "preserves"
+  }
+ ],
+ "later_possibilities": [
+  {
+   "id": "lp-alliance-enabled",
+   "text": "The rescue makes possible the alliance that the placeholder says Books 8 and 10 depend on.",
+   "refs": [
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rsc"
+    },
+    {
+     "kind": "book_element",
+     "id": "asm-later-books"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null,
+   "kind": "enabled"
+  },
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "id": "lp-debt-test-enabled",
+   "interpretation": null,
+   "kind": "enabled",
+   "provenance": null,
+   "refs": [
+    {
+     "id": "asm-due-season-suggestion",
+     "kind": "book_element"
+    },
+    {
+     "id": "eng-hold-open-test",
+     "kind": "book_element"
+    }
+   ],
+   "text": "A later Book can stage the due season and the keeping house's vote, testing the hold-open move on the rescue entry."
+  },
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "id": "lp-cross-reading-claims",
+   "interpretation": null,
+   "kind": "enabled",
+   "provenance": null,
+   "refs": [
+    {
+     "id": "asm-debt-direction",
+     "kind": "book_element"
+    }
+   ],
+   "text": "Entries across the reading divide make later debts between the readings possible. None is placed in Book 6."
+  },
+  {
+   "id": "lp-single-account-closed",
+   "text": "A single account of the absence settled by the rescue is closed: the rescue settles no reading.",
+   "refs": [
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rdg"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "kind": "closed"
+  },
+  {
+   "id": "lp-refusal-closed",
+   "text": "Refusal on reading grounds is closed as Book 6's outcome, although it remains available as a ground for later dispute.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "ch-rescue-or-refuse"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "kind": "closed"
+  },
+  {
+   "id": "lp-middle-choice-closed",
+   "text": "A further middle-option choice of the hold-open shape is not added to Book 6. This follows the operator's note on the placeholder, which is a suggestion and not an author decision.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "book-6-source"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "rejected",
+   "interpretation": null,
+   "kind": "closed"
+  }
+ ],
+ "assumptions": [
+  {
+   "id": "asm-placeholder-basis",
+   "text": "Book 6 is developed from the Book 6 construction placeholder, the Series architecture, the Story Vision and the accepted records of Books 1, 2, 4 and 5. The placeholder is construction material, not author material, and its content is described as what its text says.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "book-6-source"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "reversal": "An author-written Book 6 source replaces the placeholder, and each placeholder-grounded element is then re-derived or withdrawn."
+  },
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "hypothetical",
+   "id": "asm-due-season-suggestion",
+   "interpretation": null,
+   "provenance": null,
+   "refs": [
+    {
+     "id": "book-6-source",
+     "kind": "source_item"
+    },
+    {
+     "id": "un-operator-note",
+     "kind": "book_element"
+    },
+    {
+     "id": "un-debt-class",
+     "kind": "book_element"
+    }
+   ],
+   "reversal": "The owner declines the note; the rescue entry returns to the no-due-season form of Books 1, 2 and 4, and the elements that depend on the due season are withdrawn.",
+   "text": "Construction note (operator checkpoint after Book 5, itself marked as inference; not author material). The note is followed as this Book's own choice, not the author's: the rescue debt has a named creditor (the stranded community, named by role; the note's word is holder) and a due season (the next gathering season after the rescue). The note is an operator suggestion, not a decision. At the due season the entry falls due: it closes if the keeping has been given; otherwise whether the keeping house holds it open is un-debt-class."
+  },
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "hypothetical",
+   "id": "asm-debt-direction",
+   "interpretation": null,
+   "provenance": null,
+   "refs": [
+    {
+     "id": "book-6-source",
+     "kind": "source_item"
+    },
+    {
+     "id": "un-debt-direction",
+     "kind": "book_element"
+    }
+   ],
+   "reversal": "The earlier working reading returns, in which the placeholder's changed-state wording is taken as a tally the stranded community holds against the rescuers' house without a stated ground; or the placeholder's other wording governs and the rescued community is placed in the rescuers' debt. Every element that names the creditor and the debtor then changes.",
+   "text": "Working direction, pending the author (un-debt-direction): the rescuers' house carries the entry, and the stranded community is its creditor. Ground: the rescuers brought the community out of its place while the channel is closed, so the house has taken on its keeping until it can return or be placed. The crew death does not reduce the entry."
+  },
+  {
+   "id": "asm-later-books",
+   "text": "No Book 7 to 12 record is in the packet. The placeholder's statement that the rescue makes possible the alliance on which Books 8 and 10 depend is carried as a working claim, not as a checked dependency.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "book-6-source"
+    },
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rsc"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "reversal": "A later Series record, or a Book 8 or Book 10 record, removes or changes the dependency."
+  },
+  {
+   "id": "asm-drift-label",
+   "text": "The placeholder labels the shift as the drift's shift. Book 6 keeps that label as the name of a physical circulation and does not treat it as an explanation of the migrations; the cause stays with the open explicability question.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "book-6-source"
+    },
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-drf"
+    },
+    {
+     "kind": "book_element",
+     "id": "dec-explicability"
+    },
+    {
+     "kind": "series_question",
+     "id": "q-migration-explicability",
+     "series_question_index": 1,
+     "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+     "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null,
+   "reversal": "A later explanation names the drift as the cause of shifts, or the explicability decision makes the drift the mechanism."
+  },
+  {
+   "id": "asm-fixed-constraints",
+   "text": "The Story Vision's fixed constraints hold in Book 6 as stated in inh-author-constraints. Book 6 adds no constraint of its own that the Story Vision does not state.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "story-vision"
+    }
+   ],
+   "provenance": null,
+   "attribution": "derived",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "reversal": "An author revision of a fixed constraint."
+  },
+  {
+   "id": "asm-prior-records",
+   "text": "Books 1, 2, 4 and 5 are accepted noncanonical working records. Book 6 inherits their elements as recorded, and an inherited element that the record marks conditional stays conditional here.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-1#fn-book-1"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-2#fn-book2"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-4#fn-book-4"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#fn-book-5"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "reversal": "The owner revises or withdraws an accepted record, or a Series synthesis placement that the records depend on changes."
+  },
+  {
+   "id": "asm-cause-withheld",
+   "text": "Book 6 gives no cause of the migrations and no partial cause of the absence.",
+   "refs": [],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "reversal": "A later Book supplies a partial or full cause, or the explicability decision fixes the cause."
+  },
+  {
+   "id": "asm-death-count",
+   "text": "The placeholder states one crew member's death. Book 6 carries that as one death and no mass loss, pending the darkness decision, which this Book does not set.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "book-6-source"
+    },
+    {
+     "kind": "book_element",
+     "id": "dec-darkness"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "conditional",
+   "interpretation": null,
+   "reversal": "The darkness decision sets a ceiling below one death, which withdraws the death elements, or sets a higher ceiling, which allows more."
+  },
+  {
+   "id": "asm-readings-parallel",
+   "text": "The three readings stay parallel in Book 6: the rescue adds no adjudication, and no reading is adopted as the working account.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#asm-readings-parallel"
+    },
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rdg"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "asserted",
+   "interpretation": null,
+   "reversal": "A later Book adjudicates the readings, or the Gathering adopts one account."
+  }
+ ],
+ "alternatives": [
+  {
+   "id": "alt-refuse",
+   "text": "Book 6 refuses the crossing on reading grounds and enters no cross-reading entry.",
+   "refs": [
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rsc"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "hypothetical",
+   "interpretation": null,
+   "title": "Refuse the crossing on reading grounds",
+   "status": "hypothetical",
+   "rationale": "The placeholder's other branch of the choice, and the refusal that creative proposal d-rsc names as its alternative. No cross-reading entry is made and the stranded community stays beyond the water.",
+   "responsibility": "in_service"
+  },
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "hypothetical",
+   "id": "alt-no-due-season",
+   "interpretation": null,
+   "provenance": null,
+   "rationale": "This matches the form of Books 1, 2 and 4 and leaves the hold-open class untested.",
+   "refs": [
+    {
+     "id": "asm-due-season-suggestion",
+     "kind": "book_element"
+    }
+   ],
+   "responsibility": "in_service",
+   "status": "hypothetical",
+   "text": "The rescue entry carries a creditor and a debtor but no due season, as the waiting debt and the held debts do.",
+   "title": "Enter the rescue debt without a due season"
+  },
+  {
+   "id": "alt-no-death",
+   "text": "The crossing is made and no crew member dies.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "dec-darkness"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "hypothetical",
+   "interpretation": null,
+   "title": "Rescue without a death",
+   "status": "hypothetical",
+   "rationale": "The darkness ceiling is undecided. A rescue without a death keeps the warmth unbroken.",
+   "responsibility": "in_service"
+  },
+  {
+   "id": "alt-open-tally-end",
+   "text": "Book 6 ends on the open cross-reading entry rather than closing its own local question.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "dec-book-autonomy"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "hypothetical",
+   "interpretation": null,
+   "title": "End on the open tally",
+   "status": "hypothetical",
+   "rationale": "Whether Book 6 closes its own local question is an author decision. Ending on the open entry is the open-turn alternative.",
+   "responsibility": "in_service"
+  },
+  {
+   "id": "alt-rival-viewpoint",
+   "text": "The stranded community receives a viewpoint in Book 6.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "dec-viewpoint"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "hypothetical",
+   "interpretation": null,
+   "title": "Show the stranded community from inside",
+   "status": "hypothetical",
+   "rationale": "The viewpoint organisation is an author decision. An inside view would make the rival reading a voice rather than only a claim.",
+   "responsibility": "in_service"
+  },
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "hypothetical",
+   "id": "alt-reversed-debt",
+   "interpretation": null,
+   "provenance": null,
+   "rationale": "The placeholder's other wording places the rival community in the rescuers' debt, which reverses holder and debtor.",
+   "refs": [
+    {
+     "id": "asm-debt-direction",
+     "kind": "book_element"
+    }
+   ],
+   "responsibility": "in_service",
+   "status": "hypothetical",
+   "text": "The rescuers hold a tally against the stranded community, the reverse of the changed-state wording.",
+   "title": "The rescuers hold the tally"
+  }
+ ],
+ "unresolved": [
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "id": "un-debt-direction",
+   "interpretation": null,
+   "provenance": null,
+   "refs": [
+    {
+     "id": "book-6-source",
+     "kind": "source_item"
+    },
+    {
+     "id": "asm-debt-direction",
+     "kind": "book_element"
+    },
+    {
+     "id": "alt-reversed-debt",
+     "kind": "book_element"
+    }
+   ],
+   "text": "The placeholder states both that the rescue places the rival community in the rescuers' debt and that the rivals hold a tally against the rescuers' house. The two give opposite directions for the first entry, and the placeholder does not settle it. This Book works with the direction in asm-debt-direction, held pending the author. The author question is whether a rescue puts the rescued in the rescuers' debt or puts the rescuers on the account for the people they took charge of. The opposite view, that the rescued owe the rescuers, is held by roles within the rescuers' house and is not entered in the ledger (see alt-reversed-debt)."
+  },
+  {
+   "id": "un-holder-name",
+   "text": "The operator note asks for a named holder. No visible source gives a proper name to the stranded community or to the rescuers' house, so both are named by role and no name is invented.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "book-6-source"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "interpretation": null
+  },
+  {
+   "id": "un-cycle-length",
+   "text": "The expected migration cycle is not given in any visible source. The due season is set as the next gathering season after the rescue, so its length in calendar time is unknown.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-1#unr-cycle-length"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "interpretation": null
+  },
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "id": "un-debt-class",
+   "interpretation": null,
+   "provenance": null,
+   "refs": [
+    {
+     "id": "book-4#eng-hold-open",
+     "kind": "prior_book_element"
+    },
+    {
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn",
+     "kind": "creative_proposal"
+    },
+    {
+     "id": "asm-due-season-suggestion",
+     "kind": "book_element"
+    }
+   ],
+   "text": "Whether the rescue entry is held open under Book 4's institution or closes at its due season is not decided. The operator note asks that the hold-open move be tested against a debt that can close. The test is staged here; its outcome is not."
+  },
+  {
+   "id": "un-rescuers-house",
+   "text": "The packet does not say whether the rescuers' house is the keeping house of Book 4 or another house that holds the entry.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-4#ag-keeping-house"
+    },
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-led"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "interpretation": null
+  },
+  {
+   "id": "un-death-ceiling",
+   "text": "Whether a death is permitted in Book 6 depends on the darkness ceiling. The placeholder states one death, and creative proposal d-rsc records the darkness ceiling as an open construction decision.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "dec-darkness"
+    },
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rsc"
+    },
+    {
+     "kind": "series_question",
+     "id": "q-darkness-ceiling",
+     "series_question_index": 4,
+     "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+     "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "interpretation": null
+  },
+  {
+   "id": "un-window-link",
+   "text": "Whether the neighbouring island that shifts into the channel is the island the Book 5 window brought within reach is not stated.",
+   "refs": [
+    {
+     "kind": "prior_book_element",
+     "id": "book-5#eng-proximity-window"
+    },
+    {
+     "kind": "prior_book_element",
+     "id": "book-1#eng-neighbour-shift"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "interpretation": null
+  },
+  {
+   "id": "un-alliance-later",
+   "text": "The alliance on which Books 8 and 10 depend is named only in the placeholder and in the future significance of creative proposal d-rsc. No record of those Books is in the packet.",
+   "refs": [
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rsc"
+    },
+    {
+     "kind": "book_element",
+     "id": "asm-later-books"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "interpretation": null
+  },
+  {
+   "id": "un-rival-viewpoint",
+   "text": "Whether the stranded community receives a viewpoint in Book 6 depends on the viewpoint organisation, which the packet leaves to the author.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "dec-viewpoint"
+    },
+    {
+     "kind": "series_question",
+     "id": "q-viewpoint-organization",
+     "series_question_index": 2,
+     "series_question_sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc",
+     "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "interpretation": null
+  },
+  {
+   "id": "un-heroism-definition",
+   "text": "Creative proposal d-rsc defines heroism as generosity that exceeds obligation. Whether the rescue exceeds obligation depends on whether the rival reading gives the stranded community any claim, which the placeholder denies. The definition is not settled here.",
+   "refs": [
+    {
+     "kind": "creative_proposal",
+     "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rsc"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "interpretation": null
+  },
+  {
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "id": "un-operator-note",
+   "interpretation": null,
+   "provenance": null,
+   "refs": [
+    {
+     "id": "book-6-source",
+     "kind": "source_item"
+    },
+    {
+     "id": "asm-due-season-suggestion",
+     "kind": "book_element"
+    }
+   ],
+   "text": "Whether the owner adopts the operator checkpoint note is not decided. Book 6 follows it provisionally and records that choice as its own."
+  },
+  {
+   "id": "un-book-closure",
+   "text": "Whether Book 6 closes its own local question or ends on an open turn of the series question is an author decision. The local closure in loc-rescue-closed depends on it.",
+   "refs": [
+    {
+     "kind": "book_element",
+     "id": "dec-book-autonomy"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "interpretation": null
+  },
+  {
+   "id": "un-placeholder-only",
+   "text": "No author-written Book 6 source exists. Book-level detail rests on the placeholder, the Series architecture and the prior records, and none of it is author-established.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "book-6-source"
+    }
+   ],
+   "provenance": null,
+   "attribution": "agent_proposed",
+   "epistemic_status": "unresolved",
+   "interpretation": null
+  }
+ ],
+ "open_author_decisions": [
+  {
+   "id": "dec-fate",
+   "text": "Series question 0 (q-missing-island-fate): Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion? Book 6 depends on this decision for its local hope, which presumes no return.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "story-vision"
+    }
+   ],
+   "provenance": null,
+   "attribution": "derived",
+   "epistemic_status": "unresolved",
+   "interpretation": null,
+   "series_question_index": 0,
+   "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+   "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+  },
+  {
+   "id": "dec-explicability",
+   "text": "Series question 1 (q-migration-explicability): How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious? Book 6 depends on this decision for the drift label and for giving no cause.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "story-vision"
+    }
+   ],
+   "provenance": null,
+   "attribution": "derived",
+   "epistemic_status": "unresolved",
+   "interpretation": null,
+   "series_question_index": 1,
+   "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+   "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+  },
+  {
+   "id": "dec-viewpoint",
+   "text": "Series question 2 (q-viewpoint-organization): Does the author prefer a single central viewpoint, a small set of linked viewpoints, or a broad ensemble across communities? Book 6 depends on this decision for whether the stranded community is seen from inside.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "story-vision"
+    }
+   ],
+   "provenance": null,
+   "attribution": "derived",
+   "epistemic_status": "unresolved",
+   "interpretation": null,
+   "series_question_index": 2,
+   "series_question_sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc",
+   "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+  },
+  {
+   "id": "dec-book-autonomy",
+   "text": "Series question 3 (q-book-autonomy): Should each Book resolve its own local question, or may some Books end on open turns of the series question? Book 6 depends on this decision for whether its rescue question closes locally.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "story-vision"
+    }
+   ],
+   "provenance": null,
+   "attribution": "derived",
+   "epistemic_status": "unresolved",
+   "interpretation": null,
+   "series_question_index": 3,
+   "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626",
+   "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+  },
+  {
+   "id": "dec-darkness",
+   "text": "Series question 4 (q-darkness-ceiling): How dark may consequences become (lasting harm, deaths, broken communities) while keeping the warm, hopeful promise? Book 6 depends on this decision for the one death that the placeholder states.",
+   "refs": [
+    {
+     "kind": "source_item",
+     "id": "story-vision"
+    }
+   ],
+   "provenance": null,
+   "attribution": "derived",
+   "epistemic_status": "unresolved",
+   "interpretation": null,
+   "series_question_index": 4,
+   "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+   "series_question_version": "ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a"
+  }
+ ],
+ "typed_edges": [
+  {
+   "id": "e-shift-sets-up-crossing",
+   "source": "eng-shift-closes-channel",
+   "target": {
+    "kind": "book_element",
+    "id": "eng-drowned-crossing"
+   },
+   "dependency": "sets_up",
+   "function": "The stranding leaves drowned water as the only route, which sets up the cost of the crossing."
+  },
+  {
+   "id": "e-crossing-presses-choice",
+   "source": "eng-drowned-crossing",
+   "target": {
+    "kind": "book_element",
+    "id": "ch-rescue-or-refuse"
+   },
+   "dependency": "pressures",
+   "function": "The cost of the only route presses the rescue-or-refuse choice."
+  },
+  {
+   "dependency": "transforms",
+   "function": "The rescue turns the reading divide into a cross-reading entry in the ledger.",
+   "id": "e-choice-transforms-tally",
+   "source": "ch-rescue-or-refuse",
+   "target": {
+    "id": "eng-cross-reading-tally",
+    "kind": "book_element"
+   }
+  },
+  {
+   "dependency": "pressures",
+   "function": "A debt with a due season presses the inherited hold-open class to close the entry or hold it open.",
+   "id": "e-tally-presses-hold-test",
+   "source": "eng-cross-reading-tally",
+   "target": {
+    "id": "eng-hold-open-test",
+    "kind": "book_element"
+   }
+  },
+  {
+   "id": "e-hold-test-depends-held",
+   "source": "eng-hold-open-test",
+   "target": {
+    "kind": "book_element",
+    "id": "inh-held-debts"
+   },
+   "dependency": "depends_on",
+   "function": "The test depends on the held-debt class that Book 4 set up and this Book inherits."
+  },
+  {
+   "id": "e-stranded-presses-choice",
+   "source": "ag-stranded-community",
+   "target": {
+    "kind": "book_element",
+    "id": "ch-rescue-or-refuse"
+   },
+   "dependency": "pressures",
+   "function": "The stranded community's reading is why refusal remains a live option."
+  },
+  {
+   "id": "e-choice-pays-heroism",
+   "source": "ch-rescue-or-refuse",
+   "target": {
+    "kind": "series_node",
+    "id": "tr-ordinary-generous-heroism"
+   },
+   "dependency": "pays_off",
+   "function": "The costed rescue is one concrete act of the generous heroism that the trope names."
+  },
+  {
+   "id": "e-death-presses-belonging",
+   "source": "cost-crew-death",
+   "target": {
+    "kind": "series_node",
+    "id": "rx-warm-belonging"
+   },
+   "dependency": "pressures",
+   "function": "If the darkness decision allows it, the death presses on warm belonging as its cost."
+  },
+  {
+   "dependency": "transforms",
+   "function": "The cross-reading tally tests belonging across a reading divide as well as across water.",
+   "id": "e-tally-transforms-belonging",
+   "source": "eng-cross-reading-tally",
+   "target": {
+    "id": "th-belonging-across-distance",
+    "kind": "series_node"
+   }
+  },
+  {
+   "id": "e-readings-press-question",
+   "source": "inh-readings",
+   "target": {
+    "kind": "series_node",
+    "id": "thr-series-question"
+   },
+   "dependency": "pressures",
+   "function": "The parallel readings keep pressure on the series question without answering it."
+  },
+  {
+   "id": "e-generosity-depends-choice",
+   "source": "ag-generous-customs",
+   "target": {
+    "kind": "book_element",
+    "id": "ch-rescue-or-refuse"
+   },
+   "dependency": "depends_on",
+   "function": "The rescue depends on the generosity custom reaching across a reading divide."
+  },
+  {
+   "id": "e-shift-pressures-migration",
+   "source": "eng-shift-closes-channel",
+   "target": {
+    "kind": "series_node",
+    "id": "en-migration-uncertainty"
+   },
+   "dependency": "pressures",
+   "function": "The shift is one more instance of the renewable proximity pressure that the migration layer names, with its label left unexplained."
+  },
+  {
+   "id": "e-window-pressures-shift",
+   "source": "inh-window-proximity",
+   "target": {
+    "kind": "book_element",
+    "id": "eng-shift-closes-channel"
+   },
+   "dependency": "pressures",
+   "function": "The Book 5 window has made proximity a renewable asset; the Book 6 shift is a further rearrangement whose link to the window is unresolved."
+  },
+  {
+   "id": "e-keeping-house-applies",
+   "source": "ag-keeping-house-test",
+   "target": {
+    "kind": "book_element",
+    "id": "eng-hold-open-test"
+   },
+   "dependency": "depends_on",
+   "function": "The keeping house must apply its institution to the rescue entry."
+  },
+  {
+   "id": "e-direction-depends-question",
+   "source": "asm-debt-direction",
+   "target": {
+    "id": "un-debt-direction",
+    "kind": "book_element"
+   },
+   "dependency": "depends_on",
+   "function": "The working direction of the rescue entry is held pending the author question recorded in un-debt-direction."
+  },
+  {
+   "id": "e-falling-due-presses-class",
+   "source": "asm-due-season-suggestion",
+   "target": {
+    "id": "un-debt-class",
+    "kind": "book_element"
+   },
+   "dependency": "pressures",
+   "function": "Falling due without the keeping given puts the hold-open question to the keeping house."
+  }
+ ]
+}

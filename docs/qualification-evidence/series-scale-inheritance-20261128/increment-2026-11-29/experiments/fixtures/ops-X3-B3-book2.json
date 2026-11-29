@@ -1,0 +1,14 @@
+{
+  "remove": [
+    "eng-reply-turn",
+    "as-reply-turn",
+    "cl-reply-turn",
+    "sc-reply-notation",
+    "un-reply-sender",
+    "un-open-turn-ending"
+  ],
+  "replace": {
+    "ag-relay": "The relay is the recipient of the gap's shared goods, at the far end of the carrier's route. Motive: receive the goods for the gap. Constraint: the relay's own position in this Book is not staged."
+  },
+  "log": "book2: withhold the counter-gift (reply turn, notation, sender and ending question)"
+}

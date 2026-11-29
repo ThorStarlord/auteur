@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "construction": "Provisional character ensemble, Books 1-12 (study construction, 2026-11-28)",
+  "proposals": [
+    {
+      "id": "p-wenna",
+      "label": "Wenna Ithen, born on the island that did not return",
+      "statement": "Provisional person: Wenna Ithen, in her sixties when Book 1 opens, born on the island that does not return and married at nineteen into a household on a neighbouring island of the market circuit. The name and history are this study's proposal; no accepted record names any person. Migration experience: for forty years her birth island has come into reach and gone out of it, and her adult life has been arranged around its returns. Each return gave her back her sisters for a season, and each departure was bearable because it was temporary. What the sea taught her is that leaving is never final; she taught the same to her son. That lesson is what the non-return breaks. Desire: to keep her family on the far island present in her household as living people, not as the dead. She wants ordinary life to go on at her table, and she does not want to be treated as the widow of a whole island. Relationship to obligation: she is the person changed by the missing island. At the Book 1 market recitation of returns, which reaches the year's island and goes no further (book-1#eng-marked-place), she is among those present and she does not speak the next name. She does not know what has happened to her people, and the study holds their condition as open as the record does (book-1#ag-absent-islanders). Contradiction, unresolved at the end of Book 1 and kept open after it: she refuses to let a place be set for her people at the household table, because to her a kept place reads as mourning. Yet she keeps the market's calendar observance toward the island's place more exactly than anyone. Alongside this she rejects the reading that the island's people chose to go (book-5#loc-readings-open), while she has privately wished for forty years that she had chosen to stay. Reasons to act from her own situation: a visit home she put off until the expected return, and sisters whose last letters she still keeps. Vulnerability: she holds no account of her people except her own memory, and that memory is ageing. If she forgets a detail, the only record of it goes. Mechanism: the drift took away the place where her obligations met, and she does not read the drift as anything but a physical event. What she changes is the meaning of the gap. In her presence the market's observance is no longer addressed to an absent island in general. It is addressed to named kin, so the gap acquires particular people before any record gives the island's people a face. Transformation the mechanisms allow but do not force: if the reserved place is later formalised as a seat (d-gap, d-hom, neither adopted), she could be the person who refuses the seat, the person who sits beside it, or the person who gives the seat her sisters' names.",
+      "artistic_purpose": "A portrait of a woman whose homesickness was cured by regularity and returns when the regularity fails. She gives the absence the scale of one household and one face without settling anything about the island's fate. Remove her thematic function and what is left still holds the reader: a woman who married away young, was never sure she chose well, and was kept from regret only because her leaving could always be undone.",
+      "placement": {"kind": "range", "first": 1, "last": 7},
+      "source": {"section": "ensemble section 1: the household (changed by the missing island)", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "mother of Maro Ithen, the carrier (p-maro)",
+        "grandmother of Tamsin Ithen, who sets the place Wenna refuses (p-tamsin)",
+        "book-1#eng-marked-place: present at the recitation that stops",
+        "book-1#ag-absent-islanders: her kin are among them, condition open",
+        "the Ithen household table (rel-ithen-table)",
+        "the marked gap and its possible seat (d-gap, d-hom)"
+      ],
+      "alternatives": [
+        "Wenna was on her birth island for the season and left on the last crossing before it failed to return, which gives her survivor's guilt in place of regret",
+        "Wenna is the reciter herself, the one whose duty it is to speak the next name, so that the recitation stops because of her silence",
+        "Wenna is not born on the island but was betrothed to someone there, so her tie to the island is a life she did not choose rather than kin"
+      ],
+      "future_significance": "She can carry the shift of the gap from an abstract observance to an address to particular people, which any later seat, homecoming or record from the island's people would have to answer. If the stranded people's own record is ever opened (04f0 s5, not adopted), she is someone for whom a name in it would matter. Her ageing also gives the Series a clock that is not the migrations: memory that thins while the sea does not explain itself.",
+      "unresolved": [
+        "No accepted record names any person; Wenna, her birth and her marriage are proposals only.",
+        "Whether her kin survive, can be reached or keep a record is the author's fate and viewpoint decision; this study does not decide it.",
+        "Whether the market recitation assigns names to particular households is not stated in Book 1; her place in it is a proposal.",
+        "Whether she lives past Book 7 is left to the darkness and Series-shape decisions."
+      ]
+    },
+    {
+      "id": "p-maro",
+      "label": "Maro Ithen, the carrier on the changed route",
+      "statement": "Provisional person: Maro Ithen, in his mid-forties in Book 2, owner and master of a small coasting boat, Wenna's son, and the person this study proposes for the carrier role (book-2#ag-carrier). The accepted record keeps as it stands: the carrier takes the gap's share of the shared goods to the relay along a different route, a route that exists only because the reach has changed (book-2#as-working-carrier-route); the carrier pays a cost beyond what the hospitality ledger requires; and that payment counts against the inherited shared-cost debt (book-2#te-carrier-pays-debt) and has no due date (book-2#un-book1-debt-due-season). This study does not specify the extra cost the record names. Migration experience: proposed as one of the traders who, after the Book 1 overnight shift, found open water at first light where the charts showed shore (book-1#eng-neighbour-shift), and who lost a season's stock with that landing. What the sea taught him is that a chart records where something was, not where it is. The study does not link this Book 1 shift to the Book 2 reach change; the records leave that link open. Desire: to have his word count across any distance, and to have his carrying be his own act and not the communities' instalment. Conflict with the ledger: the ledger tallies his carrying as payment of a debt the communities hold, so what he means as a gift to his mother's people is booked as a settlement. Contradiction, unresolved at the end of Book 2: he wants the extra cost he pays left unrecorded so that it stays a gift, and he resents that no one but him knows he paid it. Reasons to act: his mother's island, his boat (the one asset that can make the route), and a trader's pride after the loss of Book 1. Vulnerability: the route exists only because the reach changed, and another movement can end it, and with it his purpose. He is also the person who carries back the small object in the unread notation (book-2#eng-reply-turn) and who has to answer for it at home without being able to say what it is. Mechanism: the drift made his route and can unmake it; the ledger converts his act into a tally. What he changes in the mechanism is that he gives a ledger payment a voluntary surplus. A debt with no due season then shows, in one person, that what people pay can exceed what the record asks, and the Book 6 test of whether a debt can close has an earlier human precedent. Transformation the mechanisms allow: as carriers age (d-hom names them ageing by Book 7), he could hand the route to someone else, give it up, or make the surplus public.",
+      "artistic_purpose": "A working man whose generosity is quiet, physical and seasonal: loading, crossing, bargaining, returning. He makes the warmth of the bond practices tactile and shows what they cost a body and a boat. Without his thematic load he is still the son of an immigrant mother, a trader who has been ruined once, and a man who cannot say thank you or be thanked.",
+      "placement": {"kind": "range", "first": 2, "last": 7},
+      "source": {"section": "ensemble section 1: the household (the carrier role)", "label": "proposed"},
+      "depends_on": ["p-wenna"],
+      "relationships": [
+        "book-2#ag-carrier: stands in this role without changing it",
+        "son of Wenna Ithen (p-wenna); father of Tamsin Ithen (p-tamsin)",
+        "the other end of his route is Sefa Dunmore at the relay (p-sefa, rel-carrier-relay-route)",
+        "book-2#te-carrier-pays-debt and the hospitality ledger (d-led)",
+        "the drift, which made the route (d-drf)"
+      ],
+      "alternatives": [
+        "Maro is the crew member who dies in the Book 6 crossing, which turns the ageing carrier into the cost of the rescue (book-6#sc-crew-death, darkness ceiling open)",
+        "The carrier is not of the Ithen household at all but a hired carrier from a third island, so the surplus he pays is a stranger's generosity",
+        "Maro makes the surplus public in Book 4, and his testimony at the keeping house becomes one of the arguments for holding debts open"
+      ],
+      "future_significance": "He can carry the question of whether a payment that exceeds the record can ever be entered as such, which bears on the Book 6 due-season entry and on any later reckoning of what is owed. If the route closes he loses his purpose, and the Series gains a person who must find a new way to keep a bond once its geography is gone.",
+      "unresolved": [
+        "The extra cost the carrier pays is in the accepted record but is not specified in this digest; this study does not name it.",
+        "Whether the carrier is of the household whose debt passes to a child (Book 4) is not established by any accepted record.",
+        "Whether Maro is among the traders of the Book 1 shift is a proposal; Book 2 cites no Book 1 element for its reach change.",
+        "Whether he crosses in Book 6 and whether he lives is not decided."
+      ]
+    },
+    {
+      "id": "p-sefa",
+      "label": "Sefa Dunmore, keeper of the relay landing",
+      "statement": "Provisional person: Sefa Dunmore, a widow in her fifties who keeps the landing store of the relay community, where the carrier's goods come ashore. The accepted record keeps as it stands: the relay receives the gap's share of the shared goods and returns a small object in a notation no one in Book 2 reads; the reply answers the goods and carries no place, timing or account; and its sender is left open between people with contact and a community keeping its own gap (book-2#ag-relay, book-2#un-reply-sender). This study proposes that Sefa is the person who hands the object to the carrier. It does not decide where the object came from or whether she knows, and she does not read the notation. Migration experience: the relay community lives where routes run when reach shifts, so for all her life islands have come near and moved away again. Her mother taught her that whatever comes near you is not yours, and so you settle with it at once and owe it nothing. Desire: to keep her community out of anyone's debt. She answers every gift when it is given, so that no account stays open with people who may not come back. Relationship to obligation: she refuses obligation that lasts. Contradiction, unresolved at the end of Book 2 and still open after Book 5: she insists on answering at once and in kind, but the answer she hands over is an object no one can value or read, and so her answer opens exactly the open account she refuses (book-2#cl-reply-turn). She does not explain why she chose that answer. Reasons to act: her store, her community's reputation for fair dealing, and a real respect for the carrier, who crosses water no one asked him to. Vulnerability: Book 5 holds the object under three readings (book-5#eng-reply-readings). Under one reading her community has contact, under another it keeps its own gap, and under the third the object becomes a title in the passage trade. Each reading turns her silence into a different thing, whether complicity, a gesture of kinship or merchandise, and she controls none of them. Mechanism: the counter-gift and the relay's position on the changed route shape her standing. What she changes in the mechanism is that the reply becomes a personal act of refusing debt before it is any reading of the absence. Transformation the mechanisms allow: if Book 8 decides whether the relay has contact (the checkpoint says it must), she is the person who can be asked and who can refuse to say. The token stays undeciphered.",
+      "artistic_purpose": "A shrewd, dry, private woman at the far end of a route, whose fairness is a kind of armour. She keeps the counter-gift from being a pure puzzle: it is also a gesture by someone with reasons. Without any thematic role she still holds the reader: a shopkeeper who never lets anyone owe her and has never let herself owe anyone, and who is unsettled by a man who keeps giving more than the bargain.",
+      "placement": {"kind": "range", "first": 2, "last": 8},
+      "source": {"section": "ensemble section 2: the route (the relay role)", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "book-2#ag-relay: stands in this role without changing it",
+        "the other end of Maro Ithen's route (p-maro, rel-carrier-relay-route)",
+        "book-2#eng-reply-turn: hands over the object in the unread notation",
+        "book-5#eng-reply-readings: the three readings that each reinterpret her silence",
+        "the counter-gift and its notation (d-ctg), kept unread"
+      ],
+      "alternatives": [
+        "Sefa did not choose the answer; it was left at her store by someone she will not name, and her contradiction is loyalty rather than refusal of debt",
+        "The relay person is young and new to the store, and hands over the object without understanding what it is",
+        "Alternative only, not adopted: Sefa can read part of the notation and keeps it to herself, which would contradict the Book 2 record and would need a revision"
+      ],
+      "future_significance": "She is the human point at which the relay-contact decision (Book 8) lands. If that decision is made, it is made about her community and her silence. If the passage trade claims the object as a title, she is the person whose gift became merchandise. She can also show a practice opposite to holding open: settling at once. That practice could be offered as a way out of the ledger's repetition, or shown to fail.",
+      "unresolved": [
+        "Where the object came from, and whether Sefa knows, is not decided; the record leaves the sender open.",
+        "Whether the relay community has contact with the island's people is an open decision placed at Book 8 by the checkpoint; this study does not make it.",
+        "Whether Sefa is the person who answered or only the person who handed over is open.",
+        "No accepted record names the relay's people; Sefa is a proposal."
+      ]
+    },
+    {
+      "id": "p-corrin",
+      "label": "Corrin Vale, ledger keeper compromised by his own certification",
+      "statement": "Provisional person: Corrin Vale, in his fifties, a certifying keeper of the hospitality ledger at the keeping house and one of the houses' voters. The accepted records keep as they stand: in Book 3 the crew sails on credit drawn from the ledger and goes past its term with a fixed season limit (book-3#eng-b3-ledger-credit); whether that ledger is the hospitality ledger is a working identity only (book-3#asm-b3-ledger-identity); in Book 4 the keeping house adopts the held debt by a narrow vote, with the sunset length still to be voted (book-4#lr-held-debt-decided, book-4#un-sunset-length); in Book 6 the keeping house must decide how to hold an entry that carries a due season (book-6#ag-keeping-house-test). This study proposes that Corrin certified the Book 3 crew's credit and voted with the narrow majority in Book 4. Migration experience: in his youth his family's island moved far from the keeping house for a long cycle. He was apprenticed there and kept his tie to home through letters and tallies carried in trust. What the sea taught him is that the account is the one thing that stays where you put it. Desire: fairness across generations, and a ledger that keeps holding the islands together. He believes in the ledger more than in most people. Relationship to obligation: he keeps the ledger and is compromised by it. The credit he certified carried a crew past its term and cost a boat whose settlement is unstated (book-3#un-b3-lost-boat-settlement). Holding debts open also keeps that overrun from being called against his certification. Contradiction, unresolved at the end of Book 4 and under strain in Book 6: he holds that every debt must be stated honestly, and the institution he votes for keeps unstated the entry that would expose him. He does not know whether his vote was conviction or self-protection, and the study does not decide. Reasons to act: his signature, his apprentice years, and his belief that closing debts would end the faith they record. Vulnerability: the Book 6 entry has a holder and a due season and can close (book-6#sc-first-due-debt). If it closes, the hold-open move loses its claim to be necessary and becomes visible as a choice, his included. Mechanism: the ledger formed him, and the drift made its debts unpayable in kind (book-4#eng-ledger-under-drift). What he changes is the ledger's meaning: a neutral record becomes a record a keeper has an interest in. Transformation the mechanisms allow: at the due season he could argue for letting the rescue entry close and so expose the hold-open, or argue for holding it and deepen the compromise. The outcome stays open (book-6#un-debt-class).",
+      "artistic_purpose": "A decent bureaucrat with a hidden stake, whose integrity and self-interest cannot be pulled apart even by him. He gives the ledger's institutional drama a conscience under pressure and not a villain. As a person he is the boy who learned to love numbers because they were the only letters that reached him, and who never quite trusted a face since.",
+      "placement": {"kind": "range", "first": 3, "last": 8},
+      "source": {"section": "ensemble section 3: the account (keeps the ledger and is compromised by it)", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "book-4#ag-keeping-house: a member voter, not the institution itself",
+        "book-3#eng-b3-ledger-credit: certified the crew's credit (proposal)",
+        "certified the tally Dov Sarrant kept for the Book 3 crew (p-dov)",
+        "must decide how to hold the entry Ysolde Kerr bears (p-ysolde, rel-due-season)",
+        "the hospitality ledger (d-led) and the held debt (d-opn)"
+      ],
+      "alternatives": [
+        "Corrin cast the deciding vote in Book 4, so the narrowness of the vote is his alone",
+        "Corrin voted against the held debt in Book 4 and lost, and his compromise is that he must now administer an institution he opposed",
+        "Corrin is not compromised by Book 3 but by kinship: his own household holds one of the debts the held class keeps open"
+      ],
+      "future_significance": "He can carry the moment the ledger's repetition is tested by a debt that can close. Whether he lets it close is one of the clearest human forms the Book 6 test could take. If a held account forms later (04f0 s4, not adopted), he is someone who knows which entries in it are honest and which are protective.",
+      "unresolved": [
+        "Whether the Book 3 credit ledger is the hospitality ledger is a working identity only; Corrin's compromise depends on it.",
+        "How Corrin voted, and whether his vote was decisive, are not in any accepted record.",
+        "Whether the rescuers' house of Book 6 is the keeping house is not stated (book-6#un-rescuers-house).",
+        "Whether the rescue entry closes or is held open is not decided."
+      ]
+    },
+    {
+      "id": "p-tamsin",
+      "label": "Tamsin Ithen, the proposed heir to a debt she did not choose",
+      "statement": "Provisional person: Tamsin Ithen, Maro's daughter and Wenna's granddaughter, about eleven in Book 2, about fifteen in Book 4 and a young adult by Book 7. This study proposes her as the child to whom a held debt passes. The accepted records do not establish this: Book 4 leaves the heir unresolved (book-4#lr-heir-named), because the Book 2 record names no household, child or debt (book-4#un-book2-household), and the household debt rests only on a hypothetical assumption (book-4#asm-book2-household-debt). Her heirship here is a proposal to be adopted or dropped before Book 7, as the checkpoint says. Migration experience: as a child she was present when the recitation of returns stopped at the year's island (book-1#eng-marked-place), and she saw her grandmother not speak. Her first lesson about the sea is that it can take away what everyone counted on. Her second, from her father's route, is that it can open a way that was not there. Desire: to choose her own obligations, to owe people she has met. She is drawn to the voyages beyond known routes and admires the sounding hand Nell Arden. Relationship to obligation: she inherits a debt she did not choose, owed to or on behalf of people she has never seen. Contradiction, unresolved at the end of Book 4: she resents the inherited entry, and she is also the household member most attached to the kept place. She sets the place at the table that her grandmother refuses (rel-ithen-table). She wants to be free of an obligation she keeps performing. Reasons to act: her father's absences on the route, her grandmother's silence, her own restlessness, and the fact that the keeping house's vote happened over her head. Vulnerability: her obligation runs to strangers she knows only through an old woman's memories, so whatever meaning it has is borrowed. If the island's people are never reached, she will have spent her youth on a relation that is entirely inherited. Mechanism: the held debt (book-4#tf-held-debt) passes obligations to heirs who did not make them (book-4#sc-complicates-bonds). What she changes is the meaning of heirship: an entry that passes to her is something she can act on, by keeping it, refusing it or turning it into a practice. Transformation the mechanisms allow but do not force: a homecoming held for an absence (d-hom, Book 7, not adopted) could begin with her, or she could refuse the heirship, so that the keeping house must decide what an unaccepted inheritance is.",
+      "artistic_purpose": "A young person growing up inside a decision made for her, whose coming of age is a negotiation with an obligation. She lets the Series test belonging across generations through one adolescent's anger and loyalty. Without her thematic role she is still a vivid restless girl who loves her grandmother, resents her father's absences, wants to sail, and keeps doing the very thing she says she will not do.",
+      "placement": {"kind": "range", "first": 2, "last": 12},
+      "source": {"section": "ensemble section 1: the household (inherits a debt she did not choose)", "label": "proposed"},
+      "depends_on": ["p-maro", "p-wenna"],
+      "relationships": [
+        "daughter of Maro Ithen (p-maro); granddaughter of Wenna Ithen (p-wenna)",
+        "admires Nell Arden and wants to sail with her (p-nell)",
+        "book-4#eng-heir-named and book-4#lr-heir-named: the role she would fill if adopted",
+        "the held debt (d-opn) and the possible homecoming (d-hom)",
+        "the Ithen household table (rel-ithen-table)"
+      ],
+      "alternatives": [
+        "Tamsin refuses the heirship in Book 7, and the refusal itself becomes the Book's institutional problem",
+        "The heir is not an Ithen but a child of the Book 5 split household, so the inheritance is divided between two places",
+        "No child heir exists, the heir element is dropped before Book 7, and Tamsin carries only the kept place, not a debt"
+      ],
+      "future_significance": "If adopted, she can carry the held debt from Book 4 into Book 7 and any homecoming practice beyond it. Because she spans Books 2 to 12, she can also be the person who is an adult when any seat, record or reckoning arrives, and who judges it as one raised inside it. If the heir is dropped, she still carries the kept place as a chosen practice and not an inherited one.",
+      "unresolved": [
+        "No accepted record establishes a child heir, a Book 2 household with a debt, or the debt itself; Tamsin's heirship is a proposal only.",
+        "Which debt would pass to her (the Book 1 waiting debt, the carrier's payment, or another held entry) is not decided; whether the waiting debt is among the held debts is unresolved in Book 4.",
+        "Whether she becomes a viewpoint is the author's viewpoint decision.",
+        "Whether a homecoming practice exists in Book 7 is not adopted."
+      ]
+    },
+    {
+      "id": "p-dov",
+      "label": "Dov Sarrant, who wants to leave a name he cannot check",
+      "statement": "Provisional person: Dov Sarrant, in his late twenties by Book 5, a tally-keeper by trade. This study proposes that he kept the crew's credit tally on the Book 3 crossing (a role the record does not name), that his household is the one that splits between two places in Book 5 (book-5#loc-custom-state; no accepted record names that household), and that during the window he clerks for the passage-rights trade. The accepted records keep as they stand: the trade is a faction, not a villain (book-5#unr-antagonist); the Gathering condemns its conduct, while the claims it sold stay on record unadjudicated (book-5#loc-trade-judgment, book-5#unr-trade-claims); and the revealed reckoning is one community's account with uncertain standing, its evidence not recorded (book-5#asm-reckoning-account). Inherited identity: in that account his family's name is attached to the keeper whose reckoning was used to sell landing rights a generation ago. Neither he nor the study knows whether the account is true. Migration experience: when the window brought a neighbouring island within reach (book-5#eng-proximity-window), half his household crossed and he went with them. He gained a new place and lost the daily company of his parents. What the sea taught him is that proximity is lent, not given, and you take what it offers while it lasts. Desire: to be known for something he did, not for an account he cannot check. Relationship to obligation: he wants to leave an inherited identity. Contradiction, unresolved at the end of Book 5: proving the account false would take a reckoning of past movement, which is exactly the act the Gathering's refusal of prediction condemns (book-5#agt-prediction-refusers), and he keeps such reckonings privately. Working for the trade also puts his hand on the kind of sale the account blames on his name. He does not believe the trade's claims; he needed the work on the new side. Reasons to act: the split household, a need for income, and anger at being judged by a story. Vulnerability: the condemnation now attaches to him as well as to his name, and his handwriting is on claims that stay open on the record. Mechanism: the window made the split possible, and the trade made the readings into claims. What he changes is that the condemned trade gets a clerk who knows exactly who bought what, so the open claims become a list that could be answered. Transformation the mechanisms allow: he could use his tallies to help retire or answer the claims, or keep them as leverage if the trade wants its market back (d-psg Book 11, not adopted).",
+      "artistic_purpose": "A clever, defensive young man trying to outrun a story, who keeps stepping into the shape it predicts. He gives the passage trade a human interior without making it a villain, and he keeps the reckoning account morally live without settling it. Without his thematic role he is still a son who left his parents for a lent island and cannot tell whether he was brave or only fleeing.",
+      "placement": {"kind": "range", "first": 3, "last": 11},
+      "source": {"section": "ensemble section 4: the name (wants to leave an inherited identity)", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "kept the Book 3 crew's credit tally, which Corrin Vale certified (p-corrin)",
+        "crewmate and old friend of Nell Arden, whose journals he wants (p-nell)",
+        "book-5#eng-passage-trade: a clerk, not its leader",
+        "book-5#eng-revealed-reckoning: his family's name is in the account",
+        "book-5#loc-custom-state: proposed member of the household that splits"
+      ],
+      "alternatives": [
+        "Dov is not linked to the reckoning account at all; his inherited identity is membership of a passage-trading family he wants to leave",
+        "Dov stays on the home side of the split, and his half of the household is the one that stays",
+        "Dov refuses the trade's work and is one of the prediction-refusers, so the contradiction becomes his hidden reckoning against his public ethic"
+      ],
+      "future_significance": "He can carry the open trade claims as a concrete list in one person's keeping, so that any later Book which answers, retires or resells them has someone who must choose what to do with that list. He also carries the reckoning account as a personal wound whose truth the Series need never settle.",
+      "unresolved": [
+        "No accepted record names the household that splits in Book 5; Dov's membership is a proposal.",
+        "Whether the reckoning account is true, and whether his family is the reckoner's, is left open as the record leaves the account's evidence open.",
+        "Whether he was on the Book 3 crew is a proposal; the record gives no crew numbers.",
+        "Whether the trade returns in Book 11 is not adopted."
+      ]
+    },
+    {
+      "id": "p-nell",
+      "label": "Nell Arden, sounding hand capable of wonder at geography",
+      "statement": "Provisional person: Nell Arden, about twenty on the Book 3 crossing, a sounding-line hand from a small island. This study proposes her as a member of the Book 3 crew and of the Book 6 rescue crew; both are roles in the records and name no one (book-3#ag-b3-crew, book-6#ag-rescue-crew). The accepted records keep as they stand: the Book 3 crew continued past the season limit, reached the cairn at the cost of a boat, and found no island where it was last reported (book-3#lr-b3-cairn-reached, book-3#lr-b3-no-island-open), and the drift's residues were read as evidence of past movement, not as a cause (book-3#asm-b3-residues-not-cause). In Book 6 one crew member dies in the crossing (book-6#sc-crew-death); this study does not say who. Migration experience: as a child she woke to a horizon with a new island on it, and she has never stopped wanting to see that happen. What the sea taught her is that it is alive and does not need her. Desire: to be present when the sea moves, and to see it with her own eyes. Relationship to obligation: she is capable of wonder at geography, and her wonder has a price. She argued for going past the season limit because she wanted to see the zone. The lost boat and the credit past its term (book-3#sc-b3-preserves-costs) sit on her conscience as well as on the ledger. Contradiction, unresolved after Book 3 and again after Book 5: she holds the Gathering's refusal of prediction as her own ethic, yet during the Book 5 window she watches the neighbour move and keeps exact journals of soundings, reefs and currents. Those descriptions are the evidence from which someone could make a prediction. She will neither show the journals nor burn them. Reasons to act: love of the sea, a debt of conscience for the boat, and loyalty to crewmates. Vulnerability: she cannot stop going. The drowned water of Book 6 may be the kind of altered channel she has charted, and her knowledge makes her the one who is asked to cross it. Mechanism: the drift is her subject and her danger, and the closed channel is where her charts meet the cost of a life. What she changes in the mechanism is that the drift becomes something observed and described without forecast. She makes the window's observation channel (book-5#eng-proximity-window) a human practice, and the refusal of prediction becomes an ethic someone has to keep against their own skill. Transformation the mechanisms allow: her journals could become a witness record alongside the cairn (book-3#lp-b3-witness-record, conditional), or a temptation for the trade. Nothing forces either.",
+      "artistic_purpose": "The Series' person of wonder: someone through whom the reader feels the beauty and scale of a moving sea without its being explained. Her wonder is tied to cost, so delight and guilt sit in the same body. Without her thematic role she is still a young sailor who loves something that cannot love her back and keeps going out to meet it.",
+      "placement": {"kind": "range", "first": 3, "last": 9},
+      "source": {"section": "ensemble section 5: the sea (capable of wonder at geography)", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "book-3#ag-b3-crew and book-6#ag-rescue-crew: stands in both roles without changing them",
+        "old friend and crewmate of Dov Sarrant, who wants her journals (p-dov)",
+        "rescuer of Ysolde Kerr's community and her guarded friend afterwards (p-ysolde, rel-due-season)",
+        "admired by Tamsin Ithen (p-tamsin)",
+        "the drift's residues and the closed channel (d-drf)",
+        "the refusal of prediction (book-5#agt-prediction-refusers)"
+      ],
+      "alternatives": [
+        "Nell is the crew member who dies in the Book 6 crossing, so the person of wonder becomes the cost of the rescue",
+        "Nell gives her journals to the trade in a later Book, and the refusal of prediction loses a keeper",
+        "Nell was not on the Book 3 crossing and first sees the drift in the Book 5 window, so her wonder carries no guilt until Book 6"
+      ],
+      "future_significance": "She can carry the Series' sense of geography as marvel through the middle Books, and she holds a record of movement that the Series can use as description without forecast. If any partial explanation ever arrives, she is the person whose wonder it would test. If none does, she is the proof that wonder survives without explanation.",
+      "unresolved": [
+        "Who dies in the Book 6 crossing is not decided; the record states one death pending the darkness decision.",
+        "Whether the Book 6 drowned water is a residue Nell charted in Book 3 or Book 5 is not stated.",
+        "Whether her journals could predict anything is left open; the migrations stay unpredictable to the communities by author constraint.",
+        "Her membership of either crew is a proposal; the records name roles only."
+      ]
+    },
+    {
+      "id": "p-ysolde",
+      "label": "Ysolde Kerr, rescued by people whose customs she distrusts",
+      "statement": "Provisional person: Ysolde Kerr, in her forties, a boatwright of the community stranded beyond the closed channel in Book 6 (book-6#ag-stranded-community). The accepted record keeps as it stands: the community holds one of the rival readings, and its reading denies the absence any claim on the rescuers. It is brought out and saved, and one rescuer dies in the crossing (book-6#loc-stranded-saved, book-6#sc-crew-death). Under the changed-state wording, the stranded community holds the first cross-reading tally against the rescuers' house, with the next gathering season as its due season (book-6#asm-debt-direction, book-6#asm-due-season-suggestion). The direction stays recorded as unresolved (book-6#un-debt-direction), and the holder is the community, named by role. This study proposes Ysolde as the person her community sends to bear the tally at the due season. It does not identify the community with the missing island's people (book-6#inh-stranded-closed). Migration experience: her island habitually swung near the circuit and then far from it, and her community made a pride of needing no one in its far seasons. The shift into the closed channel (book-6#eng-shift-closes-channel) took that self-sufficiency in one night. What the sea taught her people is that it owes nothing, and so people owe nothing across it either. Desire: not to be grateful; to have her community's reading respected rather than forgiven. Relationship to obligation: she is shown generosity by a community she distrusts. To her, the rescuers' kept places and held debts are sentiment that makes everyone a debtor. Contradiction, unresolved at the end of Book 6: her reading says that nothing is owed across the sea, and she bears the first entry in the record with a due season (book-6#sc-first-due-debt). She must present at a gathering a claim her own reading denies, and someone died to bring her to it. Reasons to act: her community's dignity, a boat she could not save, and a stranger's death that she will not let become a lesson in her people's error. Vulnerability: she knows the name of the rescuer who died and cannot repay the death in kind, which is exactly the kind of debt her reading says cannot exist. Mechanism: the closed channel stranded her, and the ledger now holds her community as party to an entry. What she changes in the mechanism is the meaning of the entry: a party who denies the ledger's premise still has to bear it, so the first debt that can close is in the keeping of someone who would rather it had never opened. Transformation the mechanisms allow but do not force: at the due season she could present the tally, refuse to, or turn it into the alliance the placeholder links to Books 8 and 10 (book-6#un-alliance-later).",
+      "artistic_purpose": "A proud, competent, prickly woman made to accept help and refusing to be redeemed by it. She keeps the rescue from becoming a conversion story and makes the reading divide human on the far side. Without her thematic role she is still a boatwright from a self-reliant people who lost her boat, her island's independence and her certainty in one season, and who would rather be angry than grateful.",
+      "placement": {"kind": "range", "first": 6, "last": 10},
+      "source": {"section": "ensemble section 6: the far side (shown generosity by a community she distrusts)", "label": "proposed"},
+      "depends_on": [],
+      "relationships": [
+        "book-6#ag-stranded-community: a member and its proposed bearer of the tally",
+        "rescued by a crew including Nell Arden, with whom she forms a guarded friendship (p-nell)",
+        "must present the tally to a keeping house where Corrin Vale votes (p-corrin)",
+        "the due-season entry (rel-due-season)",
+        "the closed channel and the rival readings (d-drf, d-rdg)"
+      ],
+      "alternatives": [
+        "Her community holds the reading that the drift took the island, not that its people chose to go, so the denial of claim rests on fatalism rather than on choice",
+        "Ysolde refuses to bear the tally and another member does, so her contradiction becomes a conflict inside her community",
+        "Under the reversed direction (book-6#alt-reversed-debt) she is the debtor, and her contradiction is owing what her reading says cannot be owed"
+      ],
+      "future_significance": "She can carry the first debt that can close to its due season, so that the test of the hold-open move (book-6#eng-hold-open-test) has a bearer with a face. If the alliance on which Books 8 and 10 are said to depend is developed, she is the person through whom it forms or fails, without the rescue settling any reading.",
+      "unresolved": [
+        "Which of the three readings her community holds is not stated in the record; this study proposes 'its people chose to go' as the reading that denies the absence any claim, and leaves it open.",
+        "The direction of the tally is unresolved in the record; Ysolde's role as bearer is framed so as to hold under either direction.",
+        "Whether the stranded community has any relation to the missing island's people is not decided, and the record keeps that channel closed.",
+        "Whether Ysolde becomes a viewpoint depends on the viewpoint decision.",
+        "Whether the alliance of Books 8 and 10 exists is a placeholder claim only."
+      ]
+    },
+    {
+      "id": "rel-ithen-table",
+      "label": "The Ithen household table and the place set and refused",
+      "statement": "Provisional relationship: the Ithen household of three generations, Wenna (born on the island that did not return), her son Maro (the carrier) and his daughter Tamsin (the proposed heir), bound by a running, unresolved argument about whether a place should be set at the household table for Wenna's people. Tamsin sets the place; Wenna clears it; Maro, who is often away on the route, will not take sides. This is a domestic counterpart to the market's observance and the communities' marked gap (book-1#eng-marked-place, book-2#cl-kept-place). It does not replace them or claim to be their origin. The argument is about mourning versus waiting: Wenna reads a kept place as a funeral; Tamsin reads clearing it as forgetting; Maro's carrying is the one act all three accept, and the ledger books it as a payment. Each mechanism presses the household differently. The drift made the route that takes Maro away. The ledger turns his crossings into tallies and may pass an entry to Tamsin (proposal only, book-4#lr-heir-named unresolved). The reserved place gives Tamsin a public form to imitate in private. The counter-gift Maro brought home in Book 2 sits on the household shelf unread, and each of the three reads it differently: Wenna as a word from her sisters, Tamsin as a summons, Maro as a bill. None of these readings is adopted, and the token stays undeciphered. The household lets the Series test whether a practice of keeping a place can be invented by a family before any institution adopts it (d-hom, not adopted), and whether it is mourning or hope. The study does not decide.",
+      "artistic_purpose": "Gives belonging across distance a single kitchen. A recurring, specific domestic argument, about a plate, a chair and a shelf, carries the Series question at human scale and changes as the family ages. It satisfies the reader's need for one household to miss, which the critic found missing in the collective records.",
+      "placement": {"kind": "range", "first": 1, "last": 12},
+      "source": {"section": "ensemble section 7: binding relationships (household)", "label": "proposed"},
+      "depends_on": ["p-wenna", "p-maro", "p-tamsin"],
+      "relationships": [
+        "Wenna, Maro and Tamsin Ithen (p-wenna, p-maro, p-tamsin)",
+        "book-1#eng-marked-place and book-2#cl-kept-place: public forms the table mirrors",
+        "book-2#eng-reply-turn: the object kept on the household shelf",
+        "the homecoming held for an absence (d-hom), not adopted"
+      ],
+      "alternatives": [
+        "The household agrees from the start and keeps the place together, and the conflict moves outward to the keeping house",
+        "Wenna is the one who sets the place and Tamsin the one who clears it, reversing the generations",
+        "If d-long (Book 10, not adopted) is kept, the relative of the Book 2 household who dies is an Ithen, so the table loses a member to the long carry"
+      ],
+      "future_significance": "If a homecoming practice is placed in Book 7, this table is a human route to it. If not, the table remains the Series' most intimate record of how the absence is lived, and of a family that changes what keeping faith means as its members age and die.",
+      "unresolved": [
+        "Whether the household's private place is the origin of any public seat is not decided and is not claimed.",
+        "Whether the Ithen household is the Book 2 household of the Book 4 placeholder is not established by any accepted record.",
+        "Whether the object kept on the shelf is the counter-gift is unresolved in Books 3 to 5; it stays unread."
+      ]
+    },
+    {
+      "id": "rel-carrier-relay-route",
+      "label": "The two ends of the changed route: Maro and Sefa",
+      "statement": "Provisional relationship: a seasonal, wary, growing respect between Maro Ithen, who carries the gap's goods, and Sefa Dunmore, who receives them at the relay landing. The route between them exists only because the reach has changed (book-2#as-working-carrier-route), so their relationship is possible only while the geography allows it. Maro pays more than the ledger requires and gives more than the bargain. Sefa answers every gift at once so as to owe nothing. Each is offended and moved by the other's practice. Their exchange is the human surface of the Book 2 reply: she hands him the object in the unread notation, he asks where it came from, and she does not answer (book-2#eng-reply-turn, book-2#un-reply-sender). The relationship gives the counter-gift a giver and a receiver who know each other, without giving it a meaning. The mechanisms keep their own responsibility. A further shift could close the route, and Book 6 shows a channel closing. The ledger books Maro's side and does not book Sefa's, because the relay is not a party to the hospitality tallies, at least as far as any record says. If Book 8 decides the relay-contact question, the decision falls on a person Maro trusts.",
+      "artistic_purpose": "A friendship made of transactions between two people with opposite philosophies of giving. It makes the bond practices legible as character and not only as custom, and it puts warmth at the far end of the route, so the absence is answered by someone as well as from somewhere.",
+      "placement": {"kind": "range", "first": 2, "last": 8},
+      "source": {"section": "ensemble section 7: binding relationships (route)", "label": "proposed"},
+      "depends_on": ["p-maro", "p-sefa"],
+      "relationships": [
+        "Maro Ithen (p-maro) and Sefa Dunmore (p-sefa)",
+        "book-2#ag-carrier and book-2#ag-relay",
+        "book-2#eng-reply-turn: the handover of the object",
+        "the drift, which made the route and can close it (d-drf)"
+      ],
+      "alternatives": [
+        "The route closes in Book 4 or 5 and the relationship continues only by letters held in trust",
+        "Their respect becomes a late marriage that joins a ledger household to a relay that refuses debt"
+      ],
+      "future_significance": "It is where the relay-contact decision (Book 8) would have its first human cost or comfort, and where a reader would feel the closing of a route as the loss of a friend.",
+      "unresolved": [
+        "Whether the relay is a party to the hospitality ledger is not stated in any accepted record.",
+        "Whether the route survives past Book 5 is not decided.",
+        "Whether Sefa knows the object's origin is left open."
+      ]
+    },
+    {
+      "id": "rel-due-season",
+      "label": "The due-season entry: Ysolde, Nell and Corrin",
+      "statement": "Provisional relationship: three people bound by the first ledger entry with a holder and a due season (book-6#loc-debt-entered). Nell Arden crossed the drowned water and lost a crewmate. Ysolde Kerr is the proposed bearer of the stranded community's tally, which her own reading says should not exist. Corrin Vale votes at the keeping house, which must decide whether the entry is held open or closes at the next gathering season (book-6#un-debt-class). Nell and Ysolde form a guarded friendship in the months after the rescue. It is guarded because Nell cannot accept that the death meant nothing to Ysolde's reading, and Ysolde cannot accept that it obliges her. Corrin meets both as parties to an entry and is compromised in front of them: letting the entry close would expose the hold-open move his own certification relies on. The relationship stages the Book 6 test with faces and sets none of its outcomes. The rescue adjudicates no reading (book-6#loc-readings-open). The direction of the tally stays unresolved (book-6#un-debt-direction). Whether the rescuers' house is the keeping house stays unresolved (book-6#un-rescuers-house). The due season arrives in whatever Book the author places the next gathering season.",
+      "artistic_purpose": "Brings the person of wonder, the person who distrusts generosity and the person compromised by the ledger to the same table, so the ledger's repetition is tested by an argument between people who each have something to lose. It gives the earned-hope promise a concrete instance that can still fail.",
+      "placement": {"kind": "range", "first": 6, "last": 8},
+      "source": {"section": "ensemble section 7: binding relationships (due season)", "label": "proposed"},
+      "depends_on": ["p-ysolde", "p-nell", "p-corrin"],
+      "relationships": [
+        "Ysolde Kerr (p-ysolde), Nell Arden (p-nell) and Corrin Vale (p-corrin)",
+        "book-6#eng-cross-reading-tally and book-6#eng-hold-open-test",
+        "book-6#sc-crew-death: the death that stands between them",
+        "the held debt institution (d-opn)"
+      ],
+      "alternatives": [
+        "Corrin is replaced by Dov Sarrant as the person who knows the ledger's open entries, linking the rescue entry to the trade's claims",
+        "The friendship between Nell and Ysolde does not form, and the due season is met by two communities that do not speak"
+      ],
+      "future_significance": "If the due season is staged, this relationship is where the hold-open move is first tested by people, and where the alliance said to underpin Books 8 and 10 could form or fail.",
+      "unresolved": [
+        "Whether the entry closes or is held open is not decided.",
+        "In which Book the next gathering season falls is not set; no cycle length is given.",
+        "Whether the rescuers' house is the keeping house is not stated."
+      ]
+    }
+  ]
+}

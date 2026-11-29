@@ -1,0 +1,53 @@
+keys ['candidate_sha256', 'node_index', 'open_questions', 'referenced_nodes', 'request_sha256']
+candidate 64776bb36c7f272ffcaf24f70ae9d7aab4f72be4bd7422dcafb138cae4ed8ca0 req ec7f3d8127683a001ffb99cca40737a1c69f6c6d2639610aa8c6c56c986d465a
+OPEN QUESTIONS:
+{"id": "q-missing-island-fate", "index": 0, "sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998", "text": "Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion?"}
+{"id": "q-migration-explicability", "index": 1, "sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be", "text": "How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious?"}
+{"id": "q-viewpoint-organization", "index": 2, "sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc", "text": "Does the author prefer a single central viewpoint, a small set of linked viewpoints, or a broad ensemble across communities?"}
+{"id": "q-book-autonomy", "index": 3, "sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626", "text": "Should each Book resolve its own local question, or may some Books end on open turns of the series question?"}
+{"id": "q-darkness-ceiling", "index": 4, "sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2", "text": "How dark may consequences become (lasting harm, deaths, broken communities) while keeping the warm, hopeful promise?"}
+NODE INDEX type list 27
+{"category": "reader_experience", "id": "rx-earned-hope", "title": "Earned hope"}
+{"category": "reader_experience", "id": "rx-wonder-beauty", "title": "Wonder and a world worth inhabiting"}
+{"category": "reader_experience", "id": "rx-warm-belonging", "title": "Warm belonging"}
+{"category": "reader_experience", "id": "rx-consequential-choice", "title": "Complicated choices that matter"}
+{"category": "reader_experience", "id": "rx-scale-with-intimacy", "title": "Growing scale without losing intimacy"}
+{"category": "aesthetic", "id": "ae-luminous-mutable-geography", "title": "Luminous mutable geography"}
+{"category": "aesthetic", "id": "ae-domestic-craft-texture", "title": "Domestic and craft texture"}
+{"category": "genre", "id": "g-fantasy", "title": "Wonder-centered secondary-world fantasy"}
+{"category": "genre", "id": "g-mystery", "title": "Long-horizon world mystery"}
+{"category": "genre", "id": "g-exploration-adventure", "title": "Exploration adventure"}
+{"category": "trope", "id": "tr-living-world", "title": "The living world as marvel"}
+{"category": "trope", "id": "tr-ordinary-generous-heroism", "title": "Ordinary generous heroism"}
+{"category": "trope", "id": "tr-vanished-place", "title": "The place that did not return"}
+{"category": "trope", "id": "tr-rival-interpretations", "title": "Rival interpretations"}
+{"category": "trope", "id": "tr-voyage-beyond-routes", "title": "Voyage beyond known routes"}
+{"category": "engine", "id": "en-unreturned-island", "title": "Primary engine: the broken pattern"}
+{"category": "engine", "id": "en-migration-uncertainty", "title": "Layer: shifting proximity"}
+{"category": "engine", "id": "en-bond-maintenance", "title": "Layer: sustaining bonds across distance"}
+{"category": "engine", "id": "en-interpretation-opportunity", "title": "Layer: interpretation, opportunity and consequence"}
+{"category": "thread", "id": "thr-series-question", "title": "The series question of the missing island"}
+{"category": "thread", "id": "thr-practices-tested", "title": "Practices tested and reinvented"}
+{"category": "theme", "id": "th-belonging-across-distance", "title": "Belonging across distance"}
+{"category": "theme", "id": "th-humility-of-understanding", "title": "Changing understanding"}
+{"category": "theme", "id": "th-hope-as-practice", "title": "Hope as practice"}
+{"category": "structure", "id": "st-widening-rings", "title": "Series structure: widening rings"}
+{"category": "structure", "id": "st-book-dual-question", "title": "Book pattern: local question within the series question"}
+{"category": "other", "id": "wr-genuine-migration", "title": "World rule: genuine migration"}
+REFERENCED NODES type list 16
+{"category": "aesthetic", "id": "ae-domestic-craft-texture", "parent_id": null, "scope": "series", "summary": "Close attention to markets, seasonal celebrations, shared craftsmanship and small generosities, giving warmth a tactile, lived-in surface that later pressure can visibly strain.", "title": "Domestic and craft texture"}
+{"category": "engine", "id": "en-bond-maintenance", "parent_id": "en-unreturned-island", "scope": "series", "summary": "Communities act through practices (traveling markets, celebrations, shared craft, generosity) to keep relationships alive. The disappearance tests whether those practices can adapt, producing repeated action families of reaching out, keeping faith and repairing.", "title": "Layer: sustaining bonds across distance"}
+{"category": "engine", "id": "en-interpretation-opportunity", "parent_id": "en-unreturned-island", "scope": "series", "summary": "Competing readings of the disappearance lead groups toward different responses; the vacancy also creates opportunities. Choices made from incomplete understanding produce consequences that carry forward, generating reversals when understanding changes.", "title": "Layer: interpretation, opportunity and consequence"}
+{"category": "engine", "id": "en-migration-uncertainty", "parent_id": "en-unreturned-island", "scope": "series", "summary": "Unpredictable migrations keep rearranging distance and adjacency. Renewable pressure: alliances, friendships, trade and help become possible or impossible as geography moves, independent of any single plot line.", "title": "Layer: shifting proximity"}
+{"category": "genre", "id": "g-exploration-adventure", "parent_id": null, "scope": "series", "summary": "Supporting genre (the author names exploration and growing scale). Voyages beyond familiar routes turn the shifting geography into frontier and widen the series' scope Book by Book.", "title": "Exploration adventure"}
+{"category": "genre", "id": "g-mystery", "parent_id": null, "scope": "series", "summary": "Supporting genre (the author names mystery). The unreturned island is the central mystery problem; investigation, clues, false leads and revelations progressively change how the communities understand their world.", "title": "Long-horizon world mystery"}
+{"category": "reader_experience", "id": "rx-consequential-choice", "parent_id": "rx-earned-hope", "scope": "series", "summary": "Readers weigh decisions with no clean answer, see their costs land, and watch them shape later Books rather than reset.", "title": "Complicated choices that matter"}
+{"category": "reader_experience", "id": "rx-earned-hope", "parent_id": null, "scope": "series", "summary": "The governing reader promise: hope that is paid for by choices, effort and generosity, and that could have failed. Victory is never predetermined; hope is the reward of sustained practice under real uncertainty.", "title": "Earned hope"}
+{"category": "reader_experience", "id": "rx-scale-with-intimacy", "parent_id": "rx-earned-hope", "scope": "series", "summary": "Each widening of the world is felt through specific friendships and households, so larger stakes never erase the human-sized concerns that make them meaningful.", "title": "Growing scale without losing intimacy"}
+{"category": "structure", "id": "st-book-dual-question", "parent_id": "st-widening-rings", "scope": "book", "summary": "Agent proposal: each Book carries its own answerable question and payoff while advancing the series question one step, so Books satisfy individually and the twelve-Book arc accumulates.", "title": "Book pattern: local question within the series question"}
+{"category": "structure", "id": "st-widening-rings", "parent_id": null, "scope": "series", "summary": "Agent proposal: twelve Books move outward in scope in rings (intimate community, inter-island relations, the wider archipelago, the nature of the world), with each ring re-grounded in intimate concerns. Ring boundaries and Book counts per ring remain unknown.", "title": "Series structure: widening rings"}
+{"category": "thread", "id": "thr-practices-tested", "parent_id": "en-bond-maintenance", "scope": "series", "summary": "A continuing thread tracking how migration-era customs strain, fail, adapt or are newly invented as the world changes, so culture itself has an arc.", "title": "Practices tested and reinvented"}
+{"category": "thread", "id": "thr-series-question", "parent_id": "en-unreturned-island", "scope": "series", "summary": "A continuous thread across all twelve Books: what happened, what it means, and what the communities owe the island and its people. Its answer is deliberately left open in this architecture.", "title": "The series question of the missing island"}
+{"category": "trope", "id": "tr-rival-interpretations", "parent_id": "g-mystery", "scope": "series", "summary": "Function: competing explanations of the disappearance act as theories in a mystery and as values in conflict, so being wrong carries social and moral cost, not only puzzle failure.", "title": "Rival interpretations"}
+{"category": "trope", "id": "tr-voyage-beyond-routes", "parent_id": "g-exploration-adventure", "scope": "series", "summary": "Function: departure from the familiar migration cycle into the unknown, turning uncertainty into discovery and widening the map of what is possible.", "title": "Voyage beyond known routes"}
+{"category": "other", "id": "wr-genuine-migration", "parent_id": null, "scope": "universe", "summary": "Author constraint: islands truly change position; migrations are currently unpredictable to communities; customs have formed around them; every known inhabited island has previously returned within its cycle until this year.", "title": "World rule: genuine migration"}

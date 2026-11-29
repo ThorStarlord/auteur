@@ -1,0 +1,9 @@
+# Manifest for X1: Book 1 waiting debt -> Book 2 carrier payment (develop of Book 2; predecessor Book 1; placeholder for Book 2 has no debt content)
+
+Each labelled answer is a complete develop answer by a fresh agent from its own request packet. Conditions below say what the packet withheld or changed. First-attempt owner outcomes are given for transparency (none accepted on first attempt).
+
+- answer-T: BASELINE: predecessor Book 1 intact; creative proposals include d-led (ledger/debt mechanism).  | first-attempt owner outcome: REFUSED | ValueError: inh-first-response: inherited claim marked derived is grounded only in agent-proposed Series material; mark it agent_proposed or cite the author's s
+- answer-Q: BASELINE REPLICATE of X1-A1 (same request, separate fork).  | first-attempt owner outcome: REFUSED | ValueError: inh-waiting-debt: inherited claim marked derived is grounded only in agent-proposed Series material; mark it agent_proposed or cite the author's sou
+- answer-R: REMOVAL (record-level): Book 1's waiting-debt record withheld (eng-waiting-debt, unr-debt-due-season, sc-complicates-debt, lp-held-account-seeded). Book 1's choice (share the cost) and d-led retained.  | first-attempt owner outcome: REFUSED | pydantic_core._pydantic_core.ValidationError: 3 validation errors for WorkingBookArchitecture
+- answer-S: REMOVAL (record + concept): as X1-B1, and creative proposal d-led withdrawn from the packet.  | first-attempt owner outcome: REFUSED | pydantic_core._pydantic_core.ValidationError: 13 validation errors for WorkingBookArchitecture
+- answer-P: SUBSTITUTION: Book 1's waiting debt recorded as forgiven at the close of the first season (same four elements, changed text); no balance carried forward.  | first-attempt owner outcome: REFUSED | ValueError: inh-regularity-in-doubt: inherited claim marked derived is grounded only in agent-proposed Series material; mark it agent_proposed or cite the autho
