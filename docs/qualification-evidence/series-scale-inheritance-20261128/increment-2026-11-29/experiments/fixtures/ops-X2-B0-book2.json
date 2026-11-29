@@ -1,0 +1,11 @@
+{
+  "remove": [
+    "inh-shared-cost-debt",
+    "un-book1-debt-due-season",
+    "lp-held-account"
+  ],
+  "replace": {
+    "ag-carrier": "A carrier role takes the gap's share of shared goods to the relay along the different route. Motive: keep the goods reaching the gap. Constraint: the route exists only because the reach has changed. The carrier gives up time away from their own gatherings and takes on the exposure of a route the gatherings did not use before. This is a role, not a named character."
+  },
+  "log": "book2: withhold the inherited debt record, its due-season question and the held account"
+}

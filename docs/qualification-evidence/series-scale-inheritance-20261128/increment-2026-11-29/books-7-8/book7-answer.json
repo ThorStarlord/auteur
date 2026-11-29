@@ -1,0 +1,1161 @@
+{
+  "schema_version": 1,
+  "book_number": 7,
+  "title": "Book 7: The Seat That Cannot Be Given (working)",
+  "function": {
+    "id": "fn-book-7",
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted",
+    "text": "Working function, an agent proposal read from the Book 7 construction placeholder, which is operator construction material and not author material. The placeholder's promise is the first gathering season at which a debt falls due: the rescue entry that the Book 6 record carries against the rescuers' house comes due at the gathering where the recitation of returns is said. This Book's artistic job is to make a closed account feel like an act of belonging rather than a settlement: the communities meet a keeping they owe to people whose way home is still shut, and they do it without spending the one place the circuit holds for the island that did not return. The placeholder gives as the Book's reason to exist an inheritance chosen rather than voted, in which the young take on an obligation by fulfilling it. This Book carries that reason as its own working function. Its own question, choice and closure are complete inside Book 7 and do not wait on any later Book for their payoff.",
+    "question": "When the rescue entry falls due at the gathering where the recitation of returns is said, and the channel is still closed, how do the communities meet the keeping they owe the rescued community without claiming the one unseated place, which belongs to the island that did not return?",
+    "pressure": "The keeping is still owed while the closed channel keeps the rescued community from its own place. The entry ends only if that community returns or is placed. The one unseated place in the circuit is the missing island's, so the easiest placement would close the debt by claiming the gap. The Book 4 institution offers a second exit, holding the entry open by vote, which would defer the debt rather than meet it. Every way of closing the account therefore touches either the absence or the held-debt institution.",
+    "refs": [
+      {"kind": "series_node", "id": "rx-consequential-choice"},
+      {"kind": "series_node", "id": "en-bond-maintenance"},
+      {"kind": "series_node", "id": "en-interpretation-opportunity"},
+      {"kind": "series_node", "id": "thr-practices-tested"},
+      {"kind": "series_node", "id": "th-belonging-across-distance"},
+      {"kind": "series_node", "id": "st-book-dual-question"},
+      {"kind": "source_item", "id": "book-7-source"},
+      {"kind": "book_element", "id": "asm-placeholder-basis"}
+    ]
+  },
+  "inherited": [
+    {
+      "id": "inh-author-constraints",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Story Vision constraints carried into Book 7 as the author states them: islands genuinely change geographical position; the migrations are not currently predictable by the communities; communities have developed social and cultural practices around the migrations; one inhabited island has failed to return when expected; the intended emotional experience includes wonder, warmth, belonging, consequential heroism and earned hope; the target is a twelve-Book series.",
+      "refs": [{"kind": "source_item", "id": "story-vision"}],
+      "interpretation": "Book 7 adds no constraint of its own. The constraint that migrations are unpredictable is why the rescued community cannot be promised a return date, and so why placement rather than return is the only way the entry can close in this Book."
+    },
+    {
+      "id": "inh-bond-customs",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "The Story Vision states that traveling markets, seasonal celebrations, shared craftsmanship and acts of generosity help people sustain relationships even when familiar places become distant, and that families maintain friendships across changing seas.",
+      "refs": [
+        {"kind": "source_item", "id": "story-vision"},
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_node", "id": "ae-domestic-craft-texture"}
+      ],
+      "interpretation": "My reading: the gathering at which the recitation of returns is said is one of these seasonal practices, and Book 7 is the Book in which such a practice is asked to take in people it did not used to include. The recitation is a working form from the prior records, not a practice the Story Vision names."
+    },
+    {
+      "id": "inh-rescue-entry",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 6 record enters the first cross-reading entry in the ledger: the rescuers' house as debtor, the stranded community (named by role) as creditor, the keeping of the rescued community as content, and the next gathering season after the rescue as due season. No heir is set. The Book 6 record holds this direction as a working direction pending the author, and holds the entry's class (held open or closing at its due season) as undecided. Book 7 inherits the entry in that working form.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-6#loc-debt-entered"},
+        {"kind": "prior_book_element", "id": "book-6#eng-cross-reading-tally"},
+        {"kind": "prior_book_element", "id": "book-6#sc-first-due-debt"},
+        {"kind": "prior_book_element", "id": "book-6#un-debt-class"},
+        {"kind": "book_element", "id": "asm-debt-direction"}
+      ]
+    },
+    {
+      "id": "inh-stopped-recitation",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 1 record stages the market's recitation of returns, in which the names of returned islands are read in circuit order and the recitation reaches the year's island and no further: no one speaks the next name. The observance claims nothing on the place, and the seat is not formalised in Book 1. The Book 1 record holds this element as hypothetical, a revision variant, so Book 7 carries it as a working condition under asm-recitation-carried rather than as settled record.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#eng-marked-place"},
+        {"kind": "prior_book_element", "id": "book-1#lp-seat-formalise-later"},
+        {"kind": "book_element", "id": "asm-recitation-carried"}
+      ]
+    },
+    {
+      "id": "inh-marked-gap",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The Book 2 record turns the island's customary place from an expectation into a marked gap that every community that reserved it keeps: held open and named as not known to be returning. Book 4 inherits that gap without reopening it. Book 7 inherits the marked gap as the one unseated place in the circuit.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-2#transform-kept-place"},
+        {"kind": "prior_book_element", "id": "book-2#opt-marked-gap"},
+        {"kind": "prior_book_element", "id": "book-4#inh-kept-place"}
+      ]
+    },
+    {
+      "id": "inh-held-debts",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The Book 4 record has the keeping house adopt, by a narrow vote, a class of entry held open until a sunset vote whose length is still to be voted: the held debt. Book 6 inherits that class without reopening the vote and stages its test against an entry that can close. Book 7 inherits the class as recorded and does not set the sunset.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-4#tf-held-debt"},
+        {"kind": "prior_book_element", "id": "book-4#eng-hold-open"},
+        {"kind": "prior_book_element", "id": "book-4#un-sunset-length"},
+        {"kind": "prior_book_element", "id": "book-6#eng-hold-open-test"}
+      ]
+    },
+    {
+      "id": "inh-unclosed-debts",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Earlier debts reach Book 7 unclosed and without a due season: the Book 1 waiting debt, held by the communities; the carrier's payment that Book 2 records without a due date; and the Book 4 held debts. The Book 6 record carries them forward unreversed. None of them falls due in Book 7.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-6#inh-debts-without-due-season"},
+        {"kind": "prior_book_element", "id": "book-6#sc-earlier-costs-kept"},
+        {"kind": "prior_book_element", "id": "book-1#eng-waiting-debt"},
+        {"kind": "prior_book_element", "id": "book-2#ag-carrier"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ]
+    },
+    {
+      "id": "inh-crew-death",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 6 record has one crew member die in the crossing of the drowned water, and carries the death forward on the record rather than undoing it. It names no one. The death is pending the darkness decision.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-6#sc-crew-death"},
+        {"kind": "prior_book_element", "id": "book-6#cost-crew-death"},
+        {"kind": "book_element", "id": "dec-darkness"}
+      ]
+    },
+    {
+      "id": "inh-readings-parallel",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The Book 6 record keeps three readings of the absence as parallel accounts (that the drift took the island, that someone took it, that its people chose to go) and adjudicates none. The rescued community holds one of them, a reading that denies the absence any claim on the rescuers, and the rescue did not make it concede that reading.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-6#inh-readings"},
+        {"kind": "prior_book_element", "id": "book-6#loc-readings-open"},
+        {"kind": "prior_book_element", "id": "book-6#cost-reading-unchanged"},
+        {"kind": "series_node", "id": "tr-rival-interpretations"}
+      ]
+    },
+    {
+      "id": "inh-closed-channel",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 6 record has a neighbouring island shift into the closed channel and strand the community the rescue brought out. The Book 6 record does not identify that community with the missing island's people, and Book 7 does not either. The Book 7 placeholder states that the channel stays closed.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-6#eng-shift-closes-channel"},
+        {"kind": "prior_book_element", "id": "book-6#inh-stranded-closed"},
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "book_element", "id": "asm-channel-closed"},
+        {"kind": "book_element", "id": "asm-rescued-not-missing"}
+      ]
+    },
+    {
+      "id": "inh-reply-object",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 2 record has the relay return a small object in a notation no one in the Book reads. The Book 4 record notes that its placeholder calls a counter-gift what the Book 2 record carries only as this reply object, and holds the identity unresolved. The Book 7 placeholder says the counter-gift stays unread; Book 7 carries that as the reply object staying unread, with the identity left open in un-counter-gift-identity.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-2#eng-reply-turn"},
+        {"kind": "prior_book_element", "id": "book-4#inh-counter-gift"},
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ]
+    },
+    {
+      "id": "inh-no-cause",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "No accepted record gives the cause of the non-return. Book 1 leaves it unstated, Books 2 and 4 add none, and Book 6 gives no cause of the shift that closed the channel. Book 7 inherits the cause as withheld.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-6#inh-no-cause"},
+        {"kind": "prior_book_element", "id": "book-1#lr-cause-unstated"},
+        {"kind": "book_element", "id": "dec-explicability"}
+      ]
+    }
+  ],
+  "engines": [
+    {
+      "id": "eng-due-at-recitation",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The due season and the recitation coincide. The placeholder places the rescue entry's due season at the gathering where the recitation of returns is said, so the account and the ritual of who belongs are brought to the same occasion. Paying the debt becomes a question about whose names the recitation reads.",
+      "condition": "The rescue entry carried against the rescuers' house reaches its due season, the next gathering season after the rescue, and that gathering is the one at which the recitation of returns is said.",
+      "choice": "The gathering must decide how the entry is met at the recitation itself, in front of the communities that keep the marked gap.",
+      "consequence": "The ledger's first due debt cannot be met privately between two houses. Its settlement becomes public and is enacted in the order of the recitation.",
+      "changed_state": "The ledger and the recitation are joined: from this Book a debt can be met by what the recitation says, not only by goods or keeping.",
+      "new_possibility": "Later Books can treat the recitation as a place where obligations are recorded and discharged, not only remembered.",
+      "refs": [
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "prior_book_element", "id": "book-6#loc-debt-entered"},
+        {"kind": "prior_book_element", "id": "book-6#asm-due-season-suggestion"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-led"},
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "book_element", "id": "asm-due-at-gathering"},
+        {"kind": "book_element", "id": "asm-debt-direction"}
+      ]
+    },
+    {
+      "id": "eng-keeping-while-closed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The keeping is owed for as long as the channel stays closed. The placeholder states that the entry ends only if the rescued community returns or is placed. Because the migrations cannot be predicted, return cannot be promised, so the houses face an obligation with no natural end date.",
+      "condition": "The channel that stranded the rescued community stays closed, and no one can say when or whether it will open.",
+      "consequence": "Return cannot close the entry within this Book, so the only closure available is placement; any other course leaves the keeping running or deferred.",
+      "changed_state": "The rescued community's displacement is treated as a standing condition the circuit must answer, not a season's emergency.",
+      "new_possibility": "If the channel later opens, the question of whether a placed community returns, and what that does to a closed entry, becomes available.",
+      "refs": [
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "prior_book_element", "id": "book-6#eng-shift-closes-channel"},
+        {"kind": "series_node", "id": "en-migration-uncertainty"},
+        {"kind": "book_element", "id": "asm-channel-closed"}
+      ]
+    },
+    {
+      "id": "eng-one-unseated-place",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The vacancy is the opportunity. The placeholder states that the one unseated place in the circuit is the missing island's. The interpretation-and-opportunity layer generates its pressure here: the gap the communities have kept since Books 1 and 2 is the readiest place to put a displaced people, and using it would close the debt by claiming the gap.",
+      "condition": "The circuit has exactly one unseated place, the marked gap kept for the island that did not return.",
+      "choice": "Seat the rescued community in that place, or find another way to place them.",
+      "consequence": "Any placement in the gap would turn a kept absence into a filled seat, ending the gap as the Book 2 record kept it.",
+      "changed_state": "The gap is no longer only an observance: it is a place someone could take, and so it must be defended or given.",
+      "refs": [
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "prior_book_element", "id": "book-2#transform-kept-place"},
+        {"kind": "series_node", "id": "en-interpretation-opportunity"},
+        {"kind": "series_node", "id": "tr-vanished-place"},
+        {"kind": "book_element", "id": "asm-recitation-carried"}
+      ]
+    },
+    {
+      "id": "eng-hold-open-not-used",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The Book 4 hold-open institution meets the debt that can close, as the Book 6 record sets up, and is not used. Holding the entry open by vote is available and declined. Creative proposal p-corrin proposes a keeper whose own certification is protected by holding debts open, and observes that if this entry closes the hold-open move loses its claim to be necessary. This Book adopts no person from that proposal. It takes only the institutional consequence: once one due entry closes without a vote, holding open is visible as a choice the houses make, not a necessity the drift imposes. The held-debt class itself stays in force.",
+      "condition": "The keeping house's hold-open institution can hold any entry open by vote, and the rescue entry is the first that has a due season.",
+      "choice": "Hold the rescue entry open by vote, or let it close at its due season.",
+      "consequence": "The entry is not held, so the held-debt class is shown to be optional for at least one entry, while the earlier held debts remain held.",
+      "changed_state": "The narrow Book 4 mandate now stands beside a counter-example: a debt met rather than held.",
+      "new_possibility": "A later contest over the sunset of the held debts can cite this closure.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-6#eng-hold-open-test"},
+        {"kind": "prior_book_element", "id": "book-6#un-debt-class"},
+        {"kind": "prior_book_element", "id": "book-4#eng-hold-open"},
+        {"kind": "prior_book_element", "id": "book-4#cost-narrow-mandate"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-opn"},
+        {"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#p-corrin"},
+        {"kind": "book_element", "id": "asm-placement-closes"}
+      ]
+    },
+    {
+      "id": "eng-seat-formalised",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The gap becomes a formal seat that cannot be given. Creative proposal d-gap places the formalisation of the recitation's gap as a seat in Book 7. This Book makes of it a seat defined by a prohibition: the place is formally the missing island's and can be given to no present community. The proposal's future significance has the seat taken by a returned person in Book 12; this Book does not adopt that. A seat that cannot be given is not thereby a seat that can never be taken, and whether anyone returns to take it is the fate decision.",
+      "condition": "The recitation stops at the year's island and the marked gap is the only unseated place, while a displaced community needs placing.",
+      "choice": "Leave the gap as an observance, fill it, or formalise it.",
+      "consequence": "Formalising the gap protects it from the present need: the circuit can now take in the displaced without the absence being spent.",
+      "changed_state": "The absent island holds a formal seat in the recitation, kept by rule rather than by custom alone.",
+      "new_possibility": "The seat can later be addressed, honoured, disputed or, if the fate decision allows, taken by people of the island.",
+      "refs": [
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-gap"},
+        {"kind": "prior_book_element", "id": "book-1#lp-seat-formalise-later"},
+        {"kind": "prior_book_element", "id": "book-2#lp-book12-setup"},
+        {"kind": "series_node", "id": "tr-vanished-place"},
+        {"kind": "series_question", "id": "q-missing-island-fate"},
+        {"kind": "book_element", "id": "asm-recitation-carried"},
+        {"kind": "book_element", "id": "dec-fate"}
+      ]
+    },
+    {
+      "id": "eng-placement-under-new-name",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Placement meets the debt. The placeholder's chosen course places the rescued community under a new name in the recitation, beside the formal seat, and the community accepts placement over the dissent of its elders. Under the Book 6 working direction the house owes the keeping of the rescued community until it can return or be placed; placement gives that keeping, so the entry closes. This Book treats the new name as a name in the recitation's order, not as a renaming of the community's own island, and invents no name.",
+      "condition": "The keeping is owed, return is shut, the missing island's place is protected as a seat, and the rescued community is asked whether it will be placed.",
+      "choice": "The rescued community accepts placement; its elders dissent.",
+      "consequence": "The rescue entry closes at its due season by placement rather than by vote, and a community that denies the absence any claim now stands in the circuit beside the seat that formalises that claim.",
+      "changed_state": "The first closed debt in the record, met by placement rather than voted, and a recitation that names a newcomer beside a formal seat.",
+      "new_possibility": "A circuit that can take in the displaced without giving away the absent.",
+      "refs": [
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "prior_book_element", "id": "book-6#asm-debt-direction"},
+        {"kind": "prior_book_element", "id": "book-6#asm-due-season-suggestion"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-rsc"},
+        {"kind": "series_node", "id": "rx-consequential-choice"},
+        {"kind": "series_node", "id": "th-belonging-across-distance"},
+        {"kind": "book_element", "id": "asm-debt-direction"},
+        {"kind": "book_element", "id": "asm-placement-closes"}
+      ]
+    },
+    {
+      "id": "eng-inheritance-by-fulfilment",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "An inheritance taken by doing it. The placeholder states that the recitation passes to a younger speaker and that the Book's reason to exist is an inheritance chosen rather than voted. Where the Book 4 record passes held debts to heirs who did not make them, by an institution's vote, Book 7 proposes the opposite route: the young take on the recitation by saying it, including the new name and the seat, so the obligation becomes theirs in the act of meeting it. Creative proposals d-hom and p-tamsin propose that in Book 7 a named household child inherits the held debt and begins a household homecoming practice. This Book does not adopt either: it names no heir and stages no household practice, because the Book 4 record leaves the heir unresolved. It keeps from those proposals only the idea that an inheritance can begin without a vote.",
+      "condition": "The recitation needs a speaker at a gathering where the order of names is changing, and the held-debt institution has so far passed obligations by vote.",
+      "choice": "Who says the changed recitation, and on what authority.",
+      "consequence": "The recitation passes to a younger speaker, who takes on the obligation the new order records by speaking it.",
+      "changed_state": "The recitation has a new speaker, and the circuit has a model of inheritance by fulfilment beside the Book 4 model of inheritance by vote.",
+      "new_possibility": "Later obligations, including the held debts, can be taken up by those who perform them rather than only assigned to heirs.",
+      "refs": [
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "prior_book_element", "id": "book-4#sc-complicates-bonds"},
+        {"kind": "prior_book_element", "id": "book-4#lr-heir-named"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-hom"},
+        {"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#p-tamsin"},
+        {"kind": "series_node", "id": "thr-practices-tested"},
+        {"kind": "series_node", "id": "th-hope-as-practice"},
+        {"kind": "book_element", "id": "asm-no-heir-adoption"}
+      ]
+    },
+    {
+      "id": "eng-reading-beside-seat",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "A reading recited beside the claim it denies. The rescued community holds a reading that denies the absence any claim, and after Book 7 its new name is read beside a seat that formalises exactly that claim. Creative proposal p-ysolde proposes a person who must bear an entry her own reading says should not exist. This Book adopts no person from it and keeps the community-level form: a people that denies the premise of the gap accepts a place beside it, so belonging in the circuit no longer requires agreeing about the absence.",
+      "condition": "The three readings stay parallel and unadjudicated, and the placed community holds one that denies the absence any claim.",
+      "consequence": "The recitation now holds disagreement inside its own order; reading and belonging are separated.",
+      "changed_state": "The circuit includes a community whose reading of the absence differs from the one the seat expresses.",
+      "new_possibility": "Later Books can stage dispute over the seat from inside the circuit, by people who belong to it.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-6#inh-readings"},
+        {"kind": "prior_book_element", "id": "book-6#cost-reading-unchanged"},
+        {"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#p-ysolde"},
+        {"kind": "series_node", "id": "tr-rival-interpretations"},
+        {"kind": "series_node", "id": "th-humility-of-understanding"},
+        {"kind": "book_element", "id": "asm-rescued-not-missing"}
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "ag-households",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "text": "Families and households that maintain friendships across changing seas, through traveling markets, seasonal celebrations, shared craft and generosity. Motive: keep relationships alive when places become distant. Constraint: the distances are unpredictable. A collective motive-holder, not individual characters.",
+      "refs": [{"kind": "source_item", "id": "story-vision"}],
+      "interpretation": "In Book 7 these households are the gathering that hears the recitation change. Their constraint now includes a newcomer to be kept beside them and a seat they may not give."
+    },
+    {
+      "id": "ag-rescued-community",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The community the Book 6 rescue brought out from beyond the closed channel, named by role only. Motive: survive away from its own place and keep its own account of the absence. Constraint: it cannot go home while the channel stays closed, and its reading denies the absence any claim, so accepting a place in the circuit's recitation is a concession of belonging, not of reading. It accepts placement over the dissent of its elders.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-6#ag-stranded-community"},
+        {"kind": "prior_book_element", "id": "book-6#un-holder-name"},
+        {"kind": "source_item", "id": "book-7-source"}
+      ]
+    },
+    {
+      "id": "ag-rescued-elders",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The elders of the rescued community, who dissent from placement, as a collective role. The placeholder states the dissent but not its grounds. My working inference, not a source claim: placement under a new name in another circuit's recitation can read to them as accepting that the way home is gone, or as becoming debtors in an account their reading refuses. Constraint: they are overruled within their own community. The grounds stay open in un-elders-grounds.",
+      "refs": [
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "book_element", "id": "un-elders-grounds"}
+      ]
+    },
+    {
+      "id": "ag-younger-speaker",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The younger speaker to whom the recitation passes, a role and not a character. Motive: say the recitation as it now stands. Constraint: the speaker inherits a changed order of names, including a newcomer and a seat that cannot be given, and takes on the obligation by speaking it. Which community the speaker belongs to, and whether the speaker is seen from inside, are open.",
+      "refs": [
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "book_element", "id": "un-younger-speaker"}
+      ]
+    },
+    {
+      "id": "ag-rescuers-house",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The rescuers' house, which carries the rescue entry under the Book 6 working direction. Motive: meet the keeping it owes and close the entry honourably. Constraint: it cannot give the keeping by return while the channel is closed, and it may not place the rescued community in the gap without claiming the absence. Whether it is the keeping house is not stated.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-6#ag-rescuers-house"},
+        {"kind": "prior_book_element", "id": "book-6#un-rescuers-house"},
+        {"kind": "book_element", "id": "asm-debt-direction"}
+      ]
+    },
+    {
+      "id": "ag-keeping-house",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The keeping house of Book 4, which holds debts open by a narrow vote. Motive: keep faith with holders and heirs without closing the entries that carry it. Constraint: its institution was made for debts with no due season, and in Book 7 it can offer only to hold the rescue entry open by vote; it does not, and its earlier held debts stay held.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-4#ag-keeping-house"},
+        {"kind": "prior_book_element", "id": "book-6#ag-keeping-house-test"}
+      ]
+    },
+    {
+      "id": "ag-gathering",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "The gathering at which the recitation of returns is said, as an institution. Motive: keep the circuit's order of names true to who belongs and who is awaited. Constraint: the recitation is read in circuit order and has stopped at the year's island since Book 1; any change to it is public and enacted before every community that keeps the gap. Which body decides a placement in the recitation is open.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#eng-marked-place"},
+        {"kind": "prior_book_element", "id": "book-2#ag-island-communities"},
+        {"kind": "book_element", "id": "asm-recitation-carried"},
+        {"kind": "book_element", "id": "un-who-decides"}
+      ]
+    },
+    {
+      "id": "ag-absent-islanders",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The people of the island that did not return. They are not present in Book 7. The formal seat is kept for them, but their condition (whether they survive, can be reached, or keep a record) is held as open as the prior records hold it.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-1#ag-absent-islanders"},
+        {"kind": "book_element", "id": "dec-fate"}
+      ]
+    }
+  ],
+  "choice": {
+    "id": "ch-meeting-the-entry",
+    "attribution": "agent_proposed",
+    "epistemic_status": "conditional",
+    "text": "The consequential choice, as the placeholder states it: how to meet the rescue entry at its due season, at the gathering where the recitation of returns is said, while the channel stays closed and the only unseated place is the missing island's.",
+    "refs": [
+      {"kind": "source_item", "id": "book-7-source"},
+      {"kind": "series_node", "id": "rx-consequential-choice"},
+      {"kind": "book_element", "id": "asm-debt-direction"}
+    ],
+    "options": [
+      {
+        "id": "opt-seat-in-gap",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "text": "Seat the rescued community in the vacant place. This closes the debt by claiming the gap: the keeping is given, and the marked gap the communities have kept since Books 1 and 2 is spent on a present need.",
+        "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "prior_book_element", "id": "book-2#opt-reassign-place"}]
+      },
+      {
+        "id": "opt-hold-open-vote",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "text": "Hold the entry open by vote under the Book 4 institution. The debt is deferred rather than met, the rescued community stays kept but unplaced, and the held-debt class gains its first entry that once had a due season.",
+        "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "prior_book_element", "id": "book-4#eng-hold-open"}]
+      },
+      {
+        "id": "opt-place-new-name",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "Place the rescued community under a new name in the recitation and formalise the gap as a seat that cannot be given. The keeping is given by placement, the entry closes, and the absence keeps its place by rule. This is the option the placeholder states as chosen; the rescued community accepts placement over the dissent of its elders.",
+        "refs": [
+          {"kind": "source_item", "id": "book-7-source"},
+          {"kind": "book_element", "id": "asm-placement-closes"},
+          {"kind": "book_element", "id": "asm-recitation-carried"}
+        ]
+      }
+    ],
+    "chosen_option_id": "opt-place-new-name",
+    "costs_kept_visible": [
+      {
+        "id": "cost-elders-dissent",
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "text": "The rescued community accepts placement over the dissent of its elders, so the closure of the first due debt is bought with a division inside the people it was owed to. The division is carried forward, not healed in this Book.",
+        "refs": [{"kind": "source_item", "id": "book-7-source"}]
+      },
+      {
+        "id": "cost-new-name",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "The community enters the recitation under a new name, not as the island it came from. Belonging in the circuit is gained by being read under a name the recitation gives, which is part of what the elders' dissent can be read as refusing.",
+        "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "book_element", "id": "asm-placement-closes"}]
+      },
+      {
+        "id": "cost-seat-ungivable",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "The circuit gives up the use of its one vacancy for good. A formal seat that cannot be given keeps the absence visible at every later gathering and forbids any present community from taking it, whatever need arises.",
+        "refs": [{"kind": "book_element", "id": "asm-recitation-carried"}, {"kind": "book_element", "id": "dec-fate"}]
+      },
+      {
+        "id": "cost-death-unentered",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "The crossing death carries no entry. The ledger's first closed debt closes while the death that made the rescue possible has no account in it, so the record of what the rescue cost is incomplete by its own rules.",
+        "refs": [
+          {"kind": "source_item", "id": "book-7-source"},
+          {"kind": "prior_book_element", "id": "book-6#sc-crew-death"},
+          {"kind": "book_element", "id": "asm-death-no-entry"},
+          {"kind": "book_element", "id": "dec-darkness"}
+        ]
+      },
+      {
+        "id": "cost-hold-open-exposed",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "Closing the entry without a vote shows that holding open was not necessary for at least one debt. The narrow mandate of the Book 4 institution, and every household whose held debt it keeps open, now stand beside a debt that was met.",
+        "refs": [{"kind": "prior_book_element", "id": "book-4#cost-narrow-mandate"}, {"kind": "book_element", "id": "asm-placement-closes"}]
+      },
+      {
+        "id": "cost-reading-beside-seat",
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "text": "The placed community's reading denies the absence any claim, yet its new name is read each gathering beside the seat that formalises that claim. The circuit gains a member that disagrees with its central observance.",
+        "refs": [{"kind": "prior_book_element", "id": "book-6#inh-readings"}, {"kind": "book_element", "id": "asm-rescued-not-missing"}]
+      }
+    ],
+    "transformation": {
+      "id": "tf-placement-closes",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "By the Book's end the record holds its first closed debt, met by placement rather than voted, and the recitation of returns names a newcomer beside a formal seat for the island that did not return. The recitation has passed to a younger speaker. The gap has become a seat that cannot be given, and the circuit has taken in a displaced community without giving away the absent.",
+      "refs": [
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "book_element", "id": "asm-placement-closes"},
+        {"kind": "book_element", "id": "asm-debt-direction"},
+        {"kind": "book_element", "id": "asm-recitation-carried"}
+      ]
+    }
+  },
+  "local_resolution": [
+    {
+      "id": "lr-entry-closed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": true,
+      "text": "The Book's local question closes within Book 7: the rescue entry is met at its due season by placement, and it closes. The closure is the Book's own and is proposed pending the author's decision on whether Books close their own local questions.",
+      "refs": [
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "series_question", "id": "q-book-autonomy"},
+        {"kind": "book_element", "id": "dec-book-autonomy"},
+        {"kind": "book_element", "id": "asm-placement-closes"}
+      ]
+    },
+    {
+      "id": "lr-recitation-passes",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": true,
+      "text": "The recitation passes to a younger speaker and is said in its new order, with the newcomer and the formal seat. Who the speaker is and whether the passing is seen from inside depend on the viewpoint decision.",
+      "refs": [
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "book_element", "id": "dec-book-autonomy"},
+        {"kind": "book_element", "id": "dec-viewpoint"}
+      ]
+    },
+    {
+      "id": "lr-death-unentered",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false,
+      "text": "The crossing death carries no entry. It stays on the record as Book 6 carries it, and nothing in Book 7 accounts for it.",
+      "refs": [
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "prior_book_element", "id": "book-6#sc-crew-death"},
+        {"kind": "book_element", "id": "asm-death-no-entry"}
+      ]
+    },
+    {
+      "id": "lr-reply-unread",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false,
+      "text": "The object the placeholder calls the counter-gift stays unread. Book 7 adds no reading of its notation.",
+      "refs": [
+        {"kind": "source_item", "id": "book-7-source"},
+        {"kind": "prior_book_element", "id": "book-2#eng-reply-turn"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ]
+    },
+    {
+      "id": "lr-held-debts-stand",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "closure": false,
+      "text": "The Book 4 held debts, the Book 1 waiting debt and the Book 2 carrier's payment stay as they were. Only the rescue entry closes, and the sunset of the held debts is not voted.",
+      "refs": [{"kind": "prior_book_element", "id": "book-4#tf-held-debt"}, {"kind": "prior_book_element", "id": "book-6#inh-debts-without-due-season"}]
+    },
+    {
+      "id": "lr-elders-dissent-open",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "closure": false,
+      "text": "The elders' dissent is overruled but not answered. The rescued community leaves Book 7 placed and divided.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}]
+    },
+    {
+      "id": "lr-channel-closed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false,
+      "text": "The channel stays closed. The rescued community's own place remains out of reach, and no return is staged.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "book_element", "id": "asm-channel-closed"}]
+    },
+    {
+      "id": "lr-fate-open",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false,
+      "text": "The missing island's fate is not decided. The formal seat is kept for it without presuming that anyone will take it.",
+      "refs": [{"kind": "series_question", "id": "q-missing-island-fate"}, {"kind": "book_element", "id": "dec-fate"}]
+    },
+    {
+      "id": "lr-readings-open",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "closure": false,
+      "text": "The three readings stay parallel. Placing a community that denies the absence any claim beside the seat adjudicates none of them.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#loc-readings-open"}]
+    },
+    {
+      "id": "lr-cause-open",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "closure": false,
+      "text": "No cause is given for the non-return or for the shift that closed the channel.",
+      "refs": [{"kind": "series_question", "id": "q-migration-explicability"}, {"kind": "book_element", "id": "dec-explicability"}]
+    }
+  ],
+  "series_consequences": [
+    {
+      "id": "sc-first-closed-debt",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes",
+      "text": "The ledger gains its first closed debt, met by placement rather than voted. Books 1, 2, 4 and 6 carry only open, held or due entries. Later Books inherit a ledger in which closure is possible and has a precedent.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-6#sc-first-due-debt"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-led"},
+        {"kind": "book_element", "id": "asm-placement-closes"}
+      ]
+    },
+    {
+      "id": "sc-seat-formalised",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes",
+      "text": "The marked gap becomes a formal seat that cannot be given. Later Books inherit an absence protected by rule: every gathering reads a seat for the island that did not return.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-gap"},
+        {"kind": "series_question", "id": "q-missing-island-fate"},
+        {"kind": "book_element", "id": "asm-recitation-carried"},
+        {"kind": "book_element", "id": "dec-fate"}
+      ]
+    },
+    {
+      "id": "sc-circuit-includes-newcomer",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes",
+      "text": "The recitation names a newcomer beside the formal seat. The circuit's order of belonging is no longer fixed to the islands that were already in it.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "series_node", "id": "thr-practices-tested"}, {"kind": "book_element", "id": "asm-placement-closes"}]
+    },
+    {
+      "id": "sc-practice-renewed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "changes",
+      "text": "A practice is newly invented rather than only recombined: the recitation now records belonging for a displaced people and protects a seat for an absent one. The Book 6 record carries the Book 5 renewal test as not renewed; this is a candidate renewal of a bond practice, and whether it meets that test is for the owner to judge.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-6#sc-earlier-costs-kept"},
+        {"kind": "series_node", "id": "en-bond-maintenance"},
+        {"kind": "series_node", "id": "thr-practices-tested"},
+        {"kind": "book_element", "id": "asm-prior-records"}
+      ]
+    },
+    {
+      "id": "sc-inheritance-by-fulfilment",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "kind": "changes",
+      "text": "The Series gains a second model of inheritance. Book 4 passes held debts to heirs by vote; Book 7 has the young take on an obligation by fulfilling it, as the recitation passes to a younger speaker.",
+      "refs": [{"kind": "prior_book_element", "id": "book-4#sc-complicates-bonds"}, {"kind": "source_item", "id": "book-7-source"}]
+    },
+    {
+      "id": "sc-hold-open-complicated",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "complicates",
+      "text": "The held-debt institution is complicated: one due debt closed without it, so holding open is visible as a choice. Later Books inherit held debts whose necessity can be questioned.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#sc-hold-open-tested"}, {"kind": "book_element", "id": "asm-placement-closes"}]
+    },
+    {
+      "id": "sc-death-unaccounted",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "complicates",
+      "text": "The rescue's account is closed while its death has no entry. Warm belonging must carry a closed debt whose cost the ledger does not record, so the first closure is not clean.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#sc-warmth-cost"}, {"kind": "book_element", "id": "asm-death-no-entry"}, {"kind": "book_element", "id": "dec-darkness"}]
+    },
+    {
+      "id": "sc-division-carried",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "complicates",
+      "text": "The placed community carries a division between those who accepted placement and the elders who dissented. Belonging is extended at the price of a split inside the community that receives it, kept to a disagreement and not a broken community under asm-darkness-held.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "book_element", "id": "asm-darkness-held"}]
+    },
+    {
+      "id": "sc-readings-preserved",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "kind": "preserves",
+      "text": "The three readings remain parallel. Placement settles belonging, not the meaning of the absence.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#sc-readings-preserved"}]
+    },
+    {
+      "id": "sc-fate-preserved",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "preserves",
+      "text": "The series question stays open: Book 7 decides neither the missing island's fate nor the cause of the migrations. Earned hope gains a local instance in a circuit that keeps faith with the absent while taking in the displaced, without presuming a return.",
+      "refs": [
+        {"kind": "series_node", "id": "thr-series-question"},
+        {"kind": "series_node", "id": "rx-earned-hope"},
+        {"kind": "book_element", "id": "dec-fate"},
+        {"kind": "book_element", "id": "dec-explicability"}
+      ]
+    },
+    {
+      "id": "sc-earlier-costs-kept",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "preserves",
+      "text": "Earlier costs carry forward unreversed: the Book 1 waiting debt, the Book 2 carrier's payment, the Book 4 held debts and the Book 6 crew death.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#sc-earlier-costs-kept"}, {"kind": "book_element", "id": "asm-prior-records"}]
+    }
+  ],
+  "later_possibilities": [
+    {
+      "id": "lp-circuit-takes-displaced",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "A circuit that takes in the displaced without giving away the absent, as the placeholder states it. Later displacements by the drift can be met by placement in the recitation.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "book_element", "id": "asm-placement-closes"}]
+    },
+    {
+      "id": "lp-seat-taken-later",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "Because the seat cannot be given but is not declared closed to the island's own people, a later Book could have it taken by someone of the island. Creative proposal d-gap places that in Book 12. This Book keeps it possible only as the fate decision allows and does not depend on it.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-gap"},
+        {"kind": "prior_book_element", "id": "book-2#lp-book12-setup"},
+        {"kind": "series_question", "id": "q-missing-island-fate"},
+        {"kind": "book_element", "id": "dec-fate"}
+      ]
+    },
+    {
+      "id": "lp-alliance",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "The placed community, now inside the circuit, is one possible route to the alliance the Book 6 placeholder says Books 8 and 10 depend on. No record of those Books is in the packet, so this stays a working claim.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-6#lp-alliance-enabled"},
+        {"kind": "prior_book_element", "id": "book-6#un-alliance-later"},
+        {"kind": "book_element", "id": "asm-placeholder-basis"}
+      ]
+    },
+    {
+      "id": "lp-sunset-contest",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "A later contest over the sunset of the held debts can point to a debt met rather than held. Book 4 enables that contest; Book 7 gives it a precedent.",
+      "refs": [{"kind": "prior_book_element", "id": "book-4#lp-sunset-contest"}, {"kind": "book_element", "id": "asm-placement-closes"}]
+    },
+    {
+      "id": "lp-household-practice",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "Inheritance by fulfilment leaves room for a later household practice of keeping a place for the absent, which creative proposals d-hom and rel-ithen-table propose. This Book stages no such practice and names no household.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-hom"},
+        {"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#rel-ithen-table"},
+        {"kind": "book_element", "id": "asm-no-heir-adoption"}
+      ]
+    },
+    {
+      "id": "lp-placed-return",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "enabled",
+      "text": "If the channel later opens, the placed community could return to its own place, raising what a closed entry and a name in the recitation mean when the reason for them ends.",
+      "refs": [{"kind": "book_element", "id": "asm-channel-closed"}, {"kind": "book_element", "id": "un-placement-reversibility"}]
+    },
+    {
+      "id": "lp-gap-claim-closed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "closed",
+      "text": "Seating any present community in the missing island's place is closed: the seat cannot be given.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "book_element", "id": "asm-recitation-carried"}]
+    },
+    {
+      "id": "lp-unanimous-closed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "kind": "closed",
+      "text": "A reading of the placement as the rescued community's unanimous choice is closed: its elders dissented.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}]
+    },
+    {
+      "id": "lp-entry-held-closed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "kind": "closed",
+      "text": "Holding the rescue entry open under the Book 4 institution is closed as Book 7's outcome; the entry is closed.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#un-debt-class"}, {"kind": "book_element", "id": "asm-placement-closes"}]
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "asm-placeholder-basis",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Book 7 is developed from the Book 7 construction placeholder, the Story Vision, the Series architecture, the creative proposals listed in the packet and the accepted working records of Books 1, 2, 4 and 6. The placeholder is operator construction material, not author material, and is described only as what its text says.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "source_item", "id": "story-vision"}],
+      "reversal": "If an author-written Book 7 source is supplied, it replaces the placeholder and every element resting on the placeholder is redeveloped against it."
+    },
+    {
+      "id": "asm-debt-direction",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Book 7 carries the Book 6 working direction: the rescuers' house owes the keeping of the rescued community until it can return or be placed, with the rescued community as creditor. The Book 6 record holds this pending the author.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#asm-debt-direction"}, {"kind": "prior_book_element", "id": "book-6#un-debt-direction"}],
+      "reversal": "If the direction is settled the other way, so that the rescued owe the rescuers, the house owes no keeping, placement does not close the entry, and the Book's choice must be redeveloped as a question of what the rescued community can pay."
+    },
+    {
+      "id": "asm-due-at-gathering",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The next gathering season after the rescue, the due season the Book 6 record sets, is the gathering at which the recitation of returns is said, and it falls in Book 7, as the placeholder states.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "prior_book_element", "id": "book-6#asm-due-season-suggestion"}, {"kind": "prior_book_element", "id": "book-6#un-cycle-length"}],
+      "reversal": "If the due season is not a gathering at which the recitation is said, or falls in another Book, the account and the recitation separate and the placement choice loses its occasion."
+    },
+    {
+      "id": "asm-placement-closes",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Placement in the recitation counts as the keeping being given, so the entry closes at its due season. The Book 6 working note says the entry closes if the keeping has been given, and the placeholder says it ends if the community returns or is placed.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "prior_book_element", "id": "book-6#asm-due-season-suggestion"}],
+      "reversal": "If the ledger requires return, or keeping in kind, before an entry of keeping can close, placement does not close the entry, and the Book ends with the entry due and unmet or held."
+    },
+    {
+      "id": "asm-recitation-carried",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The Book 1 recitation of returns that stops at the year's island, which the Book 1 record holds as hypothetical, is carried as the working form of the gap, together with the Book 2 marked gap.",
+      "refs": [{"kind": "prior_book_element", "id": "book-1#eng-marked-place"}, {"kind": "prior_book_element", "id": "book-2#transform-kept-place"}],
+      "reversal": "If the owner does not keep the Book 1 recitation, the seat has no recitation to sit in; the formalisation then attaches to the Book 2 marked gap alone, and the newcomer is placed in the gathering rather than in a recited order."
+    },
+    {
+      "id": "asm-rescued-not-missing",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The rescued community is not the missing island's people, as the Book 6 record keeps it. Its placement beside the seat is a neighbour placed beside an absence, not a reunion.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#inh-stranded-closed"}],
+      "reversal": "If a later record identifies the rescued community with the missing island's people, the seat that cannot be given and the placement under a new name contradict each other, and the choice must be redeveloped."
+    },
+    {
+      "id": "asm-channel-closed",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The channel the Book 6 shift closed stays closed through Book 7, as the placeholder states.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "prior_book_element", "id": "book-6#eng-shift-closes-channel"}],
+      "reversal": "If the channel opens before the gathering, return becomes available, the entry could close by return, and placement stops being the only closure."
+    },
+    {
+      "id": "asm-death-no-entry",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "The crossing death stays on the record as the Book 6 record carries it but has no ledger entry, as the placeholder states.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "prior_book_element", "id": "book-6#sc-crew-death"}],
+      "reversal": "If the owner decides that a death in a rescue enters the ledger, the death becomes a second entry and the first closure leaves an open one beside it."
+    },
+    {
+      "id": "asm-no-heir-adoption",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "No named household heir is adopted and no household homecoming practice is staged. The young who take on an obligation are the younger speaker and the members of the rescued community who accept placement. Creative proposals d-hom and p-tamsin are not adopted, because the Book 4 record leaves the heir unresolved.",
+      "refs": [
+        {"kind": "prior_book_element", "id": "book-4#lr-heir-named"},
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-hom"},
+        {"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#p-tamsin"}
+      ],
+      "reversal": "If the owner adopts a household heir before Book 7, the inheritance by fulfilment can also run through that household, and the household practice can begin here."
+    },
+    {
+      "id": "asm-darkness-held",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 7 adds no death and no broken community. The elders' dissent is kept as a disagreement within a community that stays together.",
+      "refs": [{"kind": "book_element", "id": "dec-darkness"}, {"kind": "source_item", "id": "book-7-source"}],
+      "reversal": "If the darkness decision allows broken communities, the dissent could become a split in which the elders refuse placement and leave."
+    },
+    {
+      "id": "asm-prior-records",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "text": "Books 1, 2, 4 and 6 are accepted noncanonical working records, inherited as recorded; an element they mark conditional or hypothetical stays so here. The Book 3 and Book 5 records are not in the packet, so what they hold is carried only as the Book 6 record states it.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#asm-prior-records"}],
+      "reversal": "If the Book 3 or Book 5 records differ from what the Book 6 record says of them, the elements resting on those statements are redeveloped."
+    },
+    {
+      "id": "asm-cause-withheld",
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "text": "Book 7 gives no cause and no partial cause of the non-return or of the channel's closing.",
+      "refs": [{"kind": "book_element", "id": "dec-explicability"}],
+      "reversal": "If the explicability decision requires a partial answer by Book 7, a partial cause would have to be placed here and could change what the seat means."
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "alt-seat-in-gap",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "The rescued community takes the vacant seat",
+      "refs": [{"kind": "book_element", "id": "opt-seat-in-gap"}, {"kind": "source_item", "id": "book-7-source"}],
+      "text": "The rescued community is seated in the missing island's place and the entry closes by claiming the gap.",
+      "rationale": "Not taken because it spends the absence the communities have kept since Books 1 and 2 and would make the Book a story of replacement; the placeholder rejects it."
+    },
+    {
+      "id": "alt-held-open",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "The entry is held open by vote",
+      "refs": [{"kind": "book_element", "id": "opt-hold-open-vote"}, {"kind": "prior_book_element", "id": "book-4#eng-hold-open"}],
+      "text": "The keeping house holds the rescue entry open under the Book 4 institution, and the rescued community stays kept but unplaced.",
+      "rationale": "Not taken because it repeats the Book 4 shape and leaves the hold-open move untested; it remains a strong alternative if closure by placement is judged too easy."
+    },
+    {
+      "id": "alt-elders-prevail",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "The elders prevail and placement is refused",
+      "refs": [{"kind": "book_element", "id": "ag-rescued-elders"}, {"kind": "source_item", "id": "book-7-source"}],
+      "text": "The rescued community follows its elders and refuses placement; the entry stays due and unmet at the gathering.",
+      "rationale": "Would keep the debt open and the community outside the circuit; not taken because the placeholder states acceptance over the elders' dissent."
+    },
+    {
+      "id": "alt-own-name",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "Placement under the community's own name",
+      "refs": [{"kind": "book_element", "id": "cost-new-name"}, {"kind": "source_item", "id": "book-7-source"}],
+      "text": "The rescued community is placed in the recitation under its own island's name rather than a new one.",
+      "rationale": "Would lessen the cost of placement and the elders' grounds for dissent; not taken because the placeholder states a new name."
+    },
+    {
+      "id": "alt-household-heir",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "A household heir and a homecoming practice",
+      "refs": [{"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-hom"}, {"kind": "creative_proposal", "id": "624d689a6fc055113d353281c4889c07f7b022db31295309a46cea218d188c70#p-tamsin"}, {"kind": "prior_book_element", "id": "book-4#lr-heir-named"}],
+      "text": "As creative proposals d-hom and p-tamsin propose, a household child inherits a held debt in Book 7 and begins a homecoming practice at the household table.",
+      "rationale": "Would give the inheritance a single household to miss; not taken because no accepted record establishes the heir, and the placeholder's inheritance runs through the recitation."
+    },
+    {
+      "id": "alt-death-entered",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "status": "hypothetical",
+      "title": "The crossing death is entered in the ledger",
+      "refs": [{"kind": "book_element", "id": "inh-crew-death"}, {"kind": "source_item", "id": "book-7-source"}],
+      "text": "The death in the crossing is entered as a debt or a memorial entry, so the rescue's account is complete.",
+      "rationale": "Would make the record whole; not taken because the placeholder states that the death carries no entry, which keeps the first closure costly."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "un-placeholder-only",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "No author-written Book 7 source exists. The Book's specifics rest on an operator placeholder and on prior working records, and none of it is author-established.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}]
+    },
+    {
+      "id": "un-debt-direction",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The direction of the rescue entry is still unresolved in the Book 6 record. Book 7 works with the Book 6 working direction and does not settle it.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#un-debt-direction"}]
+    },
+    {
+      "id": "un-rescuers-house",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whether the rescuers' house is the keeping house of Book 4 is not stated.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#un-rescuers-house"}]
+    },
+    {
+      "id": "un-who-decides",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Which body decides a placement in the recitation, and formalises the seat, is not stated: the gathering, the keeping house, the rescuers' house or the communities that keep the gap. The placeholder states only that holding the entry open would be by vote.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}]
+    },
+    {
+      "id": "un-new-name",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "What the new name is, who gives it, and whether the rescued community chooses it are not stated. No name is invented.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}]
+    },
+    {
+      "id": "un-elders-grounds",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The grounds of the elders' dissent are not stated. The inference in ag-rescued-elders is mine.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}]
+    },
+    {
+      "id": "un-younger-speaker",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whose speaker the younger speaker is (of the circuit, of the rescued community, or of the rescuers' house), and to whom the recitation passed from, are not stated. Whether the speaker is a viewpoint depends on the viewpoint decision.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "series_question", "id": "q-viewpoint-organization"}]
+    },
+    {
+      "id": "un-counter-gift-identity",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whether the counter-gift the placeholder names is the Book 2 reply object is not established; the Book 4 record holds that identity unresolved.",
+      "refs": [{"kind": "prior_book_element", "id": "book-4#inh-counter-gift"}, {"kind": "prior_book_element", "id": "book-2#eng-reply-turn"}]
+    },
+    {
+      "id": "un-cycle-length",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "No source gives the migration cycle or the calendar length of a gathering season, so how long after the rescue the due season falls is unknown.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#un-cycle-length"}]
+    },
+    {
+      "id": "un-placement-reversibility",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "If the channel opens and the placed community returns, whether its name leaves the recitation, and whether the closed entry stays closed, are not stated.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}]
+    },
+    {
+      "id": "un-seat-taker",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whether the seat that cannot be given can be taken by people of the missing island depends on the fate decision. Creative proposal d-gap places such a taking in Book 12; it is not adopted.",
+      "refs": [
+        {"kind": "creative_proposal", "id": "f27841df8fc6ad43f126f87ab61716d9a466be1ba31e8bb61169f85599fd99c2#d-gap"},
+        {"kind": "series_question", "id": "q-missing-island-fate"}
+      ]
+    },
+    {
+      "id": "un-death-entry",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Why the crossing death carries no entry is not stated: whether the ledger never records deaths, or this death was left out. The Book 6 record says only that the death is carried forward on the record.",
+      "refs": [{"kind": "source_item", "id": "book-7-source"}, {"kind": "prior_book_element", "id": "book-6#sc-crew-death"}]
+    },
+    {
+      "id": "un-sunset-length",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The sunset length of the held debts is still to be voted and is not set in Book 7.",
+      "refs": [{"kind": "prior_book_element", "id": "book-4#un-sunset-length"}]
+    },
+    {
+      "id": "un-alliance",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The alliance on which Books 8 and 10 are said to depend is named only in placeholders and a creative proposal. Whether Book 7's placement is its route is not stated.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#un-alliance-later"}]
+    },
+    {
+      "id": "un-books-3-5",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "The Book 3 and Book 5 records are not in the packet. Their content is known here only through what the Book 6 record says of it.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#asm-prior-records"}]
+    },
+    {
+      "id": "un-heir",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whether any held debt has a named heir is still unresolved in the Book 4 record. Book 7 does not settle it.",
+      "refs": [{"kind": "prior_book_element", "id": "book-4#lr-heir-named"}]
+    },
+    {
+      "id": "un-renewal-judgement",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "text": "Whether the changed recitation counts as a renewed bond practice under the renewal test the Book 6 record carries is for the owner to judge.",
+      "refs": [{"kind": "prior_book_element", "id": "book-6#inh-renewal-test"}]
+    }
+  ],
+  "open_author_decisions": [
+    {
+      "id": "dec-fate",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 0,
+      "series_question_sha256": "e513c71a2eab42841c74dcf94e5f8f44d560a1e900701d0e58f4e0818e83f998",
+      "text": "Series question 0: Should the series ultimately allow permanent loss of the missing island and its people, or does earned hope include some form of return or reunion? Book 7 depends on it for the meaning of a seat that cannot be given.",
+      "refs": [{"kind": "source_item", "id": "story-vision"}, {"kind": "series_node", "id": "thr-series-question"}],
+      "interpretation": "A seat that cannot be given is compatible with both answers: under loss it is a memorial, under return it is a place kept for someone. This Book does not choose."
+    },
+    {
+      "id": "dec-explicability",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 1,
+      "series_question_sha256": "287ca2c7d7278f69f466733c24e4e9861484203d5c18c1f7ed2066615887c9be",
+      "text": "Series question 1: How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious? Book 7 depends on it for giving no cause of the non-return or of the closed channel.",
+      "refs": [{"kind": "source_item", "id": "story-vision"}, {"kind": "series_node", "id": "en-unreturned-island"}],
+      "interpretation": "Book 7 keeps the channel closed without a cause, so it forecloses none of the three answers."
+    },
+    {
+      "id": "dec-viewpoint",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 2,
+      "series_question_sha256": "f42bf8fc13680bc44f53f175dd808821edc6977aeb6fcf3399df0f614eb1ecdc",
+      "text": "Series question 2: Does the author prefer a single central viewpoint, a small set of linked viewpoints, or a broad ensemble across communities? Book 7 depends on it for whether the younger speaker, the rescued community or its elders are seen from inside.",
+      "refs": [{"kind": "source_item", "id": "story-vision"}, {"kind": "series_node", "id": "rx-scale-with-intimacy"}]
+    },
+    {
+      "id": "dec-book-autonomy",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 3,
+      "series_question_sha256": "ae8f64567bb9c95ccf7f1d11b195b8aa11193834474982b15d5a5419eb6fe626",
+      "text": "Series question 3: Should each Book resolve its own local question, or may some Books end on open turns of the series question? Book 7's local closure of the rescue entry depends on it.",
+      "refs": [{"kind": "source_item", "id": "story-vision"}, {"kind": "series_node", "id": "st-book-dual-question"}]
+    },
+    {
+      "id": "dec-darkness",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "series_question_index": 4,
+      "series_question_sha256": "769971f0fbf0fe02a27ceaa77c407514ffb856c221ddc6cca0f5b419464539d2",
+      "text": "Series question 4: How dark may consequences become (lasting harm, deaths, broken communities) while keeping the warm, hopeful promise? Book 7 depends on it for the inherited crossing death that carries no entry and for keeping the elders' dissent short of a broken community.",
+      "refs": [{"kind": "source_item", "id": "story-vision"}, {"kind": "series_node", "id": "rx-earned-hope"}]
+    }
+  ],
+  "typed_edges": [
+    {"id": "te-due-from-entry", "source": "eng-due-at-recitation", "target": {"kind": "book_element", "id": "inh-rescue-entry"}, "dependency": "depends_on", "function": "The due season at the recitation exists only because the Book 6 entry carries one."},
+    {"id": "te-due-pressures-choice", "source": "eng-due-at-recitation", "target": {"kind": "book_element", "id": "ch-meeting-the-entry"}, "dependency": "pressures", "function": "Brings the account to the recitation, where it must be met in public."},
+    {"id": "te-closed-pressures-choice", "source": "eng-keeping-while-closed", "target": {"kind": "book_element", "id": "ch-meeting-the-entry"}, "dependency": "pressures", "function": "With return shut, the keeping can end only by placement or deferral."},
+    {"id": "te-gap-pressures-choice", "source": "eng-one-unseated-place", "target": {"kind": "book_element", "id": "ch-meeting-the-entry"}, "dependency": "pressures", "function": "The only vacancy is the absence, so the easiest placement claims the gap."},
+    {"id": "te-gap-from-marked", "source": "eng-one-unseated-place", "target": {"kind": "book_element", "id": "inh-marked-gap"}, "dependency": "depends_on", "function": "The unseated place is the marked gap Book 2 leaves."},
+    {"id": "te-seat-transforms-gap", "source": "eng-seat-formalised", "target": {"kind": "book_element", "id": "inh-stopped-recitation"}, "dependency": "transforms", "function": "Turns the stopped recitation's unspoken name into a formal seat that cannot be given."},
+    {"id": "te-seat-pays-book1", "source": "eng-seat-formalised", "target": {"kind": "series_node", "id": "tr-vanished-place"}, "dependency": "transforms", "function": "Makes the vanished place a rule of the circuit, not only an observance."},
+    {"id": "te-placement-closes-entry", "source": "eng-placement-under-new-name", "target": {"kind": "book_element", "id": "inh-rescue-entry"}, "dependency": "pays_off", "function": "Placement gives the keeping and closes the first due entry."},
+    {"id": "te-placement-needs-seat", "source": "eng-placement-under-new-name", "target": {"kind": "book_element", "id": "eng-seat-formalised"}, "dependency": "depends_on", "function": "The newcomer can be placed only once the gap is protected from being given."},
+    {"id": "te-hold-open-tested", "source": "eng-hold-open-not-used", "target": {"kind": "book_element", "id": "inh-held-debts"}, "dependency": "pressures", "function": "A debt met without a vote exposes holding open as a choice."},
+    {"id": "te-inheritance-transforms", "source": "eng-inheritance-by-fulfilment", "target": {"kind": "series_node", "id": "thr-practices-tested"}, "dependency": "transforms", "function": "Adds inheritance by fulfilment to the practices the Series tests."},
+    {"id": "te-reading-contradicts-seat", "source": "eng-reading-beside-seat", "target": {"kind": "book_element", "id": "eng-seat-formalised"}, "dependency": "contradicts", "function": "The placed community's reading denies the claim the seat formalises."},
+    {"id": "te-reading-from-inh", "source": "eng-reading-beside-seat", "target": {"kind": "book_element", "id": "inh-readings-parallel"}, "dependency": "depends_on", "function": "Rests on the parallel readings Book 6 keeps."},
+    {"id": "te-tf-from-option", "source": "tf-placement-closes", "target": {"kind": "book_element", "id": "opt-place-new-name"}, "dependency": "depends_on", "function": "The transformation follows from the chosen option."},
+    {"id": "te-cost-dissent", "source": "cost-elders-dissent", "target": {"kind": "book_element", "id": "opt-place-new-name"}, "dependency": "depends_on", "function": "The dissent is the price of the chosen placement."},
+    {"id": "te-cost-death", "source": "cost-death-unentered", "target": {"kind": "book_element", "id": "inh-crew-death"}, "dependency": "depends_on", "function": "The unentered death is the Book 6 death left out of the closed account."},
+    {"id": "te-lr-entry", "source": "lr-entry-closed", "target": {"kind": "book_element", "id": "fn-book-7"}, "dependency": "pays_off", "function": "Answers the Book's local question."},
+    {"id": "te-sc-closed-debt", "source": "sc-first-closed-debt", "target": {"kind": "series_node", "id": "en-bond-maintenance"}, "dependency": "transforms", "function": "Gives the bond layer its first account met rather than held."},
+    {"id": "te-sc-newcomer", "source": "sc-circuit-includes-newcomer", "target": {"kind": "series_node", "id": "th-belonging-across-distance"}, "dependency": "transforms", "function": "Belonging is extended to a people displaced by the drift."},
+    {"id": "te-lp-displaced", "source": "lp-circuit-takes-displaced", "target": {"kind": "series_node", "id": "en-migration-uncertainty"}, "dependency": "sets_up", "function": "Gives later shifts a way to be answered by placement."},
+    {"id": "te-lp-seat", "source": "lp-seat-taken-later", "target": {"kind": "series_node", "id": "thr-series-question"}, "dependency": "sets_up", "function": "Keeps a place for any answer to the island's fate."},
+    {"id": "te-lp-sunset", "source": "lp-sunset-contest", "target": {"kind": "book_element", "id": "inh-held-debts"}, "dependency": "sets_up", "function": "Supplies a precedent for contesting the held debts' sunset."},
+    {"id": "te-sc-hope", "source": "sc-fate-preserved", "target": {"kind": "series_node", "id": "rx-earned-hope"}, "dependency": "sets_up", "function": "A local instance of hope paid for by placement and a kept seat."}
+  ]
+}

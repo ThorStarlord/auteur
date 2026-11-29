@@ -1,0 +1,11 @@
+{
+  "replace": {
+    "eng-reply-turn": "Late turn in Book form (counterfactual substitution, study fixture): the relay returns a small carved token whose notation the relay's own people read. Read against the carrier's route, the token gives a bearing toward the drift zone where the island was last reported. The reply answers the goods and reopens the kept place in its outcome as well as its meaning.",
+    "as-reply-turn": "Working change, not canon (counterfactual substitution): a late turn returns a small carved token from the relay in a notation the relay's people read. The token gives a bearing; its sender is left open.",
+    "cl-reply-turn": "The late reply closes no local question, but it gives the communities a bearing they did not have, so the kept place's outcome is reopened in the direction of the drift zone.",
+    "sc-reply-notation": "Changes the explanation arc: the reply is readable and gives a bearing, a partial answer about the island's position that can revise what communities assume is stable.",
+    "sc-no-partial-explanation": "Preserves the withheld cause: synthesis 2 places partial explanation from Book 3 and keeps part of the cause withheld. The reply's bearing is a partial answer about the island's position, not about the cause, so the explanation arc of the cause is kept for later Books.",
+    "ag-relay": "The relay is the recipient of the gap's shared goods, at the far end of the carrier's route. It returns a small carved token in answer, in a notation its own people read, and the token gives a bearing."
+  },
+  "log": "book2: substitute a readable counter-gift that gives a bearing"
+}

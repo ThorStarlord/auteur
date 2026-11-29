@@ -1,0 +1,9 @@
+{
+  "replace": {
+    "eng-waiting-debt": "Shared cost, forgiven (counterfactual substitution, study fixture): the waiting's cost is recorded in the hospitality ledger and cancelled at the close of the first season by the communities' own act. No balance is carried forward, and no holder keeps a claim on anyone. The forgiveness is final within Book 1.",
+    "unr-debt-due-season": "No due season arises in the record, because no balance is carried forward. Whether the forgiveness was owed, chosen or costly to the forgiver is not stated and is left unresolved.",
+    "sc-complicates-debt": "The shared-cost choice was cancelled by the communities' own act, so later Books inherit no cost that must be honored or renegotiated. The warmth of Book 1 is recorded as generosity that was returned, not as a debt that stands.",
+    "lp-held-account-seeded": "The observances kept toward the absent island are a first form of the gap the communities keep. A held account, proposed from Book 5 to Book 9, could later record what the communities keep toward the island. Book 1 supplies the practice such an account would draw on, but no balance is recorded in it."
+  },
+  "log": "book1: substitute forgiveness for the waiting debt"
+}

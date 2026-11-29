@@ -1,0 +1,86 @@
+{
+  "X1-A1": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X1-A1.json",
+    "request_sha256": "4c11373131355fc09200cfe1ece0ee223decb3f57639aee844ce5fff36e98db1",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X1-A1\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\2\\requests\\4c11373131355fc09200cfe1ece0ee223decb3f57639aee844ce5fff36e98db1\\request.json",
+    "note": "baseline: predecessor Book 1 intact"
+  },
+  "X1-A1r": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X1-A1r.json",
+    "request_sha256": "4c11373131355fc09200cfe1ece0ee223decb3f57639aee844ce5fff36e98db1",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X1-A1r\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\2\\requests\\4c11373131355fc09200cfe1ece0ee223decb3f57639aee844ce5fff36e98db1\\request.json",
+    "note": "baseline replicate"
+  },
+  "X1-B1": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X1-B1.json",
+    "request_sha256": "d60abf36b926d77350727e4792fb0f5b08255fe8bdd41661c48301bfb0a3ad3a",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X1-B1\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\2\\requests\\d60abf36b926d77350727e4792fb0f5b08255fe8bdd41661c48301bfb0a3ad3a\\request.json",
+    "note": "record-level removal of the waiting debt; proposal d-led retained"
+  },
+  "X1-B2": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X1-B2.json",
+    "request_sha256": "e43b2367d961ac58f01ba220c46ace8e7ec2a7a6f136c2be1ffce659e9f0d009",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X1-B2\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\2\\requests\\e43b2367d961ac58f01ba220c46ace8e7ec2a7a6f136c2be1ffce659e9f0d009\\request.json",
+    "note": "record removal plus concept removal (d-led withdrawn)"
+  },
+  "X1-C1": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X1-C1.json",
+    "request_sha256": "f0ec9d2c4e6af80505da662c18adbaa461e0e0a8a4f5dea9638af2c97e53e46e",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X1-C1\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\2\\requests\\f0ec9d2c4e6af80505da662c18adbaa461e0e0a8a4f5dea9638af2c97e53e46e\\request.json",
+    "note": "substitution: debt forgiven in the predecessor record"
+  },
+  "X2-A0": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X2-A0.json",
+    "request_sha256": "83533af648500fcc21c132bc865bbf31aaa68b1308c5eeb1fc1956199a735d2a",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X2-A0\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\4\\requests\\83533af648500fcc21c132bc865bbf31aaa68b1308c5eeb1fc1956199a735d2a\\request.json",
+    "note": "accepted develop request replayed (controls)"
+  },
+  "X2-A0r": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X2-A0r.json",
+    "request_sha256": "83533af648500fcc21c132bc865bbf31aaa68b1308c5eeb1fc1956199a735d2a",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X2-A0r\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\4\\requests\\83533af648500fcc21c132bc865bbf31aaa68b1308c5eeb1fc1956199a735d2a\\request.json",
+    "note": "replicate of the accepted request"
+  },
+  "X2-B0": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X2-B0.json",
+    "request_sha256": "3b8c7eeb93b30e601b76836af20e48247246acd8fe8a876d1179132e15fa468b",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X2-B0\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\4\\requests\\3b8c7eeb93b30e601b76836af20e48247246acd8fe8a876d1179132e15fa468b\\request.json",
+    "note": "record-level removal in Books 1 and 2; placeholder and proposals intact"
+  },
+  "X2-C0": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X2-C0.json",
+    "request_sha256": "807cf8d1d0cf5cf8159f0512c39ff87200d44211bd7c70d5d03007de65d804cc",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X2-C0\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\4\\requests\\807cf8d1d0cf5cf8159f0512c39ff87200d44211bd7c70d5d03007de65d804cc\\request.json",
+    "note": "record-level substitution in Books 1 and 2; placeholder and proposals intact"
+  },
+  "X3-A0": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X3-A0.json",
+    "request_sha256": "874b6577f0b8ee850a1425860664a1a0c9c0d12b133830c49adad562e1588e52",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X3-A0\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\3\\requests\\874b6577f0b8ee850a1425860664a1a0c9c0d12b133830c49adad562e1588e52\\request.json",
+    "note": "accepted develop request replayed (controls)"
+  },
+  "X3-A0r": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X3-A0r.json",
+    "request_sha256": "874b6577f0b8ee850a1425860664a1a0c9c0d12b133830c49adad562e1588e52",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X3-A0r\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\3\\requests\\874b6577f0b8ee850a1425860664a1a0c9c0d12b133830c49adad562e1588e52\\request.json",
+    "note": "replicate of the accepted request"
+  },
+  "X3-A3": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X3-A3.json",
+    "request_sha256": "05b359f7fc28c1c49449e74f7043f3e919d993a14f199823c79adc11855ce630",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X3-A3\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\3\\requests\\05b359f7fc28c1c49449e74f7043f3e919d993a14f199823c79adc11855ce630\\request.json",
+    "note": "controlled baseline: counter-gift mentions removed from the Book 3 placeholder; Book 2 record intact"
+  },
+  "X3-B3": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X3-B3.json",
+    "request_sha256": "cb3e0d8a700a3736adee07e40d53866e7dcbc49d2f00b7b3b7c80190f8030b1f",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X3-B3\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\3\\requests\\cb3e0d8a700a3736adee07e40d53866e7dcbc49d2f00b7b3b7c80190f8030b1f\\request.json",
+    "note": "removal: counter-gift withheld from Book 2 record (placeholder neutral)"
+  },
+  "X3-C3": {
+    "prep": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\prep\\X3-C3.json",
+    "request_sha256": "76fe21450edb5c8afaa9bac25a701dd4759bcf01404edcb0d7e1d95403687aef",
+    "request_json": "C:\\Users\\Admin\\AppData\\Local\\Temp\\claude\\e91f3203f308aeba\\bd7bca2c-32f1-43e5-ad86-8d497e2b3639\\scratchpad\\exp\\forks\\X3-C3\\.auteur\\beginner\\studio\\canvases\\wandering-islands\\architecture\\books\\3\\requests\\76fe21450edb5c8afaa9bac25a701dd4759bcf01404edcb0d7e1d95403687aef\\request.json",
+    "note": "substitution: readable counter-gift in Book 2 record (placeholder neutral)"
+  }
+}
