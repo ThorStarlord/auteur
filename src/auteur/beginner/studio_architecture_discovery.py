@@ -24,11 +24,13 @@ from pydantic import BaseModel, ConfigDict, Field, StringConstraints, model_vali
 
 from . import studio_architecture as arch
 from .studio_architecture_deliberation import _spread
+from .studio_architecture_discovery_development import build_development_focus, development_focus_current
 from .studio_architecture_question_projection import project_architecture_questions
 from .studio_architecture_questions import text_digest
 from .studio_store import CanvasStore
 
 SCHEMA = "studio-opportunity-discovery/1"
+DEVELOPMENT_SCHEMA = "studio-opportunity-discovery/2"
 ROLE = "studio_architecture_discovery"
 MAX_POSSIBILITIES = 4
 MIN_QUESTIONS = 2
@@ -158,6 +160,52 @@ class DiscoveryAnswer(BaseModel):
         return self
 
 
+class DevelopmentPossibility(DiscoveredPossibility):
+    """A development can deserve attention before a persistent question names it."""
+    questions: list[str] = Field(default_factory=list, max_length=MAX_QUESTIONS)
+
+
+class DevelopmentDiscoveryAnswer(DiscoveryAnswer):
+    schema_version: Literal[2]
+    possibilities: list[DevelopmentPossibility] = Field(default_factory=list, max_length=MAX_POSSIBILITIES)
+
+
+_DEVELOPMENT_SYSTEM = f"""You are Auteur's creative partner reviewing a selected Working Book in the context
+of the whole working Architecture. The author has explicitly invited a review, not specified an outcome.
+Look for a few consequential artistic opportunities arising from what the selected Book records. Its
+development_focus gives a bounded set of elements, including developments without question associations.
+The Book record is noncanonical, not realized prose; preserve its attribution, conditions, and unresolved
+author decisions. Read the omissions and standing. Do not infer a question identity, author commitment,
+or causal dependency merely from wording or a reference.
+
+Find zero to four possibilities. Each must cite at least one book_element from development_focus
+with its Book number and exact element id. Additional evidence may cite the supplied Architecture,
+questions, recorded opportunities, Book decisions and question-associated Book elements. For an associated
+element outside the focus, cite it only for a question it actually engages. A grounded possibility must
+also cite a recorded mechanism (node, link, or genre interaction); otherwise label it speculative and
+explain the imaginative step. Neither label establishes truth or creative quality. Include zero to three
+continuing question ids only if they genuinely concern the possibility; an empty questions list is valid.
+Do not force unrelated questions to fit. Do not restate a recorded possibility without new significance.
+Do not propose a mandatory intervention. It is acceptable to find nothing worth interrupting the author for.
+
+Return only JSON with schema_version=2, coverage_note, possibilities, no_possibility_reason and uncertainties.
+A possibility has title, optional kind (thematic_resonance, shared_mechanism, productive_tension,
+overlooked_consequence, narrative_inheritance, productive_independence or consolidation), possibility,
+significance, questions, evidence (one to six objects with ref_kind, ref_id, note, and book_number only
+for book_decision or book_element), basis (grounded or speculative), assumptions, counterevidence,
+optional gains and costs, and next_investigation. Evidence kinds: node, link, genre_interaction, question,
+book_decision, book_element, candidate_opportunity. For the next investigation suggest the most useful
+creative method for this opportunity (for example an open exploration, causal challenge, bounded scene,
+or comparative judgment) and why; sometimes leaving it alone is best. Do not execute that method.
+If possibilities is empty, give no_possibility_reason. All suggestions are advisory and do not change a Book.
+
+Limits in characters: coverage_note {COVERAGE_LIMIT}; title {TITLE_LIMIT}; possibility {POSSIBILITY_LIMIT};
+significance {SIGNIFICANCE_LIMIT}; next_investigation {NEXT_LIMIT}; gains and costs {GAINS_LIMIT} each;
+evidence note {EVIDENCE_NOTE_LIMIT}; no_possibility_reason {NO_REASON_LIMIT}; each assumption, counterevidence
+item and uncertainty {ITEM_LIMIT}. At most four assumptions, four counterevidence items and
+{UNCERTAINTIES_MAX} uncertainties. Only supplied identities may be cited."""
+
+
 def _clip(text: Any, limit: int) -> str | None:
     if text is None:
         return None
@@ -190,7 +238,9 @@ def _last_change(spans: list[dict]) -> dict | None:
 ORIENTATIONS = ("full", "current_state")
 
 
-def build_discovery_packet(store: CanvasStore, goal: str | None, *, orientation: str = "full") -> dict[str, Any]:
+def build_discovery_packet(
+    store: CanvasStore, goal: str | None, *, orientation: str = "full", book_number: int | None = None,
+) -> dict[str, Any]:
     """Stage A: compact, bounded and source-qualified orientation. Read-only; raises if there is no working Architecture.
 
     ``full`` (the product path) gives each question its last recorded change and reason, and its Book decision texts.
@@ -198,6 +248,8 @@ def build_discovery_packet(store: CanvasStore, goal: str | None, *, orientation:
     """
     if orientation not in ORIENTATIONS:
         raise ValueError("orientation must be full or current_state")
+    if book_number is not None and orientation != "full":
+        raise ValueError("a Book-development focus uses the full orientation")
     with_history = orientation == "full"
     view = project_architecture_questions(store)
     if not view["available"]:
@@ -279,6 +331,9 @@ def build_discovery_packet(store: CanvasStore, goal: str | None, *, orientation:
                      "compact here; a possibility's full history is recovered only when it is taken into deliberation."),
         },
     }
+    if book_number is not None:
+        packet["schema"] = DEVELOPMENT_SCHEMA
+        packet["development_focus"] = build_development_focus(store, book_number)
     packet["evidence_sha256"] = _digest(packet)
     return packet
 
@@ -299,10 +354,17 @@ def _live(store: CanvasStore, current: dict | None, request) -> bool:
         return False
     if current.get("source_sha256") != request.settings.get("source_sha256"):
         return False
-    return current.get("design_guidance_sha256") == request.settings.get("design_guidance_sha256")
+    if current.get("design_guidance_sha256") != request.settings.get("design_guidance_sha256"):
+        return False
+    if request.settings.get("discovery_schema_version") == 2:
+        focus = json.loads(request.user)["discovery_packet"]["development_focus"]
+        return development_focus_current(store, focus)
+    return True
 
 
-def prepare_architecture_discovery(store: CanvasStore, *, goal: str | None = None, orientation: str = "full") -> dict:
+def prepare_architecture_discovery(
+    store: CanvasStore, *, goal: str | None = None, orientation: str = "full", book_number: int | None = None,
+) -> dict:
     """Prepare the agent-directed discovery request. Explicit only; nothing is executed and nothing is changed."""
     build_request, _, _, write_request, _, atomic_write = _helpers()
     if goal is not None and (not isinstance(goal, str) or len(goal) > GOAL_LIMIT):
@@ -315,7 +377,8 @@ def prepare_architecture_discovery(store: CanvasStore, *, goal: str | None = Non
             raise arch.BeginnerConcurrencyError("architecture source or guidance is stale")
         context = arch._source(store, previous=current["candidate"])
         _, _, design_context = arch._design_context_parts(store, context)
-        packet = build_discovery_packet(store, goal, orientation=orientation)
+        packet = build_discovery_packet(store, goal, orientation=orientation, book_number=book_number)
+        developmental = "development_focus" in packet
         payload = {
             "operation": "architecture_discovery",
             "author_goal": goal or None,
@@ -330,15 +393,21 @@ def prepare_architecture_discovery(store: CanvasStore, *, goal: str | None = Non
             "baseline_candidate_request_sha256": current["request_sha256"],
             "source_sha256": current["source_sha256"],
             "design_guidance_sha256": current.get("design_guidance_sha256"),
-            "discovery_schema_version": 1,
+            "discovery_schema_version": 2 if developmental else 1,
             "orientation": orientation,
             "discovery_evidence_sha256": packet["evidence_sha256"],
             # Each explicit invocation is its own record: an identical request on an unchanged Architecture is still a new ask.
             "invocation": uuid.uuid4().hex,
         }
+        contract = {}
+        if developmental:
+            from auteur.host_agent import model_output_contract
+
+            contract["output_contract"] = model_output_contract(DevelopmentDiscoveryAnswer)
         request = build_request(
             candidate_id="studio-discovery-" + _digest({"settings": settings, "user": user})[:24],
-            role=ROLE, system=_SYSTEM, user=user, settings=settings,
+            role=ROLE, system=_DEVELOPMENT_SYSTEM if developmental else _SYSTEM, user=user, settings=settings,
+            **contract,
         )
         base = _discovery_root(store)
         write_request(base / "requests" / request.request_sha256 / "request.json", request)
@@ -361,6 +430,8 @@ def _check_answer(answer: DiscoveryAnswer, packet: dict, candidate: dict) -> Non
     for question in packet["questions"]:
         for entry in question["book_element_associations"]:
             engaged.setdefault((entry["book_number"], entry["element_id"]), set()).add(question["id"])
+    focus = packet.get("development_focus")
+    development_ids = {(focus["book_number"], row["id"]) for row in focus["elements"]} if focus else set()
     titles: set[str] = set()
     for possibility in answer.possibilities:
         key = " ".join(possibility.title.casefold().split())
@@ -371,6 +442,7 @@ def _check_answer(answer: DiscoveryAnswer, packet: dict, candidate: dict) -> Non
             if identifier not in continuing:
                 raise ValueError(f"{identifier} is not a continuing open question of this request")
         grounded = False
+        cites_development = False
         for item in possibility.evidence:
             kind, identifier = item.ref_kind, item.ref_id
             if kind == "node":
@@ -384,12 +456,16 @@ def _check_answer(answer: DiscoveryAnswer, packet: dict, candidate: dict) -> Non
             elif kind == "candidate_opportunity":
                 ok = identifier in opportunities
             elif kind == "book_element":
-                ok = bool(set(possibility.questions) & engaged.get((item.book_number, identifier), set()))
+                selected = (item.book_number, identifier) in development_ids
+                cites_development = cites_development or selected
+                ok = selected or bool(set(possibility.questions) & engaged.get((item.book_number, identifier), set()))
             else:
                 ok = (item.book_number, identifier) in decisions
             if not ok:
                 raise ValueError(f"evidence {kind} {identifier!r} is not in this request")
             grounded = grounded or kind in MECHANISM_REFS
+        if focus and not cites_development:
+            raise ValueError(f"{possibility.title!r} must cite a supplied Book-development element")
         if possibility.basis == "grounded" and not grounded:
             raise ValueError(f"{possibility.title!r} is labelled grounded but cites no recorded mechanism")
 
@@ -420,14 +496,18 @@ def complete_architecture_discovery(store: CanvasStore, payload: dict) -> dict:
         if not _live(store, current, request):
             write_response(folder / "stale_response.json", response)
             raise arch.BeginnerConcurrencyError(
-                "the working Architecture changed since this discovery was prepared; response retained as stale evidence")
-        answer = DiscoveryAnswer.model_validate_json(response.text)
+                ("the working Architecture or focused Book changed" if request.settings.get("discovery_schema_version") == 2
+                 else "the working Architecture changed")
+                + " since this discovery was prepared; response retained as stale evidence")
+        model = (DevelopmentDiscoveryAnswer if request.settings.get("discovery_schema_version") == 2
+                 else DiscoveryAnswer)
+        answer = model.model_validate_json(response.text)
         submitted = json.loads(request.user)
         _check_answer(answer, submitted["discovery_packet"], submitted["working_candidate"])
         saved = {
             **answer.model_dump(mode="json"),
             "possibilities": _with_ids([item.model_dump(mode="json") for item in answer.possibilities]),
-            "schema": SCHEMA,
+            "schema": submitted["discovery_packet"]["schema"],
             "authority": "noncanonical_discovery",
             "baseline_candidate_request_sha256": current["request_sha256"],
             "author_goal": submitted.get("author_goal"),
@@ -490,8 +570,19 @@ def _inquiries_from(store: CanvasStore, discovery_sha: str, possibility_id: str)
     return sorted(rows, key=lambda row: row["inquiry_request_sha256"])
 
 
-def _status(possibility: dict, packet: dict, current_questions: dict[str, dict]) -> dict:
+def _status(
+    possibility: dict, packet: dict, current_questions: dict[str, dict], *, development_current: bool | None = None,
+) -> dict:
     """Transferability, judged now, never stored. Questions are identities; wording is only compared, never matched."""
+    if "development_focus" in packet:
+        # The v1 transfer is a question deliberation, not a Book-development handoff.
+        return {"transferable": False,
+                "state": "advisory_development" if development_current else "development_changed",
+                "note": ("Advisory Book opportunity. To explore it, read the cited element in its Working Book "
+                         "and use the existing inquiry or author-controlled development workflow."
+                         if development_current else
+                         "The focused Book or Architecture has changed or is unavailable. This is historical advice; "
+                         "review the current Book before exploring it.")}
     recorded = {question["id"]: question for question in packet["questions"]}
     missing = [identifier for identifier in possibility["questions"] if identifier not in current_questions]
     if missing:
@@ -507,8 +598,17 @@ def _status(possibility: dict, packet: dict, current_questions: dict[str, dict])
     return {"transferable": True, "state": "transferable", "note": None}
 
 
-def _evidence_view(item: dict, candidate: dict, current_questions: dict[str, dict], packet: dict) -> dict:
+def _evidence_view(
+    item: dict, candidate: dict, current_questions: dict[str, dict], packet: dict,
+    *, development_current: bool | None = None,
+) -> dict:
     kind, identifier = item["ref_kind"], item["ref_id"]
+    focus = packet.get("development_focus")
+    if focus and kind == "book_element" and item.get("book_number") == focus["book_number"]:
+        recorded = next((row for row in focus["elements"] if row["id"] == identifier), None)
+        if recorded is not None:
+            return {**item, "present_now": None, "development_evidence": recorded,
+                    "development_source_status": "current" if development_current else "historical"}
     if kind == "node":
         present = identifier in {node["id"] for node in candidate.get("nodes", [])}
     elif kind == "link":
@@ -564,15 +664,19 @@ def project_architecture_discoveries(store: CanvasStore, limit: int = 10, only: 
             decisions = arch._read(folder / "decisions.json") or {}
             packet = result["evidence"]
             candidate = json.loads(request.user)["working_candidate"]
+            focus = packet.get("development_focus")
+            development_current = (bool(current and _live(store, current, request)) if focus else None)
             possibilities = []
             for possibility in result.get("possibilities", []):
                 pid = possibility["id"]
                 investigations = _inquiries_from(store, sha, pid)
                 possibilities.append({
                     **possibility,
-                    "status": _status(possibility, packet, current_questions) if current else
+                    "status": _status(possibility, packet, current_questions, development_current=development_current)
+                              if current or focus else
                               {"transferable": False, "state": "no_current_architecture", "note": None},
-                    "evidence": [_evidence_view(item, candidate, current_questions, packet)
+                    "evidence": [_evidence_view(item, candidate, current_questions, packet,
+                                                development_current=development_current)
                                  for item in possibility["evidence"]],
                     "decision": decisions.get(pid),
                     "investigations": investigations,
@@ -584,6 +688,9 @@ def project_architecture_discoveries(store: CanvasStore, limit: int = 10, only: 
                 "author_goal": result.get("author_goal"),
                 "baseline": "current" if result.get("baseline_candidate_request_sha256") == baseline else "earlier_architecture",
                 "coverage_note": result.get("coverage_note"),
+                **({"development_focus": {key: focus[key] for key in (
+                    "book_number", "title", "book_request_sha256", "status_at_read", "limits")},
+                    "development_current": development_current} if focus else {}),
                 "no_possibility_reason": result.get("no_possibility_reason"),
                 "uncertainties": result.get("uncertainties", []),
                 "possibilities": possibilities,
