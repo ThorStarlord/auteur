@@ -671,7 +671,10 @@ def realization_inquiry_alternative(store, reference: str) -> dict:
     raw_response = arch._read(folder / "response.json")
     if not saved or not raw_response:
         raise ValueError("selected inquiry has no completed result")
-    request = load_request(folder / "request.json")
+    try:
+        request = load_request(folder / "request.json")
+    except FileNotFoundError as exc:
+        raise ValueError("selected inquiry request is unavailable") from exc
     if (request.request_sha256 != sha or request.role != "studio_architecture_inquiry"
             or request.settings.get("canvas_id") != store.canvas_id
             or request.settings.get("inquiry_target", "current") != "current"):
@@ -686,12 +689,17 @@ def realization_inquiry_alternative(store, reference: str) -> dict:
     hypotheses = _with_ids([row.model_dump(mode="json") for row in answer.hypotheses])
     # Completion keeps the exact answer and the resolved owner projection.
     # Refuse mismatched copies rather than promoting arbitrary result.json text.
-    if (saved.get("authority") != "noncanonical_inquiry"
+    observations = [row.model_dump(mode="json") for row in answer.recorded_observations]
+    recorded_claims = [{key: row.get(key) for key in ("kind", "id", "claim")}
+                       for row in saved.get("recorded_observations", [])]
+    if (saved.get("schema_version") != answer.schema_version
+            or saved.get("authority") != "noncanonical_inquiry"
             or saved.get("baseline_candidate_request_sha256") != request.settings["baseline_candidate_request_sha256"]
             or saved.get("inquiry_target", "current") != "current"
             or saved.get("intent") != submitted.get("graph_intent")
             or saved.get("analysis") != answer.analysis
             or saved.get("uncertainties") != answer.uncertainties
+            or recorded_claims != observations
             or _with_ids(saved.get("hypotheses") or []) != hypotheses
             or any(saved.get(key) != submitted.get(key) for key in
                    ("book_evidence", "from_discovery", "from_consequence", "deliberation"))):
@@ -707,12 +715,12 @@ def realization_inquiry_alternative(store, reference: str) -> dict:
         "request_sha256": sha,
         "baseline_candidate_request_sha256": request.settings["baseline_candidate_request_sha256"],
         "result_view_sha256": arch._digest(saved),
-        "response_view_sha256": arch._digest(response.model_dump(mode="json")),
+        "response_view_sha256": arch._digest(response.model_dump()),
         "alternative": hypothesis,
         "intent_as_read": submitted["graph_intent"],
         "analysis": answer.analysis,
         "uncertainties": answer.uncertainties,
-        "recorded_observations_as_claims": [row.model_dump(mode="json") for row in answer.recorded_observations],
+        "recorded_observations_as_claims": observations,
         **{f"{key}_as_read": submitted[key] for key in
            ("book_evidence", "from_discovery", "from_consequence", "deliberation") if submitted.get(key)},
     }
