@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "summary": "Two mutually exclusive, noncanonical Book 20 realization sketches of the same encounter. E exempts the purchased share; I proposes a conversion that also reaches the purchased share, with its contribution equivalence unsettled. Neither is adopted. The hypothetical administrative procedure in I is new, not established. Neither branch determines Book 21 exit, Oona's Book 24 offer, or the finale.",
+  "elements": [
+    {
+      "id": "scene-e-purchased-mark",
+      "kind": "scene",
+      "title": "E — The purchased mark remains outside the count",
+      "description": "Alternative E only. A household representative brings an incomplete north-channel labour tally because her brother is recovering. The keeper reduces the household draw; the mill buyer's purchased mark remains exempt. The buyer has orders and grain already at the mill. She asks to place the cut where her beans are nearly finished. She hears the wheel on her way home. Proposed mundane details and administration, not established events. Distinguish inability to return labour from voluntary Book 21 exit.",
+      "scope": "book-20",
+      "architecture_refs": [
+        "eng_ledger",
+        "th_hands_and_draw",
+        "inst_mill_compact"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "scene-i-purchased-mark",
+      "kind": "scene",
+      "title": "I — The purchased mark enters the count",
+      "description": "Alternative I only, not sequential after E. The same incomplete household tally reduces her draw. This hypothetical rule reaches the mill buyer's purchased share; his offer of grain is recorded separately from hands, and a disputed part of draw waits for a decision. The buyer must consider returning sacks. The woman gives him cloth to protect his share mark. The new procedure, household details and gestures are proposals; no in-kind equivalence or Compact acceptance is settled.",
+      "scope": "book-20",
+      "architecture_refs": [
+        "eng_ledger",
+        "th_hands_and_draw",
+        "inst_mill_compact",
+        "th_maintenance"
+      ],
+      "anchor_refs": []
+    }
+  ],
+  "links": [],
+  "architecture_feedback": [
+    {
+      "id": "feedback-coverage-equivalence-duration",
+      "architecture_node_id": "th_hands_and_draw",
+      "observation": "The two scene alternatives separate coverage of purchased shares, equivalence of contributions, and duration of the conversion. An inclusion rule does not decide the in-kind settlement; an exemption does not decide permanence.",
+      "proposed_change": "In a reviewed working revision, preserve q-conversion-settlement's original temporal concern alongside its newer coverage question. Keep q-compact-settlement open and independent unless a relation is established. Do not decide the rule."
+    },
+    {
+      "id": "feedback-cut-not-exit",
+      "architecture_node_id": "str_declined_share",
+      "observation": "A reduction for missing hands in the proposed Book 20 scenes is distinct from the recorded Book 21 voluntary exit. Neither scene establishes that the household later exits.",
+      "proposed_change": "Retain the recorded Book 21 mechanism. Treat later exit as a separate creative choice, not an inferred necessary consequence of Book 20's shortfall."
+    },
+    {
+      "id": "feedback-count-and-maintenance",
+      "architecture_node_id": "th_maintenance",
+      "observation": "The inclusion sketch deliberately leaves grain equivalence unresolved. Recording an offered contribution does not establish that the channels receive the actual labour they need.",
+      "proposed_change": "When comparing later settlement and finale alternatives, distinguish recognized contributions from physical maintenance sufficiency. Do not adopt a grain-labour conversion or a finale."
+    }
+  ],
+  "open_questions": [
+    "Does the Book 20 conversion reach purchased shares, and which parts endure or must the finale revisit?",
+    "If purchased draw is included, what contribution equivalence is legitimate, if any?",
+    "Does the household later choose to leave the rota, and why?"
+  ]
+}
