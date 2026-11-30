@@ -220,3 +220,19 @@ def test_realization_packet_preserves_direct_placeholder_provenance(tmp_path):
                for ref in row["direct_refs"])
     with pytest.raises(ValueError, match="no accepted working Book element"):
         wba.realization_book_elements(store, ("book-1#not-present",))
+
+
+def test_selected_book_element_carries_historical_predecessor_pin(tmp_path):
+    from test_series_working_book_architecture import respond
+
+    store = make_store(tmp_path)
+    develop_book_one(store)
+    pending = book_prepare(store, 2, prior=(1,))
+    artifact = book_artifact(2)
+    artifact["inherited"][0]["refs"].append({"kind": "prior_book_element", "id": "book-1#fn-question"})
+    book_complete(store, 2, respond(pending, artifact))
+    original_pin = pending["request"]["settings"]["prior_books"]["1"]
+    (row,) = wba.realization_book_elements(store, ("book-2#inh-ledger",))
+    predecessor = next(ref for ref in row["direct_refs"] if ref["kind"] == "prior_book_element")
+    assert predecessor["recorded_predecessor_content_sha256"] == original_pin
+    assert row["authority"] == "accepted_noncanonical_working_record"

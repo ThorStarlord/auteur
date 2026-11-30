@@ -275,7 +275,7 @@ def _dependencies_changed(
                 store, old_context["creative_refs"], old_context["book_element_refs"],
             )
             now["creative_context"] = _digest(fresh_context)
-        except (ValueError, KeyError, TypeError):
+        except (OSError, ValueError, KeyError, TypeError):
             # A missing or damaged selected source cannot silently rebind a result.
             now.pop("creative_context", None)
     return [name for name, digest in recorded.items() if now.get(name) != digest]
@@ -315,7 +315,7 @@ def realization_proposal_source(store: CanvasStore, request_sha256: str) -> dict
         body = json.loads(response["text"])
         contextual = isinstance(body, dict) and body.get("schema_version") == 2
         model = ContextualRealizationCandidate if contextual else RealizationCandidate
-        candidate = model.model_validate(body)
+        candidate = model.model_validate_json(response["text"])
         context = _recorded_context(store, {"request_sha256": request_sha256}) if contextual else None
         if contextual and context is None:
             return None

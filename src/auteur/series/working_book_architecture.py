@@ -1015,7 +1015,6 @@ def _prior_changed(store: CanvasStore, settings: dict) -> list[int]:
     return changed
 
 
-
 def realization_book_elements(store: CanvasStore, refs: tuple[str, ...]) -> list[dict]:
     """Resolve selected accepted working elements, not realized facts or author source.
 
@@ -1056,6 +1055,12 @@ def realization_book_elements(store: CanvasStore, refs: tuple[str, ...]) -> list
                     row["recorded_source_authority"] = "operator_construction_placeholder"
                 else:
                     row["recorded_source_authority"] = "not_classified_here"
+            elif source.kind == "prior_book_element":
+                predecessor, _, _element = source.id.partition("#")
+                number_key = predecessor.removeprefix("book-")
+                pinned = (record.get("prior_books") or {}).get(number_key)
+                if pinned:
+                    row["recorded_predecessor_content_sha256"] = pinned
             direct_refs.append(row)
         rows.append({
             "kind": "book_element", "ref": f"book_element:{ref}", "source_ref": ref,
