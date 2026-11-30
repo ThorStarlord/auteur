@@ -126,3 +126,135 @@ This continuation used discovery and deliberation records, detected a semantic l
 The [agent bridge](../../agents/studio-architecture-bridge.md#integrated-creative-development) now explains how to use the existing owners, retain the governing creative purpose and distinguish exact owner handoffs from separately supplied contextual work. The next actual qualification should exercise that procedure in a disposable live study and record the first authentic response and any refusal. It may use the merged version-1 owners first, without waiting for draft #662 or #664. Qualify those drafts on their own exact heads before exercising their combined context path. Do not create a general method router, duplicate records, background process or new canon owner from this single contextual example.
 
 No independent critique, human reader effect, owner adoption, owner request or runtime qualification was produced by this increment.
+
+
+## 7. Reflective creative regulation — The Uncounted Crew, a later development
+
+Standing: new contextual construction, same active assistant, November 30. This is not a new owner response, accepted Working Book revision, independent critique or product qualification. The author has delegated continuation at this lower claim ceiling. The earlier study remains intact; no branch candidate is a prerequisite for this work.
+
+### Recover the prior development and the problem it creates
+
+Use the exact earlier [Book 24 retained record](../question-linked-narrative-inheritance-20261127/reproduce/exercise-a/current-book24-record.json) (Git blob `b411171464eddb4f103907d9a8b7dd58474532c9`) as a conditional narrative configuration, not as a claim of present live state. It is a bare artifact, not a wrapper with a request identity. The previously inspected [Series working revision](../narrative-opportunity-discovery-20261126/development/revised-candidate-unedited.json) (blob `23bb722882489a2b2fab05435f36fd9645ca261e`) supplies the governing nodes and the still-open questions. Compare the later [handoff synthesis](../creative-portfolio-20261128/spring-ledger-handoff/served/result-handoff-synthesis.json) (request `bb0ec2a4436cdb96e782881929b7f759f84dd239dbc53a149d4300f3d505a6f8`, blob `db79372c586caf2b5f92b235b88b4417276e4705`), which explored training as a possible hinge for the Special Draw Right and grain-labour settlement. That result explicitly reported no citing elements for its two selected questions in its own bounded Book 24/25 view. Do not import the older artifact as proof that the later view was wrong or that either question now has a settled answer.
+
+The earlier contextual study recovered coverage, equivalence and duration in the Book 20 conversion. The Book 24 configuration brings these dimensions together in an artistic mechanism that is already proposed: the craft-mark.
+
+| Record in Book 24 | What it records, conditionally or provisionally |
+| --- | --- |
+| `eng-ledger-source`, `cost-draw-stays-cut` | Work can physically improve the source without restoring a household's draw under the recorded hours arrangement. |
+| `eng-source-witness` | The Stones register aggregate return, not the identity of contributors; a badly laid section silts. |
+| `opt-craft-mark`, `eng-record-form`, `cons-capability-record` | Teacher and learner mark the repair site; capability is recorded apart from hours, debt and draw. |
+| `res-craft-mark-provisional`, `res-first-group` | A one-review-cycle provisional training recognition; the first group narrows but does not close the labour gap. |
+| `cost-counted-crewmates`, `trans-hesper-idrun`, `cons-relationship` | Some crewmates choose the count; Hesper respects them; Idrun accepts a form of record she does not hold. |
+| `agent-mill-compact`, `dec-compact-settlement`, `dec-right-revocable`, `dec-finale-mechanism` | Oona's offer remains open; the Right and all three finale options remain open. |
+
+The earlier synthesis already considered who could carry the Turn and whether training might overlap with a Compact settlement. Do not redescribe those as new discoveries. The local question here is different: **what happens when someone tries to use the new record to prepare actual labour?** This is a new use of a previously proposed mechanism, not a new record or a claim that the source already says how it is used.
+
+Three construction paths are viable: leave the marks as the Book's quiet closing image (economical, no later consequence); extend them into the settlement negotiation (high thematic relevance, but risks repeating the earlier synthesis and answering Oona too early); or use them to make an ordinary pre-finale maintenance plan. Select the third for a small later-Book scene, somewhere before the Book 27–29 bid and any ratification. Exact Book placement and elapsed time remain open. The problem can be tested without deciding the Right, physical pulse size, cistern storage, household flood, reform stance or finale.
+
+### First construction: a name on the stone
+
+*Noncanonical provisional scene. Hesper, Idrun and Ysa are roles recovered from the earlier Book 24 artifact, where their character sourcing is explicitly unresolved (unk-character-sourcing). Their speech, a particular named repair task, the planned morning, the additional apprentices and all details below are invented for this continuation. The Council has provisionally recognized the marks; no wider authority has been accepted.*
+
+Idrun set a little weight on the corner of the paper before the wind could take it. Along one side she had drawn the channels. Beside them were the names of the people who knew how to mend each one.
+
+Hesper recognized her own name halfway down.
+
+"You've put me on the south bank."
+
+"Ysa says you can lay the stones now."
+
+"I can."
+
+"Good. Then she can go up to the bend."
+
+Hesper looked down the paper. A boy who had chosen to have his hours counted was taking his breakfast beside the wall. His mother had given him a second piece of bread. He had more reason than most to be glad of the count.
+
+"What day?" Hesper asked.
+
+"Tomorrow."
+
+"That's the day I promised to take the little ones up the terraces."
+
+Idrun made a small line through the name, but not through the channel.
+
+"Who else?"
+
+Ysa shook her head. She had taught three of them to make the repair. One was already at the bend. The boy by the wall had learned a different joint.
+
+Idrun turned the weight over in her hand.
+
+"Then I can't send Ysa up."
+
+Hesper had come to show her grandmother the marks, not to be entered in another book. Yet when she saw the blank beside the channel she found herself trying to remember who had been at the wall the morning Ysa taught her.
+
+She remembered nobody else.
+
+### What this construction changes
+
+The scene was initially intended to examine whether the capability record would be appropriated as another compulsory tally. The construction exposes a more immediate problem. Idrun's mistake can arise from a legitimate practical need, without coercion or confiscation: she has treated a record of ability as a forecast of labour availability. Her act of crossing out the name honors a refusal, yet makes an actual maintenance gap visible. Hesper's promise is not an excuse or a test of her moral worth.
+
+The new distinction is between capability, availability and the basis for assigning work. Neither eligibility nor a craft-mark supplies all three. There is also a timing problem: the marks attest to past performance, while the provisional Right's review cycle and tomorrow's work concern future conditions. Even if the mark is still accurate, the person may not be available. This is a development of the earlier duration dimension, not a claim that capability expires mechanically at the end of a review cycle.
+
+This first draft has a weakness. The discovery risks being too verbal and the missing hand is identified, but the work itself is not tested. Another thematic debate over whether a list oppresses people would be cheap but would not resolve that weakness. The useful next method changes: hold the task and available skills fixed, vary the authority of the assignment and whether someone actually turns up. Do not use a new skilled person as a convenient solution.
+
+### Second cycle: changed method, practical counterfactual
+
+A compact conditional comparison, not simulation of the spring:
+
+| Configuration | What changes | What does not follow |
+| --- | --- | --- |
+| Normal voluntary practice (A-compatible) | Ask whether the marked person is willing and available. A legitimate refusal can leave the job short. | Goodwill does not produce another trained hand. A care floor does not repair a channel. |
+| Binding rota during a duly authorized window (B-compatible) | Assignment can create an obligation and a route for dealing with nonperformance. Its legitimacy depends on the selected rules. | Obligation does not produce physical capability or remove real constraints; repayable deficit is not completed repair. |
+| Ratified conditional activation (C-compatible) | Before activation, the normal practice remains; after a valid trigger, the authorized window changes the grounds of assignment. | A gauge reading does not itself identify available or skilled people. Do not assume the threshold, ratifier or storage feasibility. |
+
+A separate substitution holds the same task and absence fixed: a willing untrained apprentice replaces Hesper. The blank in the schedule disappears, but not the competence gap. This counterexample changes the constructive question from “how do we make willingness visible?” to “how do the characters respond when legitimate willingness and actual skill do not coincide?” No new causal dependency in the Series graph is established by this comparison.
+
+*Second noncanonical scene. This follows the first scene only in the selected study configuration; the apprentice, their actions and the allocation of work are new proposals.*
+
+The boy from the wall came before the others. He had brought the thin hammer he used for the joints on the other side of the valley.
+
+"I can go where Hesper was meant to," he told Ysa.
+
+She let him try the first stone. He made a clean little space around it, then struck in the way he had been taught. Ysa put her hand between the hammer and the wall.
+
+"Not that edge."
+
+He drew back. The stone was sound.
+
+"Here the water comes across the face," she said. "You'll make a lip."
+
+Idrun was waiting on the path to the bend. The boy looked at the bright place on the stone where the hammer had landed.
+
+"I thought I'd learned it."
+
+"You have learned one kind. Come. I'll show you this one."
+
+The two of them worked below the path. Idrun stayed long enough to see the first joint take shape, then carried word to the bend that its work would have to wait. She did not put the morning back into the paper as though it had happened.
+
+At noon Hesper came down with two children and a wet basket. She found the boy eating beside Ysa. He shifted a little to make room.
+
+"Look," he said, pointing at a seam that had taken him half the morning. "Can you see where it goes?"
+
+Hesper knelt. The smaller child wanted to see too, and for a little while four heads leaned over the one stone.
+
+The paper on Idrun's table still had a blank beside the bend.
+
+### Reflective return and concrete development proposal
+
+The second scene replaces a neat resolution (fill the name on the roster) with a concrete partial achievement (supervised learning, a joint, deferred work). The loss remains visible. It may express the intended warmth of shared labour without preaching that voluntary practice always succeeds. The counted boy is not less worthy than Hesper; his existing skill is useful but specific. The source does not establish this exact repair technique, timing, identity or maintenance outcome. The prose may overstate the instructional simplicity of the craft; avoid making one morning a new qualification. The delayed bend is a new cost in the study, not a claimed flood or a measured reduction in return.
+
+Retain the following as a bounded possible development before the finale:
+- Show that the capability marks can support asking and training, but cannot replace a check of current capacity and actual work. Make the blank schedule, the partial seam and the uncompleted job recur visually.
+- Let the practical discovery motivate reconsideration of the Book 24 review cycle (`res-craft-mark-provisional`), not automatically a permanent status or new administrative system. The exact obligation rule is still independent.
+- When later deliberating `q-right-revocable` and `q-finale-mechanism`, distinguish proof of learned craft from the currently available work and the authority to require it. If the author develops Oona's offer under `q-compact-settlement`, contracted grain-labour or payment need not be equivalent to trained repair. None of these relations is required or adopted.
+- Keep the earlier proposed recovery of duration in `q-conversion-settlement`. A change in the rule does not heal a missed season or prove a maintenance shortfall has been closed. Do not replace that question again with the new question of scheduling.
+
+A possible scope-limited architecture feedback proposal to `th_maintenance` is: "In the later-Book working development, the Book 24 craft-marks demonstrate learned capability, not a promise of future labour. Keep work availability, actual completion and the grounds of assignment distinct in the Long Return preparation." A possible local Book note is: "A proposed scheduling attempt reveals a shortfall even after recognising trained people. A counted apprentice learns another repair under supervision; the earlier work delay remains." Both are new advisory text, not applied owner updates. The existing Series nodes `eng_ledger`, `th_maintenance`, `str_long_return`, `inst_lineage_crews`, `rx_belonging` and `rx_consequence` already give adequate anchors for further investigation. No new graph node, compulsory ontology or question identity is warranted by this single contextual continuation.
+
+### Methodological result and next independent responsibility
+
+This episode exercised two successive acts of creative construction in the active chat agent. The first made a proposed conflict less ideological and more practical; the second shifted from comparing moral standings to substituting resources under a common physical task. It changed the retained proposal and the question asked of the next scene. That is the warranted contextual demonstration of reflective methodological development, not an independent measure of model performance or proof of an adaptive runtime.
+
+The earlier #665 study and this continuation offer complementary examples: a narrowing can lose the temporal creative purpose, and a concrete scene can expose an unexamined prerequisite that changes the appropriate method. Carry the distinction in the existing [agent bridge](../../agents/studio-architecture-bridge.md#reflective-methodological-development). Do not turn it into a mandatory critique stage, general-purpose reasoning store, automated method selector or claim of background autonomy. Further creative work can proceed from existing retained records; use actual owners when available and retain the separate runtime claim ceiling. The next high-value continuation is to explore the Compact's later offer against the now-distinguished craft and labour conditions, if supported by its recorded context, rather than to decide the finale or continue inventing administrative machinery.
+
+Qualification is deferred, not satisfied. PR #662 at `4505cb5eb26717ce6e5b986f99702803a23f5c33` and PR #664 at `8bac42b6966a8c28c141812b90bcb1e00480bc74` remain separate code-bearing drafts. Their L1/L2 and combined owner/agent journey remain outstanding; this documentation changes none of their source or required evidence. No canonical narrative decisions, independent reader judgment or actual Auteur owner invocation were made in this increment.
