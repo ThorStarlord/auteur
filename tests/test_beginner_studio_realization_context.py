@@ -537,3 +537,30 @@ def test_creative_goal_cli_and_http_equivalence(tmp_path, capsys):
         server.stop()
         thread.join(timeout=2)
         assert not thread.is_alive()
+
+
+def test_goal_origin_does_not_rebind_to_a_different_valid_request(tmp_path):
+    store, _ = seeded(tmp_path)
+    first = prepare_realization(store, ["eng_ledger"], creative_goal="First aim.")
+    ready = complete_realization(store, respond(first, scene([], version=1)))
+    sha = ready["candidate_request_sha256"]
+    second = prepare_realization(store, ["eng_ledger"], creative_goal="Different aim.")
+    root = store.directory / "realization" / "requests"
+    (root / sha / "request.json").write_bytes(
+        (root / second["request"]["request_sha256"] / "request.json").read_bytes(),
+    )
+    assert realization_proposal_source(store, sha) is None
+    with pytest.raises(ValueError, match="goal request identity"):
+        prepare_realization(store, ["eng_ledger"], "Continue.")
+
+
+def test_response_only_v1_origin_does_not_invent_a_creative_goal(tmp_path):
+    store, _ = seeded(tmp_path)
+    first = prepare_realization(store, ["eng_ledger"])
+    ready = complete_realization(store, respond(first, scene([], version=1)))
+    sha = ready["candidate_request_sha256"]
+    path = store.directory / "realization" / "requests" / sha / "request.json"
+    path.unlink()
+    source = realization_proposal_source(store, sha)
+    assert source["request_sha256"] == sha
+    assert "creative_goal" not in source

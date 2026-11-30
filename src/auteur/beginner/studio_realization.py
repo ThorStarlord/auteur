@@ -360,7 +360,14 @@ def realization_proposal_source(store: CanvasStore, request_sha256: str) -> dict
         candidate = model.model_validate_json(response["text"])
         origin = {"request_sha256": request_sha256}
         context = _recorded_context(store, origin) if contextual else None
-        goal = _recorded_goal(store, origin)
+        try:
+            goal = _recorded_goal(store, origin)
+        except FileNotFoundError:
+            if contextual:
+                raise
+            # Historical v1 origins were readable from their response alone.
+            # No missing request can establish a creative goal.
+            goal = None
         if contextual and context is None:
             return None
     except (OSError, KeyError, TypeError, ValueError):
@@ -380,8 +387,11 @@ def realization_proposal_source(store: CanvasStore, request_sha256: str) -> dict
 
 
 def _recorded_goal(store: CanvasStore, current: dict) -> str | None:
-    request = load_host_agent_request(_root(store) / "requests" / current["request_sha256"] / "request.json")
-    return json.loads(request.user).get("creative_goal")
+    sha = current["request_sha256"]
+    request = load_host_agent_request(_root(store) / "requests" / sha / "request.json")
+    if request.role != "studio_realization" or request.request_sha256 != sha:
+        raise ValueError("creative goal request identity does not match its recorded origin")
+    return _resolve_creative_goal(json.loads(request.user).get("creative_goal"), None)
 
 
 def _recorded_context(store: CanvasStore, current: dict) -> dict | None:
