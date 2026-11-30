@@ -258,3 +258,150 @@ This episode exercised two successive acts of creative construction in the activ
 The earlier #665 study and this continuation offer complementary examples: a narrowing can lose the temporal creative purpose, and a concrete scene can expose an unexamined prerequisite that changes the appropriate method. Carry the distinction in the existing [agent bridge](../../agents/studio-architecture-bridge.md#reflective-methodological-development). Do not turn it into a mandatory critique stage, general-purpose reasoning store, automated method selector or claim of background autonomy. Further creative work can proceed from existing retained records; use actual owners when available and retain the separate runtime claim ceiling. The next high-value continuation is to explore the Compact's later offer against the now-distinguished craft and labour conditions, if supported by its recorded context, rather than to decide the finale or continue inventing administrative machinery.
 
 Qualification is deferred, not satisfied. PR #662 at `4505cb5eb26717ce6e5b986f99702803a23f5c33` and PR #664 at `8bac42b6966a8c28c141812b90bcb1e00480bc74` remain separate code-bearing drafts. Their L1/L2 and combined owner/agent journey remain outstanding; this documentation changes none of their source or required evidence. No canonical narrative decisions, independent reader judgment or actual Auteur owner invocation were made in this increment.
+
+
+## 8. Sustained creative development — The Road to the Mill
+
+Standing: new same-agent contextual continuation, November 30, on main `48b0440d9d3e19fa1ecf95916a5967c1b1767d3d`. It is a proposed narrative trajectory and craft assessment, not an actual Studio synthesis answer or a revision of any Working Book. All scenes, incidental roles, dialogue, placements and new relationships are provisional. This increment uses the preceding construction rather than starting another unrelated demonstration.
+
+### Recover the horizon without inventing progress
+
+The retained Book 24 artifact's `later-oona-offer` says Oona's standing offer meets a valley with some hands of its own before the Book 27–29 bid. Its `agent-mill-compact` describes hired lowland labour offered in exchange for credit against the Compact's draw; `dec-compact-settlement` leaves the offer open. The [working Series revision](../narrative-opportunity-discovery-20261126/development/revised-candidate-unedited.json) records the Compact's commercial interests (`inst_mill_compact`), the separation of its purchased draw from return labour, the Book 27–29 bid, and the Long Return's labour and routing requirements (`str_long_return`). Its `q-hesper-motive` asks whether Hesper's motivation is independent of the author's desired sustainability of the Turn. It is worth treating that as a live artistic problem rather than solving another abstract labour-accounting puzzle.
+
+There is a tempting false continuation. The retained [Book 25 artifact](../narrative-reference-stewardship-20261127/reproduce/exercise-a/book25-current-record.json) (blob `8d4aba568e2dfdd7720b8ef6e8f81858b01fbdf6`) repeats the Book 24 choice and the blind-spot consequence. Its function actually starts "Book 24 is where the Long Return's labour gap is first met by people rather than by a schedule." The [reference-stewardship evaluation](../narrative-reference-stewardship-20261127/EVALUATION.md) explicitly reports identical conversion-question engagement in the two records. Its Book 25 reconciliation was scripted study setup; a genuine association was then recorded through the Book owner. Those are evidence of reference stewardship, not two independent narrative occurrences of the crew's first formation. The artifact is also not a wrapper with its own request SHA. Do not invent a second craft-mark invention or call this proposed bridge an existing Book 25 episode. Read it as an additional historical view, not as a source of new story chronology. Retain the earlier hours-column conditional from the Book 24 configuration separately; the older Book 25 text does not by itself disprove it.
+
+The [earlier synthesis](../creative-portfolio-20261128/spring-ledger-handoff/served/result-handoff-synthesis.json) proposed connecting settlement and training. Section 7 developed a different problem, the difference between capability and future availability. This increment asks how a genuine offer from outside the valley could change that situation without making the Compact a convenient rescuer or turning Hesper into the author's ideal administrator.
+
+### Cycle 1 — the offer in the work itself
+
+Three directions deserve a real choice:
+- A direct exchange of grain-labour for draw could give a clear political payoff, but staging it as a completed agreement would decide the reserved settlement.
+- An ideological confrontation between Hesper and Oona could clarify gift versus contract, but it risks repeating earlier debates without changing anyone's practical possibilities.
+- A bounded trial of distinct tasks, with no settlement yet, can let each side discover what the other is actually capable of doing. Select this contextual branch. It makes commercial self-interest and existing valley skill both consequential, and gives the scene an independent end.
+
+*Scene I, proposed around the opening of the Book 27–29 bid. Assume the parties agree to inspect a possible division of work, not to credit work against draw. Oona's actual authority, terms of any trial, hired labour's skill and the location are new proposals, not recorded facts.*
+
+At the foot of the rise, the cart stood with its wheels sunk into old ruts. The stones for the channel were laid out in rows above it.
+
+"How many men?" Idrun asked.
+
+Oona unfolded a small sheet. "Enough to move those stones before the weather turns."
+
+"How many can lay them?"
+
+Oona looked up the rise. "I didn't offer to rebuild your channel."
+
+Ysa walked down to the cart and ran her hand along the wheel. The driver had brought a short length of rope and two pieces of wood cut to fit the ground under the axle.
+
+"We would have carried them up one at a time," Ysa said.
+
+"Then you would have spent your morning carrying stones," Oona replied. "I am offering to buy you that morning."
+
+The driver knelt to fit a piece under the wheel. Hesper went to help and nearly put her fingers where the wood would turn.
+
+"Not there," he said, moving her hand.
+
+By the time the cart stood level, Ysa had walked the channel again. She came back with a different list: which stones she needed, and which could stay at the foot of the hill.
+
+Oona folded the first sheet and held out the new one.
+
+"Find out what you need. Then we can talk about who pays."
+
+The offer had not been accepted. The stones had not moved uphill. But for the first time Idrun could see a way of spending Ysa's morning on the work for which she was needed.
+
+### Reflection — the missing resource is not always another skilled hand
+
+The section 7 substitution distinguished skill from willingness. Scene I exposes a limitation of that frame: a differently skilled person need not replace the trained repairer. Transport, preparation or other independently useful work could release some of a repairer's time. This is a candidate complementarity, not a measured labour gain. It depends on access, suitability, the actual sequence of work, and whether supervision or coordination consumes the released time. The driver has an independent skill, not a deficiency waiting for a valley teacher to correct.
+
+The earlier proposal that Compact labour could count toward the Right's training condition is therefore too narrow as a default. A legitimate contribution might be valuable without training for the Right at all; training, legal credit and actual work can overlap but neither entails the others. For the next act, switch from institutional comparison to **character reciprocity**: can Hesper recognize a useful paid contribution, and choose to learn from the person making it, without converting either of them into a proponent of the Turn?
+
+### Cycle 2 — independent motives and a change of relationship
+
+*Scene II, after the inspection, before any settlement. The unnamed driver is an invented study role. The cart repair and Hesper's reasons are local proposals. No payment, Compact draw credit or obligation is asserted beyond the possible work under discussion.*
+
+Hesper followed the driver down to the bend where the road narrowed.
+
+"Will you come back to learn the stonework?" she asked.
+
+He laughed a little. "I have carts to drive."
+
+She had been thinking of him as another pair of hands on the channel. He stopped where a little stream crossed the road and showed her a place where two wheels had cut the bank apart.
+
+"In winter I go the long way round. By the time I get home, the little ones are asleep."
+
+Hesper looked back towards the valley. There was no mark for that place on Ysa's stones.
+
+"Show me how you got the cart out."
+
+He picked up a branch and drew a wheel in the mud. She tried to put the prop where she remembered it, then moved it when he pointed to the slope.
+
+When she came home Idrun was still at her table.
+
+"Did he say he would come and learn?"
+
+"No."
+
+"Then what have you been doing?"
+
+Hesper set a crooked little piece of wood beside the papers. "Learning."
+
+She took it back before her grandmother could write anything down.
+
+The relationship has moved, without a settlement or a new law. The driver has a life and opportunity cost outside the valley. Hesper's choice is not simply to recruit another useful worker. She values a skill and a relationship not selected by the valley's maintenance plan. Her refusal of the tally is still capable of irritating Idrun; her curiosity does not need to be rewarded by restored household draw. The scene does not prove Hesper's motive independent of author preference, but it gives the author a concrete alternative to judging her only by labour she supplies.
+
+There is a risk of idealization: teaching and learning can become the easy reconciliation of class and institutional conflict. The driver may not return, and Hesper's new knowledge cannot move all the stones. Keep the scene's exchange small and reciprocal; do not use it to imply consent to future work or an alliance.
+
+### Cycle 3 — a payoff with and without the final convergence
+
+A later scene could make the learned skill consequential without manufacturing a new plot mechanism. The initially tempting payoff is that the driver returns in Book 30 as a newly trained channel worker. That would erase his own stated desire and would assume the Compact settlement, availability and a training interval that the record leaves open. Choose a more economical payoff: a cart is delayed at an approach to the channel; Hesper recognizes a safe way of arranging assistance from her earlier lesson, while Ysa's other work remains incomplete. This needs neither the driver's return nor a permanent collective agreement. It can occur in a later pre-finale Book as a small local closure.
+
+*Scene III, proposed after Scene II, before the Long Return. The cart, its load, the exact terrain and the encounter are invented. No hydraulic result, route for the surge or success of the overall repair is implied.*
+
+They found the wheel in the same sort of rut.
+
+Hesper recognized the way the cart leaned. She went to the wall for two pieces of wood and asked the people beside her to wait until she had found a place where they would hold.
+
+One of the younger children was already tugging at the rope.
+
+"Not yet," she said.
+
+It took more hands than she had expected. When at last the cart moved onto the stones of the road, a woman from the upper terrace took the rope from the child and laughed.
+
+"Who taught you that?"
+
+"A man who wanted to be home before dark."
+
+The woman looked at the hill. "Then let's get this one home."
+
+They took the cart as far as the terrace. Hesper left it there with the woman and went back down to find Ysa. The missing work at the bend was still on the list.
+
+This payoff is not a claim of skilled competence from a single lesson: Hesper remembers a principle and asks others to help, and the work is small. It is an echo of section 7's blank schedule, but changes its emotional significance. The valley can learn from outsiders rather than merely deciding whether to admit them. One obstacle is removed, another remains. Earlier and later scenes remain meaningful if the author eventually refuses the Compact's proposal or changes the finale entirely.
+
+### Whole-trajectory synthesis and decision boundaries
+
+This is a contextual application of the existing synthesis responsibilities, not JSON submitted to the synthesis owner. The baseline is the same for all arms; no actual Book placement is inferred from an element's Book number.
+
+| Stage / proposed placement | Enabling condition | Local change and standalone value | Relation to the culmination |
+| --- | --- | --- | --- |
+| Retained Book 24 study record | Provisional craft-marks and a remaining labour gap | Recognition of trained outsiders, not a settlement | Preparation: knowledge of capability may help all three alternatives. |
+| Section 7, after recognition and before the bid; precise Book open | A genuine repair task and a missing trained worker | The cohort learns that ability and availability differ; a deferred job has its own cost | Preparation, not proof of the required labour. |
+| Scene I, proposed range 27–29 | An invitation to inspect the standing offer; no binding credit | The parties identify different useful kinds of work; Oona has a reason to bargain | Proposed complementarity, contingent on real work and terms. |
+| Scene II, after Scene I | An encounter with an independently skilled outsider | Hesper learns for a reason beyond recruitment; the driver's own life remains visible | Thematic enrichment; no settlement or recruitment prerequisite. |
+| Scene III, after Scene II and before the pulse | An opportunity to use remembered knowledge with suitable assistance | One local task succeeds while a maintenance gap persists | Thematic/possible practical preparation, not the physical culmination. |
+| Book 30, recorded horizon but open outcome | Actual timely return labour and a routing schedule, among other unresolved conditions | Not developed or selected here | The recorded physical conditions cannot be replaced by thematic resolution. |
+
+Counterfactuals that materially alter the path:
+- If the Compact refuses the settlement, the inspection and reciprocal learning can still occur if the people meet on independently agreed terms; the contractual labour route is unavailable. The driver need not return.
+- If the hired workers already have relevant channel skill, a direct contribution may be possible; do not invent that skill or assume it is available merely because the offer mentions labour.
+- If transport or preparation costs consume all the time gained, the complementarity fails. The local relationship and knowledge exchange can remain worthwhile.
+- Under A, B or C, actual sufficient labour must be established separately. B's grain-labour arrangement and C's activation remain conditional. No particular agreement, training criterion, gauge threshold, cistern capacity, surge route, loss, authorial stance or finale follows from the three scenes.
+
+The selected development is the reciprocal-competence trajectory, not the settlement. It leaves open whether the craft-mark is later used for paid labour, whether it changes the Right, and whether any of these proposals enter Books 27–29. A useful scoped proposal to the existing `th_maintenance` and `inst_mill_compact` concerns would be: "Investigate different kinds of work that enable channel repair, without treating paid transport, learned craft, available labour and contractual draw credit as equivalents. Let the lowland contribution have a local human consequence before it has a settlement consequence." To `rx_belonging` and `q-hesper-motive`: "Test belonging through reciprocal learning in a scene that can matter without the participant joining the Turn." These are new advisory proposals, not changes to the Series graph.
+
+### Capability assimilation — use what already exists
+
+The actual canonical [synthesis owner](../../../src/auteur/beginner/studio_architecture_synthesis.py) already provides `coverage.same_text_elsewhere` in its bounded evidence packet, and the existing [synthesis regression](../../../tests/test_architecture_synthesis.py) tests repeated-text reporting from both sides. The owner also supports recorded/inferred/proposed stage bases, prospective placement, relation kinds distinguishing prerequisites from preparation and thematic dependence, alternative paths and a named culmination's standalone value. Do not add duplicate identity machinery, a new trajectory owner, or change its prompt merely because the contextual exercise rediscovered why these distinctions matter.
+
+A concrete agent-level assimilation is added to the [Studio bridge](../../agents/studio-architecture-bridge.md#sustaining-a-creative-trajectory): carry local achievements, retained costs, conditional future value and actors' independent aims from one construction to the next. Use the existing synthesis owner when the actual packet can represent the selected developments; check its coverage and do not force the contextual source into the owner's evidence IDs. The next useful product qualification, when execution is possible, is to use these existing capacities on a fresh actual multi-development synthesis and compare its construction against this weaker contextual baseline. Only a demonstrated representational or handoff failure warrants new executable implementation. No such failure was established by this episode.
+
+The bounded mission has moved through a concrete bid, reflective discovery of complementarity, reciprocal character development, and a later local payoff. This is evidence of sustained contextual creative work by the current assistant across multiple cycles, not proof of autonomous product execution, independent reader effect, an authentic synthesis response, or acceptance of any story detail. The retained #662 and #664 product drafts are unaffected. Stop this specimen here: additional scenes that merely restate the labour distinctions have diminishing creative value. A distinct narrative specimen, or a genuine owner execution, would now supply more transferable evidence than a fourth retelling of this same mechanism.
