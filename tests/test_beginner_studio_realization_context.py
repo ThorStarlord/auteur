@@ -228,3 +228,121 @@ def test_cli_and_http_prepare_carry_the_same_sources(tmp_path, capsys):
         server.stop()
         thread.join(timeout=2)
         assert not thread.is_alive()
+
+
+def prepare_inquiry_alternative(store):
+    from auteur.beginner.studio_architecture import _candidate
+    from auteur.beginner.studio_architecture_inquiry import (
+        complete_architecture_inquiry, prepare_architecture_inquiry,
+    )
+
+    pending = prepare_architecture_inquiry(store, {
+        "version": 1, "canvas_id": store.canvas_id, "target": "current", "operation": "explain",
+        "expected_candidate_request_sha256": _candidate(store)["request_sha256"],
+        "anchors": [{"kind": "node", "id": "eng_ledger"}],
+        "author_text": "Can a gift change the ledger without making its recipient owe repayment?",
+    })
+    body = {
+        "schema_version": 1, "analysis": "A gift can be recorded separately from an obligation.",
+        "hypotheses": [{"title": "An unowed gift", "description": "The receiver may decline a return gift."}],
+        "uncertainties": ["Whether the ledger's keeper recognizes the gift."],
+    }
+    complete_architecture_inquiry(store, respond(pending, body))
+    return pending["request"]["request_sha256"] + "#h1"
+
+
+def test_inquiry_alternative_is_an_explicit_source_with_exact_intent(tmp_path):
+    store, _ = seeded(tmp_path)
+    ref = prepare_inquiry_alternative(store)
+    pending = prepare_realization(store, ["eng_ledger"], inquiry_refs=[ref])
+    context = packet(pending)
+    (row,) = context["sources"]
+    assert row["kind"] == "inquiry_alternative"
+    assert row["authority"] == "noncanonical_creative_alternative"
+    assert row["ref"] == "inquiry_alternative:" + ref
+    assert row["alternative"]["title"] == "An unowed gift"
+    assert row["intent_as_read"]["author_text"].startswith("Can a gift")
+    assert len(row["result_view_sha256"]) == len(row["response_view_sha256"]) == 64
+    assert "preserve the" in pending["request"]["system"]
+    assert "deliberation_as_read" in pending["request"]["system"]
+    with pytest.raises(ValueError, match="cover each selected supplementary"):
+        complete_realization(store, respond(pending, scene([])))
+    ready = complete_realization(store, respond(pending, scene([row["ref"]])))
+    assert ready["candidate_creative_context"] == context
+    assert realization_proposal_source(store, ready["candidate_request_sha256"])["creative_context"] == context
+    revision = prepare_realization(store, ["eng_ledger"], "Develop the same gift.")
+    assert packet(revision) == context
+    cleared = prepare_realization(store, ["eng_ledger"], "Explore independently.", inquiry_refs=[])
+    assert packet(cleared)["sources"] == []
+    assert "inquiry_refs" not in packet(cleared)
+    assert "schema_version:2" in cleared["request"]["system"]
+
+
+def test_inquiry_selection_is_bounded_and_rejects_missing_results(tmp_path):
+    store, _ = seeded(tmp_path)
+    ref = prepare_inquiry_alternative(store)
+    with pytest.raises(ValueError, match="at most one"):
+        prepare_realization(store, inquiry_refs=[ref, ref.split("#")[0] + "#h2"])
+    with pytest.raises(ValueError, match="request-sha256#hypothesis-id"):
+        prepare_realization(store, inquiry_refs=["../not-a-ref"])
+    with pytest.raises(ValueError, match="no completed result"):
+        prepare_realization(store, inquiry_refs=["0" * 64 + "#h1"])
+    with pytest.raises(ValueError, match="selected hypothesis does not exist"):
+        prepare_realization(store, inquiry_refs=[ref.split("#")[0] + "#h2"])
+    assert project_realization(store)["status"] == "not_started"
+
+
+def test_changed_inquiry_makes_pending_realization_stale(tmp_path):
+    store, _ = seeded(tmp_path)
+    ref = prepare_inquiry_alternative(store)
+    pending = prepare_realization(store, ["eng_ledger"], inquiry_refs=[ref])
+    folder = store.directory / "architecture" / "inquiries" / "requests" / ref.split("#")[0]
+    saved = json.loads((folder / "result.json").read_text(encoding="utf-8"))
+    saved["hypotheses"][0]["description"] = "A different possibility."
+    (folder / "result.json").write_text(json.dumps(saved), encoding="utf-8")
+    with pytest.raises(BeginnerConcurrencyError, match="creative_context"):
+        complete_realization(store, respond(pending, scene(["inquiry_alternative:" + ref])))
+    assert (store.directory / "realization" / "requests" / pending["request"]["request_sha256"]
+            / "stale_response.json").exists()
+
+
+def test_superseded_inquiry_cannot_be_rebound_by_id(tmp_path):
+    from auteur.beginner.studio_architecture import _candidate
+    from test_series_working_book_architecture import revise_series
+
+    store, _ = seeded(tmp_path)
+    ref = prepare_inquiry_alternative(store)
+    pending = prepare_realization(store, ["eng_ledger"], inquiry_refs=[ref])
+    complete_realization(store, respond(pending, scene(["inquiry_alternative:" + ref])))
+    candidate = _candidate(store)["candidate"]
+    candidate["summary"] += " A different working interpretation."
+    revise_series(store, candidate)
+    assert project_realization(store)["status"] == "stale"
+    with pytest.raises(ValueError, match="historical"):
+        prepare_realization(store, ["eng_ledger"], inquiry_refs=[ref])
+    assert realization_proposal_source(store, pending["request"]["request_sha256"])["creative_context"] == packet(pending)
+
+
+def test_inquiry_cli_and_http_selection_equivalence(tmp_path, capsys):
+    store, _ = seeded(tmp_path)
+    ref = prepare_inquiry_alternative(store)
+    assert main(["--project", str(tmp_path), "--canvas", store.canvas_id, "prepare",
+                 "--focus", "eng_ledger", "--inquiry-ref", ref]) == 0
+    cli = json.loads(capsys.readouterr().out)
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    try:
+        req = Request(
+            f"http://127.0.0.1:{server.port}/api/beginner/studio/canvases/{store.canvas_id}/realization/prepare",
+            data=json.dumps({"focus_ids": ["eng_ledger"], "inquiry_refs": [ref]}).encode("utf-8"),
+            headers={"Content-Type": "application/json"}, method="POST",
+        )
+        with urlopen(req, timeout=10) as response:
+            assert response.status == 202
+            http = json.load(response)
+        assert packet(http) == packet(cli)
+        assert http["request"]["request_sha256"] == cli["request"]["request_sha256"]
+    finally:
+        server.stop()
+        thread.join(timeout=2)
+        assert not thread.is_alive()

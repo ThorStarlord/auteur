@@ -823,6 +823,7 @@ class _RequestHandler(BaseHTTPRequestHandler):
                             payload.get("anchors"),
                             creative_refs=payload.get("creative_refs"),
                             book_element_refs=payload.get("book_element_refs"),
+                            inquiry_refs=payload.get("inquiry_refs"),
                         )
                         self._send_json(202, result)
                     elif parts[6] == "apply":

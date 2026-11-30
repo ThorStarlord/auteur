@@ -1,6 +1,6 @@
 """Selected noncanonical creative sources for Studio Story Realization.
 
-The respective Series owners resolve and qualify their own records. This module
+The respective Series and inquiry owners resolve and qualify their own records. This module
 only selects and qualifies the context of a realization request; it owns no
 narrative record or acceptance path.
 """
@@ -20,11 +20,17 @@ def _selection(value: list[str], name: str) -> list[str]:
     return sorted(value)
 
 
-def context_packet(store: CanvasStore, creative_refs: list[str], book_element_refs: list[str]) -> dict:
+def context_packet(
+    store: CanvasStore, creative_refs: list[str], book_element_refs: list[str],
+    inquiry_refs: list[str] | None = None,
+) -> dict:
     """Resolve explicitly selected sources. The stable packet is also the freshness input."""
     creative = _selection(creative_refs, "creative_refs")
     books = _selection(book_element_refs, "book_element_refs")
-    if len(creative) + len(books) > _MAX_CONTEXT_REFS:
+    inquiries = _selection([] if inquiry_refs is None else inquiry_refs, "inquiry_refs")
+    if len(inquiries) > 1:
+        raise ValueError("select at most one completed inquiry alternative")
+    if len(creative) + len(books) + len(inquiries) > _MAX_CONTEXT_REFS:
         raise ValueError("select at most twelve supplementary realization references")
     sources: list[dict] = []
     # Lazy imports keep the existing architecture/Series/Studio import direction.
@@ -40,12 +46,19 @@ def context_packet(store: CanvasStore, creative_refs: list[str], book_element_re
         from auteur.series.working_book_architecture import realization_book_elements
 
         sources.extend(realization_book_elements(store, tuple(books)))
-    return {"format": 1, "creative_refs": creative, "book_element_refs": books, "sources": sources}
+    if inquiries:
+        from .studio_architecture_inquiry import realization_inquiry_alternative
+
+        sources.append(realization_inquiry_alternative(store, inquiries[0]))
+    # Keep the exact earlier packet shape when no inquiry is selected.
+    return {"format": 1, "creative_refs": creative, "book_element_refs": books, "sources": sources,
+            **({"inquiry_refs": inquiries} if inquiries else {})}
 
 
 def select_context(
     store: CanvasStore, previous: dict | None,
     creative_refs: list[str] | None, book_element_refs: list[str] | None,
+    inquiry_refs: list[str] | None = None,
 ) -> dict | None:
     """A revision keeps its selected source groups unless the caller explicitly replaces them.
 
@@ -55,9 +68,11 @@ def select_context(
     old = previous or {"creative_refs": [], "book_element_refs": [], "sources": []}
     creative = old["creative_refs"] if creative_refs is None else creative_refs
     books = old["book_element_refs"] if book_element_refs is None else book_element_refs
-    packet = context_packet(store, creative, books)
+    inquiries = old.get("inquiry_refs", []) if inquiry_refs is None else inquiry_refs
+    packet = context_packet(store, creative, books, inquiries)
     if previous is not None:
-        for supplied, kind in ((creative_refs, "creative_proposal"), (book_element_refs, "book_element")):
+        for supplied, kind in ((creative_refs, "creative_proposal"), (book_element_refs, "book_element"),
+                               (inquiry_refs, "inquiry_alternative")):
             if supplied is not None:
                 continue
             before = [row for row in old["sources"] if row["kind"] == kind]
@@ -65,5 +80,5 @@ def select_context(
             if before != after:
                 raise ValueError(f"retained {kind} context changed; explicitly reselect it before revision")
     # Preserve the original no-context request exactly. A v2 revision may clear
-    # both groups but still needs its explicit v2 response contract.
+    # all groups but still needs its explicit v2 response contract.
     return packet if previous is not None or packet["sources"] else None

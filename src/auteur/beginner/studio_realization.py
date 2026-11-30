@@ -173,6 +173,23 @@ anchor_refs rules still apply. Suggest architecture feedback rather than silentl
 changing the architecture. All results remain provisional working proposals."""
 
 
+_SYSTEM_INQUIRY_CONTEXTUAL = _SYSTEM_CONTEXTUAL.replace(
+    "only selected, source-qualified noncanonical creative proposals or accepted\nworking Book elements.",
+    "selected, source-qualified noncanonical creative proposals, accepted\nworking Book elements, or completed inquiry alternatives.",
+) + """
+
+For an inquiry_alternative, develop the selected alternative as an optional
+creative possibility, not as an answered author question or accepted fact.
+Read intent_as_read and, when supplied, deliberation_as_read: preserve the
+creative purpose and earlier wording, distinguish them from the narrower
+alternative, and retain unresolved questions. The selected interpretation,
+observations and analysis are attributed agent claims. Earlier discovery,
+consequence and deliberation context are historical as read by that inquiry;
+their references do not prove causal relationships or currentness. Explore
+a concrete consequence, and use architecture_feedback to propose repairs or
+transformations only when warranted. Do not canonize the selected answer."""
+
+
 def _root(store: CanvasStore) -> Path:
     return store.directory / "realization"
 
@@ -273,6 +290,7 @@ def _dependencies_changed(
         try:
             fresh_context = context_packet(
                 store, old_context["creative_refs"], old_context["book_element_refs"],
+                old_context.get("inquiry_refs"),
             )
             now["creative_context"] = _digest(fresh_context)
         except (OSError, ValueError, KeyError, TypeError):
@@ -399,6 +417,7 @@ def prepare_realization(
     store: CanvasStore, focus_ids: list[str] | None = None, instruction: str = "",
     anchors: list[dict] | None = None,
     *, creative_refs: list[str] | None = None, book_element_refs: list[str] | None = None,
+    inquiry_refs: list[str] | None = None,
 ) -> dict:
     if not isinstance(instruction, str) or len(instruction) > 4000:
         raise ValueError("realization instruction must be text under 4000 characters")
@@ -419,7 +438,7 @@ def prepare_realization(
             if anchors and architecture else None
         )
         prior_context = _recorded_context(store, current) if previous is not None else None
-        creative_context = select_context(store, prior_context, creative_refs, book_element_refs)
+        creative_context = select_context(store, prior_context, creative_refs, book_element_refs, inquiry_refs)
         context = _source_snapshot(
             store, focus_ids or [], previous, anchors=anchor_views, creative_context=creative_context,
         )
@@ -429,10 +448,12 @@ def prepare_realization(
         sha = _digest(context)
         user = json.dumps({"source": context, "revision_instruction": instruction},
                           sort_keys=True, ensure_ascii=False)
+        system = (_SYSTEM if creative_context is None else _SYSTEM_INQUIRY_CONTEXTUAL
+                  if creative_context.get("inquiry_refs") else _SYSTEM_CONTEXTUAL)
         request = build_host_agent_request(
             candidate_id="realization-" + _digest({"source": sha, "user": user})[:24],
             role="studio_realization",
-            system=_SYSTEM_CONTEXTUAL if creative_context is not None else _SYSTEM, user=user,
+            system=system, user=user,
             settings={"canvas_id": store.canvas_id, "source_sha256": sha,
                       "freshness_format": 3,
                       "dependency_components": dependencies,
@@ -587,6 +608,10 @@ def main(argv: list[str] | None = None) -> int:
     book_selection.add_argument("--book-element-ref", dest="book_element_refs", action="append",
                                 help="Selected working element book-N#id")
     book_selection.add_argument("--clear-book-element-refs", dest="book_element_refs", action="store_const", const=[])
+    inquiry_selection = prepare.add_mutually_exclusive_group()
+    inquiry_selection.add_argument("--inquiry-ref", dest="inquiry_refs", action="append",
+                                   help="Selected completed inquiry request digest#hypothesis-id")
+    inquiry_selection.add_argument("--clear-inquiry-refs", dest="inquiry_refs", action="store_const", const=[])
     prepare.add_argument("--instruction", default="")
     finish = commands.add_parser("complete-file")
     finish.add_argument("--candidate", required=True)
@@ -597,6 +622,7 @@ def main(argv: list[str] | None = None) -> int:
         result = prepare_realization(
             store, args.focus, args.instruction, anchors,
             creative_refs=args.creative_refs, book_element_refs=args.book_element_refs,
+            inquiry_refs=args.inquiry_refs,
         )
     elif args.command == "complete-file":
         pending = project_realization(store)
