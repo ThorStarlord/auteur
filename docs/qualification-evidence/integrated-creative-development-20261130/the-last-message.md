@@ -23,7 +23,7 @@ For the specimen, the clearly depicted trigger is a knowingly false spoken asser
 
 ### The Last Message
 
-The cups had been the easiest things to divide. Ruth wanted the little green one with the chip in its handle, and Mara had wanted it gone for as long as she could remember.
+They had come back to the flat on Saturday, a week after the funeral. The cups had been the easiest things to divide. Ruth wanted the little green one with the chip in its handle, and Mara had wanted it gone for as long as she could remember.
 
 "Don't wrap that one," Ruth said. "I'll have my tea in it."
 
@@ -45,7 +45,7 @@ It was small and purple, near the place where her thumb joined her wrist. She lo
 
 "He was never good at asking," she said.
 
-Mara folded the newspaper twice. She had heard him ask. On Tuesday evening she had listened to the message in the car, and then again outside the front door of her own house. It had been such a small request. She could have made a call before she got out.
+Mara folded the newspaper twice. She had heard him ask. On the Tuesday before he died she had listened to the message in the car, and then again outside the front door of her own house. It had been such a small request. She could have made a call before she got out.
 
 Instead she had sat there listening to the last few seconds of the recording, when he seemed to have forgotten he was still speaking into the phone.
 
@@ -171,7 +171,7 @@ After a little while she reached across the table for the key.
 
 ## 3. Composition assessment: how the dimensions work together
 
-This is a self-assessment against the brief, not an independent reader verdict. The three explicit false assertions are: "No" to whether he asked for Ruth; "But I only listened yesterday"; and "Just that he wanted to know where I'd put his glasses." The recording and Mara's remembered Tuesday listening support their falsity and her knowledge of it. Each is paired with a distinct new bruise on Ruth. The story ends with a truthful admission, an apology, a transferred recording and the requested departure; it supplies no cure, full supernatural explanation, reconciliation or recovery of the lost meeting. The apology is not a fourth false assertion in the selected interior configuration. No unshown trigger class is tested.
+This is a self-assessment against the brief, not an independent reader verdict. The three explicit false assertions are: "No" to whether he asked for Ruth; "But I only listened yesterday"; and "Just that he wanted to know where I'd put his glasses." The Saturday setting, recording and Mara's remembered listening on the Tuesday before her father's death support their falsity and her knowledge of it. Each is paired with a distinct new bruise on Ruth. The story ends with a truthful admission, an apology, a transferred recording and the requested departure; it supplies no cure, full supernatural explanation, reconciliation or recovery of the lost meeting. The apology is not a fourth false assertion in the selected interior configuration. No unshown trigger class is tested.
 
 | Dimension | Particular construction | Interaction and limitation |
 | --- | --- | --- |
