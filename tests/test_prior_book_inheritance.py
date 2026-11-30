@@ -181,3 +181,42 @@ def test_a_develop_request_labels_a_placeholder_source_and_its_claim_is_never_au
     item = book_resume(store, 3)["inherited_provenance"]["items"][0]
     assert item["source_basis"] == "operator_construction_placeholder"
     assert item["author_grounded"] is False
+
+
+def test_accepted_book_reports_changed_inheritance_without_rewriting_its_record(tmp_path):
+    from test_series_working_book_architecture import respond
+
+    store = make_store(tmp_path)
+    develop_book_one(store)
+    pending = book_prepare(store, 2, prior=(1,))
+    artifact = book_artifact(2)
+    artifact["inherited"][0]["refs"].append({"kind": "prior_book_element", "id": "book-1#fn-question"})
+    ready = book_complete(store, 2, respond(pending, artifact))
+    assert ready["inheritance_currentness"]["status"] == "current"
+    path = store.directory / "architecture" / "books" / "2" / "current.json"
+    saved = path.read_bytes()
+
+    # Model an unavailable predecessor; the historical receiving Book remains inspectable.
+    (store.directory / "architecture" / "books" / "1" / "current.json").unlink()
+    projected = wba.book_project(store, 2)
+    resumed = wba.book_resume(store, 2)
+    assert projected["status"] == "ready"
+    assert resumed["freshness"] == "ready"
+    assert projected["inheritance_currentness"] == resumed["inheritance_currentness"]
+    assert projected["inheritance_currentness"]["status"] == "needs_reconsideration"
+    assert projected["inheritance_currentness"]["changed_predecessors"] == [1]
+    assert path.read_bytes() == saved
+
+
+def test_realization_packet_preserves_direct_placeholder_provenance(tmp_path):
+    store = make_store(tmp_path)
+    develop_book_one(store)
+    (row,) = wba.realization_book_elements(store, ("book-1#fn-question",))
+    assert row["authority"] == "accepted_noncanonical_working_record"
+    assert row["realization"] == "not_realized_prose"
+    assert row["ref"] == "book_element:book-1#fn-question"
+    assert any(ref["kind"] == "source_item"
+               and ref["recorded_source_authority"] == "operator_construction_placeholder"
+               for ref in row["direct_refs"])
+    with pytest.raises(ValueError, match="no accepted working Book element"):
+        wba.realization_book_elements(store, ("book-1#not-present",))
