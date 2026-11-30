@@ -25,6 +25,7 @@ from .studio_architecture import (
     _recorded_scene_ids, _source,
 )
 from .studio_architecture_graph_intent import GraphAnchor, resolve_anchors
+from .studio_realization_context import context_packet, select_context
 
 
 class RealizationElement(BaseModel):
@@ -78,6 +79,38 @@ class RealizationCandidate(BaseModel):
         return self
 
 
+class ContextualRealizationElement(RealizationElement):
+    context_refs: list[str] = Field(default_factory=list, max_length=12)
+
+
+class ContextualRealizationCandidate(BaseModel):
+    """Version 2 is used only for explicitly contextual requests.
+
+    Keep the v1 model and its serialized shape unchanged for historical results.
+    """
+    model_config = ConfigDict(extra="forbid", strict=True)
+    schema_version: Literal[2]
+    summary: str = Field(min_length=1, max_length=3000)
+    elements: list[ContextualRealizationElement] = Field(min_length=1, max_length=48)
+    links: list[RealizationLink] = Field(default_factory=list, max_length=120)
+    architecture_feedback: list[ArchitectureFeedback] = Field(default_factory=list, max_length=12)
+    open_questions: list[str] = Field(default_factory=list, max_length=16)
+
+    @model_validator(mode="after")
+    def coherent_candidate(self) -> "ContextualRealizationCandidate":
+        ids = {element.id for element in self.elements}
+        if len(ids) != len(self.elements) or len({link.id for link in self.links}) != len(self.links):
+            raise ValueError("duplicate realization element or link id")
+        if any(edge.source not in ids or edge.target not in ids or edge.source == edge.target
+               for edge in self.links):
+            raise ValueError("realization link references missing or identical elements")
+        if len({item.id for item in self.architecture_feedback}) != len(self.architecture_feedback):
+            raise ValueError("duplicate architecture feedback id")
+        if any(len(set(item.context_refs)) != len(item.context_refs) for item in self.elements):
+            raise ValueError("duplicate supplementary realization reference")
+        return self
+
+
 _SYSTEM = """You are Auteur's STORY REALIZATION agent. Create optional concrete
 fictional elements ONLY when the author requests realization. Use the source-bound
 Narrative Architecture as design guidance, not as a ready-made plot.
@@ -121,6 +154,25 @@ All elements are working proposals. Never accept story Identity, Structure,
 Realization, Expression or relationship state."""
 
 
+_SYSTEM_CONTEXTUAL = _SYSTEM.replace("schema_version:1", "schema_version:2").replace(
+    "architecture_refs,anchor_refs};", "architecture_refs,anchor_refs,context_refs};",
+) + """
+
+Supplementary creative context is in source.creative_context.sources. It contains
+only selected, source-qualified noncanonical creative proposals or accepted
+working Book elements. A Book record is not realized prose. Its attribution,
+epistemic status, direct_refs and recorded identity describe its working basis;
+they do not establish author adoption or transitive authority. Even a creative
+proposal source.label of author-fixed does not adopt the proposal. Develop
+concrete scenes, choices and possible state changes from these materials, retaining
+conditions and unresolved author decisions. For each selected source, make its
+creative significance visible in a concrete element; cite its exact qualified ref
+in context_refs. Do not invent or cite unsupplied context refs. When the list is
+empty, leave context_refs empty. The required architecture_refs and existing
+anchor_refs rules still apply. Suggest architecture feedback rather than silently
+changing the architecture. All results remain provisional working proposals."""
+
+
 def _root(store: CanvasStore) -> Path:
     return store.directory / "realization"
 
@@ -150,6 +202,7 @@ def _anchor_views(candidate: dict, anchors: list[dict]) -> list[dict]:
 def _source_snapshot(
     store: CanvasStore, focus_ids: list[str], previous: dict | None,
     *, source_format: int = 2, anchors: list[dict] | None = None,
+    creative_context: dict | None = None,
 ) -> dict:
     architecture = architecture_current(store)
     if not architecture:
@@ -172,6 +225,8 @@ def _source_snapshot(
     }
     if anchors:
         result["creative_anchors"] = anchors
+    if creative_context is not None:
+        result["creative_context"] = creative_context
     if source_format == 2:
         dropped_items = working["working_items"][12:]
         omitted = working["omitted_working_item_count"] + len(dropped_items)
@@ -213,6 +268,16 @@ def _dependencies_changed(
                             _recorded_scene_ids(recorded))
     except ValueError:
         return ["architecture"]
+    if "creative_context" in source:
+        old_context = source["creative_context"]
+        try:
+            fresh_context = context_packet(
+                store, old_context["creative_refs"], old_context["book_element_refs"],
+            )
+            now["creative_context"] = _digest(fresh_context)
+        except (ValueError, KeyError, TypeError):
+            # A missing or damaged selected source cannot silently rebind a result.
+            now.pop("creative_context", None)
     return [name for name, digest in recorded.items() if now.get(name) != digest]
 
 
@@ -247,15 +312,31 @@ def realization_proposal_source(store: CanvasStore, request_sha256: str) -> dict
     if not response:
         return None
     try:
-        candidate = RealizationCandidate.model_validate_json(response["text"])
-    except (KeyError, TypeError, ValueError):
+        body = json.loads(response["text"])
+        contextual = isinstance(body, dict) and body.get("schema_version") == 2
+        model = ContextualRealizationCandidate if contextual else RealizationCandidate
+        candidate = model.model_validate(body)
+        context = _recorded_context(store, {"request_sha256": request_sha256}) if contextual else None
+        if contextual and context is None:
+            return None
+    except (OSError, KeyError, TypeError, ValueError):
         return None  # a damaged source is reported as unavailable, never guessed at
     return {
         "request_sha256": request_sha256,
         "authority": "noncanonical_working_proposal",
-        "elements": [{"id": item.id, "kind": item.kind, "title": item.title} for item in candidate.elements],
+        "elements": [
+            {"id": item.id, "kind": item.kind, "title": item.title,
+             **({"context_refs": item.context_refs} if isinstance(item, ContextualRealizationElement) else {})}
+            for item in candidate.elements
+        ],
         "links": [link.model_dump(mode="json") for link in candidate.links],
+        **({"creative_context": context} if context is not None else {}),
     }
+
+
+def _recorded_context(store: CanvasStore, current: dict) -> dict | None:
+    request = load_host_agent_request(_root(store) / "requests" / current["request_sha256"] / "request.json")
+    return json.loads(request.user)["source"].get("creative_context")
 
 
 def _built_on_architecture(store: CanvasStore, current: dict | None) -> str | None:
@@ -298,6 +379,7 @@ def project_realization(store: CanvasStore) -> dict:
                 stale = _digest(latest) != current["source_sha256"]
             except ValueError:
                 stale = True
+    context = _recorded_context(store, current) if current else None
     return {
         "status": "review_ready" if review else "awaiting_host_agent" if pending
                   else "stale" if stale else "ready" if current else "not_started",
@@ -308,6 +390,7 @@ def project_realization(store: CanvasStore) -> dict:
         "candidate_request_sha256": current["request_sha256"] if current else None,
         # The exact Architecture response the current candidate was built on, for adoption provenance.
         "candidate_architecture_request_sha256": _built_on_architecture(store, current),
+        **({"candidate_creative_context": context} if context is not None else {}),
         "review": review,
     }
 
@@ -315,6 +398,7 @@ def project_realization(store: CanvasStore) -> dict:
 def prepare_realization(
     store: CanvasStore, focus_ids: list[str] | None = None, instruction: str = "",
     anchors: list[dict] | None = None,
+    *, creative_refs: list[str] | None = None, book_element_refs: list[str] | None = None,
 ) -> dict:
     if not isinstance(instruction, str) or len(instruction) > 4000:
         raise ValueError("realization instruction must be text under 4000 characters")
@@ -334,18 +418,24 @@ def prepare_realization(
             _anchor_views(architecture["candidate"], anchors)
             if anchors and architecture else None
         )
-        context = _source_snapshot(store, focus_ids or [], previous, anchors=anchor_views)
+        prior_context = _recorded_context(store, current) if previous is not None else None
+        creative_context = select_context(store, prior_context, creative_refs, book_element_refs)
+        context = _source_snapshot(
+            store, focus_ids or [], previous, anchors=anchor_views, creative_context=creative_context,
+        )
+        dependencies = _dependencies(store, context["focus_ids"], previous, context.get("creative_anchors"))
+        if creative_context is not None:
+            dependencies["creative_context"] = _digest(creative_context)
         sha = _digest(context)
         user = json.dumps({"source": context, "revision_instruction": instruction},
                           sort_keys=True, ensure_ascii=False)
         request = build_host_agent_request(
             candidate_id="realization-" + _digest({"source": sha, "user": user})[:24],
-            role="studio_realization", system=_SYSTEM, user=user,
+            role="studio_realization",
+            system=_SYSTEM_CONTEXTUAL if creative_context is not None else _SYSTEM, user=user,
             settings={"canvas_id": store.canvas_id, "source_sha256": sha,
                       "freshness_format": 3,
-                      "dependency_components": _dependencies(
-                          store, context["focus_ids"], previous, context.get("creative_anchors"),
-                      ),
+                      "dependency_components": dependencies,
                       "operation": "revise" if instruction.strip() else "develop"},
         )
         path = _root(store)
@@ -355,7 +445,7 @@ def prepare_realization(
     return project_realization(store)
 
 
-def _assert_refs(proposal: RealizationCandidate, source: dict) -> None:
+def _assert_refs(proposal: RealizationCandidate | ContextualRealizationCandidate, source: dict) -> None:
     valid = {node["id"] for node in source["architecture"]["nodes"]}
     if any(ref not in valid for item in proposal.elements for ref in item.architecture_refs):
         raise ValueError("realization elements must link to existing architecture nodes")
@@ -367,6 +457,13 @@ def _assert_refs(proposal: RealizationCandidate, source: dict) -> None:
         raise ValueError("realization elements may only cite supplied creative anchors")
     if any(x.architecture_node_id not in valid for x in proposal.architecture_feedback):
         raise ValueError("architecture feedback must reference an existing architecture node")
+    if isinstance(proposal, ContextualRealizationCandidate):
+        supplied = {row["ref"] for row in source["creative_context"]["sources"]}
+        cited = {ref for item in proposal.elements for ref in item.context_refs}
+        if not cited.issubset(supplied):
+            raise ValueError("realization elements may only cite supplied supplementary context")
+        if not supplied.issubset(cited):
+            raise ValueError("realization elements must cover each selected supplementary context source")
 
 
 def complete_realization(store: CanvasStore, payload: dict) -> dict:
@@ -378,7 +475,9 @@ def complete_realization(store: CanvasStore, payload: dict) -> dict:
         base = _root(store) / "requests" / sha
         request = load_host_agent_request(base / "request.json")
         response = validate_host_agent_response(request, payload)
-        proposal = RealizationCandidate.model_validate_json(response.text)
+        original_source = json.loads(request.user)["source"]
+        model = ContextualRealizationCandidate if "creative_context" in original_source else RealizationCandidate
+        proposal = model.model_validate_json(response.text)
         previous_response = _read(base / "response.json")
         if previous_response:
             if previous_response != response.model_dump():
@@ -387,11 +486,11 @@ def complete_realization(store: CanvasStore, payload: dict) -> dict:
         current = _current(store)
         instruction = json.loads(request.user)["revision_instruction"]
         previous = current["candidate"] if instruction.strip() and current else None
-        original_source = json.loads(request.user)["source"]
         source = _source_snapshot(
             store, original_source["focus_ids"], previous,
             source_format=_source_format(original_source),
             anchors=original_source.get("creative_anchors"),
+            creative_context=original_source.get("creative_context"),
         )
         changed = (_dependencies_changed(store, request.settings, original_source, previous)
                    if request.settings.get("freshness_format") == 3
@@ -403,7 +502,7 @@ def complete_realization(store: CanvasStore, payload: dict) -> dict:
                 if changed == ["working_story"] else
                 "a source this realization depends on changed (" + ", ".join(changed) + "); stale realization retained"
             )
-        _assert_refs(proposal, source)
+        _assert_refs(proposal, original_source if "creative_context" in original_source else source)
         write_host_agent_response(base / "response.json", response)
         candidate = proposal.model_dump(mode="json")
         if instruction.strip():
@@ -411,6 +510,8 @@ def complete_realization(store: CanvasStore, payload: dict) -> dict:
                 "request_sha256": sha, "prior_request_sha256": current["request_sha256"],
                 "source_sha256": request.settings["source_sha256"],
                 "candidate": candidate, "changes": _diff(current["candidate"], candidate),
+                **({"creative_context": original_source["creative_context"]}
+                   if "creative_context" in original_source else {}),
             })
         else:
             _atomic_json_write(_root(store) / "current.json", {
@@ -478,6 +579,14 @@ def main(argv: list[str] | None = None) -> int:
     prepare.add_argument("--focus", action="append", default=[])
     prepare.add_argument("--anchor", action="append", default=[],
                          help="Typed creative anchor, e.g. emotion_target:dread or link:id")
+    creative_selection = prepare.add_mutually_exclusive_group()
+    creative_selection.add_argument("--creative-ref", dest="creative_refs", action="append",
+                                    help="Selected creative proposal set digest#id")
+    creative_selection.add_argument("--clear-creative-refs", dest="creative_refs", action="store_const", const=[])
+    book_selection = prepare.add_mutually_exclusive_group()
+    book_selection.add_argument("--book-element-ref", dest="book_element_refs", action="append",
+                                help="Selected working element book-N#id")
+    book_selection.add_argument("--clear-book-element-refs", dest="book_element_refs", action="store_const", const=[])
     prepare.add_argument("--instruction", default="")
     finish = commands.add_parser("complete-file")
     finish.add_argument("--candidate", required=True)
@@ -485,7 +594,10 @@ def main(argv: list[str] | None = None) -> int:
     store = CanvasStore(Path(args.project), args.canvas)
     if args.command == "prepare":
         anchors = [_parse_anchor_arg(item) for item in args.anchor] if args.anchor else None
-        result = prepare_realization(store, args.focus, args.instruction, anchors)
+        result = prepare_realization(
+            store, args.focus, args.instruction, anchors,
+            creative_refs=args.creative_refs, book_element_refs=args.book_element_refs,
+        )
     elif args.command == "complete-file":
         pending = project_realization(store)
         if pending["status"] != "awaiting_host_agent" or not pending["request"]:
