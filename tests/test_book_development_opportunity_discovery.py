@@ -170,3 +170,74 @@ def test_legacy_no_book_request_preserves_its_instruction_and_contract(tmp_path)
     with pytest.raises(ValueError):
         DiscoveryAnswer.model_validate(answer(schema_version=1))
     assert DevelopmentDiscoveryAnswer.model_validate(answer()).possibilities[0].questions == []
+
+
+def test_development_discovery_can_prompt_an_independent_book_evidence_inquiry(tmp_path):
+    """A valuable v2 possibility is not itself permission to transfer or invent anchors."""
+    from auteur.beginner.studio_architecture import _candidate
+    from auteur.beginner.studio_architecture_inquiry import (
+        complete_architecture_inquiry, prepare_architecture_inquiry, project_architecture_inquiry,
+    )
+    from auteur.series.working_book_architecture import book_element_evidence
+
+    store = seeded(tmp_path)
+    before = _candidate(store)
+    request = prepare(store)
+    discovery_packet = json.loads(request["user"])["discovery_packet"]
+    question = discovery_packet["questions"][0]["id"]
+    supplied = {row["id"]: row for row in focus(request)["elements"]}
+    assert supplied["res-heirs"]["series_refs"] == []
+    assert supplied["cons-return"]["series_refs"] == ["str_long_return"]
+    # Even an explicitly named continuing question does not enable v1 origin transfer.
+    body = answer(ref="cons-return", questions=[question])
+    body["possibilities"][0]["title"] = "An heir can refuse a public reading"
+    body["possibilities"][0]["evidence"][0]["note"] = "The long return depends on reading rights."
+    projection = complete(store, request, body)
+    discovery = projection["discoveries"][0]
+    possibility = discovery["possibilities"][0]
+    origin = {"request_sha256": discovery["request_sha256"], "possibility_id": possibility["id"]}
+    assert possibility["questions"] == [question]
+    assert possibility["status"]["transferable"] is False
+    with pytest.raises(ValueError, match="Advisory Book opportunity"):
+        discovery_origin(store, origin, [question])
+
+    def intent(element_id):
+        evidence = book_element_evidence(store, 2, element_id)
+        return {
+            "version": 1, "canvas_id": store.canvas_id, "target": "current", "operation": "explain",
+            "expected_candidate_request_sha256": before["request_sha256"],
+            "anchors": [{"kind": "node", "id": "str_long_return"}],
+            "author_text": "Could a right to read include refusal without compromising the long return?",
+            "book_evidence": {
+                "book_number": 2, "element_id": element_id,
+                "expected_book_request_sha256": evidence["book_request_sha256"],
+                "expected_element_content_sha256": evidence["element"]["content_sha256"],
+            },
+        }
+
+    # The local resolution may be creatively significant but has no recorded Series anchor.
+    with pytest.raises(ValueError, match="records no reference to a concept"):
+        prepare_architecture_inquiry(store, intent("res-heirs"))
+    assert project_architecture_inquiry(store)["status"] == "not_started"
+
+    # An independent, freshly authorized inquiry can use the recorded consequence instead.
+    pending = prepare_architecture_inquiry(store, intent("cons-return"))
+    submitted = json.loads(pending["request"]["user"])
+    assert "from_discovery" not in submitted
+    assert submitted["book_evidence"]["element"]["id"] == "cons-return"
+    assert submitted["book_evidence"]["element"]["content_sha256"] == supplied["cons-return"]["content_sha256"]
+    answer_body = {
+        "schema_version": 1,
+        "analysis": "Reading can be a right without being an obligation.",
+        "hypotheses": [{"title": "An optional reading", "description": "Another heir may volunteer to read."}],
+        "uncertainties": ["Whether refusing changes eligibility for the return."],
+    }
+    response = build_host_agent_response(
+        HostAgentRequest(**pending["request"]), json.dumps(answer_body), runtime="development-review-test",
+    )
+    finished = complete_architecture_inquiry(store, response.model_dump())
+    assert finished["status"] == "ready"
+    assert finished["result"]["book_evidence"] == submitted["book_evidence"]
+    assert "from_discovery" not in finished["result"]
+    assert _candidate(store) == before
+    assert project_architecture_discoveries(store)["discoveries"][0]["possibilities"][0]["status"]["transferable"] is False
