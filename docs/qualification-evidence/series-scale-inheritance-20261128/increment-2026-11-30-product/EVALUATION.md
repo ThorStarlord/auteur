@@ -64,3 +64,9 @@ Eight new repository test functions (nine parameterized cases) are written, not 
 3. Exercise an actual current inquiry on the Spring Ledger disposable study and realize a selected alternative through the owner (CLI `prepare --inquiry-ref <sha>#h1` or HTTP `inquiry_refs`). The #665 inquiry is historically superseded and cannot be silently reused as current. Keep first response and any refusal; exercise reflection and scoped working revision with an explicit review. Compare the actual result to the earlier contextual scene sketches, without describing either as reader-validated.
 4. Defer additional autonomous orchestration and broad method automation until this handoff and the existing source contracts have been exercised together. No canonical story adoption or release claim.
 
+
+## Explicit creative-goal composition increment
+
+The #669 short-form specimen and the earlier experiential and causal studies motivate an optional first-realization artistic aim. The source implementation adds the narrow goal boundary documented in [design section 16.4](../../../design/2026-11-27-long-horizon-creative-synthesis.md#164-explicit-creative-aim-in-first-realization-and-revision-bounded-composition-increment). It retains the original revision instruction semantics, supports existing v1/v2 responses, keeps selected context pinned, and makes the goal visible on current/origin/review projections. A goal-bearing request alone selects the added composition guidance. The existing owner is still responsible for all request completion and review application. New repository test scenarios use real owners with synthetic host responses; these do not establish artistic quality.
+
+The repository tests, actual owner journey and served qualification have not run in this workspace. Keep the draft open. Qualification and the separately deferred #664 candidate remain outstanding; no merge, canonical adoption, model comparison or autonomous method-selection claim is implied.

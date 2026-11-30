@@ -439,3 +439,101 @@ def test_book_inquiry_realization_feedback_remains_provisional_through_review(tm
     assert realization_proposal_source(store, review["request_sha256"])["creative_context"] == context
     assert _candidate(store) == architecture_before
     assert wba.book_element_evidence(store, 1, "inh-ledger") == evidence
+
+
+def test_initial_creative_goal_is_an_explicit_aim_not_a_revision_or_source(tmp_path):
+    store, _ = seeded(tmp_path)
+    legacy = prepare_realization(store, ["eng_ledger"])
+    assert "creative_goal" not in json.loads(legacy["request"]["user"])
+    cleared = prepare_realization(store, ["eng_ledger"], creative_goal="")
+    assert cleared["request"]["request_sha256"] == legacy["request"]["request_sha256"]
+    goal = "Explore dread through two renderings of the same event; keep the mechanism open."
+    pending = prepare_realization(store, ["eng_ledger"], creative_goal=goal)
+    user = json.loads(pending["request"]["user"])
+    assert user["creative_goal"] == goal
+    assert user["revision_instruction"] == ""
+    assert "creative_context" not in user["source"]
+    assert pending["request"]["settings"]["operation"] == "develop"
+    assert pending["request"]["request_sha256"] != legacy["request"]["request_sha256"]
+    assert "The explicit creative_goal" in pending["request"]["system"]
+    assert "observed" in pending["request"]["system"]
+    ready = complete_realization(store, respond(pending, scene([], version=1)))
+    assert ready["status"] == "ready"
+    assert ready["candidate_creative_goal"] == goal
+    assert ready["candidate"]["schema_version"] == 1
+    assert realization_proposal_source(store, ready["candidate_request_sha256"])["creative_goal"] == goal
+
+
+@pytest.mark.parametrize("bad", [True, [], {}, "   ", "x" * 4001])
+def test_invalid_creative_goal_creates_no_request(tmp_path, bad):
+    store, _ = seeded(tmp_path)
+    with pytest.raises(ValueError, match="creative goal"):
+        prepare_realization(store, ["eng_ledger"], creative_goal=bad)
+    assert project_realization(store)["status"] == "not_started"
+
+
+def test_goal_survives_contextual_revision_until_explicitly_changed(tmp_path):
+    from auteur.beginner.studio_architecture import _candidate
+
+    store, _ = seeded(tmp_path)
+    architecture = _candidate(store)
+    ref = prepare_inquiry_alternative(store)
+    goal = "Test a costly refusal without making belonging contingent on repayment."
+    first = prepare_realization(store, ["eng_ledger"], inquiry_refs=[ref], creative_goal=goal)
+    context = packet(first)
+    (row,) = context["sources"]
+    original = complete_realization(store, respond(first, scene([row["ref"]])))
+    original_sha = original["candidate_request_sha256"]
+    revision = prepare_realization(store, ["eng_ledger"], "Try another concrete encounter.")
+    assert json.loads(revision["request"]["user"])["creative_goal"] == goal
+    assert packet(revision) == context
+    proposed = complete_realization(store, respond(revision, scene([row["ref"]])))
+    assert proposed["candidate_creative_goal"] == goal
+    assert proposed["review"]["creative_goal"] == goal
+    apply_realization_review(store, proposed["review"]["request_sha256"])
+
+    replacement = "Compare the reader's expectations while keeping the same action."
+    revision = prepare_realization(store, ["eng_ledger"], "Change the artistic inquiry.",
+                                   creative_goal=replacement)
+    proposed = complete_realization(store, respond(revision, scene([row["ref"]])))
+    assert proposed["candidate_creative_goal"] == goal
+    assert proposed["review"]["creative_goal"] == replacement
+    updated = apply_realization_review(store, proposed["review"]["request_sha256"])
+    assert updated["candidate_creative_goal"] == replacement
+    revision = prepare_realization(store, ["eng_ledger"], "Develop independently.", creative_goal="")
+    assert "creative_goal" not in json.loads(revision["request"]["user"])
+    assert "The explicit creative_goal" not in revision["request"]["system"]
+    assert packet(revision) == context
+    proposed = complete_realization(store, respond(revision, scene([row["ref"]])))
+    assert proposed["candidate_creative_goal"] == replacement
+    assert proposed["review"]["creative_goal"] is None
+    updated = apply_realization_review(store, proposed["review"]["request_sha256"])
+    assert "candidate_creative_goal" not in updated
+    assert updated["candidate_creative_context"] == context
+    assert realization_proposal_source(store, original_sha)["creative_goal"] == goal
+    assert _candidate(store) == architecture
+
+
+def test_creative_goal_cli_and_http_equivalence(tmp_path, capsys):
+    store, _ = seeded(tmp_path)
+    goal = "Develop a scene that preserves a local cost while changing the reader's understanding."
+    assert main(["--project", str(tmp_path), "--canvas", store.canvas_id, "prepare",
+                 "--focus", "eng_ledger", "--creative-goal", goal]) == 0
+    cli = json.loads(capsys.readouterr().out)
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    try:
+        req = Request(
+            f"http://127.0.0.1:{server.port}/api/beginner/studio/canvases/{store.canvas_id}/realization/prepare",
+            data=json.dumps({"focus_ids": ["eng_ledger"], "creative_goal": goal}).encode("utf-8"),
+            headers={"Content-Type": "application/json"}, method="POST",
+        )
+        with urlopen(req, timeout=10) as response:
+            assert response.status == 202
+            http = json.load(response)
+        assert http["request"]["request_sha256"] == cli["request"]["request_sha256"]
+        assert json.loads(http["request"]["user"])["creative_goal"] == goal
+    finally:
+        server.stop()
+        thread.join(timeout=2)
+        assert not thread.is_alive()

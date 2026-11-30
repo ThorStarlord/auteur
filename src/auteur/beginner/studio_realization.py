@@ -190,6 +190,30 @@ a concrete consequence, and use architecture_feedback to propose repairs or
 transformations only when warranted. Do not canonize the selected answer."""
 
 
+_CREATIVE_GOAL_GUIDANCE = """
+
+The explicit creative_goal is the author's present artistic inquiry or aim,
+not an accepted story fact, supplementary source reference or revision order.
+Honor its exact wording alongside the selected architectural focuses and any
+pinned context. If revising, distinguish the retained creative purpose from the
+specific revision_instruction; identify rather than silently resolve a tension
+between them. Choose the smallest useful creative construction for that aim.
+When relevant, distinguish a changed fictional event from a different rendering
+or reader access to the same event, and develop the causal, emotional, thematic,
+epistemic, relational or aesthetic consequences that actually matter. Do not
+force all dimensions or alternatives, invent prerequisites, or claim observed
+reader effects. Keep the existing authority, source and output rules."""
+
+
+def _resolve_creative_goal(value: str | None, previous: str | None) -> str | None:
+    """Omission retains a revision's aim; empty text explicitly releases it."""
+    if value is None:
+        return previous
+    if not isinstance(value, str) or len(value) > 4000 or (value and not value.strip()):
+        raise ValueError("creative goal must be nonblank text of at most 4000 characters, or empty to clear")
+    return value or None
+
+
 def _root(store: CanvasStore) -> Path:
     return store.directory / "realization"
 
@@ -334,7 +358,9 @@ def realization_proposal_source(store: CanvasStore, request_sha256: str) -> dict
         contextual = isinstance(body, dict) and body.get("schema_version") == 2
         model = ContextualRealizationCandidate if contextual else RealizationCandidate
         candidate = model.model_validate_json(response["text"])
-        context = _recorded_context(store, {"request_sha256": request_sha256}) if contextual else None
+        origin = {"request_sha256": request_sha256}
+        context = _recorded_context(store, origin) if contextual else None
+        goal = _recorded_goal(store, origin)
         if contextual and context is None:
             return None
     except (OSError, KeyError, TypeError, ValueError):
@@ -349,7 +375,13 @@ def realization_proposal_source(store: CanvasStore, request_sha256: str) -> dict
         ],
         "links": [link.model_dump(mode="json") for link in candidate.links],
         **({"creative_context": context} if context is not None else {}),
+        **({"creative_goal": goal} if goal is not None else {}),
     }
+
+
+def _recorded_goal(store: CanvasStore, current: dict) -> str | None:
+    request = load_host_agent_request(_root(store) / "requests" / current["request_sha256"] / "request.json")
+    return json.loads(request.user).get("creative_goal")
 
 
 def _recorded_context(store: CanvasStore, current: dict) -> dict | None:
@@ -398,6 +430,7 @@ def project_realization(store: CanvasStore) -> dict:
             except ValueError:
                 stale = True
     context = _recorded_context(store, current) if current else None
+    goal = _recorded_goal(store, current) if current else None
     return {
         "status": "review_ready" if review else "awaiting_host_agent" if pending
                   else "stale" if stale else "ready" if current else "not_started",
@@ -409,6 +442,7 @@ def project_realization(store: CanvasStore) -> dict:
         # The exact Architecture response the current candidate was built on, for adoption provenance.
         "candidate_architecture_request_sha256": _built_on_architecture(store, current),
         **({"candidate_creative_context": context} if context is not None else {}),
+        **({"candidate_creative_goal": goal} if goal is not None else {}),
         "review": review,
     }
 
@@ -418,6 +452,7 @@ def prepare_realization(
     anchors: list[dict] | None = None,
     *, creative_refs: list[str] | None = None, book_element_refs: list[str] | None = None,
     inquiry_refs: list[str] | None = None,
+    creative_goal: str | None = None,
 ) -> dict:
     if not isinstance(instruction, str) or len(instruction) > 4000:
         raise ValueError("realization instruction must be text under 4000 characters")
@@ -433,6 +468,9 @@ def prepare_realization(
         if instruction.strip() and not current:
             raise ValueError("no existing realization candidate to revise")
         previous = current["candidate"] if instruction.strip() and current else None
+        goal = _resolve_creative_goal(
+            creative_goal, _recorded_goal(store, current) if previous is not None else None,
+        )
         anchor_views = (
             _anchor_views(architecture["candidate"], anchors)
             if anchors and architecture else None
@@ -446,10 +484,14 @@ def prepare_realization(
         if creative_context is not None:
             dependencies["creative_context"] = _digest(creative_context)
         sha = _digest(context)
-        user = json.dumps({"source": context, "revision_instruction": instruction},
-                          sort_keys=True, ensure_ascii=False)
+        user = json.dumps({
+            "source": context, "revision_instruction": instruction,
+            **({"creative_goal": goal} if goal is not None else {}),
+        }, sort_keys=True, ensure_ascii=False)
         system = (_SYSTEM if creative_context is None else _SYSTEM_INQUIRY_CONTEXTUAL
                   if creative_context.get("inquiry_refs") else _SYSTEM_CONTEXTUAL)
+        if goal is not None:
+            system += _CREATIVE_GOAL_GUIDANCE
         request = build_host_agent_request(
             candidate_id="realization-" + _digest({"source": sha, "user": user})[:24],
             role="studio_realization",
@@ -496,7 +538,8 @@ def complete_realization(store: CanvasStore, payload: dict) -> dict:
         base = _root(store) / "requests" / sha
         request = load_host_agent_request(base / "request.json")
         response = validate_host_agent_response(request, payload)
-        original_source = json.loads(request.user)["source"]
+        submitted = json.loads(request.user)
+        original_source = submitted["source"]
         model = ContextualRealizationCandidate if "creative_context" in original_source else RealizationCandidate
         proposal = model.model_validate_json(response.text)
         previous_response = _read(base / "response.json")
@@ -505,7 +548,7 @@ def complete_realization(store: CanvasStore, payload: dict) -> dict:
                 raise BeginnerConcurrencyError("realization request already completed differently")
             return project_realization(store)
         current = _current(store)
-        instruction = json.loads(request.user)["revision_instruction"]
+        instruction = submitted["revision_instruction"]
         previous = current["candidate"] if instruction.strip() and current else None
         source = _source_snapshot(
             store, original_source["focus_ids"], previous,
@@ -533,6 +576,8 @@ def complete_realization(store: CanvasStore, payload: dict) -> dict:
                 "candidate": candidate, "changes": _diff(current["candidate"], candidate),
                 **({"creative_context": original_source["creative_context"]}
                    if "creative_context" in original_source else {}),
+                **({"creative_goal": submitted.get("creative_goal")}
+                   if "creative_goal" in submitted or _recorded_goal(store, current) is not None else {}),
             })
         else:
             _atomic_json_write(_root(store) / "current.json", {
@@ -613,6 +658,8 @@ def main(argv: list[str] | None = None) -> int:
                                    help="Selected completed inquiry request digest#hypothesis-id")
     inquiry_selection.add_argument("--clear-inquiry-refs", dest="inquiry_refs", action="store_const", const=[])
     prepare.add_argument("--instruction", default="")
+    prepare.add_argument("--creative-goal", default=None,
+                         help="Artistic aim for development or revision; empty text clears a retained aim")
     finish = commands.add_parser("complete-file")
     finish.add_argument("--candidate", required=True)
     args = parser.parse_args(argv)
@@ -622,7 +669,7 @@ def main(argv: list[str] | None = None) -> int:
         result = prepare_realization(
             store, args.focus, args.instruction, anchors,
             creative_refs=args.creative_refs, book_element_refs=args.book_element_refs,
-            inquiry_refs=args.inquiry_refs,
+            inquiry_refs=args.inquiry_refs, creative_goal=args.creative_goal,
         )
     elif args.command == "complete-file":
         pending = project_realization(store)
