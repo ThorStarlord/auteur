@@ -1997,7 +1997,7 @@
     function prepareOpportunityRequest(){
       var d=oppState();d.error=null;
       var raw=(d.bookFocus||'').trim(),bookNumber=raw===''?null:Number(raw);
-      if(raw!==''&&(!Number.isInteger(bookNumber)||bookNumber<1||bookNumber>60)){
+      if(raw!==''&&(!/^[0-9]+$/.test(raw)||!Number.isInteger(bookNumber)||bookNumber<1||bookNumber>60)){
         d.error='Use a Working Book number from 1 to 60, or leave it blank.';renderFolio();return;
       }
       binding.prepareDiscovery((d.goal||'').trim()||null,bookNumber).then(function(p){
@@ -2046,7 +2046,7 @@
       field.maxLength=600;field.rows=2;field.value=d.goal||'';field.dataset.key='discover-goal';field.addEventListener('input',function(){d.goal=field.value;});
       goal.append(field);req.append(goal);
       var bookLabel=el('label','atl-note','Optional: review developments in a Working Book (1–60). Leave blank for the question survey.');
-      var bookField=document.createElement('input');bookField.type='number';bookField.min='1';bookField.max='60';bookField.step='1';
+      var bookField=document.createElement('input');bookField.type='text';bookField.inputMode='numeric';bookField.pattern='[0-9]*';
       bookField.setAttribute('aria-label','Optional Working Book for opportunity review');
       bookField.value=d.bookFocus||'';bookField.dataset.key='discover-book';
       bookField.addEventListener('input',function(){d.bookFocus=bookField.value;});
@@ -2082,6 +2082,9 @@
           var df=row.development_focus;
           box.append(el('p','atl-note','Working Book '+df.book_number+' · '+df.title+' · '+df.status_at_read+
             ' when read. '+(row.development_current?'Same source context.':'Earlier or unavailable source context.')));
+          if(df.limits){var omitted=Object.values(df.limits.omitted_by_collection||{}).reduce(function(a,b){return a+b;},0);
+            box.append(el('p','atl-note','Bounded review: '+omitted+' elements omitted within selected collections; '+
+              (df.limits.other_elements_omitted||0)+' outside them. Text excerpts may be clipped.'));}
         }
         if(row.coverage_note){var cov=el('details','atl-series-how');cov.append(el('summary','','What the agent surveyed'),el('p','atl-note',row.coverage_note));box.append(cov);}
         if(!row.possibilities.length)box.append(el('p','atl-note',row.no_possibility_reason||'No possibility was worth recording.'));
