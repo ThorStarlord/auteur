@@ -381,3 +381,61 @@ def test_malformed_inquiry_projection_is_refused_without_rebinding(tmp_path, fie
         complete_realization(store, respond(pending, scene(["inquiry_alternative:" + ref])))
     with pytest.raises(ValueError, match="malformed observation or hypothesis"):
         prepare_realization(store, inquiry_refs=[ref])
+
+
+def test_book_inquiry_realization_feedback_remains_provisional_through_review(tmp_path):
+    """Exercise the positive counterpart of direct Book evidence staleness."""
+    from auteur.beginner.studio_architecture import _candidate
+
+    store, _ = seeded(tmp_path)
+    architecture_before = _candidate(store)
+    evidence = wba.book_element_evidence(store, 1, "inh-ledger")
+    ref = prepare_inquiry_alternative(store, {
+        "book_number": 1,
+        "element_id": "inh-ledger",
+        "expected_book_request_sha256": evidence["book_request_sha256"],
+        "expected_element_content_sha256": evidence["element"]["content_sha256"],
+    })
+    pending = prepare_realization(store, ["eng_ledger"], inquiry_refs=[ref])
+    context = packet(pending)
+    (row,) = context["sources"]
+    assert row["book_evidence_as_read"]["element"]["content_sha256"] == evidence["element"]["content_sha256"]
+    assert row["intent_as_read"]["author_text"].startswith("Can a gift")
+    original = scene([row["ref"]])
+    ready = complete_realization(store, respond(pending, original))
+    initial_sha = ready["candidate_request_sha256"]
+    assert ready["status"] == "ready"
+    assert ready["candidate_creative_context"] == context
+    assert _candidate(store) == architecture_before
+
+    revision = prepare_realization(
+        store, ["eng_ledger"], "Test the cost of declining repayment; preserve the original concern.",
+    )
+    assert packet(revision) == context
+    revised = scene([row["ref"]])
+    revised["elements"][0]["description"] = (
+        "The recipient declines repayment; the carrier must explain the unreturned gift to the keeper."
+    )
+    revised["architecture_feedback"] = [{
+        "id": "gift-reflection", "architecture_node_id": "eng_ledger",
+        "observation": "A gift can remain unowed while its public accounting still costs the carrier.",
+        "proposed_change": "Investigate whether the ledger distinguishes acknowledgement from obligation.",
+    }]
+    proposed = complete_realization(store, respond(revision, revised))
+    assert proposed["status"] == "review_ready"
+    assert proposed["candidate_request_sha256"] == initial_sha
+    assert proposed["candidate"]["architecture_feedback"] == []
+    review = proposed["review"]
+    assert review["creative_context"] == context
+    assert review["changes"]["architecture_feedback"]["added"] == ["gift-reflection"]
+    assert _candidate(store) == architecture_before
+
+    applied = apply_realization_review(store, review["request_sha256"])
+    assert applied["status"] == "ready"
+    assert applied["candidate_request_sha256"] == review["request_sha256"]
+    assert applied["candidate_creative_context"] == context
+    assert applied["candidate"]["architecture_feedback"] == revised["architecture_feedback"]
+    assert realization_proposal_source(store, initial_sha)["creative_context"] == context
+    assert realization_proposal_source(store, review["request_sha256"])["creative_context"] == context
+    assert _candidate(store) == architecture_before
+    assert wba.book_element_evidence(store, 1, "inh-ledger") == evidence
