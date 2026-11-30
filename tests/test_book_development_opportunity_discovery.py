@@ -180,11 +180,19 @@ def test_development_discovery_can_prompt_an_independent_book_evidence_inquiry(t
     )
     from auteur.series.working_book_architecture import book_element_evidence
 
-    store = seeded(tmp_path)
+    from test_series_working_book_architecture import develop_series, series_candidate
+
+    # The normal fixture deliberately has legacy questions without identities.
+    # This case needs an actual continuing question, declared before Book development.
+    store = make_store(tmp_path, series=False)
+    develop_series(store, {**series_candidate(),
+                           "open_question_ids": ["q-reading-rights", "q-long-return"]})
+    develop_book(store)
     before = _candidate(store)
     request = prepare(store)
     discovery_packet = json.loads(request["user"])["discovery_packet"]
-    question = discovery_packet["questions"][0]["id"]
+    question = "q-reading-rights"
+    assert question in {row["id"] for row in discovery_packet["questions"]}
     supplied = {row["id"]: row for row in focus(request)["elements"]}
     assert supplied["res-heirs"]["series_refs"] == []
     assert supplied["cons-return"]["series_refs"] == ["str_long_return"]
