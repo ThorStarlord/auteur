@@ -690,8 +690,15 @@ def realization_inquiry_alternative(store, reference: str) -> dict:
     # Completion keeps the exact answer and the resolved owner projection.
     # Refuse mismatched copies rather than promoting arbitrary result.json text.
     observations = [row.model_dump(mode="json") for row in answer.recorded_observations]
+    saved_observations = saved.get("recorded_observations")
+    saved_hypotheses = saved.get("hypotheses")
+    if (not isinstance(saved_observations, list) or not all(isinstance(row, dict) for row in saved_observations)
+            or not isinstance(saved_hypotheses, list)
+            or not all(isinstance(row, dict) and "title" in row and "description" in row
+                       for row in saved_hypotheses)):
+        raise ValueError("selected inquiry result has malformed observation or hypothesis records")
     recorded_claims = [{key: row.get(key) for key in ("kind", "id", "claim")}
-                       for row in saved.get("recorded_observations", [])]
+                       for row in saved_observations]
     if (saved.get("schema_version") != answer.schema_version
             or saved.get("authority") != "noncanonical_inquiry"
             or saved.get("baseline_candidate_request_sha256") != request.settings["baseline_candidate_request_sha256"]
@@ -700,7 +707,7 @@ def realization_inquiry_alternative(store, reference: str) -> dict:
             or saved.get("analysis") != answer.analysis
             or saved.get("uncertainties") != answer.uncertainties
             or recorded_claims != observations
-            or _with_ids(saved.get("hypotheses") or []) != hypotheses
+            or _with_ids(saved_hypotheses) != hypotheses
             or any(saved.get(key) != submitted.get(key) for key in
                    ("book_evidence", "from_discovery", "from_consequence", "deliberation"))):
         raise ValueError("selected inquiry result does not match its recorded request and response")

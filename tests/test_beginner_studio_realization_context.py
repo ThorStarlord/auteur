@@ -230,7 +230,7 @@ def test_cli_and_http_prepare_carry_the_same_sources(tmp_path, capsys):
         assert not thread.is_alive()
 
 
-def prepare_inquiry_alternative(store):
+def prepare_inquiry_alternative(store, book_evidence=None):
     from auteur.beginner.studio_architecture import _candidate
     from auteur.beginner.studio_architecture_inquiry import (
         complete_architecture_inquiry, prepare_architecture_inquiry,
@@ -241,6 +241,7 @@ def prepare_inquiry_alternative(store):
         "expected_candidate_request_sha256": _candidate(store)["request_sha256"],
         "anchors": [{"kind": "node", "id": "eng_ledger"}],
         "author_text": "Can a gift change the ledger without making its recipient owe repayment?",
+        **({"book_evidence": book_evidence} if book_evidence is not None else {}),
     })
     body = {
         "schema_version": 1, "analysis": "A gift can be recorded separately from an obligation.",
@@ -346,3 +347,37 @@ def test_inquiry_cli_and_http_selection_equivalence(tmp_path, capsys):
         server.stop()
         thread.join(timeout=2)
         assert not thread.is_alive()
+
+
+def test_inquiry_direct_book_evidence_cannot_be_rebound(tmp_path):
+    store, _ = seeded(tmp_path)
+    evidence = wba.book_element_evidence(store, 1, "inh-ledger")
+    ref = prepare_inquiry_alternative(store, {
+        "book_number": 1,
+        "element_id": "inh-ledger",
+        "expected_book_request_sha256": evidence["book_request_sha256"],
+        "expected_element_content_sha256": evidence["element"]["content_sha256"],
+    })
+    pending = prepare_realization(store, ["eng_ledger"], inquiry_refs=[ref])
+    (row,) = packet(pending)["sources"]
+    assert row["book_evidence_as_read"]["book"]["request_sha256"] == evidence["book_request_sha256"]
+    revise_book_one(store)
+    with pytest.raises(BeginnerConcurrencyError, match="creative_context"):
+        complete_realization(store, respond(pending, scene([row["ref"]])))
+    with pytest.raises(ValueError, match="direct Book evidence changed"):
+        prepare_realization(store, inquiry_refs=[ref])
+
+
+@pytest.mark.parametrize("field,bad", [("hypotheses", [None]), ("recorded_observations", "bad")])
+def test_malformed_inquiry_projection_is_refused_without_rebinding(tmp_path, field, bad):
+    store, _ = seeded(tmp_path)
+    ref = prepare_inquiry_alternative(store)
+    pending = prepare_realization(store, ["eng_ledger"], inquiry_refs=[ref])
+    path = store.directory / "architecture" / "inquiries" / "requests" / ref.split("#")[0] / "result.json"
+    saved = json.loads(path.read_text(encoding="utf-8"))
+    saved[field] = bad
+    path.write_text(json.dumps(saved), encoding="utf-8")
+    with pytest.raises(BeginnerConcurrencyError, match="creative_context"):
+        complete_realization(store, respond(pending, scene(["inquiry_alternative:" + ref])))
+    with pytest.raises(ValueError, match="malformed observation or hypothesis"):
+        prepare_realization(store, inquiry_refs=[ref])
