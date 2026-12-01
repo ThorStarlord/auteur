@@ -1,0 +1,254 @@
+{
+  "pack_id": "superhero",
+  "display_name": "Superhero Fiction",
+  "version": "0.1.0",
+  "schema_version": 1,
+  "description": "Craft knowledge for exceptional agency, public responsibility, identity and ordinary life. Supports heroic, ambivalent and revisionist postures without requiring parody, secret identity or a particular moral verdict.",
+  "audience_promises": [
+    {
+      "id": "exceptional_agency",
+      "description": "Experience extraordinary capability as a consequential choice rather than mere spectacle.",
+      "strength": "STRONG_DEFAULT"
+    },
+    {
+      "id": "public_heroism",
+      "description": "Understand what protecting, helping or confronting danger changes for other people.",
+      "strength": "STRONG_DEFAULT"
+    },
+    {
+      "id": "identity_tension",
+      "description": "Explore the relationship between a public role and the person who bears it.",
+      "strength": "STRONG_DEFAULT"
+    }
+  ],
+  "emotional_targets": [
+    {
+      "id": "awe",
+      "name": "Awe",
+      "description": "An extraordinary action transforms the reader's sense of what is possible."
+    },
+    {
+      "id": "admiration",
+      "name": "Admiration",
+      "description": "A consequential act displays a quality worth respecting, not just superior power."
+    },
+    {
+      "id": "ambivalence",
+      "name": "Ambivalence",
+      "description": "An action can be impressive, necessary or attractive while its costs or motives remain troubling."
+    }
+  ],
+  "narrative_engines": [
+    {
+      "id": "power_responsibility",
+      "name": "Power and responsibility",
+      "description": "Exceptional capacity opens possibilities while creating obligations, limits or competing uses.",
+      "core_conflict": "What can be done versus what should be done and who bears the cost."
+    },
+    {
+      "id": "identity_access",
+      "name": "Identity and access",
+      "description": "Different people encounter different public, private or hidden roles; information and relational access shape action.",
+      "core_conflict": "Protection, autonomy and disclosure versus accountability or trust."
+    },
+    {
+      "id": "collective_heroism",
+      "name": "Collective heroism",
+      "description": "Different capacities and decisions combine to accomplish something no single participant could guarantee.",
+      "core_conflict": "Individual glory or control versus meaningful interdependence."
+    }
+  ],
+  "core_conventions": [
+    {
+      "id": "consequence",
+      "description": "An exceptional act changes a valued state for particular people; power alone is not a complete payoff.",
+      "strength": "STRONG_DEFAULT",
+      "revision_direction": "Show what changed and who experiences the result."
+    },
+    {
+      "id": "role_person",
+      "description": "The public role and the person may diverge without implying one is automatically false.",
+      "strength": "COMMON_PATTERN",
+      "revision_direction": "Construct ordinary activity and independent relationships beyond the role."
+    },
+    {
+      "id": "heroic_subversion",
+      "description": "An impressive act need not establish moral goodness; deliberate misdirection or ambivalent heroism needs legible consequences.",
+      "strength": "INTENTIONAL_SUBVERSION_POINT",
+      "revision_direction": "Separate reader admiration, character interpretation and ethical judgment."
+    }
+  ],
+  "scene_functions": [
+    {
+      "id": "public_choice",
+      "name": "Public consequential choice",
+      "description": "Exceptional capacity is used or withheld under a concrete competing responsibility.",
+      "narrative_impact": "Makes agency and heroism intelligible beyond a power ranking."
+    },
+    {
+      "id": "private_register",
+      "name": "Private register",
+      "description": "The person pursues an ordinary desire or relationship outside their public role.",
+      "narrative_impact": "Develops the person independently of spectacle and public interpretation."
+    },
+    {
+      "id": "recontextualized_role",
+      "name": "Recontextualized role",
+      "description": "A later discovery changes how a prior public or private act is understood without making the prior experience unreal.",
+      "narrative_impact": "Allows identity mystery and moral complexity to coexist with genuine characterization."
+    }
+  ],
+  "conflict_families": [
+    {
+      "id": "capacity_and_cost",
+      "name": "Capacity and cost",
+      "description": "A capability can solve one problem while making another person's agency or safety more precarious."
+    },
+    {
+      "id": "role_and_life",
+      "name": "Role and life",
+      "description": "Public obligations compete with ordinary desires; neither is automatically more real."
+    }
+  ],
+  "framing_modes": [
+    "heroic",
+    "ambivalent"
+  ],
+  "subgenre_profiles": [
+    {
+      "profile_id": "heroic_epic",
+      "display_name": "Heroic superhero epic",
+      "description": "Public consequential action and interdependent agency.",
+      "base_pack_id": "superhero",
+      "primary_emotions": [
+        "awe",
+        "admiration"
+      ],
+      "preferred_narrative_engines": [
+        "power_responsibility",
+        "collective_heroism"
+      ],
+      "preferred_framing": "heroic",
+      "resolution_expectations": [],
+      "boundary_warnings": [],
+      "evaluation_priorities": []
+    },
+    {
+      "profile_id": "identity_ambivalence",
+      "display_name": "Identity-centered ambivalent superhero fiction",
+      "description": "Public and private roles with shifting moral and epistemic access.",
+      "base_pack_id": "superhero",
+      "primary_emotions": [
+        "ambivalence",
+        "admiration"
+      ],
+      "preferred_narrative_engines": [
+        "identity_access",
+        "power_responsibility"
+      ],
+      "preferred_framing": "ambivalent",
+      "resolution_expectations": [],
+      "boundary_warnings": [],
+      "evaluation_priorities": []
+    }
+  ],
+  "resolution_patterns": [
+    {
+      "id": "consequential_heroism",
+      "name": "Consequential heroism",
+      "description": "Resolve a public danger through meaningful action with intelligible costs and affected people."
+    },
+    {
+      "id": "ambivalent_continuity",
+      "name": "Ambivalent continuity",
+      "description": "Complete a local heroic or relational trajectory without forcing a final moral verdict on the person."
+    }
+  ],
+  "escalation_patterns": [
+    {
+      "id": "responsibility_scale",
+      "name": "Scale of responsibility",
+      "description": "Change who is affected, what must be coordinated or what can be preserved rather than merely increasing power."
+    },
+    {
+      "id": "identity_recontext",
+      "name": "Identity recontextualization",
+      "description": "Change who knows which role and what that knowledge means; preserve prior actions and earned relationships."
+    }
+  ],
+  "boundary_rules": [
+    {
+      "id": "boundary_power_only",
+      "description": "Increasing capability substitutes for changing choices and consequences.",
+      "strength": "BOUNDARY_WARNING",
+      "warning_message": "Show new responsibilities, options and costs created by capacity."
+    },
+    {
+      "id": "boundary_role_only",
+      "description": "Every private encounter exists to explain or reward the public role.",
+      "strength": "BOUNDARY_WARNING",
+      "warning_message": "Construct independent pleasures and conflicts that still belong to the same person."
+    }
+  ],
+  "failure_modes": [
+    {
+      "id": "power_only",
+      "name": "Power-only progression",
+      "description": "Increasing capability substitutes for changing choices and consequences.",
+      "revision_direction": "Show new responsibilities, options and costs created by capacity."
+    },
+    {
+      "id": "role_only",
+      "name": "Person reduced to role",
+      "description": "Every private encounter exists to explain or reward the public role.",
+      "revision_direction": "Construct independent pleasures and conflicts that still belong to the same person."
+    },
+    {
+      "id": "twist_erasure",
+      "name": "Identity twist erases characterization",
+      "description": "A reveal retroactively treats every earlier meaningful experience as fake.",
+      "revision_direction": "Preserve genuine prior motives, actions and experiential value while changing interpretation."
+    }
+  ],
+  "evaluation_rules": [
+    {
+      "id": "evaluate_power_only",
+      "name": "Power-only progression",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "Increasing capability substitutes for changing choices and consequences.",
+      "revision_direction": "Show new responsibilities, options and costs created by capacity."
+    },
+    {
+      "id": "evaluate_role_only",
+      "name": "Person reduced to role",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "Every private encounter exists to explain or reward the public role.",
+      "revision_direction": "Construct independent pleasures and conflicts that still belong to the same person."
+    },
+    {
+      "id": "evaluate_twist_erasure",
+      "name": "Identity twist erases characterization",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "A reveal retroactively treats every earlier meaningful experience as fake.",
+      "revision_direction": "Preserve genuine prior motives, actions and experiential value while changing interpretation."
+    }
+  ],
+  "revision_strategies": [
+    {
+      "id": "separate_admiration_morality",
+      "name": "Separate admiration and moral standing",
+      "description": "Compare how the reader and different characters interpret the same act without treating praise as proof of goodness."
+    },
+    {
+      "id": "superhero_fantasy_mystery",
+      "name": "Compose registers",
+      "description": "Use fantasy wonder for extraordinary possibility, mystery for identity access and ordinary relational craft for private life; avoid making each register a disguise for the same payoff."
+    }
+  ]
+}

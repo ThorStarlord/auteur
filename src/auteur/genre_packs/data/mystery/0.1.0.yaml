@@ -1,0 +1,254 @@
+{
+  "pack_id": "mystery",
+  "display_name": "Mystery",
+  "version": "0.1.0",
+  "schema_version": 1,
+  "description": "Epistemic craft for investigations, social mysteries and changing understanding. The central question can resolve without eliminating all uncertainty. Detection is not required to be police procedure.",
+  "audience_promises": [
+    {
+      "id": "curiosity",
+      "description": "An intelligible question becomes progressively more investigable.",
+      "strength": "STRONG_DEFAULT"
+    },
+    {
+      "id": "retrospective_meaning",
+      "description": "Earlier material gains new meaning through a warranted change of interpretation.",
+      "strength": "STRONG_DEFAULT"
+    },
+    {
+      "id": "participation",
+      "description": "The reader has enough relevant access to form and revise hypotheses at the intended moment.",
+      "strength": "STRONG_DEFAULT"
+    }
+  ],
+  "emotional_targets": [
+    {
+      "id": "curiosity",
+      "name": "Curiosity",
+      "description": "A specific consequential gap invites inquiry."
+    },
+    {
+      "id": "suspicion",
+      "name": "Suspicion",
+      "description": "Multiple plausible interpretations distribute uncertainty over evidence and motives."
+    },
+    {
+      "id": "recognition",
+      "name": "Recognition",
+      "description": "A new interpretation makes prior details newly legible without simply replacing them."
+    }
+  ],
+  "narrative_engines": [
+    {
+      "id": "competing_accounts",
+      "name": "Competing accounts",
+      "description": "Evidence has more than one credible account; further observations discriminate or qualify the accounts.",
+      "core_conflict": "The need to act versus incomplete knowledge."
+    },
+    {
+      "id": "access_asymmetry",
+      "name": "Unequal knowledge access",
+      "description": "Characters and reader possess different information; changing access alters decisions and interpretations.",
+      "core_conflict": "Privacy, institutional authority or risk versus investigation."
+    },
+    {
+      "id": "recontextualization",
+      "name": "Recontextualization",
+      "description": "A detail initially serves an ordinary function and later acquires evidential meaning through a justified connection.",
+      "core_conflict": "A prior explanation remains plausible until a meaningful discriminator arrives."
+    }
+  ],
+  "core_conventions": [
+    {
+      "id": "fair_access",
+      "description": "Establish evidence before a resolution that depends on it; distinguish a withheld interpretation from a withheld decisive fact.",
+      "strength": "STRONG_DEFAULT",
+      "revision_direction": "Place the necessary observation earlier or change the resolution."
+    },
+    {
+      "id": "questions_plural",
+      "description": "Maintain a distinguishable central question and supporting uncertainties.",
+      "strength": "COMMON_PATTERN",
+      "revision_direction": "Separate the question to resolve from those intentionally left open."
+    },
+    {
+      "id": "unresolved",
+      "description": "An unresolved mystery can be intentional when a different promised experience completes.",
+      "strength": "INTENTIONAL_SUBVERSION_POINT",
+      "revision_direction": "Clarify which question is left open and what constitutes fulfillment instead."
+    }
+  ],
+  "scene_functions": [
+    {
+      "id": "discriminator",
+      "name": "Discriminating observation",
+      "description": "Introduce an observation with different consequences for rival accounts.",
+      "narrative_impact": "Changes the inquiry rather than merely adding clues."
+    },
+    {
+      "id": "trust_boundary",
+      "name": "Access negotiation",
+      "description": "A person must decide what knowledge to share, with whom and at what cost.",
+      "narrative_impact": "Makes information access a character and relationship event."
+    },
+    {
+      "id": "recognition_scene",
+      "name": "Recognition",
+      "description": "Revisit a prior detail under a newly warranted interpretation.",
+      "narrative_impact": "Produces retrospective meaning and changes what action is reasonable."
+    }
+  ],
+  "conflict_families": [
+    {
+      "id": "knowledge_privacy",
+      "name": "Knowledge versus privacy",
+      "description": "Investigating a legitimate question can harm another person's trust or autonomy."
+    },
+    {
+      "id": "interpretive_error",
+      "name": "Interpretive error",
+      "description": "A useful but incomplete explanation can cause actions whose costs persist after correction."
+    }
+  ],
+  "framing_modes": [
+    "investigative",
+    "intimate"
+  ],
+  "subgenre_profiles": [
+    {
+      "profile_id": "deductive",
+      "display_name": "Deductive mystery",
+      "description": "Competing accounts and earned recognition.",
+      "base_pack_id": "mystery",
+      "primary_emotions": [
+        "curiosity",
+        "recognition"
+      ],
+      "preferred_narrative_engines": [
+        "competing_accounts",
+        "recontextualization"
+      ],
+      "preferred_framing": "investigative",
+      "resolution_expectations": [],
+      "boundary_warnings": [],
+      "evaluation_priorities": []
+    },
+    {
+      "profile_id": "relational",
+      "display_name": "Relational mystery",
+      "description": "The costs and limits of access to other people's knowledge.",
+      "base_pack_id": "mystery",
+      "primary_emotions": [
+        "suspicion",
+        "recognition"
+      ],
+      "preferred_narrative_engines": [
+        "access_asymmetry",
+        "competing_accounts"
+      ],
+      "preferred_framing": "intimate",
+      "resolution_expectations": [],
+      "boundary_warnings": [],
+      "evaluation_priorities": []
+    }
+  ],
+  "resolution_patterns": [
+    {
+      "id": "earned_answer",
+      "name": "Earned answer",
+      "description": "Resolve the governing question with prior evidence and a credible interpretive step."
+    },
+    {
+      "id": "bounded_knowledge",
+      "name": "Bounded knowledge",
+      "description": "Establish what can be known and why, leaving genuinely independent questions open."
+    }
+  ],
+  "escalation_patterns": [
+    {
+      "id": "narrow_or_transform",
+      "name": "Narrow or transform",
+      "description": "Eliminate an account or revise the question when evidence warrants it; do not merely accumulate red herrings."
+    },
+    {
+      "id": "cost_of_inquiry",
+      "name": "Cost of inquiry",
+      "description": "Access becomes harder or more consequential; distinguish genuine obstacles from arbitrary withholding."
+    }
+  ],
+  "boundary_rules": [
+    {
+      "id": "boundary_withheld_solution",
+      "description": "The answer relies on a decisive fact that the promised access withheld without justification.",
+      "strength": "BOUNDARY_WARNING",
+      "warning_message": "Supply the fact with a plausible ordinary interpretation, or revise the reveal."
+    },
+    {
+      "id": "boundary_fake_uncertainty",
+      "description": "All alternatives are implausible except one; the text performs uncertainty rather than creating it.",
+      "strength": "BOUNDARY_WARNING",
+      "warning_message": "Construct a real rival account with a different prediction."
+    }
+  ],
+  "failure_modes": [
+    {
+      "id": "withheld_solution",
+      "name": "Withheld solution",
+      "description": "The answer relies on a decisive fact that the promised access withheld without justification.",
+      "revision_direction": "Supply the fact with a plausible ordinary interpretation, or revise the reveal."
+    },
+    {
+      "id": "fake_uncertainty",
+      "name": "Fake uncertainty",
+      "description": "All alternatives are implausible except one; the text performs uncertainty rather than creating it.",
+      "revision_direction": "Construct a real rival account with a different prediction."
+    },
+    {
+      "id": "inquiry_as_plot",
+      "name": "Investigation without consequences",
+      "description": "New facts never change decisions, relationships or the inquiry itself.",
+      "revision_direction": "Make one discovery alter a viable action or another person's standing."
+    }
+  ],
+  "evaluation_rules": [
+    {
+      "id": "evaluate_withheld_solution",
+      "name": "Withheld solution",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "The answer relies on a decisive fact that the promised access withheld without justification.",
+      "revision_direction": "Supply the fact with a plausible ordinary interpretation, or revise the reveal."
+    },
+    {
+      "id": "evaluate_fake_uncertainty",
+      "name": "Fake uncertainty",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "All alternatives are implausible except one; the text performs uncertainty rather than creating it.",
+      "revision_direction": "Construct a real rival account with a different prediction."
+    },
+    {
+      "id": "evaluate_inquiry_as_plot",
+      "name": "Investigation without consequences",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "New facts never change decisions, relationships or the inquiry itself.",
+      "revision_direction": "Make one discovery alter a viable action or another person's standing."
+    }
+  ],
+  "revision_strategies": [
+    {
+      "id": "same_events_new_access",
+      "name": "Vary access rather than events",
+      "description": "Compare two presentations of the same facts before inventing another clue."
+    },
+    {
+      "id": "mystery_horror",
+      "name": "Compose with horror",
+      "description": "A clue can increase dread rather than comfort when its meaning makes a threat more intelligible but less avoidable."
+    }
+  ]
+}
