@@ -30,7 +30,7 @@ _USAGE = (
 def build_genre_pack_context(vision: str) -> dict | None:
     """Build an exact selected-version projection, or an explicit invalid-selection report."""
     declarations = _SELECTION.findall(vision or "")
-    if not declarations:
+    if not declarations or (len(declarations) == 1 and declarations[0].strip().casefold() == "none"):
         return None
     # Lazy imports leave ordinary Studio requests without pack selection unaffected.
     from auteur.genre_packs.loader import load_built_in_pack
@@ -45,8 +45,6 @@ def build_genre_pack_context(vision: str) -> dict | None:
     if len(declarations) != 1:
         return invalid("Use exactly one Genre packs: line.")
     value = declarations[0].strip()
-    if value.casefold() == "none":
-        return None
     tokens = [part.strip() for part in value.split(",")]
     if not 1 <= len(tokens) <= _MAX_PACKS or not all(tokens):
         return invalid("Select one to three distinct genre pack ids, or none.")
@@ -118,4 +116,8 @@ def genre_pack_projection(live: dict | None, applied_request=None, pending_reque
     applied, pending = captured(applied_request), captured(pending_request)
     if live is None and applied is None and pending is None:
         return None
-    return {"live": live, "applied": applied, "pending": pending}
+    return {
+        "live": live, "applied": applied, "pending": pending,
+        "live_matches_applied": bool(applied and live == applied["context"]),
+        "live_matches_pending": bool(pending and live == pending["context"]),
+    }

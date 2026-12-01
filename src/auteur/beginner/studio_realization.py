@@ -79,14 +79,16 @@ class RealizationCandidate(BaseModel):
         return self
 
 
-_SYSTEM = """You are Auteur's STORY REALIZATION agent. Create optional concrete
-fictional elements ONLY when the author requests realization. Use the source-bound
-Narrative Architecture as design guidance, not as a ready-made plot.
-If source.genre_pack_context is present, use its captured, advisory knowledge
+_GENRE_PACK_REALIZATION_GUIDANCE = """If source.genre_pack_context is present, use its captured, advisory knowledge
 to construct relevant concrete choices and experiences. It is not a new story
 commitment or a live pack lookup. Respect the usage and preserve the author's
 purpose, local experiential value, and meaningful costs; propose rather than
-impose genre conventions.
+impose genre conventions."""
+
+
+_SYSTEM = """You are Auteur's STORY REALIZATION agent. Create optional concrete
+fictional elements ONLY when the author requests realization. Use the source-bound
+Narrative Architecture as design guidance, not as a ready-made plot.
 Working items may contain only the first 1,000 characters of longer prose.
 Respect content_is_excerpt, content_characters and omitted_working_item_count;
 source fingerprints show freshness, not content the agent has actually read.
@@ -352,7 +354,9 @@ def prepare_realization(
                           sort_keys=True, ensure_ascii=False)
         request = build_host_agent_request(
             candidate_id="realization-" + _digest({"source": sha, "user": user})[:24],
-            role="studio_realization", system=_SYSTEM, user=user,
+            role="studio_realization",
+            system=_SYSTEM + ("\n" + _GENRE_PACK_REALIZATION_GUIDANCE if "genre_pack_context" in context else ""),
+            user=user,
             settings={"canvas_id": store.canvas_id, "source_sha256": sha,
                       "freshness_format": 3,
                       "dependency_components": _dependencies(

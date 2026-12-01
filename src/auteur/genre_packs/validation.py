@@ -203,13 +203,13 @@ def reconcile_identity_with_recommendation(
 
     Returns a new or updated StoryIdentity instance. Fails atomically if invalid.
     """
-    from auteur.blueprint import Genre, TargetExperience
-
     if recommendation.recommended_pack_id in CREATIVE_PACK_VERSIONS:
         raise GenrePackError(
             GenreErrorCode.INVALID_OVERRIDE,
             "Creative knowledge packs are advisory Studio lenses, not profile acceptance candidates.",
         )
+    from auteur.blueprint import Genre, TargetExperience
+
     registry = get_pack_registry()
     pack, content_hash = registry.get_pack(
         recommendation.recommended_pack_id,

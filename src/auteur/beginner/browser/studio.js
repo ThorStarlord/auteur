@@ -458,7 +458,9 @@
   }
   // Read-only projection of exact pack guidance. Text-only construction keeps
   // the distinction between current selection and historical captured knowledge.
+  var genreKnowledgeEpoch = 0;
   function renderGenreKnowledge(projection) {
+    genreKnowledgeEpoch += 1;
     var root = $("architecture-genre-content"), message = $("architecture-genre-status");
     root.replaceChildren();
     message.textContent = "No genre packs selected. Develop from Story Vision as usual.";
@@ -514,10 +516,23 @@
     }
     if (applied) group("Used by the applied working Architecture (not canon)", applied.context, applied.request_sha256);
     if (pending) group("Captured by the outstanding request or review", pending.context, pending.request_sha256);
-    if (live && live.status === "ready" && (!applied || JSON.stringify(applied.context) !== JSON.stringify(live)) &&
-        (!pending || JSON.stringify(pending.context) !== JSON.stringify(live))) {
+    if (live && live.status === "ready" && !projection.live_matches_applied && !projection.live_matches_pending) {
       group("Selected now · preview, not used by the displayed Architecture", live);
     }
+  }
+
+  function refreshGenreKnowledge(savedText) {
+    var canvasId = remote.canvasId, epoch = genreKnowledgeEpoch;
+    return fetch(architectureUrl()).then(apiJson).then(function (projection) {
+      if (remote.canvasId === canvasId && epoch === genreKnowledgeEpoch &&
+          visionItem() && visionItem().content === savedText) {
+        renderGenreKnowledge(projection.genre_pack_guidance || null);
+      }
+    }).catch(function (error) {
+      if (remote.canvasId === canvasId && epoch === genreKnowledgeEpoch) {
+        $("architecture-genre-status").textContent = "Genre knowledge unavailable: " + error.message;
+      }
+    });
   }
 
   function applyArchitectureProjection(projection, openGraph) {
@@ -3685,6 +3700,7 @@
           !visionItem().content.trim() || visionItem().content !== savedText) return;
       showVision();
       $("vision-disclosure").open = false;
+      refreshGenreKnowledge(savedText);
     });
   });
   $("vision-write").addEventListener("click", function () {

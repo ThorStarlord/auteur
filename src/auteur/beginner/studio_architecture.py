@@ -843,15 +843,17 @@ def _source_fingerprint(store: CanvasStore, request_user: str) -> str:
     })
 
 
+_GENRE_PACK_GUIDANCE = """When genre_pack_context is present, read its usage and source-qualified craft
+knowledge before construction. Compare the conditions and artistic merits of
+the available mechanisms rather than listing conventions. Contextual genre
+contracts are proposals for this story; they are never copies of a pack."""
+
+
 _SYSTEM = """You are Auteur's ABSTRACT NARRATIVE ARCHITECTURE agent, not its authority.
 Read narrative_design_context in the user request BEFORE composing an architecture.
 Its ontology_context contains the shared definitions and relationship directions
 you must use for narrative concepts; those meanings are not author commitments.
 Its source-linked design principles are guidance, not invented author choices.
-When genre_pack_context is present, read its usage and source-qualified craft
-knowledge before construction. Compare the conditions and artistic merits of
-the available mechanisms rather than listing conventions. Contextual genre
-contracts are proposals for this story; they are never copies of a pack.
 The accepted_story_identity, when present, is authoritative;
 the current Story Vision and previous candidate are working material.
 Working item content can be just the first 1,000 characters of a longer
@@ -1749,8 +1751,9 @@ def prepare_architecture(
         request = build_host_agent_request(
             candidate_id="studio-" + _digest({"settings": settings, "user": user})[:24],
             role="studio_architecture", user=user, settings=settings,
-            system=_SYSTEM + ("\n" + _SELECTED_BOOK_EVIDENCE_GUIDANCE
-                              if selected_context and selected_context.get("book_evidence") else ""),
+            system=_SYSTEM + ("\n" + _GENRE_PACK_GUIDANCE if design_context.get("genre_pack_context") else "")
+            + ("\n" + _SELECTED_BOOK_EVIDENCE_GUIDANCE
+               if selected_context and selected_context.get("book_evidence") else ""),
             output_contract=model_output_contract(ArchitectureCandidate),
         )
         base = _root(store)
