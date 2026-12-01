@@ -514,10 +514,10 @@
         });
       });
     }
-    if (applied) group("Used by the applied working Architecture (not canon)", applied.context, applied.request_sha256);
+    if (applied) group("Supplied to the applied working Architecture (not canon)", applied.context, applied.request_sha256);
     if (pending) group("Captured by the outstanding request or review", pending.context, pending.request_sha256);
     if (live && live.status === "ready" && !projection.live_matches_applied && !projection.live_matches_pending) {
-      group("Selected now · preview, not used by the displayed Architecture", live);
+      group("Selected now · preview, not supplied to the displayed Architecture", live);
     }
   }
 

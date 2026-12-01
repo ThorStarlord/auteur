@@ -32,14 +32,14 @@ def test_genre_knowledge_distinguishes_selected_and_captured_sources(tmp_path, b
         assert [pack["pack_id"] for pack in packet["packs"]] == ["fantasy", "mystery"]
         complete_architecture(store, response(prepared, candidate()))
         page.locator("#architecture-refresh").click()
-        expect(content).to_contain_text("Used by the applied working Architecture")
+        expect(content).to_contain_text("Supplied to the applied working Architecture")
         disclosure = page.locator("#vision-disclosure")
         if disclosure.get_attribute("open") is None:
             disclosure.locator("summary").first.click()
         page.locator("#vision-text").fill("A world of unexpected encounters.\nGenre packs: none")
         page.locator("#vision-save").click()
         expect(status).to_contain_text("No current selection")
-        expect(content).to_contain_text("Used by the applied working Architecture")
+        expect(content).to_contain_text("Supplied to the applied working Architecture")
         assert project_architecture(store)["genre_pack_guidance"]["applied"]["context"] == packet
         assert not (tmp_path / "story_identity.yaml").exists()
         assert not errors
