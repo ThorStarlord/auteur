@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from auteur.beginner.studio_architecture import complete_architecture, project_architecture
+from auteur.beginner.studio_architecture import project_architecture
 from auteur.host_agent import build_host_agent_response, load_host_agent_request
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts/probe_creative_architecture_comparison.py"
@@ -31,16 +31,23 @@ def test_three_arms_separate_guidance_and_never_apply_revision(tmp_path, monkeyp
     store = probe._store(root, arm)
     initial = staged["arms"][arm]["initial"]
     request = load_host_agent_request(Path(initial["request_file"]))
-    complete_architecture(store, build_host_agent_response(
+    response_file = tmp_path / "response.json"
+    response_file.write_text(json.dumps(build_host_agent_response(
         request, json.dumps(case["candidate"]), runtime="authored-test", model="UNAVAILABLE",
-    ).model_dump())
+    ).model_dump()), encoding="utf-8")
+    with pytest.raises(ValueError, match="different request|different candidate|fingerprint"):
+        probe.submit(root, "plain", "initial", response_file)
+    assert probe.submit(root, arm, "initial", response_file)["status"] == "ready"
+    with pytest.raises(ValueError, match="not pending"):
+        probe.submit(root, arm, "initial", response_file)
     revision = probe.stage_revision(root, arm)
     with pytest.raises(ValueError, match="already staged"):
         probe.stage_revision(root, arm)
     request = load_host_agent_request(Path(revision["request_file"]))
-    complete_architecture(store, build_host_agent_response(
+    response_file.write_text(json.dumps(build_host_agent_response(
         request, json.dumps(case["revised"]), runtime="authored-test", model="UNAVAILABLE",
-    ).model_dump())
+    ).model_dump()), encoding="utf-8")
+    assert probe.submit(root, arm, "revision", response_file)["status"] == "review_ready"
     result = probe.collect(root)["arms"][arm]
     assert result["architecture_status"] == "review_ready"
     assert result["initial"]["request_sha256"] == initial["request_sha256"]

@@ -53,6 +53,7 @@
       canvasId:function(){return remote.canvasId;},
       readProjection:function(){return {candidate_request_sha256:state.architectureRequestSha};},
       onInquiryResult:function(projection){
+        inquiryRefreshGeneration += 1;
         state.atelierInquiryStatus = projection && projection.status || null;
         noteBookInquiry(projection);
         if (atelierController) renderAtelierStudy();
@@ -71,6 +72,7 @@
           return;
         }
         creativePanel.setStatus({status:"preparing"});
+        inquiryRefreshGeneration += 1;
         var canvasAtAsk=remote.canvasId, baselineAtAsk=state.architectureRequestSha;
         creativeAgentBridge.prepareInquiry(payload).then(function(){
           if (remote.canvasId !== canvasAtAsk || state.architectureRequestSha !== baselineAtAsk) return;
@@ -99,7 +101,10 @@
       },
       onClear:function(){if(graphSelectionController) graphSelectionController.clear();},
       onComplete:function(payload){
+        inquiryRefreshGeneration += 1;
+        var canvasAtCompletion=remote.canvasId, baselineAtCompletion=state.architectureRequestSha;
         creativeAgentBridge.completeInquiry(payload).catch(function(error){
+          if (remote.canvasId !== canvasAtCompletion || state.architectureRequestSha !== baselineAtCompletion) return;
           creativePanel.setStatus({status:"error"});
           status("Inquiry response rejected: "+error.message);
         });

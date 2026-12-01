@@ -302,3 +302,41 @@ Use the existing Realization focus and typed creative-anchor surfaces for propos
 
 
 When the creative dimensions interact, construct the interaction rather than checking each dimension off independently. In the [compact horror specimen](../qualification-evidence/integrated-creative-development-20261130/the-last-message.md), a lie produces physical harm, that harm reveals information, and the prospect of another harmful test changes what the characters are willing to ask or answer. A concrete choice therefore changes several dimensions together. Distinguish such a changed decision from an alternative rendering of the same event, and preserve the dimensions that need not change. The finite short-story horizon favors convergence rather than added lore or Book machinery. Use the existing genre, emotion, relationship and Realization responsibilities; keep short-form placement local instead of pretending it is a Series synthesis. This is contextual method guidance, not a required checklist, new acceptance contract, or a claim of observed artistic success.
+
+
+## Matched-brief creative Architecture qualification
+
+Use the local-only [comparison probe](../../scripts/probe_creative_architecture_comparison.py) in an exact clean checkout of the integrated candidate. This qualification aid creates independent, disposable working projects, not a new author-facing workflow. It reads only the fixture brief and revision instruction to stage the requests; **do not give the authored example responses or the comparison manifest to the generating agents**. Give each fresh agent only its own exact request (system, user, and output contract), under comparable model/runtime and generation conditions. Record actual model/runtime identities where known. No automatic provider call is made.
+
+Example on a connected checkout (choose a new directory outside the source tree):
+
+    python scripts/probe_creative_architecture_comparison.py --root <disposable-root> stage --case last-message
+    python scripts/probe_creative_architecture_comparison.py --root <disposable-root> collect
+
+Run one case at a time: wandering-islands, last-message, unheld-note. Each stages the same substantive Story Vision under three conditions: plain, composition (focus line), and genre-composition (same focus line plus exact pack selection). The output contract and guidance change together between plain and composition; the comparison cannot separate their contributions. Composition versus genre-composition isolates the additional selected pack context more closely, but is still an exploratory paired comparison, not a statistically controlled claim.
+
+The staging output gives exact request paths and identities. Supply each real host-agent response envelope explicitly:
+
+    python scripts/probe_creative_architecture_comparison.py --root <disposable-root> submit --arm composition --stage initial --response <actual-response.json>
+
+The envelope is the existing HostAgentResponse, bound to the named request, not a raw candidate or a claimed model result inferred from a file. If using the original complete-file CLI instead, its model/runtime metadata may be UNAVAILABLE; retain external truthful execution evidence rather than filling that metadata speculatively. The probe refuses mismatched requests and already-replaced or no-longer-pending stages.
+
+After the initial candidate is recorded for an arm, stage the same selective revision instruction:
+
+    python scripts/probe_creative_architecture_comparison.py --root <disposable-root> stage-revision --arm composition
+    python scripts/probe_creative_architecture_comparison.py --root <disposable-root> submit --arm composition --stage revision --response <actual-revision-response.json>
+
+Repeat per arm, then collect. Leave completed revisions pending; no application or canonical adoption is performed by this probe. A partial run reports awaiting responses rather than pretending to have a result. Do not compare projects after the source, checkout, or original applied Architecture changes. Use separate fresh directories for repeats. Preserve the original packets and response records privately as required by the qualification policy.
+
+### Artistic and interaction review
+
+A reviewer should receive the fixed brief, actual returned candidates and actual revised candidates, with treatment labels and model metadata withheld where practicable until initial judgments are recorded. The optional fields themselves can reveal treatment; do not call this fully blinded. Identify a concrete mechanism and its counterexample, rather than scoring field coverage. Inspect:
+
+- **Fidelity:** governing purpose and explicit fictional commitments retained; no invented resolution to a reserved question.
+- **Generativity:** meaningful activation, state transformation, varied runway or justified closure, rather than longer lists of tropes.
+- **Composition:** operating conditions and actual costs of interdependence, tension and productive independence; no unsupported causal claims.
+- **Revision precision:** intended changes and materially related effects, preservation of unrelated meaning and stable identities, presentation-only versus causal changes.
+- **Creative contribution:** a concrete artistic opportunity that is genuinely more useful, and a concrete cost or failure; a plain candidate may be preferable.
+- **Author experience:** in served Studio, follow an intended experience to recorded mechanisms, explore one field, compare two engines, read the actual response, select a worthwhile alternative, inspect proposed revision and return to the original context. Record navigation confusion, time/effort, and whether the proposed controls help author judgment. Stop on any authority or freshness failure; do not silently change canon.
+
+Keep distinct findings about successful validation, actual model execution, conditional artistic judgment, and observed author experience. Extract narrowly contextual craft learning from the actual reviewed cases, not an automatic winning treatment, quality score, or generic schema expansion. The authored integrated specimens remain comparison material, not replacements for returned evidence.

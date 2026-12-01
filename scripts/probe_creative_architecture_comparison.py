@@ -13,7 +13,7 @@ import re
 import subprocess
 from pathlib import Path
 
-from auteur.beginner.studio_architecture import prepare_architecture, project_architecture
+from auteur.beginner.studio_architecture import complete_architecture, prepare_architecture, project_architecture
 from auteur.beginner.studio_store import CanvasStore
 from auteur.host_agent import _atomic_json_write, load_host_agent_request, validate_host_agent_response
 
@@ -202,6 +202,31 @@ def collect(root: Path):
             "authority": "working_response_records_not_artistic_quality_or_reader_evidence"}
 
 
+def submit(root: Path, arm: str, stage_name: str, response_file: Path):
+    """Accept only an explicit exact response envelope on the named pending arm."""
+    root, manifest, _, visions = _resume(root)
+    if arm not in ARMS or stage_name not in ("initial", "revision"):
+        raise ValueError("unknown arm or response stage")
+    receipt = manifest["arms"][arm].get(stage_name)
+    if receipt is None:
+        raise ValueError("stage the named request before submitting")
+    store = _store(root, arm)
+    sha = receipt["request_sha256"]
+    if _request_receipt(store, sha, arm, visions[arm]) != receipt:
+        raise ValueError("request receipt no longer matches")
+    projection = project_architecture(store)
+    if (projection["status"] != "awaiting_host_agent"
+            or (projection.get("request") or {}).get("request_sha256") != sha):
+        raise ValueError("the exact staged request is not pending")
+    request = load_host_agent_request(_request_file(store, sha))
+    raw = json.loads(response_file.read_text(encoding="utf-8"))
+    response = validate_host_agent_response(request, raw)
+    completed = complete_architecture(store, response.model_dump())
+    return {"request_sha256": sha, "status": completed["status"],
+            "candidate_request_sha256": completed["candidate_request_sha256"],
+            "authority": "working_response_record_not_artistic_quality_evidence"}
+
+
 def stage_revision(root: Path, arm: str):
     root, manifest, case, visions = _resume(root)
     if arm not in ARMS:
@@ -228,6 +253,10 @@ def main(argv=None):
     first = commands.add_parser("stage")
     first.add_argument("--case", required=True)
     commands.add_parser("collect")
+    submit_response = commands.add_parser("submit")
+    submit_response.add_argument("--arm", choices=ARMS, required=True)
+    submit_response.add_argument("--stage", choices=("initial", "revision"), required=True)
+    submit_response.add_argument("--response", type=Path, required=True)
     revise = commands.add_parser("stage-revision")
     revise.add_argument("--arm", choices=ARMS, required=True)
     args = parser.parse_args(argv)
@@ -235,6 +264,8 @@ def main(argv=None):
         result = stage(args.root, args.case)
     elif args.action == "collect":
         result = collect(args.root)
+    elif args.action == "submit":
+        result = submit(args.root, args.arm, args.stage, args.response)
     else:
         result = stage_revision(args.root, args.arm)
     print(json.dumps(result, ensure_ascii=False, indent=2))
