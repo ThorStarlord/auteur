@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from auteur.beginner.studio_architecture import project_architecture
+from auteur.beginner.studio_architecture import prepare_architecture, project_architecture
 from auteur.host_agent import build_host_agent_response, load_host_agent_request
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts/probe_creative_architecture_comparison.py"
@@ -69,4 +69,60 @@ def test_stage_refuses_existing_material_and_changed_receipt(tmp_path, monkeypat
     probe.stage(root, "last-message")
     monkeypatch.setattr(probe, "_checkout_sha", lambda: "b" * 40)
     with pytest.raises(ValueError, match="checkout changed"):
+        probe.collect(root)
+
+
+def test_collect_refuses_superseded_initial_request(tmp_path, monkeypatch):
+    monkeypatch.setattr(probe, "_checkout_sha", lambda: "a" * 40)
+    root = tmp_path / "comparison"
+    staged = probe.stage(root, "wandering-islands")
+    store = probe._store(root, "plain")
+    original = staged["arms"]["plain"]["initial"]["request_sha256"]
+    replacement = prepare_architecture(store, initiative="exploration_intensive")["request"]["request_sha256"]
+    assert replacement != original
+    with pytest.raises(ValueError, match="exact staged request is not pending"):
+        probe.collect(root)
+
+
+@pytest.mark.parametrize("revision_staged", [False, True])
+def test_collect_refuses_unrecorded_or_superseded_revision(tmp_path, monkeypatch, revision_staged):
+    monkeypatch.setattr(probe, "_checkout_sha", lambda: "a" * 40)
+    root = tmp_path / "comparison"
+    staged = probe.stage(root, "wandering-islands")
+    arm = "genre-composition"
+    store = probe._store(root, arm)
+    case, _ = probe._case("wandering-islands")
+    initial = staged["arms"][arm]["initial"]
+    request = load_host_agent_request(Path(initial["request_file"]))
+    response_file = tmp_path / "response.json"
+    response_file.write_text(json.dumps(build_host_agent_response(
+        request, json.dumps(case["candidate"]), runtime="authored-test",
+    ).model_dump()), encoding="utf-8")
+    assert probe.submit(root, arm, "initial", response_file)["status"] == "ready"
+    if revision_staged:
+        revision = probe.stage_revision(root, arm)
+        assert probe.collect(root)["arms"][arm]["revision"]["standing"] == "awaiting_response"
+    replacement = prepare_architecture(store, "A different, unrecorded revision.")["request"]["request_sha256"]
+    if revision_staged:
+        assert replacement != revision["request_sha256"]
+    with pytest.raises(ValueError, match="exact staged request is not pending" if revision_staged
+                       else "initial working candidate is not ready"):
+        probe.collect(root)
+    assert project_architecture(store)["candidate_request_sha256"] == initial["request_sha256"]
+
+
+def test_collect_refuses_changed_intention_even_with_same_vision_text(tmp_path, monkeypatch):
+    monkeypatch.setattr(probe, "_checkout_sha", lambda: "a" * 40)
+    root = tmp_path / "comparison"
+    staged = probe.stage(root, "wandering-islands")
+    store = probe._store(root, "plain")
+    initial = staged["arms"]["plain"]["initial"]
+    canvas = store.load()
+    item = canvas.items[0].model_dump(mode="json")
+    item["intention_status"] = "active"
+    store.apply("update-item", expected_revision=canvas.revision,
+                command_id="changed-intention", payload={"item": item})
+    assert store.load().items[0].content == canvas.items[0].content
+    assert project_architecture(store)["request"]["request_sha256"] == initial["request_sha256"]
+    with pytest.raises(ValueError, match="staged request source or guidance changed"):
         probe.collect(root)

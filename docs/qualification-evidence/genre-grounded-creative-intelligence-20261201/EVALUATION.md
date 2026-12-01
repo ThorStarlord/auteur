@@ -179,3 +179,28 @@ Only the necessary imports were supplied by the harness, not replacements for mo
 No node, link or phase identity was added/removed by these authored revisions. The two nonempty open-question IDs and their wording stay unchanged; the third intentionally has no open questions. This demonstrates the representational and selective-revision capacity of the schema in a recovered pure-model boundary. It is not a finding about creative agents independently producing these candidates, their artistic quality, actual request/response ownership, applied-history state, served browser behavior or real-author outcomes.
 
 **Reconciliation.** Retain the current architecture and the matched-brief comparison design. No defect was observed in these executed model tests. The three authored comparisons suggest the already documented conditional practices (selectively couple inquiry with encounters; change access while keeping fictional events fixed; give separate artistic payoffs their own closure). Their evidentiary status has improved from structural audit to candidate-model execution only, not empirical literary efficacy. Do not convert the authored results into a live treatment comparison. The remaining connected execution must use actual owner-staged requests, fresh independent agents without the answer fixtures, exact host envelopes, applied baseline and pending revisions, served UI and an independent artistic review. No new speculative product increment is warranted solely to defer that experiment. Main remains untouched; PR #672 remains draft.
+
+
+## Matched-brief collection integrity repair
+
+Resume: PR #672 at `d9e72c3cee8b53d12e537a0cb6be6373c2761efc`; main remains `b2f71016e04d11a37a8559008c8d56e59538cc24`. GitHub hostname resolution still fails, no installed Auteur package and zero exact-head Actions runs. No supported workflow-dispatch or independent coding-agent execution surface was found. The complete application and real matched-brief execution remain unavailable.
+
+A direct inspection of the existing comparison probe and the actual `project_architecture`/ `review_context_changed` owner contracts exposed a consequential evidence-integrity gap: a missing response file could be reported as awaiting even if a new request had replaced the recorded pending request. The collection logic also accepted an unrelated pending revision, skipped live dependency/intention checks, and did not verify the completed review's prior baseline or submission's currently applied baseline. These are defects of the qualification aid; no defect in the story schema or accepted-story owners is implied.
+
+**Reproduction and repair.** Python 3.13.5, Linux, pytest. Recovered and verified exact source slices (FNV-1a over JS UTF-16 code units):
+
+| Source at resume | Characters | FNV-1a |
+| --- | ---: | --- |
+| probe `_request_receipt` through before `_verify_project`, blob c46cda9b8bc82eff92b0ae9a4647f003fd751829 | 1189 | 8eb1684f |
+| probe `_collect_response` through before `stage_revision`, same blob | 3951 | 6e6ad672 |
+| host_agent.py imports/constants/hash/atomic write before `_count`, blob 7a5dbc69d49d6e2b06d607974ee46fcf7a37706e | 1513 | cef91bbc |
+| same host_agent.py envelope classes and build/load/validate/write through before `__all__` | 5602 | 6b920c00 |
+| studio_architecture.py `review_context_changed` through before `apply_architecture_review`, blob af28e318b97ad5b88674ea9eb6d30e64d7e219e6 | 674 | dfe50ed6 |
+
+The disposable harness executed the real probe slices and real neutral host-agent request and response envelope hashing, JSON persistence and validation. Synthetic manifest/canvas paths, owner projections, dependency/intention inputs and completion spy were used; `review_context_changed` itself was recovered and executed but its dependencies were controlled. No live host-agent response or actual Architecture preparation/completion occurred.
+
+Before repair, `python -m pytest -q test_guard.py` returned **9 failed, 2 passed** (0.27 s): both superseded pending stages, three changed source/guidance/intention states, unrecorded pending revision, wrong review baseline and two wrong-baseline submissions failed to refuse. Valid pending/ready/review transitions and valid submission passed.
+
+Repair: reuse owner `review_context_changed` for each recorded request receipt; compare the exact pending request identity at both stages, require the correct initial applied identity and ready status when no revision is staged, verify completed review identity and prior baseline, and reject submission against a different current baseline. No new state/schema, workflow triggers, provider calls or canon writes. The repaired source slices at 1335 chars `29c033a0` and 5069 chars `4cf003aa` match the locally exercised source. Rerun of the identical harness: **11 passed, 0 failed** (0.13 s). This is single-process component boundary evidence, not a concurrency guarantee or full owner integration result.
+
+Retained actual-owner regression cases in `tests/test_probe_creative_architecture_comparison.py` for initial supersession, unrecorded or superseded revision and changed creative intention with unchanged Story Vision text. The complete owner tests are written but not executed in a connected checkout. No independent artistic result or qualification promotion. Keep draft #672; next responsibility remains the connected full application/host-agent execution and independent evaluation. The comparison aid now refuses the reproduced contaminated states rather than silently counting them.

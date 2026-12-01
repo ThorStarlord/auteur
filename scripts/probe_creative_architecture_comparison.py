@@ -13,7 +13,9 @@ import re
 import subprocess
 from pathlib import Path
 
-from auteur.beginner.studio_architecture import complete_architecture, prepare_architecture, project_architecture
+from auteur.beginner.studio_architecture import (
+    complete_architecture, prepare_architecture, project_architecture, review_context_changed,
+)
 from auteur.beginner.studio_store import CanvasStore
 from auteur.host_agent import _atomic_json_write, load_host_agent_request, validate_host_agent_response
 
@@ -98,6 +100,8 @@ def _request_receipt(store, sha, arm, vision):
         raise ValueError("request has unexpected Genre Pack context")
     if packs and packs.get("status") != "ready":
         raise ValueError("pack context was not resolved")
+    if review_context_changed(store, request):
+        raise ValueError("staged request source or guidance changed; do not compare this project")
     return {"request_sha256": sha, "request_file": str(path), "model_contract": model,
             "pack_context_present": bool(packs)}
 
@@ -174,6 +178,12 @@ def _collect_response(store, receipt, arm, vision):
             "elapsed_seconds": response.elapsed_seconds}
 
 
+def _require_pending(projection, sha):
+    if (projection["status"] != "awaiting_host_agent"
+            or (projection.get("request") or {}).get("request_sha256") != sha):
+        raise ValueError("the exact staged request is not pending")
+
+
 def collect(root: Path):
     root, manifest, case, visions = _resume(root)
     observations = {}
@@ -182,17 +192,27 @@ def collect(root: Path):
         entry = manifest["arms"][arm]
         projection = project_architecture(store)
         initial = _collect_response(store, entry["initial"], arm, visions[arm])
-        if initial["standing"] != "awaiting_response":
+        if initial["standing"] == "awaiting_response":
+            _require_pending(projection, initial["request_sha256"])
+            if projection["candidate_request_sha256"] is not None or "revision" in entry:
+                raise ValueError("initial working candidate was replaced or revision staged prematurely")
+        else:
             if projection["candidate_request_sha256"] != initial["request_sha256"]:
                 raise ValueError("initial working candidate was replaced; retain the revision pending for comparison")
+            if "revision" not in entry and projection["status"] != "ready":
+                raise ValueError("initial working candidate is not ready; unexpected request or stale source")
             initial["candidate"] = projection["candidate"]
         row = {"initial": initial, "architecture_status": projection["status"]}
         if "revision" in entry:
             revision = _collect_response(store, entry["revision"], arm, visions[arm])
-            if revision["standing"] != "awaiting_response":
+            if revision["standing"] == "awaiting_response":
+                _require_pending(projection, revision["request_sha256"])
+            else:
                 review = projection.get("review")
-                if not review or review["request_sha256"] != revision["request_sha256"]:
-                    raise ValueError("recorded revision is not the exact pending review")
+                if (projection["status"] != "review_ready" or not review
+                        or review["request_sha256"] != revision["request_sha256"]
+                        or review.get("prior_request_sha256") != initial["request_sha256"]):
+                    raise ValueError("recorded revision is not the exact pending review of the staged initial candidate")
                 revision["candidate"] = review["candidate"]
                 revision["changes"] = review["changes"]
             row["revision"] = revision
@@ -215,9 +235,10 @@ def submit(root: Path, arm: str, stage_name: str, response_file: Path):
     if _request_receipt(store, sha, arm, visions[arm]) != receipt:
         raise ValueError("request receipt no longer matches")
     projection = project_architecture(store)
-    if (projection["status"] != "awaiting_host_agent"
-            or (projection.get("request") or {}).get("request_sha256") != sha):
-        raise ValueError("the exact staged request is not pending")
+    _require_pending(projection, sha)
+    expected_baseline = manifest["arms"][arm]["initial"]["request_sha256"] if stage_name == "revision" else None
+    if projection["candidate_request_sha256"] != expected_baseline:
+        raise ValueError("initial working candidate was replaced; do not submit against a different baseline")
     request = load_host_agent_request(_request_file(store, sha))
     raw = json.loads(response_file.read_text(encoding="utf-8"))
     response = validate_host_agent_response(request, raw)
