@@ -598,6 +598,131 @@
     });
   }
 
+  function engineCompositionRecords(candidate) {
+    if (!candidate) return [];
+    var nodes = candidate.nodes || [], rows = [];
+    function name(id) {
+      var node = nodes.find(function (n) { return n.id === id; });
+      return node ? node.title : id;
+    }
+    nodes.forEach(function (node) {
+      var d = node.engine_design;
+      if (!d) return;
+      rows.push({kind:"node", id:node.id, title:node.title, refs:[node.id],
+        source:"nodes/" + node.id + "/engine_design", value:d,
+        lines:[["Proposed role",d.role.replace(/_/g," ")],["Artistic purpose",d.purpose],
+          ["Activation",d.activation],["State transformation",d.state_change],
+          ["Renewal or closure",d.continuation],["Exhaustion or cost",d.exhaustion_or_cost]]});
+    });
+    (candidate.links || []).forEach(function (link) {
+      var c = link.engine_composition;
+      if (!c) return;
+      rows.push({kind:"link",id:link.id,title:name(link.source) + " → " + name(link.target),
+        refs:[link.source,link.target],source:"links/" + link.id + "/engine_composition",value:c,
+        lines:[["Proposed composition",c.kind.replace(/_/g," ")],["Mechanism",c.mechanism],
+          ["Artistic tradeoff",c.tradeoff]].concat(c.kind === "productive_independence" ?
+          [["Standing","Preserves autonomous value; not a causal dependency."]] : [])});
+    });
+    (candidate.phases || []).forEach(function (phase) {
+      var d = phase.development || [];
+      if (!d.length) return;
+      var refs = Array.from(new Set(d.flatMap(function (row) { return row.engine_ids; })));
+      rows.push({kind:"phase",id:phase.id,title:phase.title,refs:refs,
+        source:"phases/" + phase.id + "/development",value:d,
+        lines:d.flatMap(function (row) {
+          return [[row.dimension + " movement",row.movement],["Associated engines",row.engine_ids.map(name).join(" · ")],
+            ["Condition or cost",row.condition_or_cost]];
+        })});
+    });
+    return rows;
+  }
+
+  function renderCompositionRecord(parent, row, candidate, sha, navigate) {
+    var detail = document.createElement("details");
+    function add(tag, value) {
+      var el = document.createElement(tag);
+      el.textContent = value;
+      detail.appendChild(el);
+    }
+    add("summary", row.title + " · " + row.kind);
+    add("p", "Recorded working proposal / not accepted · " + row.source + " · Response " + (sha || "unavailable"));
+    row.lines.forEach(function (line) { add("p", line[0] + ": " + line[1]); });
+    if (navigate && sha) {
+      var targets = (candidate.nodes || []).filter(function (node) { return row.refs.includes(node.id); });
+      function jump(kind, id, title) {
+        var button = document.createElement("button");
+        button.type = "button"; button.className = "facet-link";
+        button.textContent = "Inspect " + title;
+        button.addEventListener("click", function () { navigate(kind, id, sha); });
+        detail.appendChild(button);
+      }
+      targets.forEach(function (node) { jump("node", node.id, node.title); });
+      if (row.kind === "phase") jump("phase",row.id,row.title);
+    }
+    parent.appendChild(detail);
+  }
+
+  function renderEngineComposition(parent, candidate, sha, anchor, navigate) {
+    var rows = engineCompositionRecords(candidate);
+    if (anchor && anchor.kind === "node") {
+      var direct = new Set();
+      (candidate.links || []).forEach(function (link) {
+        if (link.source === anchor.id) direct.add(link.target);
+        if (link.target === anchor.id) direct.add(link.source);
+      });
+      rows = rows.filter(function (row) {
+        return row.refs.includes(anchor.id) || (row.kind === "node" && direct.has(row.id));
+      });
+    } else if (anchor && anchor.kind === "phase") {
+      rows = rows.filter(function (row) { return row.kind === "phase" && row.id === anchor.id; });
+    }
+    if (!rows.length) return;
+    var section = document.createElement("section");
+    section.className = "full-cluster";
+    var title = document.createElement("h3");
+    title.textContent = "Narrative engine composition";
+    section.appendChild(title);
+    var note = document.createElement("p");
+    note.textContent = "Explicit proposed mechanisms and associations, not proven causal effects or reader outcomes.";
+    section.appendChild(note);
+    rows.forEach(function (row) { renderCompositionRecord(section,row,candidate,sha,navigate); });
+    parent.appendChild(section);
+  }
+
+  function renderEngineCompositionRevision(parent, before, after, priorSha, nextSha) {
+    function index(candidate) {
+      return new Map(engineCompositionRecords(candidate).map(function (row) {
+        return [row.kind + ":" + row.id, row];
+      }));
+    }
+    var old = index(before), next = index(after);
+    new Set(Array.from(old.keys()).concat(Array.from(next.keys()))).forEach(function (id) {
+      var previous = old.get(id), proposed = next.get(id);
+      if (JSON.stringify(previous && previous.value) === JSON.stringify(proposed && proposed.value)) return;
+      var li = document.createElement("li");
+      li.className = "review-change";
+      var heading = document.createElement("p");
+      heading.textContent = "Proposed engine composition change · " + (proposed || previous).title;
+      li.appendChild(heading);
+      [[previous,before,priorSha,"Before"],[proposed,after,nextSha,"After (not applied)"]].forEach(function (entry) {
+        var label = document.createElement("p");
+        label.textContent = entry[3] + (entry[0] ? ":" : ": no recorded composition");
+        li.appendChild(label);
+        if (entry[0]) renderCompositionRecord(li,entry[0],entry[1],entry[2],null);
+      });
+      parent.appendChild(li);
+    });
+  }
+
+  function inspectCompositionRecord(kind,id,sha) {
+    if (!sha || sha !== state.architectureRequestSha || !state.architecture) return;
+    if (kind === "node" && !candidateNode(id)) return;
+    if (kind === "phase" && !(state.architecture.phases || []).some(function (p) { return p.id === id; })) return;
+    state.fullArchitectureDisplay = "focus";
+    if (kind === "node") visitFacet("overview",null,id);
+    else if (kind === "phase") visitFacet("timeline","phase:" + id,null);
+  }
+
   function refreshGenreKnowledge(savedText) {
     var canvasId = remote.canvasId, epoch = genreKnowledgeEpoch;
     return fetch(architectureUrl()).then(apiJson).then(function (projection) {
@@ -735,6 +860,8 @@
       }
       renderGenreContributionRevision($("architecture-diff"), state.architecture, review.candidate,
         state.architectureGenreGuidance, (projection.genre_pack_guidance || {}).pending,
+        state.architectureRequestSha, review.request_sha256);
+      renderEngineCompositionRevision($("architecture-diff"), state.architecture, review.candidate,
         state.architectureRequestSha, review.request_sha256);
       // Open questions: a question-only revision is still a revision, so each change to a question is said here, before
       // Apply, and not only in the comparison that is folded away. Identity is kept across a rewording; a removal is not an answer.
@@ -1925,6 +2052,8 @@
         " · Agent response " + (state.architectureRequestSha || "unavailable");
       var related = $("source-links"); related.replaceChildren();
       renderNodeGenreContributions(related, proposal, state.architectureGenreGuidance, state.architectureRequestSha);
+      renderEngineComposition(related,state.architecture,state.architectureRequestSha,
+        {kind:"node",id:proposal.id},inspectCompositionRecord);
       state.architecture.links.filter(function (edge) {
         return edge.source === proposal.id || edge.target === proposal.id;
       }).forEach(function (edge) {
@@ -2347,8 +2476,12 @@
     $("source-ref").textContent = entry.origin + " · Response " +
       (state.architectureRequestSha || "unavailable") + " · locally scoped";
     var links = $("source-links"); links.replaceChildren();
-    if (entry.nodeId) renderNodeGenreContributions(links, candidateNode(entry.nodeId),
-      state.architectureGenreGuidance, state.architectureRequestSha);
+    if (entry.nodeId) {
+      renderNodeGenreContributions(links, candidateNode(entry.nodeId),
+        state.architectureGenreGuidance, state.architectureRequestSha);
+      renderEngineComposition(links,state.architecture,state.architectureRequestSha,
+        {kind:"node",id:entry.nodeId},inspectCompositionRecord);
+    }
     function action(label, onClick) {
       var b = document.createElement("button"); b.type = "button"; b.className = "facet-link";
       b.textContent = label; b.addEventListener("click", onClick); links.appendChild(b);
@@ -2441,6 +2574,8 @@
     $("source-ref").textContent = "phases/" + phase.id + " · Response " +
       (state.architectureRequestSha || "unavailable") + " · No fixed chapter length implied";
     var links = $("source-links"); links.replaceChildren();
+    renderEngineComposition(links,state.architecture,state.architectureRequestSha,
+      {kind:"phase",id:phase.id},inspectCompositionRecord);
     function detail(label, value) {
       if (!value) return;
       var p = document.createElement("p"); p.textContent = label + ": " + value; links.appendChild(p);
@@ -2634,6 +2769,8 @@
     if (state.fullArchitectureDisplay === "full") {
       renderFullGenreContributions($("studio-full-architecture"), state.architecture,
         state.architectureGenreGuidance, state.architectureRequestSha);
+      renderEngineComposition($("studio-full-architecture"),state.architecture,state.architectureRequestSha,
+        null,inspectCompositionRecord);
     }
     ["viewport","studio-explanatory-hero","studio-semantic-trail","studio-semantic-arrival",
      "unfolding-start","unfolding-local","inspector","genre-timeline"].forEach(function(id){
