@@ -51,7 +51,10 @@ _OPERATION_GUIDANCE = {
         "presented, or in the assumptions of an earlier inquiry. Do not prescribe a plot change for a "
         "presentation problem without a reason. Offer a counter-reading in hypotheses only when it is genuinely "
         "different, and state the uncertainty. If the challenge exposes a more useful investigation, explain "
-        "why it serves the original purpose or how that purpose would change; keep it advisory."
+        "why it serves the original purpose or how that purpose would change; keep it advisory. When examining "
+        "a proposed composition, test the compatibility of the conditions that produce its intended merits. "
+        "A new artistic cost can justify changing the composition, separating its parts or retaining the "
+        "original alternatives. Do not assume the composition is an improvement merely because it combines them."
     ),
     "explore": (
         "Operation explore: propose at least two materially different alternatives, guided by the author's "
@@ -67,7 +70,9 @@ _OPERATION_GUIDANCE = {
         "character_agency, reader_emotion, social_scale, structure, theme or genre_relation. The axis is a "
         "reasoning aid: several alternatives may vary the same dimension when their mechanisms or artistic "
         "consequences genuinely differ. Cosmetic reskins and relabelled costs are not substantive alternatives. "
-        "State intended reader effects as craft hypotheses, not observed responses."
+        "State intended reader effects as craft hypotheses, not observed responses. When developing earlier "
+        "alternatives, consider recombining their valuable conditions, not their labels. Preserve alternatives "
+        "that serve distinct purposes when composition would erase a useful tension."
     ),
     "compare": (
         "Operation compare: contrast the selected elements, or the alternatives identified by the author's "
@@ -78,7 +83,15 @@ _OPERATION_GUIDANCE = {
         "matter. An alternative can be stronger for one purpose and weaker for another. Offer a conditional "
         "preference when justified; do not invent a universal quality ranking, author commitment or observed "
         "reader response. If the comparison changes the creative problem, name the useful next investigation "
-        "without invoking it or revising the story. Use hypotheses only for distinct interpretive readings."
+        "without invoking it or revising the story. When a constructive comparison would serve the author's "
+        "question, explain the conditions responsible for each alternative's merits, and test whether those "
+        "conditions can coexist. A new composition may be proposed in hypotheses: state what it preserves, "
+        "transforms or gives up, how it would work concretely, what new costs or dependencies it creates, "
+        "and why it is not just a compromise or relabelling. Identify contributing prior alternatives by "
+        "their inquiry request_sha256 and hypothesis id in the analysis; these are attributed references "
+        "to proposals, not verified causal evidence. Do not invent a missing alternative. If their merits "
+        "depend on incompatible conditions, explain the conflict instead of forcing a hybrid. A simple "
+        "comparison can have no hypotheses; do not expand it gratuitously. Keep new hypotheses noncanonical."
     ),
     "connect_to_ask": (
         "Operation connect_to_ask: the two anchors may have no recorded relation. State whether a recorded relation "
@@ -240,8 +253,27 @@ def _exchange_book_evidence(store, result: dict) -> dict | None:
             "authority": "working_book_observation_noncanonical"}
 
 
-def _exchange_view(result: dict, request_created_at: str, request_sha: str, store=None) -> dict:
+def _exchange_view(
+    result: dict, request_created_at: str, request_sha: str, store=None, *, for_reasoning: bool = False,
+) -> dict:
+    """Keep the display excerpt compact; constructive follow-ups get bounded fuller alternatives."""
     intent = result.get("intent") or {}
+    analysis = str(result.get("analysis", ""))
+    hypotheses = _with_ids(result.get("hypotheses") or [])
+    uncertainties = result.get("uncertainties") or []
+    analysis_limit, hypothesis_limit, uncertainty_count = (
+        (5000, 1400, 8) if for_reasoning else (1200, 500, 4)
+    )
+    excerpted = []
+    if for_reasoning:
+        if len(analysis) > analysis_limit:
+            excerpted.append("analysis")
+        if any(len(h["description"]) > hypothesis_limit for h in hypotheses):
+            excerpted.append("hypotheses")
+        if len(uncertainties) > uncertainty_count or any(
+            len(str(item)) > 300 for item in uncertainties[:uncertainty_count]
+        ):
+            excerpted.append("uncertainties")
     anchors = []
     for anchor in intent.get("anchors", []):
         view = {"kind": anchor.get("kind"), "id": anchor.get("id")}
@@ -258,18 +290,19 @@ def _exchange_view(result: dict, request_created_at: str, request_sha: str, stor
         "operation": intent.get("operation"),
         "author_question": intent.get("author_text", ""),
         "anchors": anchors,
-        "analysis": str(result.get("analysis", ""))[:1200],
+        "analysis": analysis[:analysis_limit],
         "hypotheses": [
-            {"id": h["id"], "title": h["title"], "description": h["description"][:500],
+            {"id": h["id"], "title": h["title"], "description": h["description"][:hypothesis_limit],
              "divergence_axis": h.get("divergence_axis")}
-            for h in _with_ids(result.get("hypotheses") or [])
+            for h in hypotheses
         ],
-        "uncertainties": [str(item)[:300] for item in (result.get("uncertainties") or [])[:4]],
+        "uncertainties": [str(item)[:300] for item in uncertainties[:uncertainty_count]],
+        **({"excerpted_fields": excerpted} if excerpted else {}),
         **({"book_evidence": book} if (book := _exchange_book_evidence(store, result)) else {}),
     }
 
 
-def _all_completed_exchanges(store) -> list[dict]:
+def _all_completed_exchanges(store, *, for_reasoning: bool = False) -> list[dict]:
     """Every completed inquiry on this canvas, oldest first, each labelled with its baseline."""
     from auteur.host_agent import load_host_agent_request
     from . import studio_architecture as arch
@@ -282,12 +315,16 @@ def _all_completed_exchanges(store) -> list[dict]:
         if not result:
             continue
         request = load_host_agent_request(folder/'request.json')
-        rows.append((request.created_at, _exchange_view(result, request.created_at, folder.name, store)))
+        rows.append((request.created_at, _exchange_view(
+            result, request.created_at, folder.name, store, for_reasoning=for_reasoning,
+        )))
     rows.sort(key=lambda row: (row[0], row[1]['request_sha256']))
     return [view for _, view in rows]
 
 
-def _completed_exchanges(store, baseline_sha: str | None) -> list[dict]:
+def _completed_exchanges(
+    store, baseline_sha: str | None, *, for_reasoning: bool = False,
+) -> list[dict]:
     """Completed inquiries for exactly this applied baseline, oldest first.
 
     Pending-review inquiries examine a proposal rather than this baseline, so they never become
@@ -295,7 +332,7 @@ def _completed_exchanges(store, baseline_sha: str | None) -> list[dict]:
     """
     if not baseline_sha:
         return []
-    return [view for view in _all_completed_exchanges(store)
+    return [view for view in _all_completed_exchanges(store, for_reasoning=for_reasoning)
             if view['baseline_candidate_request_sha256'] == baseline_sha
             and view.get('target', 'current') == 'current']
 
@@ -377,7 +414,10 @@ def prepare_architecture_inquiry(store,graph_intent:dict,*,question_history:bool
             book_packet=None
         context=arch._source(store,previous=current['candidate'])
         _,guidance,design_context=arch._design_context_parts(store,context)
-        prior=_completed_exchanges(store,current['request_sha256'])[-_MAX_PRIOR_IN_REQUEST:]
+        constructive_thread = intent.target == 'current' and intent.operation in ('explore', 'compare', 'challenge')
+        prior=_completed_exchanges(
+            store,current['request_sha256'],for_reasoning=constructive_thread,
+        )[-_MAX_PRIOR_IN_REQUEST:]
         payload={
             'operation':'architecture_inquiry','author_question':intent.author_text,
             'graph_intent':resolved,'working_candidate':proposed,
@@ -422,6 +462,13 @@ def prepare_architecture_inquiry(store,graph_intent:dict,*,question_history:bool
             }
         user=json.dumps(payload,ensure_ascii=False,sort_keys=True)
         system=_SYSTEM+'\n'+_OPERATION_GUIDANCE[intent.operation]
+        if constructive_thread and prior:
+            system += (
+                "\nThe supplied prior_exchanges are at most three same-baseline completed inquiries, "
+                "not a complete history. excerpted_fields, when present, identifies shortened material. "
+                "Do not infer omitted conditions or uncertainty. Prior Book evidence standing is shown "
+                "when available; historical observations are not current facts."
+            )
         if review:
             system+='\n'+_PENDING_REVIEW_GUIDANCE
         if book_packet:

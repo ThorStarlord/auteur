@@ -276,3 +276,87 @@ def test_comparison_and_reflective_challenge_use_the_existing_inquiry_thread(tmp
     assert len(json.loads(pending["request"]["user"])["prior_exchanges"]) == 2
     complete_architecture_inquiry(store, packet(pending, _result([])))
     assert project_architecture(store) == before
+
+
+def test_generative_comparison_recovers_full_alternatives_and_stays_provisional(tmp_path):
+    store = seeded_store(tmp_path)
+    before = project_architecture(store)
+    left = "The survey reveals the loss early. " + "Consider reader knowledge. " * 24 + "Keep the final decision voluntary."
+    right = "The survey reveals the loss late. " + "Consider character agency. " * 24 + "Do not alter the underlying event."
+    analysis = "Compare the conditions. " * 60 + "The timing of the loss is fixed."
+    first = prepare_architecture_inquiry(store, intent(store, operation="explore"))
+    answer = _result([
+        _hypothesis("Early knowledge", "reader_emotion", left),
+        _hypothesis("Late knowledge", "reader_emotion", right),
+    ], analysis=analysis)
+    answer["uncertainties"] = ["Uncertainty " * 40]
+    original = complete_architecture_inquiry(store, packet(first, answer))
+    assert original["history"][0]["hypotheses"][0]["description"] == left[:500]
+    assert original["history"][0]["analysis"] == analysis[:1200]
+    assert "excerpted_fields" not in original["history"][0]
+
+    explain = prepare_architecture_inquiry(store, intent(store, operation="explain"))
+    legacy = json.loads(explain["request"]["user"])["prior_exchanges"][0]
+    assert legacy["hypotheses"][0]["description"] == left[:500]
+    assert legacy["analysis"] == analysis[:1200]
+    assert "excerpted_fields" not in legacy
+
+    comparison = intent(store, operation="compare")
+    comparison["author_text"] = "Construct a distinct alternative if their valuable conditions can coexist."
+    pending = prepare_architecture_inquiry(store, comparison)
+    request = pending["request"]
+    earlier = json.loads(request["user"])["prior_exchanges"][0]
+    assert earlier["request_sha256"] == first["request"]["request_sha256"]
+    assert [h["description"] for h in earlier["hypotheses"]] == [left, right]
+    assert earlier["analysis"] == analysis
+    assert earlier["excerpted_fields"] == ["uncertainties"]
+    assert "instead of forcing a hybrid" in request["system"]
+    assert "not a complete history" in request["system"]
+    assert "Keep new hypotheses noncanonical" in request["system"]
+    composition = _hypothesis(
+        "Separated knowledge and choice", "structure",
+        "Reveal the loss to the reader early but let the character discover it late. "
+        "The event and voluntary decision stay fixed; the cost is reduced shared discovery.",
+    )
+    combined = complete_architecture_inquiry(store, packet(pending, _result(
+        [composition], analysis="Early knowledge and late character discovery need not coincide.",
+    )))
+    assert combined["status"] == "ready"
+    assert combined["result"]["authority"] == "noncanonical_inquiry"
+    assert combined["result"]["hypotheses"][0]["id"] == "h1"
+    assert project_architecture(store) == before
+    challenge = intent(store, operation="challenge")
+    challenge["author_text"] = "Test whether the new separation sacrifices too much shared wonder."
+    follow = prepare_architecture_inquiry(store, challenge)
+    thread = json.loads(follow["request"]["user"])["prior_exchanges"]
+    assert thread[-1]["hypotheses"][0]["description"] == composition["description"]
+    assert "test the compatibility" in follow["request"]["system"]
+    complete_architecture_inquiry(store, packet(follow, _result([])))
+    assert project_architecture(store) == before
+
+    revision = prepare_architecture(
+        store, instruction="Investigate the separated access without adopting it as fact.",
+        selected_alternative={
+            "inquiry_request_sha256": request["request_sha256"], "hypothesis_id": "h1",
+        },
+    )
+    selected = json.loads(revision["request"]["user"])["selected_creative_alternative"]
+    assert selected["description"] == composition["description"]
+    assert selected["authority"] == "noncanonical_creative_alternative"
+    assert selected["operation"] == "compare"
+    assert project_architecture(store)["candidate_request_sha256"] == before["candidate_request_sha256"]
+
+
+def test_generative_comparison_can_leave_incompatible_alternatives_uncombined(tmp_path):
+    store = seeded_store(tmp_path)
+    first = prepare_architecture_inquiry(store, intent(store, operation="explore"))
+    complete_architecture_inquiry(store, packet(first, _result(_pair())))
+    comparison = intent(store, operation="compare")
+    comparison["author_text"] = "Do their merits require incompatible conditions?"
+    pending = prepare_architecture_inquiry(store, comparison)
+    completed = complete_architecture_inquiry(store, packet(pending, _result(
+        [], analysis="The same community cannot both possess and lack the record at the same time.",
+    )))
+    assert completed["status"] == "ready"
+    assert completed["result"]["hypotheses"] == []
+    assert completed["history"][1]["hypotheses"][0]["title"] == _pair()[0]["title"]
