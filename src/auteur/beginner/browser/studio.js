@@ -456,7 +456,72 @@
     lastSynthesisSourceSha = null;
     if (synthesisPanel) synthesisPanel.reset();
   }
+  // Read-only projection of exact pack guidance. Text-only construction keeps
+  // the distinction between current selection and historical captured knowledge.
+  function renderGenreKnowledge(projection) {
+    var root = $("architecture-genre-content"), message = $("architecture-genre-status");
+    root.replaceChildren();
+    message.textContent = "No genre packs selected. Develop from Story Vision as usual.";
+    if (!projection) return;
+    var live = projection.live, applied = projection.applied, pending = projection.pending;
+    if (live && live.status === "invalid") message.textContent = "Selection needs attention: " + live.error;
+    else if (live) message.textContent = "Current saved selection: " + live.packs.map(function (p) {
+      return p.pack_id + "@" + p.version;
+    }).join(", ") + ". Advisory lenses; no genre is accepted.";
+    else message.textContent = "No current selection. Captured knowledge remains historical.";
+    function add(parent, tag, value) {
+      var element = document.createElement(tag);
+      element.textContent = value;
+      parent.appendChild(element);
+      return element;
+    }
+    function group(label, context, sha) {
+      if (!context || context.status !== "ready") return;
+      var section = document.createElement("section");
+      root.appendChild(section);
+      add(section, "h3", label);
+      if (sha) add(section, "p", "Request: " + sha);
+      context.packs.forEach(function (p) {
+        var detail = document.createElement("details");
+        section.appendChild(detail);
+        var knowledge = p.knowledge;
+        add(detail, "summary", knowledge.display_name + " · " + p.version);
+        add(detail, "p", knowledge.description);
+        add(detail, "p", p.source_ref + " · SHA-256 " + p.content_hash);
+        var lists = [
+          ["Reader promises", knowledge.audience_promises, function (row) { return row.description; }],
+          ["Narrative mechanisms", knowledge.narrative_engines, function (row) {
+            return row.name + ": " + row.description + " Tension: " + row.core_conflict;
+          }],
+          ["Scene possibilities", knowledge.scene_functions, function (row) {
+            return row.name + ": " + row.description + " " + row.narrative_impact;
+          }],
+          ["Artistic risks", knowledge.failure_modes, function (row) {
+            return row.name + ": " + row.description + " Try: " + row.revision_direction;
+          }],
+          ["Creative investigations", knowledge.revision_strategies, function (row) {
+            return row.name + ": " + row.description;
+          }],
+        ];
+        lists.forEach(function (entry) {
+          if (!entry[1] || !entry[1].length) return;
+          add(detail, "h4", entry[0]);
+          var list = document.createElement("ul");
+          detail.appendChild(list);
+          entry[1].forEach(function (row) { add(list, "li", entry[2](row)); });
+        });
+      });
+    }
+    if (applied) group("Used by the applied working Architecture (not canon)", applied.context, applied.request_sha256);
+    if (pending) group("Captured by the outstanding request or review", pending.context, pending.request_sha256);
+    if (live && live.status === "ready" && (!applied || JSON.stringify(applied.context) !== JSON.stringify(live)) &&
+        (!pending || JSON.stringify(pending.context) !== JSON.stringify(live))) {
+      group("Selected now · preview, not used by the displayed Architecture", live);
+    }
+  }
+
   function applyArchitectureProjection(projection, openGraph) {
+    renderGenreKnowledge(projection.genre_pack_guidance || null);
     var previousSource = state.architectureRequestSha || state.restoredArchitectureSha;
     state.restoredArchitectureSha = null;
     if (previousSource && previousSource !== projection.candidate_request_sha256) {
@@ -948,6 +1013,7 @@
     status("Copied as editable working note. Original agent proposal remains available.");
   }
   function loadRemote(doc) {
+    renderGenreKnowledge(null);
     resetConsequence();
     resetSynthesis();
     state.architecture = null; state.architectureReview = null; state.architectureCenter = null;

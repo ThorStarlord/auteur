@@ -22,6 +22,7 @@ from .persistence import BeginnerConcurrencyError, _FilesystemLock
 from .studio_store import CanvasStore
 from .studio_architecture import (
     _candidate as architecture_current, _current_candidate_is_stale, _dependency_parts, _digest, _read,
+    architecture_genre_pack_context,
     _recorded_scene_ids, _source,
 )
 from .studio_architecture_graph_intent import GraphAnchor, resolve_anchors
@@ -81,6 +82,11 @@ class RealizationCandidate(BaseModel):
 _SYSTEM = """You are Auteur's STORY REALIZATION agent. Create optional concrete
 fictional elements ONLY when the author requests realization. Use the source-bound
 Narrative Architecture as design guidance, not as a ready-made plot.
+If source.genre_pack_context is present, use its captured, advisory knowledge
+to construct relevant concrete choices and experiences. It is not a new story
+commitment or a live pack lookup. Respect the usage and preserve the author's
+purpose, local experiential value, and meaningful costs; propose rather than
+impose genre conventions.
 Working items may contain only the first 1,000 characters of longer prose.
 Respect content_is_excerpt, content_characters and omitted_working_item_count;
 source fingerprints show freshness, not content the agent has actually read.
@@ -170,6 +176,12 @@ def _source_snapshot(
         "working_items": visible_items,
         "previous_realization": previous,
     }
+    # The applied Architecture request is the source of the craft knowledge,
+    # not a live registry lookup. This preserves the baseline even after a
+    # derived guidance change. Historical no-pack packets retain their shape.
+    genre_context = architecture_genre_pack_context(store, architecture["request_sha256"])
+    if genre_context is not None:
+        result["genre_pack_context"] = genre_context
     if anchors:
         result["creative_anchors"] = anchors
     if source_format == 2:

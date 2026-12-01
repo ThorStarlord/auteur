@@ -38,6 +38,10 @@ from .studio_concepts import (
     record_provisional_concept,
 )
 from .studio_ontology_context import build_relevant_ontology_context
+from .studio_genre_context import (
+    build_genre_pack_context, captured_genre_pack_context, genre_pack_projection,
+    require_valid_genre_pack_context,
+)
 from .studio_architecture_questions import identity_problems as question_identity_problems
 from .studio_architecture_questions import question_changes
 from .studio_store import CanvasStore
@@ -614,9 +618,10 @@ def _guidance_changed(store: CanvasStore, settings: dict, request_user: str, exp
         return False
     expected = expected or settings.get("design_guidance_sha256")
     user = json.loads(request_user)
-    return bool(expected) and _digest(
-        _design_context_parts(store, _user_working_context(store, user))[1]
-    ) != expected
+    _, guidance, _ = _design_context_parts(store, _user_working_context(store, user))
+    # A formerly unsupported selection becoming available warrants new guidance,
+    # but ordinary historical packets with no explicit selection remain unchanged.
+    return bool(expected) and _digest(guidance) != expected
 
 
 def _stale_message(changed: list[str]) -> str:
@@ -783,6 +788,9 @@ def _design_context_parts(
     guidance["ontology_context"] = build_relevant_ontology_context(
         working.get("vision", ""), accepted,
     )
+    genre_context = build_genre_pack_context(working.get("vision", ""))
+    if genre_context is not None:
+        guidance["genre_pack_context"] = genre_context
     return accepted, guidance, {**guidance, "accepted_story_identity": accepted}
 
 
@@ -826,6 +834,9 @@ def _source_fingerprint(store: CanvasStore, request_user: str) -> str:
         if "ontology_context" in design_context
         else _legacy_narrative_design_context(store)
     )
+    # Preserve the pre-pack format-1 source identity. New requests use format 3.
+    if "genre_pack_context" not in design_context:
+        current_design.pop("genre_pack_context", None)
     return _digest({
         "working_context": working,
         "narrative_design_context": current_design,
@@ -837,6 +848,10 @@ Read narrative_design_context in the user request BEFORE composing an architectu
 Its ontology_context contains the shared definitions and relationship directions
 you must use for narrative concepts; those meanings are not author commitments.
 Its source-linked design principles are guidance, not invented author choices.
+When genre_pack_context is present, read its usage and source-qualified craft
+knowledge before construction. Compare the conditions and artistic merits of
+the available mechanisms rather than listing conventions. Contextual genre
+contracts are proposals for this story; they are never copies of a pack.
 The accepted_story_identity, when present, is authoritative;
 the current Story Vision and previous candidate are working material.
 Working item content can be just the first 1,000 characters of a longer
@@ -1050,8 +1065,17 @@ def project_architecture(store: CanvasStore) -> dict:
         status = freshness["status"]
     else:
         status = "not_started"
+    live_packs = build_genre_pack_context(_source(store)["vision"])
+    applied_request = None
+    if current:
+        applied_sha = current["request_sha256"]
+        applied_request = req if req and req.request_sha256 == applied_sha else load_host_agent_request(
+            _root(store) / "requests" / applied_sha / "request.json"
+        )
+    packs = genre_pack_projection(live_packs, applied_request, req if pending else None)
     return {
         "status": status,
+        **({"genre_pack_guidance": packs} if packs is not None else {}),
         # Which governing dependency made the candidate stale, and whether downstream writing changed since.
         "changed_sources": freshness.get("changed_sources", []),
         "downstream_changed": freshness.get("downstream_changed", False),
@@ -1225,6 +1249,16 @@ def _provisional_concepts(store: CanvasStore) -> list[dict]:
         concept.model_dump(mode="json")
         for concept in list_provisional_concepts(store)
     ]
+
+
+def architecture_genre_pack_context(store: CanvasStore, request_sha256: str) -> dict | None:
+    """The exact derived pack knowledge captured by an applied Architecture."""
+    request = load_host_agent_request(
+        _root(store) / "requests" / request_sha256 / "request.json"
+    )
+    if request.request_sha256 != request_sha256 or request.role != "studio_architecture":
+        raise ValueError("architecture genre knowledge origin does not match its request")
+    return captured_genre_pack_context(request)
 
 
 def _resume_ontology_guidance(
@@ -1498,6 +1532,8 @@ def project_architecture_resume(store: CanvasStore) -> dict:
         "pending_request_sha256": pending_sha,
         "pending_review": projection["review"],
         "open_questions": candidate.get("open_questions", []) if candidate else [],
+        **({"genre_pack_guidance": projection["genre_pack_guidance"]}
+           if "genre_pack_guidance" in projection else {}),
         "ontology_guidance": _resume_ontology_guidance(
             store, guidance_sha, vision, accepted,
         ),
@@ -1683,6 +1719,7 @@ def prepare_architecture(
         if not context["vision"].strip() and not context["working_items"]:
             raise ValueError("write a Story Vision or a working idea first")
         _, guidance, design_context = _design_context_parts(store, context)
+        require_valid_genre_pack_context(design_context.get("genre_pack_context"))
         settings = {
             "canvas_id": store.canvas_id,
             **_dependency_settings(store),
