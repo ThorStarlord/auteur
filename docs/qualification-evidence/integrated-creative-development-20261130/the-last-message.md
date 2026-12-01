@@ -295,3 +295,46 @@ The third branch composes anticipatory dread with agency, but cannot preserve th
 There is a new artistic question. Does Ruth's abrupt interruption feel earned by the two marks, or does it make her understand the rule implausibly quickly? The relevant next investigation is a comparison of Ruth's behavior and access to evidence at the second bruise, not another escalation or new curse explanation. The third branch can be preferable if the intended horror rests on intimate speech becoming unsafe rather than explicit supernatural confirmation. If the author instead values direct confirmation and mounting bodily consequence, keep the primary branch. No independent reader verdict, ranking, adoption or claim of observed dread follows.
 
 This example illustrates the distinction between a generative judgment and a generic compromise: preserve the conditions responsible for valued artistic effects where compatible, construct a new concrete action, then recognize a new cost and reconsider the method. Keep the alternatives and their original sources. The candidate #670 changes the existing inquiry guidance and its bounded thread to support such an investigation; this prose is not runtime qualification of that candidate.
+
+
+## 8. Creative value formation — from escalating harm to the loss of trust
+
+**Standing:** contextual artistic inquiry and original writing, not product execution, observed reader response, or an adopted authorial intention. Section 7 leaves a real difficulty: Ruth's interruption can suggest she already understands the supernatural rule, although the scene has established only two injuries and their unsettling coincidence with Mara's answers.
+
+### A refined construction
+
+Hold the first two lies, bruises, hidden recording, late father, lost meeting and finite kitchen confrontation fixed. Instead of making Ruth stop an answer because she is certain what a third lie will do, let her request the unmediated evidence because she no longer wants Mara's interpretation of it. Replace the beginning of the section 7 alternative with:
+
+> "What did he say?"
+>
+> Mara looked at the mark on Ruth's arm.
+>
+> "He—"
+>
+> "Have you still got it?"
+>
+> Mara nodded.
+>
+> "Then I'd rather hear him."
+>
+> Mara went to get her bag.
+
+Continue with the voluntary surrender of the phone from section 7. At the end of the story, retain Ruth's request that Mara leave. Neither sister has to state or verify the rule. Do not add another injury, rule, missed event or explanation of the curse. The behavior makes sense as an ordinary request for a father's last recorded words, even before either sister possesses a confident supernatural explanation.
+
+### What this development makes valuable
+
+The starting brief asks for escalating guilt, dread and irreversible consequence. Earlier comparisons tended to locate escalation in bodily manifestation or the prospect of another lie. This small change reveals another potential artistic value: **a familiar voice has ceased to be a trustworthy means of reaching a shared reality**. Ruth wants to encounter the recording without her sister's account, and Mara must relinquish mediation of the truth. The physical marks are still horrifying, but the chosen action is intelligible without assuming that Ruth has inferred the entire supernatural mechanism.
+
+There are several possible purposes here, rather than one universal hierarchy:
+
+| Possible governing emphasis | Artistic mechanism | What it may sacrifice |
+| --- | --- | --- |
+| Escalating supernatural confirmation | A third injury makes recurrence unmistakable | The restraint and ambiguity of the sisters' response |
+| Intimate anticipatory dread | Ruth interrupts a threatened further lie | Credibility if her certainty appears unearned |
+| Loss of interpretive trust | Ruth asks to hear their father directly, and Mara relinquishes control | An explicit moment of recognition; the supernatural threat may recede too far |
+
+The proposed refined purpose is not simply "more horror": **make dread emerge from the loss of safe intimacy and trustworthy speech, while preserving the supernatural consequence and the irreversible human loss**. This is a proposed craft direction that could deepen the existing brief, not a replacement for it or a commitment inferred from the prose. It may be declined if explicit supernatural escalation is the author's priority. The construction is an attempt to embody the value, not proof that readers will experience it.
+
+The difference matters for subsequent development. Under the first aim, an added explicit manifestation could be worth its cost. Under the refined aim, additional explanation might undermine the unsettling uncertainty that makes the encounter intimate. A later reader comparison would hold the remaining ending fixed and ask whether the direct request sustains dread, whether Ruth's behavior feels credible and whether the withheld meeting retains its emotional weight. If ambiguity merely confuses readers, or if the scene becomes exclusively domestic grief, the proposed purpose or its realization needs reconsideration. No new author-directed intention is recorded here. The existing intention owner can retain an authorized directive if and only if the author explicitly chooses it in an actual project.
+
+This is creative value discovery through a changed action, differentiation between bodily and relational dread, composition of guilt and trust loss, and an advisory refinement of purpose. The prior alternatives remain available. The work stops at this small example; additional contextual variants alone would not qualify the new inquiry contract.
