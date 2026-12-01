@@ -150,3 +150,32 @@ Re-executed both complete Node test files: **16 passed, 0 failed** (8 bridge, 8 
 ### Reconciliation and remaining responsibility
 
 The implementation direction remains warranted. The executed evidence identifies a concrete semantic-presentation repair, now verified at the component boundary. Do not extrapolate these checks into complete application, real-author usability, host-agent creative quality or release qualification. Full integrated Python owner suites, served Studio regression, real matched-brief request preparation/response submission and independent comparative creative review are still blocked by unavailable connected checkout/executor. The next evidence-producing action remains exact integrated execution in a connected workspace. A manually copied full application, automatic workflow trigger change, or another schema increment is not warranted. Main and the four original drafts remain untouched. PR #672 stays draft; no merge or publication claimed.
+
+
+## Executed authored-specimen contract qualification (continuation)
+
+Resume point: `6864b1bba00359a58907a9f52358da3b88046c0a` (PR #672); main remained `b2f71016e04d11a37a8559008c8d56e59538cc24`. Rechecked local GitHub checkout and received `Could not resolve host: github.com`; no installed Auteur package; exact-head hosted runs query returned zero. No accessible workflow-dispatch or independent host-agent execution tool. The selected connected-workspace experiment remains blocked, but actual schema execution is independently warranted because prior evidence for these specimens was a structural/reference audit. No new product capability or schema added.
+
+**Execution environment and recovery.** Python 3.13.5, Pydantic 2.13.5, Linux, pytest. Recovered these exact contiguous source slices from the fixed Git blobs; copied data into a disposable local workspace and checked FNV-1a over JS UTF-16 code units before execution:
+
+| File / slice | Source blob | Characters | FNV-1a |
+| --- | --- | ---: | --- |
+| studio_architecture.py: ArchitectureNode through before SelectedCreativeAlternative | af28e318b97ad5b88674ea9eb6d30e64d7e219e6 | 17662 | bc1e9a2f |
+| studio_engine_composition.py: CraftText through before CONSTRUCTION_GUIDANCE | 618326bc18bcb10afa41a265a2d40f82cd18538e | 3231 | 7af4f7f5 |
+| studio_genre_context.py: GenreContribution through EOF | 3c5a4d9ad5d82f464b88bbff4c86256b9e0c3fca | 2143 | 3a2eefc9 |
+| studio_architecture_questions.py: QUESTION_ID_PATTERN through before question_changes | 7920d2e4cb554ed86fe05d91fd683ab78351dd2e | 2736 | f29df88c |
+| studio_architecture_review.py: _COMPONENT_FIELDS through before _title | exact source at resume SHA | 1512 | 887200ec |
+
+Only the necessary imports were supplied by the harness, not replacements for model/validator/comparator functions. The complete initial and revised candidate bodies, changed_nodes/links/phases and preserve_nodes fields were reconstructed from exact corpus blob `53ada70e351fddf17ef3fa020475bacb148e17c9` as compact JSON with those six keys. A failed/incomplete intermediate transfer was discarded; all three final projections matched their expected hashes before test execution: Wandering Islands 20088 chars `ee920cf1`, Last Message 15767 chars `88486124`, Unheld Note 18648 chars `78aa6f69`. Pack attribution validator was exercised with only the relevant selection and complete id projections of the eight permitted sections from the five exact v0.1.0 pack resources (compact JSON, 3756 chars, FNV-1a `b4e5b38c`). The projection is enough for the validator's actual lookup, not a reconstruction of the real pack-loading/captured-context owner.
+
+**Executed**: `python -m pytest -q -s test_contract_specimens.py` in the disposable recovery workspace — **12 passed, 0 failed, 0 skipped**, 0.15 s. Four parametrized checks per case: (1) initial/revised JSON validation under new_host_agent_response, round-trip and captured pack attribution, refusal when context absent; (2) actual question-identity rules, exact normalized comparator deltas, stable original records; (3) ordinary and legacy genre contract refusal of composed fields, empty-extension shape equivalence, composition with attribution released; (4) refusal of unknown pack ID, nonengine engine_design and new schema v1 response. All six authored candidate bodies passed the complete recovered Pydantic models. The retained repository regression suite now has analogous explicit assertions through real imports and pack owner; that full checkout suite is **not executed** by this result.
+
+| Brief | Initial and revised models | Changed nodes | Changed links | Changed phases | Specified unaffected nodes retained |
+| --- | --- | --- | --- | --- | ---: |
+| Wandering Islands | pass | inquiry | encounter-inquiry | discrimination | 7/7 |
+| Last Message | pass | focal-access, knowledge | speech-knowledge | ordinary, recognition | 5/5 |
+| Unheld Note | pass | intimacy | rescue-intimacy | company, simultaneous | 7/7 |
+
+No node, link or phase identity was added/removed by these authored revisions. The two nonempty open-question IDs and their wording stay unchanged; the third intentionally has no open questions. This demonstrates the representational and selective-revision capacity of the schema in a recovered pure-model boundary. It is not a finding about creative agents independently producing these candidates, their artistic quality, actual request/response ownership, applied-history state, served browser behavior or real-author outcomes.
+
+**Reconciliation.** Retain the current architecture and the matched-brief comparison design. No defect was observed in these executed model tests. The three authored comparisons suggest the already documented conditional practices (selectively couple inquiry with encounters; change access while keeping fictional events fixed; give separate artistic payoffs their own closure). Their evidentiary status has improved from structural audit to candidate-model execution only, not empirical literary efficacy. Do not convert the authored results into a live treatment comparison. The remaining connected execution must use actual owner-staged requests, fresh independent agents without the answer fixtures, exact host envelopes, applied baseline and pending revisions, served UI and an independent artistic review. No new speculative product increment is warranted solely to defer that experiment. Main remains untouched; PR #672 remains draft.

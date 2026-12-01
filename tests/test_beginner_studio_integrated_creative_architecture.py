@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 import pytest
+from pydantic import ValidationError
 
 from auteur.beginner import studio_architecture as arch
 from auteur.beginner.studio_architecture_consequence import prepare_architecture_consequence
@@ -41,11 +42,19 @@ def test_complete_authored_architecture_and_selective_revision(case):
     context = build_genre_pack_context(case["vision"])
     assert context["status"] == "ready"
     for body in (case["candidate"], case["revised"]):
-        model = arch.ComposedArchitectureCandidate.model_validate(
-            body, context={"new_host_agent_response": True},
+        model = arch.ComposedArchitectureCandidate.model_validate_json(
+            json.dumps(body, ensure_ascii=False), context={"new_host_agent_response": True},
         )
         validate_genre_contributions(model.nodes, context)
+        serialized = model.model_dump(mode="json")
+        assert arch.ComposedArchitectureCandidate.model_validate_json(
+            json.dumps(serialized, ensure_ascii=False), context={"new_host_agent_response": True},
+        ).model_dump(mode="json") == serialized
+        with pytest.raises(ValueError, match="no captured pack item"):
+            validate_genre_contributions(model.nodes, None)
     base, revision = normalize(case["candidate"]), normalize(case["revised"])
+    assert not arch.question_identity_problems(base, None, [])
+    assert not arch.question_identity_problems(revision, base, [base])
     diff = arch._candidate_diff(base, revision)
     for collection, key in (("nodes", "changed_nodes"), ("links", "changed_links"), ("phases", "changed_phases")):
         assert diff[collection]["changed"] == sorted(case[key])
@@ -55,6 +64,52 @@ def test_complete_authored_architecture_and_selective_revision(case):
     assert all(original[id_] == after[id_] for id_ in case["preserve_nodes"])
     assert base["open_question_ids"] == revision["open_question_ids"]
     assert base["open_questions"] == revision["open_questions"]
+
+
+@pytest.mark.parametrize("case", CASES, ids=[row["id"] for row in CASES])
+def test_authored_specimens_keep_opt_in_response_shapes(case):
+    for body in (case["candidate"], case["revised"]):
+        plain = deepcopy(body)
+        for row in plain["nodes"]:
+            row.pop("engine_design", None)
+            row.pop("genre_contributions", None)
+        for row in plain["links"]:
+            row.pop("engine_composition", None)
+        for row in plain["phases"]:
+            row.pop("development", None)
+        assert arch.ArchitectureCandidate.model_validate(plain).model_dump(mode="json") == normalize(plain)
+        with pytest.raises(ValidationError):
+            arch.ArchitectureCandidate.model_validate(body)
+        with pytest.raises(ValidationError):
+            arch.GenreGroundedArchitectureCandidate.model_validate(body)
+        composition = deepcopy(body)
+        for row in composition["nodes"]:
+            row.pop("genre_contributions", None)
+        model = arch.ComposedArchitectureCandidate.model_validate(composition)
+        validate_genre_contributions(model.nodes, None)
+        assert all("genre_contributions" not in row for row in model.model_dump(mode="json")["nodes"])
+
+
+@pytest.mark.parametrize("case", CASES, ids=[row["id"] for row in CASES])
+def test_authored_specimens_refuse_uncaptured_knowledge_and_invalid_composition(case):
+    context = build_genre_pack_context(case["vision"])
+    body = deepcopy(case["candidate"])
+    attributed = next(row for row in body["nodes"] if row.get("genre_contributions"))
+    attributed["genre_contributions"][0]["item_id"] = "not_a_pack_item"
+    with pytest.raises(ValueError, match="no captured pack item"):
+        validate_genre_contributions(arch.ComposedArchitectureCandidate.model_validate(body).nodes, context)
+
+    body = deepcopy(case["candidate"])
+    engine = next(row for row in body["nodes"] if row.get("engine_design"))
+    nonengine = next(row for row in body["nodes"] if row["category"] != "engine")
+    nonengine["engine_design"] = deepcopy(engine["engine_design"])
+    with pytest.raises(ValidationError, match="engine_design must belong to an engine node"):
+        normalize(body)
+
+    body = deepcopy(case["candidate"])
+    body["schema_version"] = 1
+    with pytest.raises(ValidationError, match="schema_version 2"):
+        normalize(body)
 
 
 @pytest.mark.parametrize("case", CASES, ids=[row["id"] for row in CASES])
