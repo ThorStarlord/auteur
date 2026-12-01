@@ -20,7 +20,7 @@ from auteur.genre_packs.models import (
     PackApplicabilityEvaluation,
     GenreRecommendationAdvisory,
 )
-from auteur.genre_packs.registry import get_pack_registry
+from auteur.genre_packs.registry import CREATIVE_PACK_VERSIONS, get_pack_registry
 
 import os
 
@@ -217,6 +217,17 @@ def recommend_genre_profile(
     This function is strictly read-only and causes zero pre-acceptance state mutation.
     """
     applicability = evaluate_pack_applicability(premise_text, pack_id=pack_id, version=version)
+    if pack_id in CREATIVE_PACK_VERSIONS:
+        return GenreRecommendationAdvisory(
+            status="no_applicable_pack",
+            message=(
+                f"'{pack_id}' is a creative knowledge pack, not a configured deterministic "
+                "profile recommender. Select it as a Studio creative lens instead."
+            ),
+            evaluated_packs=[applicability],
+            recommended_next_actions=[f"Add 'Genre packs: {pack_id}' to Story Vision and develop Architecture."],
+            mutated_state=False,
+        )
     if applicability.status != PackApplicabilityStatus.APPLICABLE:
         return GenreRecommendationAdvisory(
             status="no_applicable_pack",

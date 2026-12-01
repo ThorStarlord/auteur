@@ -1,0 +1,71 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import vm from "node:vm";
+
+const source = fs.readFileSync(new URL("../src/auteur/beginner/browser/studio.js",import.meta.url),"utf8");
+const start = source.indexOf("  function engineCompositionRecords(");
+const end = source.indexOf("  function inspectCompositionRecord(",start);
+assert.ok(start >= 0 && end > start);
+class Element {
+  constructor(tag) { this.tag=tag; this.children=[]; this.textContent=""; this.events={}; }
+  appendChild(child) { this.children.push(child); }
+  addEventListener(kind,fn) { this.events[kind]=fn; }
+}
+const context=vm.createContext({document:{createElement:tag=>new Element(tag)}});
+vm.runInContext(source.slice(start,end),context);
+const {engineCompositionRecords,renderEngineComposition,renderEngineCompositionRevision}=context;
+function all(el){return [el,...el.children.flatMap(all)];}
+function texts(el){return all(el).map(e=>e.textContent);}
+const design={role:"co_governing",purpose:"<img onerror=bad()>",activation:"New arrival",
+  state_change:"Local practices change",continuation:"New obligations or finite closure",exhaustion_or_cost:"Repetition"};
+const composition={kind:"productive_independence",mechanism:"Discovery need not be evidence",tradeoff:"Fewer clues"};
+const candidate={nodes:[{id:"e",title:"Encounter",category:"engine",engine_design:design},
+  {id:"f",title:"Mystery",category:"engine"},{id:"experience",title:"Wonder",category:"reader_experience"}],
+  links:[{id:"e-f",source:"e",target:"f",engine_composition:composition},{id:"e-x",source:"e",target:"experience"}],
+  phases:[{id:"p",title:"Arrival",development:[{dimension:"experiential",engine_ids:["e"],movement:"Wonder expands",condition_or_cost:"Leave space"}]}]};
+test("records retain exact identity and do not infer composition for generic links",()=>{
+  const rows=engineCompositionRecords(candidate);
+  assert.equal(rows.length,3);
+  assert.equal(rows[0].source,"nodes/e/engine_design");
+  assert.equal(rows[1].source,"links/e-f/engine_composition");
+  assert.equal(rows[2].source,"phases/p/development");
+  assert.equal(engineCompositionRecords({nodes:[{id:"e",category:"engine"}]}).length,0);
+});
+test("full inspection labels source and proposal, text only",()=>{
+  const root=new Element("div");
+  renderEngineComposition(root,candidate,"a",null,null);
+  assert.ok(texts(root).some(t=>t.includes("not proven causal effects")));
+  assert.ok(texts(root).includes("Artistic purpose: <img onerror=bad()>"));
+  assert.ok(texts(root).includes("Standing: Preserves autonomous value; not a causal dependency."));
+  assert.ok(texts(root).includes("experiential movement: Wonder expands"));
+  assert.ok(texts(root).some(t=>t.includes("Response a")));
+});
+test("focused inspection follows explicit neighbors only and keeps the response in navigation",()=>{
+  const root=new Element("div"), calls=[];
+  renderEngineComposition(root,candidate,"applied",{kind:"node",id:"experience"},(...args)=>calls.push(args));
+  assert.ok(texts(root).includes("Encounter · node"));
+  assert.ok(!texts(root).some(t=>t.includes("Arrival · phase")));
+  const button=all(root).find(e=>e.tag==="button");
+  assert.ok(button);button.events.click();
+  assert.deepEqual(calls,[["node","e","applied"]]);
+  const phase=new Element("div");
+  renderEngineComposition(phase,candidate,"applied",{kind:"phase",id:"p"},()=>{});
+  assert.ok(texts(phase).includes("Arrival · phase"));
+  assert.ok(!texts(phase).includes("Encounter · node"));
+});
+test("revision compares explicit record values and labels sides without pending navigation",()=>{
+  const root=new Element("div");
+  renderEngineCompositionRevision(root,candidate,candidate,"a","b");
+  assert.equal(root.children.length,0);
+  const revised=JSON.parse(JSON.stringify(candidate));
+  revised.nodes[0].engine_design.continuation="Finite closure";
+  delete revised.links[0].engine_composition;
+  renderEngineCompositionRevision(root,candidate,revised,"a","b");
+  assert.equal(root.children.length,2);
+  assert.ok(texts(root).includes("After (not applied): no recorded composition"));
+  assert.ok(texts(root).includes("Renewal or closure: Finite closure"));
+  assert.ok(texts(root).some(t=>t.includes("Response a")));
+  assert.ok(texts(root).some(t=>t.includes("Response b")));
+  assert.ok(!all(root).some(e=>e.tag==="button"));
+});

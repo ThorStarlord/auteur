@@ -5,6 +5,17 @@ from auteur.genre_packs.models import GenrePack, SubgenreProfile, GenreErrorCode
 from auteur.genre_packs.loader import load_built_in_pack
 
 
+# Creative knowledge only: the legacy deterministic recommendation route is
+# not enabled for these packs. Keep versions explicit and available to Studio.
+CREATIVE_PACK_VERSIONS = {
+    "fantasy": "0.1.0",
+    "mystery": "0.1.0",
+    "horror": "0.1.0",
+    "romance": "0.1.0",
+    "superhero": "0.1.0",
+}
+
+
 class GenrePackRegistry:
     """Registry of available Genre Packs and subgenre profiles."""
 
@@ -14,11 +25,14 @@ class GenrePackRegistry:
         self._load_built_ins()
 
     def _load_built_ins(self) -> None:
-        try:
-            pack, content_hash = load_built_in_pack("erotic_fiction", "0.1.0")
-            self.register_pack(pack, content_hash)
-        except Exception:
-            pass
+        for pack_id, version in (("erotic_fiction", "0.1.0"), *CREATIVE_PACK_VERSIONS.items()):
+            try:
+                pack, content_hash = load_built_in_pack(pack_id, version)
+                self.register_pack(pack, content_hash)
+            except GenrePackError:
+                # Keep the existing registry tolerant of unavailable resources.
+                # Studio's explicit selection reports unavailable/invalid packs.
+                continue
 
     def register_pack(self, pack: GenrePack, content_hash: str) -> None:
         key = (pack.pack_id, pack.version)

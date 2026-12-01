@@ -456,7 +456,289 @@
     lastSynthesisSourceSha = null;
     if (synthesisPanel) synthesisPanel.reset();
   }
+  // Read-only projection of exact pack guidance. Text-only construction keeps
+  // the distinction between current selection and historical captured knowledge.
+  var genreKnowledgeEpoch = 0;
+  function renderGenreKnowledge(projection) {
+    genreKnowledgeEpoch += 1;
+    var root = $("architecture-genre-content"), message = $("architecture-genre-status");
+    root.replaceChildren();
+    message.textContent = "No genre packs selected. Develop from Story Vision as usual.";
+    if (!projection) return;
+    var live = projection.live, applied = projection.applied, pending = projection.pending;
+    if (live && live.status === "invalid") message.textContent = "Selection needs attention: " + live.error;
+    else if (live) message.textContent = "Current saved selection: " + live.packs.map(function (p) {
+      return p.pack_id + "@" + p.version;
+    }).join(", ") + ". Advisory lenses; no genre is accepted.";
+    else message.textContent = "No current selection. Captured knowledge remains historical.";
+    function add(parent, tag, value) {
+      var element = document.createElement(tag);
+      element.textContent = value;
+      parent.appendChild(element);
+      return element;
+    }
+    function group(label, context, sha) {
+      if (!context || context.status !== "ready") return;
+      var section = document.createElement("section");
+      root.appendChild(section);
+      add(section, "h3", label);
+      if (sha) add(section, "p", "Request: " + sha);
+      context.packs.forEach(function (p) {
+        var detail = document.createElement("details");
+        section.appendChild(detail);
+        var knowledge = p.knowledge;
+        add(detail, "summary", knowledge.display_name + " · " + p.version);
+        add(detail, "p", knowledge.description);
+        add(detail, "p", p.source_ref + " · SHA-256 " + p.content_hash);
+        var lists = [
+          ["Reader promises", knowledge.audience_promises, function (row) { return row.description; }],
+          ["Narrative mechanisms", knowledge.narrative_engines, function (row) {
+            return row.name + ": " + row.description + " Tension: " + row.core_conflict;
+          }],
+          ["Scene possibilities", knowledge.scene_functions, function (row) {
+            return row.name + ": " + row.description + " " + row.narrative_impact;
+          }],
+          ["Artistic risks", knowledge.failure_modes, function (row) {
+            return row.name + ": " + row.description + " Try: " + row.revision_direction;
+          }],
+          ["Creative investigations", knowledge.revision_strategies, function (row) {
+            return row.name + ": " + row.description;
+          }],
+        ];
+        lists.forEach(function (entry) {
+          if (!entry[1] || !entry[1].length) return;
+          add(detail, "h4", entry[0]);
+          var list = document.createElement("ul");
+          detail.appendChild(list);
+          entry[1].forEach(function (row) { add(list, "li", entry[2](row)); });
+        });
+      });
+    }
+    if (applied) group("Supplied to the applied working Architecture (not canon)", applied.context, applied.request_sha256);
+    if (pending) group("Captured by the outstanding request or review", pending.context, pending.request_sha256);
+    if (live && live.status === "ready" && !projection.live_matches_applied && !projection.live_matches_pending) {
+      group("Selected now · preview, not supplied to the displayed Architecture", live);
+    }
+  }
+
+  function renderNodeGenreContributions(parent, node, applied, requestSha) {
+    if (!node || !(node.genre_contributions || []).length) return;
+    var section = document.createElement("details");
+    function add(tag, value) {
+      var el = document.createElement(tag);
+      el.textContent = value;
+      section.appendChild(el);
+    }
+    add("summary", "Genre contributions · agent-proposed / not accepted");
+    node.genre_contributions.forEach(function (row) {
+      var context = applied && applied.request_sha256 === requestSha && applied.context;
+      var pack = context && context.status === "ready" && (context.packs || []).find(function (p) {
+        return p.pack_id === row.pack_id;
+      });
+      var item = pack && (pack.knowledge[row.section] || []).find(function (i) {
+        return i.id === row.item_id;
+      });
+      add("h4", row.role + " · " + (item ? (item.name || item.id) : row.item_id));
+      if (item && item.description) add("p", "Source mechanism: " + item.description);
+      add("p", "Proposed application: " + row.application);
+      add("p", "Artistic tradeoff: " + row.tradeoff);
+      add("p", item ? "Captured source: " + pack.pack_id + "@" + pack.version +
+        " / " + row.section + "/" + row.item_id + " · SHA-256 " + pack.content_hash :
+        "Captured source unavailable for this Architecture; no live substitution.");
+    });
+    parent.appendChild(section);
+  }
+
+  function renderFullGenreContributions(parent, candidate, applied, requestSha) {
+    var nodes = (candidate && candidate.nodes || []).filter(function (node) {
+      return (node.genre_contributions || []).length;
+    });
+    if (!nodes.length) return;
+    var section = document.createElement("section");
+    section.className = "full-cluster";
+    var title = document.createElement("h3");
+    title.textContent = "Genre-grounded narrative decisions";
+    section.appendChild(title);
+    nodes.forEach(function (node) {
+      var heading = document.createElement("h4");
+      heading.textContent = node.title + " · " + node.category;
+      section.appendChild(heading);
+      renderNodeGenreContributions(section, node, applied, requestSha);
+    });
+    parent.appendChild(section);
+  }
+
+  function renderGenreContributionRevision(parent, before, after, applied, pending, priorSha, nextSha) {
+    var old = new Map((before && before.nodes || []).map(function (n) { return [n.id, n]; }));
+    var next = new Map((after && after.nodes || []).map(function (n) { return [n.id, n]; }));
+    function rows(node) { return node && node.genre_contributions || []; }
+    function signature(node, capture, sha) {
+      return JSON.stringify(rows(node).map(function (row) {
+        var context = capture && capture.request_sha256 === sha && capture.context;
+        var pack = context && (context.packs || []).find(function (p) { return p.pack_id === row.pack_id; });
+        return [row, pack ? [pack.version, pack.content_hash] : null];
+      }));
+    }
+    new Set(Array.from(old.keys()).concat(Array.from(next.keys()))).forEach(function (id) {
+      var previous = old.get(id), proposed = next.get(id);
+      if (signature(previous, applied, priorSha) === signature(proposed, pending, nextSha)) return;
+      var li = document.createElement("li");
+      li.className = "review-change";
+      var heading = document.createElement("p");
+      heading.textContent = "Proposed genre attribution change · " + (proposed || previous).title;
+      li.appendChild(heading);
+      [[previous, applied, priorSha, "Before"], [proposed, pending, nextSha, "After (not applied)"]]
+        .forEach(function (entry) {
+          var label = document.createElement("p");
+          label.textContent = entry[3] + (rows(entry[0]).length ? ":" : ": no recorded contributions");
+          li.appendChild(label);
+          renderNodeGenreContributions(li, entry[0], entry[1], entry[2]);
+        });
+      parent.appendChild(li);
+    });
+  }
+
+  function engineCompositionRecords(candidate) {
+    if (!candidate) return [];
+    var nodes = candidate.nodes || [], rows = [];
+    function name(id) {
+      var node = nodes.find(function (n) { return n.id === id; });
+      return node ? node.title : id;
+    }
+    nodes.forEach(function (node) {
+      var d = node.engine_design;
+      if (!d) return;
+      rows.push({kind:"node", id:node.id, title:node.title, refs:[node.id],
+        source:"nodes/" + node.id + "/engine_design", value:d,
+        lines:[["Proposed role",d.role.replace(/_/g," ")],["Artistic purpose",d.purpose],
+          ["Activation",d.activation],["State transformation",d.state_change],
+          ["Renewal or closure",d.continuation],["Exhaustion or cost",d.exhaustion_or_cost]]});
+    });
+    (candidate.links || []).forEach(function (link) {
+      var c = link.engine_composition;
+      if (!c) return;
+      rows.push({kind:"link",id:link.id,title:name(link.source) + " → " + name(link.target),
+        refs:[link.source,link.target],source:"links/" + link.id + "/engine_composition",value:c,
+        lines:[["Proposed composition",c.kind.replace(/_/g," ")],["Mechanism",c.mechanism],
+          ["Artistic tradeoff",c.tradeoff]].concat(c.kind === "productive_independence" ?
+          [["Standing","Preserves autonomous value; not a causal dependency."]] : [])});
+    });
+    (candidate.phases || []).forEach(function (phase) {
+      var d = phase.development || [];
+      if (!d.length) return;
+      var refs = Array.from(new Set(d.flatMap(function (row) { return row.engine_ids; })));
+      rows.push({kind:"phase",id:phase.id,title:phase.title,refs:refs,
+        source:"phases/" + phase.id + "/development",value:d,
+        lines:d.flatMap(function (row) {
+          return [[row.dimension + " movement",row.movement],["Associated engines",row.engine_ids.map(name).join(" · ")],
+            ["Condition or cost",row.condition_or_cost]];
+        })});
+    });
+    return rows;
+  }
+
+  function renderCompositionRecord(parent, row, candidate, sha, navigate) {
+    var detail = document.createElement("details");
+    function add(tag, value) {
+      var el = document.createElement(tag);
+      el.textContent = value;
+      detail.appendChild(el);
+    }
+    add("summary", row.title + " · " + row.kind);
+    add("p", "Recorded working proposal / not accepted · " + row.source + " · Response " + (sha || "unavailable"));
+    row.lines.forEach(function (line) { add("p", line[0] + ": " + line[1]); });
+    if (navigate && sha) {
+      var targets = (candidate.nodes || []).filter(function (node) { return row.refs.includes(node.id); });
+      function jump(kind, id, title) {
+        var button = document.createElement("button");
+        button.type = "button"; button.className = "facet-link";
+        button.textContent = "Inspect " + title;
+        button.addEventListener("click", function () { navigate(kind, id, sha); });
+        detail.appendChild(button);
+      }
+      targets.forEach(function (node) { jump("node", node.id, node.title); });
+      if (row.kind === "phase") jump("phase",row.id,row.title);
+    }
+    parent.appendChild(detail);
+  }
+
+  function renderEngineComposition(parent, candidate, sha, anchor, navigate) {
+    var rows = engineCompositionRecords(candidate);
+    if (anchor && anchor.kind === "node") {
+      var direct = new Set();
+      (candidate.links || []).forEach(function (link) {
+        if (link.source === anchor.id) direct.add(link.target);
+        if (link.target === anchor.id) direct.add(link.source);
+      });
+      rows = rows.filter(function (row) {
+        return row.refs.includes(anchor.id) || (row.kind === "node" && direct.has(row.id));
+      });
+    } else if (anchor && anchor.kind === "phase") {
+      rows = rows.filter(function (row) { return row.kind === "phase" && row.id === anchor.id; });
+    }
+    if (!rows.length) return;
+    var section = document.createElement("section");
+    section.className = "full-cluster";
+    var title = document.createElement("h3");
+    title.textContent = "Narrative engine composition";
+    section.appendChild(title);
+    var note = document.createElement("p");
+    note.textContent = "Explicit proposed mechanisms and associations, not proven causal effects or reader outcomes.";
+    section.appendChild(note);
+    rows.forEach(function (row) { renderCompositionRecord(section,row,candidate,sha,navigate); });
+    parent.appendChild(section);
+  }
+
+  function renderEngineCompositionRevision(parent, before, after, priorSha, nextSha) {
+    function index(candidate) {
+      return new Map(engineCompositionRecords(candidate).map(function (row) {
+        return [row.kind + ":" + row.id, row];
+      }));
+    }
+    var old = index(before), next = index(after);
+    new Set(Array.from(old.keys()).concat(Array.from(next.keys()))).forEach(function (id) {
+      var previous = old.get(id), proposed = next.get(id);
+      if (JSON.stringify(previous && previous.value) === JSON.stringify(proposed && proposed.value)) return;
+      var li = document.createElement("li");
+      li.className = "review-change";
+      var heading = document.createElement("p");
+      heading.textContent = "Proposed engine composition change · " + (proposed || previous).title;
+      li.appendChild(heading);
+      [[previous,before,priorSha,"Before"],[proposed,after,nextSha,"After (not applied)"]].forEach(function (entry) {
+        var label = document.createElement("p");
+        label.textContent = entry[3] + (entry[0] ? ":" : ": no recorded composition");
+        li.appendChild(label);
+        if (entry[0]) renderCompositionRecord(li,entry[0],entry[1],entry[2],null);
+      });
+      parent.appendChild(li);
+    });
+  }
+
+  function inspectCompositionRecord(kind,id,sha) {
+    if (!sha || sha !== state.architectureRequestSha || !state.architecture) return;
+    if (kind === "node" && !candidateNode(id)) return;
+    if (kind === "phase" && !(state.architecture.phases || []).some(function (p) { return p.id === id; })) return;
+    state.fullArchitectureDisplay = "focus";
+    if (kind === "node") visitFacet("overview",null,id);
+    else if (kind === "phase") visitFacet("timeline","phase:" + id,null);
+  }
+
+  function refreshGenreKnowledge(savedText) {
+    var canvasId = remote.canvasId, epoch = genreKnowledgeEpoch;
+    return fetch(architectureUrl()).then(apiJson).then(function (projection) {
+      if (remote.canvasId === canvasId && epoch === genreKnowledgeEpoch &&
+          (visionItem() ? visionItem().content : "") === savedText) {
+        renderGenreKnowledge(projection.genre_pack_guidance || null);
+      }
+    }).catch(function (error) {
+      if (remote.canvasId === canvasId && epoch === genreKnowledgeEpoch) {
+        $("architecture-genre-status").textContent = "Genre knowledge unavailable: " + error.message;
+      }
+    });
+  }
+
   function applyArchitectureProjection(projection, openGraph) {
+    renderGenreKnowledge(projection.genre_pack_guidance || null);
     var previousSource = state.architectureRequestSha || state.restoredArchitectureSha;
     state.restoredArchitectureSha = null;
     if (previousSource && previousSource !== projection.candidate_request_sha256) {
@@ -472,6 +754,7 @@
       state.facetSelection = null;
     }
     state.architecture = projection.candidate;
+    state.architectureGenreGuidance = (projection.genre_pack_guidance || {}).applied || null;
     state.architectureSourceStatus = projection.status;
     if (state.selectedPhase && (!state.architecture ||
         !state.architecture.phases.some(function (p) { return p.id === state.selectedPhase; })))
@@ -575,6 +858,11 @@
           appendReviewLine("Governing summary changed");
         }
       }
+      renderGenreContributionRevision($("architecture-diff"), state.architecture, review.candidate,
+        state.architectureGenreGuidance, (projection.genre_pack_guidance || {}).pending,
+        state.architectureRequestSha, review.request_sha256);
+      renderEngineCompositionRevision($("architecture-diff"), state.architecture, review.candidate,
+        state.architectureRequestSha, review.request_sha256);
       // Open questions: a question-only revision is still a revision, so each change to a question is said here, before
       // Apply, and not only in the comparison that is folded away. Identity is kept across a rewording; a removal is not an answer.
       var questionChanges = review.question_changes;
@@ -948,9 +1236,11 @@
     status("Copied as editable working note. Original agent proposal remains available.");
   }
   function loadRemote(doc) {
+    renderGenreKnowledge(null);
     resetConsequence();
     resetSynthesis();
     state.architecture = null; state.architectureReview = null; state.architectureCenter = null;
+    state.architectureGenreGuidance = null;
     state.architectureSourceStatus = "not_started";
     state.selectedPhase = null;
     state.candidatePositions = {}; state.selectedCandidate = null;
@@ -1761,6 +2051,9 @@
       $("source-ref").textContent = "Working scope: " + proposal.scope +
         " · Agent response " + (state.architectureRequestSha || "unavailable");
       var related = $("source-links"); related.replaceChildren();
+      renderNodeGenreContributions(related, proposal, state.architectureGenreGuidance, state.architectureRequestSha);
+      renderEngineComposition(related,state.architecture,state.architectureRequestSha,
+        {kind:"node",id:proposal.id},inspectCompositionRecord);
       state.architecture.links.filter(function (edge) {
         return edge.source === proposal.id || edge.target === proposal.id;
       }).forEach(function (edge) {
@@ -2183,6 +2476,12 @@
     $("source-ref").textContent = entry.origin + " · Response " +
       (state.architectureRequestSha || "unavailable") + " · locally scoped";
     var links = $("source-links"); links.replaceChildren();
+    if (entry.nodeId) {
+      renderNodeGenreContributions(links, candidateNode(entry.nodeId),
+        state.architectureGenreGuidance, state.architectureRequestSha);
+      renderEngineComposition(links,state.architecture,state.architectureRequestSha,
+        {kind:"node",id:entry.nodeId},inspectCompositionRecord);
+    }
     function action(label, onClick) {
       var b = document.createElement("button"); b.type = "button"; b.className = "facet-link";
       b.textContent = label; b.addEventListener("click", onClick); links.appendChild(b);
@@ -2275,6 +2574,8 @@
     $("source-ref").textContent = "phases/" + phase.id + " · Response " +
       (state.architectureRequestSha || "unavailable") + " · No fixed chapter length implied";
     var links = $("source-links"); links.replaceChildren();
+    renderEngineComposition(links,state.architecture,state.architectureRequestSha,
+      {kind:"phase",id:phase.id},inspectCompositionRecord);
     function detail(label, value) {
       if (!value) return;
       var p = document.createElement("p"); p.textContent = label + ": " + value; links.appendChild(p);
@@ -2465,6 +2766,12 @@
     if (!fullArchitectureController) return;
     var full = fullArchitectureController.render();
     if (!full) return;
+    if (state.fullArchitectureDisplay === "full") {
+      renderFullGenreContributions($("studio-full-architecture"), state.architecture,
+        state.architectureGenreGuidance, state.architectureRequestSha);
+      renderEngineComposition($("studio-full-architecture"),state.architecture,state.architectureRequestSha,
+        null,inspectCompositionRecord);
+    }
     ["viewport","studio-explanatory-hero","studio-semantic-trail","studio-semantic-arrival",
      "unfolding-start","unfolding-local","inspector","genre-timeline"].forEach(function(id){
        $(id).hidden = true;
@@ -3610,13 +3917,16 @@
   });
   $("vision-text").addEventListener("input", updateVision);
   $("vision-save").addEventListener("click", function () {
-    var savedText = $("vision-text").value;
+    var savedText = $("vision-text").value, canvasId = remote.canvasId;
     updateVision();
     if (remote.timer !== null) { clearTimeout(remote.timer); remote.timer = null; queueSave(); }
     // Do not collapse unsaved text if persistence failed or new edits arrived.
     Promise.resolve(remote.queue).then(function () {
-      if (!remote.ready || remote.failed || !visionItem() ||
-          !visionItem().content.trim() || visionItem().content !== savedText) return;
+      var currentVision = visionItem();
+      if (!remote.ready || remote.failed || remote.canvasId !== canvasId ||
+          (currentVision ? currentVision.content : "") !== savedText) return;
+      refreshGenreKnowledge(savedText);
+      if (!currentVision || !currentVision.content.trim()) return;
       showVision();
       $("vision-disclosure").open = false;
     });

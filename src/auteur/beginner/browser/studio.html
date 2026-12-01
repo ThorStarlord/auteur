@@ -126,6 +126,14 @@
           <button id="architecture-revise" type="button">Request a revised candidate</button>
         </details>
         <span id="architecture-status" role="status" aria-live="polite">No agent architecture requested.</span>
+        <details id="architecture-genre-knowledge" class="architecture-creative-graph">
+          <summary>Genre knowledge · creative lenses</summary>
+          <p>Optional craft guidance, not accepted story genres. Add a single line to Story Vision and save:
+            <code>Genre packs: fantasy, mystery</code>. Choose up to three: fantasy, mystery, horror, romance, superhero.
+            Use <code>Genre packs: none</code> or remove the line to release the lenses.</p>
+          <p id="architecture-genre-status" role="status">No genre pack context loaded.</p>
+          <div id="architecture-genre-content"></div>
+        </details>
         <details id="architecture-creative-graph" class="architecture-creative-graph" hidden>
           <summary>Explore graph with coding agent (experimental)</summary>
           <p>Choose a recorded node, relationship or component. Inspect and Trace remain local; creative inquiries prepare a request but never silently run a model or revise the working story.</p>

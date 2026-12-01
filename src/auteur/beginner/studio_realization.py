@@ -22,6 +22,7 @@ from .persistence import BeginnerConcurrencyError, _FilesystemLock
 from .studio_store import CanvasStore
 from .studio_architecture import (
     _candidate as architecture_current, _current_candidate_is_stale, _dependency_parts, _digest, _read,
+    architecture_genre_pack_context,
     _recorded_scene_ids, _source,
 )
 from .studio_architecture_graph_intent import GraphAnchor, resolve_anchors
@@ -76,6 +77,13 @@ class RealizationCandidate(BaseModel):
         if len({item.id for item in self.architecture_feedback}) != len(self.architecture_feedback):
             raise ValueError("duplicate architecture feedback id")
         return self
+
+
+_GENRE_PACK_REALIZATION_GUIDANCE = """If source.genre_pack_context is present, use its captured, advisory knowledge
+to construct relevant concrete choices and experiences. It is not a new story
+commitment or a live pack lookup. Respect the usage and preserve the author's
+purpose, local experiential value, and meaningful costs; propose rather than
+impose genre conventions."""
 
 
 _SYSTEM = """You are Auteur's STORY REALIZATION agent. Create optional concrete
@@ -170,6 +178,12 @@ def _source_snapshot(
         "working_items": visible_items,
         "previous_realization": previous,
     }
+    # The applied Architecture request is the source of the craft knowledge,
+    # not a live registry lookup. This preserves the baseline even after a
+    # derived guidance change. Historical no-pack packets retain their shape.
+    genre_context = architecture_genre_pack_context(store, architecture["request_sha256"])
+    if genre_context is not None:
+        result["genre_pack_context"] = genre_context
     if anchors:
         result["creative_anchors"] = anchors
     if source_format == 2:
@@ -340,7 +354,9 @@ def prepare_realization(
                           sort_keys=True, ensure_ascii=False)
         request = build_host_agent_request(
             candidate_id="realization-" + _digest({"source": sha, "user": user})[:24],
-            role="studio_realization", system=_SYSTEM, user=user,
+            role="studio_realization",
+            system=_SYSTEM + ("\n" + _GENRE_PACK_REALIZATION_GUIDANCE if "genre_pack_context" in context else ""),
+            user=user,
             settings={"canvas_id": store.canvas_id, "source_sha256": sha,
                       "freshness_format": 3,
                       "dependency_components": _dependencies(
