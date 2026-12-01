@@ -510,3 +510,5 @@ body.scene-docked #inspector { display:none; }
 .engine-composition-source { margin: 8px 0; font-size: .76rem; overflow-wrap: anywhere; }
 .engine-composition-source > summary { cursor: pointer; }
 .engine-composition-source > p { margin: 6px 0; overflow-wrap: anywhere; }
+
+.engine-composition-record > .facet-link { width: auto; display: inline-block; margin: 5px 8px 0 0; white-space: normal; max-width: 100%; }

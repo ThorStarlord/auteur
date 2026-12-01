@@ -14,7 +14,8 @@ class Element {
 }
 const context=vm.createContext({document:{createElement:tag=>new Element(tag)}});
 vm.runInContext(source.slice(start,end),context);
-const {engineCompositionRecords,renderEngineComposition,renderEngineCompositionRevision}=context;
+const {engineCompositionRecords,compositionExperienceRows,compositionInquiryTarget,
+  renderEngineComposition,renderEngineCompositionRevision}=context;
 function all(el){return [el,...el.children.flatMap(all)];}
 function texts(el){return all(el).map(e=>e.textContent);}
 const design={role:"co_governing",purpose:"<img onerror=bad()>",activation:"New arrival",
@@ -38,7 +39,7 @@ test("full inspection labels source and proposal, text only",()=>{
   assert.ok(texts(root).some(t=>t.includes("not proven causal effects")));
   assert.ok(texts(root).includes("Artistic purpose: <img onerror=bad()>"));
   assert.deepEqual(all(root).filter(e=>e.tag==="h4").map(e=>e.textContent),
-    ["Engine anatomy","Engine relationships","Development across phases"]);
+    ["Reader experience and recorded mechanisms","Engine anatomy","Engine relationships","Development across phases"]);
   assert.equal(all(root).filter(e=>e.className==="engine-composition-source").length,3);
   assert.equal(all(root).filter(e=>e.textContent==="Source record").length,3);
   assert.ok(texts(root).includes("Standing: Preserves autonomous value; not a causal dependency."));
@@ -72,4 +73,40 @@ test("revision compares explicit record values and labels sides without pending 
   assert.ok(texts(root).some(t=>t.includes("Response a")));
   assert.ok(texts(root).some(t=>t.includes("Response b")));
   assert.ok(!all(root).some(e=>e.tag==="button"));
+});
+
+test("experience reading path follows only direct recorded engine links",()=>{
+  const [row]=compositionExperienceRows(candidate);
+  assert.equal(row.experience.id,"experience");
+  assert.equal(row.connections.length,1);
+  assert.equal(row.connections[0].engine.id,"e");
+  const root=new Element("div"), calls=[];
+  renderEngineComposition(root,candidate,"applied",null,null,(intent,sha)=>calls.push({intent,sha}));
+  const button=all(root).find(e=>e.textContent==="Explore this reader experience");
+  button.events.click();
+  assert.equal(calls[0].sha,"applied");
+  assert.equal(JSON.stringify(calls[0].intent.anchors),'[{"kind":"node","id":"experience"}]');
+  assert.equal(calls[0].intent.operation,"explore");
+  const unlinked={...candidate,links:[]};
+  assert.equal(compositionExperienceRows(unlinked)[0].connections.length,0);
+});
+test("composition exploration and comparison stage exact anchors; revision offers no actions",()=>{
+  const rows=engineCompositionRecords(candidate), calls=[];
+  assert.equal(JSON.stringify(compositionInquiryTarget(candidate,rows[0],false).anchors),
+    '[{"kind":"node","id":"e","field":"engine_design"}]');
+  assert.equal(JSON.stringify(compositionInquiryTarget(candidate,rows[1],false).anchors),
+    '[{"kind":"link","id":"e-f","field":"engine_composition"}]');
+  assert.equal(JSON.stringify(compositionInquiryTarget(candidate,rows[2],false).anchors),
+    '[{"kind":"phase","id":"p","field":"development"}]');
+  const root=new Element("div");
+  renderEngineComposition(root,candidate,"applied",null,null,(intent,sha)=>calls.push({intent,sha}));
+  all(root).find(e=>e.textContent==="Compare these engines").events.click();
+  assert.equal(calls[0].intent.operation,"compare");
+  assert.equal(JSON.stringify(calls[0].intent.anchors),'[{"kind":"node","id":"e"},{"kind":"node","id":"f"}]');
+  assert.equal(calls[0].sha,"applied");
+  assert.equal(compositionInquiryTarget(candidate,rows[0],true),null);
+  const review=new Element("div"), changed=JSON.parse(JSON.stringify(candidate));
+  changed.nodes[0].engine_design.purpose="Reconsider purpose";
+  renderEngineCompositionRevision(review,candidate,changed,"before","pending");
+  assert.ok(!all(review).some(e=>e.tag==="button"));
 });

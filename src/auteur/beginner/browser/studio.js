@@ -641,7 +641,74 @@
     return {node:"Narrative engine",link:"Engine relationship",phase:"Phase development"}[kind] || kind;
   }
 
-  function renderCompositionRecord(parent, row, candidate, sha, navigate) {
+  // Read the existing records; absence is not evidence of a missing artistic mechanism.
+  function compositionExperienceRows(candidate) {
+    var nodes = candidate.nodes || [], byId = new Map(nodes.map(function (node) { return [node.id,node]; }));
+    return nodes.filter(function (node) { return node.category === "reader_experience"; }).map(function (node) {
+      var connections = (candidate.links || []).flatMap(function (link) {
+        var other = link.source === node.id ? byId.get(link.target) :
+          link.target === node.id ? byId.get(link.source) : null;
+        return other && other.category === "engine" ? [{engine:other,link:link}] : [];
+      });
+      return {experience:node,connections:connections};
+    });
+  }
+
+  function compositionInquiryTarget(candidate, row, compare) {
+    if (compare) {
+      if (row.kind !== "link" || row.refs.length !== 2 || row.refs[0] === row.refs[1]) return null;
+      var anchors = row.refs.map(function (id) {
+        var node = (candidate.nodes || []).find(function (entry) { return entry.id === id && entry.category === "engine"; });
+        return node ? {kind:"node",id:id} : null;
+      });
+      return anchors.every(Boolean) ? {anchors:anchors,operation:"compare",title:row.title} : null;
+    }
+    var fields = {node:"engine_design",link:"engine_composition",phase:"development"};
+    return fields[row.kind] ? {anchors:[{kind:row.kind,id:row.id,field:fields[row.kind]}],
+      operation:"explore",title:row.title} : null;
+  }
+
+  function compositionButton(parent, label, action) {
+    var button = document.createElement("button");
+    button.type = "button"; button.className = "facet-link";
+    button.textContent = label; button.addEventListener("click",action);
+    parent.appendChild(button);
+  }
+
+  function renderCompositionExperiences(section,candidate,sha,navigate,investigate) {
+    var rows = compositionExperienceRows(candidate);
+    if (!rows.length) return;
+    var h = document.createElement("h4");
+    h.textContent = "Reader experience and recorded mechanisms"; section.appendChild(h);
+    rows.forEach(function (row) {
+      var detail = document.createElement("details"); detail.className = "engine-composition-record";
+      var label = document.createElement("summary"); label.textContent = row.experience.title;
+      detail.appendChild(label);
+      var description = document.createElement("p"); description.textContent = row.experience.summary || "";
+      detail.appendChild(description);
+      if (!row.connections.length) {
+        var missing = document.createElement("p");
+        missing.textContent = "No directly recorded engine link. Other relationships or mechanisms may still matter.";
+        detail.appendChild(missing);
+      }
+      row.connections.forEach(function (entry) {
+        var line = document.createElement("p");
+        var outward = entry.link.source === row.experience.id;
+        line.textContent = (outward ? "Outgoing to " : "Incoming from ") + entry.engine.title +
+          ": " + entry.link.function;
+        detail.appendChild(line);
+        if (navigate && sha) compositionButton(detail,"Inspect " + entry.engine.title,function () {
+          navigate("node",entry.engine.id,sha);
+        });
+      });
+      if (investigate && sha) compositionButton(detail,"Explore this reader experience",function () {
+        investigate({anchors:[{kind:"node",id:row.experience.id}],operation:"explore",title:row.experience.title},sha);
+      });
+      section.appendChild(detail);
+    });
+  }
+
+  function renderCompositionRecord(parent, row, candidate, sha, navigate, investigate) {
     var detail = document.createElement("details");
     detail.className = "engine-composition-record";
     function add(tag, value) {
@@ -673,10 +740,16 @@
       targets.forEach(function (node) { jump("node", node.id, node.title); });
       if (row.kind === "phase") jump("phase",row.id,row.title);
     }
+    if (investigate && sha) {
+      var target = compositionInquiryTarget(candidate,row,false);
+      if (target) compositionButton(detail,"Explore alternatives",function () { investigate(target,sha); });
+      var comparison = compositionInquiryTarget(candidate,row,true);
+      if (comparison) compositionButton(detail,"Compare these engines",function () { investigate(comparison,sha); });
+    }
     parent.appendChild(detail);
   }
 
-  function renderEngineComposition(parent, candidate, sha, anchor, navigate) {
+  function renderEngineComposition(parent, candidate, sha, anchor, navigate, investigate) {
     var rows = engineCompositionRecords(candidate);
     if (anchor && anchor.kind === "node") {
       var direct = new Set();
@@ -699,13 +772,14 @@
     var note = document.createElement("p");
     note.textContent = "Explicit proposed mechanisms and associations, not proven causal effects or reader outcomes.";
     section.appendChild(note);
+    if (!anchor) renderCompositionExperiences(section,candidate,sha,navigate,investigate);
     [["node","Engine anatomy"],["link","Engine relationships"],["phase","Development across phases"]].forEach(function (group) {
       var items = rows.filter(function (row) { return row.kind === group[0]; });
       if (!items.length) return;
       var heading = document.createElement("h4");
       heading.textContent = group[1];
       section.appendChild(heading);
-      items.forEach(function (row) { renderCompositionRecord(section,row,candidate,sha,navigate); });
+      items.forEach(function (row) { renderCompositionRecord(section,row,candidate,sha,navigate,investigate); });
     });
     parent.appendChild(section);
   }
@@ -743,6 +817,58 @@
     state.fullArchitectureDisplay = "focus";
     if (kind === "node") visitFacet("overview",null,id);
     else if (kind === "phase") visitFacet("timeline","phase:" + id,null);
+  }
+
+  // This only stages a selection in the existing panel. It does not create a request.
+  function compositionInvestigator() {
+    var canvasId = remote.canvasId;
+    return function (target,sha) {
+      if (!remote.ready || remote.failed || remote.canvasId !== canvasId ||
+          !sha || sha !== state.architectureRequestSha || state.architectureSourceStatus !== "ready") {
+        status("This working Architecture source is no longer ready. Refresh it before exploring."); return false;
+      }
+      if (hasUnsavedChanges() || remote.timer !== null) {
+        status("Save the working canvas and refresh the Architecture before exploring."); return false;
+      }
+      ensureCreativeGraph();
+      if (!graphSelectionController || !creativePanel || !window.AuteurStudioGraphActions) {
+        status("The existing creative inquiry panel is unavailable."); return false;
+      }
+      var draft = creativePanel.getAuthorText ? creativePanel.getAuthorText() : "";
+      // A draft is an author's direction, not a reusable suggestion for a different source.
+      if (draft.trim() && draft !== state.creativeSentText) {
+        status("Your unsent creative question was kept. Finish or clear it before opening a new investigation.");
+        var existing = $("architecture-creative-graph");
+        existing.hidden = false; existing.open = true;
+        var oldField = $("architecture-creative-agent-panel").querySelector("textarea");
+        if (oldField) { oldField.scrollIntoView({block:"nearest"}); oldField.focus({preventScroll:true}); }
+        return false;
+      }
+      try {
+        var available = window.AuteurStudioGraphActions.availableGraphActions(state.architecture,target.anchors);
+        if (!available.some(function (action) { return action.operation === target.operation; }))
+          throw new Error("Operation is not offered for these records");
+        // Drop unrelated origin/evidence before selection callbacks can retain it.
+        if (creativePanel.setBookEvidence) creativePanel.setBookEvidence(null);
+        if (creativePanel.setDiscoveryOrigin) creativePanel.setDiscoveryOrigin(null);
+        target.anchors.forEach(function (anchor,index) {
+          graphSelectionController.select(anchor,{append:index > 0});
+        });
+        creativePanel.setOperation(target.operation);
+      } catch (error) {
+        graphSelectionController.clear();
+        status("This recorded source cannot be investigated: " + error.message); return false;
+      }
+      if (draft && draft === state.creativeSentText) creativePanel.setAuthorText("");
+      state.creativeSentText = null;
+      state.atelierSuggestion = null; state.atelierAsk = null;
+      var disclosure = $("architecture-creative-graph");
+      disclosure.hidden = false; disclosure.open = true;
+      var field = $("architecture-creative-agent-panel").querySelector("textarea");
+      if (field) { field.scrollIntoView({block:"nearest"}); field.focus({preventScroll:true}); }
+      status("Investigate “" + target.title + "”. Write your question and choose Ask coding agent. No request was prepared.");
+      return true;
+    };
   }
 
   function refreshGenreKnowledge(savedText) {
@@ -2112,7 +2238,7 @@
       var related = $("source-links"); related.replaceChildren();
       renderNodeGenreContributions(related, proposal, state.architectureGenreGuidance, state.architectureRequestSha);
       renderEngineComposition(related,state.architecture,state.architectureRequestSha,
-        {kind:"node",id:proposal.id},inspectCompositionRecord);
+        {kind:"node",id:proposal.id},inspectCompositionRecord,compositionInvestigator());
       state.architecture.links.filter(function (edge) {
         return edge.source === proposal.id || edge.target === proposal.id;
       }).forEach(function (edge) {
@@ -2539,7 +2665,7 @@
       renderNodeGenreContributions(links, candidateNode(entry.nodeId),
         state.architectureGenreGuidance, state.architectureRequestSha);
       renderEngineComposition(links,state.architecture,state.architectureRequestSha,
-        {kind:"node",id:entry.nodeId},inspectCompositionRecord);
+        {kind:"node",id:entry.nodeId},inspectCompositionRecord,compositionInvestigator());
     }
     function action(label, onClick) {
       var b = document.createElement("button"); b.type = "button"; b.className = "facet-link";
@@ -2634,7 +2760,7 @@
       (state.architectureRequestSha || "unavailable") + " · No fixed chapter length implied";
     var links = $("source-links"); links.replaceChildren();
     renderEngineComposition(links,state.architecture,state.architectureRequestSha,
-      {kind:"phase",id:phase.id},inspectCompositionRecord);
+      {kind:"phase",id:phase.id},inspectCompositionRecord,compositionInvestigator());
     function detail(label, value) {
       if (!value) return;
       var p = document.createElement("p"); p.textContent = label + ": " + value; links.appendChild(p);
@@ -2829,7 +2955,7 @@
       renderFullGenreContributions($("studio-full-architecture"), state.architecture,
         state.architectureGenreGuidance, state.architectureRequestSha);
       renderEngineComposition($("studio-full-architecture"),state.architecture,state.architectureRequestSha,
-        null,inspectCompositionRecord);
+        null,inspectCompositionRecord,compositionInvestigator());
     }
     ["viewport","studio-explanatory-hero","studio-semantic-trail","studio-semantic-arrival",
      "unfolding-start","unfolding-local","inspector","genre-timeline"].forEach(function(id){
