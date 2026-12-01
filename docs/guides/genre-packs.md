@@ -40,3 +40,25 @@ Auteur evaluates pack applicability separately from internal subgenre profile ra
 * **Pack Domain Applicability**: Before ranking subgenre profiles inside a pack, Auteur evaluates whether the premise contains core domain signals for that pack.
 * **Honest Abstention**: If a premise lacks domain signals for installed genre packs (e.g. a non-erotic sci-fi murder mystery tested against the `erotic_fiction` pack), Auteur abstains and returns a `GenreRecommendationAdvisory` (`status: "no_applicable_pack"`).
 * **Zero Mutation**: Abstention causes zero state mutation, persists no candidate recommendation files, and provides clear guidance to alternative paths like `auteur story-discovery` or offline `auteur identity init`.
+
+## Studio creative knowledge — development vertical slice (2026-12-01)
+
+The author has requested a genre-grounded creative development frontier. The goal is reusable artistic knowledge used by the existing active agent, not additional canonical story state or a second generation pipeline. A pack is **not** a story-specific Studio genre contract. The latter is a contextual proposal about the functions of genres in this story. Ontology defines concepts and relationships; legacy genre contracts govern their existing structure/diagnostic flows; the builder and genre pipeline retain their established responsibilities. No replacement or migration is implied.
+
+The initial creative library is Fantasy, Mystery, Horror, Romance and Superhero Fiction, all provisional craft knowledge at version 0.1.0. The old recommendation/acceptance route remains available for its existing domain. Do not fabricate deterministic recommendations or coerce new pack ids into an unrelated accepted Identity genre. Pack applicability and artistic merit are contextual judgments for the host agent, not keyword scores.
+
+**Explicit selection, not classification.** In the Story Vision, an author may add one line such as:
+
+```text
+Genre packs: fantasy, mystery
+```
+
+This requests advisory creative lenses, not acceptance of a genre, profile, trope or narrative event. No line, or `Genre packs: none`, means no pack context. Up to three distinct installed creative pack ids can be used together. An optional `@0.1.0` suffix names the available version explicitly. Unsupported ids/versions, duplicate declarations and duplicate selections are reported; preparation refuses an invalid selection. Do not infer a selection from a genre word in prose, a provisional agent note or an older Identity. Remove the line to release the lenses. The exact selected version and content hash travel with a bounded packet; changes to the selected knowledge are derived guidance changes, not author-source changes.
+
+**Production boundary.** Reuse the pack loader, schema and registry. Studio adds a derived `genre_pack_context` only for an explicit selection; existing no-selection packet shape remains unchanged. Architecture develop/revise, discovery and inquiry already share the design-context owner. Realization can read the exact pack context captured by its Architecture baseline; it remains provisional and must not silently refresh it from a new pack version. Neither recommendation acceptance, legacy compilation nor canonical layers change. Do not make a new "genre layer", schema for each genre or automatic multi-agent controller.
+
+**Creative composition.** The host agent compares the concrete conditions, reader experiences, mechanisms, scene functions, failures and revision strategies of the selected packs. It should decide which affordances serve the author's purpose, which should remain independent, and how they reinforce, enable, constrain, contrast, create tension or converge in the existing contextual genre contracts. Do not insert a genre or trope merely because a pack mentions it. Divergence, critique and deliberate subversion remain legitimate. Compare a working proposal with alternatives; do not translate pack defaults into story facts or promises about actual reader responses. Existing author authority wins.
+
+**Presentation.** Extend the current Architecture tools with a compact expandable, read-only genre knowledge section. Show the current selection, the context actually used by the applied or pending Architecture, version/source identity, reader promises, mechanisms and costs. Label a preview or historical packet as such; it is not the generated Architecture. Start here rather than add a new dashboard or overhaul the graph. All displayed content is text, not executable markup.
+
+**Qualification.** Check pack identities and internal references, explicit selection/abstention/invalid selections, multi-pack ordering and source hashes, unchanged no-selection paths, request capture/currentness, downstream Realization and presentation. Compare contextual creative constructions using the same Story Vision with and without relevant craft knowledge. Same-agent examples are demonstrations, not evidence of superior artistic quality. Full owner/browser qualification and independent artistic judgment remain distinct. Keep this increment as a reviewable draft until the named changed boundaries are exercised.
