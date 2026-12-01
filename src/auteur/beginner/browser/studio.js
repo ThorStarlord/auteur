@@ -3718,10 +3718,12 @@
           return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/architecture/discovery",
             {cache: "no-store"}).then(apiJson);
         },
-        prepareDiscovery: function(goal){
+        prepareDiscovery: function(goal, bookNumber){
           if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+          var payload={goal:goal||null};
+          if(bookNumber!=null)payload.book_number=bookNumber;
           return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/architecture/discovery/prepare",
-            {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({goal: goal || null})}).then(apiJson);
+            {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(payload)}).then(apiJson);
         },
         completeDiscovery: function(response){
           if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));

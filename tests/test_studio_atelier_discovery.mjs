@@ -47,3 +47,17 @@ test("kind labels are the reasoning guidance's names, and an absent kind has no 
   assert.equal(D.kindLabel("shared_mechanism"), "Shared dramatic mechanism");
   assert.equal(D.kindLabel(null), null);
 });
+
+
+test("Book-development notices are advisory rather than question transfers", () => {
+  for (const state of ["advisory_development", "development_changed"]) {
+    const status = {state, transferable:false};
+    assert.match(D.statusWords(status).label, /advisory/);
+    assert.equal(D.canInvestigate({status}), false);
+  }
+  const line = D.evidenceLine({ref_kind:"book_element",ref_id:"res-gift",book_number:8,
+    development_evidence:{text:"Proposed gift."},development_source_status:"historical",note:"A possibility."});
+  assert.match(line, /Working Book development \(noncanonical\)/);
+  assert.match(line, /earlier or unavailable context/);
+  assert.doesNotMatch(line, /engages this question/);
+});
