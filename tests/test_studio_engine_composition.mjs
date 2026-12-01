@@ -110,3 +110,42 @@ test("composition exploration and comparison stage exact anchors; revision offer
   renderEngineCompositionRevision(review,candidate,changed,"before","pending");
   assert.ok(!all(review).some(e=>e.tag==="button"));
 });
+
+test("investigation handoff preserves drafts and rejects stale source without preparing a request",()=>{
+  const start=source.indexOf("  function compositionInvestigator(");
+  const end=source.indexOf("  function refreshGenreKnowledge(",start);
+  assert.ok(start>=0&&end>start);
+  const calls=[],remote={canvasId:"a",ready:true,failed:false,timer:null};
+  const state={architecture:candidate,architectureRequestSha:"applied",architectureSourceStatus:"ready"};
+  let draft="",dirty=false,operations=[{operation:"compare"}];
+  const disclosure={hidden:true,open:false};
+  const field={scrollIntoView(){},focus(){}};
+  const panel={
+    getAuthorText:()=>draft,setAuthorText:x=>{draft=x;},
+    setBookEvidence:x=>calls.push(["book",x]),setDiscoveryOrigin:x=>calls.push(["origin",x]),
+    setOperation:x=>calls.push(["operation",x])
+  };
+  const cx=vm.createContext({remote,state,creativePanel:panel,
+    graphSelectionController:{select:(a,o)=>calls.push(["select",a,o.append]),clear:()=>calls.push(["clear"])},
+    window:{AuteurStudioGraphActions:{availableGraphActions:()=>operations}},
+    hasUnsavedChanges:()=>dirty,ensureCreativeGraph:()=>{},status:()=>{},
+    $:id=>id==="architecture-creative-graph"?disclosure:{querySelector:()=>field}
+  });
+  vm.runInContext(source.slice(start,end),cx);
+  const investigate=cx.compositionInvestigator();
+  const target={anchors:[{kind:"node",id:"e"},{kind:"node",id:"f"}],operation:"compare",title:"Two engines"};
+  assert.equal(investigate(target,"old"),false);
+  remote.canvasId="b";assert.equal(investigate(target,"applied"),false);remote.canvasId="a";
+  state.architectureSourceStatus="review_ready";assert.equal(investigate(target,"applied"),false);
+  state.architectureSourceStatus="ready";dirty=true;assert.equal(investigate(target,"applied"),false);dirty=false;
+  draft="My own question";assert.equal(investigate(target,"applied"),false);
+  assert.equal(draft,"My own question");assert.equal(calls.length,0);
+  state.creativeSentText=draft;
+  assert.equal(investigate(target,"applied"),true);
+  assert.equal(draft,"");assert.equal(disclosure.open,true);
+  assert.deepEqual(calls.map(c=>c[0]),["book","origin","select","select","operation"]);
+  assert.equal(calls[2][2],false);assert.equal(calls[3][2],true);
+  assert.equal(calls[4][1],"compare");
+  calls.length=0;operations=[];
+  assert.equal(investigate(target,"applied"),false);assert.deepEqual(calls,[["clear"]]);
+});

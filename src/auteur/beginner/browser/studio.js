@@ -71,12 +71,15 @@
           return;
         }
         creativePanel.setStatus({status:"preparing"});
+        var canvasAtAsk=remote.canvasId, baselineAtAsk=state.architectureRequestSha;
         creativeAgentBridge.prepareInquiry(payload).then(function(){
+          if (remote.canvasId !== canvasAtAsk || state.architectureRequestSha !== baselineAtAsk) return;
           state.creativeSentText = payload.authorText;
           status("Request prepared for your coding agent" + (payload.bookEvidence ? ", with Book " + payload.bookEvidence.book_number + "’s element as Book evidence" : "") +
             ". Copy it from the panel; nothing in the Architecture or a Book has changed.");
           state.atelierSentInquiry = {key: anchorsKey(payload.anchors), sha: state.architectureRequestSha};
         }).catch(function(error){
+          if (remote.canvasId !== canvasAtAsk || state.architectureRequestSha !== baselineAtAsk) return;
           creativePanel.setStatus({status:"error"});
           status("Graph inquiry not prepared: "+error.message);
           if (/changed since you read it|cannot be read/.test(error.message || "") && atelierController && atelierController.rereadBooks) {
@@ -131,7 +134,7 @@
     });
     syncInquiryHistory();
   }
-  var inquiryLoadedCanvas = null, inquiryLoadedBaseline = null;
+  var inquiryLoadedCanvas = null, inquiryLoadedBaseline = null, inquiryRefreshGeneration = 0;
   // Refreshes this source's exchanges when the canvas OR the architecture baseline changes.
   // A stale baseline must never keep offering alternatives that the server will reject.
   // The Book element the latest inquiry was asked with, and where that inquiry stands. Presentation only.
@@ -156,9 +159,11 @@
       creativePanel.setStatus({status: "refreshing"});
     }
     state.atelierInquiryStatus = null;
+    var refreshToken = ++inquiryRefreshGeneration;
     fetch("/api/beginner/studio/canvases/" + encodeURIComponent(canvasId) + "/architecture/inquiry")
       .then(apiJson).then(function (projection) {
-        if (remote.canvasId !== canvasId || !creativePanel) return;
+        if (remote.canvasId !== canvasId || state.architectureRequestSha !== baseline ||
+            refreshToken !== inquiryRefreshGeneration || !creativePanel) return;
         state.atelierInquiryStatus = projection.status || null;
         noteBookInquiry(projection);
         if (projection.result) creativePanel.setInquiryResult(projection);
