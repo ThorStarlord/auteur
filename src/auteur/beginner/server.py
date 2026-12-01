@@ -821,6 +821,10 @@ class _RequestHandler(BaseHTTPRequestHandler):
                         result = prepare_realization(
                             store, payload.get("focus_ids"), payload.get("instruction", ""),
                             payload.get("anchors"),
+                            creative_refs=payload.get("creative_refs"),
+                            book_element_refs=payload.get("book_element_refs"),
+                            inquiry_refs=payload.get("inquiry_refs"),
+                            creative_goal=payload.get("creative_goal"),
                         )
                         self._send_json(202, result)
                     elif parts[6] == "apply":
@@ -870,7 +874,9 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 store = CanvasStore(self.project_root, parts[4])
                 try:
                     if parts[7] == "prepare":
-                        self._send_json(202, prepare_architecture_discovery(store, goal=payload.get("goal")))
+                        self._send_json(202, prepare_architecture_discovery(
+                            store, goal=payload.get("goal"), book_number=payload.get("book_number"),
+                        ))
                     elif parts[7] == "decision":
                         self._send_json(200, record_possibility_decision(
                             store, payload.get("request_sha256"), payload.get("possibility_id"),

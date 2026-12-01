@@ -828,6 +828,18 @@
     $("realization-handoff").hidden = !projection.request;
     $("realization-request").value = projection.request ? JSON.stringify(projection.request, null, 2) : "";
     $("realization-review").hidden = !state.realizationReview;
+    var currentGoal = projection.candidate_creative_goal;
+    $("realization-current-goal").hidden = typeof currentGoal !== "string";
+    $("realization-current-goal").textContent = typeof currentGoal === "string"
+      ? "Current creative aim: " + currentGoal : "";
+    var hasReviewGoal = !!state.realizationReview &&
+      Object.prototype.hasOwnProperty.call(state.realizationReview, "creative_goal");
+    $("realization-review-goal").hidden = !hasReviewGoal;
+    $("realization-review-goal").textContent = hasReviewGoal
+      ? state.realizationReview.creative_goal === null
+        ? "Proposed creative aim: released."
+        : "Proposed creative aim: " + state.realizationReview.creative_goal
+      : "";
     $("realization-diff").replaceChildren();
     if (state.realizationReview) {
       ["elements", "links", "architecture_feedback"].forEach(function (kind) {
@@ -874,6 +886,16 @@
       $("realization-status").textContent = "Cannot load Story Realization: " + error.message;
     });
   }
+  function realizationPreparePayload(focus, instruction, goal, release) {
+    var payload = {focus_ids: focus, instruction: instruction || ""};
+    if (instruction && release) {
+      if (goal !== "") throw new Error("Choose a new creative aim or release the current aim, not both.");
+      payload.creative_goal = "";
+    } else if (goal !== "") {
+      payload.creative_goal = goal;
+    }
+    return payload;
+  }
   function requestRealization(instruction) {
     if (!remote.ready || remote.failed) { status("Save your working canvas before generating."); return; }
     if (!$("scene-panel").hidden) captureScene();
@@ -881,19 +903,28 @@
     else if (hasUnsavedChanges()) queueSave();
     var focus = candidateNode(state.selectedCandidate) ? [state.selectedCandidate] : [];
     var canvasId = remote.canvasId;
+    var goal = $("realization-creative-goal").value, release = $("realization-clear-goal").checked;
+    var payload;
+    try { payload = realizationPreparePayload(focus, instruction, goal, release); }
+    catch (error) { $("realization-status").textContent = error.message; return; }
     $("realization-status").textContent = "Preparing exact, source-bound realization request...";
     Promise.resolve(remote.queue).then(function () {
       if (remote.canvasId !== canvasId) throw new Error("The active canvas changed.");
       if (remote.failed) throw new Error("Working changes were not saved.");
       return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(canvasId) + "/realization/prepare", {
         method: "POST", headers: {"Content-Type": "application/json"},
-        body: JSON.stringify({focus_ids: focus, instruction: instruction || ""})
+        body: JSON.stringify(payload)
       }).then(apiJson);
     }).then(function (projection) {
       if (remote.canvasId !== canvasId) return;
+      if ($("realization-creative-goal").value === goal && $("realization-clear-goal").checked === release) {
+        $("realization-creative-goal").value = "";
+        $("realization-clear-goal").checked = false;
+      }
       applyRealizationProjection(projection, false);
       $("realization-handoff").open = true;
     }).catch(function (error) {
+      if (remote.canvasId !== canvasId) return;
       $("realization-status").textContent = "Cannot request concrete story material: " + error.message;
     });
   }
@@ -956,6 +987,12 @@
     state.candidatePositions = {}; state.selectedCandidate = null;
     state.realization = null; state.realizationReview = null; state.realizationStale = false;
     state.realizationPositions = {}; state.selectedRealization = null; state.writingOrigin = null;
+    $("realization-creative-goal").value = "";
+    $("realization-clear-goal").checked = false;
+    $("realization-current-goal").hidden = true;
+    $("realization-current-goal").textContent = "";
+    $("realization-review-goal").hidden = true;
+    $("realization-review-goal").textContent = "";
     state.pausedSceneMissing = null;
     state.items = doc.items; state.connections = doc.connections; state.positions = doc.positions;
     state.view = "architecture"; state.workspace = "architecture"; state.focusGroup = "";
@@ -3374,10 +3411,12 @@
           return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/architecture/discovery",
             {cache: "no-store"}).then(apiJson);
         },
-        prepareDiscovery: function(goal){
+        prepareDiscovery: function(goal, bookNumber){
           if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+          var payload={goal:goal||null};
+          if(bookNumber!=null)payload.book_number=bookNumber;
           return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/architecture/discovery/prepare",
-            {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({goal: goal || null})}).then(apiJson);
+            {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(payload)}).then(apiJson);
         },
         completeDiscovery: function(response){
           if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
