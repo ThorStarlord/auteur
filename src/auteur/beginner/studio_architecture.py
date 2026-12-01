@@ -40,7 +40,7 @@ from .studio_concepts import (
 from .studio_ontology_context import build_relevant_ontology_context
 from .studio_genre_context import (
     build_genre_pack_context, captured_genre_pack_context, genre_pack_projection,
-    require_valid_genre_pack_context,
+    require_valid_genre_pack_context, GenreContribution, validate_genre_contributions,
 )
 from .studio_architecture_questions import identity_problems as question_identity_problems
 from .studio_architecture_questions import question_changes
@@ -66,6 +66,17 @@ class ArchitectureNode(BaseModel):
     summary: str = Field(min_length=1, max_length=2000)
     scope: str = Field(default="whole_story", max_length=100)
     parent_id: str | None = None
+
+
+class GenreGroundedArchitectureNode(ArchitectureNode):
+    genre_contributions: list[GenreContribution] = Field(default_factory=list, max_length=3)
+
+    @model_serializer(mode="wrap")
+    def _omit_empty_contributions(self, handler):
+        data = handler(self)
+        if not data.get("genre_contributions"):
+            data.pop("genre_contributions", None)
+        return data
 
 
 class ArchitectureLink(BaseModel):
@@ -352,6 +363,12 @@ class ArchitectureCandidate(BaseModel):
                    for phase in self.phases for activation in phase.genre_activations):
                 raise ValueError("phase references unknown genre contract")
         return self
+
+
+class GenreGroundedArchitectureCandidate(ArchitectureCandidate):
+    """Opt-in contract; the ordinary ArchitectureCandidate schema stays unchanged."""
+
+    nodes: list[GenreGroundedArchitectureNode] = Field(min_length=1, max_length=80)
 
 
 class SelectedCreativeAlternative(BaseModel):
@@ -849,6 +866,19 @@ _GENRE_PACK_GUIDANCE = """When genre_pack_context is present, read its usage and
 knowledge before construction. Compare the conditions and artistic merits of
 the available mechanisms rather than listing conventions. Contextual genre
 contracts are proposals for this story; they are never copies of a pack."""
+
+_GENRE_CONTRIBUTION_GUIDANCE = """For consequential node-level choices, optionally record genre_contributions (at most
+three per node, 24 total). Each names an actual captured pack_id, section and item_id;
+role is adapt, contrast, subvert or decline. Explain the story-specific application
+and artistic tradeoff, not a restatement of the source. A declined mechanism is a
+considered alternative, not one used. Do not fill quotas, infer references by name,
+or treat source availability as artistic merit. Keep only references present in
+this request; if a previous source is no longer selected, retain the warranted
+story mechanism but omit that historical attribution. The earlier version preserves it."""
+
+_RELEASED_GENRE_GUIDANCE = """No genre pack is selected for this request. Preserve warranted
+story mechanisms, but omit previous genre_contributions; their source attribution
+remains in the historical Architecture. Do not silently reselect a pack."""
 
 
 _SYSTEM = """You are Auteur's ABSTRACT NARRATIVE ARCHITECTURE agent, not its authority.
@@ -1402,7 +1432,7 @@ def _version_candidate(store: CanvasStore, sha: str) -> dict | None:
         if review and isinstance(review.get("candidate"), dict):
             return review["candidate"]
         response = _read(folder / "response.json")
-        return _stored_shape(ArchitectureCandidate.model_validate_json(
+        return _stored_shape(GenreGroundedArchitectureCandidate.model_validate_json(
             response["text"], context={"new_host_agent_response": True}).model_dump(mode="json"))
     except (OSError, TypeError, KeyError, ValueError):
         return None
@@ -1753,10 +1783,17 @@ def prepare_architecture(
         request = build_host_agent_request(
             candidate_id="studio-" + _digest({"settings": settings, "user": user})[:24],
             role="studio_architecture", user=user, settings=settings,
-            system=_SYSTEM + ("\n" + _GENRE_PACK_GUIDANCE if design_context.get("genre_pack_context") else "")
+            system=_SYSTEM + ("\n" + _GENRE_PACK_GUIDANCE + "\n" + _GENRE_CONTRIBUTION_GUIDANCE
+                              if design_context.get("genre_pack_context") else "")
+            + ("\n" + _RELEASED_GENRE_GUIDANCE
+               if not design_context.get("genre_pack_context") and previous and
+               any(node.get("genre_contributions") for node in previous.get("nodes", [])) else "")
             + ("\n" + _SELECTED_BOOK_EVIDENCE_GUIDANCE
                if selected_context and selected_context.get("book_evidence") else ""),
-            output_contract=model_output_contract(ArchitectureCandidate),
+            output_contract=model_output_contract(
+                GenreGroundedArchitectureCandidate if design_context.get("genre_pack_context")
+                else ArchitectureCandidate
+            ),
         )
         base = _root(store)
         write_host_agent_request(base / "requests" / request.request_sha256 / "request.json", request)
@@ -1858,10 +1895,18 @@ def complete_architecture(store: CanvasStore, payload: dict) -> dict:
             if prior_response != response.model_dump():
                 raise BeginnerConcurrencyError("a different response already completed this request")
             return project_architecture(store)
-        proposal = ArchitectureCandidate.model_validate_json(
+        submitted = json.loads(request.user)
+        # The stored output contract decides which response shape was invited.
+        # Previously prepared requests, including selected-pack ones, retain v2's
+        # original contract and cannot silently acquire new fields.
+        model = (
+            GenreGroundedArchitectureCandidate
+            if (request.output_contract or {}).get("model") == "GenreGroundedArchitectureCandidate"
+            else ArchitectureCandidate
+        )
+        proposal = model.model_validate_json(
             response.text, context={"new_host_agent_response": True}
         )
-        submitted = json.loads(request.user)
         instruction = submitted["revision_instruction"]
         settings = request.settings
         author_changed = _changed_dependencies(store, settings, request.user)
@@ -1881,6 +1926,7 @@ def complete_architecture(store: CanvasStore, payload: dict) -> dict:
             raise BeginnerConcurrencyError(
                 "the author's creative intentions changed; response retained as stale evidence"
             )
+        validate_genre_contributions(proposal.nodes, captured_genre_pack_context(request))
         _validate_author_provenance(proposal, submitted)
         prior = settings.get("prior_request_sha256")
         if prior is not None and (current is None or current["request_sha256"] != prior):

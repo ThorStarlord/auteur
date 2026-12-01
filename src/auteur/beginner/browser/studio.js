@@ -521,6 +521,33 @@
     }
   }
 
+  function renderNodeGenreContributions(parent, node, applied, requestSha) {
+    if (!node || !(node.genre_contributions || []).length) return;
+    var section = document.createElement("details");
+    function add(tag, value) {
+      var el = document.createElement(tag);
+      el.textContent = value;
+      section.appendChild(el);
+    }
+    add("summary", "Genre contributions · agent-proposed / not accepted");
+    node.genre_contributions.forEach(function (row) {
+      var context = applied && applied.request_sha256 === requestSha && applied.context;
+      var pack = context && context.status === "ready" && (context.packs || []).find(function (p) {
+        return p.pack_id === row.pack_id;
+      });
+      var item = pack && (pack.knowledge[row.section] || []).find(function (i) {
+        return i.id === row.item_id;
+      });
+      add("h4", row.role + " · " + (item ? (item.name || item.id) : row.item_id));
+      add("p", row.application);
+      add("p", "Artistic tradeoff: " + row.tradeoff);
+      add("p", item ? "Captured source: " + pack.pack_id + "@" + pack.version +
+        " / " + row.section + "/" + row.item_id + " · SHA-256 " + pack.content_hash :
+        "Captured source unavailable for this Architecture; no live substitution.");
+    });
+    parent.appendChild(section);
+  }
+
   function refreshGenreKnowledge(savedText) {
     var canvasId = remote.canvasId, epoch = genreKnowledgeEpoch;
     return fetch(architectureUrl()).then(apiJson).then(function (projection) {
@@ -552,6 +579,7 @@
       state.facetSelection = null;
     }
     state.architecture = projection.candidate;
+    state.architectureGenreGuidance = (projection.genre_pack_guidance || {}).applied || null;
     state.architectureSourceStatus = projection.status;
     if (state.selectedPhase && (!state.architecture ||
         !state.architecture.phases.some(function (p) { return p.id === state.selectedPhase; })))
@@ -1842,6 +1870,7 @@
       $("source-ref").textContent = "Working scope: " + proposal.scope +
         " · Agent response " + (state.architectureRequestSha || "unavailable");
       var related = $("source-links"); related.replaceChildren();
+      renderNodeGenreContributions(related, proposal, state.architectureGenreGuidance, state.architectureRequestSha);
       state.architecture.links.filter(function (edge) {
         return edge.source === proposal.id || edge.target === proposal.id;
       }).forEach(function (edge) {
@@ -2264,6 +2293,8 @@
     $("source-ref").textContent = entry.origin + " · Response " +
       (state.architectureRequestSha || "unavailable") + " · locally scoped";
     var links = $("source-links"); links.replaceChildren();
+    if (entry.nodeId) renderNodeGenreContributions(links, candidateNode(entry.nodeId),
+      state.architectureGenreGuidance, state.architectureRequestSha);
     function action(label, onClick) {
       var b = document.createElement("button"); b.type = "button"; b.className = "facet-link";
       b.textContent = label; b.addEventListener("click", onClick); links.appendChild(b);

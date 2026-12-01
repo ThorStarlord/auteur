@@ -7,6 +7,9 @@ from __future__ import annotations
 
 import json
 import re
+from typing import Literal
+
+from pydantic import BaseModel, ConfigDict, Field
 
 # A line in the existing author-controlled Story Vision is the only selection
 # source in this increment. No genre inference from incidental prose.
@@ -121,3 +124,48 @@ def genre_pack_projection(live: dict | None, applied_request=None, pending_reque
         "live_matches_applied": bool(applied and live == applied["context"]),
         "live_matches_pending": bool(pending and live == pending["context"]),
     }
+
+
+class GenreContribution(BaseModel):
+    """A proposed story-specific use of a source in the captured request, not canon."""
+
+    model_config = ConfigDict(extra="forbid", strict=True)
+    pack_id: str = Field(min_length=1, max_length=80)
+    section: Literal[
+        "audience_promises", "emotional_targets", "narrative_engines",
+        "core_conventions", "scene_functions", "conflict_families",
+        "failure_modes", "revision_strategies",
+    ]
+    item_id: str = Field(min_length=1, max_length=80)
+    role: Literal["adapt", "contrast", "subvert", "decline"]
+    application: str = Field(min_length=1, max_length=600)
+    tradeoff: str = Field(min_length=1, max_length=400)
+
+
+def validate_genre_contributions(nodes, context: dict | None) -> None:
+    """Resolve only against the immutable request packet, never the live registry.
+
+    Source existence is checkable; the proposed artistic reasoning is not proof
+    of literary merit. Empty attribution is valid, even with selected lenses.
+    """
+    packs = {
+        pack["pack_id"]: pack["knowledge"]
+        for pack in context.get("packs", [])
+    } if context and context.get("status") == "ready" else {}
+    count = 0
+    for node in nodes:
+        seen = set()
+        for contribution in getattr(node, "genre_contributions", []):
+            count += 1
+            key = (contribution.pack_id, contribution.section, contribution.item_id)
+            if key in seen:
+                raise ValueError(f"duplicate genre contribution on node {node.id}: {key}")
+            seen.add(key)
+            knowledge = packs.get(contribution.pack_id, {})
+            if not any(item.get("id") == contribution.item_id
+                       for item in knowledge.get(contribution.section, [])):
+                raise ValueError(f"genre contribution on node {node.id} names no captured pack item: {key}")
+            if not contribution.application.strip() or not contribution.tradeoff.strip():
+                raise ValueError(f"genre contribution on node {node.id} requires meaningful text")
+    if count > 24:
+        raise ValueError("at most 24 genre contributions per Architecture")

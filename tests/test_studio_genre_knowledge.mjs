@@ -20,7 +20,7 @@ function setup() {
     $: id => id === "architecture-genre-content" ? root : status,
   });
   vm.runInContext(source.slice(start, end), context);
-  return {root, status, render: context.renderGenreKnowledge};
+  return {root, status, render: context.renderGenreKnowledge, renderNode: context.renderNodeGenreContributions};
 }
 const live = {status:"ready", packs:[{pack_id:"fantasy",version:"0.1.0",content_hash:"hash",
   source_ref:"resource",knowledge:{display_name:"<img onerror=bad()>",description:"Advisory",
@@ -58,4 +58,23 @@ test("pending, historical and invalid selections remain separate", () => {
   render(null);
   assert.equal(root.children.length,0);
   assert.match(status.textContent,/No genre packs selected/);
+});
+
+test("node attribution resolves the exact applied request, never a mismatched source", () => {
+  const {root,renderNode} = setup();
+  const captured = {status:"ready",packs:[{pack_id:"fantasy",version:"0.1.0",content_hash:"hash",
+    knowledge:{narrative_engines:[{id:"encounter",name:"Encounter"}]}}]};
+  const node = {genre_contributions:[{pack_id:"fantasy",section:"narrative_engines",item_id:"encounter",
+    role:"decline",application:"<img onerror=bad()>",tradeoff:"Preserve autonomy"}]};
+  renderNode(root,node,{request_sha256:"a",context:captured},"a");
+  assert.ok(texts(root).includes("decline · Encounter"));
+  assert.ok(texts(root).includes("<img onerror=bad()>"));
+  assert.ok(texts(root).some(t => t.includes("Captured source: fantasy@0.1.0")));
+  root.replaceChildren();
+  renderNode(root,node,{request_sha256:"b",context:captured},"a");
+  assert.ok(texts(root).some(t => t.includes("no live substitution")));
+  assert.ok(!texts(root).some(t => t.includes("Captured source:")));
+  root.replaceChildren();
+  renderNode(root,{},null,"a");
+  assert.equal(root.children.length,0);
 });

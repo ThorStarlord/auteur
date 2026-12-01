@@ -78,3 +78,62 @@ def test_no_selection_preserves_request_shape_and_invalid_selection_writes_no_re
     with pytest.raises(ValueError, match="Unknown creative genre pack"):
         arch.prepare_architecture(bad)
     assert not (bad.directory / "architecture" / "latest_request.json").exists()
+
+
+
+def contribution(**changes):
+    row = {
+        "pack_id": "fantasy", "section": "narrative_engines", "item_id": "encounter",
+        "role": "adapt", "application": "Make visits locally worthwhile beyond clues.",
+        "tradeoff": "Less clue density, more experiential autonomy.",
+    }
+    return dict(row, **changes)
+
+
+def test_node_contributions_are_captured_and_revisable(tmp_path):
+    store = working_store(tmp_path, "Independent wonder.\nGenre packs: fantasy")
+    prepared = arch.prepare_architecture(store)
+    assert prepared["request"]["output_contract"]["model"] == "GenreGroundedArchitectureCandidate"
+    body = candidate()
+    body["nodes"][0]["genre_contributions"] = [contribution()]
+    applied = arch.complete_architecture(store, response(prepared, body))
+    assert applied["candidate"]["nodes"][0]["genre_contributions"] == [contribution()]
+    assert "genre_contributions" not in applied["candidate"]["nodes"][1]
+    sha = applied["candidate_request_sha256"]
+    assert arch._version_candidate(store, sha) == applied["candidate"]
+    revised = arch.prepare_architecture(store, "Let encounters remain worthwhile.")
+    updated = copy.deepcopy(body)
+    updated["nodes"][0]["genre_contributions"][0]["tradeoff"] = "Less mystery pacing pressure."
+    review = arch.complete_architecture(store, response(revised, updated))
+    assert review["review"]["changes"]["nodes"]["changed"] == ["engine"]
+    assert review["candidate"] == applied["candidate"]
+    result = arch.apply_architecture_review(store, revised["request"]["request_sha256"])
+    assert result["candidate"]["nodes"][0]["genre_contributions"] == updated["nodes"][0]["genre_contributions"]
+
+
+@pytest.mark.parametrize("rows", [
+    [contribution(pack_id="mystery")],
+    [contribution(section="scene_functions")],
+    [contribution(item_id="invented")],
+    [contribution(), contribution()],
+    [contribution(tradeoff="  ")],
+])
+def test_unresolved_or_duplicate_contributions_are_refused(tmp_path, rows):
+    store = working_store(tmp_path, "Wonder.\nGenre packs: fantasy")
+    prepared = arch.prepare_architecture(store)
+    body = candidate()
+    body["nodes"][0]["genre_contributions"] = rows
+    with pytest.raises(ValueError, match="genre contribution"):
+        arch.complete_architecture(store, response(prepared, body))
+    assert arch.project_architecture(store)["candidate"] is None
+
+
+def test_plain_contract_does_not_invite_attribution(tmp_path):
+    store = working_store(tmp_path, "An unexpected encounter.")
+    prepared = arch.prepare_architecture(store)
+    assert prepared["request"]["output_contract"] == arch.model_output_contract(arch.ArchitectureCandidate)
+    body = candidate()
+    body["nodes"][0]["genre_contributions"] = [contribution()]
+    with pytest.raises(ValueError, match="genre_contributions"):
+        arch.complete_architecture(store, response(prepared, body))
+    assert arch.project_architecture(store)["candidate"] is None
