@@ -242,3 +242,99 @@ The canonical [Story Realization owner](../../../src/auteur/beginner/studio_real
 No new ontology for six dimensions or automated creative controller is justified. Use the [existing agent guidance](../../agents/studio-architecture-bridge.md#transfer-creative-responsibilities-not-fixed-methods) to identify coupled or independent dimensions and select a bounded comparison rather than demanding six separately labeled outputs. A legitimate product-level future exercise would prepare a genuine working architecture from an authorized short horror brief and ask Realization for a candidate that integrates dread, a consequential choice and the rule, then compare concrete draft alternatives without supplying this story as the expected answer. If the product cannot preserve a materially needed distinction in an actual request or transition, record that precise gap; avoid claiming one simply from the presence of a free-text field or absence of a dedicated field.
 
 Stop the specimen here. The creative brief now has a complete draft, a materially distinct alternate passage, and a scoped judgment about the method. Further generic genre examples without testing a new artistic problem would be weaker than a genuine owner exercise or an independent reading of this draft. Runtime qualification of #662 and #664 is still deferred. No source implementation, canonical narrative, independent critic, human feedback, or owner execution is claimed.
+
+
+## 7. Generative judgment — the unasked third question
+
+**Standing:** an original contextual continuation by the active agent, not an independently generated Auteur answer or an adopted revision. Compare the primary confrontation and the earlier-admission branch in section 4 against the same finite horror brief.
+
+The primary branch's value is not simply having three bruises: it makes another ordinary answer physically dangerous and forces the sisters to recognize that ordinary conversation can no longer be safe. Its third lie also risks making Mara seem mechanically foolish. The earlier-admission branch's value is not simply reducing the bruise count: Mara recognizes a choice and exercises restraint, preserving some agency without repairing the harm or restoring the lost meeting. Its earlier truth may reduce the immediate dread.
+
+These enabling conditions are partly separable. Fear of the third lie does not necessarily require its utterance; the two earlier marks can make the threatened next injury legible. Mara can exercise restraint by choosing to supply the recording rather than by speaking the whole confession earlier. Ruth's agency can then be expressed in refusing the conditions of another verbal test. This suggests a distinct third confrontation: after the second mark, preserve the danger, but change the response to it. No new supernatural rule is needed.
+
+### Third branch — the recording instead of another answer
+
+Replace the primary scene beginning with Ruth's "What was the message?" and ending just before the first playing of the recording:
+
+> Ruth touched the first mark, then the second. She looked at Mara.
+>
+> "What was the message?"
+>
+> "It was—"
+>
+> Ruth put her palm against the inside of her arm.
+>
+> "No."
+>
+> Mara stopped.
+>
+> Ruth lowered her hand. "Let me hear it."
+>
+> Mara went to get her bag. The phone was underneath the packet of tissues, with the screen still warm from being pressed against the side of the bag. She brought it to the table.
+>
+> She found the recording. Her thumb was resting over the little white triangle.
+>
+> Ruth watched her hand.
+>
+> Mara turned the phone around and pushed it across the table.
+>
+> Ruth waited until Mara had taken her hand away. Then she pressed play.
+
+The existing recording, prior withholding and two injuries remain. Mara's later acknowledgment that she heard the message on Tuesday and Ruth's request for her to leave can still occur. This branch does not establish whether an unfinished assertion is supernatural, whether silence is safe, or how the rule responds to writing. No such test is performed or resolved. It makes the threat of another false statement legible and shifts the choice to Mara's surrender of control over the evidence.
+
+### Comparative and reflective judgment
+
+| Branch | What produces its value | Residual cost |
+| --- | --- | --- |
+| Primary: third defensive lie | Actual escalating physical consequence and unmistakable recurrence | Less immediate restraint; continued deception may seem implausible |
+| Earlier admission | Mara chooses truthful speech before further harm | Less overt threat and less suspense in the evidence handoff |
+| Recording instead of another answer | Threatened repetition, Ruth's refusal, and Mara's voluntary transfer of control | Two rather than three depicted injuries; less direct supernatural confirmation; Ruth partly prompts Mara's restraint |
+
+The third branch composes anticipatory dread with agency, but cannot preserve the primary branch's actual third injury without restoring the harmful action. It does not dominate both. Its new emphasis is a reversal of the conversation's power: Ruth chooses the form in which the truth will be encountered. The phone and the first two bruises are sufficient for the attempted construction; no new person, lore or scene is introduced.
+
+There is a new artistic question. Does Ruth's abrupt interruption feel earned by the two marks, or does it make her understand the rule implausibly quickly? The relevant next investigation is a comparison of Ruth's behavior and access to evidence at the second bruise, not another escalation or new curse explanation. The third branch can be preferable if the intended horror rests on intimate speech becoming unsafe rather than explicit supernatural confirmation. If the author instead values direct confirmation and mounting bodily consequence, keep the primary branch. No independent reader verdict, ranking, adoption or claim of observed dread follows.
+
+This example illustrates the distinction between a generative judgment and a generic compromise: preserve the conditions responsible for valued artistic effects where compatible, construct a new concrete action, then recognize a new cost and reconsider the method. Keep the alternatives and their original sources. The candidate #670 changes the existing inquiry guidance and its bounded thread to support such an investigation; this prose is not runtime qualification of that candidate.
+
+
+## 8. Creative value formation — from escalating harm to the loss of trust
+
+**Standing:** contextual artistic inquiry and original writing, not product execution, observed reader response, or an adopted authorial intention. Section 7 leaves a real difficulty: Ruth's interruption can suggest she already understands the supernatural rule, although the scene has established only two injuries and their unsettling coincidence with Mara's answers.
+
+### A refined construction
+
+Hold the first two lies, bruises, hidden recording, late father, lost meeting and finite kitchen confrontation fixed. Instead of making Ruth stop an answer because she is certain what a third lie will do, let her request the unmediated evidence because she no longer wants Mara's interpretation of it. Replace the beginning of the section 7 alternative with:
+
+> "What did he say?"
+>
+> Mara looked at the mark on Ruth's arm.
+>
+> "He—"
+>
+> "Have you still got it?"
+>
+> Mara nodded.
+>
+> "Then I'd rather hear him."
+>
+> Mara went to get her bag.
+
+Continue with the voluntary surrender of the phone from section 7. At the end of the story, retain Ruth's request that Mara leave. Neither sister has to state or verify the rule. Do not add another injury, rule, missed event or explanation of the curse. The behavior makes sense as an ordinary request for a father's last recorded words, even before either sister possesses a confident supernatural explanation.
+
+### What this development makes valuable
+
+The starting brief asks for escalating guilt, dread and irreversible consequence. Earlier comparisons tended to locate escalation in bodily manifestation or the prospect of another lie. This small change reveals another potential artistic value: **a familiar voice has ceased to be a trustworthy means of reaching a shared reality**. Ruth wants to encounter the recording without her sister's account, and Mara must relinquish mediation of the truth. The physical marks are still horrifying, but the chosen action is intelligible without assuming that Ruth has inferred the entire supernatural mechanism.
+
+There are several possible purposes here, rather than one universal hierarchy:
+
+| Possible governing emphasis | Artistic mechanism | What it may sacrifice |
+| --- | --- | --- |
+| Escalating supernatural confirmation | A third injury makes recurrence unmistakable | The restraint and ambiguity of the sisters' response |
+| Intimate anticipatory dread | Ruth interrupts a threatened further lie | Credibility if her certainty appears unearned |
+| Loss of interpretive trust | Ruth asks to hear their father directly, and Mara relinquishes control | An explicit moment of recognition; the supernatural threat may recede too far |
+
+The proposed refined purpose is not simply "more horror": **make dread emerge from the loss of safe intimacy and trustworthy speech, while preserving the supernatural consequence and the irreversible human loss**. This is a proposed craft direction that could deepen the existing brief, not a replacement for it or a commitment inferred from the prose. It may be declined if explicit supernatural escalation is the author's priority. The construction is an attempt to embody the value, not proof that readers will experience it.
+
+The difference matters for subsequent development. Under the first aim, an added explicit manifestation could be worth its cost. Under the refined aim, additional explanation might undermine the unsettling uncertainty that makes the encounter intimate. A later reader comparison would hold the remaining ending fixed and ask whether the direct request sustains dread, whether Ruth's behavior feels credible and whether the withheld meeting retains its emotional weight. If ambiguity merely confuses readers, or if the scene becomes exclusively domestic grief, the proposed purpose or its realization needs reconsideration. No new author-directed intention is recorded here. The existing intention owner can retain an authorized directive if and only if the author explicitly chooses it in an actual project.
+
+This is creative value discovery through a changed action, differentiation between bodily and relational dread, composition of guilt and trust loss, and an advisory refinement of purpose. The prior alternatives remain available. The work stops at this small example; additional contextual variants alone would not qualify the new inquiry contract.
