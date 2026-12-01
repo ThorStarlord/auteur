@@ -175,14 +175,22 @@
         <button id="realization-develop" type="button">Develop concrete story material</button>
         <button id="realization-refresh" type="button">Check realization result</button>
         <span id="realization-focus-label">Using the current narrative architecture</span>
-        <details class="architecture-revise"><summary>Revise concrete proposal</summary>
+        <details id="realization-goal-options" class="architecture-revise"><summary>Creative aim (optional)</summary>
+          <label for="realization-creative-goal">What artistic possibility would you like to investigate?</label>
+          <textarea id="realization-creative-goal" rows="2" maxlength="4000" aria-describedby="realization-goal-help"></textarea>
+          <p id="realization-goal-help" class="muted">Leave empty to develop without an aim, or retain the current aim when revising. Enter a new aim to replace it on revision.</p>
+        </details>
+        <p id="realization-current-goal" hidden></p>
+        <details id="realization-revision-options" class="architecture-revise"><summary>Revise concrete proposal</summary>
           <label for="realization-instruction">What should change?</label>
           <textarea id="realization-instruction" rows="2" maxlength="4000"></textarea>
+          <label><input id="realization-clear-goal" type="checkbox"> Release the current creative aim on this revision (leave the new aim empty)</label>
           <button id="realization-revise" type="button">Request a revised realization</button>
         </details>
         <span id="realization-status" role="status" aria-live="polite">Select an architecture component or develop the whole story.</span>
         <section id="realization-review" class="architecture-review" hidden>
           <strong>Review proposed changes to working Story Realization</strong>
+          <p id="realization-review-goal" hidden></p>
           <ul id="realization-diff"></ul>
           <button id="realization-apply" type="button">Apply to working realization</button>
         </section>
