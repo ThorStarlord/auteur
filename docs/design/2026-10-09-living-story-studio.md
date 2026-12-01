@@ -440,3 +440,12 @@ The plan orders UX-0 through UX-5 from concrete coherence repairs to
 facet navigation, visual encoding, temporal compression and cross-view
 continuity. It does not assert that these changes are already shipped,
 qualified or merged.
+
+
+### Generative Architecture reading and experimentation (integrated qualification continuation, 2026-12-01)
+
+Within the existing Full Architecture mode, the optional composition reading section starts from recorded reader-experience nodes and their directly recorded engine links, then presents engine anatomy, relationships and phase development. Missing links stay missing; do not infer a desired effect from genre selection or proximity. This is a reading path through the existing working proposal, not another Architecture projection owner or a required author interview.
+
+Explicit Explore and Compare actions on these records open the existing coding-agent panel with source-qualified anchors and an operation the current graph owner offers. They prepare **no** request until the author presses the existing submit control. Use exact applied response and canvas identity; stale or superseded working context refuses the handoff. Do not silently retarget an unsent author question or carry unrelated Book/discovery/consequence context to the new selection. Existing inquiry alternatives, holistic revision, review and application remain the only paths to their respective effects. Pending comparison records are read-only. Full mode, focused inspection and the agent-first Story Vision workflow remain available. This bounded presentation continuation does not change schemas, default workspace, canonical ownership, or rollout qualification.
+
+Actual served interaction and literary usefulness remain open qualification questions. A matched-brief probe should separate the ordinary Architecture contract, composition-only guidance, and selected-genre-plus-composition guidance, with separate disposable projects and exact host request/response receipts. Compare artistic value and tradeoffs, not counts of fields; distinguish construction validity, creative quality and author preference.
