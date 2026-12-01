@@ -121,7 +121,7 @@ def test_composition_inquiry_realization_and_review_share_source_authority(tmp_p
     assert new["candidate"] == normalize(case["revised"])
     assert arch._version_candidate(store, sha) == applied["candidate"]
     assert realization_proposal_source(store, realization_sha)["creative_context"] == source["creative_context"]
-    assert project_realization(store)["stale"]
+    assert project_realization(store)["status"] == "stale"
     with pytest.raises(ValueError, match="historical|stale"):
         prepare_realization(store, [case["anchor"]], inquiry_refs=[selected])
     assert not (tmp_path / "story_identity.yaml").exists()

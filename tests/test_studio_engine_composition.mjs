@@ -37,6 +37,10 @@ test("full inspection labels source and proposal, text only",()=>{
   renderEngineComposition(root,candidate,"a",null,null);
   assert.ok(texts(root).some(t=>t.includes("not proven causal effects")));
   assert.ok(texts(root).includes("Artistic purpose: <img onerror=bad()>"));
+  assert.deepEqual(all(root).filter(e=>e.tag==="h4").map(e=>e.textContent),
+    ["Engine anatomy","Engine relationships","Development across phases"]);
+  assert.equal(all(root).filter(e=>e.className==="engine-composition-source").length,3);
+  assert.equal(all(root).filter(e=>e.textContent==="Source record").length,3);
   assert.ok(texts(root).includes("Standing: Preserves autonomous value; not a causal dependency."));
   assert.ok(texts(root).includes("experiential movement: Wonder expands"));
   assert.ok(texts(root).some(t=>t.includes("Response a")));
@@ -44,15 +48,15 @@ test("full inspection labels source and proposal, text only",()=>{
 test("focused inspection follows explicit neighbors only and keeps the response in navigation",()=>{
   const root=new Element("div"), calls=[];
   renderEngineComposition(root,candidate,"applied",{kind:"node",id:"experience"},(...args)=>calls.push(args));
-  assert.ok(texts(root).includes("Encounter · node"));
-  assert.ok(!texts(root).some(t=>t.includes("Arrival · phase")));
+  assert.ok(texts(root).includes("Encounter · Narrative engine"));
+  assert.ok(!texts(root).some(t=>t.includes("Arrival · Phase development")));
   const button=all(root).find(e=>e.tag==="button");
   assert.ok(button);button.events.click();
   assert.deepEqual(calls,[["node","e","applied"]]);
   const phase=new Element("div");
   renderEngineComposition(phase,candidate,"applied",{kind:"phase",id:"p"},()=>{});
-  assert.ok(texts(phase).includes("Arrival · phase"));
-  assert.ok(!texts(phase).includes("Encounter · node"));
+  assert.ok(texts(phase).includes("Arrival · Phase development"));
+  assert.ok(!texts(phase).includes("Encounter · Narrative engine"));
 });
 test("revision compares explicit record values and labels sides without pending navigation",()=>{
   const root=new Element("div");

@@ -88,6 +88,9 @@ For existing links between engine nodes, optionally supply engine_composition:
 kind, concrete mechanism and tradeoff. Productive independence is a recorded
 proposal to preserve autonomous value, NOT evidence of causal dependence.
 Different genres may share one engine, and an engine need not belong to a genre.
+A relation may apply only under a particular phase's conditions; selective enabling
+need not displace independent experiences elsewhere. A shared consequence need
+not impose one payoff or moral verdict on all engines.
 Where phase-level development is useful, record development rows naming existing
 engine_ids, a dimension, movement in that dimension and its condition or cost.
 Develop causal, emotional, thematic, relational and experiential movements where
@@ -106,5 +109,7 @@ an engine's activation, state transformation or closure affects connected engine
 and distinct development dimensions; compare a plausible alternative and what
 it leaves intact. Productive independence is not a causal dependency. A phase
 reference indicates a proposed contribution, not guaranteed effect or temporal
-necessity. Identify evidence gaps and avoid inventing downstream impact. Use the
+necessity. For a fixed-event revision, preserve fictional conditions and outcomes;
+alter access, emphasis or experiential progression only as warranted. Distinguish
+a changed experience from a changed event, and a shared cost from a shared payoff. Identify evidence gaps and avoid inventing downstream impact. Use the
 existing inquiry/consequence answer contract and only its permitted source refs."""

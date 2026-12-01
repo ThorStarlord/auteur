@@ -78,3 +78,13 @@ Selected Genre Packs now invite optional engine composition records. For a genre
 The existing review and inquiry owners can inspect the explicit fields and the consequence inventory carries bounded, source-identified excerpts plus direct composition context. A shared phase or independence link is not proof of impact; the agent reasons conditionally from the exact candidates and permitted citations. Changed associations are examined on both sides, including removed links, without recursive traversal or promoting adjacent nodes to Working Book evidence seeds.
 
 The optional composition section in Full Architecture, node/facet and phase inspection presents the recorded engine anatomy, explicit relationships and dimension movements; navigation uses existing graph node and phase identities, bound to the applied response. An adjacent engine is shown because a recorded link connects it, not because a causal effect is established. Pending revisions show before/after records with their own response identities; no pending source is substituted into the applied view.
+
+### Composition lessons from the integrated specimens
+
+The [authored integrated cases](../qualification-evidence/genre-grounded-creative-intelligence-20261201/INTEGRATED-CASES.json) motivate three provisional, reusable craft practices, not demonstrated product efficacy or universally correct literary rules:
+
+- **Selective coupling:** an encounter can enable one discriminating observation while other encounters retain independent value. State the condition and local scope rather than globally subordinating an engine.
+- **Counterfactual invariants:** if the author requests a presentation-only change, preserve fictional events and governing conditions. Reconsider reader access, aesthetic strategies, genre interplay and experiential development without manufacturing causal change.
+- **Plural payoff:** a shared logistical cost or outcome need not make distinct artistic purposes share a resolution. Preserve independent achievement, relational agency and locally complete experiences where they matter.
+
+These practices refine the composition guidance; they do not modify the already-versioned pack resources or add an acceptance gate.

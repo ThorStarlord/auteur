@@ -502,3 +502,11 @@ body.scene-docked #inspector { display:none; }
 #architecture-genre-content details { margin: .5rem 0; padding-inline-start: .65rem; }
 #architecture-genre-content h3, #architecture-genre-content h4 { margin: .7rem 0 .35rem; }
 #architecture-genre-content p, #architecture-genre-content li { max-width: 85ch; }
+
+/* Composition reading order: craft before technical attribution; exact source remains inspectable. */
+.engine-composition-record { margin: 8px 0; padding: 9px 10px; border: 1px solid #e6e1ec; border-radius: 8px; overflow-wrap: anywhere; }
+.engine-composition-record > summary { font-weight: 600; cursor: pointer; line-height: 1.45; }
+.engine-composition-record > p { margin: 8px 0; font-size: .83rem; line-height: 1.5; }
+.engine-composition-source { margin: 8px 0; font-size: .76rem; overflow-wrap: anywhere; }
+.engine-composition-source > summary { cursor: pointer; }
+.engine-composition-source > p { margin: 6px 0; overflow-wrap: anywhere; }

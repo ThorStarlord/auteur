@@ -637,16 +637,30 @@
     return rows;
   }
 
+  function compositionKindLabel(kind) {
+    return {node:"Narrative engine",link:"Engine relationship",phase:"Phase development"}[kind] || kind;
+  }
+
   function renderCompositionRecord(parent, row, candidate, sha, navigate) {
     var detail = document.createElement("details");
+    detail.className = "engine-composition-record";
     function add(tag, value) {
       var el = document.createElement(tag);
       el.textContent = value;
       detail.appendChild(el);
     }
-    add("summary", row.title + " · " + row.kind);
-    add("p", "Recorded working proposal / not accepted · " + row.source + " · Response " + (sha || "unavailable"));
+    add("summary", row.title + " · " + compositionKindLabel(row.kind));
+    add("p", "Recorded working proposal / not accepted");
     row.lines.forEach(function (line) { add("p", line[0] + ": " + line[1]); });
+    var source = document.createElement("details");
+    source.className = "engine-composition-source";
+    var sourceLabel = document.createElement("summary");
+    sourceLabel.textContent = "Source record";
+    source.appendChild(sourceLabel);
+    var sourceText = document.createElement("p");
+    sourceText.textContent = row.source + " · Response " + (sha || "unavailable");
+    source.appendChild(sourceText);
+    detail.appendChild(source);
     if (navigate && sha) {
       var targets = (candidate.nodes || []).filter(function (node) { return row.refs.includes(node.id); });
       function jump(kind, id, title) {
@@ -685,7 +699,14 @@
     var note = document.createElement("p");
     note.textContent = "Explicit proposed mechanisms and associations, not proven causal effects or reader outcomes.";
     section.appendChild(note);
-    rows.forEach(function (row) { renderCompositionRecord(section,row,candidate,sha,navigate); });
+    [["node","Engine anatomy"],["link","Engine relationships"],["phase","Development across phases"]].forEach(function (group) {
+      var items = rows.filter(function (row) { return row.kind === group[0]; });
+      if (!items.length) return;
+      var heading = document.createElement("h4");
+      heading.textContent = group[1];
+      section.appendChild(heading);
+      items.forEach(function (row) { renderCompositionRecord(section,row,candidate,sha,navigate); });
+    });
     parent.appendChild(section);
   }
 
@@ -702,7 +723,8 @@
       var li = document.createElement("li");
       li.className = "review-change";
       var heading = document.createElement("p");
-      heading.textContent = "Proposed engine composition change · " + (proposed || previous).title;
+      heading.textContent = "Proposed engine composition change · " + (proposed || previous).title +
+        " · " + compositionKindLabel((proposed || previous).kind);
       li.appendChild(heading);
       [[previous,before,priorSha,"Before"],[proposed,after,nextSha,"After (not applied)"]].forEach(function (entry) {
         var label = document.createElement("p");
