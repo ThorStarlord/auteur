@@ -525,7 +525,7 @@
     var canvasId = remote.canvasId, epoch = genreKnowledgeEpoch;
     return fetch(architectureUrl()).then(apiJson).then(function (projection) {
       if (remote.canvasId === canvasId && epoch === genreKnowledgeEpoch &&
-          visionItem() && visionItem().content === savedText) {
+          (visionItem() ? visionItem().content : "") === savedText) {
         renderGenreKnowledge(projection.genre_pack_guidance || null);
       }
     }).catch(function (error) {
@@ -3691,16 +3691,18 @@
   });
   $("vision-text").addEventListener("input", updateVision);
   $("vision-save").addEventListener("click", function () {
-    var savedText = $("vision-text").value;
+    var savedText = $("vision-text").value, canvasId = remote.canvasId;
     updateVision();
     if (remote.timer !== null) { clearTimeout(remote.timer); remote.timer = null; queueSave(); }
     // Do not collapse unsaved text if persistence failed or new edits arrived.
     Promise.resolve(remote.queue).then(function () {
-      if (!remote.ready || remote.failed || !visionItem() ||
-          !visionItem().content.trim() || visionItem().content !== savedText) return;
+      var currentVision = visionItem();
+      if (!remote.ready || remote.failed || remote.canvasId !== canvasId ||
+          (currentVision ? currentVision.content : "") !== savedText) return;
+      refreshGenreKnowledge(savedText);
+      if (!currentVision || !currentVision.content.trim()) return;
       showVision();
       $("vision-disclosure").open = false;
-      refreshGenreKnowledge(savedText);
     });
   });
   $("vision-write").addEventListener("click", function () {

@@ -24,7 +24,7 @@ def test_installed_knowledge_is_versioned_and_complete(pack_id):
     version = CREATIVE_PACK_VERSIONS[pack_id]
     pack, digest = load_built_in_pack(pack_id, version)
     validate_pack_schema(pack)
-    raw = files("auteur.genre_packs").joinpath(f"data/{pack_id}/{version}.yaml").read_bytes()
+    raw = files("auteur.genre_packs").joinpath(f"data/{pack_id}/{version}.yaml").read_text(encoding="utf-8").encode("utf-8")
     assert digest == hashlib.sha256(raw).hexdigest()
     assert (pack.pack_id, pack.version) == (pack_id, version)
     for collection in (

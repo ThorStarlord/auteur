@@ -617,11 +617,13 @@ def _guidance_changed(store: CanvasStore, settings: dict, request_user: str, exp
     if settings.get("freshness_format") not in (2, 3):
         return False
     expected = expected or settings.get("design_guidance_sha256")
+    if not expected:
+        return False
     user = json.loads(request_user)
     _, guidance, _ = _design_context_parts(store, _user_working_context(store, user))
     # A formerly unsupported selection becoming available warrants new guidance,
     # but ordinary historical packets with no explicit selection remain unchanged.
-    return bool(expected) and _digest(guidance) != expected
+    return _digest(guidance) != expected
 
 
 def _stale_message(changed: list[str]) -> str:
