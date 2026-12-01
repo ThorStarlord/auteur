@@ -79,3 +79,33 @@ Three exact locally generated pack-context receipts (canonical JSON SHA-256, not
 | Unheld Note | superhero, romance | 20036 | aa6bed802b27d0d719f154e60da82586879f3333f66cdcd732ff4e75450a39d7 |
 
 Next: run actual owner lifecycles and served browser; compare independently generated outputs for identical briefs, with and without the selected pack context. Compare specificity, distinct alternatives, mechanism coherence, integration and creative costs against the author's purpose, not merely use of pack terms. Record judgments and counterexamples. Do not claim generic superiority from one case. A later UI increment can expose source-qualified relationships between actual story mechanisms and pack entries if that relationship is genuinely justified; the present knowledge panel deliberately makes no such inference.
+
+## Continuation — multidimensional engine composition
+
+This is an authored conceptual demonstration using the same three briefs, not product-generated output, canon or a reader study. It tests the usefulness and limitations of the proposed representation; no story-specific authority changes.
+
+### The Wandering Islands: engines that do not need one shared climax
+
+| Proposed engine | Activation and state change | Continuation and cost |
+|---|---|---|
+| Transformative encounters (Fantasy) | A temporary geographical condition affords participation; local shared knowledge, practices or relationships change. | New conditions enable genuinely different encounters; interchangeable curiosities risk travelogue. |
+| Missing-island inquiry (Mystery) | Competing accounts become testable through discriminating observations; the set of plausible explanations changes. | May close finitely when warranted; do not replenish uncertainty by withholding the same evidence. |
+| Stewardship (Fantasy) | Earlier participation creates an obligation worth choosing or refusing; a community's capacity and responsibilities change. | Consequences of successful cooperation can create different pressures; not every encounter must incur a debt. |
+
+Composition hypothesis: encounter and inquiry have productive independence; participation can enable stewardship; a voluntarily accepted responsibility can constrain the time or resources for inquiry. The latter two are conditional proposed mechanisms, not entailed by genre choice. Preserve the original unknown geography and missing-island resolution.
+
+Distinct phase movements: a landfall can advance experiential wonder and relational reciprocity while the governing inquiry remains unchanged. A fair discriminating observation can transform causal knowledge without diminishing the value of local life. A later consequence of successful care can alter thematic interpretation of belonging; a local commitment can end cleanly. No requirement to give every phase every dimension.
+
+Prospective counterfactual: requiring every landfall to supply a missing-island clue would increase direct inquiry propulsion but make wonder depend on evidentiary utility. A selectively composed alternative preserves independently valuable encounters, makes some observations discriminate hypotheses, and lets obligations create real choices rather than padding. If the missing-island question later closes, encounter and stewardship might continue only while their own conditions still produce meaningful transformations. More continuation is not inherently better. These are conditional artistic judgments, not predicted reader responses.
+
+### The Last Message: finite closure and disclosure as separate choices
+
+The costly-response engine activates when speaking falsely would harm a valued other. Its state transformation is the loss of a formerly safe conversational option, not necessarily added injury. The unequal-knowledge engine changes who can interpret the cost of speech. These mechanisms can reinforce dread while competing over surprise versus intelligibility. An early-access variant advances experiential anticipation and relational unease while causal events remain fixed; restricted access instead delays reinterpretation. A finite closure is legitimate if the original contradiction resolves. Do not create arbitrary renewed harm or invent a new trigger to satisfy a renewal field. Preserve fixed events and distinguish emotional projection from causal alteration.
+
+### The Unheld Note: independent artistic domains and shared consequences
+
+Public rescue activates under the rescuer's power constraints and the presence of independently capable crews; a successful response can transform responsibility and future collaboration. Reciprocal discovery activates through ordinary chosen participation, and changes mutual understanding; it need not exist to prove heroic virtue. Their composed relationship can produce tension over time and presence, but private artistic achievement retains autonomous value. The proposed choir debut may reach local closure while the relationship remains renewable. Changing the rescue timing might change the shared logistical consequence without mechanically changing the partner's artistic meaning or guaranteeing romantic repair. An alternative in which both arrive at the performance is a different causal hypothesis and must respect the same power and crew conditions.
+
+### Reconciliation
+
+The three cases distinguish finite closure from renewal, temporal progress from disclosure, causal change from experiential movement, and productive independence from coupling. They motivate optional contextual fields on existing nodes, links and phases; they do not warrant a new canonical ontology or a deterministic quality evaluator. An actual matched-brief host-agent comparison should assess whether the new representation elicits better *mechanisms and tradeoffs*, rather than merely more fields or longer responses.
