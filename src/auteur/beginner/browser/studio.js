@@ -803,7 +803,11 @@
     var old = index(before), next = index(after);
     new Set(Array.from(old.keys()).concat(Array.from(next.keys()))).forEach(function (id) {
       var previous = old.get(id), proposed = next.get(id);
-      if (JSON.stringify(previous && previous.value) === JSON.stringify(proposed && proposed.value)) return;
+      // The endpoints of a composed link are part of its meaning, even if its mechanism text is unchanged.
+      var sameValue = JSON.stringify(previous && previous.value) === JSON.stringify(proposed && proposed.value);
+      var sameEndpoints = !previous || !proposed || previous.kind !== "link" ||
+        JSON.stringify(previous.refs) === JSON.stringify(proposed.refs);
+      if (sameValue && sameEndpoints) return;
       var li = document.createElement("li");
       li.className = "review-change";
       var heading = document.createElement("p");

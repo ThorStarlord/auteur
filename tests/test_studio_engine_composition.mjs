@@ -149,3 +149,22 @@ test("investigation handoff preserves drafts and rejects stale source without pr
   calls.length=0;operations=[];
   assert.equal(investigate(target,"applied"),false);assert.deepEqual(calls,[["clear"]]);
 });
+
+test("review exposes changed composed-link endpoints even when the recorded mechanism is unchanged",()=>{
+  const before=JSON.parse(JSON.stringify(candidate));
+  before.nodes.push({id:"g",title:"Stewardship",category:"engine"});
+  const after=JSON.parse(JSON.stringify(before));
+  after.links[0].target="g";
+  const root=new Element("div");
+  renderEngineCompositionRevision(root,before,after,"a","b");
+  assert.equal(root.children.length,1);
+  assert.ok(texts(root).includes("Encounter → Mystery · Engine relationship"));
+  assert.ok(texts(root).includes("Encounter → Stewardship · Engine relationship"));
+  assert.ok(!all(root).some(e=>e.tag==="button"));
+  const reversed=JSON.parse(JSON.stringify(before));
+  [reversed.links[0].source,reversed.links[0].target]=[reversed.links[0].target,reversed.links[0].source];
+  const reverseReview=new Element("div");
+  renderEngineCompositionRevision(reverseReview,before,reversed,"a","b");
+  assert.equal(reverseReview.children.length,1);
+  assert.ok(texts(reverseReview).includes("Mystery → Encounter · Engine relationship"));
+});
