@@ -539,13 +539,63 @@
         return i.id === row.item_id;
       });
       add("h4", row.role + " · " + (item ? (item.name || item.id) : row.item_id));
-      add("p", row.application);
+      if (item && item.description) add("p", "Source mechanism: " + item.description);
+      add("p", "Proposed application: " + row.application);
       add("p", "Artistic tradeoff: " + row.tradeoff);
       add("p", item ? "Captured source: " + pack.pack_id + "@" + pack.version +
         " / " + row.section + "/" + row.item_id + " · SHA-256 " + pack.content_hash :
         "Captured source unavailable for this Architecture; no live substitution.");
     });
     parent.appendChild(section);
+  }
+
+  function renderFullGenreContributions(parent, candidate, applied, requestSha) {
+    var nodes = (candidate && candidate.nodes || []).filter(function (node) {
+      return (node.genre_contributions || []).length;
+    });
+    if (!nodes.length) return;
+    var section = document.createElement("section");
+    section.className = "full-cluster";
+    var title = document.createElement("h3");
+    title.textContent = "Genre-grounded narrative decisions";
+    section.appendChild(title);
+    nodes.forEach(function (node) {
+      var heading = document.createElement("h4");
+      heading.textContent = node.title + " · " + node.category;
+      section.appendChild(heading);
+      renderNodeGenreContributions(section, node, applied, requestSha);
+    });
+    parent.appendChild(section);
+  }
+
+  function renderGenreContributionRevision(parent, before, after, applied, pending, priorSha, nextSha) {
+    var old = new Map((before && before.nodes || []).map(function (n) { return [n.id, n]; }));
+    var next = new Map((after && after.nodes || []).map(function (n) { return [n.id, n]; }));
+    function rows(node) { return node && node.genre_contributions || []; }
+    function signature(node, capture, sha) {
+      return JSON.stringify(rows(node).map(function (row) {
+        var context = capture && capture.request_sha256 === sha && capture.context;
+        var pack = context && (context.packs || []).find(function (p) { return p.pack_id === row.pack_id; });
+        return [row, pack ? [pack.version, pack.content_hash] : null];
+      }));
+    }
+    new Set(Array.from(old.keys()).concat(Array.from(next.keys()))).forEach(function (id) {
+      var previous = old.get(id), proposed = next.get(id);
+      if (signature(previous, applied, priorSha) === signature(proposed, pending, nextSha)) return;
+      var li = document.createElement("li");
+      li.className = "review-change";
+      var heading = document.createElement("p");
+      heading.textContent = "Proposed genre attribution change · " + (proposed || previous).title;
+      li.appendChild(heading);
+      [[previous, applied, priorSha, "Before"], [proposed, pending, nextSha, "After (not applied)"]]
+        .forEach(function (entry) {
+          var label = document.createElement("p");
+          label.textContent = entry[3] + (rows(entry[0]).length ? ":" : ": no recorded contributions");
+          li.appendChild(label);
+          renderNodeGenreContributions(li, entry[0], entry[1], entry[2]);
+        });
+      parent.appendChild(li);
+    });
   }
 
   function refreshGenreKnowledge(savedText) {
@@ -683,6 +733,9 @@
           appendReviewLine("Governing summary changed");
         }
       }
+      renderGenreContributionRevision($("architecture-diff"), state.architecture, review.candidate,
+        state.architectureGenreGuidance, (projection.genre_pack_guidance || {}).pending,
+        state.architectureRequestSha, review.request_sha256);
       // Open questions: a question-only revision is still a revision, so each change to a question is said here, before
       // Apply, and not only in the comparison that is folded away. Identity is kept across a rewording; a removal is not an answer.
       var questionChanges = review.question_changes;
@@ -1060,6 +1113,7 @@
     resetConsequence();
     resetSynthesis();
     state.architecture = null; state.architectureReview = null; state.architectureCenter = null;
+    state.architectureGenreGuidance = null;
     state.architectureSourceStatus = "not_started";
     state.selectedPhase = null;
     state.candidatePositions = {}; state.selectedCandidate = null;
@@ -2577,6 +2631,10 @@
     if (!fullArchitectureController) return;
     var full = fullArchitectureController.render();
     if (!full) return;
+    if (state.fullArchitectureDisplay === "full") {
+      renderFullGenreContributions($("studio-full-architecture"), state.architecture,
+        state.architectureGenreGuidance, state.architectureRequestSha);
+    }
     ["viewport","studio-explanatory-hero","studio-semantic-trail","studio-semantic-arrival",
      "unfolding-start","unfolding-local","inspector","genre-timeline"].forEach(function(id){
        $(id).hidden = true;

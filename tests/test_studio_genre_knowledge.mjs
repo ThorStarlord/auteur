@@ -20,7 +20,8 @@ function setup() {
     $: id => id === "architecture-genre-content" ? root : status,
   });
   vm.runInContext(source.slice(start, end), context);
-  return {root, status, render: context.renderGenreKnowledge, renderNode: context.renderNodeGenreContributions};
+  return {root, status, render: context.renderGenreKnowledge, renderNode: context.renderNodeGenreContributions,
+    renderFull: context.renderFullGenreContributions, renderRevision: context.renderGenreContributionRevision};
 }
 const live = {status:"ready", packs:[{pack_id:"fantasy",version:"0.1.0",content_hash:"hash",
   source_ref:"resource",knowledge:{display_name:"<img onerror=bad()>",description:"Advisory",
@@ -68,7 +69,7 @@ test("node attribution resolves the exact applied request, never a mismatched so
     role:"decline",application:"<img onerror=bad()>",tradeoff:"Preserve autonomy"}]};
   renderNode(root,node,{request_sha256:"a",context:captured},"a");
   assert.ok(texts(root).includes("decline · Encounter"));
-  assert.ok(texts(root).includes("<img onerror=bad()>"));
+  assert.ok(texts(root).includes("Proposed application: <img onerror=bad()>"));
   assert.ok(texts(root).some(t => t.includes("Captured source: fantasy@0.1.0")));
   root.replaceChildren();
   renderNode(root,node,{request_sha256:"b",context:captured},"a");
@@ -77,4 +78,29 @@ test("node attribution resolves the exact applied request, never a mismatched so
   root.replaceChildren();
   renderNode(root,{},null,"a");
   assert.equal(root.children.length,0);
+});
+
+test("Full Architecture and pending revision show only recorded contribution differences", () => {
+  const {root,renderFull,renderRevision} = setup();
+  const row = {pack_id:"fantasy",section:"narrative_engines",item_id:"encounter",
+    role:"adapt",application:"Keep wonder",tradeoff:"Fewer clues"};
+  const before={nodes:[{id:"engine",title:"Encounters",category:"engine",genre_contributions:[row]}]};
+  const context={status:"ready",packs:[{pack_id:"fantasy",version:"0.1.0",content_hash:"first",
+    knowledge:{narrative_engines:[{id:"encounter",name:"Encounter",description:"Participatory discovery"}]}}]};
+  const applied={request_sha256:"a",context};
+  const pending={request_sha256:"b",context};
+  renderFull(root,before,applied,"a");
+  assert.ok(texts(root).includes("Genre-grounded narrative decisions"));
+  assert.ok(texts(root).includes("Source mechanism: Participatory discovery"));
+  root.replaceChildren();
+  renderRevision(root,before,before,applied,pending,"a","b");
+  assert.equal(root.children.length,0);
+  renderRevision(root,before,{nodes:[{id:"engine",title:"Encounters",category:"engine"}]},
+    applied,pending,"a","b");
+  assert.ok(texts(root).includes("After (not applied): no recorded contributions"));
+  root.replaceChildren();
+  const changed={request_sha256:"b",context:{...context,packs:[{...context.packs[0],content_hash:"second"}]}};
+  renderRevision(root,before,before,applied,changed,"a","b");
+  assert.ok(texts(root).some(t => t.includes("SHA-256 first")));
+  assert.ok(texts(root).some(t => t.includes("SHA-256 second")));
 });

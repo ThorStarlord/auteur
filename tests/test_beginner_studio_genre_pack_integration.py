@@ -137,3 +137,26 @@ def test_plain_contract_does_not_invite_attribution(tmp_path):
     with pytest.raises(ValueError, match="genre_contributions"):
         arch.complete_architecture(store, response(prepared, body))
     assert arch.project_architecture(store)["candidate"] is None
+
+
+def test_release_preserves_historical_attribution_but_not_new_contract(tmp_path):
+    store = working_store(tmp_path, "Independent wonder.\nGenre packs: fantasy")
+    prepared = arch.prepare_architecture(store)
+    body = candidate()
+    body["nodes"][0]["genre_contributions"] = [contribution()]
+    applied = arch.complete_architecture(store, response(prepared, body))
+    original_sha = applied["candidate_request_sha256"]
+    canvas = store.load()
+    vision = next(item for item in canvas.items if item.id == "story-vision")
+    modified = vision.model_copy(update={"content": "Independent wonder.\nGenre packs: none"})
+    store.apply("update-item", expected_revision=canvas.revision, command_id="release-lens",
+                payload={"item": modified.model_dump(mode="json")})
+    revised = arch.prepare_architecture(store, "Retain the encounter without a selected lens.")
+    assert revised["request"]["output_contract"]["model"] == "ArchitectureCandidate"
+    assert "historical Architecture" in revised["request"]["system"]
+    without = candidate()
+    review = arch.complete_architecture(store, response(revised, without))
+    assert review["review"]["changes"]["nodes"]["changed"] == ["engine"]
+    assert arch._version_candidate(store, original_sha)["nodes"][0]["genre_contributions"] == [contribution()]
+    result = arch.apply_architecture_review(store, revised["request"]["request_sha256"])
+    assert "genre_contributions" not in result["candidate"]["nodes"][0]
