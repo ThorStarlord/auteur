@@ -46,23 +46,39 @@ _OPERATION_GUIDANCE = {
     ),
     "challenge": (
         "Operation challenge: identify the weakest assumption, an unrecorded dependency, a contradiction or "
-        "an artistic cost in the selected elements. Name what the record leaves undecided. Offer a counter-reading "
-        "in hypotheses only when it is genuinely different, and state the uncertainty."
+        "an artistic cost in the selected elements, relative to the author's question. Name what the record "
+        "leaves undecided. Distinguish a problem in the fictional events from a problem in how they are "
+        "presented, or in the assumptions of an earlier inquiry. Do not prescribe a plot change for a "
+        "presentation problem without a reason. Offer a counter-reading in hypotheses only when it is genuinely "
+        "different, and state the uncertainty. If the challenge exposes a more useful investigation, explain "
+        "why it serves the original purpose or how that purpose would change; keep it advisory."
     ),
     "explore": (
-        "Operation explore: propose at least two materially different alternatives. Each alternative must change "
-        "a causal variable while keeping the author's stated commitments. Give each hypothesis a distinct title and "
-        "a description that states what changes, how it operates, and what the reader would experience differently. "
-        "Name the dimension it varies with divergence_axis, one of causal_engine, character_agency, reader_emotion, "
-        "social_scale, structure, theme or genre_relation. The axis is a reasoning aid: several alternatives may vary "
-        "the same dimension when their operating rules and consequences genuinely differ, so differences in mechanism "
-        "matter more than the label. For each alternative, state how the story's decisive choice changes: who faces "
-        "it, what it costs, and what the reader must weigh. Changes of wording, tone or decoration are not "
-        "alternatives, and an alternative that merely reallocates the same cost under another name is one idea."
+        "Operation explore: propose at least two materially different alternatives, guided by the author's "
+        "question and preserving stated commitments. State the common conditions and choose the kind of "
+        "variation that serves the artistic purpose. A causal alternative changes a fictional event, "
+        "decision or operating condition: explain how it operates, who faces the choice, what it costs and "
+        "what the reader must weigh. A presentation alternative may hold the same fictional events fixed "
+        "while changing focal access, revelation order, pacing, emphasis or imagery: identify what stays "
+        "fixed, what changes in reader access or experience, and the artistic consequence. Do not invent a "
+        "new event, clue or decision merely to distinguish presentations. Compose these kinds of variation "
+        "when their interaction matters; distinguish the respective changes. Give each hypothesis a distinct "
+        "title and description. Name the relevant dimension with divergence_axis, one of causal_engine, "
+        "character_agency, reader_emotion, social_scale, structure, theme or genre_relation. The axis is a "
+        "reasoning aid: several alternatives may vary the same dimension when their mechanisms or artistic "
+        "consequences genuinely differ. Cosmetic reskins and relabelled costs are not substantive alternatives. "
+        "State intended reader effects as craft hypotheses, not observed responses."
     ),
     "compare": (
-        "Operation compare: contrast the selected elements by narrative function, causal role and reader effect. "
-        "Use hypotheses only for distinct interpretive readings of the difference."
+        "Operation compare: contrast the selected elements, or the alternatives identified by the author's "
+        "question in supplied prior_exchanges, relative to the stated artistic purpose. Identify common "
+        "conditions and distinguish changes to fictional events from changes to their presentation. Compare "
+        "only relevant dimensions, such as causal consequences, agency, reader knowledge, emotion, "
+        "relationships, thematic meaning or aesthetic effect; explain interactions and tradeoffs when they "
+        "matter. An alternative can be stronger for one purpose and weaker for another. Offer a conditional "
+        "preference when justified; do not invent a universal quality ranking, author commitment or observed "
+        "reader response. If the comparison changes the creative problem, name the useful next investigation "
+        "without invoking it or revising the story. Use hypotheses only for distinct interpretive readings."
     ),
     "connect_to_ask": (
         "Operation connect_to_ask: the two anchors may have no recorded relation. State whether a recorded relation "
@@ -613,7 +629,7 @@ def complete_architecture_inquiry(store,payload:dict)->dict:
             if len(set(titles))!=len(titles):
                 raise ValueError('explore alternatives must have distinct titles')
             # The axis is a descriptive reasoning aid: several alternatives may vary the same dimension
-            # when their operating rules and consequences differ. Identical descriptions are never distinct.
+            # when their mechanisms or artistic consequences differ. Identical descriptions are never distinct.
             descriptions=[_normalized_title(h.description) for h in result.hypotheses]
             if len(set(descriptions))!=len(descriptions):
                 raise ValueError('explore alternatives must have distinct descriptions')

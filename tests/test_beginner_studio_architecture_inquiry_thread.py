@@ -1,7 +1,7 @@
 """Creative deliberation continuity for read-only architecture inquiries.
 
 Inquiries remain noncanonical and never write a working ArchitectureCandidate. These tests cover
-explore differentiation (distinct titles and distinct declared divergence axes), stable alternative IDs,
+explore differentiation (distinct titles/descriptions and declared divergence axes), stable alternative IDs,
 same-baseline prior exchanges, history projection, lineage across a changed baseline, operation-specific
 instructions and the host-agent CLI bridge.
 """
@@ -218,3 +218,61 @@ def test_inquiry_cli_prepares_shows_and_completes_without_http(tmp_path, capsys)
     assert completed["result"]["hypotheses"][0]["id"] == "h1"
     inquiry_main(["--project", str(tmp_path), "--canvas", "story-one", "show"])
     assert json.loads(capsys.readouterr().out)["status"] == "ready"
+
+
+def test_presentation_exploration_keeps_fixed_events_and_distinct_reader_access(tmp_path):
+    store = seeded_store(tmp_path)
+    before = project_architecture(store)
+    explore = intent(store, operation="explore")
+    explore["author_text"] = (
+        "Keep the fictional events fixed. Compare ways of revealing the cost of discovery."
+    )
+    pending = prepare_architecture_inquiry(store, explore)
+    request = pending["request"]
+    assert "A presentation alternative may hold the same fictional events fixed" in request["system"]
+    assert "Do not invent a new event, clue or decision" in request["system"]
+    assert "A causal alternative changes a fictional event" in request["system"]
+    assert "not observed responses" in request["system"]
+    assert json.loads(request["user"])["author_question"] == explore["author_text"]
+    completed = complete_architecture_inquiry(store, packet(pending, _result([
+        _hypothesis("Cost before discovery", "reader_emotion",
+                    "The same survey and loss occur. Reveal the loss first; "
+                    "the discovery carries anticipated cost."),
+        _hypothesis("Discovery before cost", "reader_emotion",
+                    "The same survey and loss occur. Reveal the discovery first; "
+                    "the later loss may reframe earlier wonder."),
+    ])))
+    assert completed["status"] == "ready"
+    assert [h["id"] for h in completed["result"]["hypotheses"]] == ["h1", "h2"]
+    assert all(h["divergence_axis"] == "reader_emotion"
+               for h in completed["result"]["hypotheses"])
+    assert project_architecture(store) == before
+
+
+def test_comparison_and_reflective_challenge_use_the_existing_inquiry_thread(tmp_path):
+    store = seeded_store(tmp_path)
+    before = project_architecture(store)
+    first = prepare_architecture_inquiry(store, intent(store, operation="explore"))
+    complete_architecture_inquiry(store, packet(first, _result(_pair())))
+    comparison = intent(store, operation="compare")
+    comparison["author_text"] = "Compare the two alternatives for wonder and agency."
+    pending = prepare_architecture_inquiry(store, comparison)
+    request = pending["request"]
+    assert "supplied prior_exchanges" in request["system"]
+    assert "stronger for one purpose and weaker for another" in request["system"]
+    assert "conditional preference" in request["system"]
+    assert "without invoking it or revising the story" in request["system"]
+    previous = json.loads(request["user"])["prior_exchanges"]
+    assert [h["id"] for h in previous[-1]["hypotheses"]] == ["h1", "h2"]
+    complete_architecture_inquiry(store, packet(pending, _result(
+        [], analysis="The first may support wonder; the second may preserve a different agency. "
+                     "Investigate reader access before changing either event."
+    )))
+    challenge = intent(store, operation="challenge")
+    challenge["author_text"] = "Challenge the assumption that a different event is necessary."
+    pending = prepare_architecture_inquiry(store, challenge)
+    assert "Do not prescribe a plot change for a presentation problem" in pending["request"]["system"]
+    assert "keep it advisory" in pending["request"]["system"]
+    assert len(json.loads(pending["request"]["user"])["prior_exchanges"]) == 2
+    complete_architecture_inquiry(store, packet(pending, _result([])))
+    assert project_architecture(store) == before

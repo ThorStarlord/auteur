@@ -102,6 +102,12 @@ An inquiry asks about the working Architecture without changing it. The author p
 
 An answer is refused, and kept as `stale_response.json`, when the Architecture, its source or its design guidance changed after the request was prepared.
 
+#### Purpose-grounded exploration and comparison
+
+Use the exact author question to select the variation worth investigating, not a mandatory causal intervention. A causal alternative changes a fictional event, choice or operating condition; a presentation alternative may keep those events fixed while changing focal access, revelation order, pacing, emphasis or imagery. Identify shared conditions and the difference in intended experience; combine causal and presentational changes only when their interaction matters. A cosmetic rewrite without an artistic consequence is not a substantive alternative. The existing divergence axis is a descriptive aid, not a technique selector, and multiple alternatives can vary the same axis. The response schema and deterministic distinct-title, distinct-description, axis, citation and freshness guards are unchanged.
+
+Use compare for a purpose-relative judgment about selected elements or alternatives identified from the supplied inquiry thread. Weigh the relevant causal, relational, epistemic, emotional, thematic or aesthetic merits and tradeoffs; an alternative can serve one purpose better than another. Keep intended effects distinct from observed reader response. Use challenge when a weak premise, artistic cost or mismatch between the inquiry and the actual creative problem warrants it. A finding can suggest a different next investigation without automatically invoking another operation. These are host-agent instructions for existing explicit operations, not a method router, a new narrative layer, or a claim of validated artistic judgment. Previously persisted requests and answers keep their original instructions and identity.
+
 ### Book evidence in an inquiry
 
 When the author asks about a working Book element ("Consider for the Architecture" in the Atelier), the request carries it in `book_evidence`, apart from the author's question:
