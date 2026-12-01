@@ -656,6 +656,86 @@ def complete_architecture_inquiry(store,payload:dict)->dict:
     return project_architecture_inquiry(store)
 
 
+def realization_inquiry_alternative(store, reference: str) -> dict:
+    """Resolve one current, completed inquiry alternative for provisional realization.
+
+    Read under the caller's canvas lock. Earlier discovery, consequence and question
+    history are the evidence the inquiry actually read, not freshly inferred authority.
+    """
+    import re
+
+    match = re.fullmatch(r"([0-9a-f]{64})#(h[1-9][0-9]{0,2})", reference) if isinstance(reference, str) else None
+    if not match:
+        raise ValueError("inquiry reference must be request-sha256#hypothesis-id")
+    sha, hypothesis_id = match.groups()
+    arch, _, load_request, validate_response, _, _, _ = _helpers()
+    folder = _inquiry_root(store) / "requests" / sha
+    saved = arch._read(folder / "result.json")
+    raw_response = arch._read(folder / "response.json")
+    if not saved or not raw_response:
+        raise ValueError("selected inquiry has no completed result")
+    try:
+        request = load_request(folder / "request.json")
+    except FileNotFoundError as exc:
+        raise ValueError("selected inquiry request is unavailable") from exc
+    if (request.request_sha256 != sha or request.role != "studio_architecture_inquiry"
+            or request.settings.get("canvas_id") != store.canvas_id
+            or request.settings.get("inquiry_target", "current") != "current"):
+        raise ValueError("selected inquiry must concern this canvas's current architecture")
+    if not _live_matches(store, arch._candidate(store), request, arch):
+        raise ValueError("selected inquiry is historical; investigate the current architecture again")
+    if _book_evidence_status(store, request.settings) not in ("none", "current"):
+        raise ValueError("selected inquiry's direct Book evidence changed; investigate it again")
+    response = validate_response(request, raw_response)
+    answer = ArchitectureInquiryResult.model_validate_json(response.text)
+    submitted = json.loads(request.user)
+    hypotheses = _with_ids([row.model_dump(mode="json") for row in answer.hypotheses])
+    # Completion keeps the exact answer and the resolved owner projection.
+    # Refuse mismatched copies rather than promoting arbitrary result.json text.
+    observations = [row.model_dump(mode="json") for row in answer.recorded_observations]
+    saved_observations = saved.get("recorded_observations")
+    saved_hypotheses = saved.get("hypotheses")
+    if (not isinstance(saved_observations, list) or not all(isinstance(row, dict) for row in saved_observations)
+            or not isinstance(saved_hypotheses, list)
+            or not all(isinstance(row, dict) and "title" in row and "description" in row
+                       for row in saved_hypotheses)):
+        raise ValueError("selected inquiry result has malformed observation or hypothesis records")
+    recorded_claims = [{key: row.get(key) for key in ("kind", "id", "claim")}
+                       for row in saved_observations]
+    if (saved.get("schema_version") != answer.schema_version
+            or saved.get("authority") != "noncanonical_inquiry"
+            or saved.get("baseline_candidate_request_sha256") != request.settings["baseline_candidate_request_sha256"]
+            or saved.get("inquiry_target", "current") != "current"
+            or saved.get("intent") != submitted.get("graph_intent")
+            or saved.get("analysis") != answer.analysis
+            or saved.get("uncertainties") != answer.uncertainties
+            or recorded_claims != observations
+            or _with_ids(saved_hypotheses) != hypotheses
+            or any(saved.get(key) != submitted.get(key) for key in
+                   ("book_evidence", "from_discovery", "from_consequence", "deliberation"))):
+        raise ValueError("selected inquiry result does not match its recorded request and response")
+    hypothesis = next((row for row in hypotheses if row["id"] == hypothesis_id), None)
+    if hypothesis is None:
+        raise ValueError("selected hypothesis does not exist in the completed inquiry")
+    return {
+        "kind": "inquiry_alternative",
+        "source_ref": reference,
+        "ref": f"inquiry_alternative:{reference}",
+        "authority": "noncanonical_creative_alternative",
+        "request_sha256": sha,
+        "baseline_candidate_request_sha256": request.settings["baseline_candidate_request_sha256"],
+        "result_view_sha256": arch._digest(saved),
+        "response_view_sha256": arch._digest(response.model_dump()),
+        "alternative": hypothesis,
+        "intent_as_read": submitted["graph_intent"],
+        "analysis": answer.analysis,
+        "uncertainties": answer.uncertainties,
+        "recorded_observations_as_claims": observations,
+        **{f"{key}_as_read": submitted[key] for key in
+           ("book_evidence", "from_discovery", "from_consequence", "deliberation") if submitted.get(key)},
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     """Host coding-agent bridge for read-only inquiries; prepares or completes, never mutates architecture."""
     from .studio_store import CanvasStore
