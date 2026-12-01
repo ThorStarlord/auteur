@@ -406,6 +406,9 @@ def prepare_architecture_inquiry(store,graph_intent:dict,*,question_history:bool
             }
         user=json.dumps(payload,ensure_ascii=False,sort_keys=True)
         system=_SYSTEM+'\n'+_OPERATION_GUIDANCE[intent.operation]
+        from .studio_engine_composition import has_engine_composition, PROSPECTIVE_GUIDANCE
+        if has_engine_composition(proposed) or (review and has_engine_composition(current['candidate'])):
+            system+='\n'+PROSPECTIVE_GUIDANCE
         if review:
             system+='\n'+_PENDING_REVIEW_GUIDANCE
         if book_packet:

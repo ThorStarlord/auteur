@@ -93,7 +93,7 @@ def contribution(**changes):
 def test_node_contributions_are_captured_and_revisable(tmp_path):
     store = working_store(tmp_path, "Independent wonder.\nGenre packs: fantasy")
     prepared = arch.prepare_architecture(store)
-    assert prepared["request"]["output_contract"]["model"] == "GenreGroundedArchitectureCandidate"
+    assert prepared["request"]["output_contract"]["model"] == "ComposedArchitectureCandidate"
     body = candidate()
     body["nodes"][0]["genre_contributions"] = [contribution()]
     applied = arch.complete_architecture(store, response(prepared, body))

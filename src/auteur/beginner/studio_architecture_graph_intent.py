@@ -23,13 +23,13 @@ COLLECTIONS: dict[str, tuple[str,str]] = {
 }
 # These are source-owned schema properties, never virtual component identities.
 FIELDS = {
-    'node':{'id','title','category','summary','scope','parent_id'},
-    'link':{'id','source','target','function'},
+    'node':{'id','title','category','summary','scope','parent_id','genre_contributions','engine_design'},
+    'link':{'id','source','target','function','engine_composition'},
     'genre_interaction':{'id','source_genre_id','target_genre_id','kind','mechanism','risk'},
     'emotion_target':{'id','emotion','role','intended_effect','eliciting_condition','aesthetic_strategy','provenance'},
     'complex_emotion':{'id','title','basic_emotions','context'},
     'genre_contract':{'genre_node_id','role','emotion_target_ids','complex_emotion_ids','trope_functions','narrative_engine','structural_pattern','aesthetic_strategies','payoff_expectations'},
-    'phase':{'id','title','order','scope','genres','genre_activations','reader_experience','aesthetic','narrative_function','transition','parallel_with'},
+    'phase':{'id','title','order','scope','genres','genre_activations','reader_experience','aesthetic','narrative_function','transition','parallel_with','development'},
 }
 REFERENCE_TARGETS = {
     ('node','parent_id'):'node',

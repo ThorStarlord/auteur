@@ -42,6 +42,10 @@ from .studio_genre_context import (
     build_genre_pack_context, captured_genre_pack_context, genre_pack_projection,
     require_valid_genre_pack_context, GenreContribution, validate_genre_contributions,
 )
+from .studio_engine_composition import (
+    EngineDesign, EngineComposition, PhaseDevelopment, CONSTRUCTION_GUIDANCE,
+    has_engine_composition, validate_engine_composition,
+)
 from .studio_architecture_questions import identity_problems as question_identity_problems
 from .studio_architecture_questions import question_changes
 from .studio_store import CanvasStore
@@ -369,6 +373,53 @@ class GenreGroundedArchitectureCandidate(ArchitectureCandidate):
     """Opt-in contract; the ordinary ArchitectureCandidate schema stays unchanged."""
 
     nodes: list[GenreGroundedArchitectureNode] = Field(min_length=1, max_length=80)
+
+
+class ComposedArchitectureNode(GenreGroundedArchitectureNode):
+    engine_design: EngineDesign | None = None
+
+    @model_serializer(mode="wrap")
+    def _omit_empty_contributions(self, handler):
+        data = handler(self)
+        for field in ("genre_contributions", "engine_design"):
+            if not data.get(field):
+                data.pop(field, None)
+        return data
+
+
+class ComposedArchitectureLink(ArchitectureLink):
+    engine_composition: EngineComposition | None = None
+
+    @model_serializer(mode="wrap")
+    def _omit_empty_composition(self, handler):
+        data = handler(self)
+        if data.get("engine_composition") is None:
+            data.pop("engine_composition", None)
+        return data
+
+
+class ComposedNarrativePhase(NarrativePhase):
+    development: list[PhaseDevelopment] = Field(default_factory=list, max_length=6)
+
+    @model_serializer(mode="wrap")
+    def _omit_empty_development(self, handler):
+        data = handler(self)
+        if not data.get("development"):
+            data.pop("development", None)
+        return data
+
+
+class ComposedArchitectureCandidate(GenreGroundedArchitectureCandidate):
+    """Optional composition on existing component identities, not a new story layer."""
+
+    nodes: list[ComposedArchitectureNode] = Field(min_length=1, max_length=80)
+    links: list[ComposedArchitectureLink] = Field(default_factory=list, max_length=180)
+    phases: list[ComposedNarrativePhase] = Field(default_factory=list, max_length=32)
+
+    @model_validator(mode="after")
+    def valid_composition(self) -> "ComposedArchitectureCandidate":
+        validate_engine_composition(self)
+        return self
 
 
 class SelectedCreativeAlternative(BaseModel):
@@ -1432,7 +1483,7 @@ def _version_candidate(store: CanvasStore, sha: str) -> dict | None:
         if review and isinstance(review.get("candidate"), dict):
             return review["candidate"]
         response = _read(folder / "response.json")
-        return _stored_shape(GenreGroundedArchitectureCandidate.model_validate_json(
+        return _stored_shape(ComposedArchitectureCandidate.model_validate_json(
             response["text"], context={"new_host_agent_response": True}).model_dump(mode="json"))
     except (OSError, TypeError, KeyError, ValueError):
         return None
@@ -1754,6 +1805,10 @@ def prepare_architecture(
             raise ValueError("write a Story Vision or a working idea first")
         _, guidance, design_context = _design_context_parts(store, context)
         require_valid_genre_pack_context(design_context.get("genre_pack_context"))
+        composed = bool(design_context.get("genre_pack_context")) or has_engine_composition(previous) or any(
+            line.strip().casefold() == "architecture focus: engine composition"
+            for line in context["vision"].splitlines()
+        )
         settings = {
             "canvas_id": store.canvas_id,
             **_dependency_settings(store),
@@ -1788,11 +1843,11 @@ def prepare_architecture(
             + ("\n" + _RELEASED_GENRE_GUIDANCE
                if not design_context.get("genre_pack_context") and previous and
                any(node.get("genre_contributions") for node in previous.get("nodes", [])) else "")
+            + ("\n" + CONSTRUCTION_GUIDANCE if composed else "")
             + ("\n" + _SELECTED_BOOK_EVIDENCE_GUIDANCE
                if selected_context and selected_context.get("book_evidence") else ""),
             output_contract=model_output_contract(
-                GenreGroundedArchitectureCandidate if design_context.get("genre_pack_context")
-                else ArchitectureCandidate
+                ComposedArchitectureCandidate if composed else ArchitectureCandidate
             ),
         )
         base = _root(store)
@@ -1899,11 +1954,10 @@ def complete_architecture(store: CanvasStore, payload: dict) -> dict:
         # The stored output contract decides which response shape was invited.
         # Previously prepared requests, including selected-pack ones, retain v2's
         # original contract and cannot silently acquire new fields.
-        model = (
-            GenreGroundedArchitectureCandidate
-            if (request.output_contract or {}).get("model") == "GenreGroundedArchitectureCandidate"
-            else ArchitectureCandidate
-        )
+        model = {
+            "GenreGroundedArchitectureCandidate": GenreGroundedArchitectureCandidate,
+            "ComposedArchitectureCandidate": ComposedArchitectureCandidate,
+        }.get((request.output_contract or {}).get("model"), ArchitectureCandidate)
         proposal = model.model_validate_json(
             response.text, context={"new_host_agent_response": True}
         )
