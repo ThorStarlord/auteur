@@ -110,29 +110,73 @@ He held up all three squares. The palest had dried to a blue so delicate she cou
 
 ---
 
-At the end of the season the guild awarded its first survey prize.
+At the end of the season the guild held its first survey competition. The task was to make the most useful map of a route to the far columns, for an ordinary guide to use in the range of conditions expected on the court. The winner would receive the silver mapmaker's pin and enough of the guild's money to print the winning survey.
 
-There were two excellent maps of the rain court. Asha's showed the shortest route between the arch and the far columns in clear weather. Daro's showed a longer route beneath the overhanging stones, with the points at which water collected and the signs that the lowest steps were no longer usable. Both had been checked by other guides. The competition had asked for the most useful surveyed route under varying conditions, not simply the quickest one.
+Asha knew exactly where she would put the pin on her coat.
+
+On the first trial morning, two guides who had not seen the maps before were given copies. Asha's route ran along the upper rim. Daro's descended behind a shoulder of black rock, passed beneath an overhang and rose again to the columns. The two guides set off at the same time, with adjudicators following them.
+
+From the gate Asha could see her guide's yellow coat almost the whole way. When it appeared between the last two columns, the attendant called the time. Daro's guide was still beneath the overhang.
+
+She glanced at Daro.
+
+"Yes, yes," he said. "Very pretty."
+
+Her route was faster. It also had the better view, a fact not included in the competition's results but important to her. She had discovered an extraordinary spot on the rim where, on clear mornings, a visitor could see three layers of clouds below their feet. She had put a little star there on her map.
+
+The second trial was held a week later, in a steady upward rain.
+
+Both guides went out again. Daro's descended out of sight. Asha watched the yellow coat reach the spot she had marked with a star. It stopped there for quite a long time.
+
+"The rim's too slick," said the attendant.
+
+Asha looked at her map. She had drawn every turn and change of height, and there was no other way around that part of the rim.
+
+Her guide came back with the adjudicator.
+
+"Lovely walk," he said, shaking the water off his hat. "Not today."
+
+By the time Daro's guide returned, the rain had begun to clear. He put the wet map on the guild table.
+
+"What's this?" asked one of the adjudicators, pointing to a little triangle beside the third column.
+
+"Water mark," said the guide. "It was below it. I stopped to check."
+
+Daro's lower route was sheltered from the wind, but it was also the one on which the water collected when there was too much rain. He had recorded the point at which it should no longer be used. The guide traced the triangle with a finger.
+
+"On a different day I'd have turned around here."
+
+The adjudicator nodded and made a note.
+
+At the reception that evening, the chairman announced the winner. He praised Asha's route in the clear and the little star where one could stop and look. But the competition was for a map that would guide people in more than one condition, and Daro's was the better entry.
 
 Daro won.
 
 Asha applauded hard enough to hurt her hands. She was pleased for him, and she wanted the silver mapmaker's pin with an unreasonable intensity. She had wanted one since she was fifteen.
 
-At the reception she asked to see his drawings.
+He found her later beside a plate of sugared pears.
 
-He spread them out on a table where someone had left a plate of sugared pears.
+"I'm going to use the printing money for a second edition as well," he said. "If there's enough."
+
+"Of the same map?"
+
+"No. One for people who want to draw their own. The symbols, and how to read the lines. I've been looking at some of the younger guides' notebooks. They've been doing beautiful work and half of them don't know how to put it on a map."
+
+He unfolded his prize-winning entry. Asha followed the route slowly, this time attending to the way the water gathered rather than to the view at the end of the path.
 
 "Here," he said. "You kept looking at the columns. I was looking at the water."
 
-She followed the tiny dark line he had drawn on the third column. When the water reached that line, his lower route was no longer reliable.
+She followed the tiny dark triangle he had drawn beside the third column.
 
-"Could we print that?"
+"Could we print both routes together?"
 
 "The whole map?"
 
-"The whole map."
+"The whole map. With my star."
 
-He considered the plate of pears, took one, and said, "If they print the weather notes too."
+He took a pear.
+
+"If they print the weather notes too."
 
 Outside, children were playing at the gate. Two of them were pretending to hold it open while a third ran between their outstretched arms. When Asha emerged, they rushed over to show her.
 
@@ -346,7 +390,7 @@ The next summer, the two cities tried something new.
 
 Not a different kind of gate, or a new power. A house.
 
-The new tickets began with the words WEATHER MAY PREVENT A CROSSING. Underneath, in smaller print, were two options: a guided visit to the court or a return fare refund if the onward crossing was canceled. Asha had watched a woman at the ticket window read the sentence, consult her husband, and choose the visit.
+The ordinary same-day crossing tickets now began with the words WEATHER MAY PREVENT A CROSSING. Underneath, in smaller print, were two options: a guided visit to the court or a return fare refund if the onward crossing was canceled. Asha had watched a woman at the ticket window read the sentence, consult her husband, and choose the visit.
 
 Eren had proposed a small shelter on the sheltered meadow above the rain basin. It would allow a limited number of travelers to wait through nonoverlapping openings instead of gambling their whole visit on a few minutes of shared time. Both cities had agreed to its use, to keep the path clear and to supply a staffed trial during the season. Crews from both sides had carried in the building materials over several openings. The trial could be stopped if the shelter proved unsuitable. Nobody had announced that everyone would now be able to cross.
 
