@@ -221,7 +221,8 @@ She pinned it up. Underneath, in full view of him, she drew the comma.
 ### B2. A real refusal (new later scene)
 
 Two weeks later, after counting the spare seat cushions, Ada asked whether
-Leon fancied the Friday showing of a new comedy at the multiplex.
+Leon fancied the Friday showing of a new comedy at the multiplex on the
+first weekend after the cinema closed.
 
 "I do," he said. "I don't think I can get there. The shop's open till seven,
 and I've promised to finish two repairs that day."

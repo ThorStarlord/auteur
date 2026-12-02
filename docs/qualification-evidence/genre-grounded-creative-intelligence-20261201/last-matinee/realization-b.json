@@ -114,7 +114,7 @@
       "id": "sc-choice",
       "kind": "scene",
       "title": "A date after the ending",
-      "description": "Now knowingly interested, Ada offers a Friday evening film. Leon cannot close the shop early. He suggests Saturday, but Ada has training. Instead of treating either refusal as a rejection of the other, Leon finds a Sunday afternoon screening in her training city. Ada chooses it and buys her own ticket; he confirms the train. Both independently make the plan feasible.",
+      "description": "Now knowingly interested, Ada offers a Friday evening film on the first weekend after closure. Leon cannot close the shop early. He suggests Saturday, but Ada has training. Instead of treating either refusal as a rejection of the other, Leon finds a Sunday afternoon screening in her training city. Ada chooses it and buys her own ticket; he confirms the train. Both independently make the plan feasible.",
       "scope": "whole_story",
       "architecture_refs": [
         "t-invitation",
@@ -128,7 +128,7 @@
       "id": "sc-farewell",
       "kind": "scene",
       "title": "The last matinee",
-      "description": "The same final audience, projectionist, removable letters and stale biscuits complete the farewell. Ada keeps a blank program with permission. The cinema closes; the already mutually chosen Sunday date proceeds at the station. Leon holds up his own ticket and Ada replies with a knowing callback to the first timetable joke.",
+      "description": "The same final audience, projectionist, removable letters and stale biscuits complete the farewell. Ada keeps a blank program with permission. The cinema closes; the already mutually chosen Sunday date proceeds at the station. Both hold up their own tickets; Leon answers Ada with a knowing callback to the first timetable joke.",
       "scope": "whole_story",
       "architecture_refs": [
         "e-closure",
