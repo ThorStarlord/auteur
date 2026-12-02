@@ -95,3 +95,18 @@ test('late inquiry response cannot be presented under another applied Architectu
   sha='b'.repeat(64);finish({status:'ready'});await pending;
   assert.equal(seen.length,0);
 });
+
+
+test('whole architecture Explore carries an explicit empty scope only on the read-only route',async()=>{
+  const s=setup();
+  await s.bridge.prepareInquiry({operation:'explore',anchors:[],authorText:'Compare governing designs'});
+  assert.equal(s.calls.length,1);
+  assert.equal(s.calls[0].payload.anchors.length,0);
+  assert.equal(s.calls[0].payload.expected_candidate_request_sha256,SHA);
+  assert.match(s.calls[0].url,/architecture\/inquiry\/prepare$/);
+  await assert.rejects(s.bridge.prepareInquiry({operation:'explain',anchors:[],authorText:'Explain'}),/anchors required/);
+  await assert.rejects(s.bridge.prepareInquiry({operation:'explore',authorText:'Missing explicit scope'}),/anchors required/);
+  await assert.rejects(s.bridge.prepareInquiry({operation:'explore',anchors:[],authorText:'Explore',fromDiscovery:{}}),/focused evidence/);
+  await assert.rejects(s.bridge.prepareRevision({anchors:[],authorText:'Revise'}),/anchors required/);
+  assert.equal(s.calls.length,1);
+});

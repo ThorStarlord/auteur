@@ -78,7 +78,8 @@ class GraphIntent(BaseModel):
     def check_intent(self):
         if not self.author_text.strip(): raise ValueError('author_text must not be blank')
         if not self.anchors and self.target != 'pending_review':
-            raise ValueError('at least one graph anchor is required')
+            if self.operation != 'explore' or 'anchors' not in self.model_fields_set:
+                raise ValueError('at least one graph anchor is required; whole-architecture Explore uses explicit empty anchors')
         if self.operation == 'connect_to_ask' and len(self.anchors) != 2:
             raise ValueError('connect_to_ask requires exactly two anchors')
         if self.operation == 'compare' and len(self.anchors) < 2:
@@ -232,7 +233,10 @@ def resolve_graph_intent(candidate:dict,actual_candidate_request_sha256:str,inte
         raise ValueError('current candidate request SHA mismatch')
     if candidate.get('schema_version')!=2:raise ValueError('ArchitectureCandidate v2 required')
     anchors=resolve_anchors(candidate,intent.anchors)
-    return dict(version=1,target=intent.target,operation=intent.operation,canvas_id=intent.canvas_id,
+    resolved = dict(version=1,target=intent.target,operation=intent.operation,canvas_id=intent.canvas_id,
         expected_candidate_request_sha256=intent.expected_candidate_request_sha256,
         author_text=intent.author_text,anchors=anchors,
         recorded_relations=_recorded_relations(candidate,anchors),between=_between(candidate,anchors))
+    if not anchors and intent.target == 'current' and intent.operation == 'explore':
+        resolved['scope'] = 'whole_architecture'
+    return resolved

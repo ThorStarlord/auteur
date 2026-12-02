@@ -166,3 +166,72 @@ The early version is suited to dread about the cost of a choice; the late versio
 - Prefer real, particular situations with consequences over catalog descriptions. These examples show candidate creative operations, not independent evidence that pack use improved generation.
 
 No Studio redesign is warranted merely from these authored constructions. The observed source-level need is explicit version selection and adequate bounded context. Real author interaction and independently returned creative responses are still missing.
+
+
+## Generative Narrative Architecture — whole-story alternatives, 2026-12-02
+
+Source boundary: PR #674 parent `9ad79ecc4bd1fcabd1e337ebe743a3e08d4eefad`, the five opt-in v0.2.0 lenses, and the prior Borrowed Bridge / Quiet Floor constructions in this file. These are new authored creative designs and renderings, not independent host-agent outputs. They preserve the common premise conditions of the illustrative projects, not a user's canonical story. Each alternative makes a different artistic selection under the same premise. No new pack revision, formal taxonomy or artistic score is needed.
+
+### The Borrowed Bridge: three architectures with a shared premise
+
+Common: Iona is a trainee who learns a season-dependent river condition; Venn builds quickly but lacks winter knowledge; distinct local workers know maintenance conditions. The first crossing can open competing uses, but the larger history, allocation and ending are not prescribed. Intended possibility space: wonder, earned mastery, consequential cooperation. A serious design must not quietly invent a universal magical technique or require the fisher to cooperate.
+
+#### A. The craft of crossing (mastery-governed)
+
+**Governing question:** Can the learner become able to make a crossing that was previously impossible, with a real limit she understands? The primary generator is practice under changing river conditions. Failure narrows a model of the current; application changes what transport is viable. The next difficulty is a different material condition, not a higher number. Venn's temporary construction can be objectively better for a short emergency and worse for winter durability; Iona may lose a meaningful contest without losing her achievement. Negotiated allocation constrains the engineering challenge, rather than governing the entire story. Complete the first undertaking when the crossing works under the stated load and season and someone accepts maintenance. An independently valuable scene of two workers showing each other a knot needs no later clue or power upgrade.
+
+Possible novella movement: misread current → earned discriminator → tested design → an alternative removable landing → credible local completion. A series continues only if a materially different challenge opens; a failed transfer can make teaching the new governing problem rather than manufacture a stronger river.
+
+*Realization:* The cart was empty, but Iona had put a stone over each axle. Venn pointed at the one on the left. "That isn't where the weight goes when they turn." She moved it, tried again, and saw the whole span move by a finger's breadth. By the time the real cart arrived, she knew which movement she was waiting for.
+
+*Tradeoff:* a satisfying demonstration of competence can compress the villagers' disagreements. The governing question fails if a correct placement is repeatedly renamed as a new magical frontier. Use fantasy.capability_frontier, competitive_mastery and practice_discriminator.
+
+#### B. The commons of crossing (institution-governed)
+
+**Governing question:** Given an earned capability, who has the standing, knowledge and resources to decide how it is used? The initial engineering success is a legitimate *local payoff*, not the final answer. A new option creates distribution conflicts; those conflicts activate negotiations, experiments in shared administration and independently consequential changes in trust. A refusal is a viable choice, not an obstacle that must be defeated. The protagonist may be highly capable at construction and still fail to organize maintenance. The actor with decisive practical knowledge may be someone other than the protagonist; no person's mastery supplies political legitimacy.
+
+Possible novel movement: practical breakthrough → competing valid uses → temporary arrangement tested against material constraints → revised agreement or bounded failure → durable responsibility. A later book could begin with a successful transfer of technique that makes centralized control unnecessary; it would need actual new stakes rather than repeat the same allocation debate. Preserve an encounter with a neighboring practice whose craft and pleasure are not reduced to a political argument.
+
+*Realization:* Iona placed the model in the center of the table. The fishers turned it to see the space underneath. The driver measured the deck. The woman from the infirmary asked if someone could open the crossing at night. For once Iona had an answer to none of their questions simply by knowing the river.
+
+*Tradeoff:* if the original brief's main pleasure is individual practice, moving the governing generator to collective decision may sacrifice sustained technical suspense. A story about the allocation of an already-secured crossing can be valuable without another skill upgrade. Use fantasy.institutional_transformation, distribution_choice, access_distribution and fantasy_politics.
+
+#### C. Rivers beyond the map (encounter-governed ensemble)
+
+**Governing question:** What kinds of lives and possibilities become approachable when a traveler can cross rivers under conditions she cannot control? The primary generator is route-dependent encounter. Iona's technique grants entry only when conditions and other people's willingness permit; she is not entitled to every shore. Inquiry is a distinct local engine: some observations change possible routes, while others deepen wonder without evidential use. The original crossing may close definitively, freeing later adventures to explore different shared practices and different kinds of limits. A relationship can grow through voluntarily chosen, recurrent company, without making affection payment for access.
+
+Possible book movement: local crossing complete → a credible conditional route becomes available → choice of participation or withdrawal → distinct local understanding or relationship → leave a changed access condition. In later books earlier achievements can matter as practical options, memories, or obligations, but no encounter must prepare a global climax. If no meaningful new route or experience is possible, close rather than expand the map.
+
+*Realization:* Venn could have made a landing before noon. The people on the far bank offered them a seat instead, and a little bowl into which they dropped the bright shells that the river brought that morning. Iona drew no route in her book. She had never seen anyone sort colors the way they did, by the sound of the shell against the bowl.
+
+*Tradeoff:* an encounter engine can become scenic repetition; vary choice, participation and local payoff. A closed crossing or refused invitation can matter without becoming a hidden clue. Use fantasy.expedition_choice, encounter and ordinary_pleasure; optional mystery.prediction_check only for a justified inquiry.
+
+#### Compare and compose conditionally
+
+| Consequential design difference | A craft | B commons | C encounters |
+| --- | --- | --- | --- |
+| What repeatedly generates development | Technical problem under new conditions | Contested practical possibility and collective action | Changing access and locally worthwhile participation |
+| Primary change | New competence and viable action | Distribution of agency and obligations | Experience, understanding and available routes |
+| What can end | One technique or undertaking | Specific settlement or failed arrangement | Particular visit or traversal |
+| Who can own the next step | Learner or specialist who can solve the problem | Affected participants; protagonist need not lead | Whoever can offer or choose a legitimate encounter |
+| If prior success removed | No earned crossing option | No new allocation question unless another option exists | Prior encounter remains meaningful; next route may not exist |
+
+A and B can selectively compose: A's completed crossing makes B's choices available only if the capability actually changes feasible access. A does not cause legitimate cooperation. B can end A's monopoly by making a shared practice teachable, creating a new role for Iona. B and C can conflict when obligations to maintain a crossing constrain departure, or remain independent if a visit has no allocation function. C cannot preserve encounter autonomy if every host becomes a resource provider for the political engine. A viable combined design is not automatically preferable: a finite mastery story may lose intensity by opening the civic arc, and a cozy encounter story may not want the institutional conflict to govern.
+
+For this deliberately broad illustrative brief I would favor A as a strong finite first book, with B becoming possible if a successful crossing actually gives multiple people a viable stake, and C as independently valuable local experiences. This is a proposal, not a rule for progression fantasy. The user can instead prefer B or C as the governing architecture. Preserve the alternatives rather than forcing a fixed book sequence.
+
+**Long-horizon counterfactual:** if Iona teaches Venn the river distinction successfully, a repeat of Book 1's mastery problem becomes unnecessary. The next viable opportunity may be negotiating standards for shared construction, discovering a nontransferable site-specific condition, or choosing a new creative role. If the technique is not transferable, the authors must distinguish legitimate dependence from monopoly and specify conditions; do not invent a failure just to keep Iona central. A local relationship or enjoyable practice remains valuable whether or not any of these consequences occurs.
+
+### The Quiet Floor: a contrasting finite case
+
+Shared fictional event sequence from the previous developed example: the tenant hears the sound; a neighbor knocks and asks; she answers no; he returns upstairs. She knows the custom. No cause or objective threat rule has been established. Do not add a new incident to create divergence. Two genuine architectures differ in *what makes the sequence meaningful*, while a third presentation contrast can exist inside either.
+
+- **Dread of complicity:** Govern the story by the tenant's choice under perceived risk and cost of acknowledgment. The mechanism is a social adaptation that changes a valued conversational possibility: ordinary reassurance is no longer simple. The reader may know the custom early and anticipate the decision. Closure is the completed response and its altered meaning; no answer to the sound required. The neighbor's mundane vulnerability matters independently of the scare.
+- **Epistemic estrangement:** Govern the sequence by recontextualization. Withhold the significance of the custom until after the denial; show ordinary interaction with enough truthful detail that later access revises what the reader understood. The epistemic payoff is a bounded reinterpretation, not a solved cause. If the brief demands a fair causal puzzle, this event set cannot supply it. Do not smuggle in a new clue.
+- **Local contrast inside either:** give the cup and the pause their ordinary social standing. Remove the mystery payoff in thought: the moment can still be a small encounter between neighbors. In a horror-governed reading, that value makes the lost possibility of honest company particular. Do not claim reader response was measured.
+
+The first two are distinct *governing experiences*, not distinct causal events. Their combination may support selective suspense if the reader understands the social prohibition while still misreading its significance, but full early disclosure would remove the late-recognition payoff. For the finite brief I would favor dread of complicity when the target is fear of an ordinary choice, or late recognition when the target is interpretive surprise. Do not insist on a series runway: a complete small experience is a success.
+
+### Learning retained in the product
+
+The prior work had a concrete interaction limit: the current inquiry contract and bridge required a selected graph element, even for a question whose subject is the entire working Architecture. The existing inquiry answer already supports differentiated hypotheses and exact alternative adoption. Add an explicit whole-architecture Explore path, bound to the same baseline and the same versioned craft context; no second generator, project clone, new candidate store or automatic acceptance. The host guidance for this explicit scope asks for distinct governing generative mechanisms, a conditional comparison, meaningful closure/renewal, agency transfer and independent local experience; no demand that every premise support several long-form engines. Existing composition guidance can also distinguish a next domain arising from an achieved capability from repetition. These creative operations are suggestions and the same-agent examples do not establish actual product efficacy.

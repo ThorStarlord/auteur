@@ -96,7 +96,7 @@
         });
       },
       onUseAlternative:function(payload){
-        requestArchitecture(payload.authorText,buildRevisionIntent(payload.anchors,payload.authorText),
+        requestArchitecture(payload.authorText,payload.anchors.length?buildRevisionIntent(payload.anchors,payload.authorText):null,
           payload.selectedAlternative);
       },
       onClear:function(){if(graphSelectionController) graphSelectionController.clear();},

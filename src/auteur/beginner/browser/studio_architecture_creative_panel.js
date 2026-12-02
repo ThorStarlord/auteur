@@ -3,7 +3,7 @@
  function createCreativePanel({root,onAction,onRevise,onClear,onComplete,onUseAlternative}={}){
   if(!root||typeof onAction!=='function'||typeof onRevise!=='function')throw Error('Creative panel requires callbacks');
   const doc=root.ownerDocument||document,make=(tag,text)=>{const e=doc.createElement(tag);if(text!==undefined)e.textContent=text;return e};
-  let anchors=[],actions=[],operation='explore',evidence=null,sentText=null,discoveryOrigin=null;
+  let anchors=[],actions=[],operation='explore',evidence=null,sentText=null,discoveryOrigin=null,wholeScope=false;
   const heading=make('h3','Creative interaction with your coding agent');
   const notice=make('p','Working architecture only · No story canon accepted here.');
   const chips=make('div');chips.setAttribute('aria-label','Selected source anchors');
@@ -25,7 +25,9 @@
   const lineage=make('section');lineage.setAttribute('aria-label','Superseded creative exchanges');
   const result=make('section');result.setAttribute('aria-label','Inquiry result');
   const clear=make('button','Clear graph selection');clear.type='button';
-  root.append(heading,notice,chips,originNote,evidenceBox,menu,instruction,submit,status,packetLabel,packet,responseLabel,response,complete,history,lineage,result,clear);
+  const whole=make('button','Explore whole architecture');whole.type='button';whole.dataset.exploreWholeArchitecture='true';
+  whole.setAttribute('aria-pressed','false');
+  root.append(heading,notice,whole,chips,originNote,evidenceBox,menu,instruction,submit,status,packetLabel,packet,responseLabel,response,complete,history,lineage,result,clear);
   const agentOperations=new Set(['explain','challenge','explore','compare','connect_to_ask']);
   function updateSubmit(){const isRevision=operation==='revise';submit.textContent=isRevision?'Request holistic revision':
     agentOperations.has(operation)?'Ask coding agent (no revision)':operation==='trace'?'Trace recorded relationships':'Inspect recorded source';}
@@ -51,33 +53,43 @@
   }
   function setDiscoveryOrigin(next){discoveryOrigin=next?Object.assign({},next):null;renderOrigin();}
   function setConsequenceOrigin(next){discoveryOrigin=next?Object.assign({kind:'consequence'},next):null;renderOrigin();}
-  function setSelection(next,available){anchors=next.slice();actions=(available||[]).slice();
+  function setSelection(next,available,wholeArchitecture=false){anchors=next.slice();actions=(available||[]).slice();
+    wholeScope=wholeArchitecture===true&&anchors.length===0;
+    whole.setAttribute('aria-pressed',String(wholeScope));
+    if(wholeScope){setDiscoveryOrigin(null);setBookEvidence(null);}
     // A possibility's origin holds only for its own questions; any other selection drops it, never rebinding it.
     if(discoveryOrigin&&!(anchors.length===discoveryOrigin.questions.length&&anchors.every(a=>discoveryOrigin.questions.includes(a.id))))setDiscoveryOrigin(null);
     // Book evidence belongs to the concepts the Book records; another selection drops it.
     if(evidence&&!anchors.every(a=>a.kind==='node'&&(evidence.anchors||[]).includes(a.id))){evidence=null;renderEvidence();}
-    chips.replaceChildren();for(const a of anchors){const item=make('span',a.kind+' · '+a.id+(a.field?' / '+a.field:'')+(a.index!=null?' · entry '+(a.index+1):''));
+    chips.replaceChildren();if(wholeScope)chips.append(make('span','Whole working Architecture · read-only Explore'));
+    for(const a of anchors){const item=make('span',a.kind+' · '+a.id+(a.field?' / '+a.field:'')+(a.index!=null?' · entry '+(a.index+1):''));
       item.title=a.sourceRef||'Source reference will be verified on the server';item.className='creative-anchor-chip';chips.append(item)}
     if(!actions.some(a=>a.operation===operation))operation=actions.find(a=>agentOperations.has(a.operation))?.operation||actions[0]?.operation||'explore';
     updateMenu();updateSubmit();
   }
-  submit.addEventListener('click',()=>{if(!anchors.length){status.textContent='Select a recorded graph element first.';return}
+  whole.addEventListener('click',()=>{
+    if(onClear)onClear();
+    setSelection([],[{operation:'explore',label:'Explore whole architecture',description:'Compare governing creative constructions without changing the working story.'}],true);
+    instruction.placeholder='What different whole-story architectures would serve your artistic purpose?';
+    if(instruction.focus)instruction.focus({preventScroll:true});
+  });
+  submit.addEventListener('click',()=>{if(!anchors.length&&!(wholeScope&&operation==='explore')){status.textContent='Select a recorded graph element or explicitly explore the whole architecture.';return}
     const authorText=instruction.value;if(!authorText.trim()&&!['inspect','trace'].includes(operation)){status.textContent='Describe your creative intention first.';return}
     const payload={operation,anchors:anchors.slice(),authorText};
-    if(discoveryOrigin&&discoveryOrigin.kind!=='consequence'&&agentOperations.has(operation))payload.fromDiscovery=Object.assign({},discoveryOrigin);
+    if(!wholeScope&&discoveryOrigin&&discoveryOrigin.kind!=='consequence'&&agentOperations.has(operation))payload.fromDiscovery=Object.assign({},discoveryOrigin);
     if(operation!=='revise')sentText=authorText;
-    if(evidence&&agentOperations.has(operation))payload.bookEvidence=Object.assign({},evidence);
+    if(!wholeScope&&evidence&&agentOperations.has(operation))payload.bookEvidence=Object.assign({},evidence);
     if(operation==='revise')onRevise(payload);
     else if(onAction)onAction(payload);
   });
   complete.addEventListener('click',()=>{try{if(onComplete)onComplete(JSON.parse(response.value));}catch(error){status.textContent='Response JSON could not be read: '+error.message;}});
-  clear.addEventListener('click',()=>{anchors=[];actions=[];evidence=null;renderEvidence();chips.replaceChildren();menu.replaceChildren();if(onClear)onClear();});
-  function chooseAlternative(hypothesisId,inquirySha){
-    if(!anchors.length){status.textContent='Select a recorded graph element first.';return}
+  clear.addEventListener('click',()=>{setSelection([],[]);setBookEvidence(null);setDiscoveryOrigin(null);if(onClear)onClear();});
+  function chooseAlternative(hypothesisId,inquirySha,wholeAnswer=false){
+    if(!wholeAnswer&&!anchors.length){status.textContent='Select a recorded graph element first.';return}
     const authorText=instruction.value;
     if(!authorText.trim()){status.textContent='Write what you want to develop from '+hypothesisId+' first.';
       if(instruction.focus){instruction.focus({preventScroll:true});if(instruction.scrollIntoView)instruction.scrollIntoView({block:'center'});}return}
-    if(onUseAlternative)onUseAlternative({anchors:anchors.slice(),authorText,
+    if(onUseAlternative)onUseAlternative({anchors:wholeAnswer?[]:anchors.slice(),authorText,
       selectedAlternative:{inquiryRequestSha256:inquirySha,hypothesisId:hypothesisId}});
   }
   function renderHistory(entries){history.replaceChildren();
@@ -201,6 +213,8 @@
     if(response&&(response.hypotheses||[]).length)instruction.placeholder='Write what you want to develop from one alternative, then choose it below.';
     if(!response)return;
     const h=make('h4','Agent interpretation — noncanonical');h.tabIndex=-1;h.dataset.inquiryAnswer='true';h.className='creative-answer-title';result.append(h);
+    const wholeAnswer=response.intent?.scope==='whole_architecture';
+    if(wholeAnswer)result.append(make('p','Scope: whole working Architecture · alternative designs, not applied.'));
     const asked=(response.intent&&response.intent.author_text)||'';
     if(asked){const a=make('p','Answer to: “'+(asked.length>160?asked.slice(0,159)+'…':asked)+'”'+
       (response.book_evidence?' · asked with Book '+((response.book_evidence.book||{}).book_number)+' evidence':''));a.className='creative-asked';result.append(a);}
@@ -237,8 +251,8 @@
       const desc=make('p',x.description);desc.className='creative-alternative-description';item.append(desc);
       alternatives.append(item);
       if(onUseAlternative&&value.status==='ready'&&value.request_sha256){
-        const use=make('button','Use '+id+' as revision basis (prepares a revision request)');use.type='button';use.dataset.alternativeId=id;
-        use.addEventListener('click',()=>chooseAlternative(id,value.request_sha256));item.append(use);
+        const use=make('button',wholeAnswer?'Develop whole-architecture alternative '+id+' (prepares a revision request)':'Use '+id+' as revision basis (prepares a revision request)');use.type='button';use.dataset.alternativeId=id;
+        use.addEventListener('click',()=>chooseAlternative(id,value.request_sha256,wholeAnswer));item.append(use);
       }});
     list('Uncertainties',response.uncertainties,x=>x,'creative-uncertainties');
     if((response.hypotheses||[]).length){const none=make('p','Developing none of these alternatives leaves the Architecture as it is'+
@@ -257,7 +271,7 @@
   // Bring the current answer to the author: its heading takes focus and comes into view.
   function focusResult(){const h=result.children&&result.children[0];if(h&&h.focus){h.focus({preventScroll:true});if(h.scrollIntoView)h.scrollIntoView({block:'start'});}}
   updateSubmit();return {setSelection,setDiscoveryOrigin,setConsequenceOrigin,setStatus,setInquiryResult,setLocalInspection,invalidateResult,setBookEvidence,getBookEvidence:()=>evidence,focusResult,setAuthorText:text=>{instruction.value=text},
-    setOperation:choose,getAuthorText:()=>instruction.value,reset:()=>{anchors=[];actions=[];evidence=null;renderEvidence();chips.replaceChildren();menu.replaceChildren();result.replaceChildren();history.replaceChildren();status.textContent='No host-agent request prepared.';packet.value='';},
+    setOperation:choose,getAuthorText:()=>instruction.value,reset:()=>{setSelection([],[]);setBookEvidence(null);setDiscoveryOrigin(null);result.replaceChildren();history.replaceChildren();status.textContent='No host-agent request prepared.';packet.value='';},
     destroy:()=>root.replaceChildren()};
  }
  global.AuteurStudioCreativePanel={createCreativePanel};

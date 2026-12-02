@@ -100,6 +100,10 @@ Where phase-level development is useful, record development rows naming existing
 engine_ids, a dimension, movement in that dimension and its condition or cost.
 Develop causal, emotional, thematic, relational and experiential movements where
 relevant; allow uneven rhythms, closure, simultaneous or delayed developments.
+An earned achievement can close one engine while changing who can act or what a
+new domain of development is possible; explain the actual enabling condition
+rather than retaining a protagonist's dependency for its own sake. Distinguish a
+new generator from repeating an earlier obstacle at greater scale.
 Never invent concrete people or events to fill these optional fields. Do not add
 records to meet a quota: 12 engine designs, 24 composed links, 48 development
 rows, six rows per phase, 32000 UTF-8 bytes total. On revision reconsider changes
@@ -123,3 +127,24 @@ valuable experience would differ; name any unestablished prerequisite rather tha
 asserting the difference as an observed effect. Identify evidence gaps and avoid
 inventing downstream impact. Use the
 existing inquiry/consequence answer contract and only its permitted source refs."""
+
+
+WHOLE_ARCHITECTURE_GUIDANCE = """The explicit scope is the whole working Architecture, not an individual graph
+selection. Read the supplied candidate, author purpose and selected craft lenses.
+Explore at least two materially different governing constructions when possible,
+including the current direction if it is a strong option. Compare what actually
+generates further situations, who can exercise consequential agency, what changes,
+and what experience each construction can complete. Distinguish changing governing
+engines or their hierarchy from changing presentation of fixed events; both can be
+valid for the author's question. A larger map, more events or more powerful
+opposition is not a new generator. Consider whether a completed achievement opens
+a different domain, transfers agency or ends a dependency; state its prerequisite
+rather than asserting a future event. Name an independently worthwhile local
+experience that need not serve another payoff where relevant. Compare what each
+alternative gains and gives up under the common commitments, including which can
+close finitely and which genuinely renew. If their merits depend on incompatible
+conditions, preserve the alternatives instead of forcing a hybrid. Do not change
+the author's governing purpose unless asked; explicitly label such a departure
+as requiring an author decision. Give each hypothesis a compact coherent design
+and concrete tradeoff within the existing limits, not a full new candidate or a
+list of trope names. Keep the existing inquiry contract and noncanonical standing."""

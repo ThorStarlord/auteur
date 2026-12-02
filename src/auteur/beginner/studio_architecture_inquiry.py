@@ -421,6 +421,9 @@ def prepare_architecture_inquiry(store,graph_intent:dict,*,question_history:bool
     if discovery_origin_ref is not None and consequence_origin_ref is not None:
         raise ValueError('an investigation takes one origin: a discovered possibility or an analysed alternative')
     intent=GraphIntent.model_validate(graph_intent)
+    whole = intent.target == 'current' and intent.operation == 'explore' and not intent.anchors
+    if whole and any(value is not None for value in (evidence_ref, discovery_origin_ref, consequence_origin_ref)):
+        raise ValueError('whole-architecture Explore does not take a focused evidence or discovery origin')
     evidence_ref=BookEvidenceRef.model_validate(evidence_ref) if evidence_ref is not None else None
     if evidence_ref is not None and intent.target!='current':
         raise ValueError('Book evidence is brought to the current working architecture, not to a pending revision')
@@ -515,7 +518,9 @@ def prepare_architecture_inquiry(store,graph_intent:dict,*,question_history:bool
                 "Do not infer omitted conditions or uncertainty. Prior Book evidence standing is shown "
                 "when available; historical observations are not current facts."
             )
-        from .studio_engine_composition import has_engine_composition, PROSPECTIVE_GUIDANCE
+        from .studio_engine_composition import has_engine_composition, PROSPECTIVE_GUIDANCE, WHOLE_ARCHITECTURE_GUIDANCE
+        if whole:
+            system+='\n'+WHOLE_ARCHITECTURE_GUIDANCE
         if has_engine_composition(proposed) or (review and has_engine_composition(current['candidate'])):
             system+='\n'+PROSPECTIVE_GUIDANCE
         if review:

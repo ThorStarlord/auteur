@@ -210,3 +210,18 @@ def test_host_agent_cli_names_one_entry_with_the_same_notation():
         "kind": "genre_contract", "id": "mystery", "field": "trope_functions", "index": 1}
     assert _parse_anchor("genre_contract:mystery@trope_functions") == {
         "kind": "genre_contract", "id": "mystery", "field": "trope_functions"}
+
+
+def test_only_explicit_empty_current_explore_resolves_whole_architecture():
+    raw = intent([], operation="explore")
+    resolved = resolve_graph_intent(candidate(), SHA, raw)
+    assert resolved["scope"] == "whole_architecture"
+    assert resolved["anchors"] == [] and resolved["recorded_relations"] == []
+    assert resolved["expected_candidate_request_sha256"] == SHA
+    missing = dict(raw)
+    missing.pop("anchors")
+    with pytest.raises(ValidationError, match="at least one graph anchor"):
+        GraphIntent.model_validate(missing)
+    for operation in ("explain", "challenge", "compare", "connect_to_ask", "revise"):
+        with pytest.raises(ValidationError):
+            GraphIntent.model_validate(dict(raw, operation=operation))

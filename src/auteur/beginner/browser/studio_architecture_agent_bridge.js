@@ -12,7 +12,7 @@
   const graphIntent=({anchors,operation,authorText})=>{
     const sha=readProjection()?.candidate_request_sha256;
     if(!/^[a-f0-9]{64}$/.test(sha||''))throw Error('No current architecture source identity');
-    if(!Array.isArray(anchors)||anchors.length<1||anchors.length>3)throw Error('One to three anchors required');
+    if(!Array.isArray(anchors)||anchors.length>3||(!anchors.length&&operation!=='explore'))throw Error('One to three anchors required except explicit whole-architecture Explore');
     if(typeof authorText!=='string'||!authorText.trim()||authorText.length>4000)throw Error('Meaningful bounded author intention required');
     return{version:1,canvas_id:canvasId(),operation,expected_candidate_request_sha256:sha,
       anchors:anchors.map(a=>{const copy={kind:a.kind,id:a.id};if(a.field)copy.field=a.field;if(a.field&&Number.isInteger(a.index))copy.index=a.index;
@@ -21,6 +21,7 @@
   async function prepareInquiry({anchors,operation,authorText,bookEvidence,fromDiscovery,fromConsequence}){
     if(!['explain','challenge','explore','compare','connect_to_ask'].includes(operation))throw Error('revise is not an inquiry operation; only read-only operations allowed');
     const payload=graphIntent({anchors,operation,authorText}),source=identity(),token=++generation;
+    if(!anchors.length&&(bookEvidence||fromDiscovery||fromConsequence))throw Error('Whole-architecture Explore does not take a focused evidence or discovery origin');
     // Book evidence travels as its own field, never inside the author's question.
     if(bookEvidence)payload.book_evidence={book_number:bookEvidence.book_number,element_id:bookEvidence.element_id,
       expected_book_request_sha256:bookEvidence.expected_book_request_sha256,
