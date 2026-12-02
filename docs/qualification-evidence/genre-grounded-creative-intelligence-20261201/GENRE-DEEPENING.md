@@ -288,3 +288,114 @@ Once the pair has developed a credible method for voluntary witnessing and copyi
 ### Product consequence
 
 The earlier whole-architecture Explore path omitted the actual Story Vision and offered no unanchored Compare. That made comparing governing designs less faithful and less natural. The retained change is small: reuse the existing inquiry contract for explicit whole-scope Compare, include the governing source vision, retain prior whole-scope alternatives within the existing three-exchange cap, and recheck the exact selected alternative on revision. Do not treat the agent's first architecture as the authoritative premise, make comparison a compulsory stage, or prescribe a synthesis when incompatibility is artistically meaningful. No Genre Pack byte changes, new candidate store or evaluation framework are needed. Fresh independent responses and served interaction remain required before claiming live creative improvement.
+
+
+## Experiential narrative prototyping — the Hall of Returned Things
+
+Standing: three fresh, original same-agent prose sketches and one selective revision. They are not submitted HostAgentResponses, canonical manuscripts, live product evidence or independent artistic judgment. Prior shared premise remains fixed: annual hall, two independent accounts of one actual shared past moment, voluntary and irreversible return. The hall grants physical availability, not legitimacy or affection. Each branch is a separate proposed fictional continuation. The earlier developed comparison proposed informed relinquishment; these alternatives test what can actually be made particular in scene work.
+
+### A. The answer that changes the choice (inquiry-governed)
+
+A candidate additional condition for this branch only: the instrument's loss followed a recorded delivery whose time can distinguish two otherwise plausible accounts. The keeper may consult a public transport record; neither magical appearance nor a shared memory proves the cause. This is a deliberate finite inquiry alternative, not a new invariant.
+
+She had been told for twenty years that her uncle had sold the instrument. The story came with a time, a particular market day when the boats left before noon.
+
+The record keeper turned the delivery book around. He was careful to show her the date at the top of the page, not the line that he had marked.
+
+"Here is the load going down to the market," he said. "And here is the boat coming back."
+
+The instrument's case was listed on both sheets. She recognized the little mark beside it: a broken circle, the mark her uncle put on everything he intended to repair. The second list had been signed by the landing keeper on the other side of the port. The case had come back after the market closed.
+
+"That doesn't say what happened to it after that."
+
+"No."
+
+She had come to ask where her uncle had sold it. Now she knew that the account she had lived with was wrong about the journey. He could still have sold it later; the book did not absolve him of anything.
+
+They went upstairs with their separately written accounts of the repair. She did not ask the record keeper to explain her uncle. The two descriptions made the fastening release.
+
+She put her hand on the instrument and stopped. For the first time, returning it would not mean taking back something she thought he had chosen to get rid of.
+
+**Reading:** the transport records discriminate the asserted market-day sale only if the mark and signed records actually identify the instrument, not just a similar case. They do not establish the later cause, motive or ownership. Add the instrument's serial mark to the two load records, or narrow the ending to uncertainty about the case; do not market this as a definitive whodunit. The scene's payoff is a justified change of belief and a newly possible action. Its independent pleasure is the keeper's care in letting her read the records herself. A longer version needs a genuinely new question or an honest resolution, not another arbitrary withheld receipt.
+
+### B. A room that belongs to more than one return (stewardship-governed)
+
+A candidate shared practice for this branch only: the hall's room and available witnessing time are finite, but each qualified object can leave; a person may return an object without agreeing to share their private memory. The artisan and keeper have already supplied their independent accounts.
+
+The fastening gave way while they were still standing beside the counter.
+
+"Next," said the attendant.
+
+The artisan looked at the people waiting outside. A woman with a badly repaired chair had brought her brother, and an old man stood with an empty place beside him. On the wall, the keeper had hung a schedule for people who wished to describe repairs.
+
+"Can we use the little room?" the artisan asked.
+
+The attendant shook his head. They had promised the room to people who did not want their memories heard by everyone in the hall.
+
+The keeper took down his schedule.
+
+"We can meet outside," he said.
+
+The old man raised a hand. "You can. I cannot hear well enough outside."
+
+The artisan drew the instrument towards herself. She could carry it home now. She could also put off leaving and help the keeper work out which people needed quiet, which wanted company, and which wanted nothing recorded at all. It would cost them the afternoon they had planned together.
+
+The woman with the chair offered her brother's time for moving benches. The attendant asked the old man what arrangement would let him hear without having to tell the waiting people his story.
+
+The artisan opened the case and played one small, badly tuned note. Then she closed it.
+
+"Let's start with that room."
+
+**Reading:** mastery of the hall's condition has closed locally; a genuinely separate governing problem appears because its use changes the distribution of space, attention and access. Not all users need to preserve craft records. The chair, the quiet room and the old man's hearing create different feasible arrangements rather than generic moral opposition. The one note is a local artistic pleasure even if no arrangement is reached. The institution does not become legitimate simply because the protagonists solve a scheduling difficulty. The narrative could end with a specific workable arrangement or move into a different kind of access problem only after that achievement.
+
+### C. A reason to meet after the hall closes (relationally governed)
+
+Candidate condition: after their matching independent accounts open the return, the keeper has planned to leave the port to apprentice with a conservator; the artisan has work at home. Neither is obligated to continue the partnership.
+
+She brought the instrument to the repair table. The keeper had a sheet ready, the wrong drawing on one side and an empty space on the other.
+
+"Will you put it back the way he did?" he asked.
+
+She loosened the peg, counting the pieces into the keeper's hand. The old movement came back to her so easily that she laughed.
+
+He did not laugh until she told him why.
+
+When they finished, he wrote the order of the pieces in the empty space. Then he folded the sheet in half and offered it to her.
+
+"I leave on Thursday."
+
+"For the conservator?"
+
+He nodded. She had known about the apprenticeship for weeks, though neither of them had mentioned it while they were trying to bring the instrument back.
+
+She thought about asking him to stay until she had finished tuning it. She was not sure she meant until it was tuned.
+
+"Will you show me how they repair these joints there?" she asked instead.
+
+"If they let me send a drawing."
+
+"All right."
+
+She gave him the sheet. He made a copy for her, with the same careful, cramped numbers. They had another half hour. She set the instrument between them, and they played two notes at a time until the notes agreed.
+
+**Reading:** the shared practice changes each person's knowledge and attention, not just proximity. The possibility of continued connection emerges alongside two independent futures; no romantic resolution is required. Repair is not a plot token or reward for affection. The small completed sound can be the ending of a finite scene. The cost of this governing design is less room for a fair-puzzle payoff or a broad civic arc. The underlying return mechanism enabled the encounter but does not guarantee reciprocity.
+
+### Selective revision of A: turn access into a fair, bounded distinction
+
+A source review reveals a concrete weakness in the first prose: the case's return does not establish that the instrument returned inside it. Keep the record keeper's restraint and the artisan's voluntary decision, but revise the evidential detail:
+
+> The outgoing list had the case's mark. The return inspection had the instrument's number, copied from the copper plate inside the sound hole. She had polished that plate every spring. The keeper let her find the number herself. The boat had brought the instrument back after the market closed. The account that her uncle had sold it at that market could not be true as told. What happened afterward was still open.
+
+This strengthens the finite discrimination without declaring a complete causal solution, inventing an authoritative confession or altering the hall rule. The new detail is a proposed branch-specific observation, not accepted story history. The other two scene prototypes do not need this addition. If a definitive explanation of the loss is the brief, there remains a missing discriminator; if recovery of one mistaken belief is the brief, the local payoff can close.
+
+### Consequential creative comparison
+
+- A depends on a justified distinction between accounts, and demonstrates that acquiring knowledge can change the meaning of exercising an existing capability. It is strongest under the finite inquiry promise, provided the evidence actually distinguishes the stated claim. A warm scene cannot repair a missing clue.
+- B makes the use of an achieved capacity a source of qualitatively different social choices. The ability to leave with an object and the right to control a room are different questions. It shows why successful return can end one engine while opening a new one. Renew through changed access or responsibility, not forced repetition of the first recovery.
+- C makes voluntary mutual attention and an independent repair activity meaningful. Its artistic payoff can survive removal of the romantic promise; the departure has value and cost without becoming manufactured delay. For an explicitly romance-governed work, a larger relationship decision might be warranted; the present local lens does not require it.
+
+The scene-level discovery is that **the same achievement can leave different meaningful unfinished business**: a changed belief, a changed public option, or a changed relation. The possession question can close or remain open independently of those achievements. Treat completion as relative to the governing promise, not an obligation to resolve every dimension or to continue all engines. The concrete distinction between what an account supports and what it does not support matters more to A than additional atmosphere; B needs material constraints and autonomous affected people; C needs independent aims and a voluntary action. The scenes should not be forced into one architecture: if the work promises a definitive mystery, its missing answer must be supplied or the promise deliberately revised. If the author values a finite moment of tenderness, requiring that answer could damage the work.
+
+### Retained product consequence
+
+The previous Realization context accepts only a single completed inquiry alternative. That prevents a single source-qualified request from carrying sibling alternatives for a comparative scene study; asking the agent to remember the other descriptions loses exact attribution. Extend the existing contextual owner to resolve two or three selected sibling alternatives from one current whole-architecture inquiry, pin all records and require separately attributed concrete scene sketches. Keep the single-source focused route, original v1/v2 schemas, author goal, architecture-feedback and review boundaries. The separate-scene coverage check is only a mechanical guard; it cannot judge whether a passage is vivid, faithful, artistically distinct or satisfying. The active coding agent can use the existing CLI/Python/HTTP request rather than a new workspace, branching store, numerical evaluation framework or browser comparison picker. No new Genre Pack version is warranted by these examples: the earlier pack guidance already expresses bounded inference, institutional consequences, independent desire and closure. The art is the new value; the smaller owner extension makes it usable. The next useful evidence is actual independent generation and served authoring, not another infrastructure increment.

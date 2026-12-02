@@ -282,8 +282,10 @@ def test_inquiry_alternative_is_an_explicit_source_with_exact_intent(tmp_path):
 def test_inquiry_selection_is_bounded_and_rejects_missing_results(tmp_path):
     store, _ = seeded(tmp_path)
     ref = prepare_inquiry_alternative(store)
-    with pytest.raises(ValueError, match="at most one"):
-        prepare_realization(store, inquiry_refs=[ref, ref.split("#")[0] + "#h2"])
+    with pytest.raises(ValueError, match="at most three"):
+        prepare_realization(store, inquiry_refs=[ref, *[ref.split("#")[0] + f"#h{i}" for i in (2, 3, 4)]])
+    with pytest.raises(ValueError, match="same completed inquiry"):
+        prepare_realization(store, inquiry_refs=[ref, "0" * 64 + "#h1"])
     with pytest.raises(ValueError, match="request-sha256#hypothesis-id"):
         prepare_realization(store, inquiry_refs=["../not-a-ref"])
     with pytest.raises(ValueError, match="no completed result"):
@@ -564,3 +566,111 @@ def test_response_only_v1_origin_does_not_invent_a_creative_goal(tmp_path):
     source = realization_proposal_source(store, sha)
     assert source["request_sha256"] == sha
     assert "creative_goal" not in source
+
+
+def _whole_design_refs(store):
+    from auteur.beginner.studio_architecture import _candidate
+    from auteur.beginner.studio_architecture_inquiry import (
+        complete_architecture_inquiry, prepare_architecture_inquiry,
+    )
+
+    pending = prepare_architecture_inquiry(store, {
+        "version": 1, "canvas_id": store.canvas_id, "target": "current", "operation": "explore",
+        "expected_candidate_request_sha256": _candidate(store)["request_sha256"],
+        "anchors": [],
+        "author_text": "What different whole-story designs could develop this premise?",
+    })
+    body = {
+        "schema_version": 1, "analysis": "A gift can change an allocation or a relationship.",
+        "hypotheses": [
+            {"title": "The shared allocation", "description": "New access changes who can decide how gifts circulate.",
+             "divergence_axis": "causal_engine"},
+            {"title": "The particular gift", "description": "Voluntary recognition changes a relationship without requiring repayment.",
+             "divergence_axis": "character_agency"},
+        ],
+        "uncertainties": ["Whether the allocation is legitimate and whether recognition is reciprocal."],
+    }
+    complete_architecture_inquiry(store, respond(pending, body))
+    sha = pending["request"]["request_sha256"]
+    return [sha + "#h1", sha + "#h2"]
+
+
+def _comparative_scenes(refs):
+    result = scene(["inquiry_alternative:" + refs[0]])
+    result["elements"][0]["title"] = "Allocation alternative: the public gift"
+    result["elements"][0]["description"] = "At a meeting a carrier offers a gift; the recipients agree who can distribute it."
+    other = scene(["inquiry_alternative:" + refs[1]])["elements"][0]
+    other.update(id="private-meeting", title="Recognition alternative: the private gift",
+                 description="A recipient recalls the carrier's preference, offers company and declines a return gift.")
+    result["elements"].append(other)
+    result["summary"] = "The first changes public options; the second changes a private relationship. Neither requires the other."
+    return result
+
+
+def test_whole_design_scene_prototypes_remain_distinct_and_provisional(tmp_path):
+    from auteur.beginner.studio_architecture import _candidate
+
+    store, _ = seeded(tmp_path)
+    baseline = _candidate(store)
+    refs = _whole_design_refs(store)
+    goal = "Compare two small scenes; keep the shared premise fixed."
+    pending = prepare_realization(store, inquiry_refs=list(reversed(refs)), creative_goal=goal)
+    context = packet(pending)
+    assert context["inquiry_refs"] == refs
+    assert [r["source_ref"] for r in context["sources"]] == refs
+    assert all(r["intent_as_read"]["scope"] == "whole_architecture" for r in context["sources"])
+    assert "scene prototype for EACH selected alternative" in pending["request"]["system"]
+    assert json.loads(pending["request"]["user"])["creative_goal"] == goal
+
+    conflated = scene(["inquiry_alternative:" + ref for ref in refs])
+    with pytest.raises(ValueError, match="must not conflate"):
+        complete_realization(store, respond(pending, conflated))
+
+    incomplete = _comparative_scenes(refs)
+    incomplete["elements"][1]["kind"] = "character"
+    with pytest.raises(ValueError, match="a separate scene for each"):
+        complete_realization(store, respond(pending, incomplete))
+
+    candidate = _comparative_scenes(refs)
+    ready = complete_realization(store, respond(pending, candidate))
+    assert ready["status"] == "ready"
+    assert ready["candidate_creative_context"] == context
+    assert _candidate(store) == baseline
+    original_sha = ready["candidate_request_sha256"]
+
+    revised_request = prepare_realization(store, instruction="Vary only reader access in the second scene.")
+    assert packet(revised_request) == context
+    changed = _comparative_scenes(refs)
+    changed["elements"][1]["description"] += " Reveal the remembered preference to the reader only afterward."
+    review = complete_realization(store, respond(revised_request, changed))
+    assert review["status"] == "review_ready"
+    assert review["candidate_request_sha256"] == original_sha
+    assert review["review"]["changes"]["elements"]["changed"] == ["private-meeting"]
+    assert _candidate(store) == baseline
+    assert realization_proposal_source(store, original_sha)["creative_context"] == context
+    applied = apply_realization_review(store, review["review"]["request_sha256"])
+    assert applied["candidate_creative_context"] == context
+    assert _candidate(store) == baseline
+
+
+def test_comparative_realization_rejects_altered_sibling_source(tmp_path):
+    store, _ = seeded(tmp_path)
+    refs = _whole_design_refs(store)
+    pending = prepare_realization(store, inquiry_refs=refs)
+    folder = store.directory / "architecture" / "inquiries" / "requests" / refs[0].split("#")[0]
+    saved = json.loads((folder / "result.json").read_text(encoding="utf-8"))
+    saved["hypotheses"][1]["description"] = "Unrecorded replacement."
+    (folder / "result.json").write_text(json.dumps(saved), encoding="utf-8")
+    with pytest.raises(BeginnerConcurrencyError, match="creative_context"):
+        complete_realization(store, respond(pending, _comparative_scenes(refs)))
+    assert project_realization(store)["candidate"] is None
+
+
+def test_comparative_realization_cli_can_select_sibling_alternatives(tmp_path, capsys):
+    store, _ = seeded(tmp_path)
+    refs = _whole_design_refs(store)
+    assert main(["--project", str(tmp_path), "--canvas", store.canvas_id, "prepare",
+                 "--inquiry-ref", refs[0], "--inquiry-ref", refs[1],
+                 "--creative-goal", "Compare the different experiences."]) == 0
+    pending = json.loads(capsys.readouterr().out)
+    assert packet(pending)["inquiry_refs"] == refs

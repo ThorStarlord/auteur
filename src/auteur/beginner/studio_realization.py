@@ -198,6 +198,34 @@ a concrete consequence, and use architecture_feedback to propose repairs or
 transformations only when warranted. Do not canonize the selected answer."""
 
 
+_COMPARATIVE_REALIZATION_GUIDANCE = """
+
+The author explicitly selected multiple sibling whole-architecture alternatives.
+Develop a small scene prototype for EACH selected alternative, not one scene
+that quietly assumes all the alternatives coexist. Keep the author-specified
+common premise, world conditions and relevant commitments fixed; distinguish
+hypothetical branch-specific events from those shared commitments. Show a
+particular action, response, changed possibility or experience in each scene
+description (up to 2,000 characters), not just a promise that the engine works.
+Use the exact selected inquiry context ref on each respective scene; a scene
+must cite exactly one of those alternatives, with other supplied context refs
+where useful. Identify the branch in its title or description. Other elements
+may be genuinely shared. Do not join incompatible branches into a single causal
+sequence or imply that any has happened. Reference actual architecture nodes
+whose purpose or mechanism the scene examines, even if the alternative proposes
+changing that mechanism; never invent references to a hypothetical architecture.
+In summary, compare what the concrete construction makes possible, what it
+costs, whether an intended experience survives, and which uncertainty matters
+for further development. When useful, hold fictional events fixed and vary
+reader access or presentation; do not add an event merely to make a contrast.
+Retain an alternative separately when its valuable conditions are incompatible.
+A finite completed experience is a valid result. Use architecture_feedback for
+specific proposed changes exposed by the prototypes, not automatic revision.
+These are optional working scene sketches, not canonical Expression, finished
+prose or measured reader responses. Keep the existing contextual JSON contract.
+"""
+
+
 _CREATIVE_GOAL_GUIDANCE = """
 
 The explicit creative_goal is the author's present artistic inquiry or aim,
@@ -516,6 +544,8 @@ def prepare_realization(
                   if creative_context.get("inquiry_refs") else _SYSTEM_CONTEXTUAL)
         if goal is not None:
             system += _CREATIVE_GOAL_GUIDANCE
+        if creative_context is not None and len(creative_context.get("inquiry_refs", [])) > 1:
+            system += _COMPARATIVE_REALIZATION_GUIDANCE
         request = build_host_agent_request(
             candidate_id="realization-" + _digest({"source": sha, "user": user})[:24],
             role="studio_realization",
@@ -552,6 +582,21 @@ def _assert_refs(proposal: RealizationCandidate | ContextualRealizationCandidate
             raise ValueError("realization elements may only cite supplied supplementary context")
         if not supplied.issubset(cited):
             raise ValueError("realization elements must cover each selected supplementary context source")
+        alternatives = {row["ref"] for row in source["creative_context"]["sources"]
+                        if row["kind"] == "inquiry_alternative"}
+        if len(alternatives) > 1:
+            # A comparative request needs separately attributable concrete scenes.
+            # This is a coverage/identity check, not a verdict on artistic merit.
+            scene_coverage: set[str] = set()
+            for item in proposal.elements:
+                if item.kind != "scene":
+                    continue
+                branch = alternatives.intersection(item.context_refs)
+                if len(branch) > 1:
+                    raise ValueError("a comparative scene must not conflate inquiry alternatives")
+                scene_coverage.update(branch)
+            if scene_coverage != alternatives:
+                raise ValueError("comparative realization requires a separate scene for each inquiry alternative")
 
 
 def complete_realization(store: CanvasStore, payload: dict) -> dict:
@@ -680,7 +725,7 @@ def main(argv: list[str] | None = None) -> int:
     book_selection.add_argument("--clear-book-element-refs", dest="book_element_refs", action="store_const", const=[])
     inquiry_selection = prepare.add_mutually_exclusive_group()
     inquiry_selection.add_argument("--inquiry-ref", dest="inquiry_refs", action="append",
-                                   help="Selected completed inquiry request digest#hypothesis-id")
+                                   help="Completed inquiry digest#hypothesis-id; repeat for up to three sibling whole-architecture alternatives")
     inquiry_selection.add_argument("--clear-inquiry-refs", dest="inquiry_refs", action="store_const", const=[])
     prepare.add_argument("--instruction", default="")
     prepare.add_argument("--creative-goal", default=None,

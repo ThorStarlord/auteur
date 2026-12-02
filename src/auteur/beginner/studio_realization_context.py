@@ -28,8 +28,10 @@ def context_packet(
     creative = _selection(creative_refs, "creative_refs")
     books = _selection(book_element_refs, "book_element_refs")
     inquiries = _selection([] if inquiry_refs is None else inquiry_refs, "inquiry_refs")
-    if len(inquiries) > 1:
-        raise ValueError("select at most one completed inquiry alternative")
+    if len(inquiries) > 3:
+        raise ValueError("select at most three completed inquiry alternatives")
+    if len(inquiries) > 1 and len({ref.split("#", 1)[0] for ref in inquiries}) != 1:
+        raise ValueError("comparison alternatives must come from the same completed inquiry")
     if len(creative) + len(books) + len(inquiries) > _MAX_CONTEXT_REFS:
         raise ValueError("select at most twelve supplementary realization references")
     sources: list[dict] = []
@@ -49,7 +51,17 @@ def context_packet(
     if inquiries:
         from .studio_architecture_inquiry import realization_inquiry_alternative
 
-        sources.append(realization_inquiry_alternative(store, inquiries[0]))
+        alternatives = [realization_inquiry_alternative(store, ref) for ref in inquiries]
+        if len(alternatives) > 1 and any(
+            row["intent_as_read"].get("scope") != "whole_architecture"
+            or row["intent_as_read"].get("target") != "current"
+            or row["intent_as_read"].get("anchors") != []
+            or any(key in row for key in ("book_evidence_as_read", "from_discovery_as_read",
+                                          "from_consequence_as_read", "deliberation_as_read"))
+            for row in alternatives
+        ):
+            raise ValueError("select at most one focused inquiry alternative; comparison requires whole-architecture siblings")
+        sources.extend(alternatives)
     # Keep the exact earlier packet shape when no inquiry is selected.
     return {"format": 1, "creative_refs": creative, "book_element_refs": books, "sources": sources,
             **({"inquiry_refs": inquiries} if inquiries else {})}
