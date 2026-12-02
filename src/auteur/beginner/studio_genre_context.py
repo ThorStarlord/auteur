@@ -15,7 +15,7 @@ from pydantic import BaseModel, ConfigDict, Field
 # source in this increment. No genre inference from incidental prose.
 _SELECTION = re.compile(r"^[ \t]*Genre packs:[ \t]*(.*)$", re.IGNORECASE | re.MULTILINE)
 _MAX_PACKS = 3
-_MAX_BYTES = 40000
+_MAX_BYTES = 60000
 _USAGE = (
     "These are author-invited, reusable craft lenses, not accepted genre commitments. "
     "Use the relevant audience promises, emotional experiences, mechanisms, scene functions, "
@@ -38,7 +38,7 @@ def build_genre_pack_context(vision: str) -> dict | None:
     # Lazy imports leave ordinary Studio requests without pack selection unaffected.
     from auteur.genre_packs.loader import load_built_in_pack
     from auteur.genre_packs.models import GenrePackError
-    from auteur.genre_packs.registry import CREATIVE_PACK_VERSIONS
+    from auteur.genre_packs.registry import CREATIVE_PACK_AVAILABLE_VERSIONS, CREATIVE_PACK_VERSIONS
     from auteur.genre_packs.validation import validate_pack_schema
 
     def invalid(message: str) -> dict:
@@ -61,7 +61,7 @@ def build_genre_pack_context(vision: str) -> dict | None:
         if pack_id not in CREATIVE_PACK_VERSIONS:
             return invalid(f"Unknown creative genre pack: {pack_id}.")
         version = version or CREATIVE_PACK_VERSIONS[pack_id]
-        if version != CREATIVE_PACK_VERSIONS[pack_id]:
+        if version not in CREATIVE_PACK_AVAILABLE_VERSIONS[pack_id]:
             return invalid(f"Unavailable creative genre pack version: {pack_id}@{version}.")
         if pack_id in seen:
             return invalid(f"Duplicate creative genre pack: {pack_id}.")

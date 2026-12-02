@@ -59,7 +59,7 @@ def test_no_selection_has_no_projection(vision):
 @pytest.mark.parametrize("vision", [
     "Genre packs:", "Genre packs: fantasy,",
     "Genre packs: fantasy, fantasy@0.1.0",
-    "Genre packs: fantasy@0.2.0", "Genre packs: not-installed",
+    "Genre packs: fantasy@9.0.0", "Genre packs: not-installed",
     "Genre packs: ../../fantasy", "Genre packs: none, fantasy",
     "Genre packs: fantasy, mystery, horror, romance",
     "Genre packs: fantasy\nGenre packs: mystery",
@@ -98,3 +98,35 @@ def test_explicit_version_and_order_and_capture_distinction():
     assert genre_pack_projection(None, request)["applied"]["context"] == live
     assert genre_pack_projection(live, pending_request=request)["live_matches_pending"]
     assert genre_pack_projection(None) is None
+
+
+@pytest.mark.parametrize("pack_id", sorted(CREATIVE_PACK_VERSIONS))
+def test_enriched_version_is_explicit_and_preserves_original(pack_id):
+    original, old_hash = load_built_in_pack(pack_id, "0.1.0")
+    enriched, new_hash = load_built_in_pack(pack_id, "0.2.0")
+    validate_pack_schema(enriched)
+    assert old_hash != new_hash
+    assert len(enriched.narrative_engines) > len(original.narrative_engines)
+    assert {e.id for e in original.narrative_engines} <= {e.id for e in enriched.narrative_engines}
+    for p in enriched.subgenre_profiles:
+        assert p.resolution_expectations and p.boundary_warnings and p.evaluation_priorities
+        assert p.preferred_framing in enriched.framing_modes
+    default = build_genre_pack_context(f"Genre packs: {pack_id}")
+    selected = build_genre_pack_context(f"Genre packs: {pack_id}@0.2.0")
+    require_valid_genre_pack_context(default)
+    require_valid_genre_pack_context(selected)
+    assert default["packs"][0]["content_hash"] == old_hash
+    assert selected["packs"][0]["content_hash"] == new_hash
+    installed = {(p["pack_id"], p["version"]) for p in GenrePackRegistry().list_packs()}
+    assert (pack_id, "0.1.0") in installed and (pack_id, "0.2.0") in installed
+    assert not recommend_genre_profile("A story", pack_id, "0.2.0").mutated_state
+
+
+@pytest.mark.parametrize("ids", list(itertools.combinations(sorted(CREATIVE_PACK_VERSIONS), 3)))
+def test_mixed_and_enriched_versions_fit_bounded_context(ids):
+    for versions in itertools.product(("0.1.0", "0.2.0"), repeat=3):
+        selection = ", ".join(f"{i}@{v}" for i, v in zip(ids, versions))
+        context = build_genre_pack_context("Genre packs: " + selection)
+        require_valid_genre_pack_context(context)
+        assert [(p["pack_id"], p["version"]) for p in context["packs"]] == list(zip(ids, versions))
+        assert len(json.dumps(context, ensure_ascii=False).encode("utf-8")) <= 60000

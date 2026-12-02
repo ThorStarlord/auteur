@@ -1,0 +1,384 @@
+{
+  "pack_id": "romance",
+  "display_name": "Romance",
+  "version": "0.2.0",
+  "schema_version": 1,
+  "description": "Craft knowledge for central relational desire, reciprocity, evolving trust and an earned romantic resolution. Use as a local lens without asserting that the whole story is a genre romance.",
+  "audience_promises": [
+    {
+      "id": "connection",
+      "description": "A relationship becomes meaningful through particular mutual attention and choices.",
+      "strength": "STRONG_DEFAULT"
+    },
+    {
+      "id": "relational_tension",
+      "description": "Desire and uncertainty make possible connection consequential.",
+      "strength": "STRONG_DEFAULT"
+    },
+    {
+      "id": "fulfillment",
+      "description": "Where romance governs, an emotionally satisfying optimistic relational outcome is earned rather than assumed.",
+      "strength": "STRONG_DEFAULT"
+    }
+  ],
+  "emotional_targets": [
+    {
+      "id": "longing",
+      "name": "Longing",
+      "description": "Desired closeness remains meaningful when fulfillment is uncertain."
+    },
+    {
+      "id": "tenderness",
+      "name": "Tenderness",
+      "description": "Particular attention makes another person's wellbeing matter."
+    },
+    {
+      "id": "trust",
+      "name": "Trust",
+      "description": "Repeated choices establish, challenge or transform warranted confidence."
+    },
+    {
+      "id": "recognition",
+      "name": "Recognition",
+      "description": "Being seen as a particular person, including a neglected capacity, desire or limit."
+    },
+    {
+      "id": "ambivalence",
+      "name": "Ambivalence",
+      "description": "Closeness and an incompatible desire or boundary are simultaneously credible."
+    }
+  ],
+  "narrative_engines": [
+    {
+      "id": "reciprocal_discovery",
+      "name": "Reciprocal discovery",
+      "description": "Each person develops an understanding of the other through actions and revision of assumptions; both retain independent aims.",
+      "core_conflict": "Desire for closeness versus the risk of being known or mistaken."
+    },
+    {
+      "id": "negotiated_commitment",
+      "name": "Negotiated commitment",
+      "description": "Different aims and circumstances make a shared commitment an action with consequences, not simply a label.",
+      "core_conflict": "What each wants versus the terms of a life together."
+    },
+    {
+      "id": "shared_activity",
+      "name": "Shared activity",
+      "description": "Mutually chosen experiences generate a relationship's own history and pleasures beyond crisis and declarations.",
+      "core_conflict": "Companionship versus pressures that reduce the other person to a role."
+    },
+    {
+      "id": "asynchronous_readiness",
+      "name": "Asynchronous readiness",
+      "description": "Both can desire closeness while readiness, circumstances or obligations differ; changed choices alter viability.",
+      "core_conflict": "Longing versus timing, independent aims and refusal."
+    },
+    {
+      "id": "mutual_expansion",
+      "name": "Mutual expansion",
+      "description": "Participation in distinct interests expands what each can imagine or choose without merging identities; renew through new domains of shared or separate life.",
+      "core_conflict": "Growth together versus autonomy and unequal interests."
+    },
+    {
+      "id": "repair_by_conduct",
+      "name": "Repair through changed conduct",
+      "description": "A breach changes warranted trust; changed conduct and voluntary response can transform relational terms, without compulsory reconciliation.",
+      "core_conflict": "Connection versus accountability and persistent cost."
+    }
+  ],
+  "core_conventions": [
+    {
+      "id": "independent_agency",
+      "description": "Treat each central participant as an agent with aims and the ability to refuse; affection is not automatic acceptance.",
+      "strength": "STRONG_DEFAULT",
+      "revision_direction": "Give both people choices that change the outcome."
+    },
+    {
+      "id": "particularity",
+      "description": "Show what this person notices, values or enjoys in this other person.",
+      "strength": "COMMON_PATTERN",
+      "revision_direction": "Replace generic declarations with particular attention and response."
+    },
+    {
+      "id": "governing_resolution",
+      "description": "An optimistic relational resolution is a strong default for governing genre romance; local romance or deliberate subversion may have other outcomes.",
+      "strength": "STRONG_DEFAULT",
+      "revision_direction": "Clarify the promised ending rather than import it into every story with affection."
+    }
+  ],
+  "scene_functions": [
+    {
+      "id": "attention",
+      "name": "Particular attention",
+      "description": "One person recognizes something about the other and acts on it, without requiring gratitude.",
+      "narrative_impact": "Creates intimacy through recognition rather than exposition."
+    },
+    {
+      "id": "boundary",
+      "name": "Negotiated boundary",
+      "description": "A request is accepted, revised or refused; both respond as agents.",
+      "narrative_impact": "Changes the relationship's terms without assuming refusal ends affection."
+    },
+    {
+      "id": "ordinary_company",
+      "name": "Ordinary company",
+      "description": "Give both people a reason to choose a small shared pleasure unrelated to obligation.",
+      "narrative_impact": "Lets the relationship possess value independently of its plot function."
+    },
+    {
+      "id": "independent_desire",
+      "name": "Independent desire",
+      "description": "Give each person an undertaking that remains meaningful without the other's approval.",
+      "narrative_impact": "Makes the relationship a meeting of lives rather than a reward."
+    },
+    {
+      "id": "changed_conduct",
+      "name": "Changed conduct",
+      "description": "After a breach, a choice respects an actual boundary without demanding trust.",
+      "narrative_impact": "Makes repair a potential change in conditions, not a declaration."
+    }
+  ],
+  "conflict_families": [
+    {
+      "id": "different_futures",
+      "name": "Different futures",
+      "description": "Two attractive but incompatible aims require a meaningful negotiation."
+    },
+    {
+      "id": "knowledge_and_trust",
+      "name": "Knowledge and trust",
+      "description": "A belief, concealment or expectation changes the conditions of a relationship; correction does not automatically undo the cost."
+    }
+  ],
+  "framing_modes": [
+    "tender",
+    "hopeful"
+  ],
+  "subgenre_profiles": [
+    {
+      "profile_id": "slow_burn",
+      "display_name": "Slow-burn romance",
+      "description": "Accumulated particular attention and negotiated vulnerability.",
+      "base_pack_id": "romance",
+      "primary_emotions": [
+        "longing",
+        "trust"
+      ],
+      "preferred_narrative_engines": [
+        "reciprocal_discovery",
+        "shared_activity"
+      ],
+      "preferred_framing": "tender",
+      "resolution_expectations": [
+        "Accumulated choices make a changed relational possibility credible."
+      ],
+      "boundary_warnings": [
+        "Do not postpone a choice with repeated misunderstandings."
+      ],
+      "evaluation_priorities": [
+        "Particular attention and independent aims."
+      ]
+    },
+    {
+      "profile_id": "commitment_romance",
+      "display_name": "Commitment romance",
+      "description": "A shared future negotiated among independent aims.",
+      "base_pack_id": "romance",
+      "primary_emotions": [
+        "trust",
+        "tenderness"
+      ],
+      "preferred_narrative_engines": [
+        "negotiated_commitment",
+        "reciprocal_discovery"
+      ],
+      "preferred_framing": "hopeful",
+      "resolution_expectations": [
+        "Voluntary action establishes changed terms of a shared future."
+      ],
+      "boundary_warnings": [
+        "Do not force incompatible aims to disappear."
+      ],
+      "evaluation_priorities": [
+        "Negotiated agency and conduct."
+      ]
+    },
+    {
+      "profile_id": "second_chance",
+      "display_name": "Second-chance romance",
+      "description": "A changed relationship becomes viable under changed conditions.",
+      "base_pack_id": "romance",
+      "primary_emotions": [
+        "trust",
+        "ambivalence"
+      ],
+      "preferred_narrative_engines": [
+        "repair_by_conduct",
+        "reciprocal_discovery"
+      ],
+      "preferred_framing": "hopeful",
+      "resolution_expectations": [
+        "Demonstrate changed conduct and voluntary choice."
+      ],
+      "boundary_warnings": [
+        "Nostalgia alone does not repair harm."
+      ],
+      "evaluation_priorities": [
+        "Evaluate the actual choices, conditions and intended payoff of the selected mechanisms."
+      ]
+    },
+    {
+      "profile_id": "growth_romance",
+      "display_name": "Mutual-growth romance",
+      "description": "Connection expands distinct possibilities.",
+      "base_pack_id": "romance",
+      "primary_emotions": [
+        "recognition",
+        "tenderness"
+      ],
+      "preferred_narrative_engines": [
+        "mutual_expansion",
+        "shared_activity"
+      ],
+      "preferred_framing": "tender",
+      "resolution_expectations": [
+        "Both people's changed possibilities remain legible."
+      ],
+      "boundary_warnings": [
+        "Ambition need not disappear as proof of love."
+      ],
+      "evaluation_priorities": [
+        "Evaluate the actual choices, conditions and intended payoff of the selected mechanisms."
+      ]
+    }
+  ],
+  "resolution_patterns": [
+    {
+      "id": "chosen_future",
+      "name": "Chosen future",
+      "description": "The partners' explicit actions establish a credible shared future under the governing romance promise."
+    },
+    {
+      "id": "bounded_relational_change",
+      "name": "Bounded relational change",
+      "description": "A local romantic strand changes its terms without claiming whole-story resolution."
+    }
+  ],
+  "escalation_patterns": [
+    {
+      "id": "increase_stakes_of_choice",
+      "name": "Increase stakes of choice",
+      "description": "A greater commitment or vulnerability follows prior action and changed understanding, not repetitive misunderstandings."
+    },
+    {
+      "id": "different_forms",
+      "name": "Different forms of closeness",
+      "description": "Vary activity, disclosure, trust, cooperation and independent time; do not equate escalation only with intensity."
+    }
+  ],
+  "boundary_rules": [
+    {
+      "id": "boundary_generic_attraction",
+      "description": "The relationship could be transferred to arbitrary people without changing its meaning.",
+      "strength": "BOUNDARY_WARNING",
+      "warning_message": "Construct particular shared interests, choices and incompatible assumptions."
+    },
+    {
+      "id": "boundary_instrumental_love",
+      "description": "One person exists solely to repair, reward or motivate the other.",
+      "strength": "BOUNDARY_WARNING",
+      "warning_message": "Give each a desire and a decision independent of the other's arc."
+    }
+  ],
+  "failure_modes": [
+    {
+      "id": "generic_attraction",
+      "name": "Generic attraction",
+      "description": "The relationship could be transferred to arbitrary people without changing its meaning.",
+      "revision_direction": "Construct particular shared interests, choices and incompatible assumptions."
+    },
+    {
+      "id": "instrumental_love",
+      "name": "Instrumental affection",
+      "description": "One person exists solely to repair, reward or motivate the other.",
+      "revision_direction": "Give each a desire and a decision independent of the other's arc."
+    },
+    {
+      "id": "unearned_repair",
+      "name": "Unearned repair",
+      "description": "A declaration erases earlier harm or incompatible aims without changed conditions.",
+      "revision_direction": "Show concrete changed conduct and acknowledge remaining costs."
+    },
+    {
+      "id": "manufactured_delay",
+      "name": "Manufactured delay",
+      "description": "The same avoidable misunderstanding delays connection without changed stakes.",
+      "revision_direction": "Use a credible incompatible aim, constraint or readiness difference; permit local closure."
+    }
+  ],
+  "evaluation_rules": [
+    {
+      "id": "evaluate_generic_attraction",
+      "name": "Generic attraction",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "The relationship could be transferred to arbitrary people without changing its meaning.",
+      "revision_direction": "Construct particular shared interests, choices and incompatible assumptions."
+    },
+    {
+      "id": "evaluate_instrumental_love",
+      "name": "Instrumental affection",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "One person exists solely to repair, reward or motivate the other.",
+      "revision_direction": "Give each a desire and a decision independent of the other's arc."
+    },
+    {
+      "id": "evaluate_unearned_repair",
+      "name": "Unearned repair",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "A declaration erases earlier harm or incompatible aims without changed conditions.",
+      "revision_direction": "Show concrete changed conduct and acknowledge remaining costs."
+    },
+    {
+      "id": "evaluate_manufactured_delay",
+      "name": "Manufactured delay",
+      "description": "Investigate the risk in the contextual story, not from genre selection alone.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite an actual mechanism, condition or scene; separate intended from realized effect.",
+      "explanation": "The same avoidable misunderstanding delays connection without changed stakes.",
+      "revision_direction": "Use a credible incompatible aim, constraint or readiness difference; permit local closure."
+    }
+  ],
+  "revision_strategies": [
+    {
+      "id": "agency_check",
+      "name": "Agency check",
+      "description": "Ask what the other person would choose if the central protagonist were absent."
+    },
+    {
+      "id": "romance_mystery",
+      "name": "Compose with mystery",
+      "description": "A revelation may enable or damage intimacy; distinguish the reader's informational payoff from the partner's right to know."
+    },
+    {
+      "id": "proximity_function",
+      "name": "Forced-proximity function",
+      "description": "Compare cooperation, recognition of habits, boundary negotiation and revised assumptions. Proximity alone produces none of them; refusal and exit matter."
+    },
+    {
+      "id": "relationship_counterfactual",
+      "name": "Relationship counterfactual",
+      "description": "Subtract romantic reward or the other viewpoint: what valuable choices remain for each? Restore interaction where it changes a shared life."
+    },
+    {
+      "id": "long_form_relationship",
+      "name": "Long-form relationship",
+      "description": "After commitment, vary cooperation, pleasure, separate aims and accountability instead of resetting trust to recreate courtship."
+    }
+  ]
+}

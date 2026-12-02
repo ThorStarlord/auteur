@@ -88,3 +88,9 @@ The [authored integrated cases](../qualification-evidence/genre-grounded-creativ
 - **Plural payoff:** a shared logistical cost or outcome need not make distinct artistic purposes share a resolution. Preserve independent achievement, relational agency and locally complete experiences where they matter.
 
 These practices refine the composition guidance; they do not modify the already-versioned pack resources or add an acceptance gate.
+
+### Opt-in deeper creative resources (v0.2.0)
+
+The five new versions extend existing craft fields with mechanism variations, differentiated profiles, functional trope and scale-sensitive revision guidance, informed by [original contrasting constructions](../qualification-evidence/genre-grounded-creative-intelligence-20261201/GENRE-DEEPENING.md). Fantasy is intentionally the deepest initial resource. These are provisional artistic hypotheses, not comprehensive genre taxonomies or observed literary efficacy.
+
+Select `Genre packs: fantasy@0.2.0, mystery@0.2.0`, or mix explicit versions with unversioned IDs. Unversioned selection still uses v0.1.0 while the integrated baseline is unqualified; older resources and historical request captures remain intact. Up to three distinct packs and 60,000 bytes are allowed; invalid or oversized selections fail rather than clip content. No change to profile acceptance authority. New resource versions do not create new canonical story layers or automatic genre inference.
