@@ -1,0 +1,125 @@
+"""Optional working Architecture composition records; no accepted-story authority."""
+from __future__ import annotations
+
+import json
+from typing import Annotated, Literal
+
+from pydantic import BaseModel, ConfigDict, Field, StringConstraints
+
+CraftText = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=500)]
+
+
+class EngineDesign(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True)
+    role: Literal["governing", "co_governing", "supporting", "local", "undetermined"]
+    purpose: CraftText
+    activation: CraftText
+    state_change: CraftText
+    continuation: CraftText
+    exhaustion_or_cost: CraftText
+
+
+class EngineComposition(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True)
+    kind: Literal["reinforces", "enables", "constrains", "competes", "contrasts",
+                  "transforms", "shared_consequence", "productive_independence"]
+    mechanism: CraftText
+    tradeoff: CraftText
+
+
+class PhaseDevelopment(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True)
+    dimension: Literal["causal", "emotional", "thematic", "relational", "experiential", "institutional", "other"]
+    engine_ids: list[str] = Field(min_length=1, max_length=4)
+    movement: CraftText
+    condition_or_cost: CraftText
+
+
+# Only explicit optional fields carry these observations. No inferred links or role ranking.
+_FIELDS = {"node": "engine_design", "link": "engine_composition", "phase": "development"}
+
+
+def composition_field(kind: str, record: dict | None) -> dict:
+    field = _FIELDS.get(kind)
+    return {field: record[field]} if field and record and record.get(field) else {}
+
+
+def has_engine_composition(candidate: dict | None) -> bool:
+    return bool(candidate and any(
+        composition_field(kind, row)
+        for kind, collection in (("node", "nodes"), ("link", "links"), ("phase", "phases"))
+        for row in candidate.get(collection, [])
+    ))
+
+
+def validate_engine_composition(candidate) -> None:
+    engines = {node.id for node in candidate.nodes if node.category == "engine"}
+    designs, interactions, developments = [], [], []
+    for node in candidate.nodes:
+        if node.engine_design is None:
+            continue
+        if node.id not in engines:
+            raise ValueError("engine_design must belong to an engine node")
+        designs.append(node.engine_design.model_dump(mode="json"))
+    for link in candidate.links:
+        if link.engine_composition is None:
+            continue
+        if link.source not in engines or link.target not in engines or link.source == link.target:
+            raise ValueError("engine_composition requires two distinct engine nodes")
+        interactions.append(link.engine_composition.model_dump(mode="json"))
+    for phase in candidate.phases:
+        for row in phase.development:
+            if len(set(row.engine_ids)) != len(row.engine_ids) or not set(row.engine_ids) <= engines:
+                raise ValueError("phase development requires distinct existing engine ids")
+            developments.append(row.model_dump(mode="json"))
+    if len(designs) > 12 or len(interactions) > 24 or len(developments) > 48:
+        raise ValueError("engine composition exceeds record bounds (12 designs, 24 links, 48 developments)")
+    if len(json.dumps([designs, interactions, developments], ensure_ascii=False).encode("utf-8")) > 32000:
+        raise ValueError("engine composition exceeds the bounded 32000-byte extension")
+
+
+CONSTRUCTION_GUIDANCE = """For consequential narrative engines, optionally supply engine_design: role, artistic
+purpose, activation conditions, changed story state, continuation (finite closure,
+renewal through different pressures, transformation or genuine uncertainty), and
+exhaustion/cost. An engine may end well; never reward endless continuation or
+infer a single center or ensemble from the number of engines. Make the chosen
+role provisional unless established by the author's accepted preferences.
+For existing links between engine nodes, optionally supply engine_composition:
+kind, concrete mechanism and tradeoff. Productive independence is a recorded
+proposal to preserve autonomous value, NOT evidence of causal dependence.
+Different genres may share one engine, and an engine need not belong to a genre.
+A relation may apply only under a particular phase's conditions; selective enabling
+need not displace independent experiences elsewhere. A shared consequence need
+not impose one payoff or moral verdict on all engines.
+Where a proposed relation is consequential, contrast the condition in which it
+operates with one in which it does not: what viable action or reader experience
+changes? For productive independence, ask what worthwhile local change or
+completion remains without the other engine's payoff. Name missing realization
+prerequisites as conditions, not established story facts.
+Where phase-level development is useful, record development rows naming existing
+engine_ids, a dimension, movement in that dimension and its condition or cost.
+Develop causal, emotional, thematic, relational and experiential movements where
+relevant; allow uneven rhythms, closure, simultaneous or delayed developments.
+Never invent concrete people or events to fill these optional fields. Do not add
+records to meet a quota: 12 engine designs, 24 composed links, 48 development
+rows, six rows per phase, 32000 UTF-8 bytes total. On revision reconsider changes
+in activation, future options, shared consequences, renewal/closure, and what
+should remain independent; keep stable node/link/phase identities and preserve
+unrelated author commitments. Missing detail is not a failed mechanism."""
+
+PROSPECTIVE_GUIDANCE = """When recorded engine_design, engine_composition or phase development is relevant,
+inspect the exact candidate record and its stated conditions. Distinguish a
+recorded proposal from an inferred narrative consequence. Test how a change in
+an engine's activation, state transformation or closure affects connected engines
+and distinct development dimensions; compare a plausible alternative and what
+it leaves intact. Productive independence is not a causal dependency. A phase
+reference indicates a proposed contribution, not guaranteed effect or temporal
+necessity. For a fixed-event revision, preserve fictional conditions and outcomes;
+alter access, emphasis or experiential progression only as warranted. Distinguish
+a changed experience from a changed event, and a shared cost from a shared payoff.
+When useful, compare the relation with its nonactivation while holding protected
+commitments fixed. Explain what viable action, opportunity or independently
+valuable experience would differ; name any unestablished prerequisite rather than
+asserting the difference as an observed effect. Identify evidence gaps and avoid
+inventing downstream impact. Use the
+existing inquiry/consequence answer contract and only its permitted source refs."""

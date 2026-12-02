@@ -1,0 +1,2171 @@
+{
+  "format": 1,
+  "authority": "authored_noncanonical_qualification_specimens_not_host_agent_runs",
+  "cases": [
+    {
+      "id": "wandering-islands",
+      "vision": "Long-form fantasy with a mystery. Islands wander unpredictably; one island is missing. Wonder, warmth and earned hope matter independently of solving the mystery. Do not establish the geographical explanation or the missing island's resolution.\nGenre packs: fantasy@0.1.0, mystery@0.1.0",
+      "candidate": {
+        "schema_version": 2,
+        "summary": "An ensemble of island encounters, inquiry and stewardship serves wonder, warmth and hope. Landfalls have local value; some observations discriminate accounts of the missing island. Obligations may follow participation, not automatically. No missing-island solution or geographical explanation is selected.",
+        "nodes": [
+          {
+            "id": "encounter",
+            "title": "Transformative encounters",
+            "category": "engine",
+            "summary": "Temporary landfalls allow participation in distinctive ways of life.",
+            "engine_design": {
+              "role": "co_governing",
+              "purpose": "Wonder worth inhabiting independently of investigation.",
+              "activation": "A temporary conjunction affords a locally meaningful action.",
+              "state_change": "Shared knowledge, capacities or reciprocal familiarity change.",
+              "continuation": "Different conditions and participants generate different encounters; local encounters may close.",
+              "exhaustion_or_cost": "Interchangeable curiosities become travelogue."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "fantasy",
+                "section": "narrative_engines",
+                "item_id": "encounter",
+                "role": "adapt",
+                "application": "Require a local purpose not contingent on clue value.",
+                "tradeoff": "Fewer compulsory clues, more autonomous experience."
+              }
+            ]
+          },
+          {
+            "id": "inquiry",
+            "title": "Missing-island inquiry",
+            "category": "engine",
+            "summary": "Discriminating observations alter competing plausible accounts.",
+            "engine_design": {
+              "role": "co_governing",
+              "purpose": "Earned curiosity without explaining away the world.",
+              "activation": "Accounts disagree over a consequence that can be observed.",
+              "state_change": "The set of tenable accounts and subsequent choices changes.",
+              "continuation": "Finite closure is permitted if evidence warrants; the solution remains open.",
+              "exhaustion_or_cost": "Forced evidence withholding substitutes postponement for development."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "mystery",
+                "section": "narrative_engines",
+                "item_id": "competing_accounts",
+                "role": "adapt",
+                "application": "Allow observations to discriminate only a particular claim.",
+                "tradeoff": "Some landfalls leave the central question unchanged."
+              }
+            ]
+          },
+          {
+            "id": "stewardship",
+            "title": "Stewardship",
+            "category": "engine",
+            "summary": "Voluntary responsibilities develop from selected encounters.",
+            "engine_design": {
+              "role": "supporting",
+              "purpose": "Belonging as practical participation and earned hope.",
+              "activation": "Shared work reveals a valued practice or vulnerability.",
+              "state_change": "Capacity and responsibilities of participants change.",
+              "continuation": "Successful care can create new, qualitatively different obligations; a duty can end.",
+              "exhaustion_or_cost": "Treating every hospitality as a debt destroys generosity."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "fantasy",
+                "section": "narrative_engines",
+                "item_id": "stewardship",
+                "role": "adapt",
+                "application": "Let care sometimes transform the conditions of future encounters.",
+                "tradeoff": "Avoid making all belonging contingent on usefulness."
+              }
+            ]
+          },
+          {
+            "id": "fantasy",
+            "title": "Fantasy",
+            "category": "genre",
+            "summary": "The unknown world retains material integrity and independent wonder."
+          },
+          {
+            "id": "mystery",
+            "title": "Mystery",
+            "category": "genre",
+            "summary": "Questions advance through fair discriminating evidence."
+          },
+          {
+            "id": "wonder",
+            "title": "Participatory wonder",
+            "category": "reader_experience",
+            "summary": "Discovery can end in delight without a revelation."
+          },
+          {
+            "id": "belonging",
+            "title": "Belonging through care",
+            "category": "theme",
+            "summary": "Belonging can be enacted rather than possessed."
+          },
+          {
+            "id": "unknown",
+            "title": "Meaningful unknown",
+            "category": "aesthetic",
+            "summary": "Partial explanation preserves wonder when consequential choices stay intelligible."
+          }
+        ],
+        "links": [
+          {
+            "id": "encounter-inquiry",
+            "source": "encounter",
+            "target": "inquiry",
+            "function": "Preserves independent experiential value",
+            "engine_composition": {
+              "kind": "productive_independence",
+              "mechanism": "Most encounters need not supply missing-island evidence.",
+              "tradeoff": "Investigative momentum must be earned elsewhere."
+            }
+          },
+          {
+            "id": "encounter-care",
+            "source": "encounter",
+            "target": "stewardship",
+            "function": "Enables voluntary responsibility",
+            "engine_composition": {
+              "kind": "enables",
+              "mechanism": "Learning a practice can make a real need and a feasible response visible.",
+              "tradeoff": "Some encounters should finish without obligations."
+            }
+          },
+          {
+            "id": "care-inquiry",
+            "source": "stewardship",
+            "target": "inquiry",
+            "function": "May compete for scarce time",
+            "engine_composition": {
+              "kind": "constrains",
+              "mechanism": "An accepted duty can limit the time for following a lead.",
+              "tradeoff": "Delay must follow a meaningful choice, not authorial withholding."
+            }
+          },
+          {
+            "id": "wonder-link",
+            "source": "encounter",
+            "target": "wonder",
+            "function": "Supports autonomous wonder"
+          },
+          {
+            "id": "belonging-link",
+            "source": "stewardship",
+            "target": "belonging",
+            "function": "Makes belonging practical"
+          },
+          {
+            "id": "unknown-link",
+            "source": "inquiry",
+            "target": "unknown",
+            "function": "Constrains unsupported explanation"
+          },
+          {
+            "id": "fantasy-engine",
+            "source": "fantasy",
+            "target": "encounter",
+            "function": "Contextualizes encounters"
+          },
+          {
+            "id": "mystery-engine",
+            "source": "mystery",
+            "target": "inquiry",
+            "function": "Contextualizes inquiry"
+          }
+        ],
+        "phases": [
+          {
+            "id": "arrival",
+            "title": "A world worth entering",
+            "order": 1,
+            "narrative_function": "Establish meaningful local life and the possibility of partial knowledge.",
+            "reader_experience": "Surprise develops into curiosity and warmth.",
+            "genres": [
+              {
+                "genre": "Fantasy",
+                "role": "governing"
+              },
+              {
+                "genre": "Mystery",
+                "role": "background"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "experiential",
+                "engine_ids": [
+                  "encounter"
+                ],
+                "movement": "Strangeness becomes participatory wonder.",
+                "condition_or_cost": "Give the encounter its own achievable purpose."
+              },
+              {
+                "dimension": "relational",
+                "engine_ids": [
+                  "encounter"
+                ],
+                "movement": "Familiarity arises through mutual action.",
+                "condition_or_cost": "Neither participant exists merely to explain the setting."
+              }
+            ],
+            "aesthetic": "Specific material practices, incomplete explanation."
+          },
+          {
+            "id": "discrimination",
+            "title": "Distinguishing accounts",
+            "order": 2,
+            "narrative_function": "Advance a testable question without assigning evidential use to every experience.",
+            "reader_experience": "Curiosity becomes more precise without losing wonder.",
+            "genres": [
+              {
+                "genre": "Fantasy",
+                "role": "supporting"
+              },
+              {
+                "genre": "Mystery",
+                "role": "locally_dominant"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "causal",
+                "engine_ids": [
+                  "inquiry"
+                ],
+                "movement": "A discriminating observation can narrow a particular claim.",
+                "condition_or_cost": "Expose the basis of discrimination."
+              },
+              {
+                "dimension": "experiential",
+                "engine_ids": [
+                  "encounter"
+                ],
+                "movement": "Some encounters retain value apart from the question.",
+                "condition_or_cost": "Do not retroactively turn every detail into a clue."
+              }
+            ],
+            "aesthetic": "Contrast evidential detail with locally valued experience."
+          },
+          {
+            "id": "responsibility",
+            "title": "Consequential participation",
+            "order": 3,
+            "narrative_function": "Make chosen care alter future possibilities; leave the global question open.",
+            "reader_experience": "Earned hope and the cost of commitment coexist.",
+            "genres": [
+              {
+                "genre": "Fantasy",
+                "role": "governing"
+              },
+              {
+                "genre": "Mystery",
+                "role": "supporting"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "institutional",
+                "engine_ids": [
+                  "stewardship"
+                ],
+                "movement": "Shared capacity or a valued practice changes.",
+                "condition_or_cost": "Care can cost time and resources."
+              },
+              {
+                "dimension": "thematic",
+                "engine_ids": [
+                  "stewardship",
+                  "encounter"
+                ],
+                "movement": "Belonging becomes reciprocal practice.",
+                "condition_or_cost": "Preserve a legitimate refusal to take responsibility."
+              }
+            ],
+            "aesthetic": "Use ordinary work and its specific consequences."
+          }
+        ],
+        "emotion_targets": [
+          {
+            "id": "wonder-target",
+            "emotion": "joy",
+            "role": "primary",
+            "intended_effect": "Participatory wonder and warmth.",
+            "eliciting_condition": "Unexpected opportunities are intelligible through action.",
+            "aesthetic_strategy": "Sensuous encounters with independent local payoffs.",
+            "provenance": "agent_proposed"
+          },
+          {
+            "id": "curiosity-target",
+            "emotion": "surprise",
+            "role": "supporting",
+            "intended_effect": "Curiosity sharpened by discriminating information.",
+            "eliciting_condition": "Competing accounts can be tested.",
+            "aesthetic_strategy": "Make evidence fairly available without universal explanation.",
+            "provenance": "agent_proposed"
+          }
+        ],
+        "genre_contracts": [
+          {
+            "genre_node_id": "fantasy",
+            "role": "governing",
+            "emotion_target_ids": [
+              "wonder-target"
+            ],
+            "trope_functions": [
+              "Landfall opens a worthwhile local experience; the function is not obligatory evidence."
+            ],
+            "narrative_engine": "Encounter and stewardship",
+            "structural_pattern": "Renewable variation with local closure",
+            "payoff_expectations": [
+              "A locally meaningful encounter completes; earned hope remains possible."
+            ],
+            "aesthetic_strategies": [
+              "Material specificity",
+              "Ordinary pleasures"
+            ]
+          },
+          {
+            "genre_node_id": "mystery",
+            "role": "supporting",
+            "emotion_target_ids": [
+              "curiosity-target"
+            ],
+            "trope_functions": [
+              "A clue distinguishes claims only where its connection is justified."
+            ],
+            "narrative_engine": "Competing accounts",
+            "structural_pattern": "Bounded questions and fair tests",
+            "payoff_expectations": [
+              "A question advances, closes or is honestly qualified."
+            ],
+            "aesthetic_strategies": [
+              "Unequal but fair access"
+            ]
+          }
+        ],
+        "genre_interactions": [
+          {
+            "id": "fantasy-mystery",
+            "source_genre_id": "fantasy",
+            "target_genre_id": "mystery",
+            "kind": "creates_tension",
+            "mechanism": "Wonder can coexist with a narrower evidential question; neither needs to consume the other.",
+            "risk": "Explanatory appetite can instrumentalize encounters."
+          }
+        ],
+        "open_questions": [
+          "How much of the missing island's eventual explanation should the series establish?"
+        ],
+        "open_question_ids": [
+          "q-missing-island-resolution"
+        ],
+        "interpretations": [
+          {
+            "id": "i-local-autonomy",
+            "interpretation": "Some landfalls may contain no evidence about the missing island; this is a proposed organization, not an established world rule.",
+            "affects": [
+              "encounter",
+              "inquiry",
+              "wonder"
+            ],
+            "consequences": "Inquiry advances in selected phases while wonder can complete locally.",
+            "alternative": "A tightly coupled investigative journey, at the cost of autonomous encounters."
+          }
+        ],
+        "complex_emotions": []
+      },
+      "revised": {
+        "schema_version": 2,
+        "summary": "The ensemble keeps autonomous encounters and stewardship, but one major inquiry phase explicitly uses a relevant encounter to distinguish competing accounts. The ultimate missing-island explanation remains open.",
+        "nodes": [
+          {
+            "id": "encounter",
+            "title": "Transformative encounters",
+            "category": "engine",
+            "summary": "Temporary landfalls allow participation in distinctive ways of life.",
+            "engine_design": {
+              "role": "co_governing",
+              "purpose": "Wonder worth inhabiting independently of investigation.",
+              "activation": "A temporary conjunction affords a locally meaningful action.",
+              "state_change": "Shared knowledge, capacities or reciprocal familiarity change.",
+              "continuation": "Different conditions and participants generate different encounters; local encounters may close.",
+              "exhaustion_or_cost": "Interchangeable curiosities become travelogue."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "fantasy",
+                "section": "narrative_engines",
+                "item_id": "encounter",
+                "role": "adapt",
+                "application": "Require a local purpose not contingent on clue value.",
+                "tradeoff": "Fewer compulsory clues, more autonomous experience."
+              }
+            ]
+          },
+          {
+            "id": "inquiry",
+            "title": "Missing-island inquiry",
+            "category": "engine",
+            "summary": "A selected observation can discriminate a named competing account and alter the next inquiry choice; other landfalls remain independent.",
+            "engine_design": {
+              "role": "co_governing",
+              "purpose": "Earned curiosity without explaining away the world.",
+              "activation": "A phase contains an observable difference between two stated accounts.",
+              "state_change": "A warranted exclusion or qualification changes the next investigative choice, not the still-open ultimate solution.",
+              "continuation": "Finite closure is permitted if evidence warrants; the solution remains open.",
+              "exhaustion_or_cost": "Forced evidence withholding substitutes postponement for development."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "mystery",
+                "section": "narrative_engines",
+                "item_id": "competing_accounts",
+                "role": "adapt",
+                "application": "Allow observations to discriminate only a particular claim.",
+                "tradeoff": "Some landfalls leave the central question unchanged."
+              }
+            ]
+          },
+          {
+            "id": "stewardship",
+            "title": "Stewardship",
+            "category": "engine",
+            "summary": "Voluntary responsibilities develop from selected encounters.",
+            "engine_design": {
+              "role": "supporting",
+              "purpose": "Belonging as practical participation and earned hope.",
+              "activation": "Shared work reveals a valued practice or vulnerability.",
+              "state_change": "Capacity and responsibilities of participants change.",
+              "continuation": "Successful care can create new, qualitatively different obligations; a duty can end.",
+              "exhaustion_or_cost": "Treating every hospitality as a debt destroys generosity."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "fantasy",
+                "section": "narrative_engines",
+                "item_id": "stewardship",
+                "role": "adapt",
+                "application": "Let care sometimes transform the conditions of future encounters.",
+                "tradeoff": "Avoid making all belonging contingent on usefulness."
+              }
+            ]
+          },
+          {
+            "id": "fantasy",
+            "title": "Fantasy",
+            "category": "genre",
+            "summary": "The unknown world retains material integrity and independent wonder."
+          },
+          {
+            "id": "mystery",
+            "title": "Mystery",
+            "category": "genre",
+            "summary": "Questions advance through fair discriminating evidence."
+          },
+          {
+            "id": "wonder",
+            "title": "Participatory wonder",
+            "category": "reader_experience",
+            "summary": "Discovery can end in delight without a revelation."
+          },
+          {
+            "id": "belonging",
+            "title": "Belonging through care",
+            "category": "theme",
+            "summary": "Belonging can be enacted rather than possessed."
+          },
+          {
+            "id": "unknown",
+            "title": "Meaningful unknown",
+            "category": "aesthetic",
+            "summary": "Partial explanation preserves wonder when consequential choices stay intelligible."
+          }
+        ],
+        "links": [
+          {
+            "id": "encounter-inquiry",
+            "source": "encounter",
+            "target": "inquiry",
+            "function": "Selectively enables discrimination",
+            "engine_composition": {
+              "kind": "enables",
+              "mechanism": "One specifically relevant encounter affords a test of a competing account. Other encounters retain independent purpose.",
+              "tradeoff": "The selected encounter gains evidential weight; preserve local value without requiring a clue at every landfall."
+            }
+          },
+          {
+            "id": "encounter-care",
+            "source": "encounter",
+            "target": "stewardship",
+            "function": "Enables voluntary responsibility",
+            "engine_composition": {
+              "kind": "enables",
+              "mechanism": "Learning a practice can make a real need and a feasible response visible.",
+              "tradeoff": "Some encounters should finish without obligations."
+            }
+          },
+          {
+            "id": "care-inquiry",
+            "source": "stewardship",
+            "target": "inquiry",
+            "function": "May compete for scarce time",
+            "engine_composition": {
+              "kind": "constrains",
+              "mechanism": "An accepted duty can limit the time for following a lead.",
+              "tradeoff": "Delay must follow a meaningful choice, not authorial withholding."
+            }
+          },
+          {
+            "id": "wonder-link",
+            "source": "encounter",
+            "target": "wonder",
+            "function": "Supports autonomous wonder"
+          },
+          {
+            "id": "belonging-link",
+            "source": "stewardship",
+            "target": "belonging",
+            "function": "Makes belonging practical"
+          },
+          {
+            "id": "unknown-link",
+            "source": "inquiry",
+            "target": "unknown",
+            "function": "Constrains unsupported explanation"
+          },
+          {
+            "id": "fantasy-engine",
+            "source": "fantasy",
+            "target": "encounter",
+            "function": "Contextualizes encounters"
+          },
+          {
+            "id": "mystery-engine",
+            "source": "mystery",
+            "target": "inquiry",
+            "function": "Contextualizes inquiry"
+          }
+        ],
+        "phases": [
+          {
+            "id": "arrival",
+            "title": "A world worth entering",
+            "order": 1,
+            "narrative_function": "Establish meaningful local life and the possibility of partial knowledge.",
+            "reader_experience": "Surprise develops into curiosity and warmth.",
+            "genres": [
+              {
+                "genre": "Fantasy",
+                "role": "governing"
+              },
+              {
+                "genre": "Mystery",
+                "role": "background"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "experiential",
+                "engine_ids": [
+                  "encounter"
+                ],
+                "movement": "Strangeness becomes participatory wonder.",
+                "condition_or_cost": "Give the encounter its own achievable purpose."
+              },
+              {
+                "dimension": "relational",
+                "engine_ids": [
+                  "encounter"
+                ],
+                "movement": "Familiarity arises through mutual action.",
+                "condition_or_cost": "Neither participant exists merely to explain the setting."
+              }
+            ],
+            "aesthetic": "Specific material practices, incomplete explanation."
+          },
+          {
+            "id": "discrimination",
+            "title": "Distinguishing accounts",
+            "order": 2,
+            "narrative_function": "Dedicate one major phase to a fair discriminating observation; do not determine the missing-island solution.",
+            "reader_experience": "Curiosity becomes more precise without losing wonder.",
+            "genres": [
+              {
+                "genre": "Fantasy",
+                "role": "supporting"
+              },
+              {
+                "genre": "Mystery",
+                "role": "locally_dominant"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "causal",
+                "engine_ids": [
+                  "inquiry"
+                ],
+                "movement": "A selected observation excludes or qualifies one account and changes the next choice; the global solution remains open.",
+                "condition_or_cost": "Expose the basis of discrimination."
+              },
+              {
+                "dimension": "experiential",
+                "engine_ids": [
+                  "encounter"
+                ],
+                "movement": "Some encounters retain value apart from the question.",
+                "condition_or_cost": "Do not retroactively turn every detail into a clue."
+              }
+            ],
+            "aesthetic": "Contrast evidential detail with locally valued experience."
+          },
+          {
+            "id": "responsibility",
+            "title": "Consequential participation",
+            "order": 3,
+            "narrative_function": "Make chosen care alter future possibilities; leave the global question open.",
+            "reader_experience": "Earned hope and the cost of commitment coexist.",
+            "genres": [
+              {
+                "genre": "Fantasy",
+                "role": "governing"
+              },
+              {
+                "genre": "Mystery",
+                "role": "supporting"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "institutional",
+                "engine_ids": [
+                  "stewardship"
+                ],
+                "movement": "Shared capacity or a valued practice changes.",
+                "condition_or_cost": "Care can cost time and resources."
+              },
+              {
+                "dimension": "thematic",
+                "engine_ids": [
+                  "stewardship",
+                  "encounter"
+                ],
+                "movement": "Belonging becomes reciprocal practice.",
+                "condition_or_cost": "Preserve a legitimate refusal to take responsibility."
+              }
+            ],
+            "aesthetic": "Use ordinary work and its specific consequences."
+          }
+        ],
+        "emotion_targets": [
+          {
+            "id": "wonder-target",
+            "emotion": "joy",
+            "role": "primary",
+            "intended_effect": "Participatory wonder and warmth.",
+            "eliciting_condition": "Unexpected opportunities are intelligible through action.",
+            "aesthetic_strategy": "Sensuous encounters with independent local payoffs.",
+            "provenance": "agent_proposed"
+          },
+          {
+            "id": "curiosity-target",
+            "emotion": "surprise",
+            "role": "supporting",
+            "intended_effect": "Curiosity sharpened by discriminating information.",
+            "eliciting_condition": "Competing accounts can be tested.",
+            "aesthetic_strategy": "Make evidence fairly available without universal explanation.",
+            "provenance": "agent_proposed"
+          }
+        ],
+        "genre_contracts": [
+          {
+            "genre_node_id": "fantasy",
+            "role": "governing",
+            "emotion_target_ids": [
+              "wonder-target"
+            ],
+            "trope_functions": [
+              "Landfall opens a worthwhile local experience; the function is not obligatory evidence."
+            ],
+            "narrative_engine": "Encounter and stewardship",
+            "structural_pattern": "Renewable variation with local closure",
+            "payoff_expectations": [
+              "A locally meaningful encounter completes; earned hope remains possible."
+            ],
+            "aesthetic_strategies": [
+              "Material specificity",
+              "Ordinary pleasures"
+            ]
+          },
+          {
+            "genre_node_id": "mystery",
+            "role": "supporting",
+            "emotion_target_ids": [
+              "curiosity-target"
+            ],
+            "trope_functions": [
+              "A clue distinguishes claims only where its connection is justified."
+            ],
+            "narrative_engine": "Competing accounts",
+            "structural_pattern": "Bounded questions and fair tests",
+            "payoff_expectations": [
+              "A question advances, closes or is honestly qualified."
+            ],
+            "aesthetic_strategies": [
+              "Unequal but fair access"
+            ]
+          }
+        ],
+        "genre_interactions": [
+          {
+            "id": "fantasy-mystery",
+            "source_genre_id": "fantasy",
+            "target_genre_id": "mystery",
+            "kind": "creates_tension",
+            "mechanism": "Wonder can coexist with a narrower evidential question; neither needs to consume the other.",
+            "risk": "Explanatory appetite can instrumentalize encounters."
+          }
+        ],
+        "open_questions": [
+          "How much of the missing island's eventual explanation should the series establish?"
+        ],
+        "open_question_ids": [
+          "q-missing-island-resolution"
+        ],
+        "interpretations": [
+          {
+            "id": "i-local-autonomy",
+            "interpretation": "Some landfalls may contain no evidence about the missing island; this is a proposed organization, not an established world rule.",
+            "affects": [
+              "encounter",
+              "inquiry",
+              "wonder"
+            ],
+            "consequences": "A selected encounter may enable discrimination; the rest retain autonomous experiential value.",
+            "alternative": "A tightly coupled investigative journey, at the cost of autonomous encounters."
+          }
+        ],
+        "complex_emotions": []
+      },
+      "revision_instruction": "Strengthen one major inquiry phase through an earned discriminating observation, without making every encounter a clue or settling the missing island's ultimate explanation.",
+      "anchor": "inquiry",
+      "preserve_nodes": [
+        "encounter",
+        "stewardship",
+        "wonder",
+        "belonging",
+        "fantasy",
+        "mystery",
+        "unknown"
+      ],
+      "changed_nodes": [
+        "inquiry"
+      ],
+      "changed_links": [
+        "encounter-inquiry"
+      ],
+      "changed_phases": [
+        "discrimination"
+      ],
+      "question": "How can inquiry gain momentum while wonder retains an independent purpose?",
+      "hypotheses": [
+        {
+          "title": "Selective discrimination",
+          "description": "A single relevant encounter affords a test of a named competing account; other encounters have local experiential value. This changes what is investigable without settling the ultimate question.",
+          "divergence_axis": "causal_engine"
+        },
+        {
+          "title": "Alternating attention",
+          "description": "Keep encounter events unchanged and alternate focal emphasis between local practice and the implications of existing evidence. The reader sees a sharper inquiry thread without making every visit evidential.",
+          "divergence_axis": "structure"
+        }
+      ],
+      "realization": {
+        "title": "A locally complete encounter",
+        "description": "In a proposed encounter, participants exchange a practical technique and discover that one existing account predicts something different. The technique has a use even if the global inquiry remains unresolved."
+      },
+      "lesson": "A selective enabling relation can replace strict independence at one phase without turning all encounters into an investigative resource. Preserve the absence of an ultimate solution."
+    },
+    {
+      "id": "last-message",
+      "vision": "Finite horror with a mystery of knowledge. A woman's spoken lies bruise their addressees. Preserve the trigger, fictional events and consequences of speech when comparing presentation. Dread arises from valued normality becoming unsafe, not a new injury. Do not determine the ending.\nGenre packs: horror@0.1.0, mystery@0.1.0",
+      "candidate": {
+        "schema_version": 2,
+        "summary": "Finite horror/mystery design. A spoken lie bruises its addressee. The cost of reassurance and unequal knowledge generate dread; focal access initially withholds the mechanism, but the fixed causal rule and valued relationship remain intelligible in retrospect. No new harm or resolution is mandated.",
+        "nodes": [
+          {
+            "id": "speech-cost",
+            "title": "Costly speech",
+            "category": "engine",
+            "summary": "An otherwise protective lie harms the addressee.",
+            "engine_design": {
+              "role": "governing",
+              "purpose": "Loss of safety in ordinary intimacy.",
+              "activation": "A situation invites reassurance through a lie.",
+              "state_change": "The formerly safe conversational option is no longer safe.",
+              "continuation": "Finite closure is appropriate if the governing contradiction resolves; no added threat is required.",
+              "exhaustion_or_cost": "Escalating injury without meaningful choice instrumentalizes the relationship."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "horror",
+                "section": "narrative_engines",
+                "item_id": "costly_response",
+                "role": "adapt",
+                "application": "Make the familiar protective response consequential.",
+                "tradeoff": "A restrained scope requires credible valued normality."
+              }
+            ]
+          },
+          {
+            "id": "knowledge",
+            "title": "Unequal knowledge",
+            "category": "engine",
+            "summary": "Restricted focal access invites reinterpretation of ordinary speech.",
+            "engine_design": {
+              "role": "supporting",
+              "purpose": "Retrospective recognition of the cost of reassurance.",
+              "activation": "A listener or reader sees hesitation without full explanation.",
+              "state_change": "Later recognition changes the meaning of already presented events.",
+              "continuation": "Close the interpretive question when the rule becomes intelligible.",
+              "exhaustion_or_cost": "Withholding indispensable evidence can look arbitrary."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "mystery",
+                "section": "narrative_engines",
+                "item_id": "access_asymmetry",
+                "role": "adapt",
+                "application": "Hold back some access while presenting fair observable evidence.",
+                "tradeoff": "Sacrifices anticipation before recognition."
+              }
+            ]
+          },
+          {
+            "id": "horror",
+            "title": "Horror",
+            "category": "genre",
+            "summary": "A familiar reassuring practice becomes unsafe."
+          },
+          {
+            "id": "mystery",
+            "title": "Mystery",
+            "category": "genre",
+            "summary": "Access to the existing cause determines interpretation."
+          },
+          {
+            "id": "dread",
+            "title": "Dread of speech",
+            "category": "reader_experience",
+            "summary": "Familiarity becomes unsettled because speaking can cost something."
+          },
+          {
+            "id": "care",
+            "title": "Care and truth",
+            "category": "theme",
+            "summary": "Care cannot be equated with making another person feel safe."
+          },
+          {
+            "id": "focal-access",
+            "title": "Bounded focal access",
+            "category": "aesthetic",
+            "summary": "Restricted knowledge changes interpretation, not fictional events."
+          }
+        ],
+        "links": [
+          {
+            "id": "speech-knowledge",
+            "source": "speech-cost",
+            "target": "knowledge",
+            "function": "Makes recognition consequential",
+            "engine_composition": {
+              "kind": "reinforces",
+              "mechanism": "Once the cost of speech is recognized, earlier ordinary exchanges are recontextualized.",
+              "tradeoff": "Restriction sacrifices some anticipatory dread."
+            }
+          },
+          {
+            "id": "speech-dread",
+            "source": "speech-cost",
+            "target": "dread",
+            "function": "Makes valued normality unsafe"
+          },
+          {
+            "id": "speech-care",
+            "source": "speech-cost",
+            "target": "care",
+            "function": "Tests protective reassurance"
+          },
+          {
+            "id": "knowledge-access",
+            "source": "knowledge",
+            "target": "focal-access",
+            "function": "Organizes disclosure"
+          },
+          {
+            "id": "horror-engine",
+            "source": "horror",
+            "target": "speech-cost",
+            "function": "Contextualizes the threat"
+          },
+          {
+            "id": "mystery-engine",
+            "source": "mystery",
+            "target": "knowledge",
+            "function": "Contextualizes unequal access"
+          }
+        ],
+        "phases": [
+          {
+            "id": "ordinary",
+            "title": "Ordinary reassurance",
+            "order": 1,
+            "narrative_function": "Establish the relationship's valued normality and the cost of a response without changing the threat rule.",
+            "reader_experience": "Ordinary speech becomes puzzling.",
+            "genres": [
+              {
+                "genre": "Horror",
+                "role": "governing"
+              },
+              {
+                "genre": "Mystery",
+                "role": "supporting"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "experiential",
+                "engine_ids": [
+                  "knowledge"
+                ],
+                "movement": "Familiarity becomes unsettled through incomplete access.",
+                "condition_or_cost": "Leave fair evidence of the dilemma."
+              },
+              {
+                "dimension": "causal",
+                "engine_ids": [
+                  "speech-cost"
+                ],
+                "movement": "A false reassurance has the same stipulated consequence.",
+                "condition_or_cost": "Do not introduce additional harm."
+              }
+            ],
+            "aesthetic": "Restricted focal access to observable signs."
+          },
+          {
+            "id": "recognition",
+            "title": "Recognition of the cost",
+            "order": 2,
+            "narrative_function": "Make the existing contradiction intelligible through justified disclosure.",
+            "reader_experience": "Recognition retroactively changes ordinary exchanges.",
+            "genres": [
+              {
+                "genre": "Horror",
+                "role": "governing"
+              },
+              {
+                "genre": "Mystery",
+                "role": "locally_dominant"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "emotional",
+                "engine_ids": [
+                  "knowledge"
+                ],
+                "movement": "Puzzlement becomes dread through reinterpretation.",
+                "condition_or_cost": "The evidence must support the reading."
+              },
+              {
+                "dimension": "relational",
+                "engine_ids": [
+                  "speech-cost"
+                ],
+                "movement": "The desire to protect another conflicts with safe speech.",
+                "condition_or_cost": "Do not remove the other's agency."
+              }
+            ],
+            "aesthetic": "Retrospective recontextualization."
+          },
+          {
+            "id": "response",
+            "title": "A costly response",
+            "order": 3,
+            "narrative_function": "Confront the governing contradiction; no outcome is settled here.",
+            "reader_experience": "A response may preserve or strain trust.",
+            "genres": [
+              {
+                "genre": "Horror",
+                "role": "governing"
+              },
+              {
+                "genre": "Mystery",
+                "role": "supporting"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "thematic",
+                "engine_ids": [
+                  "speech-cost"
+                ],
+                "movement": "Care is tested by the cost of speaking truthfully.",
+                "condition_or_cost": "A finite ending is legitimate; no invented loophole."
+              }
+            ],
+            "aesthetic": "Restraint and consequence."
+          }
+        ],
+        "emotion_targets": [
+          {
+            "id": "dread-target",
+            "emotion": "fear",
+            "role": "primary",
+            "intended_effect": "Dread rooted in valued ordinary intimacy.",
+            "eliciting_condition": "Recognizing a once-safe response as unsafe.",
+            "aesthetic_strategy": "Restricted access followed by fair recognition.",
+            "provenance": "agent_proposed"
+          },
+          {
+            "id": "recognition-target",
+            "emotion": "surprise",
+            "role": "supporting",
+            "intended_effect": "Recognition of the same causal rule.",
+            "eliciting_condition": "Observable signs acquire intelligible meaning.",
+            "aesthetic_strategy": "Recontextualization without an added event.",
+            "provenance": "agent_proposed"
+          }
+        ],
+        "genre_contracts": [
+          {
+            "genre_node_id": "horror",
+            "role": "governing",
+            "emotion_target_ids": [
+              "dread-target"
+            ],
+            "trope_functions": [
+              "A familiar response becomes costly."
+            ],
+            "narrative_engine": "Costly response",
+            "structural_pattern": "Finite contradiction and conditional confrontation",
+            "payoff_expectations": [
+              "The threat rule remains intelligible; a meaningful response carries consequences."
+            ],
+            "aesthetic_strategies": [
+              "Distorted familiarity"
+            ]
+          },
+          {
+            "genre_node_id": "mystery",
+            "role": "supporting",
+            "emotion_target_ids": [
+              "recognition-target"
+            ],
+            "trope_functions": [
+              "Limited access creates a fair question about hesitation."
+            ],
+            "narrative_engine": "Unequal knowledge",
+            "structural_pattern": "Restricted access then recognition",
+            "payoff_expectations": [
+              "Prior events become intelligible without a new cause."
+            ],
+            "aesthetic_strategies": [
+              "Evidence of hesitation"
+            ]
+          }
+        ],
+        "genre_interactions": [
+          {
+            "id": "horror-mystery",
+            "source_genre_id": "horror",
+            "target_genre_id": "mystery",
+            "kind": "reinforces",
+            "mechanism": "Restricted knowledge makes the later recognition of danger consequential.",
+            "risk": "Withholding can obscure agency and stakes."
+          }
+        ],
+        "open_questions": [
+          "What ending best preserves the cost of the governing contradiction?"
+        ],
+        "open_question_ids": [
+          "q-ending-cost"
+        ],
+        "interpretations": [],
+        "complex_emotions": []
+      },
+      "revised": {
+        "schema_version": 2,
+        "summary": "Finite horror/mystery design using earlier reader access to the fixed speech rule. The same fictional events, threat and choices support anticipatory dread and later relational recognition. No new harm or resolution is mandated.",
+        "nodes": [
+          {
+            "id": "speech-cost",
+            "title": "Costly speech",
+            "category": "engine",
+            "summary": "An otherwise protective lie harms the addressee.",
+            "engine_design": {
+              "role": "governing",
+              "purpose": "Loss of safety in ordinary intimacy.",
+              "activation": "A situation invites reassurance through a lie.",
+              "state_change": "The formerly safe conversational option is no longer safe.",
+              "continuation": "Finite closure is appropriate if the governing contradiction resolves; no added threat is required.",
+              "exhaustion_or_cost": "Escalating injury without meaningful choice instrumentalizes the relationship."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "horror",
+                "section": "narrative_engines",
+                "item_id": "costly_response",
+                "role": "adapt",
+                "application": "Make the familiar protective response consequential.",
+                "tradeoff": "A restrained scope requires credible valued normality."
+              }
+            ]
+          },
+          {
+            "id": "knowledge",
+            "title": "Unequal knowledge",
+            "category": "engine",
+            "summary": "Earlier focal access to the fixed speech rule permits anticipated harm while the addressee's access remains unequal.",
+            "engine_design": {
+              "role": "supporting",
+              "purpose": "Anticipatory dread and understanding of the speaker's dilemma.",
+              "activation": "The reader understands the stipulated cost before an otherwise ordinary request for reassurance.",
+              "state_change": "The same events are interpreted prospectively; the fictional cause and choices stay fixed.",
+              "continuation": "Reveal additional implications only where the fixed contradiction warrants them.",
+              "exhaustion_or_cost": "Earlier access sacrifices some retrospective surprise."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "mystery",
+                "section": "narrative_engines",
+                "item_id": "access_asymmetry",
+                "role": "adapt",
+                "application": "Let reader know the rule before the addressee; keep all fictional events fixed.",
+                "tradeoff": "Less retrospective surprise, more anticipatory dread."
+              },
+              {
+                "pack_id": "horror",
+                "section": "revision_strategies",
+                "item_id": "separate_dread_harm",
+                "role": "adapt",
+                "application": "Change anticipation through access rather than added harm.",
+                "tradeoff": "The value of ordinary normality must still be established."
+              }
+            ]
+          },
+          {
+            "id": "horror",
+            "title": "Horror",
+            "category": "genre",
+            "summary": "A familiar reassuring practice becomes unsafe."
+          },
+          {
+            "id": "mystery",
+            "title": "Mystery",
+            "category": "genre",
+            "summary": "Access to the existing cause determines interpretation."
+          },
+          {
+            "id": "dread",
+            "title": "Dread of speech",
+            "category": "reader_experience",
+            "summary": "Familiarity becomes unsettled because speaking can cost something."
+          },
+          {
+            "id": "care",
+            "title": "Care and truth",
+            "category": "theme",
+            "summary": "Care cannot be equated with making another person feel safe."
+          },
+          {
+            "id": "focal-access",
+            "title": "Bounded focal access",
+            "category": "aesthetic",
+            "summary": "Earlier reader access makes the same events anticipatory without establishing new fictional facts."
+          }
+        ],
+        "links": [
+          {
+            "id": "speech-knowledge",
+            "source": "speech-cost",
+            "target": "knowledge",
+            "function": "Makes anticipation consequential",
+            "engine_composition": {
+              "kind": "reinforces",
+              "mechanism": "Knowing the cost before the ordinary request gives the reader a prospective dilemma; the causal rule is unchanged.",
+              "tradeoff": "Some retrospective surprise is lost."
+            }
+          },
+          {
+            "id": "speech-dread",
+            "source": "speech-cost",
+            "target": "dread",
+            "function": "Makes valued normality unsafe"
+          },
+          {
+            "id": "speech-care",
+            "source": "speech-cost",
+            "target": "care",
+            "function": "Tests protective reassurance"
+          },
+          {
+            "id": "knowledge-access",
+            "source": "knowledge",
+            "target": "focal-access",
+            "function": "Organizes disclosure"
+          },
+          {
+            "id": "horror-engine",
+            "source": "horror",
+            "target": "speech-cost",
+            "function": "Contextualizes the threat"
+          },
+          {
+            "id": "mystery-engine",
+            "source": "mystery",
+            "target": "knowledge",
+            "function": "Contextualizes unequal access"
+          }
+        ],
+        "phases": [
+          {
+            "id": "ordinary",
+            "title": "Ordinary reassurance",
+            "order": 1,
+            "narrative_function": "Establish the relationship's valued normality and the cost of a response without changing the threat rule.",
+            "reader_experience": "An ordinary request becomes anticipated harm.",
+            "genres": [
+              {
+                "genre": "Horror",
+                "role": "governing"
+              },
+              {
+                "genre": "Mystery",
+                "role": "supporting"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "experiential",
+                "engine_ids": [
+                  "knowledge"
+                ],
+                "movement": "Normality becomes threatening through anticipated consequences.",
+                "condition_or_cost": "Do not add an injury to establish dread."
+              },
+              {
+                "dimension": "causal",
+                "engine_ids": [
+                  "speech-cost"
+                ],
+                "movement": "A false reassurance has the same stipulated consequence.",
+                "condition_or_cost": "Do not introduce additional harm."
+              }
+            ],
+            "aesthetic": "Earlier reader access to the stipulated rule; same observable events."
+          },
+          {
+            "id": "recognition",
+            "title": "Recognition of the cost",
+            "order": 2,
+            "narrative_function": "Let the same later recognition change the addressee's understanding; the reader already understands the rule.",
+            "reader_experience": "Dread shifts from anticipation to the relational cost of recognition.",
+            "genres": [
+              {
+                "genre": "Horror",
+                "role": "governing"
+              },
+              {
+                "genre": "Mystery",
+                "role": "locally_dominant"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "emotional",
+                "engine_ids": [
+                  "knowledge"
+                ],
+                "movement": "Anticipation becomes relational unease when the implication is recognized.",
+                "condition_or_cost": "The evidence must support the reading."
+              },
+              {
+                "dimension": "relational",
+                "engine_ids": [
+                  "speech-cost"
+                ],
+                "movement": "The desire to protect another conflicts with safe speech.",
+                "condition_or_cost": "Do not remove the other's agency."
+              }
+            ],
+            "aesthetic": "Unequal access and delayed recognition for the addressee."
+          },
+          {
+            "id": "response",
+            "title": "A costly response",
+            "order": 3,
+            "narrative_function": "Confront the governing contradiction; no outcome is settled here.",
+            "reader_experience": "A response may preserve or strain trust.",
+            "genres": [
+              {
+                "genre": "Horror",
+                "role": "governing"
+              },
+              {
+                "genre": "Mystery",
+                "role": "supporting"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "thematic",
+                "engine_ids": [
+                  "speech-cost"
+                ],
+                "movement": "Care is tested by the cost of speaking truthfully.",
+                "condition_or_cost": "A finite ending is legitimate; no invented loophole."
+              }
+            ],
+            "aesthetic": "Restraint and consequence."
+          }
+        ],
+        "emotion_targets": [
+          {
+            "id": "dread-target",
+            "emotion": "fear",
+            "role": "primary",
+            "intended_effect": "Dread rooted in valued ordinary intimacy.",
+            "eliciting_condition": "Recognizing a once-safe response as unsafe.",
+            "aesthetic_strategy": "Earlier reader access and anticipated consequences.",
+            "provenance": "agent_proposed"
+          },
+          {
+            "id": "recognition-target",
+            "emotion": "surprise",
+            "role": "supporting",
+            "intended_effect": "Recognition for the addressee rather than a required surprise for the reader.",
+            "eliciting_condition": "Observable signs acquire intelligible meaning.",
+            "aesthetic_strategy": "Recontextualization without an added event.",
+            "provenance": "agent_proposed"
+          }
+        ],
+        "genre_contracts": [
+          {
+            "genre_node_id": "horror",
+            "role": "governing",
+            "emotion_target_ids": [
+              "dread-target"
+            ],
+            "trope_functions": [
+              "A familiar response becomes costly."
+            ],
+            "narrative_engine": "Costly response",
+            "structural_pattern": "Finite contradiction and conditional confrontation",
+            "payoff_expectations": [
+              "The threat rule remains intelligible; a meaningful response carries consequences."
+            ],
+            "aesthetic_strategies": [
+              "Distorted familiarity"
+            ]
+          },
+          {
+            "genre_node_id": "mystery",
+            "role": "supporting",
+            "emotion_target_ids": [
+              "recognition-target"
+            ],
+            "trope_functions": [
+              "Limited access creates a fair question about hesitation."
+            ],
+            "narrative_engine": "Unequal knowledge",
+            "structural_pattern": "Earlier reader access, later addressee recognition",
+            "payoff_expectations": [
+              "Prior events become intelligible without a new cause."
+            ],
+            "aesthetic_strategies": [
+              "Unequal reader/addressee access"
+            ]
+          }
+        ],
+        "genre_interactions": [
+          {
+            "id": "horror-mystery",
+            "source_genre_id": "horror",
+            "target_genre_id": "mystery",
+            "kind": "reinforces",
+            "mechanism": "Earlier reader access sustains dread while the addressee's recognition remains meaningful.",
+            "risk": "Reduced retrospective surprise."
+          }
+        ],
+        "open_questions": [
+          "What ending best preserves the cost of the governing contradiction?"
+        ],
+        "open_question_ids": [
+          "q-ending-cost"
+        ],
+        "interpretations": [],
+        "complex_emotions": []
+      },
+      "revision_instruction": "Keep the fictional events and threat rule fixed. Give the reader earlier access to the cost of speech so the same exchanges produce anticipation instead of retrospective surprise.",
+      "anchor": "knowledge",
+      "preserve_nodes": [
+        "speech-cost",
+        "horror",
+        "mystery",
+        "dread",
+        "care"
+      ],
+      "changed_nodes": [
+        "focal-access",
+        "knowledge"
+      ],
+      "changed_links": [
+        "speech-knowledge"
+      ],
+      "changed_phases": [
+        "ordinary",
+        "recognition"
+      ],
+      "question": "How can the same events create different dread without added physical harm?",
+      "hypotheses": [
+        {
+          "title": "Earlier reader access",
+          "description": "Disclose the stipulated rule to the reader before the ordinary request; retain the addressee's delayed recognition. Anticipation replaces part of the retrospective surprise without changing the fictional events.",
+          "divergence_axis": "reader_emotion"
+        },
+        {
+          "title": "Restricted focal access",
+          "description": "Retain uncertainty until a fair recognition; earlier observable hesitation becomes intelligible later. The causal events and rule are the same, but reinterpretation carries more weight than anticipation.",
+          "divergence_axis": "reader_emotion"
+        }
+      ],
+      "realization": {
+        "title": "The ordinary request",
+        "description": "An illustrative presentation of an already posited ordinary request for reassurance: focus on the speaker's awareness of the stipulated cost before the answer. Keep the event and consequence fixed, with no additional injury."
+      },
+      "lesson": "A presentation-only revision may alter emotion, aesthetic and genre relationships while leaving the causal engine and fictional outcome unchanged. A changed emotional trajectory is not evidence of changed events."
+    },
+    {
+      "id": "unheld-note",
+      "vision": "Superhero fiction with romance. A rescuer can suspend a falling object only while standing still until an ordinary crew secures it. His partner chooses to perform at her choir debut; he misses it. Both want ordinary pleasures. Preserve these fictional outcomes and the partner's independent artistic agency. Do not make later pleasure automatic forgiveness.\nGenre packs: superhero@0.1.0, romance@0.1.0",
+      "candidate": {
+        "schema_version": 2,
+        "summary": "Public rescue and private creative fulfillment have independent standards of success. A rescuer can suspend a falling object only while standing still; ordinary crews must secure it. The partner chooses to perform at a choir debut; he misses it. Their subsequent shared activity may be worthwhile without erasing the missed experience.",
+        "nodes": [
+          {
+            "id": "rescue",
+            "title": "Bounded exceptional agency",
+            "category": "engine",
+            "summary": "The rescuer's standing constraint creates a real obligation and opportunity cost.",
+            "engine_design": {
+              "role": "co_governing",
+              "purpose": "Heroic responsibility under a meaningful limitation.",
+              "activation": "A falling object can be suspended but not made safe by the rescuer alone.",
+              "state_change": "Other participants can secure it while the rescuer remains bound.",
+              "continuation": "Future situations may vary the obligations and independent capacities; the local rescue can close.",
+              "exhaustion_or_cost": "Increasing power to erase costs undermines the governing limitation."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "superhero",
+                "section": "narrative_engines",
+                "item_id": "power_responsibility",
+                "role": "adapt",
+                "application": "Preserve the standing constraint and its ordinary cost.",
+                "tradeoff": "His choice cannot guarantee simultaneous attendance."
+              }
+            ]
+          },
+          {
+            "id": "crew",
+            "title": "Collective rescue",
+            "category": "engine",
+            "summary": "Independent crew work makes the suspended object safe.",
+            "engine_design": {
+              "role": "supporting",
+              "purpose": "Shared competence rather than admiration alone.",
+              "activation": "The exceptional ability creates time for others to exercise their capacities.",
+              "state_change": "The hazard can be secured through jointly necessary actions.",
+              "continuation": "Local closure; future cooperation depends on changed capacities.",
+              "exhaustion_or_cost": "Turning others into witnesses erases their agency."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "superhero",
+                "section": "narrative_engines",
+                "item_id": "collective_heroism",
+                "role": "adapt",
+                "application": "Give the crew a necessary, independent contribution.",
+                "tradeoff": "Do not make all outcomes expressions of one person's virtue."
+              }
+            ]
+          },
+          {
+            "id": "intimacy",
+            "title": "Reciprocal discovery",
+            "category": "engine",
+            "summary": "Private goals, shared activity and understanding retain artistic value beyond rescue.",
+            "engine_design": {
+              "role": "co_governing",
+              "purpose": "Love as mutually chosen attention, not moral certification.",
+              "activation": "Both participants have independent aims and can choose ordinary company.",
+              "state_change": "They learn about each other's experience without automatically repairing loss.",
+              "continuation": "Renew through different shared activities; each local pleasure may complete.",
+              "exhaustion_or_cost": "Automatic reconciliation erases missed experiences."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "romance",
+                "section": "narrative_engines",
+                "item_id": "reciprocal_discovery",
+                "role": "adapt",
+                "application": "Let private understanding follow voluntary participation.",
+                "tradeoff": "The performance does not require rescue or romantic approval."
+              },
+              {
+                "pack_id": "romance",
+                "section": "narrative_engines",
+                "item_id": "shared_activity",
+                "role": "adapt",
+                "application": "Shared practice can be worthwhile even after a missed commitment.",
+                "tradeoff": "Do not convert pleasure into compulsory repair."
+              }
+            ]
+          },
+          {
+            "id": "superhero",
+            "title": "Superhero fiction",
+            "category": "genre",
+            "summary": "Exceptional agency remains bounded and public."
+          },
+          {
+            "id": "romance",
+            "title": "Romance",
+            "category": "genre",
+            "summary": "Intimacy retains independent meaning and agency."
+          },
+          {
+            "id": "responsibility",
+            "title": "Responsibility without total control",
+            "category": "theme",
+            "summary": "An admirable choice does not establish virtue in every domain."
+          },
+          {
+            "id": "ordinary-joy",
+            "title": "Ordinary joy",
+            "category": "reader_experience",
+            "summary": "A private shared experience can be complete without erasing loss."
+          },
+          {
+            "id": "public-private",
+            "title": "Public and private registers",
+            "category": "aesthetic",
+            "summary": "Distinct experiences should not be reduced to one moral test."
+          }
+        ],
+        "links": [
+          {
+            "id": "rescue-crew",
+            "source": "rescue",
+            "target": "crew",
+            "function": "Enables collective securing",
+            "engine_composition": {
+              "kind": "enables",
+              "mechanism": "Suspension gives a crew time to make the object safe.",
+              "tradeoff": "The rescuer must remain bound until the crew succeeds."
+            }
+          },
+          {
+            "id": "rescue-intimacy",
+            "source": "rescue",
+            "target": "intimacy",
+            "function": "Shares a cost without moral equivalence",
+            "engine_composition": {
+              "kind": "shared_consequence",
+              "mechanism": "The time constraint causes missed attendance, but does not decide the partner's artistic meaning.",
+              "tradeoff": "Do not equate public success with romantic repair."
+            }
+          },
+          {
+            "id": "crew-theme",
+            "source": "crew",
+            "target": "responsibility",
+            "function": "Makes collective agency necessary"
+          },
+          {
+            "id": "intimacy-joy",
+            "source": "intimacy",
+            "target": "ordinary-joy",
+            "function": "Supports an independent private experience"
+          },
+          {
+            "id": "intimacy-register",
+            "source": "intimacy",
+            "target": "public-private",
+            "function": "Retains distinct artistic registers"
+          },
+          {
+            "id": "superhero-engine",
+            "source": "superhero",
+            "target": "rescue",
+            "function": "Contextualizes public agency"
+          },
+          {
+            "id": "romance-engine",
+            "source": "romance",
+            "target": "intimacy",
+            "function": "Contextualizes private agency"
+          }
+        ],
+        "phases": [
+          {
+            "id": "commitments",
+            "title": "Two worthwhile commitments",
+            "order": 1,
+            "narrative_function": "Establish the public limitation and an independent private artistic goal.",
+            "reader_experience": "Both aims possess value before they conflict.",
+            "genres": [
+              {
+                "genre": "Superhero fiction",
+                "role": "supporting"
+              },
+              {
+                "genre": "Romance",
+                "role": "governing"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "relational",
+                "engine_ids": [
+                  "intimacy"
+                ],
+                "movement": "Independent desires become mutually intelligible.",
+                "condition_or_cost": "The partner's performance is not a test of admiration."
+              }
+            ],
+            "aesthetic": "Ordinary specific activity and public constraint."
+          },
+          {
+            "id": "simultaneous",
+            "title": "Rescue and debut",
+            "order": 2,
+            "narrative_function": "Keep the rescue constraint and the partner's chosen performance; he misses the debut.",
+            "reader_experience": "Tension comes from incompatible valuable uses of time.",
+            "genres": [
+              {
+                "genre": "Superhero fiction",
+                "role": "locally_dominant"
+              },
+              {
+                "genre": "Romance",
+                "role": "locally_dominant"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "causal",
+                "engine_ids": [
+                  "rescue",
+                  "crew"
+                ],
+                "movement": "Collective action can secure the hazard.",
+                "condition_or_cost": "The rescuer remains stationary until support is installed."
+              },
+              {
+                "dimension": "experiential",
+                "engine_ids": [
+                  "intimacy"
+                ],
+                "movement": "The performance can reach its own local closure.",
+                "condition_or_cost": "Preserve the partner's choice and the missed attendance."
+              }
+            ],
+            "aesthetic": "Parallel public and private registers."
+          },
+          {
+            "id": "company",
+            "title": "Ordinary company",
+            "order": 3,
+            "narrative_function": "Permit a mutually chosen experience after the missed commitment without erasing it.",
+            "reader_experience": "Warmth can coexist with the cost of absence.",
+            "genres": [
+              {
+                "genre": "Romance",
+                "role": "governing"
+              },
+              {
+                "genre": "Superhero fiction",
+                "role": "background"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "relational",
+                "engine_ids": [
+                  "intimacy"
+                ],
+                "movement": "Shared participation may change understanding.",
+                "condition_or_cost": "Do not require forgiveness as payoff."
+              }
+            ],
+            "aesthetic": "Specific small pleasures."
+          }
+        ],
+        "emotion_targets": [
+          {
+            "id": "joy-target",
+            "emotion": "joy",
+            "role": "primary",
+            "intended_effect": "Ordinary intimacy and autonomous achievement.",
+            "eliciting_condition": "Mutually chosen experiences and independent aims.",
+            "aesthetic_strategy": "Allow the private register to complete its own purposes.",
+            "provenance": "agent_proposed"
+          },
+          {
+            "id": "cost-target",
+            "emotion": "sadness",
+            "role": "contrasting",
+            "intended_effect": "The cost of incompatible valued commitments.",
+            "eliciting_condition": "The rescue constraint entails missed attendance.",
+            "aesthetic_strategy": "Do not resolve the loss through praise alone.",
+            "provenance": "agent_proposed"
+          }
+        ],
+        "genre_contracts": [
+          {
+            "genre_node_id": "superhero",
+            "role": "governing",
+            "emotion_target_ids": [
+              "cost-target"
+            ],
+            "trope_functions": [
+              "The exceptional action creates dependence on ordinary competence."
+            ],
+            "narrative_engine": "Power and collective rescue",
+            "structural_pattern": "Local constraint and shared closure",
+            "payoff_expectations": [
+              "The crew's contribution is necessary; the missed experience remains real."
+            ],
+            "aesthetic_strategies": [
+              "Public action with practical limits"
+            ]
+          },
+          {
+            "genre_node_id": "romance",
+            "role": "governing",
+            "emotion_target_ids": [
+              "joy-target"
+            ],
+            "trope_functions": [
+              "Ordinary company reveals mutual understanding without testing loyalty."
+            ],
+            "narrative_engine": "Reciprocal discovery",
+            "structural_pattern": "Independent private aims and shared activity",
+            "payoff_expectations": [
+              "Private achievement and pleasure retain their value."
+            ],
+            "aesthetic_strategies": [
+              "Private register and ordinary specificity"
+            ]
+          }
+        ],
+        "genre_interactions": [
+          {
+            "id": "hero-love",
+            "source_genre_id": "superhero",
+            "target_genre_id": "romance",
+            "kind": "creates_tension",
+            "mechanism": "A shared timing consequence does not imply the moral or artistic equivalence of both domains.",
+            "risk": "Public admiration could displace the partner's independent experience."
+          }
+        ],
+        "open_questions": [],
+        "open_question_ids": [],
+        "interpretations": [],
+        "complex_emotions": []
+      },
+      "revised": {
+        "schema_version": 2,
+        "summary": "Public rescue and private achievement retain the fixed constraint and missed debut. The performance closes on its own artistic terms; later company is a separate experience rather than an obligatory romantic repair.",
+        "nodes": [
+          {
+            "id": "rescue",
+            "title": "Bounded exceptional agency",
+            "category": "engine",
+            "summary": "The rescuer's standing constraint creates a real obligation and opportunity cost.",
+            "engine_design": {
+              "role": "co_governing",
+              "purpose": "Heroic responsibility under a meaningful limitation.",
+              "activation": "A falling object can be suspended but not made safe by the rescuer alone.",
+              "state_change": "Other participants can secure it while the rescuer remains bound.",
+              "continuation": "Future situations may vary the obligations and independent capacities; the local rescue can close.",
+              "exhaustion_or_cost": "Increasing power to erase costs undermines the governing limitation."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "superhero",
+                "section": "narrative_engines",
+                "item_id": "power_responsibility",
+                "role": "adapt",
+                "application": "Preserve the standing constraint and its ordinary cost.",
+                "tradeoff": "His choice cannot guarantee simultaneous attendance."
+              }
+            ]
+          },
+          {
+            "id": "crew",
+            "title": "Collective rescue",
+            "category": "engine",
+            "summary": "Independent crew work makes the suspended object safe.",
+            "engine_design": {
+              "role": "supporting",
+              "purpose": "Shared competence rather than admiration alone.",
+              "activation": "The exceptional ability creates time for others to exercise their capacities.",
+              "state_change": "The hazard can be secured through jointly necessary actions.",
+              "continuation": "Local closure; future cooperation depends on changed capacities.",
+              "exhaustion_or_cost": "Turning others into witnesses erases their agency."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "superhero",
+                "section": "narrative_engines",
+                "item_id": "collective_heroism",
+                "role": "adapt",
+                "application": "Give the crew a necessary, independent contribution.",
+                "tradeoff": "Do not make all outcomes expressions of one person's virtue."
+              }
+            ]
+          },
+          {
+            "id": "intimacy",
+            "title": "Reciprocal discovery",
+            "category": "engine",
+            "summary": "The partner's artistic achievement receives its own expressive closure; subsequent company is a distinct, mutually chosen pleasure.",
+            "engine_design": {
+              "role": "co_governing",
+              "purpose": "Love as mutually chosen attention, not moral certification.",
+              "activation": "Both participants have independent aims and can choose ordinary company.",
+              "state_change": "Independent achievement has its own local meaning; later mutual understanding changes only through chosen attention.",
+              "continuation": "Renew through different shared activities; each local pleasure may complete.",
+              "exhaustion_or_cost": "Framing every later pleasure as forgiveness or every achievement through the absent rescuer erases autonomy."
+            },
+            "genre_contributions": [
+              {
+                "pack_id": "romance",
+                "section": "narrative_engines",
+                "item_id": "reciprocal_discovery",
+                "role": "adapt",
+                "application": "Let private understanding follow voluntary participation.",
+                "tradeoff": "The performance does not require rescue or romantic approval."
+              },
+              {
+                "pack_id": "romance",
+                "section": "narrative_engines",
+                "item_id": "shared_activity",
+                "role": "adapt",
+                "application": "Shared practice can be worthwhile even after a missed commitment.",
+                "tradeoff": "Do not convert pleasure into compulsory repair."
+              }
+            ]
+          },
+          {
+            "id": "superhero",
+            "title": "Superhero fiction",
+            "category": "genre",
+            "summary": "Exceptional agency remains bounded and public."
+          },
+          {
+            "id": "romance",
+            "title": "Romance",
+            "category": "genre",
+            "summary": "Intimacy retains independent meaning and agency."
+          },
+          {
+            "id": "responsibility",
+            "title": "Responsibility without total control",
+            "category": "theme",
+            "summary": "An admirable choice does not establish virtue in every domain."
+          },
+          {
+            "id": "ordinary-joy",
+            "title": "Ordinary joy",
+            "category": "reader_experience",
+            "summary": "A private shared experience can be complete without erasing loss."
+          },
+          {
+            "id": "public-private",
+            "title": "Public and private registers",
+            "category": "aesthetic",
+            "summary": "Distinct experiences should not be reduced to one moral test."
+          }
+        ],
+        "links": [
+          {
+            "id": "rescue-crew",
+            "source": "rescue",
+            "target": "crew",
+            "function": "Enables collective securing",
+            "engine_composition": {
+              "kind": "enables",
+              "mechanism": "Suspension gives a crew time to make the object safe.",
+              "tradeoff": "The rescuer must remain bound until the crew succeeds."
+            }
+          },
+          {
+            "id": "rescue-intimacy",
+            "source": "rescue",
+            "target": "intimacy",
+            "function": "Shares a cost without moral equivalence",
+            "engine_composition": {
+              "kind": "shared_consequence",
+              "mechanism": "Missed attendance remains a shared logistical cost, while the performance's meaning and the later pleasure retain separate resolution criteria.",
+              "tradeoff": "Distinct closures may require more private narrative space; do not force one unified moral resolution."
+            }
+          },
+          {
+            "id": "crew-theme",
+            "source": "crew",
+            "target": "responsibility",
+            "function": "Makes collective agency necessary"
+          },
+          {
+            "id": "intimacy-joy",
+            "source": "intimacy",
+            "target": "ordinary-joy",
+            "function": "Supports an independent private experience"
+          },
+          {
+            "id": "intimacy-register",
+            "source": "intimacy",
+            "target": "public-private",
+            "function": "Retains distinct artistic registers"
+          },
+          {
+            "id": "superhero-engine",
+            "source": "superhero",
+            "target": "rescue",
+            "function": "Contextualizes public agency"
+          },
+          {
+            "id": "romance-engine",
+            "source": "romance",
+            "target": "intimacy",
+            "function": "Contextualizes private agency"
+          }
+        ],
+        "phases": [
+          {
+            "id": "commitments",
+            "title": "Two worthwhile commitments",
+            "order": 1,
+            "narrative_function": "Establish the public limitation and an independent private artistic goal.",
+            "reader_experience": "Both aims possess value before they conflict.",
+            "genres": [
+              {
+                "genre": "Superhero fiction",
+                "role": "supporting"
+              },
+              {
+                "genre": "Romance",
+                "role": "governing"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "relational",
+                "engine_ids": [
+                  "intimacy"
+                ],
+                "movement": "Independent desires become mutually intelligible.",
+                "condition_or_cost": "The partner's performance is not a test of admiration."
+              }
+            ],
+            "aesthetic": "Ordinary specific activity and public constraint."
+          },
+          {
+            "id": "simultaneous",
+            "title": "Rescue and debut",
+            "order": 2,
+            "narrative_function": "Keep the rescue constraint and the partner's chosen performance; he misses the debut.",
+            "reader_experience": "Tension comes from incompatible valuable uses of time.",
+            "genres": [
+              {
+                "genre": "Superhero fiction",
+                "role": "locally_dominant"
+              },
+              {
+                "genre": "Romance",
+                "role": "locally_dominant"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "causal",
+                "engine_ids": [
+                  "rescue",
+                  "crew"
+                ],
+                "movement": "Collective action can secure the hazard.",
+                "condition_or_cost": "The rescuer remains stationary until support is installed."
+              },
+              {
+                "dimension": "experiential",
+                "engine_ids": [
+                  "intimacy"
+                ],
+                "movement": "The debut's expressive achievement reaches its own closure without being mediated by the absent rescuer.",
+                "condition_or_cost": "Give the performance adequate independent attention; preserve the missed attendance."
+              }
+            ],
+            "aesthetic": "Parallel public and private registers."
+          },
+          {
+            "id": "company",
+            "title": "Ordinary company",
+            "order": 3,
+            "narrative_function": "Offer later company as a new voluntary pleasure rather than the completion of an apology.",
+            "reader_experience": "Warmth can coexist with the cost of absence.",
+            "genres": [
+              {
+                "genre": "Romance",
+                "role": "governing"
+              },
+              {
+                "genre": "Superhero fiction",
+                "role": "background"
+              }
+            ],
+            "development": [
+              {
+                "dimension": "relational",
+                "engine_ids": [
+                  "intimacy"
+                ],
+                "movement": "Mutual attention can create new understanding without retroactively changing the debut's meaning.",
+                "condition_or_cost": "Do not require forgiveness as payoff."
+              }
+            ],
+            "aesthetic": "Specific small pleasures."
+          }
+        ],
+        "emotion_targets": [
+          {
+            "id": "joy-target",
+            "emotion": "joy",
+            "role": "primary",
+            "intended_effect": "Ordinary intimacy and autonomous achievement.",
+            "eliciting_condition": "Mutually chosen experiences and independent aims.",
+            "aesthetic_strategy": "Allow the private register to complete its own purposes.",
+            "provenance": "agent_proposed"
+          },
+          {
+            "id": "cost-target",
+            "emotion": "sadness",
+            "role": "contrasting",
+            "intended_effect": "The cost of incompatible valued commitments.",
+            "eliciting_condition": "The rescue constraint entails missed attendance.",
+            "aesthetic_strategy": "Do not resolve the loss through praise alone.",
+            "provenance": "agent_proposed"
+          }
+        ],
+        "genre_contracts": [
+          {
+            "genre_node_id": "superhero",
+            "role": "governing",
+            "emotion_target_ids": [
+              "cost-target"
+            ],
+            "trope_functions": [
+              "The exceptional action creates dependence on ordinary competence."
+            ],
+            "narrative_engine": "Power and collective rescue",
+            "structural_pattern": "Local constraint and shared closure",
+            "payoff_expectations": [
+              "The crew's contribution is necessary; the missed experience remains real."
+            ],
+            "aesthetic_strategies": [
+              "Public action with practical limits"
+            ]
+          },
+          {
+            "genre_node_id": "romance",
+            "role": "governing",
+            "emotion_target_ids": [
+              "joy-target"
+            ],
+            "trope_functions": [
+              "Ordinary company reveals mutual understanding without testing loyalty."
+            ],
+            "narrative_engine": "Reciprocal discovery",
+            "structural_pattern": "Independent private aims and shared activity",
+            "payoff_expectations": [
+              "Private achievement and pleasure retain their value."
+            ],
+            "aesthetic_strategies": [
+              "Private register and ordinary specificity"
+            ]
+          }
+        ],
+        "genre_interactions": [
+          {
+            "id": "hero-love",
+            "source_genre_id": "superhero",
+            "target_genre_id": "romance",
+            "kind": "creates_tension",
+            "mechanism": "A shared timing consequence does not imply the moral or artistic equivalence of both domains.",
+            "risk": "Public admiration could displace the partner's independent experience."
+          }
+        ],
+        "open_questions": [],
+        "open_question_ids": [],
+        "interpretations": [],
+        "complex_emotions": []
+      },
+      "revision_instruction": "Give the debut its own expressive closure without mediating it through the absent rescuer. Keep the rescue, missed attendance and chosen performance fixed; treat later company as an independently worthwhile experience.",
+      "anchor": "intimacy",
+      "preserve_nodes": [
+        "rescue",
+        "crew",
+        "superhero",
+        "romance",
+        "responsibility",
+        "ordinary-joy",
+        "public-private"
+      ],
+      "changed_nodes": [
+        "intimacy"
+      ],
+      "changed_links": [
+        "rescue-intimacy"
+      ],
+      "changed_phases": [
+        "company",
+        "simultaneous"
+      ],
+      "question": "How can the partner's artistic fulfillment and later intimacy remain independent of public admiration?",
+      "hypotheses": [
+        {
+          "title": "Independent expressive closure",
+          "description": "Give the performance attention on its own terms. The missed attendance stays real and later ordinary company has a new local purpose, not a compulsory forgiveness function.",
+          "divergence_axis": "structure"
+        },
+        {
+          "title": "Alternating public and private attention",
+          "description": "Present rescue and performance through parallel access, letting the logistical conflict create tension while each retains separate success conditions. Neither fictional outcome changes.",
+          "divergence_axis": "reader_emotion"
+        }
+      ],
+      "realization": {
+        "title": "A chosen shared phrase",
+        "description": "A provisional later moment of shared musical practice, worthwhile as ordinary company; neither success of the rescue nor the missed debut is rewritten, and forgiveness is not presumed."
+      },
+      "lesson": "A shared logistical consequence may coexist with independent artistic resolutions. Separate what changes in fictional conditions from how an experience is framed."
+    }
+  ]
+}

@@ -102,6 +102,26 @@ An inquiry asks about the working Architecture without changing it. The author p
 
 An answer is refused, and kept as `stale_response.json`, when the Architecture, its source or its design guidance changed after the request was prepared.
 
+#### Purpose-grounded exploration and comparison
+
+Use the exact author question to select the variation worth investigating, not a mandatory causal intervention. A causal alternative changes a fictional event, choice or operating condition; a presentation alternative may keep those events fixed while changing focal access, revelation order, pacing, emphasis or imagery. Identify shared conditions and the difference in intended experience; combine causal and presentational changes only when their interaction matters. A cosmetic rewrite without an artistic consequence is not a substantive alternative. The existing divergence axis is a descriptive aid, not a technique selector, and multiple alternatives can vary the same axis. The response schema and deterministic distinct-title, distinct-description, axis, citation and freshness guards are unchanged.
+
+Use compare for a purpose-relative judgment about selected elements or alternatives identified from the supplied inquiry thread. Weigh the relevant causal, relational, epistemic, emotional, thematic or aesthetic merits and tradeoffs; an alternative can serve one purpose better than another. Keep intended effects distinct from observed reader response. Use challenge when a weak premise, artistic cost or mismatch between the inquiry and the actual creative problem warrants it. A finding can suggest a different next investigation without automatically invoking another operation. These are host-agent instructions for existing explicit operations, not a method router, a new narrative layer, or a claim of validated artistic judgment. Previously persisted requests and answers keep their original instructions and identity.
+
+#### Generative creative judgment
+
+A constructive comparison may generate a new hypothesis rather than merely choose an existing one. Explain the conditions responsible for each merit, determine whether those conditions can coexist, and when warranted construct a distinct possibility specifying what it preserves, transforms or loses, its new costs and how it would work. If the desirable conditions are incompatible, retain the alternatives and the reason for their tension; no mandatory hybrid, score or new procedure. A comparison can legitimately return no hypotheses. A later challenge can examine the compatibility and newly exposed costs, rather than assuming the composition is better because it combines earlier material.
+
+Current-baseline explore, compare and challenge requests use the existing bounded recent thread (at most three completed inquiries) with up to the response model's 5,000-character analysis and 1,400-character hypothesis descriptions; up to eight uncertainty entries remain excerpted at 300 characters each. The owner marks shortened fields in `excerpted_fields` where applicable. The compact history projection, explain/connect requests and pending-review thread keep the old excerpt limits. Identify contributing prior hypotheses by request SHA and hypothesis ID in the analysis, not by title or an assumed global h1. Such attribution is advisory, not an additional validated dependency or proof of an artistic effect. Do not infer omitted history or promote historical Book observations to current evidence.
+
+A new comparison hypothesis is still a noncanonical inquiry alternative. It may be explicitly selected via the existing architecture revision owner when the author asks to develop it; preparation does not adopt it and review/apply remain separate. A presentation-only proposal need not change Architecture. No automatic invocation, new operation, schema, or source owner is introduced. The scope of this increment is the instruction and richer existing request context; it does not establish autonomous invention, independent judgment or an observed reader response.
+
+#### Creative value formation without transferring authority
+
+An inquiry reads the existing canvas owner's author-directed `creative_intentions` projection, including active, provisional, superseded and withdrawn statuses and disclosed directive excerpts. The request binds the full intention fingerprint even if the list is empty. A changed intention invalidates pending inquiry advice; completed advice becomes historical in the latest projection but remains in history. It does not invalidate the applied Architecture. Prior exchanges in a new request indicate whether their intention snapshot is current, changed or not recorded (legacy). This label does not establish literary validity. The compact displayed history is unchanged; previously stored packets retain their exact identity and are not retroactively assigned a snapshot.
+
+When constructive work reveals a new artistic merit, use the existing inquiry analysis to distinguish the original author purpose, the merit of the specific construction, a proposed refined purpose, its relationship to continuing intentions and the concrete conditions or costs that make it worth pursuing. Keep proposed purposes advisory; hypotheses remain substantive creative possibilities rather than author directives. The author may retain a proposal through the existing explicit `keep-intention` action with the directive they authorize, or decline it. Do not record an agent-proposed purpose as an active or provisional author intention merely because an inquiry found it promising. A selected narrative alternative, an intention and canonical acceptance remain distinct. Use the actual request and hypothesis identifiers for proposal lineage when applicable, not fabricated source references. No additional purpose store or automatic authorial decision is introduced.
+
 ### Book evidence in an inquiry
 
 When the author asks about a working Book element ("Consider for the Architecture" in the Atelier), the request carries it in `book_evidence`, apart from the author's question:
@@ -282,3 +302,41 @@ Use the existing Realization focus and typed creative-anchor surfaces for propos
 
 
 When the creative dimensions interact, construct the interaction rather than checking each dimension off independently. In the [compact horror specimen](../qualification-evidence/integrated-creative-development-20261130/the-last-message.md), a lie produces physical harm, that harm reveals information, and the prospect of another harmful test changes what the characters are willing to ask or answer. A concrete choice therefore changes several dimensions together. Distinguish such a changed decision from an alternative rendering of the same event, and preserve the dimensions that need not change. The finite short-story horizon favors convergence rather than added lore or Book machinery. Use the existing genre, emotion, relationship and Realization responsibilities; keep short-form placement local instead of pretending it is a Series synthesis. This is contextual method guidance, not a required checklist, new acceptance contract, or a claim of observed artistic success.
+
+
+## Matched-brief creative Architecture qualification
+
+Use the local-only [comparison probe](../../scripts/probe_creative_architecture_comparison.py) in an exact clean checkout of the integrated candidate. This qualification aid creates independent, disposable working projects, not a new author-facing workflow. It reads only the fixture brief and revision instruction to stage the requests; **do not give the authored example responses or the comparison manifest to the generating agents**. Give each fresh agent only its own exact request (system, user, and output contract), under comparable model/runtime and generation conditions. Record actual model/runtime identities where known. No automatic provider call is made.
+
+Example on a connected checkout (choose a new directory outside the source tree):
+
+    python scripts/probe_creative_architecture_comparison.py --root <disposable-root> stage --case last-message
+    python scripts/probe_creative_architecture_comparison.py --root <disposable-root> collect
+
+Run one case at a time: wandering-islands, last-message, unheld-note. Each stages the same substantive Story Vision under three conditions: plain, composition (focus line), and genre-composition (same focus line plus exact pack selection). The output contract and guidance change together between plain and composition; the comparison cannot separate their contributions. Composition versus genre-composition isolates the additional selected pack context more closely, but is still an exploratory paired comparison, not a statistically controlled claim.
+
+The staging output gives exact request paths and identities. Supply each real host-agent response envelope explicitly:
+
+    python scripts/probe_creative_architecture_comparison.py --root <disposable-root> submit --arm composition --stage initial --response <actual-response.json>
+
+The envelope is the existing HostAgentResponse, bound to the named request, not a raw candidate or a claimed model result inferred from a file. If using the original complete-file CLI instead, its model/runtime metadata may be UNAVAILABLE; retain external truthful execution evidence rather than filling that metadata speculatively. The probe refuses mismatched requests and already-replaced or no-longer-pending stages.
+
+After the initial candidate is recorded for an arm, stage the same selective revision instruction:
+
+    python scripts/probe_creative_architecture_comparison.py --root <disposable-root> stage-revision --arm composition
+    python scripts/probe_creative_architecture_comparison.py --root <disposable-root> submit --arm composition --stage revision --response <actual-revision-response.json>
+
+Repeat per arm, then collect. Leave completed revisions pending; no application or canonical adoption is performed by this probe. A partial run reports awaiting responses rather than pretending to have a result. Do not compare projects after the source, checkout, or original applied Architecture changes. Use separate fresh directories for repeats. Preserve the original packets and response records privately as required by the qualification policy.
+
+### Artistic and interaction review
+
+A reviewer should receive the fixed brief, actual returned candidates and actual revised candidates, with treatment labels and model metadata withheld where practicable until initial judgments are recorded. The optional fields themselves can reveal treatment; do not call this fully blinded. Identify a concrete mechanism and its counterexample, rather than scoring field coverage. Inspect:
+
+- **Fidelity:** governing purpose and explicit fictional commitments retained; no invented resolution to a reserved question.
+- **Generativity:** meaningful activation, state transformation, varied runway or justified closure, rather than longer lists of tropes.
+- **Composition:** operating conditions and actual costs of interdependence, tension and productive independence; no unsupported causal claims.
+- **Revision precision:** intended changes and materially related effects, preservation of unrelated meaning and stable identities, presentation-only versus causal changes.
+- **Creative contribution:** a concrete artistic opportunity that is genuinely more useful, and a concrete cost or failure; a plain candidate may be preferable.
+- **Author experience:** in served Studio, follow an intended experience to recorded mechanisms, explore one field, compare two engines, read the actual response, select a worthwhile alternative, inspect proposed revision and return to the original context. Record navigation confusion, time/effort, and whether the proposed controls help author judgment. Stop on any authority or freshness failure; do not silently change canon.
+
+Keep distinct findings about successful validation, actual model execution, conditional artistic judgment, and observed author experience. Extract narrowly contextual craft learning from the actual reviewed cases, not an automatic winning treatment, quality score, or generic schema expansion. The authored integrated specimens remain comparison material, not replacements for returned evidence.

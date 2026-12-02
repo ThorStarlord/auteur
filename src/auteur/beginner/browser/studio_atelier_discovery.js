@@ -29,11 +29,18 @@
     if(status.state==='reworded')return {label:'Ready, formulated against an earlier wording',tone:'warn'};
     if(status.state==='not_transferable')return {label:'Cannot be investigated: a question is no longer open',tone:'bad'};
     if(status.state==='no_current_architecture')return {label:'No current working Architecture',tone:'note'};
+    if(status.state==='advisory_development')return {label:'Book opportunity · advisory',tone:'note'};
+    if(status.state==='development_changed')return {label:'Earlier Book context · advisory',tone:'warn'};
     return {label:'Not transferable here',tone:'note'};
   }
 
   // One evidence item, as its kind, its identifier, whether it is still in the Architecture, and the agent's note on it.
   function evidenceLine(item){
+    if(item.development_evidence){
+      return 'Working Book development (noncanonical) · '+item.ref_id+' (Book '+item.book_number+') · '+
+        (item.development_source_status==='current'?'same recorded context':'earlier or unavailable context')+
+        '. The agent’s note: '+item.note;
+    }
     var kind=REFS[item.ref_kind]||item.ref_kind;
     var where=item.book_number!=null?' (Book '+item.book_number+')':'';
     var now=item.present_now===true?'still in the Architecture'

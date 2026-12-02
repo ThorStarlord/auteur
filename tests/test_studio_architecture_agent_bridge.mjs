@@ -82,3 +82,16 @@ test('one selected list entry keeps its index through inquiry and revision packe
   assert.deepEqual(JSON.parse(JSON.stringify(s.calls[0].payload.anchors)),[entry]);
   assert.deepEqual(JSON.parse(JSON.stringify(s.calls[1].payload.graph_intent.anchors)),[entry]);
 });
+
+test('late inquiry response cannot be presented under another applied Architecture on the same canvas',async()=>{
+  const window={};runInNewContext(source,{window});
+  let sha=SHA, finish;const seen=[];
+  const bridge=window.AuteurStudioAgentBridge.createArchitectureAgentBridge({
+    canvasId:()=> 'story-one',readProjection:()=>({candidate_request_sha256:sha}),
+    fetchJson:()=>new Promise(resolve=>finish=resolve),onInquiryResult:p=>seen.push(p)
+  });
+  const pending=bridge.prepareInquiry({operation:'explore',authorText:'Test the mechanism.',
+    anchors:[{kind:'node',id:'engine',field:'engine_design'}]});
+  sha='b'.repeat(64);finish({status:'ready'});await pending;
+  assert.equal(seen.length,0);
+});
