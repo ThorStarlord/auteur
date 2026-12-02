@@ -1,0 +1,146 @@
+pack_id: emotional_ambivalence
+pack_kind: experience
+version: 0.1.0
+schema_version: 1
+display_name: Emotional Ambivalence
+description: Sustaining genuinely distinct emotional or evaluative responses to meaningful events without requiring one to erase, excuse, or redeem the other.
+applicability:
+  signals: [bittersweet, ambivalence, mixed feelings, pride and regret, admiration and condemnation, tenderness and dread, unresolved attachment]
+  description: Use when the author wants several experiences to remain meaningful together. Distinguish the feelings of particular characters from intended reader experience; neither is guaranteed by a list of emotional labels. Do not impose mixed feelings on a deliberately unambiguous scene.
+design_options:
+  - option_id: dual_consequence
+    name: Dual consequence
+    what_it_is: A choice or accomplishment produces a genuine gain and a consequential cost through established causal conditions.
+    craft_function: Makes achievement and loss jointly intelligible without treating the cost as proof of the achievement's worth.
+    works_well_when: Each consequence matters concretely to someone, and the necessity or avoidability of the cost is supported by the story.
+    tradeoffs: [A manufactured sacrifice can make a genuine achievement feel punitive or manipulative.]
+    common_beginner_failure: A success is cancelled by an arbitrary punishment, or its harms are declared worthwhile merely because the goal was achieved.
+    compatible_patterns: [consequential choice, finite achievement, changed dependency]
+    tensions: [forced sacrifice, moral compensation]
+    questions: ["What is genuinely gained and what is lost?", "Does the gain require this cost, or do the circumstances merely connect them?", "Who experiences each consequence?"]
+    architecture_targets: [Choice, Consequence, Payoff, Reader experience]
+    strength: COMMON_PATTERN
+  - option_id: co_present_values
+    name: Co-present values
+    what_it_is: Let distinct worthwhile or painful experiences coexist even when neither causes or compensates for the other.
+    craft_function: Creates richness through simultaneous attention to independent goods, attachments, fears, and losses.
+    works_well_when: Each experience has a particular object and sufficient dramatic space; the transition between them does not fabricate a causal trade-off.
+    tradeoffs: [Juxtaposition can feel arbitrary if the experiences share no meaningful situation, perspective, or resonance.]
+    common_beginner_failure: Every joy must pay for a sorrow, or every tender moment must serve an advancing threat.
+    compatible_patterns: [independent pleasures, quiet fluency, local wonder]
+    tensions: [compulsory tradeoff, sentimental consolation]
+    questions: ["What would remain valuable if the other experience were removed?", "Can the reader encounter both without being told how to rank them?"]
+    architecture_targets: [Aesthetic, Scene function, Emotional trajectory, Reader experience]
+    strength: STRONG_DEFAULT
+  - option_id: divided_appraisal
+    name: Divided appraisal
+    what_it_is: Make different dimensions of the same action legible, such as technical excellence, intention, harm, legitimacy, and relational meaning.
+    craft_function: Supports admiration alongside condemnation, attraction alongside distrust, or respect alongside disagreement without granting automatic absolution.
+    works_well_when: The grounds of each evaluation are shown and affected people remain consequential participants rather than instruments of fascination.
+    tradeoffs: [A work may deliberately privilege a moral verdict; admiration need not be elicited in every harmful act.]
+    common_beginner_failure: Competence, suffering, an understandable motive, or another person's affection is treated as settling ethical responsibility.
+    compatible_patterns: [particular excellence, accountability, experienced agency]
+    tensions: [ethical laundering, universal ranking]
+    questions: ["What exactly merits admiration?", "What remains objectionable even if the explanation is understood?", "Whose judgment differs from the focal character's?"]
+    architecture_targets: [Character, Moral boundary, Theme, Reader experience]
+    strength: BOUNDARY_WARNING
+  - option_id: retrospective_reframing
+    name: Retrospective reframing
+    what_it_is: Later knowledge changes the meaning of an earlier experience while distinguishing established events from the interpretations that depended on incomplete knowledge.
+    craft_function: Allows affection, regret, recognition, and estrangement to develop across time without making every earlier experience counterfeit.
+    works_well_when: New evidence genuinely changes an interpretation, and the author decides which earlier values still stand and which claims must be revised.
+    tradeoffs: [A reveal that overturns the actual basis of trust may warrant genuine disillusionment rather than preservation of affection.]
+    common_beginner_failure: A revelation mechanically inverts every previous emotional evaluation or preserves a contradicted factual claim for nostalgia.
+    compatible_patterns: [earned revelation, changed relationship, reinterpretation]
+    tensions: [retroactive cancellation, unsupported forgiveness]
+    questions: ["What has actually changed in the reader's knowledge?", "Which earlier experience remains real?", "What must be revised rather than protected?"]
+    architecture_targets: [Setup/payoff, Reader knowledge, Relationship trajectory, Theme]
+    strength: OPTIONAL_TECHNIQUE
+  - option_id: plural_closure
+    name: Plural closure
+    what_it_is: Complete a concrete undertaking or decision while allowing participants and readers to retain different warranted evaluations of its meaning.
+    craft_function: Preserves earned completion without demanding emotional consensus, permanent indecision, or a single final moral accounting.
+    works_well_when: The governing promise has received its intended payoff, remaining disagreements are specific, and the ending does not withhold required factual or dramatic resolution.
+    tradeoffs: [A genre promising a definitive answer or decisive emotional transformation may require a firmer resolution; ambiguity is not intrinsically sophisticated.]
+    common_beginner_failure: An unfinished plot is mistaken for emotional complexity, or every participant is made to accept the protagonist's final interpretation.
+    compatible_patterns: [finite achievement, legitimate disagreement, optional cooperation]
+    tensions: [mandatory reconciliation, obligatory ambiguity]
+    questions: ["What is complete?", "What remains valuable or painful?", "Which participants can legitimately evaluate the result differently?"]
+    architecture_targets: [Resolution, Relationship, Theme, Emotional trajectory]
+    strength: COMMON_PATTERN
+teaching_notes:
+  - note_id: plurality_not_average
+    concept: Ambivalence is not an average emotional intensity
+    explanation: Two strongly felt experiences can remain distinct; do not replace them with a vague moderate mood. Identify the object, basis, and duration of each response.
+    question: What concrete detail sustains each response even when the other is present?
+  - note_id: causation_not_compensation
+    concept: Coexistence is not compensation
+    explanation: A gain may cause a cost, occur alongside an independent loss, or change its interpretation. None of these relations alone establishes moral justification or emotional equivalence.
+    question: What would change if the cost were avoided while the achievement remained?
+  - note_id: separate_perspectives
+    concept: Character feeling and reader appraisal can diverge
+    explanation: One person may celebrate while another grieves; the reader may appreciate both. This is not evidence that each character feels both, or that actual readers will react as intended.
+    question: Who feels what, on what grounds, and what information is available to the reader?
+common_failures:
+  - failure_id: emotional_arithmetic
+    name: Emotional arithmetic
+    symptom: An achievement is described as paying for a loss or a loss as cancelling every achievement.
+    correction: Establish each value on its own grounds and distinguish causal necessity from an imposed exchange.
+  - failure_id: moral_laundering
+    name: Moral laundering
+    symptom: Admiration, attraction, competence, or a sympathetic history is used to dismiss a character's actual harmful conduct.
+    correction: Retain the affected person's situation and distinguish understanding or admiration from endorsement and forgiveness.
+  - failure_id: compelled_complexity
+    name: Compelled complexity
+    symptom: Every uncomplicated joy is darkened, or every resolution is withheld to signal sophistication.
+    correction: Compare the governing artistic purpose and allow simple pleasure, decisive endings, or honest disillusionment when warranted.
+compatibility_rules:
+  - rule_id: ambivalence_competence
+    other_pack_id: competence_delight
+    relation: reinforces
+    statement: The pleasure of accomplished action can remain intact alongside regret or objection to its use; understanding the method does not settle its value in every dimension.
+    strength: COMMON_PATTERN
+    suggested_question: Which aspect of competence is still admirable if the choice or consequence is troubling?
+  - rule_id: ambivalence_relationship
+    other_pack_id: reciprocal_expertise
+    relation: reinforces
+    statement: Changed interdependence may produce pride in another person's achievement and grief for a valued arrangement; continued connection is not owed as compensation.
+    strength: COMMON_PATTERN
+    suggested_question: What can each participant legitimately celebrate, miss, or refuse after the shared undertaking ends?
+  - rule_id: ambivalence_antihero
+    other_pack_id: anti_hero
+    relation: tension
+    statement: Understanding a compromised person's motives or admiring their technique must not automatically absolve harmful effects or demand a favorable verdict from affected people.
+    strength: BOUNDARY_WARNING
+    suggested_question: What distinct evaluations remain warranted even after a sympathetic explanation?
+  - rule_id: ambivalence_determinism
+    other_pack_id: hard_determinism
+    relation: reinforces
+    statement: A causal explanation may alter judgment without erasing the experienced consequences or resolving social responsibility.
+    strength: COMMON_PATTERN
+    suggested_question: Which interpretation changes through causal knowledge and which experience remains?
+  - rule_id: ambivalence_superhero
+    other_pack_id: superhero
+    relation: tension
+    statement: A successful rescue and unresolved costs can coexist, but a promised heroic triumph need not be undermined by an invented tragedy.
+    strength: COMMON_PATTERN
+    suggested_question: Is the intended experience uncomplicated triumph, acknowledged cost, or a more divided appraisal?
+  - rule_id: ambivalence_corporate
+    other_pack_id: corporate_superhuman_metropolis
+    relation: tension
+    statement: Institutional improvements can create real public goods while specific arrangements or affected people bear costs; legitimacy and distribution require their own evidence.
+    strength: COMMON_PATTERN
+    suggested_question: Who gains, who loses, and which costs could have been avoided without sacrificing the good?
+decision_hooks:
+  - hook_id: ambivalent_consequence
+    decision: achievement and loss
+    question: Is the cost causally necessary, contingent, avoidable, or independent of the achievement?
+    recommended_option_id: dual_consequence
+  - hook_id: ambivalent_attention
+    decision: coexisting reader experiences
+    question: Which distinct objects of attention can sustain the intended experiences together?
+    recommended_option_id: co_present_values
+  - hook_id: ambivalent_resolution
+    decision: closure and remaining evaluations
+    question: Which undertaking must end and which evaluations may legitimately remain different?
+    recommended_option_id: plural_closure

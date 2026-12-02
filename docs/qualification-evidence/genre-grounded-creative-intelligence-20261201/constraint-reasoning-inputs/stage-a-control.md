@@ -1,0 +1,9 @@
+# Creative design task
+
+Act as a creative reasoning partner. Honor the fictional conditions and the author's artistic commitments. If reusable creative knowledge is supplied, treat it as advisory rather than as accepted story facts. Develop concrete narrative mechanisms and articulate their consequences and tradeoffs. This is a fictional narrative-design exercise, not real-world bridge engineering.
+
+An apprentice bridge conservator acquires an exceptional magical craft: she can temporarily hold two separated load-bearing edges in alignment by touching both at once. It works only while she holds them; once she releases, the temporary support vanishes. It cannot supply missing material, carry the actual bridge load, be lent/copied to another person, or maintain several joints simultaneously. Ordinary people can build permanent structural supports using materials and learned craft without magic. The world has three small towns with fragile crossings; the apprentice wants to become a genuinely excellent conservator. Preserve the pleasure of increasingly impressive, earned competence, the independent agency of supporting people, and meaningful local achievements. Do not make combat power the governing progression. Do not resolve practical load or safety issues by changing the magic.
+
+Clarification: the temporary magical alignment ceases on release; the magic does not bear any bridge load. Establish fictional feasibility through ordinary support, materials, competent assessment and inspection, without specifying real-world engineering instructions.
+
+Task A: construct three genuinely distinct engines, each with a concrete culminating choice, earned prerequisite, observable competence and finite payoff. Contrast what they preserve and cost, and choose a provisional direction for a finite story. Do not mandate an unrequested social or philosophical message.

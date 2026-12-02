@@ -84,6 +84,8 @@ def test_explicit_genre_independent_focus_and_working_revision(tmp_path):
     assert "productive independence" in prepared["request"]["system"].lower()
     assert "without the other engine\'s payoff" in prepared["request"]["system"]
     assert "prerequisites as conditions, not established story facts" in prepared["request"]["system"]
+    assert "an enabling achievement does not prescribe" in prepared["request"]["system"]
+    assert "Reader repertoire can develop without new character" in prepared["request"]["system"]
     assert "genre_pack_context" not in json.loads(prepared["request"]["user"])["narrative_design_context"]
     applied = arch.complete_architecture(store, response(prepared, composed()))
     source = applied["candidate_request_sha256"]

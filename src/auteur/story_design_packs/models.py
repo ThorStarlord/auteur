@@ -14,6 +14,8 @@ class PackKind(str, Enum):
     CHARACTER = "character"
     THEME = "theme"
     SETTING = "setting"
+    RELATIONSHIP = "relationship"
+    EXPERIENCE = "experience"
 
 
 class TutorDepth(str, Enum):

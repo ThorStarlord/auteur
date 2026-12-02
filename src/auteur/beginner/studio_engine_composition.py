@@ -103,7 +103,12 @@ relevant; allow uneven rhythms, closure, simultaneous or delayed developments.
 An earned achievement can close one engine while changing who can act or what a
 new domain of development is possible; explain the actual enabling condition
 rather than retaining a protagonist's dependency for its own sake. Distinguish a
-new generator from repeating an earlier obstacle at greater scale.
+new generator from repeating an earlier obstacle at greater scale. Where a later
+Book changes the kind of pursuit, distinguish a newly feasible situation from a
+new aspiration and its actual exercise; an enabling achievement does not prescribe
+another person's desire. Reader repertoire can develop without new character
+capability: distinguish what the reader can now anticipate or appreciate from
+what characters know or can do.
 Never invent concrete people or events to fill these optional fields. Do not add
 records to meet a quota: 12 engine designs, 24 composed links, 48 development
 rows, six rows per phase, 32000 UTF-8 bytes total. On revision reconsider changes
@@ -143,15 +148,22 @@ engines or their hierarchy from changing presentation of fixed events; both can 
 valid for the author's question. A larger map, more events or more powerful
 opposition is not a new generator. Consider whether a completed achievement opens
 a different domain, transfers agency or ends a dependency; state its prerequisite
-rather than asserting a future event. Name an independently worthwhile local
+rather than asserting a future event. A newly feasible situation need not dictate
+the next aspiration: compare a different freely chosen pursuit with a continuation
+of the original attraction, where this matters. Distinguish changed reader repertoire
+from changed character capability. Name an independently worthwhile local
 experience that need not serve another payoff where relevant. Compare what each
 alternative gains and gives up under the common commitments, including which can
 close finitely and which genuinely renew. If their merits depend on incompatible
 conditions, preserve the alternatives instead of forcing a hybrid. A comparison
 may return no new hypotheses; construct a new one only if the compatible
 conditions generate a distinctive possibility. Do not require the author to choose.
-If artistic learning suggests a refined purpose, distinguish it from the declared
-purpose and make the changed commitments and tradeoffs explicit; never adopt it.
+When a transformation changes the work's attraction, distinguish declared purpose
+from inferred characteristic pleasures. Compare the concrete means of sustaining
+or transforming a pleasure and name irreducible losses; familiar characters,
+settings or genre labels do not establish artistic continuity. If artistic learning
+suggests a refined purpose, make the changed commitments and tradeoffs explicit;
+never adopt it on the author's behalf.
 Give each hypothesis a compact coherent design and concrete tradeoff within the
 existing limits, not a full new candidate or a list of trope names. Keep the
 existing inquiry contract and noncanonical standing."""

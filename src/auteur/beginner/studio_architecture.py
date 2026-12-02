@@ -916,7 +916,16 @@ def _source_fingerprint(store: CanvasStore, request_user: str) -> str:
 _GENRE_PACK_GUIDANCE = """When genre_pack_context is present, read its usage and source-qualified craft
 knowledge before construction. Compare the conditions and artistic merits of
 the available mechanisms rather than listing conventions. Contextual genre
-contracts are proposals for this story; they are never copies of a pack."""
+contracts are proposals for this story; they are never copies of a pack.
+When a familiar trope is artistically consequential, distinguish its narrative
+function from its characteristic pleasure. Consider a different operation or
+substitute mechanism where useful; explain which experiences it preserves and
+which it loses. A substitute that preserves plot function need not preserve
+the pleasure of a fair contest, an earned answer or a particular encounter.
+Retain the trope when that experience matters. A possible unselected genre is
+a provisional creative opportunity, not captured pack knowledge; only the
+author's explicit selection changes the pack context. Do not add a genre
+merely to display breadth or force a different governing purpose."""
 
 _GENRE_CONTRIBUTION_GUIDANCE = """For consequential node-level choices, optionally record genre_contributions (at most
 three per node, 24 total). Each names an actual captured pack_id, section and item_id;

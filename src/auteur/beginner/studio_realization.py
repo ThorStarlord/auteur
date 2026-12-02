@@ -116,7 +116,13 @@ _GENRE_PACK_REALIZATION_GUIDANCE = """If source.genre_pack_context is present, u
 to construct relevant concrete choices and experiences. It is not a new story
 commitment or a live pack lookup. Respect the usage and preserve the author's
 purpose, local experiential value, and meaningful costs; propose rather than
-impose genre conventions."""
+impose genre conventions.
+When comparing functionally similar alternatives, make the intended experience
+visible in particular actions, attention, practice or consequences. A stated
+outcome is not itself an earned experience. Distinguish encountering a method,
+being able to use it, and actually exercising it under the current conditions,
+unless an established fictional rule makes them coincide. Preserve independently
+worthwhile encounters; not every pleasure must become a lesson or plot resource."""
 
 
 _SYSTEM = """You are Auteur's STORY REALIZATION agent. Create optional concrete

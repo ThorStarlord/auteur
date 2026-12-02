@@ -30,6 +30,9 @@ def test_same_selected_knowledge_reaches_all_creative_owners(tmp_path, selection
     prepared = arch.prepare_architecture(store)
     request = prepared["request"]
     assert packet(request) == live
+    assert "distinguish its narrative" in request["system"]
+    assert "characteristic pleasure" in request["system"]
+    assert "A possible unselected genre" in request["system"]
     assert prepared["genre_pack_guidance"]["pending"]["request_sha256"] == request["request_sha256"]
     assert prepared["genre_pack_guidance"]["live_matches_pending"]
     body = candidate()
@@ -50,6 +53,9 @@ def test_same_selected_knowledge_reaches_all_creative_owners(tmp_path, selection
     assert packet(discovery["pending"]["request"]) == live
     realization = prepare_realization(store, ["engine"])
     assert json.loads(realization["request"]["user"])["source"]["genre_pack_context"] == live
+    assert "A stated" in realization["request"]["system"]
+    assert "outcome is not itself an earned experience" in realization["request"]["system"]
+    assert "Distinguish encountering a method" in realization["request"]["system"]
     assert arch.project_architecture(store)["candidate"] == applied["candidate"]
     assert not (tmp_path / "story_identity.yaml").exists()
     assert not (tmp_path / "blueprint.yaml").exists()
@@ -79,6 +85,7 @@ def test_no_selection_preserves_request_shape_and_invalid_selection_writes_no_re
     assert "genre_pack_context" not in json.loads(prepared["request"]["user"])["narrative_design_context"]
     assert "genre_pack_guidance" not in prepared
     assert prepared["request"]["system"] == arch._SYSTEM
+    assert "characteristic pleasure" not in prepared["request"]["system"]
     bad = working_store(tmp_path / "bad", "A mystery.\nGenre packs: unknown")
     assert arch.project_architecture(bad)["genre_pack_guidance"]["live"]["status"] == "invalid"
     with pytest.raises(ValueError, match="Unknown creative genre pack"):
@@ -160,6 +167,7 @@ def test_release_preserves_historical_attribution_but_not_new_contract(tmp_path)
     revised = arch.prepare_architecture(store, "Retain the encounter without a selected lens.")
     assert revised["request"]["output_contract"]["model"] == "ArchitectureCandidate"
     assert "historical Architecture" in revised["request"]["system"]
+    assert "A possible unselected genre" not in revised["request"]["system"]
     without = candidate()
     review = arch.complete_architecture(store, response(revised, without))
     assert review["review"]["changes"]["nodes"]["changed"] == ["engine"]

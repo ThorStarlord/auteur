@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "summary": "Revised Last Matinee: retain the opening, the independent schedules, closure, and Sunday date; move voluntary mutual recognition to midpoint and replace late guessing with informed reciprocal choices. A Friday proposal is impractical, a Saturday counterproposal fails, and the Sunday option is chosen by both. The farewell retains its independent value.",
+  "elements": [
+    {
+      "id": "ada",
+      "kind": "character",
+      "title": "Ada Vale",
+      "description": "Adult window-display designer who volunteers for the farewell season; starts a six-week training placement in a neighboring city after closure, with no intention of cancelling it. She writes playful program pairings signed with a drawn comma.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-attention",
+        "e-identity",
+        "theme-choice"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "leon",
+      "kind": "character",
+      "title": "Leon Marr",
+      "description": "Adult bicycle mechanic who volunteers for the farewell season and remains in town for his business. He writes program replies signed with a small square. His invitations are specific and he respects refusals.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-attention",
+        "e-identity",
+        "theme-choice"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "cinema",
+      "kind": "location",
+      "title": "The Orchard Cinema",
+      "description": "A neighborhood cinema with a settled six-week farewell season before its lease ends; the volunteers' task is to complete the screenings and inventory, not to save the institution.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-closure",
+        "r-loss",
+        "s-finite"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "board",
+      "kind": "world_system",
+      "title": "Anonymous program board",
+      "description": "The manager supplies a public foyer board with paired film suggestions and reply cards, deliberately anonymous unless both correspondents agree to disclose. Contributions are optional; identity is not needed for participation.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "t-anonymity",
+        "e-identity",
+        "g-comedy"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "sc-first",
+      "kind": "scene",
+      "title": "A comma and a square",
+      "description": "Ada posts a double-bill pairing of a film about trains and a film about someone missing a train. Leon answers with a square and 'A whole evening about timetables? Only if the interval runs late.' Ada replies 'You supply the interval.' Their written exchange starts by mutual election.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-attention",
+        "e-identity",
+        "t-anonymity",
+        "a-double"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "sc-work",
+      "kind": "scene",
+      "title": "The leaning letter",
+      "description": "During their volunteer shift, Ada holds up a crooked removable foyer letter and Leon offers a level, then deliberately holds it at the same angle until she laughs. They work together, and later an anonymous card jokes that even a crooked letter deserves a level playing field. Others saw the exchange, so the echo is not proof.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-attention",
+        "e-identity",
+        "a-double",
+        "g-comedy"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "sc-plans",
+      "kind": "scene",
+      "title": "Six Saturdays",
+      "description": "The same separate schedules arise during inventory after midpoint recognition: Ada starts training after closure and has Saturday morning class; Leon's shop stays open late Friday. They share biscuits and work; their attraction is now acknowledged, but neither implies the other must change plans.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-closure",
+        "e-attention",
+        "theme-choice"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "sc-reveal",
+      "kind": "scene",
+      "title": "Turn the card over",
+      "description": "Midway through the farewell season, the correspondents explicitly invite voluntary disclosure at the board. Ada turns her comma card and Leon turns his square. They laugh, then Ada asks whether he wants to continue the cards now that they know; Leon writes 'Yes, but I reserve the right to be boring in person.' Both elect to continue.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "t-disclosure",
+        "e-identity",
+        "e-attention",
+        "t-invitation",
+        "r-warmth"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "sc-choice",
+      "kind": "scene",
+      "title": "A date after the ending",
+      "description": "Now knowingly interested, Ada offers a Friday evening film on the first weekend after closure. Leon cannot close the shop early. He suggests Saturday, but Ada has training. Instead of treating either refusal as a rejection of the other, Leon finds a Sunday afternoon screening in her training city. Ada chooses it and buys her own ticket; he confirms the train. Both independently make the plan feasible.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "t-invitation",
+        "e-attention",
+        "theme-choice",
+        "r-warmth"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "sc-farewell",
+      "kind": "scene",
+      "title": "The last matinee",
+      "description": "The same final audience, projectionist, removable letters and stale biscuits complete the farewell. Ada keeps a blank program with permission. The cinema closes; the already mutually chosen Sunday date proceeds at the station. Both hold up their own tickets; Leon answers Ada with a knowing callback to the first timetable joke.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-closure",
+        "r-loss",
+        "r-warmth",
+        "s-finite"
+      ],
+      "anchor_refs": []
+    }
+  ],
+  "links": [
+    {
+      "id": "rl-ada-first",
+      "source": "ada",
+      "target": "sc-first",
+      "function": "Chooses the first anonymous suggestion"
+    },
+    {
+      "id": "rl-leon-first",
+      "source": "leon",
+      "target": "sc-first",
+      "function": "Offers an elective reply"
+    },
+    {
+      "id": "rl-board-first",
+      "source": "board",
+      "target": "sc-first",
+      "function": "Enables low-pressure exchange"
+    },
+    {
+      "id": "rl-first-work",
+      "source": "sc-first",
+      "target": "sc-work",
+      "function": "Makes the second register potentially recognizable"
+    },
+    {
+      "id": "rl-work-reveal",
+      "source": "sc-work",
+      "target": "sc-reveal",
+      "function": "An early nonexclusive echo receives voluntary confirmation"
+    },
+    {
+      "id": "rl-plans-choice",
+      "source": "sc-plans",
+      "target": "sc-choice",
+      "function": "Establishes the separate schedule constraints"
+    },
+    {
+      "id": "rl-reveal-choice",
+      "source": "sc-reveal",
+      "target": "sc-choice",
+      "function": "Early mutual knowledge permits informed offers and counteroffers"
+    },
+    {
+      "id": "rl-choice-farewell",
+      "source": "sc-choice",
+      "target": "sc-farewell",
+      "function": "The agreed meeting continues beyond default proximity"
+    },
+    {
+      "id": "rl-cinema-farewell",
+      "source": "cinema",
+      "target": "sc-farewell",
+      "function": "Completes the fixed farewell"
+    }
+  ],
+  "architecture_feedback": [
+    {
+      "id": "f-early",
+      "architecture_node_id": "e-identity",
+      "observation": "With both identities known at midpoint, the later counteroffer can generate concrete anticipation without reviving concealment. The original payoff of late recognition has been moved, not reproduced.",
+      "proposed_change": "Retain the revised finite identity engine and conscious-choice phase if the author prioritizes informed courtship; retain the original branch if the late recognition surprise is more important."
+    }
+  ],
+  "open_questions": [
+    "How much future certainty should the final station gesture imply?"
+  ]
+}
