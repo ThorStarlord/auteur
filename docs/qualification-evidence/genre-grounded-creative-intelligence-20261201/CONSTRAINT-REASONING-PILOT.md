@@ -103,3 +103,20 @@ Reconstructed a small isolated source root using exact Git blobs for loader.py f
 - Largest observed ordinary JSON context: 24,773 UTF-8 bytes, versus a maximum 10,202-byte old composition summary. The extra source fidelity costs context space. The original summary fields remain unchanged; future selection/compaction decisions must preserve rule strength, source identity and conditional authority. This is not a token estimate or measured latency result.
 
 No unrelated model, pack version, or Studio owner changed. The existing Story Discovery path serializes the selected design context into the generation prompt (story_discovery_recommend.py -> handle_identity_recommend in cli_handlers.py). That production call was inspected but not executed. The study's actual reasoning outputs remain qualitative same-agent artifacts; the four tests and 64 selections verify a mechanical precondition for richer heterogeneous reasoning, not reasoning efficacy.
+
+
+## Fresh-session comparison inputs — prepared, not executed
+
+The owner has delegated continuation. The next task remains the independent reasoning comparison; the local environment lacks an isolated agent runner and approved configured model runtime. Rather than write more same-agent answers, isolate the actual worker inputs from this research record. Use the three files in [constraint-reasoning-inputs](constraint-reasoning-inputs/):
+
+- `stage-a-control.md`: common premise and initial task only; no pack or later constraint.
+- `stage-a-treatment.md`: byte-identical common text followed by the complete Fantasy v0.2.0 resource as returned from GitHub at V1 SHA `1c437b2480a848d9261d7b10b5816f2069009875`, blob `3665e07fc29d6740fe0dd9bc14d60ad9ff1f137c`. The source text is embedded for isolated consumption, not a new pack version. Trailing newline normalized in the appended copy.
+- `stage-b-common.md`: identical subsequent constraint for both arms, only after both initial outputs have been captured.
+
+The initial prompt retains the fixed premise and Task A verbatim and clarifies in both arms that temporary alignment is not load-bearing support. Task B retains the substantive original constraint and revision request, without coordinator-facing language about the experiment. Both arms receive the same ordinary task instructions; only the appended resource differs. Keep this study, the previously authored answers and the future task out of the initial worker contexts.
+
+**Smallest executable comparison:** launch two clean isolated sessions of the same approved model with the same generation settings and no project memory, retrieved repository context, or prior responses. Give each only its own Stage A text. Retain the two complete raw answers before sending the common Stage B to each original session. Retain both raw revisions and record model/runtime, settings, input identities, order and any generation failures. Have a fresh reviewer inspect the four anonymized responses against the common brief and previously fixed inspection criteria. The reviewer should compare actual feasible mechanisms, mandatory constraint fidelity, independent agency, changed enabling conditions, preservation of competence pleasure, tradeoffs, and unsupported narrowing. Record counterexamples and ambiguous cases; do not reward more genre vocabulary. Anonymization does not guarantee blindness when answers reveal their sources.
+
+A single matched pair is a bounded qualitative comparison, not an estimate of general causal effect; repeat only if the results justify it. If no approved independent runtime is available, stop with EXPERIMENT_RUNTIME_UNAVAILABLE. Never substitute the prior authored answer as control data, invent a treatment output, score the preparatory packet, or modify the preregistered six-case experiment. No production runtime change is needed to perform this comparison.
+
+These inputs are execution material, not an additional planning framework. No further pack taxonomy or prompt expansion is selected absent returned reasoning evidence. V1 qualification remains separate under issue #673.
