@@ -205,7 +205,11 @@ def book_payload(revised: bool) -> dict:
             "next-welcome", "A subsequent actual arrival can test the rule without proving the missing island's fate.",
             bonds, kind="enabled",
         )],
-        "assumptions": [], "alternatives": [], "unresolved": [],
+        "assumptions": [element(
+            "asm-hall", "The assembly has legitimate authority over the common guest room.", bonds,
+            reversal="If the room is privately controlled or authority is contested, reconsider the policy and consent path.",
+        )],
+        "alternatives": [], "unresolved": [],
     }
 
 
