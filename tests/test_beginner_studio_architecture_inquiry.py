@@ -180,6 +180,8 @@ def test_whole_explore_and_selected_alternative_preserve_working_authority(tmp_p
     assert user["story_vision"] == next(item.content for item in store.load().items if item.id == "story-vision")
     assert "what actually" in pending["request"]["system"]
     assert "new generator" in pending["request"]["system"]
+    assert "the next aspiration: compare a different freely chosen pursuit" in pending["request"]["system"]
+    assert "Distinguish changed reader repertoire" in pending["request"]["system"]
     assert project_architecture(store) == before
     authored = {
         "schema_version": 1,
