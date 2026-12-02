@@ -116,7 +116,7 @@ He smiled.
 
 The problem with the clocks was not the clocks themselves. It was that the two cities counted the hours from different customary points in the day. Eren had recorded his gate's openings against a portable clock that he had kept on the ship, checked before departure against his city's timekeeper. In Vey the guild compared that clock against its own. Allowances had to be made for the error it might have accumulated during the voyage.
 
-They spent several mornings checking the estimate against fresh observations, rather than declaring an exact schedule from the old records.
+They spent the first opening checking Vey's clock against the new observations from their own gate. The estimate for Namar would remain provisional until they could obtain a fresh notice from the other guides.
 
 The openings drifted. They could predict a reasonable window, not force an appointment upon the stone.
 
@@ -194,7 +194,7 @@ Asha would remember the expression on his face for a long time. It was not the e
 
 It was the expression of a man who had been right about something that had mattered to him for four years.
 
-They did not have time to reach the arch. They measured the visible stretch from two established positions, checked the relation between the drawings, and marked the point they had actually reached. The rest of the route would have to be checked under a longer opening.
+They had spent so much of the opening stopping to compare drawings that they did not have the time for a measured walk to the arch and a return with their agreed margin. They marked the place they had actually reached. A direct walk under suitable conditions was a different undertaking from this morning's survey.
 
 Asha wanted to go another little distance.
 
@@ -288,7 +288,7 @@ He wrote that he wished to spend some time learning in Sali's workshop, if she h
 
 He folded the letter with a selection of samples.
 
-Eren was returning to the guild the following morning. Bram gave him the parcel. Eren had also agreed to inquire about a room with a family who let rooms near the spice market, if the possibility of the apprenticeship became more concrete.
+Eren was returning to the guild the following morning. Bram gave him the parcel. Eren had offered to include a request in the message they would leave for his colleagues at the other arch, asking a family near the spice market whether they had a room for a visiting worker. It was only an inquiry, not a reservation.
 
 "How long?" Eren asked.
 
@@ -336,11 +336,17 @@ He made tea.
 
 ## Chapter 5. The first passage
 
-On the third opening the two guilds' observations agreed well enough to check the entire path from Vey to the far arch and back. The opening was unusually long. Under clear conditions the ordinary guides completed the round trip with their planned margin.
+On the third opening the Vey guild had a long enough window to walk directly to the far arch and back. With Mara setting the pace of an ordinary visitor, they covered the distance in two minutes and twenty seconds in clear weather. It amazed Asha that so much landscape should fit into so little walking. The hours she had spent drawing the columns had made the place feel immense. From the gate the lower path curved around the slope; from the third column the meadow was quite close.
+
+They measured the return separately and kept a generous margin for the survey party. Nobody was to use Asha's power to make the trial's times work.
 
 The Namari gate was not open during that walk. On the meadow they found the white board Eren's colleagues had placed near their arch during their last opening, in accordance with the arrangement he had made before sailing. A second board beside it recorded their expected fourth-morning window.
 
-Eren copied the information. The Vey party left its own board with the proposed visit, its size and its return arrangements. The agreed signal for an approved arrival would be a white banner raised on the Namari side of the gate when it opened. Without the banner, the Vey party would return. The Namari guild could decline the visit.
+Eren copied the information. The Vey party left its own board with the proposed visit, its size and its return arrangements, and a sealed note to Eren's colleagues about the possible room. Namar's next opening was expected to begin well before Vey's fourth opening; the Namari guides would have time to read and consider the proposal before the windows overlapped.
+
+The agreed signal for an approved arrival would be a white banner raised on the Namari side of the gate. Its presence meant that the local guides had approved reception and checked their end of the route. Without the banner, or if their own guide found an unsuitable condition, the party would return to Vey. Vey's gate was expected to remain open substantially longer than Namar's on the outward morning. The departure gate's remaining window allowed for the return even if the other gate could not be reached.
+
+The new observations suggested about three minutes of overlap. With a measured walk of less than two and a half minutes and the agreed margin, the party could consider the attempt. They would check the actual time and conditions that morning. The following week's expected overlap ran the other way: Vey would open first, Namar would open near the end of Vey's window, and the latter city's gate would remain open for a return to Namar if necessary. Nobody could guarantee either crossing merely because it had been calculated.
 
 By the fourth morning, Daro had the two maps on the same sheet. The water mark still had its triangle; Eren's hollow had its circle and written explanation. The conditions for the whole route were printed beside the drawings.
 
@@ -356,7 +362,7 @@ Bram arrived with his bag.
 
 She was looking at the clock.
 
-The rain was light. Mara had gone ahead as far as the column and reported back before the party set out. They followed the sheltered path, with Daro checking the condition of the lower steps and Eren leading beyond the columns.
+The rain was light and the observed opening time agreed with the estimate. The party was ready before the opening began. They set off as soon as it was fully open, with Mara keeping the agreed ordinary pace, Daro checking the lower steps as they passed the third column, and Eren leading beyond it. The water was well below the mark. They reached the meadow inside their planned walking time, with enough of the predicted overlap left to enter without rushing.
 
 At the meadow they saw the far arch.
 
@@ -486,7 +492,7 @@ He knocked.
 
 Sali had a blue stain on one thumb and the manner of a woman who had no need to waste time being impressive.
 
-She knew Eren, and she had heard from the guild that a dyer was coming with the visitors. She had not yet seen Bram's letter; Eren brought it to the workshop the following morning, after his return home.
+She knew Eren, and she had heard from the guild that a dyer was coming with the visitors. She had not yet seen Bram's letter; Eren would bring it to the workshop the following morning, after his visit to his family.
 
 Bram showed her his samples anyway.
 
@@ -515,6 +521,46 @@ Bram asked what he should make.
 "The piece you say you can make."
 
 He took off his coat.
+
+Lio was working on something entirely different. On a frame beside the window lay a length of yellow cloth with a narrow red pattern that became visible when it was turned. He had been learning to judge what the finished cloth would look like in movement rather than on the bench.
+
+A woman came in carrying a dress she had made for her daughter. She wanted a piece of Lio's cloth to line its sleeves.
+
+Sali called him over.
+
+"Tell her about the cloth."
+
+He looked at her in alarm.
+
+The woman asked him if the red would be visible when her daughter moved her arm. Lio showed her the sample against the sleeve. At first she could see very little.
+
+"Turn it this way," he said.
+
+She turned the sleeve in the light and the little red pattern appeared.
+
+"That's it."
+
+Sali stood beside the bench, saying nothing.
+
+The woman wanted two matching lengths by the end of the week. Lio named a price. It was a little too low for the hours he would need to spend on the second piece. Sali asked him to make the calculation again. He did, then named the new price.
+
+The woman thought about it and agreed to one length, not two. She would use it for the cuffs, which was what she liked best about the effect.
+
+Lio wrote the order in his own book.
+
+Sali watched the woman leave.
+
+"Now you have to make it," she said.
+
+She went to another frame. She had been trying for several years to bring out a quiet red against yellow without making the whole cloth look orange from a distance. Lio had noticed that the orientation of the weave changed what people saw in the moving sleeve. She asked him to bring his first piece back when the customer had collected her order, so they could study it together.
+
+"Not until she's paid for it," he said.
+
+Sali smiled.
+
+"Quite right."
+
+Bram looked at the yellow cloth. It was the first time he had seen Sali interested in a piece because somebody else had discovered something she had been trying to learn.
 
 By the time Asha came to the door that afternoon, he had completed only a very small part of the work. The materials were different from his own, and Lio had already stopped him from reaching for the wrong cloth.
 
@@ -548,7 +594,7 @@ She looked at the small piece he had finished.
 
 Its color was not quite the one he had intended. The light in this room was different from the light in his upstairs room in Vey, and he had not yet learned how the local materials behaved. But the transition he had promised to make was there.
 
-Sali offered him a trial apprenticeship for the remainder of the season, with a small wage once he was able to do the agreed ordinary work. He would begin with Lio, not above him. She told him the hours, the work and the date at which they would discuss whether he should continue.
+Sali offered him a trial apprenticeship for the remainder of the season. She would pay him for the agreed ordinary work he could already do; time spent learning the new technique would be part of the trial, rather than paid as completed specialist work. He would begin by learning the workshop's routines from Lio, not above him. Lio still had his own commission to finish, so Sali set aside separate times for instruction. She told him the hours, the work and the date at which they would discuss whether he should continue.
 
 He asked for the terms in writing.
 
@@ -610,6 +656,38 @@ They arranged it.
 
 At the end of the reception the two guilds agreed to exchange the observations and approved route sheets. They would run further small supervised visits where the overlap and weather permitted. Neither city had given up its right to cancel an unsuitable journey, and the ordinary cost of staffing a crossing remained high.
 
+The chairman had prepared a short notice for the two cities. It said that the opening of a route had been accomplished by the joint expedition.
+
+Eren read it.
+
+"What about the observations?"
+
+The chairman gestured toward the map.
+
+"They're there."
+
+"The map isn't going to be on the wall in Vey when people read this."
+
+Tes stopped rolling up her drawing.
+
+Eren asked that the notice name the people who had made the earlier observations on both sides, not only the travelers who had arrived that week. The chairman looked at the space he had allowed on the notice. There were eleven names on the Namari notebooks alone.
+
+"That's not a short notice."
+
+"Then print the notice and print the names with the drawings."
+
+Daro put his map back on the table.
+
+Tes came over with her notebook. She had spent two seasons checking the hollow, and the little circle on the combined sheet came from her work rather than Eren's.
+
+Asha looked at the notice again. She had thought that discovering the passage meant going farther than anyone else had gone. Now she could see how many different mornings had gone into this one.
+
+They agreed on a separate printed account accompanying the joint survey. The notice would identify both guilds; the account would record the contributors and the conditions of the trial. Neither guild was to use it as an assurance of the reliability of future visits. The two drawings would be available to the guides and porters on both sides, with the restrictions written in both languages.
+
+The chairman called the printer over from the next room. They spread the sheets across a bench. Tes checked her circle and its translation. Daro put the spelling of Ilen's name right.
+
+Before the return party left, the printer delivered the first small run. Eren stood with a copy in his hand, reading the names. He looked as pleased as he had when the meadow first came into view.
+
 The chairman presented the visitors with a brass plaque engraved with the names of both cities.
 
 Asha looked at it.
@@ -618,7 +696,7 @@ There were no individual names.
 
 She had imagined her own there. She still thought it would have looked rather fine.
 
-Daro handed the plaque to Eren, who passed it to one of the local attendants to carry.
+Daro handed the plaque to Eren, who passed it to one of the local attendants to pack with the Vey party's luggage.
 
 Asha went to the spice market to find Bram.
 
@@ -724,7 +802,17 @@ They bought one from a stall near the gate.
 
 The following morning the travelers assembled with their guides. Bram came to see them off, carrying the towel over one shoulder because he had forgotten to take it home.
 
-Eren checked the outgoing list. Bram's decision to remain had been recorded; he was not a missing member of the party. His return place had been released only after he had confirmed the apprenticeship and accommodation. The next suitable visit or the sea passage remained possible.
+Eren checked the outgoing list. Bram's decision to remain had been recorded; he was not a missing member of the party. He had released his return place only after he had confirmed the apprenticeship and accommodation. The next suitable visit or the sea passage remained possible.
+
+Lio came running into the square. He was carrying a piece of yellow cloth folded around a narrow paper package.
+
+"Sali says this is for your sister's baker."
+
+Bram opened it. Inside was a short letter from the workshop and a sample of Lio's pattern. The woman who had ordered the cuffs had collected them the previous afternoon, paid the agreed price and asked him to make another length in the autumn. He had made this little extra from the remaining material.
+
+"Tell her it's for the window with the blue screens," he said to Asha. "She can decide what to do with it."
+
+Asha tucked the parcel into her bag.
 
 Asha stood beside him.
 
@@ -756,7 +844,7 @@ She knew he was giving her something ordinary to look at.
 
 They went down the sheltered route.
 
-The Vey gate was open. They crossed with their full party and time to spare, carrying the joint map, their luggage and a box of bread Orra had sent for Nessa.
+The Vey gate was open. Everyone on the revised return list crossed with time to spare, carrying the joint map, the printed account, their luggage and a box of bread Orra had sent for Nessa.
 
 People were waiting with flowers.
 
@@ -772,7 +860,15 @@ She could see the upper window of her house from the square.
 
 It was closed.
 
-That evening she ate a piece of Namari bread at the kitchen table. The herbs tasted different after the journey home.
+Nessa opened the box at her bakery. She gave a piece of the flat bread to each of the people sitting near the blue screens and kept a little for herself. She unfolded Lio's cloth against the window.
+
+"That's lovely. Who made it?"
+
+Asha told her.
+
+Nessa asked if the same boat that carried letters to Namar could carry one from her. She wanted to ask Orra which herbs she used, and she had a small recipe of her own to send.
+
+That evening Asha ate a piece of Namari bread at the kitchen table. The herbs tasted different after the journey home.
 
 She put the ribbon on the mantelpiece, beside the framed blue cloth.
 
