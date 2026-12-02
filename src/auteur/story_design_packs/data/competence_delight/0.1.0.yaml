@@ -1,0 +1,140 @@
+pack_id: competence_delight
+pack_kind: experience
+version: 0.1.0
+schema_version: 1
+display_name: Competence Delight
+description: The reader's pleasure in encountering, understanding, anticipating, or appreciating the exercise of distinctive competence.
+applicability:
+  signals: [mastery, craft, expertise, ingenuity, virtuosity, progression, performance, professional skill]
+  description: Use when the desired reader experience includes the pleasure of knowing what an able person notices, chooses, makes, or accomplishes. This is not a claim that every reader enjoys the same presentation or that competence establishes moral worth.
+design_options:
+  - option_id: calibrated_perception
+    name: Calibrated perception
+    what_it_is: Establish a meaningful distinction the expert can notice, and let the reader encounter evidence that separates a plausible wrong reading from a better one.
+    craft_function: Makes understanding itself enjoyable and turns expertise into a way of attending to the world.
+    works_well_when: A cue matters to the actual task and the presentation makes its significance available at the right moment.
+    tradeoffs: [Too much explanation can destroy surprise or the pleasure of swift recognition; too little can turn the expert into an oracle.]
+    common_beginner_failure: An expert declares an answer using evidence or rules never available in the scene.
+    compatible_patterns: [fair inquiry, changed attention, reciprocal learning]
+    tensions: [deliberate opacity, sudden revelation]
+    questions: ["What could a reader notice before the expert names it?", "Which observation distinguishes the rival interpretations?", "When should the reader understand the significance?"]
+    architecture_targets: [Reader experience, Aesthetic, Scene function, Payoff]
+    strength: STRONG_DEFAULT
+  - option_id: practiced_execution
+    name: Practiced execution
+    what_it_is: Show a choice, gesture, sequence, or coordination whose quality becomes intelligible through the task's actual conditions and feedback.
+    craft_function: Creates the pleasure of watching a capable person do worthwhile work, whether the task is ordinary or spectacular.
+    works_well_when: The work has an observable standard and sufficient concrete detail; the reader need not receive an instructional manual.
+    tradeoffs: [Routine fluency can be valuable without escalating adversity; an extended explanation may slow a passage intended to feel effortless.]
+    common_beginner_failure: Praise, speed, spectacle, or a successful outcome substitutes for the reader's experience of competence.
+    compatible_patterns: [craft pleasure, specialist cooperation, performance]
+    tensions: [unearned spectacle, procedural overload]
+    questions: ["Which small action reveals practiced skill?", "What would an adequate but less skilled attempt look like?", "Can this successful routine be locally worthwhile?"]
+    architecture_targets: [Scene function, Capability, Aesthetic, Reader experience]
+    strength: COMMON_PATTERN
+  - option_id: expanded_repertoire
+    name: Expanded repertoire
+    what_it_is: Develop competence by increasing the kinds of conditions the person can recognize and the actions they can reliably choose, rather than merely increasing output magnitude.
+    craft_function: Makes earned progression perceptible through qualitatively changed feasible actions.
+    works_well_when: Earlier practice or feedback establishes a prerequisite and a later different situation tests whether the learning transfers.
+    tradeoffs: [Not every skill transfers; a finite mastery payoff may close a story without requiring another tier.]
+    common_beginner_failure: Information, a new title, a training montage, or a larger numerical effect is presented as proof of acquired competence.
+    compatible_patterns: [earned mastery, capability frontier, reciprocal learning]
+    tensions: [instant mastery, endless escalation]
+    questions: ["What can the person now do that they previously could not?", "What must still be learned?", "What later action demonstrates rather than announces the gain?"]
+    architecture_targets: [Engine development, Arc trajectory, Capability, Payoff]
+    strength: COMMON_PATTERN
+  - option_id: discriminating_restraint
+    name: Discriminating restraint
+    what_it_is: An able person recognizes when a familiar intervention is inappropriate, chooses a different method, seeks another person's expertise, or deliberately does not intervene.
+    craft_function: Gives the exercise of judgment artistic value without requiring every accomplishment to be a larger or more forceful action.
+    works_well_when: The rejected action is genuinely available and attractive, and the alternative has an intelligible consequence or cost.
+    tradeoffs: [Restraint is not universally preferable; a story promising audacious action may lose value if every display of skill is replaced by caution.]
+    common_beginner_failure: Inaction is praised as wisdom without showing what it avoids, enables, or costs.
+    compatible_patterns: [accountable intervention, consequential choice, boundary recognition]
+    tensions: [universal caution, compulsory moral improvement]
+    questions: ["Why is the attractive intervention wrong in this situation?", "What ability remains valuable even when unused?", "Would acting boldly be the better choice under another condition?"]
+    architecture_targets: [Choice, Resistance, Character agency, Payoff]
+    strength: OPTIONAL_TECHNIQUE
+  - option_id: particular_excellence
+    name: Particular excellence
+    what_it_is: Demonstrate a specific high standard through actual comparison or complementary accomplishment, without converting one success into an overall ranking of people.
+    craft_function: Preserves earned admiration, genuine rivalry, and the pleasure of multiple distinctive contributions.
+    works_well_when: The conditions of excellence are meaningful, another competent person's result is credible, and a shared contest can have an actual winner.
+    tradeoffs: [Complementarity cannot replace the pleasure of winning when a fair contest is promised; not every craft scene requires comparison.]
+    common_beginner_failure: Supporting experts are asserted to be exceptional but are denied any independent achievement or genuine victory.
+    compatible_patterns: [particular rivalry, negotiated interdependence, independent achievement]
+    tensions: [forced parity, protagonist monopoly]
+    questions: ["What is the shared standard if this is a contest?", "What may another person do better?", "What valuable experience survives without comparison?"]
+    architecture_targets: [Relationship, Character competence, Reader experience, Payoff]
+    strength: OPTIONAL_TECHNIQUE
+teaching_notes:
+  - note_id: outcome_is_not_experience
+    concept: An impressive outcome is not identical to competence delight
+    explanation: The same event can feel like a lucky escape, an earned accomplishment, a mystery, or a terrifying display of power. What the reader can perceive and anticipate matters as well as what happens.
+    question: What part of the achieved result can the reader appreciate as skill rather than luck or authorial assertion?
+  - note_id: fluency_without_crisis
+    concept: Competence need not overcome extraordinary adversity
+    explanation: Familiar work, precision, economy, shared timing, and the beauty of a well-made result can be independently pleasurable. Do not introduce a needless crisis to justify every skillful act.
+    question: Would a quiet successful task fulfill the intended experience better than an escalating challenge?
+  - note_id: skill_not_endorsement
+    concept: Appreciating skill does not establish moral or personal superiority
+    explanation: A reader may admire technique while condemning its use, or enjoy a person's craft while another person makes the better decision. Distinguish evaluative dimensions.
+    question: Which part of the experience is admiration for ability and which part is approval of the action?
+common_failures:
+  - failure_id: asserted_genius
+    name: Asserted genius
+    symptom: Praise or an impossible-to-anticipate answer replaces an intelligible action and result.
+    correction: Choose a meaningful cue, relevant standard, or observable contrast and decide when the reader should understand it.
+  - failure_id: invented_weakness
+    name: Invented weakness
+    symptom: Other people fail obviously only to make the protagonist impressive.
+    correction: Give credible rivals and ordinary practitioners competent methods; let actual conditions explain different results.
+  - failure_id: explanation_overload
+    name: Explanation overload
+    symptom: Every action becomes a lesson even when the desired experience is effortless fluency, wonder, speed, or shared attention.
+    correction: Select the few distinctions needed for the experience and preserve the pleasure of the act itself.
+compatibility_rules:
+  - rule_id: competence_relationship
+    other_pack_id: reciprocal_expertise
+    relation: reinforces
+    statement: Actual expertise and feedback can change a relationship while allowing separate achievements; neither appreciation nor teaching entails mastery.
+    strength: STRONG_DEFAULT
+    suggested_question: What distinction becomes visible through another person's contribution, and what remains independently theirs?
+  - rule_id: competence_superhero
+    other_pack_id: superhero
+    relation: reinforces
+    statement: Extraordinary powers can be experienced through specific judgment and practiced execution as well as awe; an intended spectacle need not explain every movement.
+    strength: COMMON_PATTERN
+    suggested_question: Is the primary pleasure understanding the method, seeing the extraordinary event, or their interaction?
+  - rule_id: competence_antihero
+    other_pack_id: anti_hero
+    relation: tension
+    statement: Delight in a compromised person's ability need not imply ethical endorsement, automatic forgiveness, or universal superiority.
+    strength: BOUNDARY_WARNING
+    suggested_question: What can the reader admire while still recognizing the cost or rejecting the use?
+  - rule_id: competence_determinism
+    other_pack_id: hard_determinism
+    relation: reinforces
+    statement: Practice, attention, material conditions, and deliberation can causally produce excellent action without requiring metaphysically uncaused choice.
+    strength: COMMON_PATTERN
+    suggested_question: Which acquired distinction or changed condition explains the successful exercise of skill?
+  - rule_id: competence_corporate
+    other_pack_id: corporate_superhuman_metropolis
+    relation: tension
+    statement: Public status, licensing, and commercial recognition may diverge from demonstrated competence; ability alone does not confer permission.
+    strength: COMMON_PATTERN
+    suggested_question: Who can demonstrate a skill, who may exercise it, and who receives credit?
+decision_hooks:
+  - hook_id: competence_perception
+    decision: reader experience of expertise
+    question: Which distinction should the reader learn to appreciate and when?
+    recommended_option_id: calibrated_perception
+  - hook_id: competence_growth
+    decision: earned competence progression
+    question: What new feasible action demonstrates the change in capability?
+    recommended_option_id: expanded_repertoire
+  - hook_id: competence_performance
+    decision: pleasure of practiced performance
+    question: Which successful action is worthwhile to experience even without another plot consequence?
+    recommended_option_id: practiced_execution

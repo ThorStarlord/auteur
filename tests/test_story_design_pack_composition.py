@@ -83,3 +83,30 @@ def test_relationship_pack_composes_with_existing_distinct_domains():
     assert "reciprocal_expertise" not in [
         source.pack_id for source in compose_packs(["superhero"]).selected_packs
     ]
+
+def test_experience_pack_retains_source_strength_and_heterogeneous_interactions():
+    from auteur.story_design_packs.integration import build_story_design_context
+    from auteur.story_design_packs.registry import get_design_pack_registry
+
+    ids = ["superhero", "anti_hero", "hard_determinism",
+           "corporate_superhuman_metropolis", "reciprocal_expertise",
+           "competence_delight"]
+    context = build_story_design_context(ids)
+    composition = compose_packs(ids).model_dump(mode="json")
+    assert {key: context[key] for key in composition} == composition
+    rows = context["selected_pack_knowledge"]
+    assert [row["source"]["pack_id"] for row in rows] == ids
+    assert len({row["knowledge"]["pack_kind"] for row in rows}) == 6
+    pack, digest = get_design_pack_registry().get("competence_delight")
+    assert rows[-1]["knowledge"] == pack.model_dump(mode="json")
+    assert rows[-1]["source"]["content_hash"] == digest
+    assert any(rule["rule_id"] == "competence_antihero"
+               and rule["strength"] == "BOUNDARY_WARNING"
+               for rule in rows[-1]["knowledge"]["compatibility_rules"])
+    assert any("Competence Delight" in line and "Reciprocal Expertise" in line
+               for line in composition["reinforcing_patterns"])
+    assert any("Competence Delight" in line and "Anti-Hero" in line
+               for line in composition["productive_tensions"])
+    assert composition["actual_conflicts"] == []
+    assert [p.pack_id for p in compose_packs(["superhero"]).selected_packs] == ["superhero"]
+    assert build_story_design_context(None) is None
