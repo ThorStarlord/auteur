@@ -28,3 +28,9 @@ mutation remains behind the existing explicit proposal and ratification paths.
 V1 supplies Superhero, Anti-Hero, Hard Determinism, and Corporate Superhuman
 Metropolis packs. The existing Erotic Fiction Genre Pack remains supported by
 its original compatibility API.
+
+## Broader creative knowledge and constraint reasoning (2026-12-02)
+
+The pack families are composable domain knowledge for creative reasoning, not simply genre classification or static lessons. The separate Studio Genre Pack resources are one substantial creative-knowledge implementation; the existing Story Design Pack types (genre, character, theme, setting) and Tutor/Discovery path remain in use. Pack rules of different strengths and tensions are advisory unless they correspond to an author-adopted commitment. A possible incompatible convention need not prohibit a deliberate subversion. Explicit author constraints, established fictional conditions and accepted Identity remain controlling.
+
+Story Discovery's explicit design-pack context preserves the existing composition summary and also supplies the selected typed source packs, their identities and content hashes, and guidance to reason about conditional rule strength and interaction. This prevents flattened compatibility descriptions from standing in for their actual source context. No selection still supplies no context; the existing CLI/Tutor composition contract and acceptance boundary are unchanged. This is a bounded source-context refinement, not demonstrated improvement of model reasoning. See the [constraint-reasoning pilot](../qualification-evidence/genre-grounded-creative-intelligence-20261201/CONSTRAINT-REASONING-PILOT.md) and [Genre Pack guide](../guides/genre-packs.md). Further pack-family expansion and common Studio integration are evidence-directed opportunities, not an immediate new architecture.

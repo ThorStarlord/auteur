@@ -16,3 +16,47 @@ def test_composition_does_not_create_a_silent_conflict_winner():
     assert result.productive_tensions
     assert result.actual_conflicts == []
 
+
+def test_discovery_context_preserves_selected_sources_and_rule_strengths():
+    from auteur.story_design_packs.integration import build_story_design_context
+    from auteur.story_design_packs.registry import get_design_pack_registry
+
+    ids = ["superhero", "anti_hero", "hard_determinism", "corporate_superhuman_metropolis"]
+    context = build_story_design_context(ids)
+    composition = compose_packs(ids).model_dump(mode="json")
+    assert {key: context[key] for key in composition} == composition
+    rows = context["selected_pack_knowledge"]
+    assert [row["source"]["pack_id"] for row in rows] == ids
+    assert {row["knowledge"]["pack_kind"] for row in rows} == {
+        "genre", "character", "theme", "setting"
+    }
+    for row in rows:
+        source = row["source"]
+        pack, digest = get_design_pack_registry().get(source["pack_id"], source["version"])
+        assert digest == source["content_hash"]
+        assert row["knowledge"] == pack.model_dump(mode="json")
+    rules = rows[1]["knowledge"]["compatibility_rules"]
+    assert any(rule["rule_id"] == "antihero_determinism"
+               and rule["strength"] == "STRONG_DEFAULT"
+               and rule["relation"] == "tension" for rule in rules)
+    assert "not accepted story facts" in context["usage"]
+    assert build_story_design_context(None) is None
+    assert build_story_design_context([]) is None
+
+
+def test_discovery_context_rejects_resource_drift(monkeypatch):
+    import pytest
+
+    from auteur.story_design_packs import integration
+    from auteur.story_design_packs.registry import get_design_pack_registry
+
+    real = get_design_pack_registry()
+
+    class DriftedRegistry:
+        def get(self, pack_id, version):
+            pack, digest = real.get(pack_id, version)
+            return pack.model_copy(update={"description": "Changed resource."}), digest
+
+    monkeypatch.setattr(integration, "get_design_pack_registry", lambda: DriftedRegistry())
+    with pytest.raises(ValueError, match="changed while preparing"):
+        integration.build_story_design_context(["hard_determinism"])
