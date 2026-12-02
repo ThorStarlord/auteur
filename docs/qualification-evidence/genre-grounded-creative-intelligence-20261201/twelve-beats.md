@@ -186,6 +186,32 @@ Asha looked at Daro.
 
 Daro looked back at her.
 
+Daro took one of his old route sheets from his case and opened it on the cart's seat.
+
+"Where were you when you stopped?"
+
+Lis pointed to the wrong side of the first column.
+
+"No," he said, looking again. "That can't be right. I came round the other way."
+
+Asha could see exactly why he had made the mistake. She knew how Daro drew a column when he was thinking about the ground around it. Lis had never needed to learn.
+
+Daro turned the sheet so that its bottom edge faced the direction Lis had been walking. Lis found the path at once.
+
+"Like that," he said.
+
+Daro gave him the sheet.
+
+"Would you come to the office next Wednesday? I want to find out how many of these things you can use."
+
+Lis glanced at the cart.
+
+"After the morning work?"
+
+"After the morning work."
+
+Asha watched Daro fold the rest of his papers. She had always thought that his delight in maps was a delight in knowing the places they showed. There was something else in his face when Lis found the turn.
+
 The guild was holding a meeting in the long room above the square. On the stairs they could already hear the chairman announcing the summer's first open survey competition.
 
 The task was simple to describe and difficult to accomplish: make a map from the gate to the far columns that another qualified guide could actually use. It would be judged for reliability across ordinary summer conditions, usefulness and the time a guide would need to reach the columns and return. A map that correctly said when not to take a route was more useful than one that made every walk look possible. The guild would run two trial mornings before the season ended.
@@ -444,7 +470,31 @@ Daro watched.
 
 He gave her a look of magnificent irritation.
 
-But he took his own map home that afternoon and tried three other ways of showing a height change.
+At the back of the room Lis and two of the younger porters were waiting for Daro. It was the second Wednesday he had arranged to go over their route sheets. They had each brought a drawing of a walk in Vey, because Daro had told them to draw a place they knew before attempting to describe the court.
+
+He had promised them half an hour.
+
+He looked at his survey drawing. He had meant to spend the rest of the afternoon correcting it before the next opening.
+
+Asha picked up her own sheets.
+
+"Want me to take them?"
+
+"No."
+
+He was silent a moment.
+
+"Ask Ilen to try the other drawing on Friday, would you?"
+
+She did.
+
+The porters spread their little maps over the desk. Daro put his competition sheet away. Lis had drawn the passage behind the guild stores as a straight line, even though it turned twice. One of his companions said she knew exactly why.
+
+Daro let her explain.
+
+Later, Asha passed the window of the guild office on her way home. The three porters were gone. Daro was still there, making a new drawing of a slope.
+
+The next morning he showed her three ways of marking a change in height. She liked the second best. Ilen liked the third. Daro sighed and asked them each to explain why.
 
 A week later, in the court, he asked Ilen to find the first place where the lower path turned.
 
@@ -524,9 +574,45 @@ She would not put an instruction on the map that she wouldn't want a guide to fo
 
 ## Chapter 6. The best thing in the window
 
-Nessa's screens were ready a day before she needed them.
+Two mornings before Nessa needed the screens, Bram took the first finished length to the bakery for a trial.
 
-Bram and Ina carried them downstairs in two rolls. They arrived at the bakery shortly after sunrise. Nessa was standing with both hands in a bowl of dough, calling to a young apprentice to move a table.
+The darker border had looked beautiful on his frame. Hung in the window, it cast a thick band of blue across the edge of a table.
+
+Nessa carried a plate of new rolls to the table and looked down.
+
+"Too dark," she said.
+
+Bram moved the cloth to the left. The band followed.
+
+"Could we leave the window like this for a while?"
+
+She agreed. He drank half a cup of coffee while the light shifted. The pale cloth above the border did what he had promised; the broad band made the corner of the table look as though it were under water.
+
+Nessa pushed the plate toward him.
+
+"I like the color. I need people to see their breakfast."
+
+He took the screen home.
+
+The dark border had been his favorite part. Removing half of it would cost him a length of cloth he had already paid for and several hours he had intended to spend on the next commission. The deadline would be tight.
+
+Asha found him cutting the border away.
+
+"She's not taking it?"
+
+"She's taking a screen she can use."
+
+He showed her the piece he had removed. It was a beautiful shade of blue.
+
+"Are you throwing it out?"
+
+"No. Ina wants it for a book cover."
+
+He sat down again. She fetched him something to eat and went back to her own drawings.
+
+Bram finished the revised screens on the evening before the installation. He had spent some of his expected profit on the alteration and would have to rent the larger frame for one more afternoon than he had planned. He put aside the removed border for Ina.
+
+The next morning he and Ina carried the screens downstairs in two rolls. They arrived at the bakery shortly after sunrise. Nessa was standing with both hands in a bowl of dough, calling to a young apprentice to move a table.
 
 Bram measured the windows a second time.
 
@@ -668,7 +754,7 @@ He ran his finger along the path.
 
 The chairman made a note. Asha knew what it meant.
 
-At the reception that evening, her mother would once have told her, she would need to remember to smile. Asha had practiced a little smile in the mirror for the occasions on which she received compliments she had not wanted.
+At the reception that evening Asha knew she would have to hear the chairman praise a map she still hoped to beat. She had practiced a little smile in the mirror for the occasions on which she received compliments she had not wanted.
 
 She did not need it.
 
@@ -752,9 +838,21 @@ He pointed at the star.
 
 "And that."
 
-They took the proposal to the guild. The chairman agreed to commission a combined public route sheet in addition to the winning survey, subject to its usual review and the printer's price. Daro's prize remained his. Asha was asked whether she would contribute her drawing for the combined sheet. She agreed.
+They took the proposal to the guild. The chairman liked the idea of a combined public route sheet, but his printing budget for the summer had very little left in it. He proposed one sheet with both routes, and a separate small number of the complete winning survey for the guide office. The usual reviewers would have to approve the combined drawing before it went to visitors. Daro's prize remained his; the printing allocation would pay for the winning survey first.
 
-The young guides' booklet was a separate small undertaking. Daro could afford the first modest print run from his prize after he had paid for the winning survey's printing. He gave the first copies to the guides who had tried his early drawings. Ilen opened his and immediately objected to one of the symbols.
+The chairman asked Asha whether she would contribute her drawing to the public sheet. He could pay for a modest printing but not a second prize.
+
+She looked at the star.
+
+"Put both our names on it," she said.
+
+"Of course."
+
+She agreed.
+
+The guild reviewers and the two competitors checked the combined drawing at the next office meeting. A reviewer pointed out that it might be possible to see the viewpoint even on a day when the final ledge was unsuitable. Asha agreed, and they marked the viewpoint as a separate possible destination, with its own return instruction. They retained both warnings and approved the sheet for the ordinary guide service. The printer's estimate fitted the remaining budget.
+
+The teaching booklet was a separate small undertaking. Daro could afford a first modest print run from the remainder of the printing allocation after covering the winning survey, with the chairman's permission. He gave the first copies to Lis and the other porters, and to the guides who had tried his early drawings. Ilen opened his and immediately objected to one of the symbols.
 
 Daro listened for a while, then laughed.
 
@@ -762,7 +860,7 @@ Daro listened for a while, then laughed.
 
 Asha received the proof of the combined sheet from Ina. The weather notes were printed in the same dark ink as the routes, not squeezed into a corner. Her star was exactly where she wanted it.
 
-On the last opening of the season, an ordinary guide took a party to the star. Asha had been assigned to the gate that morning, and could see the small figures on the rim through the arch. The court was clear. She hoped the visitors would get all three layers of cloud.
+On the last opening of the season, an ordinary guide took a party to the star with one of the new printed sheets. Asha had been assigned to the gate that morning, and could see the small figures on the rim through the arch. The court was clear. She hoped the visitors would get all three layers of cloud.
 
 A little girl came to stand beside her. She was wearing a coat whose buttons were much too large.
 
