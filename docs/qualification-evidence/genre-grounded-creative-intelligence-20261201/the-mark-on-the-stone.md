@@ -44,7 +44,7 @@ Her sister's handwriting was as large and untidy as ever.
 
 Fara turned the envelope over, although she knew there was nothing written on the back. Then she put her work aside and opened it.
 
-Leda would be in Namar for nine days that summer, between two sea journeys. She was going on to join her daughter's household at a town much farther down the coast. The ship she was taking had already been booked. If Fara could come, this was the chance.
+Leda would be in Namar for nine days late in the coming summer, between two sea journeys. She was going on to join her daughter's household at a town much farther down the coast. The ship she was taking had already been booked. If Fara could come, this was the chance.
 
 Eighteen years.
 
@@ -54,7 +54,7 @@ Fara had been putting a little aside from her work each week. She had not told L
 
 She finished the sleeve, locked the shop and went down to the harbor office.
 
-There was a ship leaving in twelve days. If the voyage went as expected, it would reach Namar two days before Leda. It was the last sailing on which she could reasonably expect to arrive before Leda left. The return fare would take almost all her savings. She would have to be away for weeks.
+There was a ship leaving in twelve days. If its three-week voyage went as expected, it would reach Namar two days before Leda. It was the last sailing on which she could reasonably expect to arrive before Leda left. The return fare would take almost all her savings. She would have to be away for weeks.
 
 The clerk put the departure date on a scrap of paper.
 
@@ -88,9 +88,9 @@ She could not remember the sound of her sister's laughter.
 
 Asha had four letters from Bram on the kitchen table.
 
-The first had arrived after the previous summer's expedition. It contained a description of Sali's workshop and a drawing of a very ugly pot. The second contained a length of blue thread which Bram insisted was not dyed cloth, and therefore did not break his promise to write actual letters.
+The first had arrived after the previous summer's expedition. Asha had made one further supervised visit before the season ended, carrying Bram a parcel from home and returning with another set of accounts. It contained a description of Sali's workshop and a drawing of a very ugly pot. The second contained a length of blue thread which Bram insisted was not dyed cloth, and therefore did not break his promise to write actual letters.
 
-The third was about money. He had earned enough to remain through the winter, and Sali had offered him a further period of work. He was taking it.
+The third was about money. He had earned enough to remain through the winter, and Sali had offered him a further period of work. The money had come partly from making the ordinary stock that the workshop sold every week. He was taking it.
 
 The fourth had arrived that morning.
 
@@ -198,7 +198,7 @@ Daro read it.
 
 "Then the crossing isn't reliable in all ordinary summer weather."
 
-She knew he was right about the mark. She had stood beside it herself. On the wet morning of their competition she had waited in the square for his guide to appear, not knowing whether the hollow was passable.
+She knew he was right about the mark. She had stood beside it herself. She knew that a guide's decision to turn back could keep a party safe and still leave the travelers in the wrong city. On the wet morning of their competition she had waited in the square for his guide to appear, not knowing whether the hollow was passable.
 
 But she had also been on two successful crossings. The guides had checked the route both times. The new parties would have the same maps, the same restrictions and an adequate return margin. She thought of the people who could finally afford to come.
 
@@ -254,7 +254,7 @@ Fara read the notice twice.
 
 She went straight to the guild office.
 
-The clerk showed her the dates on which there were places. One departure fell during Leda's visit to Namar, two days before her onward ship was due to leave.
+The clerk showed her the dates on which there were places. One departure, in six weeks' time, fell near the end of Leda's visit to Namar, two days before her onward ship was due to leave.
 
 "Do you get there that morning?"
 
@@ -286,7 +286,7 @@ She pointed to the sentence on the notice.
 
 "How often does that happen?"
 
-He had no figure for that. The summer visitor service had only just begun. He showed her the cancellation information, which described the refund if the onward passage could not be completed.
+He had no figure for that. The summer visitor service had not yet begun. He showed her the cancellation information, which described the refund if the onward passage could not be completed.
 
 Fara understood that she could not insist upon going through an unsafe place. She also understood that a refund would not buy her another meeting with Leda.
 
@@ -316,9 +316,9 @@ Fara considered this.
 
 She agreed to let the guild use the picture in the visitor announcement. She made the photographer promise not to print the address of her sister.
 
-He promised.
+He promised. A few days later she saw the portrait in the window of the guild office, beside the fare and Asha's signed announcement. She liked the way the light fell across the lid of the box. The photographer had made her look as though she were already on her way.
 
-When she got back to the theatre, Rima was marking the positions of the chairs on the stage.
+At rehearsal that week, Rima was marking the positions of the chairs on the stage.
 
 Fara put her ticket on the table.
 
@@ -336,9 +336,9 @@ Fara had never been so pleased with a silence.
 
 ## Chapter 5. A little more room
 
-The first two parties under the new summer program arrived safely in Namar.
+On the second and fourth weeks after the announcement, the first two parties under the new summer program arrived safely in Namar.
 
-Their guides sent back accounts. The water at the third column had been low. The Namari hollow had been clear. The two cities' opening windows had been close to those predicted, and the visitors had returned on the arranged mornings.
+Their guides brought back accounts when the parties returned, a week after each departure. The water at the third column had been low. The Namari hollow had been clear. The two cities' opening windows had been close to those predicted, and the visitors had returned on the arranged mornings.
 
 The waiting room in Vey was full of pictures. A man had brought back a hat; a woman had brought back three patterns for children's dresses. The guild had allowed a little space on a table for the visitors to display what they had made or bought.
 
@@ -348,11 +348,11 @@ Nessa came in with a basket of bread. She had been trying a recipe Orra had sent
 
 Asha bought three pieces.
 
-"I've booked Orra a place when she comes this way," Nessa said.
+"I've asked Orra if I can pay for a place when she comes this way," Nessa said.
 
 "Have you?"
 
-"If she wants it. She's asked me what time the boats leave."
+"If she wants it. She hasn't made a booking. She's asked me what time the boats leave."
 
 "The boats?"
 
@@ -416,7 +416,7 @@ There were letters to answer, a new group of guides to arrange, and a reporter w
 
 By the time she reached home she was thinking about the next morning's visitors rather than the notice.
 
-The notice remained on the wall.
+She did not ask the chairman again. The notice remained on the wall.
 
 ## Chapter 6. The woman in the coat
 
@@ -512,7 +512,7 @@ Daro was responsible for the route. He had a copy of the combined survey in his 
 
 Eight travelers, the usual guides, the reserve time and the expected overlap had all been checked. The Namari gate was due to open first, as on the previous outward visits. It would close before the Vey gate.
 
-There had been ordinary rain in Vey overnight. The rain court, when the arch opened, was gray.
+There had been ordinary rain in Vey overnight. The rain court, when the arch opened, was gray. The agreed overlap was three minutes; the departure window at Vey extended a further three minutes beyond the predicted closing of Namar's gate.
 
 Daro waited long enough to see that the wind on the visible approach was mild. The ridge hid the hollow and the water mark from the gate. They could not know its condition until they reached it. The operating plan allowed an approach to the third column and a return if they could not go farther.
 
@@ -550,7 +550,7 @@ At or above.
 
 Daro looked at the clock and the drawing.
 
-They would have to go back to the place where the paths separated, climb to the upper rim and go around the long way. Even in clear weather, the remaining time would not be enough. They had less than two minutes before the Namari gate was due to close.
+They would have to go back to the place where the paths separated, climb to the upper rim and go around the long way. Even in clear weather, the measured detour would take more than two and a half minutes from where they stood. They had less than two minutes before the Namari gate was due to close.
 
 "No."
 
@@ -608,7 +608,7 @@ Daro touched the ground. A blue line appeared along the path they had just taken
 
 "Keep to the line," he said.
 
-The first group reached the gate with a little of the reserve time remaining. Asha went across into Vey and took her place beside the arch. Daro stayed behind with the remaining travelers and the guides.
+The first group reached the gate with a little of the reserve time remaining. They had spent much longer returning in the mist than they had taken to reach the column. The slower party was not yet in sight. Asha went across into Vey and took her place beside the arch. Daro stayed behind with the remaining travelers and the guides.
 
 Someone in the square called her name.
 
@@ -676,7 +676,7 @@ The next opening was a week away.
 
 Leda would be gone.
 
-Fara had sent a message through the guild. They would pass it to the Namari guides at the next opportunity, and they could send it by ship if the gates did not overlap. By then Leda would not be there to receive it in person.
+Fara had left a message with the guild. She had asked whether the gate attendants could pass it to the Namari guides that morning. By the time the party had come home the other gate was already shut. The next opportunity to leave a message on the meadow or deliver it in Namar was too late for the meeting.
 
 She took a new sheet of paper.
 
@@ -746,7 +746,7 @@ Fara was asked whether she had received her fare.
 
 She placed the wooden box on the table.
 
-The chairman explained that the guild had been trying to arrange travel by ship. A message from Namar had confirmed that Leda's ship had left two days after the intended visit. Eren had asked the harbor office whether the message could be forwarded to her next port.
+The chairman explained that the guild had been trying to arrange travel by ship. A guide had brought back a message from Eren that morning, at the next suitable overlap. Leda's ship had left two days after the intended visit. She had asked the harbor office to forward any message from her sister to her next port.
 
 Fara nodded.
 
@@ -818,7 +818,7 @@ Asha stayed.
 
 Daro's objection had been recorded in the original meeting notes. He had not signed the notice. The full route reports showed that the guides had followed the operating conditions. Nothing in those conditions had told them to go through the flooded steps.
 
-The council withdrew Asha's authority to endorse routes for the rest of the season. The chairman's approval of visitor notices would be subject to separate council review. The guild was required to correct the public notice and give the people who had booked a clear account of what might prevent a crossing, with the option to cancel and receive their fare back.
+The council withdrew Asha's authority to endorse routes for the rest of the season. The chairman's approval of visitor notices would be subject to separate council review. The guild was required to correct the public notice and the ticket-office explanation, and to give the people who had booked a clear account of what might prevent a crossing, with the option to cancel and receive their fare back. The council did not withdraw the visitor allowance.
 
 Asha would continue her supervised gate-holding work. The rescue account was accepted. It was not evidence that the public announcement had been accurate.
 
@@ -861,6 +861,22 @@ Asha went down to the shops with a bundle of the new notices. At the butcher's c
 She was still glad the affordable places existed. She did not know how many people would take them now.
 
 She put up the new notice.
+
+A man who was waiting at the butcher's counter read it. He asked her whether he should still book a place for the date he had chosen. His son was leaving Namar soon afterward.
+
+Asha asked him when the ship left.
+
+He told her.
+
+"That doesn't leave you another opening," she said.
+
+He looked at the fare. "I can just afford the boat."
+
+She said she would show him the two dates at the office if he wanted.
+
+"I'll have a look myself."
+
+He went out of the shop. She did not know which journey he would buy.
 
 Across the square, Nessa had opened the bakery windows. Asha went in and bought a roll.
 
