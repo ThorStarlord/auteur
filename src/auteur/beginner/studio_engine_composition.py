@@ -158,8 +158,12 @@ close finitely and which genuinely renew. If their merits depend on incompatible
 conditions, preserve the alternatives instead of forcing a hybrid. A comparison
 may return no new hypotheses; construct a new one only if the compatible
 conditions generate a distinctive possibility. Do not require the author to choose.
-If artistic learning suggests a refined purpose, distinguish it from the declared
-purpose and make the changed commitments and tradeoffs explicit; never adopt it.
+When a transformation changes the work's attraction, distinguish declared purpose
+from inferred characteristic pleasures. Compare the concrete means of sustaining
+or transforming a pleasure and name irreducible losses; familiar characters,
+settings or genre labels do not establish artistic continuity. If artistic learning
+suggests a refined purpose, make the changed commitments and tradeoffs explicit;
+never adopt it on the author's behalf.
 Give each hypothesis a compact coherent design and concrete tradeoff within the
 existing limits, not a full new candidate or a list of trope names. Keep the
 existing inquiry contract and noncanonical standing."""

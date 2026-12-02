@@ -160,3 +160,117 @@ The new creative reasoning point is **generative progression through changed pos
 ## Evidence ceiling and continuation
 
 This is direct construction by the active agent, not a blind matched comparison, fresh independent model response, complete four-Book manuscript or human reader evidence. Proposed institutional procedures are fictional, not practical bell-maintenance instructions. No production runtime was executed. The guidance changes and request-content assertions are source-level; tests remain unrun under the owner's narrowed claim. The earlier integrated replay and independent qualification responsibilities are unchanged. The next developmental question is whether an author can deliberately choose among qualitatively different continuing attractions after the same completed payoff, without having to abandon the original artistic purpose. No claim of causal improvement or universally stronger fiction is made.
+
+
+## Follow-on construction — artistic identity without a permanent occupation
+
+Status: direct authored comparison added after the owner's approval of Generative Artistic Identity and Continuity. Baseline `b24d46d8e36123199a050111950a3514dabec6b9`. The earlier four-Book trajectory above remains the baseline proposal. The variants below are not revisions accepted by an author, actual manuscript scenes or independent reader observations.
+
+### The unresolved artistic question
+
+The transition from the public bell to a small concert preserves warmth, attentive work and voluntary relationships. But the brief also calls this a civic-fantasy/superhero sequence. Does a finale in which Rill is an ordinary beginner keep the reader's characteristic enjoyment of the extraordinary? Or is the loss of that enjoyment precisely the transformation the author wants?
+
+There is no established promise of a spectacular superhero victory in every Book. Do not invent one. Nor does retaining Rill, her city and the genre label establish continuity of the artistic experience. Compare the actual means by which the work produces pleasure. An inferred attraction remains a hypothesis about the work, not an author commitment. The following author-intention variations are research conditions, not recovered preferences.
+
+Hold Books I–III, Rill's existing ability to briefly still the vibrations of a chosen object, Omi's approved Thursday off week, Jori's existing concert and authorship, and the freedom of the participants fixed. The concert must complete; no emergency, hidden conspiracy, compulsory reunion, new ability or revocation of previously earned independence is permitted. Do not treat the final scene as an argument that the earlier work was lesser art.
+
+### A — Retain the ordinary beginner
+
+The original Book IV is a valid direction. Rill deliberately pursues a modest musical contribution that she cannot accomplish merely by exercising her power. Jori teaches her the response figure. Omi recognizes the particular part she has learned and applauds as a listener.
+
+> Rill had stood above a thousand people in uniform without thinking about her hands. Now she was terribly conscious of the one holding a little wooden striker.
+>
+> Jori nodded.
+>
+> Rill waited.
+>
+> The reply came from the other side of the semicircle. She sounded her note after it. Nobody had been saved, and nobody needed to know what she could do to the bell if she touched it. The piece went on, beautifully.
+>
+> Omi was in the second row. Afterward she said, "I liked your bit."
+>
+> "Which bit?"
+>
+> Omi sang the little interval. Rill laughed. She had spent a week getting that right.
+
+A provides a new pleasure: being known for a small accomplishment rather than a familiar exceptional capacity. It preserves the reader's enjoyment of particular, intelligible competence and chosen association. It does not preserve the experience of watching a superhuman ability accomplish something beautiful in the final undertaking. Do not rename that absent pleasure as ordinary musical skill and pretend it was retained. If the author wants the public hero's identity to recede while her life expands, this loss may be productive and entirely intentional.
+
+### B — Make the extraordinary one voice in the music
+
+For a research brief that wants superhuman distinctiveness to remain a concrete artistic ingredient, develop another Book IV. During an early rehearsal, Jori demonstrates a small composition whose phrases alternate freely ringing notes with sharply ended ones. The musicians already have an ordinary way to damp an instrument. No power user is needed to rescue or finish the concert. Rill hears an opportunity: she can make a particular note cease by briefly stilling the chosen instrument's vibrations. Jori agrees to try that effect, provided it serves the musical phrase and Rill learns the timing. There is a viable ordinary version if she declines.
+
+The power is unchanged. Use an instrument that can be struck, ring briefly, and then be stilled under the familiar contact arrangement; rehearse the effect with that instrument rather than asserting new range, selectivity or duration. Once quieted, the instrument need not resume its former vibration; a new stroke produces its next note. The important difference is the particular magical gesture and its audible placement, not a claim that no ordinary musician can ever achieve a sharp ending.
+
+Rill initially cuts a note too soon. The partner's reply is left exposed at the wrong moment. Jori invites her to listen to the whole phrase, and she learns the coordinated part over several rehearsals. Her ability makes an effect possible, not the artistic judgment to choose its instant. Jori retains compositional authority, the other players retain their own parts, and the concert retains its agreed venue and time. Do not apply the power to anyone's instrument without their agreement.
+
+> At the rehearsal Jori struck the little bronze disk and let it ring.
+>
+> "Now try it."
+>
+> Rill laid her fingers against the edge as she had done so often at East Gate, and briefly quieted the disk. The note vanished.
+>
+> Jori shook his head.
+>
+> She looked down. "Too soon?"
+>
+> "Listen to what she's playing." He nodded toward the woman with the low bell. "You're ending her sentence for her."
+>
+> The woman played the phrase again, this time looking directly at Rill. Rill heard where the answer belonged.
+>
+> On Thursday, the first note hung above the court. Rill touched the disk and stilled it at the agreed instant. Into the sudden space came the low bell, and then the swift little answer of Jori's instrument. A child in the front row opened his mouth in delight.
+>
+> The disk was struck again. Rill listened, waited, and made its second ending.
+>
+> Omi smiled at the little silence. She knew Rill's familiar gesture. She had never heard anyone use it quite like that.
+>
+> The final note was not Rill's. She waited with everyone else until it faded.
+
+The quieting act has changed artistic function: from a means of making repair possible to one part of a deliberately composed experience. It does not make the old repair a lesser use of power, create a new compulsory occupation or grant musical superiority. The apparent same gesture carries a changed meaning, and the unfamiliar performance still offers the characteristic pleasure of a particular extraordinary act whose significance can be understood.
+
+B loses part of A's force. The audience again has a reason to admire Rill's exceptional capacity; the deliberate anonymity of ordinary participation is less complete. If the author wants her to be appreciated without any exercise of power, A is stronger. B also does not deliver a superhero rescue. If the original attraction is heroic action under danger rather than the intimate use of extraordinary ability, the power's mere presence is insufficient. That purpose would require a genuinely different construction.
+
+### C — Preserve the spectacle, change the governing attraction
+
+A third legitimate direction is a performance-centered celebrity finale. The court invites Rill to become the advertised featured performer of a new composition built around her known stillness technique. Jori retains authorship and agrees to the commission; the musicians are paid and consent to their roles. Omi attends if she wishes. The work is complete, not a manufactured rescue or a restoration of licensing privilege.
+
+> When the final stroke fell, Rill held the bronze disk quiet. The enormous courtyard became still enough to hear the flags above the stage.
+>
+> Jori lifted his baton. The other players took up the phrase as the disk was struck again, and the sound seemed to bloom out of the silence.
+>
+> At the end he pointed toward Rill. She rose with the ensemble. In the next day's photographs, it would be her hand above the disk that everyone recognized.
+>
+> Omi waited until the applause had finished, then waved.
+
+This could be an excellent culmination for a public superhero story about learning to use distinctive ability in a new arena of public excellence. The primary anticipatory question would be whether Rill can realize the promised spectacular performance. The audience's enjoyment of her celebrated ability becomes governing, rather than one contribution to a shared ordinary pursuit. That shift is not intrinsically unethical, and consent and credit alone do not make its artistic identity equivalent to B. The same protagonist, power, concert, collaborators and genuine completed work could carry a different characteristic attraction.
+
+Under the established warm voluntary-activity research brief, C is less suitable than A or B because public recognition tends to dominate the newly opened freedom. Under an explicitly celebrity-centered or virtuosity-centered brief it could be preferred. Do not depict C as incompetent or morally suspect merely to make the comparison easy.
+
+### Compare the pleasure, not the label
+
+| Artistic commitment or inferred attraction | A: ordinary participation | B: extraordinary contribution | C: featured performance |
+| --- | --- | --- | --- |
+| Particular intelligible achievement | A learned small musical part | Timing a familiar power within a new composition | A prepared virtuoso effect |
+| Independently chosen association | Governing; Omi is a listener | Governing; power is one elected contribution | Preserved, but public achievement is foregrounded |
+| Superhuman action in the final work | Deliberately absent | Present and materially audible | Foregrounded and publicly celebrated |
+| Pleasure of being appreciated without performing an exceptional role | Strong | Partial | Not the main attraction |
+| Completed public artwork | Present | Present | Present |
+| Existing independent authorization, repair competence and free-time arrangements | Unchanged | Unchanged | Unchanged |
+
+The first two rows are grounded in the common research brief and the previously constructed scenes. The particular importance of superhero action in the finale is unresolved, not a new author requirement. Heroic rescue is absent in all three versions. None would satisfy a newly imposed explicit promise of a climactic rescue without further reconstruction.
+
+For this bounded identity-continuity exercise, **select B conditionally**: assume that the author wants the extraordinary to remain an active aesthetic ingredient while preserving the new voluntary pursuit. Retain A as the earlier valid proposal and as the preferred direction under the explicit ordinary-beginner purpose. The added condition is the research selection's premise, not an amendment to an actual Story Identity. Do not infer that every fantasy story must demonstrate its magic in every ending.
+
+### What Auteur can learn
+
+There are three different questions at an artistic transformation:
+
+- Which commitments were actually declared or adopted?
+- Which pleasures does the existing construction make characteristic, and by what concrete means?
+- Which of those pleasures should be retained, transformed, relinquished or newly introduced under the author's present purpose?
+
+A recurring surface feature can carry a new artistic function (the same quieting gesture in repair and music). A changed domain can sustain a familiar pleasure (intelligible particular achievement in the workshop and concert). A recurring protagonist, power and setting can also accompany a substantially changed governing attraction (the featured performance). Neither familiarity nor novelty decides the question.
+
+The existing `reader_anticipation` resource supports learning to anticipate the silence before the musical reply; its `developing_reader_repertoire` option does not prescribe a concert. `competence_delight` distinguishes recognizing a promising effect from acquiring the practiced coordination to deliver it. `reciprocal_expertise` helps preserve Jori's and the other musicians' particular contributions. The Superhero resource's public-protector option makes public responsibility relevant where it is actually activated, but it does not prescribe a rescue in a voluntary artistic undertaking. Emotional Ambivalence permits an old valued role to remain worth missing without compelling a sad or compensatory ending. The new construction is the active agent's synthesis, not a stored pack rule.
+
+Retain only a focused comparison instruction in the existing whole-Architecture inquiry guidance: distinguish declared purpose from inferred characteristic pleasures; compare their concrete means and irreducible losses rather than assuming continuity from retained characters, genre labels or settings. Existing working intentions and accepted Identity remain controlling. The prior intention-continuity implementation already owns the distinction between historical lineage, continuing author-directed working intentions and canonical authority; no new Artistic Identity record, mandatory checklist, schema, metric or Pack is warranted.
+
+The comparison is direct creative research, not a measured audience-retention study. It proposes alternative Book IV scenes and consequences, not a full manuscript or actual saved Architecture/Realization result. No independent model, reader or live Studio execution was performed. The preceding runtime and V1 qualification responsibilities remain deferred without being discharged.
