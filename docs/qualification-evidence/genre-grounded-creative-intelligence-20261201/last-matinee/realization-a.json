@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "summary": "The Last Matinee: baseline realization for a finite romantic comedy. Two adults exchange anonymous farewell-film suggestions and meet as volunteer colleagues at a closing cinema. Late reciprocal recognition supports an explicit first date without saving the cinema or changing either person's future plans. All material is provisional.",
+  "elements": [
+    {
+      "id": "ada",
+      "kind": "character",
+      "title": "Ada Vale",
+      "description": "Adult window-display designer who volunteers for the farewell season; starts a six-week training placement in a neighboring city after closure, with no intention of cancelling it. She writes playful program pairings signed with a drawn comma.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-attention",
+        "e-identity",
+        "theme-choice"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "leon",
+      "kind": "character",
+      "title": "Leon Marr",
+      "description": "Adult bicycle mechanic who volunteers for the farewell season and remains in town for his business. He writes program replies signed with a small square. His invitations are specific and he respects refusals.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-attention",
+        "e-identity",
+        "theme-choice"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "cinema",
+      "kind": "location",
+      "title": "The Orchard Cinema",
+      "description": "A neighborhood cinema with a settled six-week farewell season before its lease ends; the volunteers' task is to complete the screenings and inventory, not to save the institution.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-closure",
+        "r-loss",
+        "s-finite"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "board",
+      "kind": "world_system",
+      "title": "Anonymous program board",
+      "description": "The manager supplies a public foyer board with paired film suggestions and reply cards, deliberately anonymous unless both correspondents agree to disclose. Contributions are optional; identity is not needed for participation.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "t-anonymity",
+        "e-identity",
+        "g-comedy"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "sc-first",
+      "kind": "scene",
+      "title": "A comma and a square",
+      "description": "Ada posts a double-bill pairing of a film about trains and a film about someone missing a train. Leon answers with a square and 'A whole evening about timetables? Only if the interval runs late.' Ada replies 'You supply the interval.' Their written exchange starts by mutual election.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-attention",
+        "e-identity",
+        "t-anonymity",
+        "a-double"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "sc-work",
+      "kind": "scene",
+      "title": "The leaning letter",
+      "description": "During their volunteer shift, Ada holds up a crooked removable foyer letter and Leon offers a level, then deliberately holds it at the same angle until she laughs. They work together, and later an anonymous card jokes that even a crooked letter deserves a level playing field. Others saw the exchange, so the echo is not proof.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-attention",
+        "e-identity",
+        "a-double",
+        "g-comedy"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "sc-plans",
+      "kind": "scene",
+      "title": "Six Saturdays",
+      "description": "During an inventory shift Ada mentions her placement begins after the closure and that she has class on Saturday mornings; Leon says the repair shop is open late Friday. They enjoy a shared packet of biscuits and continue the work. Neither makes a romantic claim, and the future scheduling facts remain.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-closure",
+        "e-attention",
+        "theme-choice"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "sc-reveal",
+      "kind": "scene",
+      "title": "Turn the card over",
+      "description": "Near the final screening, the two anonymous correspondents agree on a voluntary exchange at the board: each turns over a card marked with the other's sign only after both have arrived. Ada sees the square and Leon sees the comma. They recognize each other and laugh at earlier echoes; she explicitly asks if he wants to see a film with her after closing.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "t-disclosure",
+        "e-identity",
+        "e-attention",
+        "t-invitation",
+        "r-warmth"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "sc-choice",
+      "kind": "scene",
+      "title": "A date after the ending",
+      "description": "Leon suggests the neighboring city's Sunday afternoon film; Ada accepts and buys her own ticket. He will take the train; she will already be there for training. They confirm the time and neither makes promises about moving or changing work.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "t-invitation",
+        "e-attention",
+        "theme-choice",
+        "r-warmth"
+      ],
+      "anchor_refs": []
+    },
+    {
+      "id": "sc-farewell",
+      "kind": "scene",
+      "title": "The last matinee",
+      "description": "The final audience applauds the projectionist; the volunteers remove the foyer letters and share the final stale biscuits. Ada keeps an old blank program with the manager's permission. The building closes. Leon waves at the station on Sunday, and Ada holds up her own ticket.",
+      "scope": "whole_story",
+      "architecture_refs": [
+        "e-closure",
+        "r-loss",
+        "r-warmth",
+        "s-finite"
+      ],
+      "anchor_refs": []
+    }
+  ],
+  "links": [
+    {
+      "id": "rl-ada-first",
+      "source": "ada",
+      "target": "sc-first",
+      "function": "Chooses the first anonymous suggestion"
+    },
+    {
+      "id": "rl-leon-first",
+      "source": "leon",
+      "target": "sc-first",
+      "function": "Offers an elective reply"
+    },
+    {
+      "id": "rl-board-first",
+      "source": "board",
+      "target": "sc-first",
+      "function": "Enables low-pressure exchange"
+    },
+    {
+      "id": "rl-first-work",
+      "source": "sc-first",
+      "target": "sc-work",
+      "function": "Makes the second register potentially recognizable"
+    },
+    {
+      "id": "rl-work-reveal",
+      "source": "sc-work",
+      "target": "sc-reveal",
+      "function": "Provides a fair but nonexclusive echo"
+    },
+    {
+      "id": "rl-plans-choice",
+      "source": "sc-plans",
+      "target": "sc-choice",
+      "function": "Establishes the separate schedule constraints"
+    },
+    {
+      "id": "rl-reveal-choice",
+      "source": "sc-reveal",
+      "target": "sc-choice",
+      "function": "Enables a consciously chosen invitation"
+    },
+    {
+      "id": "rl-choice-farewell",
+      "source": "sc-choice",
+      "target": "sc-farewell",
+      "function": "The agreed meeting continues beyond default proximity"
+    },
+    {
+      "id": "rl-cinema-farewell",
+      "source": "cinema",
+      "target": "sc-farewell",
+      "function": "Completes the fixed farewell"
+    }
+  ],
+  "architecture_feedback": [
+    {
+      "id": "f-early",
+      "architecture_node_id": "e-identity",
+      "observation": "The late disclosure miniature concentrates recognition, explicit invitation and practical consent into very little narrative space; the existing warmth is credible but informed courtship is compressed.",
+      "proposed_change": "Consider voluntary midpoint disclosure followed by a concrete informed counteroffer. Preserve the independent cinema closure, initial playful exchanges and both plans; accept the loss of the late recognition surprise."
+    }
+  ],
+  "open_questions": [
+    "How much future certainty should the final station gesture imply?"
+  ]
+}

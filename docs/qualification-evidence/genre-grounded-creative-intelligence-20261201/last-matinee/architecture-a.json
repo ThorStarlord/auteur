@@ -1,0 +1,645 @@
+{
+  "schema_version": 2,
+  "summary": "A finite romantic comedy whose governing engine is voluntary reciprocal attention. A temporary shared undertaking enables low-pressure anonymous exchange, public interaction and eventual explicit choice. Curiosity about identity is a subordinate, exhaustible engine; impending closure generates independent sadness and a practical horizon without making romance a rescue. Preserve both participants' independent plans and an optimistic concrete beginning rather than lifelong certainty. The hierarchy is a working proposal.",
+  "nodes": [
+    {
+      "id": "g-romance",
+      "title": "Romance",
+      "category": "genre",
+      "summary": "Governing promise: a credible freely chosen connection that can survive the end of its enabling setting.",
+      "scope": "whole_story",
+      "parent_id": null
+    },
+    {
+      "id": "g-comedy",
+      "title": "Gentle comedy",
+      "category": "genre",
+      "summary": "Supporting pleasure: different registers of communication, literal interpretations and affectionate practical misunderstandings; nobody becomes a humiliation target.",
+      "scope": "whole_story",
+      "parent_id": null
+    },
+    {
+      "id": "e-attention",
+      "title": "Reciprocal attention",
+      "category": "engine",
+      "summary": "Voluntary exchanges reveal particularity, become mutually responsive, and eventually support explicit relational choice.",
+      "scope": "whole_story",
+      "parent_id": null,
+      "engine_design": {
+        "role": "governing",
+        "purpose": "Earn warm romantic anticipation and particular mutual regard.",
+        "activation": "Both adults have independent reasons to participate and can decline any further contact.",
+        "state_change": "Each answered exchange changes what they know and may willingly offer.",
+        "continuation": "Shift from low-pressure exchange to explicit negotiation; close on a modest concrete choice.",
+        "exhaustion_or_cost": "Repetition loses force without changing the relation; neither affection nor participation implies consent to romance."
+      }
+    },
+    {
+      "id": "e-identity",
+      "title": "Identity curiosity",
+      "category": "engine",
+      "summary": "Two communication channels invite the audience to connect an unknown correspondent to a known participant; evidence permits fair inference without intrusive investigation.",
+      "scope": "whole_story",
+      "parent_id": null,
+      "engine_design": {
+        "role": "supporting",
+        "purpose": "Give familiar interactions a second meaning and supply a bounded surprise.",
+        "activation": "Consensual anonymity and nonexclusive observable clues.",
+        "state_change": "The audience's and participants' hypotheses become more specific without establishing certainty.",
+        "continuation": "End when both voluntarily disclose; cannot honestly continue once known.",
+        "exhaustion_or_cost": "Excessive concealment may displace romantic agency or make the reveal carry the entire climax."
+      }
+    },
+    {
+      "id": "e-closure",
+      "title": "Closing shared undertaking",
+      "category": "engine",
+      "summary": "A valued temporary institution concludes on schedule; cooperative tasks and independent plans make that transition concrete.",
+      "scope": "whole_story",
+      "parent_id": null,
+      "engine_design": {
+        "role": "supporting",
+        "purpose": "Supply a finite horizon, local comedy and independent sadness.",
+        "activation": "A settled closure and worthwhile participation not undertaken solely for romance.",
+        "state_change": "The undertaking completes; its future meeting opportunities disappear.",
+        "continuation": "Close finitely; a new connection may acquire a different basis.",
+        "exhaustion_or_cost": "Do not reverse the closure as a romantic reward or force a partner to abandon a separate plan."
+      }
+    },
+    {
+      "id": "t-anonymity",
+      "title": "Anonymous exchange",
+      "category": "trope",
+      "summary": "Allows playful expression without social expectation; anonymity is mutually understood and elective.",
+      "scope": "whole_story",
+      "parent_id": "e-identity"
+    },
+    {
+      "id": "t-disclosure",
+      "title": "Voluntary recognition",
+      "category": "trope",
+      "summary": "A mutually offered reveal closes uncertainty rather than treating exposure as proof of entitlement.",
+      "scope": "whole_story",
+      "parent_id": "e-identity"
+    },
+    {
+      "id": "t-invitation",
+      "title": "Explicit invitation",
+      "category": "trope",
+      "summary": "A specific low-pressure offer makes a possible future actionable while leaving refusal viable.",
+      "scope": "whole_story",
+      "parent_id": "e-attention"
+    },
+    {
+      "id": "r-warmth",
+      "title": "Particular mutual regard",
+      "category": "reader_experience",
+      "summary": "The audience can enjoy the texture of repeated small responsive acts and anticipate a reciprocal choice.",
+      "scope": "whole_story",
+      "parent_id": null
+    },
+    {
+      "id": "r-loss",
+      "title": "Ordinary farewell",
+      "category": "reader_experience",
+      "summary": "A beloved place can end while a new relationship begins. Loss retains its own object.",
+      "scope": "whole_story",
+      "parent_id": null
+    },
+    {
+      "id": "theme-choice",
+      "title": "Attachment without capture",
+      "category": "theme",
+      "summary": "Choosing another person need not entail possessing their time, absorbing their future, or saving a place that is ending.",
+      "scope": "whole_story",
+      "parent_id": null
+    },
+    {
+      "id": "a-double",
+      "title": "Two registers",
+      "category": "aesthetic",
+      "summary": "Contrast compact playful written exchange with practical face-to-face conversation; echo wording with credible ambiguity.",
+      "scope": "whole_story",
+      "parent_id": null
+    },
+    {
+      "id": "s-finite",
+      "title": "Finite transition",
+      "category": "structure",
+      "summary": "From initial voluntary exchange through corroborating encounters and shared closure to a new concrete beginning.",
+      "scope": "whole_story",
+      "parent_id": null
+    }
+  ],
+  "links": [
+    {
+      "id": "l-identity-attention",
+      "source": "e-identity",
+      "target": "e-attention",
+      "function": "A second communicative register reframes observed mutual attention",
+      "engine_composition": {
+        "kind": "reinforces",
+        "mechanism": "Before disclosure, uncertainty lets a small written observation acquire a second meaning when it resembles an encounter.",
+        "tradeoff": "After disclosure the effect exhausts; delaying it can leave too little time for conscious relational choice."
+      }
+    },
+    {
+      "id": "l-closure-attention",
+      "source": "e-closure",
+      "target": "e-attention",
+      "function": "Shared tasks create optional encounters; closure makes further contact a choice",
+      "engine_composition": {
+        "kind": "enables",
+        "mechanism": "A temporary activity supplies recurring contact without compulsory intimacy; its end removes the default meeting place.",
+        "tradeoff": "The romance must develop a viable independent basis, not require the institution to survive."
+      }
+    },
+    {
+      "id": "l-closure-loss",
+      "source": "e-closure",
+      "target": "r-loss",
+      "function": "A completed local farewell has value independent of the romantic ending"
+    },
+    {
+      "id": "l-attention-warmth",
+      "source": "e-attention",
+      "target": "r-warmth",
+      "function": "Responsive offers and uptake make attraction intelligible"
+    },
+    {
+      "id": "l-anon-identity",
+      "source": "t-anonymity",
+      "target": "e-identity",
+      "function": "Consensual concealment permits fair inference"
+    },
+    {
+      "id": "l-disclosure-identity",
+      "source": "t-disclosure",
+      "target": "e-identity",
+      "function": "Mutual disclosure closes the finite uncertainty"
+    },
+    {
+      "id": "l-invitation-attention",
+      "source": "t-invitation",
+      "target": "e-attention",
+      "function": "A specific offer makes contact beyond the temporary setting possible"
+    },
+    {
+      "id": "l-attention-theme",
+      "source": "e-attention",
+      "target": "theme-choice",
+      "function": "Mutual choice retains independent plans"
+    },
+    {
+      "id": "l-register-identity",
+      "source": "a-double",
+      "target": "e-identity",
+      "function": "Differences and echoes make hypotheses possible"
+    },
+    {
+      "id": "l-romance-engine",
+      "source": "g-romance",
+      "target": "e-attention",
+      "function": "Reciprocal attention governs the romance"
+    },
+    {
+      "id": "l-comedy-aesthetic",
+      "source": "g-comedy",
+      "target": "a-double",
+      "function": "Juxtaposed registers support gentle incongruity"
+    },
+    {
+      "id": "l-structure-closure",
+      "source": "e-closure",
+      "target": "s-finite",
+      "function": "Fixed closure establishes finite progression"
+    }
+  ],
+  "emotion_targets": [
+    {
+      "id": "joy-regard",
+      "emotion": "joy",
+      "role": "primary",
+      "intended_effect": "Warm anticipation of two adults choosing one another for specific reasons.",
+      "eliciting_condition": "Voluntary attention becomes progressively particular, and both respond rather than merely receive admiration.",
+      "aesthetic_strategy": "Brief concrete offers, callbacks, everyday wit, alternating observable initiatives.",
+      "provenance": "agent_proposed"
+    },
+    {
+      "id": "sad-farewell",
+      "emotion": "sadness",
+      "role": "supporting",
+      "intended_effect": "Tender sadness at the loss of a shared setting without treating it as a failed romance.",
+      "eliciting_condition": "A valued undertaking genuinely ends; routine pleasures and other participants remain meaningful.",
+      "aesthetic_strategy": "Ordinary sensory details and a completed goodbye, not a forced tragedy.",
+      "provenance": "agent_proposed"
+    },
+    {
+      "id": "surprise-recognition",
+      "emotion": "surprise",
+      "role": "local",
+      "intended_effect": "A satisfying recognition that two registers belonged to the same person.",
+      "eliciting_condition": "Fair but nonexclusive clues are confirmed by voluntary disclosure.",
+      "aesthetic_strategy": "Echoes acquire meaning at a late reveal; avoid cheating through withheld viewpoint facts.",
+      "provenance": "agent_proposed"
+    },
+    {
+      "id": "fear-asking",
+      "emotion": "fear",
+      "role": "contrasting",
+      "intended_effect": "Small vulnerability of risking a refusal, not danger or dread.",
+      "eliciting_condition": "An independent future makes explicit further contact uncertain.",
+      "aesthetic_strategy": "Specific open-ended invitations and real ability to say no.",
+      "provenance": "agent_proposed"
+    }
+  ],
+  "complex_emotions": [
+    {
+      "id": "tender-farewell",
+      "title": "Tender farewell",
+      "basic_emotions": [
+        "joy",
+        "sadness"
+      ],
+      "context": "Pleasure in a new connection and sadness about the ending of a beloved routine remain independent, with no claim that one offsets the other."
+    }
+  ],
+  "genre_contracts": [
+    {
+      "genre_node_id": "g-romance",
+      "role": "governing",
+      "emotion_target_ids": [
+        "joy-regard",
+        "sad-farewell",
+        "fear-asking"
+      ],
+      "complex_emotion_ids": [
+        "tender-farewell"
+      ],
+      "trope_functions": [
+        "Anonymous exchange permits personal regard without prior expectation.",
+        "A mutual reveal ends uncertainty and enables a conscious invitation.",
+        "An explicit offer establishes a credible beginning."
+      ],
+      "trope_function_refs": [
+        {
+          "function_index": 0,
+          "trope_node_id": "t-anonymity"
+        },
+        {
+          "function_index": 1,
+          "trope_node_id": "t-disclosure"
+        },
+        {
+          "function_index": 2,
+          "trope_node_id": "t-invitation"
+        }
+      ],
+      "narrative_engine": "Reciprocal attention through distinct voluntary exchanges, with identity curiosity as subordinate.",
+      "structural_pattern": "Repeated exchange, increasingly specific encounters, chosen disclosure, explicit future arrangement.",
+      "aesthetic_strategies": [
+        "Responsive dialogue",
+        "Concrete acts",
+        "Respectful uncertainty"
+      ],
+      "payoff_expectations": [
+        "A mutual, viable beginning; both separate plans remain possible."
+      ]
+    },
+    {
+      "genre_node_id": "g-comedy",
+      "role": "supporting",
+      "emotion_target_ids": [
+        "joy-regard",
+        "surprise-recognition"
+      ],
+      "complex_emotion_ids": [],
+      "trope_functions": [
+        "Anonymity creates two registers whose juxtaposition permits affectionate irony.",
+        "A reveal pays off an earlier echo without humiliation."
+      ],
+      "trope_function_refs": [
+        {
+          "function_index": 0,
+          "trope_node_id": "t-anonymity"
+        },
+        {
+          "function_index": 1,
+          "trope_node_id": "t-disclosure"
+        }
+      ],
+      "narrative_engine": "Local incongruities in communication and practical shared work; not a separately renewable comic quest.",
+      "structural_pattern": "Recurring small comic encounters accumulate double meanings; recognition resolves one joke without ending ordinary humor.",
+      "aesthetic_strategies": [
+        "Understatement",
+        "Specific objects",
+        "Callbacks"
+      ],
+      "payoff_expectations": [
+        "Recognition and independent local amusement."
+      ]
+    }
+  ],
+  "genre_interactions": [
+    {
+      "id": "gi-comedy-romance",
+      "source_genre_id": "g-comedy",
+      "target_genre_id": "g-romance",
+      "kind": "reinforces",
+      "mechanism": "Playful differences reveal particular attention and make uncertain approach less solemn; comedy can be enjoyable even when a scene does not advance attraction.",
+      "risk": "A contrived misunderstanding or mockery could undermine trust; avoid treating every joke as a clue."
+    }
+  ],
+  "phases": [
+    {
+      "id": "p-exchange",
+      "title": "Begin an elective exchange",
+      "order": 1,
+      "scope": "whole_story",
+      "genres": [
+        {
+          "genre": "Romance",
+          "role": "governing"
+        },
+        {
+          "genre": "Gentle comedy",
+          "role": "supporting"
+        }
+      ],
+      "genre_activations": [
+        {
+          "genre_node_id": "g-romance",
+          "basic_emotions": [
+            "joy"
+          ],
+          "trope_functions": [
+            "Low-pressure anonymous response"
+          ],
+          "trope_function_refs": [
+            {
+              "function_index": 0,
+              "trope_node_id": "t-anonymity"
+            }
+          ],
+          "structural_function": "Establish reciprocal initiative."
+        },
+        {
+          "genre_node_id": "g-comedy",
+          "basic_emotions": [
+            "joy"
+          ],
+          "trope_functions": [],
+          "trope_function_refs": [],
+          "structural_function": "Introduce ordinary comic differences."
+        }
+      ],
+      "reader_experience": "Warm curiosity and ordinary amusement.",
+      "aesthetic": "Compact contrasting registers; visible shared activity.",
+      "narrative_function": "Establish voluntary participation and a finite setting; distinguish attraction from generic compatibility.",
+      "transition": "An answered offer warrants another exchange.",
+      "parallel_with": [],
+      "development": [
+        {
+          "dimension": "relational",
+          "engine_ids": [
+            "e-attention"
+          ],
+          "movement": "Strangers choose to continue a specific exchange.",
+          "condition_or_cost": "Each can stop without losing access to the shared undertaking."
+        }
+      ]
+    },
+    {
+      "id": "p-echoes",
+      "title": "Accumulate particular echoes",
+      "order": 2,
+      "scope": "whole_story",
+      "genres": [
+        {
+          "genre": "Romance",
+          "role": "governing"
+        },
+        {
+          "genre": "Gentle comedy",
+          "role": "supporting"
+        }
+      ],
+      "genre_activations": [
+        {
+          "genre_node_id": "g-romance",
+          "basic_emotions": [
+            "joy",
+            "surprise"
+          ],
+          "trope_functions": [
+            "An echo invites recognition"
+          ],
+          "trope_function_refs": [
+            {
+              "function_index": 0,
+              "trope_node_id": "t-anonymity"
+            }
+          ],
+          "structural_function": "Accumulate evidence without confirming identity."
+        },
+        {
+          "genre_node_id": "g-comedy",
+          "basic_emotions": [
+            "joy"
+          ],
+          "trope_functions": [],
+          "trope_function_refs": [],
+          "structural_function": "Exploit register differences and independently valuable work."
+        }
+      ],
+      "reader_experience": "Growing attraction and fair identity curiosity.",
+      "aesthetic": "Alternation of written wit and practical interaction.",
+      "narrative_function": "Give each participant independent goals and repeated opportunities to see the other's particularity.",
+      "transition": "A voluntary invitation to disclose becomes credible.",
+      "parallel_with": [],
+      "development": [
+        {
+          "dimension": "experiential",
+          "engine_ids": [
+            "e-identity",
+            "e-attention"
+          ],
+          "movement": "The audience can test a plausible correspondence between registers.",
+          "condition_or_cost": "No exclusive clue or intrusive search establishes entitlement."
+        }
+      ]
+    },
+    {
+      "id": "p-choice",
+      "title": "Recognition and explicit choice",
+      "order": 3,
+      "scope": "whole_story",
+      "genres": [
+        {
+          "genre": "Romance",
+          "role": "governing"
+        },
+        {
+          "genre": "Gentle comedy",
+          "role": "supporting"
+        }
+      ],
+      "genre_activations": [
+        {
+          "genre_node_id": "g-romance",
+          "basic_emotions": [
+            "surprise",
+            "joy",
+            "fear"
+          ],
+          "trope_functions": [
+            "Mutual disclosure",
+            "Explicit invitation"
+          ],
+          "trope_function_refs": [
+            {
+              "function_index": 0,
+              "trope_node_id": "t-disclosure"
+            },
+            {
+              "function_index": 1,
+              "trope_node_id": "t-invitation"
+            }
+          ],
+          "structural_function": "Resolve curiosity and establish a chosen future."
+        },
+        {
+          "genre_node_id": "g-comedy",
+          "basic_emotions": [
+            "joy",
+            "surprise"
+          ],
+          "trope_functions": [],
+          "trope_function_refs": [],
+          "structural_function": "Pay off double meaning without humiliation."
+        }
+      ],
+      "reader_experience": "A satisfying late recognition, followed by modest vulnerability.",
+      "aesthetic": "Confirm an earlier echo; leave space for a spoken invitation.",
+      "narrative_function": "Close identity uncertainty through mutual disclosure and convert attention into an actionable offer beyond the setting.",
+      "transition": "Both participants can accept without surrendering independent plans.",
+      "parallel_with": [],
+      "development": [
+        {
+          "dimension": "relational",
+          "engine_ids": [
+            "e-identity",
+            "e-attention"
+          ],
+          "movement": "Unknown correspondent becomes a known chosen person.",
+          "condition_or_cost": "Late disclosure compresses the time available for conscious courtship."
+        }
+      ]
+    },
+    {
+      "id": "p-farewell",
+      "title": "Close the undertaking",
+      "order": 4,
+      "scope": "whole_story",
+      "genres": [
+        {
+          "genre": "Romance",
+          "role": "governing"
+        },
+        {
+          "genre": "Gentle comedy",
+          "role": "supporting"
+        }
+      ],
+      "genre_activations": [
+        {
+          "genre_node_id": "g-romance",
+          "basic_emotions": [
+            "joy",
+            "sadness"
+          ],
+          "trope_functions": [
+            "Voluntary continuation"
+          ],
+          "trope_function_refs": [
+            {
+              "function_index": 0,
+              "trope_node_id": "t-invitation"
+            }
+          ],
+          "structural_function": "Confirm the modest mutual beginning."
+        },
+        {
+          "genre_node_id": "g-comedy",
+          "basic_emotions": [
+            "joy"
+          ],
+          "trope_functions": [],
+          "trope_function_refs": [],
+          "structural_function": "Preserve a local comic callback."
+        }
+      ],
+      "reader_experience": "Warmth alongside ordinary sadness.",
+      "aesthetic": "Specific farewell ritual; concrete limited future gesture.",
+      "narrative_function": "Complete the shared institution independently of romantic success and show that chosen contact can continue.",
+      "transition": "Finite ending; no claim of lifetime certainty.",
+      "parallel_with": [],
+      "development": [
+        {
+          "dimension": "thematic",
+          "engine_ids": [
+            "e-closure",
+            "e-attention"
+          ],
+          "movement": "Default proximity ends; a chosen connection acquires another basis.",
+          "condition_or_cost": "The closed undertaking stays closed; independent plans persist."
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "How much ordinary ambiguity should remain about the couple's longer-term future beyond their concrete first plan?"
+  ],
+  "open_question_ids": [
+    "q-future-horizon"
+  ],
+  "interpretations": [
+    {
+      "id": "i-closure",
+      "interpretation": "Treat the institution's scheduled closure as fixed and not a problem the lovers can solve.",
+      "affects": [
+        "e-closure",
+        "r-loss",
+        "s-finite"
+      ],
+      "consequences": "The farewell has its own ending; romance must develop beyond default proximity.",
+      "alternative": "A save-the-institution plot could support a different work but would alter this brief's purpose.",
+      "author_decision_required": false
+    },
+    {
+      "id": "i-anon",
+      "interpretation": "The anonymous exchange is elective and known to be anonymous; disclosure is invited rather than investigated or exposed.",
+      "affects": [
+        "e-identity",
+        "t-anonymity",
+        "t-disclosure"
+      ],
+      "consequences": "Identity curiosity can be playful without legitimizing intrusion; uncertainty cannot renew after recognition.",
+      "alternative": "Openly attributed exchanges would remove this particular recognition device.",
+      "author_decision_required": false
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "o-early-recognition",
+      "title": "Recognition before the final act",
+      "why_it_matters": "An earlier mutual reveal could turn the second half from identity curiosity into conscious, freely negotiated intimacy, at the cost of a late recognition surprise.",
+      "scope": "relationship",
+      "relationship": "deepens",
+      "artistic_potential": "More time for concrete mutual agency and chosen vulnerability.",
+      "intention_fidelity": "Preserves the warm hopeful romance and independent farewell, but changes the intended suspense progression.",
+      "requires_author_decision": false,
+      "provisional_primary": false
+    }
+  ]
+}
