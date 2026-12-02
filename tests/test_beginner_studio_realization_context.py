@@ -674,3 +674,33 @@ def test_comparative_realization_cli_can_select_sibling_alternatives(tmp_path, c
                  "--creative-goal", "Compare the different experiences."]) == 0
     pending = json.loads(capsys.readouterr().out)
     assert packet(pending)["inquiry_refs"] == refs
+
+
+def test_focused_siblings_are_not_a_whole_story_comparison(tmp_path):
+    from auteur.beginner.studio_architecture import _candidate
+    from auteur.beginner.studio_architecture_inquiry import (
+        complete_architecture_inquiry, prepare_architecture_inquiry,
+    )
+
+    store, _ = seeded(tmp_path)
+    pending = prepare_architecture_inquiry(store, {
+        "version": 1, "canvas_id": store.canvas_id, "target": "current", "operation": "explore",
+        "expected_candidate_request_sha256": _candidate(store)["request_sha256"],
+        "anchors": [{"kind": "node", "id": "eng_ledger"}],
+        "author_text": "Explore how a gift might change this engine.",
+    })
+    complete_architecture_inquiry(store, respond(pending, {
+        "schema_version": 1, "analysis": "Compare accounting and recognition.",
+        "hypotheses": [
+            {"title": "Recorded gift", "description": "The ledger changes how allocation is decided.",
+             "divergence_axis": "causal_engine"},
+            {"title": "Unrecorded gift", "description": "The carrier's personal action changes a relationship.",
+             "divergence_axis": "character_agency"},
+        ],
+    }))
+    sha = pending["request"]["request_sha256"]
+    with pytest.raises(ValueError, match="at most one focused"):
+        prepare_realization(store, inquiry_refs=[sha + "#h1", sha + "#h2"])
+    assert project_realization(store)["status"] == "not_started"
+    pending = prepare_realization(store, inquiry_refs=[sha + "#h1"])
+    assert packet(pending)["inquiry_refs"] == [sha + "#h1"]

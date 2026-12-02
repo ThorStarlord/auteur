@@ -298,7 +298,7 @@ Standing: three fresh, original same-agent prose sketches and one selective revi
 
 A candidate additional condition for this branch only: the instrument's loss followed a recorded delivery whose time can distinguish two otherwise plausible accounts. The keeper may consult a public transport record; neither magical appearance nor a shared memory proves the cause. This is a deliberate finite inquiry alternative, not a new invariant.
 
-She had been told for twenty years that her uncle had sold the instrument. The story came with a time, a particular market day when the boats left before noon.
+She had been told for twenty years that her uncle had sold the instrument and left it behind at the market, never bringing it home. The story came with a time, a particular market day when the boats left before noon.
 
 The record keeper turned the delivery book around. He was careful to show her the date at the top of the page, not the line that he had marked.
 
@@ -316,7 +316,7 @@ They went upstairs with their separately written accounts of the repair. She did
 
 She put her hand on the instrument and stopped. For the first time, returning it would not mean taking back something she thought he had chosen to get rid of.
 
-**Reading:** the transport records discriminate the asserted market-day sale only if the mark and signed records actually identify the instrument, not just a similar case. They do not establish the later cause, motive or ownership. Add the instrument's serial mark to the two load records, or narrow the ending to uncertainty about the case; do not market this as a definitive whodunit. The scene's payoff is a justified change of belief and a newly possible action. Its independent pleasure is the keeper's care in letting her read the records herself. A longer version needs a genuinely new question or an honest resolution, not another arbitrary withheld receipt.
+**Reading:** the transport records discriminate the asserted failure to bring the instrument home from the market only if the mark and signed records actually identify the instrument, not just a similar case. They do not establish the later cause, motive or ownership. Add the instrument's serial mark to the two load records, or narrow the ending to uncertainty about the case; do not market this as a definitive whodunit. The scene's payoff is a justified change of belief and a newly possible action. Its independent pleasure is the keeper's care in letting her read the records herself. A longer version needs a genuinely new question or an honest resolution, not another arbitrary withheld receipt.
 
 ### B. A room that belongs to more than one return (stewardship-governed)
 
@@ -384,9 +384,9 @@ She gave him the sheet. He made a copy for her, with the same careful, cramped n
 
 A source review reveals a concrete weakness in the first prose: the case's return does not establish that the instrument returned inside it. Keep the record keeper's restraint and the artisan's voluntary decision, but revise the evidential detail:
 
-> The outgoing list had the case's mark. The return inspection had the instrument's number, copied from the copper plate inside the sound hole. She had polished that plate every spring. The keeper let her find the number herself. The boat had brought the instrument back after the market closed. The account that her uncle had sold it at that market could not be true as told. What happened afterward was still open.
+> The outgoing list had the case's mark. The return inspection had the instrument's number, copied from the copper plate inside the sound hole. She had polished that plate every spring. The keeper let her find the number herself. The boat had brought the instrument back after the market closed. The account that he had left the instrument behind at that market could not be true as told. He might still have sold it under a different arrangement. What happened afterward was still open.
 
-This strengthens the finite discrimination without declaring a complete causal solution, inventing an authoritative confession or altering the hall rule. The new detail is a proposed branch-specific observation, not accepted story history. The other two scene prototypes do not need this addition. If a definitive explanation of the loss is the brief, there remains a missing discriminator; if recovery of one mistaken belief is the brief, the local payoff can close.
+This strengthens the finite discrimination about the object's return journey, not whether a sale occurred, without declaring a complete causal solution, inventing an authoritative confession or altering the hall rule. The new detail is a proposed branch-specific observation, not accepted story history. The other two scene prototypes do not need this addition. If a definitive explanation of the loss is the brief, there remains a missing discriminator; if recovery of one mistaken belief is the brief, the local payoff can close.
 
 ### Consequential creative comparison
 
