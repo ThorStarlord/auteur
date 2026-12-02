@@ -105,3 +105,57 @@ Five advisory options are authored in emotional_ambivalence@0.1.0: dual conseque
 The existing experience kind, registry, source-aware context and composition model are sufficient. Register a second resource under the same kind; no additional enum value, emotional measurement, affect classifier, or canon layer. Preserve all six previous resource blobs and their selection semantics. Test actual selection of either resource alone, both together in either order, duplicate handling, original summary preservation, source hash and strength capture, and a seven-resource heterogeneous composition. The new pack is not auto-selected. No live integrated generation or independent artistic evaluation is asserted.
 
 Under the owner's narrowed research claim, completion concerns the authored study, resource implementation and proportionate component checks. The prior fresh-session comparison and issue #673 remain separate. Further work should address a new creative reasoning problem or improve use of existing packs, rather than keep producing resources merely to increase inventory.
+
+## Close-reading refinement: the same act, not merely the same person
+
+The initial superhero miniature distinguishes a successful rescue from a later wrongful account. That supports ambivalence about a person, but it does not yet demonstrate different evaluations of one act. Consider a separate variant in which the public account itself is an accomplished performance:
+
+> The hero gave the whole history of the rescue in four minutes, without a note. He remembered the names of the two streets, the precise order in which the alarms had sounded, the way the old woman had asked after her dog before she asked after herself. The room went quiet at exactly the moment it needed to.
+>
+> Then he took credit for Tessa's decision. The sentence fitted the story beautifully.
+>
+> She waited until the applause had ended. When the reporter passed her seat, she held out the copy of her own incident report. "That part is wrong."
+
+Here the effectiveness and polish of the telling belong to the very performance that distorts responsibility. Its craft is appreciable without requiring approval of its use. The witness's correction has independent purpose; its success is not assumed. A version that deliberately refuses the pleasure of the speech and foregrounds Tessa's indignation may be more appropriate for a story about institutional injustice. Mixed appraisal is an artistic option, not a moral obligation to admire harm.
+
+## Close-reading refinement: retrospective meaning without forced reconciliation
+
+A separate possible addition to the ferry story, occurring after its completed crossing, tests the retrospective_reframing option. Runa has interpreted Nils's departure as a rejection of the new service. A former deckhand later gives her a letter Nils actually wrote before taking the other job:
+
+> He had written, "Tell the new girl she shouldn't try to make the old boat's timings work on this one. It's a different run." The next sentence offered a recommendation about the winter timetable. There was nothing about coming back.
+>
+> Runa folded the letter and put it beside the current schedule. She had been wrong about what he thought of the service. She did not know whether she had been wrong about anything else.
+
+The new evidence corrects her particular belief about his attitude; it does not establish affection, erase grief, require contact, or restore the shared arrangement. This addition is a hypothetical alternate extension, not part of the selected finite ending (and not a salvaged object from the ferry). It would be inappropriate if the letter's provenance were doubtful or if the author intended to preserve the original uncertainty. Retrospective reframing depends on actual evidence and an identifiable former interpretation.
+
+## Executed component verification
+
+Source-changing commit `da73d68920bb89d2ef1bbe35cdc5244993da8366`. Used a separate local copy of the previously reconstructed Experience Pack source slice. Applied the exact registry/test modifications and reconstructed the full new YAML; matched thirteen complete Git blobs to the candidate tree. The relevant model prefix remains exactly 4,854 ASCII bytes, FNV-1a 515840ec (full unchanged models.py blob fbfbdb2bb8090b86ede0d6fd5230a0018054fe74). The normal package initializers, later model classes and unexercised Tutor implementations were not loaded; the isolated initializer exports the real PackKind, StoryDesignPack and registry and the unused Tutor placeholders raise if invoked. No substitution of exercised loader, composition, context adapter, pack types, or resource data.
+
+Exact complete blob identities:
+
+| File (under src/auteur/story_design_packs unless prefixed tests/) | Git blob |
+| --- | --- |
+| registry.py | 8184f56382494e10afa8baeebbe451f43339ebf7 |
+| loader.py | fa42e3701c0e9517cf1b6a715c3b5ad00a4df606 |
+| composition.py | 828b4b282ffada5ebdcc86fe170b504daaeffaf0 |
+| integration.py | cc4d5529a523f35a1cdb1bd65ad229684c5b07b4 |
+| data/anti_hero/0.1.0.yaml | 721feeb2de78b983ead65515778f67392fc5b222 |
+| data/competence_delight/0.1.0.yaml | 3124a54f2f0fc465f9b4f75aabf8579e775193ca |
+| data/corporate_superhuman_metropolis/0.1.0.yaml | 1ecd476adbfd98fdd76c418e80d6ea721cc38a70 |
+| data/emotional_ambivalence/0.1.0.yaml | 13293eeb14ec24a5097d7c92bc91316ff5ade7d3 |
+| data/hard_determinism/0.1.0.yaml | 39a512c1c8c955907c1536d01c3827252c916177 |
+| data/reciprocal_expertise/0.1.0.yaml | 5712b0f6fa26458378ec4f9910e578e0324df19d |
+| data/superhero/0.1.0.yaml | bb1af908984314f5f52ebfe203331d542a044d44 |
+| tests/test_story_design_pack_core.py | be8ca7d8e59df6f8d7584a51e9336f7e4c9e0295 |
+| tests/test_story_design_pack_composition.py | eae958fdd419ab0500a5b7215d657933a1fbe880 |
+
+```sh
+PYTHONPATH=src python -m pytest -q tests/test_story_design_pack_core.py tests/test_story_design_pack_composition.py
+```
+
+Python 3.13.5 / Pydantic 2.13.5 / PyYAML 6.0.3 / pytest 9.0.2: **16 passed, 0 failed in 0.16 s**. Thirteen previously retained cases plus three new ones. All seven registered resources load; six original resource blobs remain unchanged. The two Experience Packs coexist without kind-based deduplication, preserve explicit ID order and deduplicate repeated identical IDs, remain independently selectable, and retain complete source knowledge and hashes. The seven-resource context retains both experience resources, six kinds, the Anti-Hero boundary warning and the relationship reinforcement. This is not a claim about the full installed application, CLI/Tutor execution, or live model behavior.
+
+One additional mechanical observation from the actual context adapter: using ordinary json.dumps with ensure_ascii=False, the Competence Delight-only context is 20,073 UTF-8 bytes; Emotional Ambivalence-only 20,570 bytes; both 40,149 bytes; all seven resources in registry order 86,307 bytes (11 reinforcement statements, 12 productive tension statements, zero explicit incompatible rules). This is not a token or latency estimate, an incompatibility proof, or the separate Studio Genre Pack packet cap. It highlights the growing cost of passing full source knowledge alongside the flattened summary. The useful next investigation is whether task-specific composition can preserve relevant creative distinctions, original strengths and provenance without burying them in irrelevant context. Do not impose a new deterministic ranking, compulsory compaction, or silent pack selection merely because more knowledge exists. Prefer a concrete multi-pack creative problem and compare what changes when the agent uses only the pertinent selected knowledge. No new pack taxonomy is required.
+
+The direct research increment is complete within the owner-authorized reduced claim. Independent pack-effect evaluation and V1 release qualification remain deferred, not passed. No additional owner decision is needed for ordinary bounded development.
