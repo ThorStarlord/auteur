@@ -170,3 +170,63 @@ test('after an answer arrives, the question already sent is not reused as a revi
   list.children[0].children.find(c=>c.dataset?.alternativeId==='h1').dispatch('click');
   assert.equal(used.length,1);assert.equal(used[0].authorText,'Develop h1 as a clarification.');
 });
+
+
+test('whole-architecture selection is explicit, keeps the draft and sends no request by itself',()=>{
+  const s=setup();
+  s.panel.setSelection(s.selection,s.actions);
+  s.panel.setBookEvidence(bookEvidence);
+  s.panel.setAuthorText('Compare governing narrative mechanisms.');
+  find(s.root,x=>x.dataset?.exploreWholeArchitecture==='true').dispatch('click');
+  assert.equal(s.panel.getAuthorText(),'Compare governing narrative mechanisms.');
+  assert.equal(s.sent.length,0);
+  assert.equal(s.panel.getBookEvidence(),null);
+  const chips=find(s.root,x=>x.attrs?.['aria-label']==='Selected source anchors');
+  assert.match(chips.children[0].textContent,/Whole working Architecture/);
+  find(s.root,x=>x.dataset.creativeSubmit).dispatch('click');
+  assert.equal(s.sent[0].operation,'explore');
+  assert.equal(s.sent[0].anchors.length,0);
+  assert.equal(s.sent[0].bookEvidence,undefined);
+  s.panel.setSelection([],[]);
+  find(s.root,x=>x.dataset.creativeSubmit).dispatch('click');
+  assert.equal(s.sent.length,1);
+});
+
+test('a recorded whole-architecture alternative cannot be rebound to a later selected node',()=>{
+  const sent=[],used=[];
+  const document={createElement(tag){return element(tag,this)}},window={};
+  runInNewContext(source,{window,document});
+  const root=document.createElement('section');
+  const panel=window.AuteurStudioCreativePanel.createCreativePanel({root,onAction:x=>sent.push(x),onRevise:()=>{},
+    onUseAlternative:x=>used.push(x)});
+  find(root,x=>x.dataset?.exploreWholeArchitecture==='true').dispatch('click');
+  panel.setAuthorText('Compare the entire Architecture.');
+  find(root,x=>x.dataset.creativeSubmit).dispatch('click');
+  panel.setSelection([{kind:'node',id:'different'}],[{operation:'explore',label:'Explore'}]);
+  panel.setInquiryResult({status:'ready',request_sha256:'d'.repeat(64),result:{schema_version:1,analysis:'A.',
+    intent:{scope:'whole_architecture',anchors:[],author_text:'Compare the entire Architecture.'},
+    recorded_observations:[],uncertainties:[],hypotheses:[{id:'h1',title:'Whole alternative',description:'First.',divergence_axis:'structure'}]}});
+  panel.setAuthorText('Develop the entire alternative.');
+  const section=find(root,x=>x.attrs?.['aria-label']==='Inquiry result');
+  const list=section.children.find(c=>c.className==='creative-alternatives');
+  list.children[0].children.find(c=>c.dataset?.alternativeId==='h1').dispatch('click');
+  assert.equal(used.length,1);
+  assert.equal(used[0].anchors.length,0);
+  assert.equal(used[0].selectedAlternative.inquiryRequestSha256,'d'.repeat(64));
+});
+
+
+test('whole-story comparison uses the same explicit Ask and does not request revision',()=>{
+  const s=setup();
+  find(s.root,x=>x.dataset?.exploreWholeArchitecture==='true').dispatch('click');
+  s.panel.setAuthorText('Compare the earlier whole designs.');
+  s.panel.setOperation('compare');
+  assert.equal(s.sent.length,0);
+  find(s.root,x=>x.dataset.creativeSubmit).dispatch('click');
+  assert.equal(s.sent.length,1);
+  assert.equal(s.sent[0].operation,'compare');
+  assert.equal(s.sent[0].anchors.length,0);
+  assert.equal(s.revised.length,0);
+  s.panel.setSelection(s.selection,s.actions);
+  assert.throws(()=>s.panel.setOperation('compare'),/not available/);
+});

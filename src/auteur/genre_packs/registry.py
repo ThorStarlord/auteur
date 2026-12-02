@@ -16,6 +16,13 @@ CREATIVE_PACK_VERSIONS = {
 }
 
 
+# New craft resources are explicitly selectable; retain the original default
+# until the integrated v0.1.0 baseline is qualified.
+CREATIVE_PACK_AVAILABLE_VERSIONS = {
+    pack_id: (version, "0.2.0") for pack_id, version in CREATIVE_PACK_VERSIONS.items()
+}
+
+
 class GenrePackRegistry:
     """Registry of available Genre Packs and subgenre profiles."""
 
@@ -25,7 +32,13 @@ class GenrePackRegistry:
         self._load_built_ins()
 
     def _load_built_ins(self) -> None:
-        for pack_id, version in (("erotic_fiction", "0.1.0"), *CREATIVE_PACK_VERSIONS.items()):
+        built_ins = [("erotic_fiction", "0.1.0")]
+        built_ins.extend(
+            (pack_id, version)
+            for pack_id, versions in CREATIVE_PACK_AVAILABLE_VERSIONS.items()
+            for version in versions
+        )
+        for pack_id, version in built_ins:
             try:
                 pack, content_hash = load_built_in_pack(pack_id, version)
                 self.register_pack(pack, content_hash)

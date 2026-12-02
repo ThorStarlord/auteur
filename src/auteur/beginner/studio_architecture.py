@@ -1651,6 +1651,15 @@ def _selected_alternative_context(store: CanvasStore, current: dict, selection: 
     if match is None:
         raise ValueError("selected alternative not found in the selected inquiry")
     intent = inquiry.get("intent") or {}
+    if intent.get("scope") == "whole_architecture":
+        # Reuse the exact request/response and freshness checks already used by Realization.
+        # A whole-design alternative has no focused Book origin to reconcile as historical.
+        from .studio_architecture_inquiry import realization_inquiry_alternative
+        verified = realization_inquiry_alternative(
+            store, f"{selection.inquiry_request_sha256}#{selection.hypothesis_id}"
+        )
+        match = verified["alternative"]
+        intent = verified["intent_as_read"]
     book_evidence = None
     if inquiry.get("book_evidence"):
         from .studio_architecture_inquiry import _book_evidence_status
@@ -1673,6 +1682,7 @@ def _selected_alternative_context(store: CanvasStore, current: dict, selection: 
     considered_mechanisms = [{"kind": anchor["kind"], "id": anchor["id"]}
                              for anchor in intent.get("anchors") or [] if anchor.get("kind") not in (None, "question")]
     return {
+        **({"inquiry_scope": "whole_architecture"} if intent.get("scope") == "whole_architecture" else {}),
         **({"book_evidence": book_evidence} if book_evidence else {}),
         **({"considered_questions": considered} if considered else {}),
         **({"considered_mechanisms": considered_mechanisms} if considered_mechanisms else {}),
@@ -1737,6 +1747,12 @@ def prepare_architecture(
             if not current or _current_candidate_freshness(store, current) != "ready":
                 raise BeginnerConcurrencyError("selected alternative source or guidance is stale")
             selected_context = _selected_alternative_context(store, current, selection)
+            if selected_context.get("inquiry_scope") == "whole_architecture":
+                if graph_intent is not None:
+                    raise ValueError("a whole-architecture alternative cannot be rebound to graph anchors")
+                active_pointer = _read(_root(store) / "latest_request.json")
+                if active_pointer and active_pointer.get("request_sha256") != current["request_sha256"]:
+                    raise BeginnerConcurrencyError("an outstanding architecture request supersedes this inquiry context")
         opportunity_context = None
         if selected_opportunity is not None:
             if not instruction.strip():

@@ -1,0 +1,405 @@
+{
+  "pack_id": "superhero",
+  "display_name": "Superhero Fiction",
+  "version": "0.2.0",
+  "schema_version": 1,
+  "description": "Craft lenses for exceptional capacities, differentiated competencies, public responsibility, affected agency, private identity and changing interpretation; admiration and moral judgment can diverge.",
+  "audience_promises": [
+    {
+      "id": "exceptional_agency",
+      "description": "Experience extraordinary capability as a consequential choice rather than mere spectacle.",
+      "strength": "STRONG_DEFAULT"
+    },
+    {
+      "id": "public_heroism",
+      "description": "Understand what protecting, helping or confronting danger changes for other people.",
+      "strength": "STRONG_DEFAULT"
+    },
+    {
+      "id": "identity_tension",
+      "description": "Explore the relationship between a public role and the person who bears it.",
+      "strength": "STRONG_DEFAULT"
+    }
+  ],
+  "emotional_targets": [
+    {
+      "id": "awe",
+      "name": "Awe",
+      "description": "An extraordinary action transforms the reader's sense of what is possible."
+    },
+    {
+      "id": "admiration",
+      "name": "Admiration",
+      "description": "A consequential act displays a quality worth respecting, not just superior power."
+    },
+    {
+      "id": "ambivalence",
+      "name": "Ambivalence",
+      "description": "An action can be impressive, necessary or attractive while its costs or motives remain troubling."
+    },
+    {
+      "id": "competence_delight",
+      "name": "Competence delight",
+      "description": "Satisfaction from expert judgment under distinctive constraints, including when another person has the better method."
+    },
+    {
+      "id": "solidarity",
+      "name": "Solidarity",
+      "description": "Interdependent decisions enable a shared achievement while preserving distinct contributions."
+    }
+  ],
+  "narrative_engines": [
+    {
+      "id": "power_responsibility",
+      "name": "Power and responsibility",
+      "description": "Exceptional capacity opens possibilities while creating obligations, limits or competing uses.",
+      "core_conflict": "What can be done versus what should be done and who bears the cost."
+    },
+    {
+      "id": "identity_access",
+      "name": "Identity and access",
+      "description": "Different people encounter different public, private or hidden roles; information and relational access shape action.",
+      "core_conflict": "Protection, autonomy and disclosure versus accountability or trust."
+    },
+    {
+      "id": "collective_heroism",
+      "name": "Collective heroism",
+      "description": "Different capacities and decisions combine to accomplish something no single participant could guarantee.",
+      "core_conflict": "Individual glory or control versus meaningful interdependence."
+    },
+    {
+      "id": "specialist_rivalry",
+      "name": "Specialist rivalry",
+      "description": "Near peers have different effective methods; changing problems make strengths and limits legible. Rivalry can lead to discovery, respect, cooperation or disagreement.",
+      "core_conflict": "Recognition and independence versus mutual reliance."
+    },
+    {
+      "id": "accountable_intervention",
+      "name": "Accountable intervention",
+      "description": "An extraordinary intervention solves an immediate problem but changes public expectations, risk allocation or institutional duties; affected people can shape subsequent action.",
+      "core_conflict": "Urgent capacity versus legitimacy and downstream costs."
+    },
+    {
+      "id": "identity_reinterpretation",
+      "name": "Identity reinterpretation",
+      "description": "Different roles permit distinct relationships or choices; later knowledge changes interpretation while preserving genuine prior experience and consequences.",
+      "core_conflict": "Strategic freedom versus obligations created by relationships and knowledge."
+    }
+  ],
+  "core_conventions": [
+    {
+      "id": "consequence",
+      "description": "An exceptional act changes a valued state for particular people; power alone is not a complete payoff.",
+      "strength": "STRONG_DEFAULT",
+      "revision_direction": "Show what changed and who experiences the result."
+    },
+    {
+      "id": "role_person",
+      "description": "The public role and the person may diverge without implying one is automatically false.",
+      "strength": "COMMON_PATTERN",
+      "revision_direction": "Construct ordinary activity and independent relationships beyond the role."
+    },
+    {
+      "id": "heroic_subversion",
+      "description": "An impressive act need not establish moral goodness; deliberate misdirection or ambivalent heroism needs legible consequences.",
+      "strength": "INTENTIONAL_SUBVERSION_POINT",
+      "revision_direction": "Separate reader admiration, character interpretation and ethical judgment."
+    }
+  ],
+  "scene_functions": [
+    {
+      "id": "public_choice",
+      "name": "Public consequential choice",
+      "description": "Exceptional capacity is used or withheld under a concrete competing responsibility.",
+      "narrative_impact": "Makes agency and heroism intelligible beyond a power ranking."
+    },
+    {
+      "id": "private_register",
+      "name": "Private register",
+      "description": "The person pursues an ordinary desire or relationship outside their public role.",
+      "narrative_impact": "Develops the person independently of spectacle and public interpretation."
+    },
+    {
+      "id": "recontextualized_role",
+      "name": "Recontextualized role",
+      "description": "A later discovery changes how a prior public or private act is understood without making the prior experience unreal.",
+      "narrative_impact": "Allows identity mystery and moral complexity to coexist with genuine characterization."
+    },
+    {
+      "id": "specialist_problem",
+      "name": "Specialist problem",
+      "description": "A specific skill solves one part of a problem while another actor solves a different essential part.",
+      "narrative_impact": "Establishes meaningful rivalry and interdependence."
+    },
+    {
+      "id": "public_aftereffect",
+      "name": "Public aftereffect",
+      "description": "Affected people independently decide what should happen after a rescue.",
+      "narrative_impact": "Separates success from legitimacy."
+    },
+    {
+      "id": "identity_invariant",
+      "name": "Identity reveal with invariant action",
+      "description": "Revisit a meaningful act under new knowledge; preserve the event, relationship history and perspectives.",
+      "narrative_impact": "Makes revelation recontextualization rather than erasure."
+    }
+  ],
+  "conflict_families": [
+    {
+      "id": "capacity_and_cost",
+      "name": "Capacity and cost",
+      "description": "A capability can solve one problem while making another person's agency or safety more precarious."
+    },
+    {
+      "id": "role_and_life",
+      "name": "Role and life",
+      "description": "Public obligations compete with ordinary desires; neither is automatically more real."
+    }
+  ],
+  "framing_modes": [
+    "heroic",
+    "ambivalent"
+  ],
+  "subgenre_profiles": [
+    {
+      "profile_id": "heroic_epic",
+      "display_name": "Heroic superhero epic",
+      "description": "Public consequential action and interdependent agency.",
+      "base_pack_id": "superhero",
+      "primary_emotions": [
+        "awe",
+        "admiration"
+      ],
+      "preferred_narrative_engines": [
+        "power_responsibility",
+        "collective_heroism"
+      ],
+      "preferred_framing": "heroic",
+      "resolution_expectations": [
+        "Public undertaking reaches a consequential resolution through intelligible contributions."
+      ],
+      "boundary_warnings": [
+        "Do not reduce collective action to superiority."
+      ],
+      "evaluation_priorities": [
+        "Distinct contributions and public consequences."
+      ]
+    },
+    {
+      "profile_id": "identity_ambivalence",
+      "display_name": "Identity-centered ambivalent superhero fiction",
+      "description": "Public and private roles with shifting moral and epistemic access.",
+      "base_pack_id": "superhero",
+      "primary_emotions": [
+        "ambivalence",
+        "admiration"
+      ],
+      "preferred_narrative_engines": [
+        "identity_access",
+        "power_responsibility"
+      ],
+      "preferred_framing": "ambivalent",
+      "resolution_expectations": [
+        "Changed knowledge reinterprets real prior actions and relationships."
+      ],
+      "boundary_warnings": [
+        "Admiration does not establish moral truth."
+      ],
+      "evaluation_priorities": [
+        "Identity access and preserved conduct."
+      ]
+    },
+    {
+      "profile_id": "specialist_ensemble",
+      "display_name": "Specialist ensemble",
+      "description": "Distinct competencies generate rotating leadership and real rivalry.",
+      "base_pack_id": "superhero",
+      "primary_emotions": [
+        "competence_delight",
+        "solidarity"
+      ],
+      "preferred_narrative_engines": [
+        "specialist_rivalry",
+        "collective_heroism"
+      ],
+      "preferred_framing": "heroic",
+      "resolution_expectations": [
+        "A collective undertaking requires distinct contributions."
+      ],
+      "boundary_warnings": [
+        "Companions are not proofs of protagonist superiority."
+      ],
+      "evaluation_priorities": [
+        "Compare tasks under changed conditions; identify who is indispensable, who can lead and what genuine disagreement or rivalry remains."
+      ]
+    },
+    {
+      "profile_id": "civic_superhero",
+      "display_name": "Civic superhero",
+      "description": "Exceptional capacity interacts with institutions and affected people.",
+      "base_pack_id": "superhero",
+      "primary_emotions": [
+        "ambivalence",
+        "solidarity"
+      ],
+      "preferred_narrative_engines": [
+        "accountable_intervention",
+        "power_responsibility"
+      ],
+      "preferred_framing": "ambivalent",
+      "resolution_expectations": [
+        "Resolve a concrete public duty while retaining affected agency."
+      ],
+      "boundary_warnings": [
+        "Power does not warrant every public decision."
+      ],
+      "evaluation_priorities": [
+        "Separate immediate rescue, changed public risk, affected people's decisions and later institutional responsibility."
+      ]
+    }
+  ],
+  "resolution_patterns": [
+    {
+      "id": "consequential_heroism",
+      "name": "Consequential heroism",
+      "description": "Resolve a public danger through meaningful action with intelligible costs and affected people."
+    },
+    {
+      "id": "ambivalent_continuity",
+      "name": "Ambivalent continuity",
+      "description": "Complete a local heroic or relational trajectory without forcing a final moral verdict on the person."
+    }
+  ],
+  "escalation_patterns": [
+    {
+      "id": "responsibility_scale",
+      "name": "Scale of responsibility",
+      "description": "Change who is affected, what must be coordinated or what can be preserved rather than merely increasing power."
+    },
+    {
+      "id": "identity_recontext",
+      "name": "Identity recontextualization",
+      "description": "Change who knows which role and what that knowledge means; preserve prior actions and earned relationships."
+    }
+  ],
+  "boundary_rules": [
+    {
+      "id": "boundary_power_only",
+      "description": "Increasing capability substitutes for changing choices and consequences.",
+      "strength": "BOUNDARY_WARNING",
+      "warning_message": "Show new responsibilities, options and costs created by capacity."
+    },
+    {
+      "id": "boundary_role_only",
+      "description": "Every private encounter exists to explain or reward the public role.",
+      "strength": "BOUNDARY_WARNING",
+      "warning_message": "Construct independent pleasures and conflicts that still belong to the same person."
+    }
+  ],
+  "failure_modes": [
+    {
+      "id": "power_only",
+      "name": "Power-only progression",
+      "description": "Increasing capability substitutes for changing choices and consequences.",
+      "revision_direction": "Show new responsibilities, options and costs created by capacity."
+    },
+    {
+      "id": "role_only",
+      "name": "Person reduced to role",
+      "description": "Every private encounter exists to explain or reward the public role.",
+      "revision_direction": "Construct independent pleasures and conflicts that still belong to the same person."
+    },
+    {
+      "id": "twist_erasure",
+      "name": "Identity twist erases characterization",
+      "description": "A reveal retroactively treats every earlier meaningful experience as fake.",
+      "revision_direction": "Preserve genuine prior motives, actions and experiential value while changing interpretation."
+    },
+    {
+      "id": "rank_only_rivalry",
+      "name": "Rank-only rivalry",
+      "description": "Rivals exist to certify one universal hierarchy.",
+      "revision_direction": "Vary task conditions and give each distinctive effective choices."
+    },
+    {
+      "id": "automatic_legitimacy",
+      "name": "Automatic legitimacy",
+      "description": "Public acclaim justifies all downstream consequences.",
+      "revision_direction": "Distinguish rescue, public interpretation, affected interests and authority."
+    }
+  ],
+  "evaluation_rules": [
+    {
+      "id": "evaluate_power_only",
+      "name": "Power-only progression",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "Increasing capability substitutes for changing choices and consequences.",
+      "revision_direction": "Show new responsibilities, options and costs created by capacity."
+    },
+    {
+      "id": "evaluate_role_only",
+      "name": "Person reduced to role",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "Every private encounter exists to explain or reward the public role.",
+      "revision_direction": "Construct independent pleasures and conflicts that still belong to the same person."
+    },
+    {
+      "id": "evaluate_twist_erasure",
+      "name": "Identity twist erases characterization",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "A reveal retroactively treats every earlier meaningful experience as fake.",
+      "revision_direction": "Preserve genuine prior motives, actions and experiential value while changing interpretation."
+    },
+    {
+      "id": "evaluate_rank_only_rivalry",
+      "name": "Rank-only rivalry",
+      "description": "Investigate the risk in the contextual story, not from genre selection alone.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite an actual mechanism, condition or scene; separate intended from realized effect.",
+      "explanation": "Rivals exist to certify one universal hierarchy.",
+      "revision_direction": "Vary task conditions and give each distinctive effective choices."
+    },
+    {
+      "id": "evaluate_automatic_legitimacy",
+      "name": "Automatic legitimacy",
+      "description": "Investigate the risk in the contextual story, not from genre selection alone.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite an actual mechanism, condition or scene; separate intended from realized effect.",
+      "explanation": "Public acclaim justifies all downstream consequences.",
+      "revision_direction": "Distinguish rescue, public interpretation, affected interests and authority."
+    }
+  ],
+  "revision_strategies": [
+    {
+      "id": "separate_admiration_morality",
+      "name": "Separate admiration and moral standing",
+      "description": "Compare how the reader and different characters interpret the same act without treating praise as proof of goodness."
+    },
+    {
+      "id": "superhero_fantasy_mystery",
+      "name": "Compose registers",
+      "description": "Use fantasy wonder for extraordinary possibility, mystery for identity access and ordinary relational craft for private life; avoid making each register a disguise for the same payoff."
+    },
+    {
+      "id": "hidden_identity_function",
+      "name": "Hidden identity as functional trope",
+      "description": "Compare dramatic irony, mystery, strategic access, freedom from expectations and distinct relational histories. Fix knowledge states and preserve genuinely meaningful prior actions."
+    },
+    {
+      "id": "power_counterfactual",
+      "name": "Power counterfactual",
+      "description": "Ask which task cannot be completed without another actor and when leadership shifts. Distinguish rivalry from universal hierarchy."
+    },
+    {
+      "id": "superhero_romance",
+      "name": "Public duty and private life",
+      "description": "Hold public consequences fixed; subtract admiration from private interaction and identify independent value. Public success need not repair trust."
+    }
+  ]
+}
