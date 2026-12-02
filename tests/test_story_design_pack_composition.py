@@ -60,3 +60,26 @@ def test_discovery_context_rejects_resource_drift(monkeypatch):
     monkeypatch.setattr(integration, "get_design_pack_registry", lambda: DriftedRegistry())
     with pytest.raises(ValueError, match="changed while preparing"):
         integration.build_story_design_context(["hard_determinism"])
+
+
+def test_relationship_pack_composes_with_existing_distinct_domains():
+    from auteur.story_design_packs.integration import build_story_design_context
+
+    ids = ["superhero", "hard_determinism", "corporate_superhuman_metropolis",
+           "reciprocal_expertise"]
+    result = compose_packs(ids)
+    assert result.actual_conflicts == []
+    assert any("Reciprocal Expertise" in line and "Hard Determinism" in line
+               for line in result.reinforcing_patterns)
+    assert any("Reciprocal Expertise" in line and "Corporate Superhuman Metropolis" in line
+               for line in result.productive_tensions)
+    context = build_story_design_context(ids)
+    row = context["selected_pack_knowledge"][-1]
+    assert row["knowledge"]["pack_kind"] == "relationship"
+    assert row["source"]["pack_id"] == "reciprocal_expertise"
+    assert any(rule["rule_id"] == "reciprocal_expertise_corporate"
+               and rule["strength"] == "STRONG_DEFAULT"
+               for rule in row["knowledge"]["compatibility_rules"])
+    assert "reciprocal_expertise" not in [
+        source.pack_id for source in compose_packs(["superhero"]).selected_packs
+    ]

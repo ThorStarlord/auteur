@@ -1,0 +1,130 @@
+pack_id: reciprocal_expertise
+pack_kind: relationship
+version: 0.1.0
+schema_version: 1
+display_name: Reciprocal Expertise
+description: Evolving relationships between people whose distinct capabilities, aims, and dependence change through consequential practice.
+applicability:
+  signals: [partners, mentor, apprentice, rival, specialist, team, collaboration, independence, trust]
+  description: Use when what people can accomplish together, separately, or for one another is a source of relational and artistic development. Applicable to intimate relationships, friendships, family, rivals, and professional partnerships without prescribing a romantic or cooperative ending.
+design_options:
+  - option_id: negotiated_interdependence
+    name: Negotiated interdependence
+    what_it_is: Each participant has a distinct feasible contribution, independent purpose, and ability to accept or refuse cooperation; a shared undertaking may change the arrangement.
+    craft_function: Makes cooperation a meaningful relationship rather than automatic support for the more important protagonist.
+    works_well_when: The other's contribution or refusal actually changes available actions and the story makes each participant's reasons intelligible.
+    tradeoffs:
+      - Giving several people consequential choices may shift focus away from a single protagonist.
+      - Some dependencies are chosen, asymmetrical, or unavoidable; equal contribution is not required.
+    common_beginner_failure: A supporting character is described as autonomous but every accomplishment depends on the protagonist granting permission or solving the problem.
+    compatible_patterns: [plural competence, public responsibility, experienced agency]
+    tensions: [exclusive heroic agency, compulsory reciprocity]
+    questions: ["What worthwhile action can each person take without the other?", "When would declining a partnership be legitimate?", "What makes continued cooperation desirable after the practical need ends?"]
+    architecture_targets: [Relationship, Character agency, Conflict, Engine continuation]
+    strength: STRONG_DEFAULT
+  - option_id: reciprocal_learning
+    name: Reciprocal learning
+    what_it_is: A participant's method, observation, or question changes what another can learn; the learner still develops and exercises competence under their own conditions.
+    craft_function: Produces intimacy, respect, rivalry, or changed dependence through the actual experience of learning from another person.
+    works_well_when: The contribution is concrete, acquisition is credible, feedback can overturn the teacher's account, and teaching is not mistaken for transferable mastery.
+    tradeoffs:
+      - A genuine knowledge asymmetry can remain after a successful exchange.
+      - If the work promises rivalry, a cooperative learning episode need not dissolve the contest or remove the pleasure of winning.
+    common_beginner_failure: Praising a mentor or receiving information is presented as a demonstration of acquired skill.
+    compatible_patterns: [method discovery, earned mastery, causal institutions]
+    tensions: [instant mastery, universal superiority]
+    questions: ["What is transmitted: a method, a question, or access to practice?", "What does the learner discover that the teacher did not supply?", "Which advantage cannot be transferred?"]
+    architecture_targets: [Capability, Arc trajectory, Relationship, Setup/payoff]
+    strength: COMMON_PATTERN
+  - option_id: changed_dependency
+    name: Changed dependency
+    what_it_is: A previously necessary contribution becomes optional, changes owner, or closes; the people can reconsider their relationship without invalidating the earlier achievement.
+    craft_function: Makes a completed undertaking open distinct relational possibilities instead of keeping someone artificially indispensable.
+    works_well_when: The changed feasible action is demonstrated, the other person's independent competence is earned, and any continued connection has its own reason.
+    tradeoffs:
+      - A relationship can remain valuable with durable reliance; independence is not universally the highest good.
+      - A mentor, protector, or rival may experience loss when an old role ends, and that cost need not be repaired immediately.
+    common_beginner_failure: Inventing a new dependency solely to preserve the protagonist's centrality, or treating separation as proof of growth in every relationship.
+    compatible_patterns: [finite achievement, generative enablement, independent pleasures]
+    tensions: [renewal through unchanged dependence, status monopoly]
+    questions: ["What can happen now without the formerly necessary person?", "What has not become transferable?", "If the practical dependence ends, does the relationship end, transform, or continue by choice?"]
+    architecture_targets: [Relationship trajectory, Character agency, Payoff, Engine renewal]
+    strength: COMMON_PATTERN
+  - option_id: particular_rivalry
+    name: Particular rivalry
+    what_it_is: People compare actual performances under named conditions; each can excel or lose without a universal ranking of worth.
+    craft_function: Preserves the pleasure of distinctive competence and earned victory while making admiration, frustration, and changing evaluations specific.
+    works_well_when: The competitor could genuinely outperform the protagonist under a shared condition and the result matters to each participant's own goals.
+    tradeoffs:
+      - Complementary specialties alone may not satisfy a promised fair contest.
+      - A deliberately unequal rivalry can be artistically valuable if its conditions and costs are honest.
+    common_beginner_failure: Every rival is nominally exceptional but must secretly lose to make the protagonist impressive.
+    compatible_patterns: [competitive mastery, public protector, method discovery]
+    tensions: [forced parity, universal hierarchy]
+    questions: ["Under what shared condition could either participant win?", "Which achievement matters even if the other never sees it?", "What changes in the relationship after a genuine loss?"]
+    architecture_targets: [Relationship, Conflict, Character competence, Payoff]
+    strength: OPTIONAL_TECHNIQUE
+teaching_notes:
+  - note_id: relationship_is_not_sum
+    concept: Relational development is not the sum of individual character arcs
+    explanation: The same two capable people can become less dependent, more trusting, more competitive, or estranged as their actual opportunities and expectations change. Distinguish the condition of cooperation from its emotional meaning.
+    question: Which change in one person's options actually changes the relationship, and which merely changes their individual arc?
+  - note_id: agency_not_symmetry
+    concept: Agency is not symmetrical power
+    explanation: Unequal expertise, care, or dependence can be valuable. Agency requires meaningful reasons and actions within actual conditions, not equal power, equal page time, or an ability to leave every situation.
+    question: Where can the less powerful person exercise a consequential choice without pretending the inequality has disappeared?
+  - note_id: relation_after_success
+    concept: Achievement can change the reason to remain together
+    explanation: A finished shared undertaking may make the original arrangement unnecessary. Do not infer that attachment has ended, or force a replacement task to keep it alive.
+    question: What ordinary shared or separate experience remains worthwhile once the original problem is solved?
+common_failures:
+  - failure_id: instrumental_partner
+    name: Instrumental partner
+    symptom: One person's choices and achievements only serve another's progress or approval.
+    correction: Give the person a goal, feasible action, and consequence that can matter independently; preserve legitimate asymmetric reliance.
+  - failure_id: bestowed_competence
+    name: Bestowed competence
+    symptom: Advice, access, praise, or recognition is treated as proof that someone has mastered a capability.
+    correction: Show the learning or practice conditions and an actual independent exercise; allow failure or an alternative method.
+  - failure_id: mandatory_interdependence
+    name: Mandatory interdependence
+    symptom: Every solved dependency is replaced by another without a new artistic reason for the relationship to continue.
+    correction: Compare continued reliance, optional cooperation, separate achievements, and closure according to the intended experience.
+compatibility_rules:
+  - rule_id: reciprocal_expertise_superhero
+    other_pack_id: superhero
+    relation: tension
+    statement: A public protector's singular reputation can coexist with independent specialists; public visibility does not establish ownership of every successful action.
+    strength: COMMON_PATTERN
+    suggested_question: Which rescue, judgment, or achievement can another person own without requiring the hero's endorsement?
+  - rule_id: reciprocal_expertise_antihero
+    other_pack_id: anti_hero
+    relation: tension
+    statement: A compromised protagonist may need another person's expertise while the other retains a distinct moral boundary and legitimate reasons to refuse.
+    strength: STRONG_DEFAULT
+    suggested_question: What can the partner refuse without becoming a mere obstacle or an automatic source of absolution?
+  - rule_id: reciprocal_expertise_determinism
+    other_pack_id: hard_determinism
+    relation: reinforces
+    statement: Learning and changed material opportunities can be causes of changed choices; causal explanation does not make a partner's independent accomplishment unreal or settle responsibility.
+    strength: COMMON_PATTERN
+    suggested_question: Which causes are supplied by the relationship and which arise independently of it?
+  - rule_id: reciprocal_expertise_corporate
+    other_pack_id: corporate_superhuman_metropolis
+    relation: tension
+    statement: Licensing, employment, and ownership can distribute access to practice or constrain voluntary partnership; competence does not by itself confer institutional authority.
+    strength: STRONG_DEFAULT
+    suggested_question: Who can act, who is permitted to act, and what alternative arrangement would materially change the relationship?
+decision_hooks:
+  - hook_id: relationship_dependence
+    decision: changing relationship dependence
+    question: Which dependency should remain, change, or end, and what artistic experience would that make possible?
+    recommended_option_id: changed_dependency
+  - hook_id: relationship_learning
+    decision: learning and independent achievement
+    question: What could each participant learn or discover that would remain their own accomplishment?
+    recommended_option_id: reciprocal_learning
+  - hook_id: relationship_rivalry
+    decision: meaningful specialist rivalry
+    question: What comparison would make both competence and the relationship genuinely consequential?
+    recommended_option_id: particular_rivalry
