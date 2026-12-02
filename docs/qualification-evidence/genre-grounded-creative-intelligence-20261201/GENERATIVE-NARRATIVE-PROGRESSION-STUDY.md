@@ -26,7 +26,7 @@ Choose C provisionally for this particular brief. A and B are not inferior forms
 
 ## Book I — The Bell at East Gate
 
-Retain the existing study's ordinary work, independent trial and proposed public authorization as this Book's trajectory. The reader first learns the delayed sound in its particular repair context; Rill enjoys noticing it before Omi names it. Later Omi's independently successful work ends the technical dependency for this established bell.
+Retain the existing study's ordinary work, independent trial and proposed public authorization as this Book's trajectory. The reader first learns the delayed sound in its particular repair context; Rill enjoys learning to hear it through Omi's guidance. Later Omi's independently successful work ends the technical dependency for this established bell.
 
 The council must consider evidence, public responsibility and a route by which further repairers may demonstrate competence. It chooses an ordinary application path rather than an exemption limited to Omi. The Book ends after the decision has taken effect and Omi is authorized for the demonstrated work. It does not authorize every worker for every bell.
 
@@ -36,7 +36,7 @@ Keep the earlier conclusion: Omi owns her achievement; Rill's pride in it and th
 
 ## Book II — Two bells, two methods
 
-Give Sana, the applicant glimpsed at the counter, the primary new undertaking. She has maintained small market instruments for years and wants to qualify for public work at North Market. Its small service bell is compatible with the new method; its separate large paired bell presents a different problem. Neither its failure nor its success can be inferred from East Gate's trial. Establish the two systems and their distinct operating conditions early.
+Give Sana, another applicant using the new route, the primary new undertaking. The earlier unnamed applicant glimpsed at the counter is not Sana. She has maintained small market instruments for years and wants to qualify for public work at North Market. Its small service bell is compatible with the new method; its separate large paired bell presents a different problem. Neither its failure nor its success can be inferred from East Gate's trial. Establish the two systems and their distinct operating conditions early.
 
 Sana applies for the small bell, observes Omi's demonstrated method with permission, practices under relevant conditions, and completes her own supervised trial. Her achievement is the ability to do particular work reliably, not the possession of an application form or transferred mastery. The council approves her for that class of work. She does not acquire an authorization for the paired bell by implication.
 
@@ -98,7 +98,7 @@ The novel's new undertaking must deserve its pages. Do not turn the free Thursda
 
 Rill encounters a rehearsal by chance during time she no longer has to reserve for East Gate. She notices a delayed sound and initially hears a problem. Jori offers a different reading: in this music, the response is the point. Rill is drawn to the possibility of producing a sound in which the second arrival is welcome rather than corrected. Her existing attentive listening gives her one relevant distinction. Her power and professional experience do not make her a musician. She elects to learn a small part; practice, feedback and coordination with the other players are actual prerequisites. Jori retains authorship of the composition and the ability to refuse an unsuitable proposal.
 
-Rill asks Omi to attend the concert. Omi is free to choose; she comes as a listener rather than the person required to finish Rill's work. Sana declines that date because she wants the morning for her own undertaking. She may hear the next concert if she wishes. The concert's success cannot depend on everyone joining the new aspiration.
+The concert is on a Thursday morning during a service window, on Omi's approved off week. Rill asks Omi to attend. Omi is free to choose; she comes as a listener rather than the person required to finish Rill's work. Sana is covering the route that morning. On the following free Thursday she chooses her own outing instead of another rehearsal. She may hear a later concert if she wishes. The concert's success cannot depend on everyone joining the new aspiration.
 
 The governing tension is small and real: Rill wants to participate well, not make the others beholden to her. She first enters too early and obscures an answering note. Jori chooses a simpler part for her, and Rill practices until she can perform it reliably. At the final public concert the musicians complete the piece, in the agreed venue and time. Listeners may enjoy it without having read a repair manual or understood the civic history.
 
@@ -131,7 +131,7 @@ The concert is not superior to the weekly bell or the friendship's earlier form.
 | III to IV | Exercised free intervals without compromised coverage | Some new voluntary meetings are feasible | Rill elects an artistic apprenticeship; Omi elects attendance | Reinterpret a listening distinction in a different aesthetic setting |
 | IV ending | A small performed musical work | Continued art and friendship are possible but not owed | No further sequel required | Enjoy a newly understood pleasure and preserve the old one |
 
-Notice the asymmetric dependency: the concert already existed; it is not caused into being by a municipal reform. Rill could have discovered music in a different trajectory too. The selected sequence gives her particular time and an intelligible changed relation to Omi; the rotation gives some possible shared availability. It enables this construction under the stipulated choices, not all possible concerts or relationships. The pleasure of the new aspiration does not prove the prior reforms were necessary for it.
+Notice the asymmetric dependency: the concert already existed; it is not caused into being by a municipal reform. Rill could have discovered music in a different trajectory too. The selected sequence gives her particular time and an intelligible changed relation to Omi; the rotation makes Omi's attendance at this particular Thursday-morning concert feasible without abandoning her service window. It enables this construction under the stipulated choices, not all possible concerts or relationships. The pleasure of the new aspiration does not prove the prior reforms were necessary for it.
 
 ### Consequential counterfactuals
 
