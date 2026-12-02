@@ -137,9 +137,8 @@ release and route.
 >
 > "I keep making it longer."
 >
-> He threw again. The disc was already on a good line when he turned it.
-> For a moment it travelled away from the dark gate, then its new line took
-> it toward the opening.
+> He threw again, well wide of the direct approach. At the outer practice
+> mark he turned the disc toward the dark gate.
 >
 > The groundskeeper looked up at the timer. The white bars appeared and
 > the disc passed between them.
@@ -153,13 +152,17 @@ At the second championship, a comparable late-gate course and the same
 intervention allowance provide a fair test. Iva has improved her own approach:
 on the illustrative final segment her new time is 8.8, not a conveniently
 repeated 9.0. Teren has developed a longer approach that crosses at 8.7.
-The results are provisional fictional stipulations; no physical-optimality
-claim follows. The full competition would establish the earlier segments too.
+For this comparison, stipulate equal elapsed time at the start of the final
+segment and compatible public opening schedules; both crossing times use
+the same clock basis. The results are fictional stipulations, not a
+physical-optimality claim. A full competition would establish the earlier
+segments and the feasible lane geometry too.
 
-> Iva saw him turn the disc away from the light.
+> Iva saw him throw wide of the light.
 >
-> For a moment she thought he had made a mistake. Then she recognized the
-> interval he had bought with the longer flight.
+> For a moment she thought he had made a mistake. Then he turned the disc
+> toward the gate, and she recognized the interval he had bought with the
+> longer flight.
 >
 > Her own disc passed cleanly through the gate. She knew before the board
 > changed that the other lane had finished first.
