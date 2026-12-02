@@ -150,7 +150,7 @@ The librarian brought the book of Nell's other life, as requested. At her direct
 
 The new arrangement was not immediately successful. The rings squealed. Bea made a face; the father said it sounded like a mouse. Nell listened while Bea tried sliding two rings, then three, then wrapping a strip of cloth around the pole. The sound became almost nothing.
 
-The father stepped behind the curtain and lifted the tin.
+The father stepped behind the curtain and set the tin nearer the edge of the stool.
 
 Bea hesitated. From her new position she could see him stop his hand before it reached the handle. She said her line.
 
@@ -160,7 +160,7 @@ The librarian noticed that Nell had raised her pencil. She lowered it again.
 
 The daughter stepped inside.
 
-The father put down the tin. They looked at one another across the little stool, and for the first time in all the rehearsals Bea laughed before the end of the scene. The father laughed too. The next line was difficult to say through their laughter, and they said it anyway.
+The father slid the tin aside to clear the stool for her. They looked at one another across it, and for the first time in all the rehearsals Bea laughed before the end of the scene. The father laughed too. The next line was difficult to say through their laughter, and they said it anyway.
 
 The librarian had watched a great many excellent performances. He had read of others whose theatres had burned down without ever being built. He had not seen this one before.
 
