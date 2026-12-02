@@ -316,7 +316,7 @@ Fara considered this.
 
 She agreed to let the guild use the picture in the visitor announcement. She made the photographer promise not to print the address of her sister.
 
-He promised. A few days later she saw the portrait in the window of the guild office, beside the fare and Asha's signed announcement. She liked the way the light fell across the lid of the box. The photographer had made her look as though she were already on her way.
+He promised. A few days later she saw the portrait in the window of the guild office, beside the fare and Asha's signed announcement. She liked the way the light fell across the lid of the box. The photographer had made her look as though she were already on her way. The guild printed the portrait on some of its smaller posters.
 
 At rehearsal that week, Rima was marking the positions of the chairs on the stage.
 
@@ -660,6 +660,54 @@ She was home.
 
 She had not been to Namar.
 
+---
+
+A few minutes earlier, in Namar, Leda had been standing beneath a red awning with two paper bags of breakfast.
+
+She had arrived in the city almost a week before. Yesterday she had found the narrow street where her sister's letter said a guesthouse would be waiting for the visitors. She had walked the distance from the gate twice. She had bought a round of the herb bread everybody seemed to eat here, then decided that she had better buy another.
+
+When the gate opened, she stood on a little wooden step to see over the heads of the other people waiting.
+
+The meadow was gray. The white banner had gone up. At the Namari end the path was suitable for the visitors; the attendants had checked it before raising the banner.
+
+There were no visitors.
+
+Leda asked the attendant if he knew when the people from Vey would arrive.
+
+He told her they could not see the other end of the court. The Vey guides would make their own decision about the route.
+
+She thanked him and went back to the step.
+
+She had thought of a great many things to say to Fara. The thing that made her most impatient was a small photograph of her daughter's new house, with a crooked patch of ground beside it. Her daughter had told her to make whatever garden she liked there. She had already drawn two different plans, and wanted Fara's opinion about where to put the bench.
+
+She was still standing with the bags when the closing announcements began.
+
+She saw the opening narrow.
+
+She put the bread down.
+
+Afterward Eren came to speak to her. He could not tell her whether the party had set out, reached the third column or been turned back. The other gate was elsewhere. There was no way to pass a message through the closed arch.
+
+"Next week?" she asked.
+
+"If there's a suitable opening."
+
+Her ship was leaving in two days.
+
+She went to the harbor office that afternoon and asked what it would cost to change her ticket. The clerk could not offer her another sailing for more than a fortnight. She had paid for the onward passage and her daughter was expecting her. Her own money would have to pay for a further fortnight in Namar. Nobody could tell her whether Fara would be able to come at the next opening.
+
+She left the ticket as it was.
+
+The following evening she wrote a letter for Fara to leave with Eren. She did not know what had happened in Vey.
+
+She wrote about the garden.
+
+Then she wrote about the bread.
+
+When she had finished she put the photograph of the crooked little patch of ground into the envelope.
+
+She asked Eren to see that any reply reached the harbor office at her next port.
+
 ## Chapter 9. The other photograph
 
 Fara unlocked the shop.
@@ -746,7 +794,7 @@ Fara was asked whether she had received her fare.
 
 She placed the wooden box on the table.
 
-The chairman explained that the guild had been trying to arrange travel by ship. A guide had brought back a message from Eren that morning, at the next suitable overlap. Leda's ship had left two days after the intended visit. She had asked the harbor office to forward any message from her sister to her next port.
+The chairman explained that the guild had been trying to arrange travel by ship. A guide had brought back an envelope from Eren that morning, at the next suitable overlap. Leda's ship had left two days after the intended visit. She had asked the harbor office to forward any message from her sister to her next port. He passed the envelope across the table to Fara. She recognized the writing and put it unopened into her bag.
 
 Fara nodded.
 
@@ -856,7 +904,7 @@ WEATHER MAY PREVENT A CROSSING.
 
 Beneath them were the refund arrangements and the instruction to ask about the consequences of a missed arrival.
 
-Asha went down to the shops with a bundle of the new notices. At the butcher's counter she removed the old one herself.
+Asha went down to the shops with a bundle of the new notices. At the butcher's counter she removed the old one herself. The smaller posters with Fara's picture were no longer in the bundle.
 
 She was still glad the affordable places existed. She did not know how many people would take them now.
 
@@ -886,7 +934,17 @@ She wanted to see him.
 
 She took the roll home and wrote a reply.
 
+The next day the man from the butcher's shop came to the guild office. He was carrying a ticket from the harbor office. He had bought his passage by sea. It would cost him rather more, but if all went well he would have two extra days with his son.
+
+Asha hoped it would go well.
+
 ---
+
+Fara had opened Leda's letter at home. She had spread the photograph of the garden beside the two photographs in the box and looked at all three for some time. The crooked little patch made her laugh. It was exactly the sort of place Leda would choose.
+
+She finished the letter she had begun after the failed crossing, adding where she thought the bench should go. She enclosed one of their parents' photographs.
+
+She kept the other one.
 
 At the theatre Fara found the young man who had played the minister sitting on the floor in front of the painted door.
 
