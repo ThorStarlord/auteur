@@ -34,7 +34,7 @@ The case was gone. She saw the copper-colored wood of the back, the little dark 
 
 She rested her forehead against the glass.
 
-There had been years when she had not come to the hall at all. At fourteen she had decided that she would not spend another morning waiting for someone to bring back something her uncle had deliberately left behind. Her mother had told the story at the kitchen table: he had taken the instrument to market, sold it there, and come home without it. He had been short of money. He had made the instrument for Nera, but it was he who had bought the wood.
+There had been years when she had not come to the hall at all. At fourteen she had decided that she would not spend another morning waiting for someone to bring back something her uncle had deliberately left behind. Her mother had told the story at the kitchen table: he had taken the instrument to market, sold it there, and brought only its empty case home. He had been short of money. He had made the instrument for Nera, but it was he who had bought the wood.
 
 Her mother had never seemed angry about the sale. She was angry that he had not asked.
 
@@ -168,7 +168,7 @@ She plucked the string. It was slack and rattled against the wood.
 
 She took up one peg and turned it very slowly. The string began to make a recognizable sound. She put her thumb against it, the way she had as a child. The note was closer than any she had heard in years.
 
-But the string touched the edge of the crack when she played it hard. She saw that the neck had shifted. To play it as she wanted, she would have to take it apart.
+But the peg would not hold its position. As the string tightened, the old repair opened a little at the edge of the peg hole. She let the tension off at once. To play it again, she would have to open the repair, remove the damaged wood and fit a new piece.
 
 She set it back down.
 
@@ -192,15 +192,23 @@ She had imagined him carrying the instrument off to the record room, setting it 
 
 "For what I'm doing, I think so."
 
-The attendant was waiting. "Once you take it out, you can't return it to the hall. If you leave it here, I can't promise you'll see it next year."
+The attendant turned over a page in her ledger. "Have you a claim to it?"
 
-Nera thought of the instrument hanging above her bench, the one she had made last winter. She could leave this one, take her measurements, and never have to see the crack again. She could make a fourth copy. No one would be the poorer for another well-made instrument.
+"It was made for me. My name is inside it, on the plate."
 
-Or she could take it home and risk changing the sound she had spent twenty years trying to remember.
+"Anyone else?"
 
-Her uncle's hands had not been careful every minute. The little wedge he had put beneath the peg had been made out of a scrap from the floor. He had repaired the crack because she wanted to play the instrument again.
+Nera shook her head. She knew of no buyer who had come forward in all those years.
 
-She took it in both hands.
+"Nobody's claimed it here," the attendant said. "If someone does, that'll be for the town clerk, not for us. Once you take it out, you can't return it to the hall. If you leave it, I can't promise you'll see it next year."
+
+Nera thought of the instrument waiting in its case at home. She could leave this one, take her measurements, and never have to see the crack again. She could make a fourth copy. No one would be the poorer for another well-made instrument.
+
+Or she could take the old one home. She could put it on a hook above the bench and leave every part of it untouched. She had a fine hook, and a very good idea of how many years she could spend looking at it.
+
+Her uncle had not been a man who made things to be looked at. The day the peg split, she had asked him how soon she could play again. He had told her to go and find his bowl.
+
+She took the instrument in both hands.
 
 "I'm taking it."
 
@@ -212,7 +220,7 @@ At the workshop, Ivo unrolled a sheet of paper on the bench. Nera put the instru
 
 They loosened the peg and lifted it away. There was a tiny wedge of pale wood underneath, dark at one end where oil had soaked into it. Ivo made two drawings, then asked her which grain ran through the wedge. She turned it to the light. Her uncle had taken the scrap from a different piece of wood than the one he used for the neck.
 
-She showed Ivo how the dark part had compressed, and he added a line to the drawing.
+She showed Ivo how the dark part had compressed, and he added a line to the drawing. The broken edge of the old repair had worked loose with it. Nera could see exactly how much she would need to cut away. She left her knife on the bench.
 
 After a while he said, "I'm leaving on Thursday."
 
@@ -236,18 +244,26 @@ He smiled and wrote her address in the corner of his notebook, although he knew 
 
 When he left, he took one copy of the joint and left the other on her bench.
 
-Nera stood alone in the shop. The light had moved across the worktable. On a shelf were her dividers, her knives and the little box of stamps. She took the third instrument down from its hook. She examined the curve below the neck, which was not the curve her uncle had used. She knew why she had made it that way: the wood had been too thin at the edge, and she wanted the neck to hold.
+Nera stood alone in the shop. The light had moved across the worktable. On a shelf were her dividers, her knives and the little box of stamps. She opened the case of the instrument she had made last winter. She examined the curve below the neck, which was not the curve her uncle had used. She knew why she had made it that way: the wood had been too thin at the edge, and she wanted the neck to hold.
 
 She played the lowest string.
-
-It was a different note. It had always been a good one.
 
 She found the north quay musician's letter, unfolded it, and wrote that the instrument was ready if she still wanted it. Before putting it back into its case, Nera took the smallest of her stamps and pressed her own mark into the wood beneath the neck.
 
 Then she returned to the old instrument.
 
-The peg rolled towards her hand. She made a new wedge, held it to the light, and began to fit it.
+She put the drawing Ivo had left beside it. For a little while she compared the edge of the repair to the line he had drawn. She traced the damaged part with a pencil and brought her knife to the line.
 
-By the time the harbor bell rang, she had tuned the lowest string. Through the open window, from somewhere along the quay, came the sound of a woman laughing.
+The first shaving was so thin that it curled into a ring. On it was a dark speck of finish her uncle had brushed on twenty years ago.
 
-Nera played the note again.
+She put the shaving in the little bowl under her bench and went on cutting.
+
+*
+
+Three mornings later, the ferry took Ivo north. Nera watched it pass the last warehouse from her shop window. She had his drawing propped against the wall. Underneath it, the glue in her new repair had set.
+
+The peg held when she brought the lowest string up to tension.
+
+She put her thumb against the string as she had when her feet couldn't reach the floor. The note filled the room. It was a little brighter than the one she remembered. She played it again, then stopped trying to remember.
+
+From the quay came the first notes of a dance. Nera listened until she knew the tune, and began to play along.
