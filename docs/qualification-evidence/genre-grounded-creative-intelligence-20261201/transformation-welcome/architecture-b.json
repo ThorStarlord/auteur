@@ -1,0 +1,1114 @@
+{
+  "schema_version": 2,
+  "summary": "Working no-return branch: the missing island does not reappear within the twelve Books, and its inhabitants' ultimate fate remains unconfirmed. Early investigation and broken expectation still generate action; later bond-maintenance becomes co-governing as the community must make legitimate choices that cannot await reunion. Local explanations and direct discoveries provide real epistemic payoffs, not a fictitious answer to the fate question. A recurring public welcome transforms from reserved reception into unconditional hospitality while voluntary remembrance keeps the absent people particular. Wonder, intimate scale, consequential heroism and earned hope survive; the reunion pleasure does not.",
+  "nodes": [
+    {
+      "id": "rx-earned-hope",
+      "title": "Earned hope",
+      "category": "reader_experience",
+      "summary": "The governing reader promise: hope that is paid for by choices, effort and generosity, and that could have failed. Victory is never predetermined; hope is the reward of sustained practice under real uncertainty.",
+      "scope": "series",
+      "parent_id": null
+    },
+    {
+      "id": "rx-wonder-beauty",
+      "title": "Wonder and a world worth inhabiting",
+      "category": "reader_experience",
+      "summary": "Readers feel the archipelago as beautiful and alive: moving islands, shifting seas and the cultures that grew around them invite delight and awe rather than only threat.",
+      "scope": "series",
+      "parent_id": "rx-earned-hope"
+    },
+    {
+      "id": "rx-warm-belonging",
+      "title": "Warm belonging",
+      "category": "reader_experience",
+      "summary": "Everyday life, friendship and community are felt as precious. Readers want these bonds to survive, which is what makes the disappearance and its pressures matter.",
+      "scope": "series",
+      "parent_id": "rx-earned-hope"
+    },
+    {
+      "id": "rx-consequential-choice",
+      "title": "Complicated choices that matter",
+      "category": "reader_experience",
+      "summary": "Readers weigh decisions with no clean answer, see their costs land, and watch them shape later Books rather than reset.",
+      "scope": "series",
+      "parent_id": "rx-earned-hope"
+    },
+    {
+      "id": "rx-scale-with-intimacy",
+      "title": "Growing scale without losing intimacy",
+      "category": "reader_experience",
+      "summary": "Each widening of the world is felt through specific friendships and households, so larger stakes never erase the human-sized concerns that make them meaningful.",
+      "scope": "series",
+      "parent_id": "rx-earned-hope"
+    },
+    {
+      "id": "ae-luminous-mutable-geography",
+      "title": "Luminous mutable geography",
+      "category": "aesthetic",
+      "summary": "The aesthetic of a world whose map is never final: horizons that change, familiar places made distant, new adjacencies made possible. Beauty is rendered through motion and rearrangement rather than fixed landmarks.",
+      "scope": "series",
+      "parent_id": null
+    },
+    {
+      "id": "ae-domestic-craft-texture",
+      "title": "Domestic and craft texture",
+      "category": "aesthetic",
+      "summary": "Close attention to markets, seasonal celebrations, shared craftsmanship and small generosities, giving warmth a tactile, lived-in surface that later pressure can visibly strain.",
+      "scope": "series",
+      "parent_id": null
+    },
+    {
+      "id": "g-fantasy",
+      "title": "Wonder-centered secondary-world fantasy",
+      "category": "genre",
+      "summary": "Governing genre (stated by the author as a fantasy series). Supplies the impossible-but-real world rule of migrating inhabited islands, the promise of wonder and beauty, and the frame of courageous, generous heroism.",
+      "scope": "series",
+      "parent_id": null
+    },
+    {
+      "id": "g-mystery",
+      "title": "Long-horizon world mystery",
+      "category": "genre",
+      "summary": "Supporting mystery: investigate the non-return and test concrete claims; close bounded questions and state the limit of knowledge rather than promise a witnessed fate answer.",
+      "scope": "series",
+      "parent_id": null
+    },
+    {
+      "id": "g-exploration-adventure",
+      "title": "Exploration adventure",
+      "category": "genre",
+      "summary": "Supporting genre (the author names exploration and growing scale). Voyages beyond familiar routes turn the shifting geography into frontier and widen the series' scope Book by Book.",
+      "scope": "series",
+      "parent_id": null
+    },
+    {
+      "id": "tr-living-world",
+      "title": "The living world as marvel",
+      "category": "trope",
+      "summary": "Function: make the setting itself an object of delight and curiosity, so that understanding it more deeply is a reward rather than a disenchantment.",
+      "scope": "series",
+      "parent_id": "g-fantasy"
+    },
+    {
+      "id": "tr-ordinary-generous-heroism",
+      "title": "Ordinary generous heroism",
+      "category": "trope",
+      "summary": "Function: heroism expressed as generosity and courage on behalf of others, rooted in community practices rather than chosen-one destiny, so heroic acts reinforce belonging.",
+      "scope": "series",
+      "parent_id": "g-fantasy"
+    },
+    {
+      "id": "tr-vanished-place",
+      "title": "The place that did not return",
+      "category": "trope",
+      "summary": "The absence stays an object of care and inquiry; the narrative cannot treat an empty place as a countdown to reunion.",
+      "scope": "series",
+      "parent_id": "g-mystery"
+    },
+    {
+      "id": "tr-rival-interpretations",
+      "title": "Rival interpretations",
+      "category": "trope",
+      "summary": "Function: competing explanations of the disappearance act as theories in a mystery and as values in conflict, so being wrong carries social and moral cost, not only puzzle failure.",
+      "scope": "series",
+      "parent_id": "g-mystery"
+    },
+    {
+      "id": "tr-voyage-beyond-routes",
+      "title": "Voyage beyond known routes",
+      "category": "trope",
+      "summary": "Function: departure from the familiar migration cycle into the unknown, turning uncertainty into discovery and widening the map of what is possible.",
+      "scope": "series",
+      "parent_id": "g-exploration-adventure"
+    },
+    {
+      "id": "en-unreturned-island",
+      "title": "Primary engine: the broken pattern",
+      "category": "engine",
+      "summary": "The broken expectation initiates the investigation and early choices; bounded discoveries narrow it, but neither return nor the missing people's ultimate fate is established within this series. Its continuing uncertainty need not govern every later undertaking.",
+      "scope": "series",
+      "parent_id": null,
+      "engine_design": {
+        "role": "co_governing",
+        "purpose": "Sustain care and inquiry, then let honest unresolved uncertainty become a condition rather than an endless promise.",
+        "activation": "The inhabited island fails to return and concrete questions remain testable.",
+        "state_change": "Bounded hypotheses close; the expectation of inevitable return becomes untenable as a basis for public policy.",
+        "continuation": "Conclude active series investigations with a stated evidence limit; the fate remains unknown.",
+        "exhaustion_or_cost": "A return/reunion payoff is unavailable. Do not insinuate death, continued survival or guaranteed eventual answers."
+      }
+    },
+    {
+      "id": "en-migration-uncertainty",
+      "title": "Layer: shifting proximity",
+      "category": "engine",
+      "summary": "Unpredictable migrations keep rearranging distance and adjacency. Renewable pressure: alliances, friendships, trade and help become possible or impossible as geography moves, independent of any single plot line.",
+      "scope": "series",
+      "parent_id": "en-unreturned-island",
+      "engine_design": {
+        "role": "supporting",
+        "purpose": "Renew wonder and local situations through shifting proximity.",
+        "activation": "Actual unexpected rearrangements create new accessible or inaccessible neighbors.",
+        "state_change": "Change feasible encounters, voyages and obligations.",
+        "continuation": "Continue beyond a completed reunion; local undertakings can close.",
+        "exhaustion_or_cost": "Unknown routes are not guaranteed; encounters cannot be summoned to solve every impasse."
+      }
+    },
+    {
+      "id": "en-bond-maintenance",
+      "title": "Layer: sustaining bonds across distance",
+      "category": "engine",
+      "summary": "Sustaining bonds through shared practices becomes a co-governing engine: initially tested by absence, later generates independent obligations and choices without waiting for a reunion.",
+      "scope": "series",
+      "parent_id": null,
+      "engine_design": {
+        "role": "co_governing",
+        "purpose": "Earn hope through actual hospitality and generosity without buying reunion or compulsory grief.",
+        "activation": "Ordinary migration and prior care generate real relationships; a public practice's original expectation no longer determines its use.",
+        "state_change": "Shared customs acquire a viable new function; voluntary remembrance remains distinct from public capacity.",
+        "continuation": "Become increasingly active after the early investigations; close a finite hospitality and governance undertaking while everyday life continues.",
+        "exhaustion_or_cost": "No replacement of missing persons; affected people may retain private reservations or decline public participation."
+      }
+    },
+    {
+      "id": "en-interpretation-opportunity",
+      "title": "Layer: interpretation, opportunity and consequence",
+      "category": "engine",
+      "summary": "Competing readings of the disappearance lead groups toward different responses; the vacancy also creates opportunities. Choices made from incomplete understanding produce consequences that carry forward, generating reversals when understanding changes.",
+      "scope": "series",
+      "parent_id": "en-unreturned-island",
+      "engine_design": {
+        "role": "supporting",
+        "purpose": "Make uncertain belief consequential and knowledge revisable.",
+        "activation": "Groups act on competing readings and finite resources.",
+        "state_change": "A bounded investigation can rule out a claim; decisions and costs persist.",
+        "continuation": "Close particular hypotheses; do not manufacture endless clues.",
+        "exhaustion_or_cost": "Different evidence, interpretation and moral judgment cannot stand in for one another."
+      }
+    },
+    {
+      "id": "thr-series-question",
+      "title": "The series question of the missing island",
+      "category": "thread",
+      "summary": "What the communities can establish about the failed expectation, what remains unknown about this island, and how they act without a guaranteed return. Finish bounded inquiries without promising a final fate answer.",
+      "scope": "series",
+      "parent_id": "en-unreturned-island"
+    },
+    {
+      "id": "thr-practices-tested",
+      "title": "Practices tested and reinvented",
+      "category": "thread",
+      "summary": "A recurring welcome is tested by non-return; temporary exceptions become a legitimate future practice without requiring uniform remembrance or grief.",
+      "scope": "series",
+      "parent_id": "en-bond-maintenance"
+    },
+    {
+      "id": "th-belonging-across-distance",
+      "title": "Belonging across distance",
+      "category": "theme",
+      "summary": "Whether and how people remain each other's community when the places that held them move apart; belonging as something done, not merely located.",
+      "scope": "series",
+      "parent_id": null
+    },
+    {
+      "id": "th-humility-of-understanding",
+      "title": "Changing understanding",
+      "category": "theme",
+      "summary": "Knowledge of the world is provisional; confidence in patterns can be both wisdom and blindness. Growth means revising understanding without abandoning care.",
+      "scope": "series",
+      "parent_id": null
+    },
+    {
+      "id": "th-hope-as-practice",
+      "title": "Hope as practice",
+      "category": "theme",
+      "summary": "Hope is enacted through generosity, courage and maintenance of bonds rather than owed by the world, linking the governing reader promise to the communities' customs.",
+      "scope": "series",
+      "parent_id": null
+    },
+    {
+      "id": "st-widening-rings",
+      "title": "Series structure: widening rings",
+      "category": "structure",
+      "summary": "Agent proposal: twelve Books move outward in scope in rings (intimate community, inter-island relations, the wider archipelago, the nature of the world), with each ring re-grounded in intimate concerns. Ring boundaries and Book counts per ring remain unknown.",
+      "scope": "series",
+      "parent_id": null
+    },
+    {
+      "id": "st-book-dual-question",
+      "title": "Book pattern: local question within the series question",
+      "category": "structure",
+      "summary": "Each Book closes a distinct local undertaking. Earlier Books narrow the series mystery; later Books may complete independently generated choices and obligations without further missing-island clues.",
+      "scope": "book",
+      "parent_id": "st-widening-rings"
+    },
+    {
+      "id": "wr-genuine-migration",
+      "title": "World rule: genuine migration",
+      "category": "other",
+      "summary": "Author constraint: islands truly change position; migrations are currently unpredictable to communities; customs have formed around them; every known inhabited island has previously returned within its cycle until this year.",
+      "scope": "universe",
+      "parent_id": null
+    }
+  ],
+  "links": [
+    {
+      "id": "l-wr-engine",
+      "source": "wr-genuine-migration",
+      "target": "en-unreturned-island",
+      "function": "supplies the trusted pattern whose failure starts the primary engine"
+    },
+    {
+      "id": "l-wr-uncertainty",
+      "source": "wr-genuine-migration",
+      "target": "en-migration-uncertainty",
+      "function": "makes proximity itself a renewable source of pressure"
+    },
+    {
+      "id": "l-wr-aesthetic",
+      "source": "wr-genuine-migration",
+      "target": "ae-luminous-mutable-geography",
+      "function": "grounds the aesthetic of a map that is never final"
+    },
+    {
+      "id": "l-engine-series-q",
+      "source": "en-unreturned-island",
+      "target": "thr-series-question",
+      "function": "Initiates bounded inquiry; uncertainty persists without a perpetual promise of resolution"
+    },
+    {
+      "id": "l-engine-bonds",
+      "source": "en-unreturned-island",
+      "target": "en-bond-maintenance",
+      "function": "A broken expectation tests care; revised practices create independent later agency",
+      "engine_composition": {
+        "kind": "transforms",
+        "mechanism": "Initially the absence activates a test of welcome; later the legitimacy and use of the practice become independent choices because reunion cannot settle them.",
+        "tradeoff": "The specific reunion pleasure is lost. Preserve voluntary memory without converting guests into replacements."
+      }
+    },
+    {
+      "id": "l-engine-interp",
+      "source": "en-unreturned-island",
+      "target": "en-interpretation-opportunity",
+      "function": "opens rival explanations and a vacancy others can exploit",
+      "engine_composition": {
+        "kind": "enables",
+        "mechanism": "A broken expectation produces bounded competing hypotheses and decisions about effort.",
+        "tradeoff": "Evidence of a similar absence is not evidence of this island's survival."
+      }
+    },
+    {
+      "id": "l-uncertainty-bonds",
+      "source": "en-migration-uncertainty",
+      "target": "en-bond-maintenance",
+      "function": "keeps changing which bonds need effort to sustain",
+      "engine_composition": {
+        "kind": "reinforces",
+        "mechanism": "Changed proximity supplies real opportunities to welcome others, help, and remain connected.",
+        "tradeoff": "No obligation to treat every encounter as a clue or to erase private grief."
+      }
+    },
+    {
+      "id": "l-uncertainty-voyage",
+      "source": "en-migration-uncertainty",
+      "target": "tr-voyage-beyond-routes",
+      "function": "turns unpredictability into frontier and reason to depart"
+    },
+    {
+      "id": "l-bonds-thread",
+      "source": "en-bond-maintenance",
+      "target": "thr-practices-tested",
+      "function": "generates the arc of customs straining and adapting"
+    },
+    {
+      "id": "l-bonds-heroism",
+      "source": "en-bond-maintenance",
+      "target": "tr-ordinary-generous-heroism",
+      "function": "roots heroic acts in everyday generosity"
+    },
+    {
+      "id": "l-interp-rivals",
+      "source": "en-interpretation-opportunity",
+      "target": "tr-rival-interpretations",
+      "function": "embodies competing explanations as conflicting values"
+    },
+    {
+      "id": "l-interp-choice",
+      "source": "en-interpretation-opportunity",
+      "target": "rx-consequential-choice",
+      "function": "forces choices from incomplete understanding with lasting costs"
+    },
+    {
+      "id": "l-vanished-series-q",
+      "source": "tr-vanished-place",
+      "target": "thr-series-question",
+      "function": "keeps the absence present as both grief and question"
+    },
+    {
+      "id": "l-rivals-understanding",
+      "source": "tr-rival-interpretations",
+      "target": "th-humility-of-understanding",
+      "function": "shows confident readings as both wisdom and blindness"
+    },
+    {
+      "id": "l-living-wonder",
+      "source": "tr-living-world",
+      "target": "rx-wonder-beauty",
+      "function": "makes deeper knowledge of the world a source of delight"
+    },
+    {
+      "id": "l-aesthetic-wonder",
+      "source": "ae-luminous-mutable-geography",
+      "target": "rx-wonder-beauty",
+      "function": "renders beauty through motion and rearrangement"
+    },
+    {
+      "id": "l-texture-belonging",
+      "source": "ae-domestic-craft-texture",
+      "target": "rx-warm-belonging",
+      "function": "gives warmth a tactile surface readers want preserved"
+    },
+    {
+      "id": "l-texture-practices",
+      "source": "ae-domestic-craft-texture",
+      "target": "thr-practices-tested",
+      "function": "makes strain on customs visible in daily detail"
+    },
+    {
+      "id": "l-belonging-stakes",
+      "source": "rx-warm-belonging",
+      "target": "rx-consequential-choice",
+      "function": "gives choices weight because readers care what they cost"
+    },
+    {
+      "id": "l-heroism-hope",
+      "source": "tr-ordinary-generous-heroism",
+      "target": "rx-earned-hope",
+      "function": "earns hope through costly generous action"
+    },
+    {
+      "id": "l-voyage-scale",
+      "source": "tr-voyage-beyond-routes",
+      "target": "rx-scale-with-intimacy",
+      "function": "widens the world each time a route is left behind"
+    },
+    {
+      "id": "l-rings-scale",
+      "source": "st-widening-rings",
+      "target": "rx-scale-with-intimacy",
+      "function": "paces expansion so each ring returns to intimate stakes"
+    },
+    {
+      "id": "l-book-series-q",
+      "source": "st-book-dual-question",
+      "target": "thr-series-question",
+      "function": "Early undertakings narrow the mystery; later local completions need not advance its unknown fate"
+    },
+    {
+      "id": "l-practices-theme",
+      "source": "thr-practices-tested",
+      "target": "th-belonging-across-distance",
+      "function": "Makes belonging an enacted, voluntary practice rather than a condition of return"
+    },
+    {
+      "id": "l-hope-theme",
+      "source": "rx-earned-hope",
+      "target": "th-hope-as-practice",
+      "function": "expresses the promise as hope enacted, not owed"
+    },
+    {
+      "id": "l-series-q-understanding",
+      "source": "thr-series-question",
+      "target": "th-humility-of-understanding",
+      "function": "each partial answer revises what communities thought they knew"
+    }
+  ],
+  "phases": [
+    {
+      "id": "ph-living-with-migration",
+      "title": "Living with the moving world",
+      "order": 0,
+      "scope": "series",
+      "genres": [
+        {
+          "genre": "g-fantasy",
+          "role": "governing"
+        },
+        {
+          "genre": "g-mystery",
+          "role": "background"
+        }
+      ],
+      "genre_activations": [
+        {
+          "genre_node_id": "g-fantasy",
+          "basic_emotions": [
+            "joy",
+            "surprise"
+          ],
+          "trope_functions": [
+            "establish the living world as marvel",
+            "show customs that sustain bonds across distance"
+          ],
+          "trope_function_refs": [
+            {
+              "function_index": 0,
+              "trope_node_id": "tr-living-world"
+            }
+          ],
+          "structural_function": "Establish the world rule, its beauty and the customs built around migration so readers learn what is at stake before the pattern breaks."
+        }
+      ],
+      "reader_experience": "Delight in a world worth inhabiting and attachment to its communities.",
+      "aesthetic": "Luminous motion, domestic warmth and craft detail.",
+      "narrative_function": "Setup: plant the trusted regularity of return and the bond-keeping practices that later pressure will test. Duration unknown; may be brief within the first Book.",
+      "transition": "The expected return does not happen, turning the trusted pattern into a question.",
+      "parallel_with": [],
+      "development": [
+        {
+          "dimension": "experiential",
+          "engine_ids": [
+            "en-migration-uncertainty",
+            "en-bond-maintenance"
+          ],
+          "movement": "Ordinary actual returns and warm encounters make the expected cycle meaningful to the reader.",
+          "condition_or_cost": "Expected recurrence is not a known geographical position or predictive rule."
+        }
+      ]
+    },
+    {
+      "id": "ph-absence-registers",
+      "title": "The absence registers",
+      "order": 1,
+      "scope": "series",
+      "genres": [
+        {
+          "genre": "g-fantasy",
+          "role": "governing"
+        },
+        {
+          "genre": "g-mystery",
+          "role": "locally_dominant"
+        }
+      ],
+      "genre_activations": [
+        {
+          "genre_node_id": "g-mystery",
+          "basic_emotions": [
+            "surprise",
+            "fear",
+            "sadness"
+          ],
+          "trope_functions": [
+            "frame the missing island as both grief and question"
+          ],
+          "trope_function_refs": [
+            {
+              "function_index": 0,
+              "trope_node_id": "tr-vanished-place"
+            }
+          ],
+          "structural_function": "Introduce the central mystery problem and the first clues and uncertainties, without resolving cause or fate."
+        }
+      ],
+      "reader_experience": "Unease and grief entering a warm world; curiosity sharpened by care.",
+      "aesthetic": "Familiar customs performed around an empty place.",
+      "narrative_function": "Rupture: the primary engine starts; communities first respond with existing practices and discover their limits.",
+      "transition": "Responses diverge as people form incompatible explanations.",
+      "parallel_with": [],
+      "development": [
+        {
+          "dimension": "emotional",
+          "engine_ids": [
+            "en-unreturned-island",
+            "en-bond-maintenance"
+          ],
+          "movement": "A valued welcome remains unfulfilled; uncertainty and grief acquire an object.",
+          "condition_or_cost": "The practice is proposed, and absence is not proof of death."
+        }
+      ]
+    },
+    {
+      "id": "ph-interpretations-divide",
+      "title": "Interpretations divide",
+      "order": 2,
+      "scope": "series",
+      "genres": [
+        {
+          "genre": "g-mystery",
+          "role": "locally_dominant"
+        },
+        {
+          "genre": "g-fantasy",
+          "role": "governing"
+        }
+      ],
+      "genre_activations": [
+        {
+          "genre_node_id": "g-mystery",
+          "basic_emotions": [
+            "anger",
+            "fear",
+            "surprise"
+          ],
+          "trope_functions": [
+            "turn rival theories into conflicting values with social cost",
+            "use false leads that reveal assumptions"
+          ],
+          "trope_function_refs": [
+            {
+              "function_index": 0,
+              "trope_node_id": "tr-rival-interpretations"
+            }
+          ],
+          "structural_function": "Competing interpretations and opportunities produce consequential choices and conflicts between communities that formerly cooperated."
+        }
+      ],
+      "reader_experience": "Divided sympathies and the weight of choices made without full knowledge.",
+      "aesthetic": "Bonds visibly strained in markets and celebrations.",
+      "narrative_function": "Complication: the interpretation-and-opportunity layer dominates; costs begin to accumulate and carry forward.",
+      "transition": "Someone must go beyond known routes to test what others only argue.",
+      "parallel_with": [
+        "ph-venturing-outward"
+      ],
+      "development": [
+        {
+          "dimension": "causal",
+          "engine_ids": [
+            "en-interpretation-opportunity"
+          ],
+          "movement": "Competing readings produce finite decisions and testable claims.",
+          "condition_or_cost": "Separate witnessed evidence from desire and rumor."
+        }
+      ]
+    },
+    {
+      "id": "ph-venturing-outward",
+      "title": "Venturing outward",
+      "order": 3,
+      "scope": "series",
+      "genres": [
+        {
+          "genre": "g-exploration-adventure",
+          "role": "locally_dominant"
+        },
+        {
+          "genre": "g-fantasy",
+          "role": "governing"
+        },
+        {
+          "genre": "g-mystery",
+          "role": "supporting"
+        }
+      ],
+      "genre_activations": [
+        {
+          "genre_node_id": "g-exploration-adventure",
+          "basic_emotions": [
+            "surprise",
+            "joy",
+            "fear"
+          ],
+          "trope_functions": [
+            "leave the familiar migration cycle to widen the map"
+          ],
+          "trope_function_refs": [
+            {
+              "function_index": 0,
+              "trope_node_id": "tr-voyage-beyond-routes"
+            }
+          ],
+          "structural_function": "Widen scope ring by ring; discoveries feed the mystery while new places renew wonder."
+        }
+      ],
+      "reader_experience": "Expanding awe with intimate anchors carried along.",
+      "aesthetic": "Unfamiliar horizons rendered against remembered home textures.",
+      "narrative_function": "Expansion: may overlap with division at home; scale grows while bonds are maintained across greater distance.",
+      "transition": "Accumulated discoveries make the old model of the world untenable.",
+      "parallel_with": [
+        "ph-interpretations-divide"
+      ],
+      "development": [
+        {
+          "dimension": "experiential",
+          "engine_ids": [
+            "en-migration-uncertainty",
+            "en-interpretation-opportunity"
+          ],
+          "movement": "Unfamiliar societies and evidence broaden the range of understood possibilities.",
+          "condition_or_cost": "An analogous case does not identify the missing island."
+        }
+      ]
+    },
+    {
+      "id": "ph-understanding-transforms",
+      "title": "Understanding transforms",
+      "order": 4,
+      "scope": "series",
+      "genres": [
+        {
+          "genre": "g-mystery",
+          "role": "locally_dominant"
+        },
+        {
+          "genre": "g-fantasy",
+          "role": "governing"
+        }
+      ],
+      "genre_activations": [
+        {
+          "genre_node_id": "g-mystery",
+          "basic_emotions": [
+            "surprise",
+            "fear",
+            "joy"
+          ],
+          "trope_functions": [
+            "deliver revelations that reframe earlier choices"
+          ],
+          "trope_function_refs": [],
+          "structural_function": "Revelation and reversal: earlier interpretations are reframed, some vindicated, some shown costly; the world becomes larger and stranger without becoming less beautiful."
+        }
+      ],
+      "reader_experience": "Reframing surprise and renewed wonder at a deeper world.",
+      "aesthetic": "The familiar map seen anew.",
+      "narrative_function": "Bounded evidence changes understanding of the trusted regularity. Close specific hypotheses and explicitly distinguish unanswered fate from learned facts; make the remaining question an honest condition of action.",
+      "transition": "Knowledge has limits; the community must decide how to sustain welcome without assuming an answer.",
+      "parallel_with": [],
+      "development": [
+        {
+          "dimension": "causal",
+          "engine_ids": [
+            "en-unreturned-island",
+            "en-interpretation-opportunity"
+          ],
+          "movement": "A specific false lead closes and a comparable prolonged separation undermines the universal-return assumption.",
+          "condition_or_cost": "Neither discovery proves the missing island's fate."
+        },
+        {
+          "dimension": "relational",
+          "engine_ids": [
+            "en-bond-maintenance",
+            "en-unreturned-island"
+          ],
+          "movement": "Care must become an independent source of action rather than await restoration.",
+          "condition_or_cost": "Avoid imposing uniform acceptance of the loss."
+        }
+      ]
+    },
+    {
+      "id": "ph-generous-courage",
+      "title": "Generous courage under cost",
+      "order": 5,
+      "scope": "series",
+      "genres": [
+        {
+          "genre": "g-fantasy",
+          "role": "governing"
+        },
+        {
+          "genre": "g-exploration-adventure",
+          "role": "supporting"
+        },
+        {
+          "genre": "g-mystery",
+          "role": "supporting"
+        }
+      ],
+      "genre_activations": [
+        {
+          "genre_node_id": "g-fantasy",
+          "basic_emotions": [
+            "fear",
+            "joy",
+            "sadness"
+          ],
+          "trope_functions": [
+            "express heroism as generosity rooted in community practice"
+          ],
+          "trope_function_refs": [
+            {
+              "function_index": 0,
+              "trope_node_id": "tr-ordinary-generous-heroism"
+            }
+          ],
+          "structural_function": "Convergence: the layers meet in choices where generosity and courage risk real loss, paying off setups of practice and bond."
+        }
+      ],
+      "reader_experience": "Fear for people readers love, and pride in their generosity.",
+      "aesthetic": "Customs transformed into acts of rescue and repair.",
+      "narrative_function": "The climax shifts from preparation for possible reunion to an actual contested choice about a shared practice and the use of finite capacity. Courage has independently visible consequences for existing relationships and new guests.",
+      "transition": "A legitimate hospitality arrangement and voluntary forms of remembrance survive the unresolved question.",
+      "parallel_with": [],
+      "development": [
+        {
+          "dimension": "institutional",
+          "engine_ids": [
+            "en-bond-maintenance",
+            "en-interpretation-opportunity"
+          ],
+          "movement": "A temporary exception to a public welcome rule becomes a legitimate ongoing option after contest and consent.",
+          "condition_or_cost": "No private keepsake or individually held claim is seized; public hospitality costs actual effort."
+        }
+      ]
+    },
+    {
+      "id": "ph-earned-hope",
+      "title": "Earned hope",
+      "order": 6,
+      "scope": "series",
+      "genres": [
+        {
+          "genre": "g-fantasy",
+          "role": "governing"
+        }
+      ],
+      "genre_activations": [
+        {
+          "genre_node_id": "g-fantasy",
+          "basic_emotions": [
+            "joy",
+            "sadness"
+          ],
+          "trope_functions": [
+            "reaffirm belonging as practice in a changed world"
+          ],
+          "trope_function_refs": [],
+          "structural_function": "Reaffirm belonging through enacted present hospitality and distinct remembrance, without promising reunion."
+        }
+      ],
+      "reader_experience": "Earned joy in an actual completed good coexists with unfulfilled longing; no suggestion that the guest replaces the missing people.",
+      "aesthetic": "A new celebration or custom shaped by what was learned.",
+      "narrative_function": "No return or confirmation of the missing people's ultimate fate occurs. Complete the hospitality undertaking through a concrete welcome to an actual known guest, alongside voluntary remembrance of the missing people.",
+      "transition": null,
+      "parallel_with": [],
+      "development": [
+        {
+          "dimension": "emotional",
+          "engine_ids": [
+            "en-bond-maintenance",
+            "en-unreturned-island"
+          ],
+          "movement": "The public welcome succeeds for present guests while a particular longing remains unfulfilled.",
+          "condition_or_cost": "Do not exchange one person's value for another or claim that grief has ended."
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "How far should the migrations be explained by the end: fully explicable, partially understood, or enduringly mysterious?",
+    "Does the author prefer a single central viewpoint, a small set of linked viewpoints, or a broad ensemble across communities?",
+    "Should each Book resolve its own local question, or may some Books end on open turns of the series question?",
+    "How dark may consequences become (lasting harm, deaths, broken communities) while keeping the warm, hopeful promise?"
+  ],
+  "open_question_ids": [
+    "q-migration-explicability",
+    "q-viewpoint-organization",
+    "q-book-autonomy",
+    "q-darkness-ceiling"
+  ],
+  "opportunities": [],
+  "interpretations": [
+    {
+      "id": "int-migration-has-order",
+      "interpretation": "Working reading: the migrations follow an underlying order that is not currently predictable to the communities but that the series may progressively reveal, so the mystery can deliver genuine revelations about the world.",
+      "affects": [
+        "en-unreturned-island",
+        "g-mystery",
+        "thr-series-question",
+        "th-humility-of-understanding",
+        "tr-living-world"
+      ],
+      "consequences": "Enables a long investigative arc with clues and reversals and lets deeper understanding renew wonder. It also risks disenchanting the world if explanation becomes mechanical.",
+      "alternative": "The migrations remain fundamentally unexplained; the mystery then centers on the missing island's fate and on how communities live with irreducible uncertainty.",
+      "author_decision_required": true
+    },
+    {
+      "id": "int-hope-without-guaranteed-return",
+      "interpretation": "For this synthetic revision only, the missing island does not reappear and its inhabitants' ultimate fate is unconfirmed through Book 12. Earned hope must have an actual independent object.",
+      "affects": [
+        "rx-earned-hope",
+        "th-hope-as-practice",
+        "tr-vanished-place",
+        "tr-ordinary-generous-heroism"
+      ],
+      "consequences": "Removes restorative reunion as a final payoff. Later care and public decisions must complete on their own grounds; private remembrance may persist.",
+      "alternative": "Witness a late reappearance and fulfill the specific reunion pleasure, while still honoring independent goods.",
+      "author_decision_required": true
+    },
+    {
+      "id": "int-scale-grows-outward",
+      "interpretation": "Working reading of 'growing scale without abandoning intimate concerns': scope widens in rings outward from communities, each expansion re-grounded in specific bonds, rather than shifting to large-scale conflict that sidelines everyday life.",
+      "affects": [
+        "st-widening-rings",
+        "st-book-dual-question",
+        "rx-scale-with-intimacy",
+        "g-exploration-adventure"
+      ],
+      "consequences": "Shapes pacing across twelve Books and keeps warmth and domestic texture present in late Books; limits how far the series can pivot toward epic war or politics.",
+      "alternative": "A pivot in which later Books adopt a predominantly large-scale conflict frame, with intimacy carried mainly by a few central bonds.",
+      "author_decision_required": false
+    },
+    {
+      "id": "int-primary-with-layers",
+      "interpretation": "Working whole-Series organization: the broken pattern initially drives the search and tests the customs; bond-maintenance becomes increasingly active and co-governing after bounded inquiries. Shifting proximity remains an independent pressure.",
+      "affects": [
+        "en-unreturned-island",
+        "en-migration-uncertainty",
+        "en-bond-maintenance",
+        "en-interpretation-opportunity"
+      ],
+      "consequences": "A late communal undertaking can complete without a return or another clue; the continuing absence is a condition rather than an indefinitely renewable puzzle.",
+      "alternative": "Retain the missing-island question as the primary engine until a witnessed return or make the communal narrative primary from the outset.",
+      "author_decision_required": false
+    }
+  ],
+  "emotion_targets": [
+    {
+      "id": "earned-hope",
+      "emotion": "joy",
+      "role": "primary",
+      "intended_effect": "Readers finish Books and the series feeling hope that was paid for and could have failed.",
+      "eliciting_condition": "Courage and generosity under real uncertainty result in an actual completed good for people who are present, without proving or buying reunion.",
+      "aesthetic_strategy": "Show a successful concrete welcome alongside an unconfirmed absence; allow incompatible feelings to remain warranted.",
+      "provenance": "author_declared"
+    },
+    {
+      "id": "wonder",
+      "emotion": "surprise",
+      "role": "supporting",
+      "intended_effect": "Readers feel awe and delight at a beautiful world that moves and keeps revealing more of itself.",
+      "eliciting_condition": "Migrations, new adjacencies, voyages beyond routes and revelations about how the world works.",
+      "aesthetic_strategy": "Render geography through motion and changing horizons; let understanding deepen marvel rather than flatten it.",
+      "provenance": "author_declared"
+    },
+    {
+      "id": "warm-belonging",
+      "emotion": "joy",
+      "role": "supporting",
+      "intended_effect": "Readers feel at home among friendships and communities and want them to endure.",
+      "eliciting_condition": "Everyday life, traveling markets, seasonal celebrations, shared craft and acts of generosity.",
+      "aesthetic_strategy": "Domestic and craft texture; small recurring rituals that later pressure can strain and that can be reinvented.",
+      "provenance": "author_declared"
+    },
+    {
+      "id": "stakes-of-courage",
+      "emotion": "fear",
+      "role": "supporting",
+      "intended_effect": "Readers fear for people they love as they act courageously, so heroism carries weight.",
+      "eliciting_condition": "Characters risk safety, standing or bonds on behalf of others in the face of the unknown.",
+      "aesthetic_strategy": "Make costs concrete and consequences persistent across Books.",
+      "provenance": "agent_proposed"
+    },
+    {
+      "id": "absence-grief",
+      "emotion": "sadness",
+      "role": "contrasting",
+      "intended_effect": "Readers feel the absence of the missing island and its people as a real loss within a warm world.",
+      "eliciting_condition": "A valued welcome remains unfulfilled across the series; remembrance may persist while current guests are genuinely welcomed.",
+      "aesthetic_strategy": "Return to the original empty-place image with its changed function; preserve particular names and private attachments without demanding one public emotional response.",
+      "provenance": "agent_proposed"
+    },
+    {
+      "id": "interpretive-anger",
+      "emotion": "anger",
+      "role": "local",
+      "intended_effect": "Readers feel the heat of conflict when communities blame each other or exploit the vacancy.",
+      "eliciting_condition": "Rival interpretations and opportunism produce actions that harm others.",
+      "aesthetic_strategy": "Present rival positions with sympathy so anger complicates choices instead of simplifying them.",
+      "provenance": "agent_proposed"
+    },
+    {
+      "id": "exploitation-disgust",
+      "emotion": "disgust",
+      "role": "local",
+      "intended_effect": "Readers recoil when the disappearance is used for selfish gain against communal values.",
+      "eliciting_condition": "Opportunities created by the vacancy are seized in ways that betray generosity.",
+      "aesthetic_strategy": "Contrast betrayal against established generosity customs; keep it local, not a governing tone.",
+      "provenance": "agent_proposed"
+    },
+    {
+      "id": "reframing-surprise",
+      "emotion": "surprise",
+      "role": "local",
+      "intended_effect": "Readers experience revelations that change how earlier events and choices are understood.",
+      "eliciting_condition": "Bounded discoveries reveal the limit of a trusted regularity and correct a specific earlier inference without establishing the missing people's fate.",
+      "aesthetic_strategy": "Fair-play setups whose payoffs reframe without invalidating earlier warmth.",
+      "provenance": "agent_proposed"
+    }
+  ],
+  "complex_emotions": [
+    {
+      "id": "ce-awe",
+      "title": "Awe",
+      "basic_emotions": [
+        "surprise",
+        "joy",
+        "fear"
+      ],
+      "context": "Contextual reading: the vastness and motion of the world elicits delight edged with smallness before something larger than the communities understand."
+    },
+    {
+      "id": "ce-bittersweet-longing",
+      "title": "Bittersweet longing",
+      "basic_emotions": [
+        "joy",
+        "sadness"
+      ],
+      "context": "Contextual reading: friendship sustained across changing seas, where reunion and separation are both part of belonging."
+    },
+    {
+      "id": "ce-hard-won-hope",
+      "title": "Hard-won hope",
+      "basic_emotions": [
+        "joy",
+        "fear",
+        "sadness"
+      ],
+      "context": "Contextual reading: hope held after fear and loss, the series' governing aftertaste rather than triumph."
+    }
+  ],
+  "genre_contracts": [
+    {
+      "genre_node_id": "g-fantasy",
+      "role": "governing",
+      "emotion_target_ids": [
+        "earned-hope",
+        "wonder",
+        "warm-belonging",
+        "stakes-of-courage"
+      ],
+      "complex_emotion_ids": [
+        "ce-awe",
+        "ce-hard-won-hope"
+      ],
+      "trope_functions": [
+        "make the world itself a marvel worth understanding",
+        "express heroism as generosity rooted in community practice"
+      ],
+      "trope_function_refs": [
+        {
+          "function_index": 0,
+          "trope_node_id": "tr-living-world"
+        },
+        {
+          "function_index": 1,
+          "trope_node_id": "tr-ordinary-generous-heroism"
+        }
+      ],
+      "narrative_engine": "The world rule of genuine migration keeps reshaping proximity; communities act to sustain bonds, and heroism emerges as generous, courageous action that keeps belonging alive under the pressure of the broken pattern.",
+      "structural_pattern": "Settled wonder, rupture, strain and expansion, a transition toward independently chosen care, costly decisions and earned hope through a completed communal undertaking without return.",
+      "aesthetic_strategies": [
+        "luminous mutable geography",
+        "domestic and craft texture",
+        "customs as visible measures of community health"
+      ],
+      "payoff_expectations": [
+        "The world remains worth inhabiting",
+        "Generous choices have concrete independently worthwhile effects",
+        "Remembrance and present hospitality can coexist without a return"
+      ]
+    },
+    {
+      "genre_node_id": "g-mystery",
+      "role": "supporting",
+      "emotion_target_ids": [
+        "reframing-surprise",
+        "absence-grief",
+        "interpretive-anger"
+      ],
+      "complex_emotion_ids": [
+        "ce-bittersweet-longing"
+      ],
+      "trope_functions": [
+        "keep the absent island present as grief and question",
+        "turn rival theories into conflicting values with social cost"
+      ],
+      "trope_function_refs": [
+        {
+          "function_index": 0,
+          "trope_node_id": "tr-vanished-place"
+        },
+        {
+          "function_index": 1,
+          "trope_node_id": "tr-rival-interpretations"
+        }
+      ],
+      "narrative_engine": "Test concrete claims about the absence and trusted regularities, correcting misunderstandings while distinguishing the specific fate from analogous discoveries; conclude selected investigations without a final fate answer.",
+      "structural_pattern": "Early investigations and later bounded reframing; after meaningful local questions close, support communal choices rather than repeatedly promise an unavailable reunion.",
+      "aesthetic_strategies": [
+        "fair-play setups with reframing payoffs",
+        "absence rendered through ordinary customs"
+      ],
+      "payoff_expectations": [
+        "Close planted bounded mysteries with evidence",
+        "Make the limits of actual knowledge explicit",
+        "No witnessed fate answer or reunion within the selected twelve-Book horizon"
+      ]
+    },
+    {
+      "genre_node_id": "g-exploration-adventure",
+      "role": "supporting",
+      "emotion_target_ids": [
+        "wonder",
+        "stakes-of-courage"
+      ],
+      "complex_emotion_ids": [
+        "ce-awe"
+      ],
+      "trope_functions": [
+        "leave the familiar migration cycle to widen the map"
+      ],
+      "trope_function_refs": [
+        {
+          "function_index": 0,
+          "trope_node_id": "tr-voyage-beyond-routes"
+        }
+      ],
+      "narrative_engine": "Unpredictable geography becomes frontier; voyages test theories of the disappearance and widen scope while carrying home bonds along.",
+      "structural_pattern": "Widening rings of scope across the series, overlapping with home-front division, each ring returning to intimate stakes.",
+      "aesthetic_strategies": [
+        "new horizons against remembered home textures"
+      ],
+      "payoff_expectations": [
+        "Discovery may bear on a particular hypothesis or have independently valuable consequences",
+        "Discovery renews wonder"
+      ]
+    }
+  ],
+  "genre_interactions": [
+    {
+      "id": "gi-fantasy-enables-mystery",
+      "source_genre_id": "g-fantasy",
+      "target_genre_id": "g-mystery",
+      "kind": "enables",
+      "mechanism": "The fantasy world rule supplies a trusted regularity whose failure becomes the central mystery problem; without migrating islands there is no broken pattern.",
+      "risk": null
+    },
+    {
+      "id": "gi-mystery-tension-fantasy",
+      "source_genre_id": "g-mystery",
+      "target_genre_id": "g-fantasy",
+      "kind": "creates_tension",
+      "mechanism": "Investigation seeks to explain the world while fantasy promises wonder; revelations must deepen marvel rather than reduce the world to mechanism.",
+      "risk": "Over-explanation of migrations could disenchant the governing wonder promise."
+    },
+    {
+      "id": "gi-exploration-converges-mystery",
+      "source_genre_id": "g-exploration-adventure",
+      "target_genre_id": "g-mystery",
+      "kind": "converges",
+      "mechanism": "Early voyages test hypotheses and broaden understanding. Later discoveries may generate autonomous encounters and obligations rather than advance the unconfirmed fate.",
+      "risk": "Do not misrepresent a comparable island or ordinary encounter as evidence of the missing island."
+    },
+    {
+      "id": "gi-fantasy-constrains-exploration",
+      "source_genre_id": "g-fantasy",
+      "target_genre_id": "g-exploration-adventure",
+      "kind": "constrains",
+      "mechanism": "The warm-belonging promise requires that outward expansion keep returning to intimate community stakes, limiting how far adventure can detach from home.",
+      "risk": null
+    }
+  ]
+}
