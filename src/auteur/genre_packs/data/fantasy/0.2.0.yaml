@@ -3,7 +3,7 @@
   "display_name": "Fantasy",
   "version": "0.2.0",
   "schema_version": 1,
-  "description": "Craft knowledge for encounters with an imagined world's possibilities, from intimate wonder to consequential epic. No chosen one, battle, magic level or world-scale threat is required merely by selection.",
+  "description": "Craft lenses for extraordinary-world possibility, agency, mastery, adventure, belonging, political transformation and mythic meaning. No compulsory prophecy, battle or power escalation.",
   "audience_promises": [
     {
       "id": "wonder",
@@ -99,7 +99,7 @@
     {
       "id": "competitive_mastery",
       "name": "Plural competence",
-      "description": "Recurring trials reward distinct capacities under changing conditions. Rivals revise methods and relationships through mutual observation; achievement can change access without determining one universal hierarchy.",
+      "description": "Recurring trials reward distinct capacities under changing conditions. Rivals revise methods and relationships through mutual observation; achievement can change access without determining one universal hierarchy. Complementarity is earned only if distinct methods actually change feasible actions; some rivals can also outperform one another under a shared condition.",
       "core_conflict": "Recognition and independence versus interdependence."
     }
   ],
@@ -267,7 +267,7 @@
         "Repeated thresholds without changed choices flatten growth."
       ],
       "evaluation_priorities": [
-        "Evaluate the actual choices, conditions and intended payoff of the selected mechanisms."
+        "Track distinct viable actions before and after mastery, and who can exercise them; examine transfer, specialization and remaining limits."
       ]
     },
     {
@@ -291,7 +291,7 @@
         "Do not reduce encountered people to resources or clues."
       ],
       "evaluation_priorities": [
-        "Evaluate the actual choices, conditions and intended payoff of the selected mechanisms."
+        "Inspect route choices, differentiated opportunities and which relationships or options change when a route closes."
       ]
     },
     {
@@ -315,7 +315,7 @@
         "Heroic victory does not establish legitimacy."
       ],
       "evaluation_priorities": [
-        "Evaluate the actual choices, conditions and intended payoff of the selected mechanisms."
+        "Identify affected parties' competing interests, who can decide and enforce a settlement, and the new distribution of benefits and burdens."
       ]
     },
     {
@@ -339,7 +339,7 @@
         "Comfort need not erase constraints or independent choices."
       ],
       "evaluation_priorities": [
-        "Evaluate the actual choices, conditions and intended payoff of the selected mechanisms."
+        "Check whether recurring activity is independently worthwhile, whether care is voluntary and what local completion changes."
       ]
     },
     {
@@ -363,7 +363,7 @@
         "Unexplained symbolism is not earned meaning."
       ],
       "evaluation_priorities": [
-        "Evaluate the actual choices, conditions and intended payoff of the selected mechanisms."
+        "Compare the standing of an inherited symbol before and after a concrete choice; preserve meaningful ambiguity where intended."
       ]
     },
     {
@@ -387,7 +387,7 @@
         "Misery alone is not consequence."
       ],
       "evaluation_priorities": [
-        "Evaluate the actual choices, conditions and intended payoff of the selected mechanisms."
+        "Distinguish lasting costs from arbitrary suffering; compare viable choices and the values each can preserve."
       ]
     }
   ],
@@ -557,7 +557,7 @@
     {
       "id": "frontier_counterfactual",
       "name": "Frontier counterfactual",
-      "description": "Compare a before/after action set. If only magnitude changes, contrast technical, relational and institutional frontiers; preserve alternative competencies."
+      "description": "Compare a before/after action set. If only magnitude changes, contrast technical, relational and institutional frontiers; preserve alternative competencies. Distinguish a capability that its originator must retain from one they can teach, delegate or share. Successful transfer can change the next protagonist role."
     },
     {
       "id": "tournament_function",

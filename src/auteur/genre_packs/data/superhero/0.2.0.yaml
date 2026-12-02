@@ -3,7 +3,7 @@
   "display_name": "Superhero Fiction",
   "version": "0.2.0",
   "schema_version": 1,
-  "description": "Craft knowledge for exceptional agency, public responsibility, identity and ordinary life. Supports heroic, ambivalent and revisionist postures without requiring parody, secret identity or a particular moral verdict.",
+  "description": "Craft lenses for exceptional capacities, differentiated competencies, public responsibility, affected agency, private identity and changing interpretation; admiration and moral judgment can diverge.",
   "audience_promises": [
     {
       "id": "exceptional_agency",
@@ -230,7 +230,7 @@
         "Companions are not proofs of protagonist superiority."
       ],
       "evaluation_priorities": [
-        "Evaluate the actual choices, conditions and intended payoff of the selected mechanisms."
+        "Compare tasks under changed conditions; identify who is indispensable, who can lead and what genuine disagreement or rivalry remains."
       ]
     },
     {
@@ -254,7 +254,7 @@
         "Power does not warrant every public decision."
       ],
       "evaluation_priorities": [
-        "Evaluate the actual choices, conditions and intended payoff of the selected mechanisms."
+        "Separate immediate rescue, changed public risk, affected people's decisions and later institutional responsibility."
       ]
     }
   ],

@@ -3,7 +3,7 @@
   "display_name": "Mystery",
   "version": "0.2.0",
   "schema_version": 1,
-  "description": "Epistemic craft for investigations, social mysteries and changing understanding. The central question can resolve without eliminating all uncertainty. Detection is not required to be police procedure.",
+  "description": "Craft lenses for competing explanations, justified discovery, unequal knowledge access, reconstruction and inquiry that changes the investigated situation.",
   "audience_promises": [
     {
       "id": "curiosity",
@@ -214,7 +214,7 @@
         "Compatible evidence alone does not distinguish causes."
       ],
       "evaluation_priorities": [
-        "Evaluate the actual choices, conditions and intended payoff of the selected mechanisms."
+        "Check differently predicted observations, independent access and the bounded inference actually warranted; separate timing from motive."
       ]
     }
   ],

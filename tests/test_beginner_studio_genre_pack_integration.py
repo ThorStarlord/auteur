@@ -17,10 +17,16 @@ def packet(request):
     return json.loads(request["user"])["narrative_design_context"]["genre_pack_context"]
 
 
-def test_same_selected_knowledge_reaches_all_creative_owners(tmp_path):
-    store = working_store(tmp_path, "A world of unexpected encounters.\nGenre packs: fantasy, mystery")
+@pytest.mark.parametrize(("selection", "versions"), [
+    ("fantasy, mystery", ("0.1.0", "0.1.0")),
+    ("fantasy@0.2.0, mystery@0.1.0", ("0.2.0", "0.1.0")),
+    ("fantasy@0.2.0, mystery@0.2.0", ("0.2.0", "0.2.0")),
+])
+def test_same_selected_knowledge_reaches_all_creative_owners(tmp_path, selection, versions):
+    store = working_store(tmp_path, f"A world of unexpected encounters.\nGenre packs: {selection}")
     before = arch.project_architecture(store)
     live = before["genre_pack_guidance"]["live"]
+    assert tuple(p["version"] for p in live["packs"]) == versions
     prepared = arch.prepare_architecture(store)
     request = prepared["request"]
     assert packet(request) == live

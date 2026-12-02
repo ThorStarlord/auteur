@@ -49,3 +49,120 @@ Revisit the existing studies without overwriting their source commitments: Wande
 ## Consolidation
 
 No new schema, ontology, trope registry, automated artistic score, or Studio redesign. Enrich the existing fields asymmetrically, keep old identifiers, give both old and added subgenre profiles concrete guidance, and offer explicit v0.2.0 selection while the unqualified integrated baseline remains on v0.1.0. The same author-generated examples are not proof of greater creative efficacy. The packet limit is proposed at 60,000 bytes to keep three richer full-resource lenses selectable; do not infer benefit from a larger prompt. If actual use shows dilution or context cost, reconsider retrieval or resource size based on concrete observations. Compare The Borrowed Bridge and a contrasting finite brief at exact staged v0.1.0 versus v0.2.0 in a connected workspace; examine distinct alternatives, mechanism quality, fidelity and precise revision, not number of attributions. Issue #673 remains the existing integrated runtime blocker.
+
+
+## Developed creative construction: The Borrowed Bridge
+
+These are fresh authored prose and architecture alternatives, not generated HostAgentResponse envelopes or accepted project events. Governing brief: wonder and earned mastery, with interdependent practical agency and possible political consequences; keep the seasonal river condition and distinct competencies. The central learner is Iona; the rival, Venn, can construct quickly but lacks local winter knowledge. The names and events below belong only to this illustrative project.
+
+### Three connected scenes — an earned new action, not an increased number
+
+**1. Discriminating failure**
+
+Iona had put the reed in the wrong place three mornings running.
+
+On the third morning Venn came down to the water with a bundle of finished pegs and watched her mark the bank.
+
+"You know the bend moves," he said.
+
+"The bend does. The current doesn't always."
+
+He waited. She set two reeds in the water, one beside the white stone where they had worked yesterday and another a little upstream. The first turned in its little circle. The second passed the stone and vanished.
+
+She had been measuring the place where the river looked busy.
+
+Venn held out a peg. "We could put the first span in by evening."
+
+"Then we would spend tomorrow carrying it out again."
+
+She took the peg, walked upstream, and waited until the drifting reeds followed the same line twice. Venn came with her. He wanted to see it too.
+
+**2. Capability exercised under a real limit**
+
+They took the first cart across empty. Iona watched the river accept the weight one wheel at a time. At the far bank, Venn crouched and put his hand to a joint.
+
+"That is better than mine," he said. "For a crossing that stays here."
+
+The driver wanted to go back for his crates. A woman from the opposite bank had arrived with a stretcher. Downstream, two fishers were already gathering around the new supports, arguing over the water that now ran between them.
+
+Iona realized she could carry the next load. She did not yet know which one it should be.
+
+Venn stood. "I can make a removable landing if you've got somebody who knows the winter bank."
+
+One of the fishers looked up. "You've got somebody. You don't yet have their agreement."
+
+**3. A new domain of development**
+
+They met at the empty granary, where a plank laid across two barrels served as a table. The driver drew the distance to the market. The woman with the stretcher marked a shorter route to the infirmary. The fisher put down a strip of willow with three knots on it: three places where a winter repair would be difficult without disturbing the spawning beds.
+
+Iona began to explain how the bridge worked.
+
+"We believe you," the fisher said. "That isn't the question."
+
+She set aside her drawing and asked what each person could accept. By dusk they had agreed to try a narrower removable landing for emergency transport, and Venn had asked the fisher to show him the bank before he cut the first piece.
+
+Iona had wanted to be the only person who could build such a bridge. Watching the other two leave together, she discovered that she also wanted to build something she need not be there to keep standing.
+
+### Architecture: local payoff and long-form renewal
+
+| Movement | Activation → changed state | Distinct payoff | Continuation condition |
+| --- | --- | --- | --- |
+| Observation and practice | Failed placement reveals eddy/current distinction → new knowledge permits different placement. | Technical understanding; curiosity satisfied. | Repeat only if a new question changes practice. |
+| Crossing | Earned understanding and skilled construction → new transport option. | Mastery; tangible achievement. | Capability remains bounded by season and site. |
+| Allocation | Different people can use the crossing → competing legitimate purposes require a choice. | Civic tension; local settlement. | Wider stakes follow only if the crossing actually changes access or authority. |
+| Transfer | Another specialist can learn the bank and maintain a removable landing → responsibility can move. | Shared competence; the protagonist's changing ambition. | A transfer succeeds only if other people possess or can learn the necessary knowledge and consent to the undertaking. |
+
+A short novella may end after emergency transport and a maintenance commitment are demonstrated. A series could extend into new river conditions, different forms of infrastructure, changing local autonomy and eventual conflicts over who can teach or restrict the technique. No next volume is warranted by geography or power levels alone. A heroic version could foreground decisive public rescue; a political version could foreground ownership and access; a cozy version could foreground sustaining practices and friendships. None must include every dimension.
+
+**Alternative revision:** make the second scene a tournament won by Iona. A victory may offer recognition and public access, but a ranking alone cannot create the specific crossing/maintenance conflict. A more interesting contest measures two conditions: temporary transport and winter survivability. Venn wins one, Iona the other; a local fisher demonstrates a third constraint neither anticipated. This establishes genuine rivalry, not a scripted loss to prove the protagonist's virtue. Another valid design preserves an individual winner and does not require cooperation, if the artistic purpose is solitary mastery. In the present brief, the three-scene architecture offers stronger varied agency.
+
+**Transfer discovery:** there is a creative difference between mastering a capability, sharing it, making it transferable, and being freed from personal dependence on it. Success can change the protagonist's role from practitioner to teacher or coordinator without making them a universally superior actor. This informs the existing fantasy frontier_counterfactual guidance; do not add a new taxonomy. The original competing-capacity insight also warrants clarifying that complementary strengths do not eliminate genuine rivalry.
+
+## Contrasting finite construction: The Quiet Floor
+
+Fixed events for both presentations: a tenant hears a repeated sound; a neighbor knocks and asks whether she heard it; she answers no; the neighbor returns upstairs. The tenant understands the local custom. No actual cause or supernatural rule is established; only the residents' belief that acknowledgment makes things worse. Preserve all fictional events. Vary the reader's access.
+
+**Early knowledge: anticipation**
+
+The note on the laundry room door was written in the same hand as the notice about the broken dryer.
+
+IF YOU HEAR IT, PLEASE DON'T ANSWER.
+
+At midnight the sound came through the ceiling: two soft movements, then a silence.
+
+Someone knocked.
+
+Her neighbor stood in the hall, holding his cup with both hands. "Did you hear anything?"
+
+She knew what a kindness it would be to tell him that she had. She also knew what the people here believed kindness would cost.
+
+"No," she said.
+
+He went back upstairs.
+
+**Late knowledge: recognition**
+
+At midnight there were two soft movements through the ceiling, then a silence.
+
+Someone knocked.
+
+Her neighbor stood in the hall, holding his cup with both hands. "Did you hear anything?"
+
+"No," she said.
+
+He looked at her for a moment and went back upstairs.
+
+The tenant stayed by the door. She could read the little notice from the laundry room in her mind without looking at it again.
+
+IF YOU HEAR IT, PLEASE DON'T ANSWER.
+
+The early version is suited to dread about the cost of a choice; the late version reinterprets an already completed ordinary exchange. The neighbor's cup is an ordinary sign of vulnerability, not a clue. Neither draft proves that speaking changes the threat; the social convention is sufficient for the local conflict. If the story's goal were a fair solvable puzzle, additional discriminating evidence would be needed. For finite intimate horror, a small changed meaning can be a valid endpoint. Retain horror familiar_distortion, collective_normalization and dread_without_incident together with mystery access_asymmetry. No greater physical injury or new rule is needed.
+
+## Consequential creative learning from these constructions
+
+- Progression can transform **who exercises agency**, not only what the protagonist can do. Sharing or transfer can end a governing dependency and open a different kind of story; forced team dependence is not the only alternative to solitary mastery.
+- A legitimate collective decision is a separate achievement from discovering the feasible technical solution. If the decision has no remaining alternatives, civic tension may be decorative rather than generative.
+- Disclosure can change meaning and emotional anticipation without changing the event or proving a feared mechanism. An unsettling belief may suffice for social horror; it is not evidence that the belief is true.
+- Prefer real, particular situations with consequences over catalog descriptions. These examples show candidate creative operations, not independent evidence that pack use improved generation.
+
+No Studio redesign is warranted merely from these authored constructions. The observed source-level need is explicit version selection and adequate bounded context. Real author interaction and independently returned creative responses are still missing.

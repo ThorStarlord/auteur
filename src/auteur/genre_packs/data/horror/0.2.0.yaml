@@ -3,7 +3,7 @@
   "display_name": "Horror",
   "version": "0.2.0",
   "schema_version": 1,
-  "description": "Craft knowledge for dread, vulnerability and destabilized safety, from intimate uncanny experience to supernatural threat. Does not equate intensity with graphic harm or assume a particular moral worldview.",
+  "description": "Craft lenses for dread, threatened value, distorted familiarity, costly responses, complicity and changing social safety; graphic intensity is not a requirement.",
   "audience_promises": [
     {
       "id": "dread",
@@ -224,7 +224,7 @@
         "Do not treat all participants as uniformly culpable."
       ],
       "evaluation_priorities": [
-        "Evaluate the actual choices, conditions and intended payoff of the selected mechanisms."
+        "Inspect distinct reasons for accommodation, changes in social options, and who can refuse without assuming culpability."
       ]
     }
   ],
