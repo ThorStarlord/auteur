@@ -39,6 +39,11 @@ def build_story_design_context(pack_ids: list[str] | None) -> dict[str, Any] | N
         "a default, optional technique, boundary warning or productive tension. "
         "Do not silently resolve competing pack rules or elevate a convention over explicit author intent. "
         "Compare feasible creative constructions and artistic tradeoffs; a pack may be declined or subverted."
+        " For the current creative decision and its scale, use the specific options, warnings and interactions "
+        "that materially change a construction, comparison or teaching point; do not force coverage of every "
+        "selected pack. Consider potentially valuable unexpected interactions, and reconsider relevance when "
+        "the task, constraints or scale change. Leaving guidance unused for this decision does not deselect "
+        "its source or remove an established story fact or author commitment."
     )
     return context
 
