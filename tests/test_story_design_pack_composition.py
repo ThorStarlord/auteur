@@ -110,3 +110,50 @@ def test_experience_pack_retains_source_strength_and_heterogeneous_interactions(
     assert composition["actual_conflicts"] == []
     assert [p.pack_id for p in compose_packs(["superhero"]).selected_packs] == ["superhero"]
     assert build_story_design_context(None) is None
+
+
+def test_two_experience_packs_are_independently_selectable_and_composable():
+    from auteur.story_design_packs.integration import build_story_design_context
+    from auteur.story_design_packs.registry import get_design_pack_registry
+
+    ids = ["competence_delight", "emotional_ambivalence"]
+    for order in (ids, ids[::-1]):
+        context = build_story_design_context(order + [order[0]])
+        rows = context["selected_pack_knowledge"]
+        assert [row["source"]["pack_id"] for row in rows] == order
+        assert [row["knowledge"]["pack_kind"] for row in rows] == ["experience"] * 2
+        summary = compose_packs(order).model_dump(mode="json")
+        assert {key: context[key] for key in summary} == summary
+        assert any("Emotional Ambivalence" in line and "Competence Delight" in line
+                   for line in summary["reinforcing_patterns"])
+        assert summary["actual_conflicts"] == []
+        for row in rows:
+            pack, digest = get_design_pack_registry().get(row["source"]["pack_id"])
+            assert row["knowledge"] == pack.model_dump(mode="json")
+            assert row["source"]["content_hash"] == digest
+    for pack_id in ids:
+        context = build_story_design_context([pack_id])
+        assert [row["source"]["pack_id"] for row in context["selected_pack_knowledge"]] == [pack_id]
+        assert not context["reinforcing_patterns"]
+        assert not context["productive_tensions"]
+
+
+def test_ambivalence_context_preserves_moral_and_relational_tensions():
+    from auteur.story_design_packs.integration import build_story_design_context
+
+    ids = ["superhero", "anti_hero", "hard_determinism",
+           "corporate_superhuman_metropolis", "reciprocal_expertise",
+           "competence_delight", "emotional_ambivalence"]
+    context = build_story_design_context(ids)
+    assert len(context["selected_packs"]) == 7
+    assert len({row["knowledge"]["pack_kind"] for row in context["selected_pack_knowledge"]}) == 6
+    rules = context["selected_pack_knowledge"][-1]["knowledge"]["compatibility_rules"]
+    assert any(rule["rule_id"] == "ambivalence_antihero"
+               and rule["strength"] == "BOUNDARY_WARNING"
+               and rule["relation"] == "tension" for rule in rules)
+    assert any("Emotional Ambivalence" in line and "Anti-Hero" in line
+               for line in context["productive_tensions"])
+    assert any("Emotional Ambivalence" in line and "Reciprocal Expertise" in line
+               for line in context["reinforcing_patterns"])
+    assert context["actual_conflicts"] == []
+    assert build_story_design_context(None) is None

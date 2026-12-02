@@ -11,7 +11,7 @@ class StoryDesignPackRegistry:
         for pack_id in (
             "superhero", "anti_hero", "hard_determinism",
             "corporate_superhuman_metropolis", "reciprocal_expertise",
-            "competence_delight",
+            "competence_delight", "emotional_ambivalence",
         ):
             pack, digest = load_builtin_pack(pack_id)
             self._packs[(pack.pack_id, pack.version)] = (pack, digest)

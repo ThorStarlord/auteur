@@ -11,7 +11,7 @@ def test_all_v1_packs_load_with_stable_provenance():
     rows = registry.list()
     assert {row["pack_id"] for row in rows} == {
         "superhero", "anti_hero", "hard_determinism", "corporate_superhuman_metropolis",
-        "reciprocal_expertise", "competence_delight",
+        "reciprocal_expertise", "competence_delight", "emotional_ambivalence",
     }
     for row in rows:
         pack, digest = registry.get(row["pack_id"])
@@ -84,7 +84,7 @@ def test_all_builtin_pack_hashes_are_stable():
     assert second == first
     assert set(first) == {
         "superhero", "anti_hero", "hard_determinism", "corporate_superhuman_metropolis",
-        "reciprocal_expertise", "competence_delight",
+        "reciprocal_expertise", "competence_delight", "emotional_ambivalence",
     }
 
 
@@ -109,6 +109,20 @@ def test_experience_pack_is_selectable_with_distinct_craft_options():
     assert ids == {
         "calibrated_perception", "practiced_execution", "expanded_repertoire",
         "discriminating_restraint", "particular_excellence",
+    }
+    assert len(pack.design_options) == len(ids)
+    assert all(hook.recommended_option_id in ids for hook in pack.decision_hooks)
+    assert all(registry.get(rule.other_pack_id)[0] for rule in pack.compatibility_rules)
+
+
+def test_ambivalence_pack_reuses_experience_kind_and_resolves_its_references():
+    registry = get_design_pack_registry()
+    pack, _ = registry.get("emotional_ambivalence")
+    assert pack.pack_kind is PackKind.EXPERIENCE
+    ids = {option.option_id for option in pack.design_options}
+    assert ids == {
+        "dual_consequence", "co_present_values", "divided_appraisal",
+        "retrospective_reframing", "plural_closure",
     }
     assert len(pack.design_options) == len(ids)
     assert all(hook.recommended_option_id in ids for hook in pack.decision_hooks)
