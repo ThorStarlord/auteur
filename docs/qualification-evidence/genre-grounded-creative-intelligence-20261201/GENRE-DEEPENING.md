@@ -257,17 +257,17 @@ A and B offer compatible merits only if shared knowledge changes an actual retur
 
 *Constructive realization.*
 
-The instrument had a crack near the peg where her uncle's knife had slipped. The keeper had drawn it from memory before they entered the hall, and she had drawn it on another sheet. Both pictures were wrong in exactly the same way: the crack bent towards the sound hole, although the actual crack bent away.
+They had written their accounts separately, before meeting at the hall. Each had drawn the instrument from memory: a crack near the peg where her uncle's knife had slipped. Both pictures were wrong in exactly the same way. The crack bent towards the sound hole in the drawings, although the actual crack bent away.
 
-"I remember your uncle saying it would get worse if we took it apart," the keeper said.
+The attendant laid the written accounts side by side. On hers: a bowl under the table, and her uncle holding out his hand for the pieces she had counted. On the keeper's: a child counting little pieces into a man's hand while a loosened peg rested beside a bowl.
+
+"I remember him saying it would get worse if we took it apart," the keeper said.
 
 "He said that to everyone."
 
-"But there was a bowl under the table. You put the little pieces in it when he loosened the peg."
+She had tried all winter to remember the color of the bowl. Now she wanted to know what the keeper remembered of her uncle's hands.
 
-She remembered the bowl then. Not its color, which she had tried to remember all winter, but the way he had made her count the pieces back into his hand.
-
-The two separately written descriptions of the repair moment were enough. The instrument could now leave the hall.
+The accounts established the same repair moment without requiring every detail to match. Only then did the instrument's fastening release. It could now leave the hall.
 
 She looked at the keeper's drawing. "Can I take that instead?"
 
