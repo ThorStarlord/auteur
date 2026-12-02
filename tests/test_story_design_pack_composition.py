@@ -41,7 +41,8 @@ def test_discovery_context_preserves_selected_sources_and_rule_strengths():
                and rule["relation"] == "tension" for rule in rules)
     assert "not accepted story facts" in context["usage"]
     assert "do not force coverage of every selected pack" in context["usage"]
-    assert "reconsider relevance when the task, constraints or scale change" in context["usage"]
+    assert "what it enables or forecloses later against a direct alternative" in context["usage"]
+    assert "Reconsider relevance when the task, constraints or scale change" in context["usage"]
     assert "does not deselect its source" in context["usage"]
     assert build_story_design_context(None) is None
     assert build_story_design_context([]) is None
