@@ -313,6 +313,7 @@ def _exchange_view(
         "created_at": request_created_at,
         "baseline_candidate_request_sha256": result.get("baseline_candidate_request_sha256"),
         "target": intent.get("target", "current"),
+        **({"scope": "whole_architecture"} if intent.get("scope") == "whole_architecture" else {}),
         "operation": intent.get("operation"),
         "author_question": intent.get("author_text", ""),
         "anchors": anchors,
@@ -421,9 +422,9 @@ def prepare_architecture_inquiry(store,graph_intent:dict,*,question_history:bool
     if discovery_origin_ref is not None and consequence_origin_ref is not None:
         raise ValueError('an investigation takes one origin: a discovered possibility or an analysed alternative')
     intent=GraphIntent.model_validate(graph_intent)
-    whole = intent.target == 'current' and intent.operation == 'explore' and not intent.anchors
+    whole = intent.whole_architecture
     if whole and any(value is not None for value in (evidence_ref, discovery_origin_ref, consequence_origin_ref)):
-        raise ValueError('whole-architecture Explore does not take a focused evidence or discovery origin')
+        raise ValueError('whole-architecture inquiry does not take a focused evidence or discovery origin')
     evidence_ref=BookEvidenceRef.model_validate(evidence_ref) if evidence_ref is not None else None
     if evidence_ref is not None and intent.target!='current':
         raise ValueError('Book evidence is brought to the current working architecture, not to a pending revision')
@@ -463,13 +464,21 @@ def prepare_architecture_inquiry(store,graph_intent:dict,*,question_history:bool
         prior=_completed_exchanges(
             store,current['request_sha256'],for_reasoning=constructive_thread,
             intention_sha256=intention_sha256,
-        )[-_MAX_PRIOR_IN_REQUEST:]
+        )
+        if whole:
+            # A focused exchange must not crowd an earlier whole design out of the comparison.
+            prior = [entry for entry in prior if entry.get('scope') == 'whole_architecture']
+        prior = prior[-_MAX_PRIOR_IN_REQUEST:]
         payload={
             'operation':'architecture_inquiry','author_question':intent.author_text,
             'graph_intent':resolved,'working_candidate':proposed,
             'narrative_design_context':design_context,'prior_exchanges':prior,
             'creative_intentions':context.get('creative_intentions', []),
         }
+        if whole:
+            # Read the original author purpose, not just the agent's interpretation of it.
+            # Vision is already a governing source; do not add mutable downstream prose here.
+            payload['story_vision'] = context['vision']
         if book_packet:
             payload['book_evidence']=book_packet
         origin_summary=None
@@ -873,6 +882,8 @@ def main(argv: list[str] | None = None) -> int:
                          help="Examine the applied architecture or the pending un-applied revision")
     prepare.add_argument("--anchor", action="append", default=[],
                          help="kind:id, kind:id@field, kind:id@field#index, or kind:id@ref:field:target_kind:target_id")
+    prepare.add_argument("--whole-architecture", action="store_true",
+                         help="Explicitly explore or compare the whole current Architecture without graph anchors")
     prepare.add_argument("--text-file", type=Path, required=True)
     prepare.add_argument("--book", type=int, help="Bring one working Book element as evidence (with --element)")
     prepare.add_argument("--element", help="The working Book element id")
@@ -881,6 +892,11 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     store = CanvasStore(args.project, args.canvas)
     if args.action == "prepare":
+        if args.whole_architecture and (args.target != "current" or args.op not in ("explore", "compare")
+                                        or args.anchor or args.book is not None or args.element is not None):
+            parser.error("--whole-architecture requires current Explore or Compare without anchors or Book evidence")
+        if args.target == "current" and not args.anchor and not args.whole_architecture:
+            parser.error("select --anchor or explicitly use --whole-architecture")
         text = args.text_file.read_text(encoding="utf-8").rstrip("\r\n")
         current = arch.project_architecture(store)
         intent = {

@@ -177,6 +177,7 @@ def test_whole_explore_and_selected_alternative_preserve_working_authority(tmp_p
     assert user["graph_intent"]["scope"] == "whole_architecture"
     assert user["graph_intent"]["anchors"] == []
     assert user["working_candidate"] == before["candidate"]
+    assert user["story_vision"] == next(item.content for item in store.load().items if item.id == "story-vision")
     assert "what actually" in pending["request"]["system"]
     assert "new generator" in pending["request"]["system"]
     assert project_architecture(store) == before

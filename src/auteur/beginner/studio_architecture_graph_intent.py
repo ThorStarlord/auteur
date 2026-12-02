@@ -74,16 +74,21 @@ class GraphIntent(BaseModel):
     anchors: list[GraphAnchor] = Field(default_factory=list,max_length=3)
     author_text: str = Field(min_length=1,max_length=4000)
 
+    @property
+    def whole_architecture(self) -> bool:
+        """An explicitly chosen read-only whole scope, never an omitted graph selection."""
+        return (self.target == 'current' and self.operation in ('explore', 'compare')
+                and not self.anchors and 'anchors' in self.model_fields_set)
+
     @model_validator(mode='after')
     def check_intent(self):
         if not self.author_text.strip(): raise ValueError('author_text must not be blank')
-        if not self.anchors and self.target != 'pending_review':
-            if self.operation != 'explore' or 'anchors' not in self.model_fields_set:
-                raise ValueError('at least one graph anchor is required; whole-architecture Explore uses explicit empty anchors')
+        if not self.anchors and self.target != 'pending_review' and not self.whole_architecture:
+            raise ValueError('at least one graph anchor is required; whole-architecture Explore or Compare uses explicit empty anchors')
         if self.operation == 'connect_to_ask' and len(self.anchors) != 2:
             raise ValueError('connect_to_ask requires exactly two anchors')
-        if self.operation == 'compare' and len(self.anchors) < 2:
-            raise ValueError('compare requires at least two anchors')
+        if self.operation == 'compare' and len(self.anchors) < 2 and not self.whole_architecture:
+            raise ValueError('compare requires at least two anchors or explicit whole-architecture scope')
         identifiers=[(a.kind,a.id,a.field,a.index,
             (a.reference.field,a.reference.target_kind,a.reference.target_id) if a.reference else None)
             for a in self.anchors]
@@ -237,6 +242,6 @@ def resolve_graph_intent(candidate:dict,actual_candidate_request_sha256:str,inte
         expected_candidate_request_sha256=intent.expected_candidate_request_sha256,
         author_text=intent.author_text,anchors=anchors,
         recorded_relations=_recorded_relations(candidate,anchors),between=_between(candidate,anchors))
-    if not anchors and intent.target == 'current' and intent.operation == 'explore':
+    if intent.whole_architecture:
         resolved['scope'] = 'whole_architecture'
     return resolved

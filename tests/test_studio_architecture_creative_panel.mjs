@@ -214,3 +214,19 @@ test('a recorded whole-architecture alternative cannot be rebound to a later sel
   assert.equal(used[0].anchors.length,0);
   assert.equal(used[0].selectedAlternative.inquiryRequestSha256,'d'.repeat(64));
 });
+
+
+test('whole-story comparison uses the same explicit Ask and does not request revision',()=>{
+  const s=setup();
+  find(s.root,x=>x.dataset?.exploreWholeArchitecture==='true').dispatch('click');
+  s.panel.setAuthorText('Compare the earlier whole designs.');
+  s.panel.setOperation('compare');
+  assert.equal(s.sent.length,0);
+  find(s.root,x=>x.dataset.creativeSubmit).dispatch('click');
+  assert.equal(s.sent.length,1);
+  assert.equal(s.sent[0].operation,'compare');
+  assert.equal(s.sent[0].anchors.length,0);
+  assert.equal(s.revised.length,0);
+  s.panel.setSelection(s.selection,s.actions);
+  assert.throws(()=>s.panel.setOperation('compare'),/not available/);
+});

@@ -1651,6 +1651,15 @@ def _selected_alternative_context(store: CanvasStore, current: dict, selection: 
     if match is None:
         raise ValueError("selected alternative not found in the selected inquiry")
     intent = inquiry.get("intent") or {}
+    if intent.get("scope") == "whole_architecture":
+        # Reuse the exact request/response and freshness checks already used by Realization.
+        # A whole-design alternative has no focused Book origin to reconcile as historical.
+        from .studio_architecture_inquiry import realization_inquiry_alternative
+        verified = realization_inquiry_alternative(
+            store, f"{selection.inquiry_request_sha256}#{selection.hypothesis_id}"
+        )
+        match = verified["alternative"]
+        intent = verified["intent_as_read"]
     book_evidence = None
     if inquiry.get("book_evidence"):
         from .studio_architecture_inquiry import _book_evidence_status

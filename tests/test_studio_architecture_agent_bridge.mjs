@@ -110,3 +110,18 @@ test('whole architecture Explore carries an explicit empty scope only on the rea
   await assert.rejects(s.bridge.prepareRevision({anchors:[],authorText:'Revise'}),/anchors required/);
   assert.equal(s.calls.length,1);
 });
+
+
+test('whole design comparison is read-only and preserves explicit source scope',async()=>{
+  const s=setup();
+  await s.bridge.prepareInquiry({operation:'compare',anchors:[],authorText:'Compare the prior whole designs.'});
+  assert.equal(s.calls.length,1);
+  assert.equal(s.calls[0].payload.operation,'compare');
+  assert.equal(s.calls[0].payload.anchors.length,0);
+  assert.equal(s.calls[0].payload.expected_candidate_request_sha256,SHA);
+  assert.match(s.calls[0].url,/architecture\/inquiry\/prepare$/);
+  assert.equal(s.revisions.length,0);
+  await assert.rejects(s.bridge.prepareInquiry({operation:'compare',authorText:'Missing scope'}),/anchors required/);
+  await assert.rejects(s.bridge.prepareInquiry({operation:'compare',anchors:[],authorText:'Compare',bookEvidence:{}}),/focused evidence/);
+  assert.equal(s.calls.length,1);
+});

@@ -235,3 +235,56 @@ The first two are distinct *governing experiences*, not distinct causal events. 
 ### Learning retained in the product
 
 The prior work had a concrete interaction limit: the current inquiry contract and bridge required a selected graph element, even for a question whose subject is the entire working Architecture. The existing inquiry answer already supports differentiated hypotheses and exact alternative adoption. Add an explicit whole-architecture Explore path, bound to the same baseline and the same versioned craft context; no second generator, project clone, new candidate store or automatic acceptance. The host guidance for this explicit scope asks for distinct governing generative mechanisms, a conditional comparison, meaningful closure/renewal, agency transfer and independent local experience; no demand that every premise support several long-form engines. Existing composition guidance can also distinguish a next domain arising from an achieved capability from repetition. These creative operations are suggestions and the same-agent examples do not establish actual product efficacy.
+
+
+## Creative deliberation: from divergent designs to a new possibility (2026-12-02)
+
+A further authored construction exercises generative comparison, not a fourth genre schema. The examples are one agent's original artistic hypotheses and selective renderings, not returned Auteur model outputs, independent evaluation or accepted story material. Compare relative to the declared brief rather than optimizing one universal score.
+
+### The Hall of Returned Things
+
+**Common brief.** Once a year lost objects appear in a port's municipal hall. Two people who independently describe the same actual past moment involving an object can make its return physically possible. The hall recognizes a shared moment, not legal ownership, virtue, motive or whether the object ought to leave; a return is voluntary and irreversible. An adult artisan hopes to recover a family-made instrument. A fellow adult record keeper has a distinct undertaking: preserve people's knowledge of repair techniques. Let the work contain wonder, discovery and tenderness; do not demand that the romance or a mystery govern the whole story. The instrument, people, and optional subsequent events in the alternatives below are proposed realization, not hard facts beyond the common brief. Lenses: fantasy@0.2.0, mystery@0.2.0, romance@0.2.0.
+
+**Design A — reconstruct a shared moment (finite inquiry).** Competing accounts of how an instrument was lost yield different possible witnesses or times. A feasible observation or voluntary witness narrows a live account; returning the instrument is a possible consequence, not proof of motive. An ending can complete a warranted understanding and informed refusal to return the object. Mystery's distributed reconstruction and access negotiation support fantasy's distinctive world condition. Relational warmth is local value, not a reward for winning the inquiry. Risk: the mechanic becomes an infallible truth oracle or a reason to pry into everything.
+
+**Design B — the hall as a practice (renewable stewardship).** The central experience is helping people exercise a difficult capacity respectfully. Each return can change trust, the hall's viable arrangements or who can participate. The artisans may develop different ways to document a shared moment without standardizing everyone into the same procedure. The season closes in its own right; renewal depends on new kinds of practical or social choices rather than delaying the original instrument's return. Fantasy's stewardship and institutional transformation can guide development; mystery can close locally. Risk: an appealing civic ritual turns into interchangeable case-of-the-week duty.
+
+**Design C — two lives in repair (relational development).** A shared undertaking exposes distinct skills, aspirations and limits. The artisan can want to recover an instrument while the record keeper wants to preserve a repair tradition and may not want to help with the particular recovery. Shared craft creates opportunities for mutual recognition; private knowledge may enable but cannot require reciprocal desire. Closure could be a chosen future practice or a freely negotiated limit to company. The Romance lens can inform growth through mutual discovery and independent commitments without establishing a mandatory genre-romance ending. Risk: the magic hall becomes a decorative excuse for proximity.
+
+### Comparative construction — preserve a shared moment without taking possession
+
+A and B offer compatible merits only if shared knowledge changes an actual return decision. C offers independent value only if neither participant is an instrument of the other's reward. Propose a new generator: **informed relinquishment**. Two credible accounts establish a shared past moment, opening a return. A material return can close that object's question, but the act of reclaiming it is not necessary for every person's purpose. Sometimes the most valuable newly available action is to decline, redirect or share responsibility. Do not make relinquishment universally virtuous. For this premise, a shared practice of returning or declining can transform participation without converting every loss into moral education. The record keeper's preservation work can succeed even when the instrument is never taken.
+
+*Constructive realization.*
+
+The instrument had a crack near the peg where her uncle's knife had slipped. The keeper had drawn it from memory before they entered the hall, and she had drawn it on another sheet. Both pictures were wrong in exactly the same way: the crack bent towards the sound hole, although the actual crack bent away.
+
+"I remember your uncle saying it would get worse if we took it apart," the keeper said.
+
+"He said that to everyone."
+
+"But there was a bowl under the table. You put the little pieces in it when he loosened the peg."
+
+She remembered the bowl then. Not its color, which she had tried to remember all winter, but the way he had made her count the pieces back into his hand.
+
+The two separately written descriptions of the repair moment were enough. The instrument could now leave the hall.
+
+She looked at the keeper's drawing. "Can I take that instead?"
+
+He thought she was asking him to give up his record. She took a clean sheet from his stack and began to copy the drawing, including the bend in the wrong direction. Beside it she drew the crack as it really was.
+
+They were still working at the table when the hall began to empty. She had not yet decided whether to return the instrument. For the first time, the decision was hers to make.
+
+**Creative consequence.** The inquiry payoff is achieved through matching the repair moment, not the correctness of every remembered detail. The rule does not establish whether either person has a stronger claim. The newly opened choice is concrete even though the final act remains undecided. The shared work of drawing offers a complete small pleasure and a useful craft record independently of taking possession or romantic escalation. A finite narrative could end with the recovered choice and a small voluntary action; a novel may require the return decision to be made if that is the governing promise.
+
+### Where composition should fail
+
+Change the brief: the central intended payoff is the audience's satisfaction of a fair, definitive account of the instrument's loss, delivered within one short story. A deferred return decision can enrich the ending, but neither a warm shared practice nor multiple speculative causes can substitute for the promised discriminating answer. The repair moment is not itself a discriminator of the loss; if the evidence only proves that repair occurred, the mystery question remains unsatisfied. Add a warranted distinction before closure or keep the shorter, bounded mystery design separate. If the brief instead values ordinary tenderness and unresolved grief, forcing a forensic answer could damage the effect. These are materially different aims, not low-scoring variants of one ideal structure.
+
+### Long-form opportunity from genuine achievement
+
+Once the pair has developed a credible method for voluntary witnessing and copying repair records, repeated recoveries need not dominate later Books. A later situation can become a question of access for someone unable or unwilling to find a second witness, a new craft practice independent of the hall, or teaching people to preserve memories before loss. None is automatically an extension: the new situation needs an actual changed condition, and the two adults must be free to pursue separate aims. Do not keep the original instrument unresolved merely to maintain the series. Conversely, if the whole work is a finite exploration of one object, there is no obligation to expand.
+
+### Product consequence
+
+The earlier whole-architecture Explore path omitted the actual Story Vision and offered no unanchored Compare. That made comparing governing designs less faithful and less natural. The retained change is small: reuse the existing inquiry contract for explicit whole-scope Compare, include the governing source vision, retain prior whole-scope alternatives within the existing three-exchange cap, and recheck the exact selected alternative on revision. Do not treat the agent's first architecture as the authoritative premise, make comparison a compulsory stage, or prescribe a synthesis when incompatibility is artistically meaningful. No Genre Pack byte changes, new candidate store or evaluation framework are needed. Fresh independent responses and served interaction remain required before claiming live creative improvement.

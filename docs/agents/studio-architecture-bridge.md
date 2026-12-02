@@ -98,6 +98,7 @@ An inquiry asks about the working Architecture without changing it. The author p
 
 - `show` prints the pending inquiry: its request while it waits for an answer, or its validated result.
 - `prepare --op explore|explain|challenge|compare|connect_to_ask --anchor node:<id> [--anchor ...] --text-file <question.txt>` prepares an inquiry. Add `--book <n> --element <id>` to bring one working Book element as evidence (see below).
+- `prepare --op explore|compare --whole-architecture --text-file <question.txt>` explicitly investigates the whole current Architecture. Do not also supply anchors or Book evidence. The packet includes the original Story Vision and up to three same-baseline whole-architecture exchanges; use exact request/hypothesis identities. A comparison need not return new hypotheses or trigger a revision. A whole-design alternative can be used in the ordinary selected-alternative revision path, subject to exact-source and intention freshness checks.
 - `complete-file --response-file <answer.json>` submits your answer: one JSON object following the request's system instructions. An `explore` answer needs at least two alternatives with distinct titles, distinct descriptions and a `divergence_axis`. Submitting stores the answer; it never changes the Architecture, a Book or the canvas.
 
 An answer is refused, and kept as `stale_response.json`, when the Architecture, its source or its design guidance changed after the request was prepared.

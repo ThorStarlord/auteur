@@ -61,7 +61,7 @@
     if(discoveryOrigin&&!(anchors.length===discoveryOrigin.questions.length&&anchors.every(a=>discoveryOrigin.questions.includes(a.id))))setDiscoveryOrigin(null);
     // Book evidence belongs to the concepts the Book records; another selection drops it.
     if(evidence&&!anchors.every(a=>a.kind==='node'&&(evidence.anchors||[]).includes(a.id))){evidence=null;renderEvidence();}
-    chips.replaceChildren();if(wholeScope)chips.append(make('span','Whole working Architecture · read-only Explore'));
+    chips.replaceChildren();if(wholeScope)chips.append(make('span','Whole working Architecture · read-only Explore or Compare'));
     for(const a of anchors){const item=make('span',a.kind+' · '+a.id+(a.field?' / '+a.field:'')+(a.index!=null?' · entry '+(a.index+1):''));
       item.title=a.sourceRef||'Source reference will be verified on the server';item.className='creative-anchor-chip';chips.append(item)}
     if(!actions.some(a=>a.operation===operation))operation=actions.find(a=>agentOperations.has(a.operation))?.operation||actions[0]?.operation||'explore';
@@ -69,11 +69,15 @@
   }
   whole.addEventListener('click',()=>{
     if(onClear)onClear();
-    setSelection([],[{operation:'explore',label:'Explore whole architecture',description:'Compare governing creative constructions without changing the working story.'}],true);
+    setSelection([],[
+      {operation:'explore',label:'Explore distinct designs',description:'Discover different governing creative constructions without changing the working story.'},
+      {operation:'compare',label:'Compare whole-story designs',description:'Weigh earlier designs or an alternative you describe; no revision is prepared.'}
+    ],true);
+    choose('explore');
     instruction.placeholder='What different whole-story architectures would serve your artistic purpose?';
     if(instruction.focus)instruction.focus({preventScroll:true});
   });
-  submit.addEventListener('click',()=>{if(!anchors.length&&!(wholeScope&&operation==='explore')){status.textContent='Select a recorded graph element or explicitly explore the whole architecture.';return}
+  submit.addEventListener('click',()=>{if(!anchors.length&&!(wholeScope&&['explore','compare'].includes(operation))){status.textContent='Select a recorded graph element or explicitly explore the whole architecture.';return}
     const authorText=instruction.value;if(!authorText.trim()&&!['inspect','trace'].includes(operation)){status.textContent='Describe your creative intention first.';return}
     const payload={operation,anchors:anchors.slice(),authorText};
     if(!wholeScope&&discoveryOrigin&&discoveryOrigin.kind!=='consequence'&&agentOperations.has(operation))payload.fromDiscovery=Object.assign({},discoveryOrigin);
@@ -97,7 +101,7 @@
     history.append(make('h4','Earlier exchanges for this source (noncanonical)'));
     for(const entry of entries.slice(0,8)){
       const box=make('div');box.dataset.exchangeSha=entry.request_sha256||'';
-      box.append(make('strong',(entry.operation||'inquiry')+' · '+(entry.author_question||'')));
+      box.append(make('strong',(entry.scope==='whole_architecture'?'Whole architecture · ':'')+(entry.operation||'inquiry')+' · '+(entry.author_question||'')));
       const alternatives=(entry.hypotheses||[]).map(h=>(h.id||'')+' '+h.title).join('; ');
       if(alternatives)box.append(make('p','Alternatives: '+alternatives));
       history.append(box);
@@ -108,7 +112,7 @@
     lineage.append(make('h4','Earlier exchanges on a superseded architecture (historical; not selectable)'));
     for(const entry of entries.slice(0,8)){
       const box=make('div');box.dataset.supersededExchangeSha=entry.request_sha256||'';
-      box.append(make('strong',(entry.operation||'inquiry')+' · '+(entry.author_question||'')));
+      box.append(make('strong',(entry.scope==='whole_architecture'?'Whole architecture · ':'')+(entry.operation||'inquiry')+' · '+(entry.author_question||'')));
       const alternatives=(entry.hypotheses||[]).map(h=>(h.id||'')+' '+h.title).join('; ');
       if(alternatives)box.append(make('p','Alternatives: '+alternatives));
       lineage.append(box);

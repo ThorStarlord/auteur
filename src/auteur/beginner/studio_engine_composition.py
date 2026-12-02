@@ -130,9 +130,13 @@ existing inquiry/consequence answer contract and only its permitted source refs.
 
 
 WHOLE_ARCHITECTURE_GUIDANCE = """The explicit scope is the whole working Architecture, not an individual graph
-selection. Read the supplied candidate, author purpose and selected craft lenses.
-Explore at least two materially different governing constructions when possible,
-including the current direction if it is a strong option. Compare what actually
+selection. Read story_vision in the supplied user packet as the author's own words;
+the working candidate is an agent proposal, not a substitute for that purpose.
+Respect the current creative intentions and accepted Identity. In Explore, develop
+at least two materially different governing constructions, including the current
+direction if it is strong. In Compare, recover the named designs from the supplied
+whole-architecture prior_exchanges by request SHA and hypothesis ID, or compare
+the current design with the alternative the author describes. Compare what actually
 generates further situations, who can exercise consequential agency, what changes,
 and what experience each construction can complete. Distinguish changing governing
 engines or their hierarchy from changing presentation of fixed events; both can be
@@ -143,8 +147,11 @@ rather than asserting a future event. Name an independently worthwhile local
 experience that need not serve another payoff where relevant. Compare what each
 alternative gains and gives up under the common commitments, including which can
 close finitely and which genuinely renew. If their merits depend on incompatible
-conditions, preserve the alternatives instead of forcing a hybrid. Do not change
-the author's governing purpose unless asked; explicitly label such a departure
-as requiring an author decision. Give each hypothesis a compact coherent design
-and concrete tradeoff within the existing limits, not a full new candidate or a
-list of trope names. Keep the existing inquiry contract and noncanonical standing."""
+conditions, preserve the alternatives instead of forcing a hybrid. A comparison
+may return no new hypotheses; construct a new one only if the compatible
+conditions generate a distinctive possibility. Do not require the author to choose.
+If artistic learning suggests a refined purpose, distinguish it from the declared
+purpose and make the changed commitments and tradeoffs explicit; never adopt it.
+Give each hypothesis a compact coherent design and concrete tradeoff within the
+existing limits, not a full new candidate or a list of trope names. Keep the
+existing inquiry contract and noncanonical standing."""

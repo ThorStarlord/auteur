@@ -212,8 +212,9 @@ def test_host_agent_cli_names_one_entry_with_the_same_notation():
         "kind": "genre_contract", "id": "mystery", "field": "trope_functions"}
 
 
-def test_only_explicit_empty_current_explore_resolves_whole_architecture():
-    raw = intent([], operation="explore")
+@pytest.mark.parametrize("operation", ["explore", "compare"])
+def test_only_explicit_empty_current_constructive_scope_resolves_whole_architecture(operation):
+    raw = intent([], operation=operation)
     resolved = resolve_graph_intent(candidate(), SHA, raw)
     assert resolved["scope"] == "whole_architecture"
     assert resolved["anchors"] == [] and resolved["recorded_relations"] == []
@@ -222,6 +223,8 @@ def test_only_explicit_empty_current_explore_resolves_whole_architecture():
     missing.pop("anchors")
     with pytest.raises(ValidationError, match="at least one graph anchor"):
         GraphIntent.model_validate(missing)
-    for operation in ("explain", "challenge", "compare", "connect_to_ask", "revise"):
+    for other_operation in ("explain", "challenge", "connect_to_ask", "revise"):
         with pytest.raises(ValidationError):
-            GraphIntent.model_validate(dict(raw, operation=operation))
+            GraphIntent.model_validate(dict(raw, operation=other_operation))
+    with pytest.raises(ValidationError, match="compare requires at least two anchors"):
+        GraphIntent.model_validate(intent([{"kind": "node", "id": "engine"}], operation="compare"))
