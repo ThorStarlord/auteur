@@ -82,6 +82,8 @@ def test_explicit_genre_independent_focus_and_working_revision(tmp_path):
     prepared = arch.prepare_architecture(store)
     assert prepared["request"]["output_contract"]["model"] == "ComposedArchitectureCandidate"
     assert "productive independence" in prepared["request"]["system"].lower()
+    assert "without the other engine\'s payoff" in prepared["request"]["system"]
+    assert "prerequisites as conditions, not established story facts" in prepared["request"]["system"]
     assert "genre_pack_context" not in json.loads(prepared["request"]["user"])["narrative_design_context"]
     applied = arch.complete_architecture(store, response(prepared, composed()))
     source = applied["candidate_request_sha256"]
@@ -96,6 +98,8 @@ def test_explicit_genre_independent_focus_and_working_revision(tmp_path):
     packet = json.loads(inquiry["request"]["user"])
     assert packet["graph_intent"]["anchors"][0]["fieldValue"] == design()
     assert "Productive independence is not a causal dependency" in inquiry["request"]["system"]
+    assert "relation with its nonactivation" in inquiry["request"]["system"]
+    assert "holding protected" in inquiry["request"]["system"]
     revised = arch.prepare_architecture(store, "Let this engine reach meaningful closure.")
     body = composed()
     body["nodes"][0]["engine_design"]["continuation"] = "The local undertaking closes."
@@ -111,6 +115,7 @@ def test_explicit_genre_independent_focus_and_working_revision(tmp_path):
     assert inventory["mystery"]["provenance"] == "preserved"
     assert inventory["investigation"]["provenance"] == "preserved"
     assert "Productive independence is not a causal dependency" in prospective["request"]["system"]
+    assert "relation with its nonactivation" in prospective["request"]["system"]
     assert arch.project_architecture(store)["candidate"] == applied["candidate"]
     updated = arch.apply_architecture_review(store, revised["request"]["request_sha256"])
     assert updated["candidate"]["nodes"][0]["engine_design"]["continuation"] == "The local undertaking closes."

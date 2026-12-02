@@ -91,6 +91,11 @@ Different genres may share one engine, and an engine need not belong to a genre.
 A relation may apply only under a particular phase's conditions; selective enabling
 need not displace independent experiences elsewhere. A shared consequence need
 not impose one payoff or moral verdict on all engines.
+Where a proposed relation is consequential, contrast the condition in which it
+operates with one in which it does not: what viable action or reader experience
+changes? For productive independence, ask what worthwhile local change or
+completion remains without the other engine's payoff. Name missing realization
+prerequisites as conditions, not established story facts.
 Where phase-level development is useful, record development rows naming existing
 engine_ids, a dimension, movement in that dimension and its condition or cost.
 Develop causal, emotional, thematic, relational and experiential movements where
@@ -111,5 +116,10 @@ it leaves intact. Productive independence is not a causal dependency. A phase
 reference indicates a proposed contribution, not guaranteed effect or temporal
 necessity. For a fixed-event revision, preserve fictional conditions and outcomes;
 alter access, emphasis or experiential progression only as warranted. Distinguish
-a changed experience from a changed event, and a shared cost from a shared payoff. Identify evidence gaps and avoid inventing downstream impact. Use the
+a changed experience from a changed event, and a shared cost from a shared payoff.
+When useful, compare the relation with its nonactivation while holding protected
+commitments fixed. Explain what viable action, opportunity or independently
+valuable experience would differ; name any unestablished prerequisite rather than
+asserting the difference as an observed effect. Identify evidence gaps and avoid
+inventing downstream impact. Use the
 existing inquiry/consequence answer contract and only its permitted source refs."""
