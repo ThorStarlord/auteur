@@ -66,3 +66,15 @@ These four options, teaching notes, failure modes and conditional compatibility 
 ## Product consequence
 
 Add one enum member, one built-in resource and its registry entry. Use existing source-bound Story Discovery design context, composition and Tutor paths; no new runtime, relation schema, accepted story layer or duplicate registry. The original four resources and the separate versioned Genre Pack selection are unchanged. The previously prepared independent experiment is still not run and V1 qualification remains separate. Select a future pack by a substantive new reasoning opportunity or actual creative limitation, not a goal of completing a taxonomy.
+
+## Executed component verification
+
+Source-changing commit `bd6628a49a3135358e341dde282cf07ab6f5387a`. Reused the previously reconstructed local source slice, applied the exact enum and registry changes, and recovered the complete new YAML and both current test files. Verified eleven full Git blobs before execution: registry.py 32cd77b6f35bdeb88d948eb34dad50bf81c6539d; relationship resource 5712b0f6fa26458378ec4f9910e578e0324df19d; core tests 018a36941d482370862003a0180114b102baeea6; composition tests 1f4b7343f3fc10ebeb1c633f9823a9f1c68262f9; unchanged loader, composition, integration and four original resource blobs named in CONSTRAINT-REASONING-PILOT.md. The exact relevant model prefix is 4,824 bytes, FNV-1a a2331a49 (full committed models.py blob 904606fd97539ff6a2bc9030bede3e62dfed2c63). The normal package initializers and unexercised Tutor implementations were not loaded; the isolated package initializer exports the actual PackKind, StoryDesignPack and registry, and unused Tutor placeholders raise if called. No replacement loader, resource, composition algorithm or exercised model.
+
+```sh
+PYTHONPATH=src python -m pytest -q tests/test_story_design_pack_core.py tests/test_story_design_pack_composition.py
+```
+
+Python 3.13 / Pydantic 2.13.5 / PyYAML 6.0.3 / pytest 9.0.2: **11 passed, 0 failed in 0.12 s**. Five built-ins load; all original resource blobs unchanged; new option IDs, hook/compatibility references, cross-kind interactions and source-strength capture exercised. The old explicit four-pack composition tests still pass and selecting only Superhero does not select the relationship pack. These are exact-source component checks, not installed application, full CLI/Tutor execution, a live model experiment or release qualification. The new pack is registered for explicit use, not auto-selected.
+
+The narrowed research increment is complete at direct construction plus source implementation and these checks. The independent causal comparison and V1 qualification are deferred, not passed. Future development may proceed through independently worthwhile pack construction rather than reopening those blockers on every turn. Avoid treating all conceivable pack families as mandatory or claiming observed creative efficacy from this study.
