@@ -1,0 +1,140 @@
+pack_id: reader_anticipation
+pack_kind: experience
+version: 0.1.0
+schema_version: 1
+display_name: Reader Anticipation
+description: Designing the changing possibilities a reader can notice, imagine, hope for, fear, and understand through the distribution and timing of narrative knowledge.
+applicability:
+  signals: [anticipation, dramatic irony, suspense, surprise, mystery, recognition, setup and payoff, serial progression, rereading]
+  description: Use when changing what the reader can reasonably know or expect would materially change the experience of otherwise similar events. Anticipation can be joyful, curious, fearful, tender, or playful. It does not require danger, concealment, an explicit prediction, or a single correct interpretation.
+design_options:
+  - option_id: shared_discovery
+    name: Shared discovery
+    what_it_is: Let the reader encounter a meaningful observation alongside a viewpoint character, then discover its significance as the character does.
+    craft_function: Produces curiosity, recognition and wonder through an intelligible change in understanding.
+    works_well_when: The discovery itself is a desired pleasure and the viewpoint can encounter the evidence without contrived ignorance.
+    tradeoffs: [Earlier disclosure may be stronger when the pleasure lies in watching a knowledgeable character exercise a choice.]
+    common_beginner_failure: The narration suppresses what its viewpoint is plainly considering solely to manufacture a twist.
+    compatible_patterns: [fair inquiry, changing understanding, first encounter]
+    tensions: [artificial withholding, explanation before experience]
+    questions: ["What can the reader notice now?", "When does the observation become a new possibility rather than a mere clue?"]
+    architecture_targets: [Reader knowledge, Aesthetic, Scene function, Payoff]
+    strength: OPTIONAL_TECHNIQUE
+  - option_id: informed_anticipation
+    name: Informed anticipation
+    what_it_is: Make a relevant condition and a desirable or troubling possible outcome legible before consequential action without promising that it will occur.
+    craft_function: Lets the reader look forward to an earned accomplishment, recognize an approaching conflict, or enjoy the suspense of a genuine choice.
+    works_well_when: The outcome remains materially uncertain or the particular manner of its realization is itself rewarding.
+    tradeoffs: [Prematurely explaining every consequence can flatten surprise or turn a scene into an answer sheet.]
+    common_beginner_failure: The narration announces the intended payoff but gives the reader no concrete reason to anticipate it.
+    compatible_patterns: [earned payoff, consequential choice, particular excellence]
+    tensions: [compulsory foreshadowing, predictable repetition]
+    questions: ["What would the reader be able to hope for before it happens?", "What makes a different outcome genuinely possible?"]
+    architecture_targets: [Reader experience, Setup/payoff, Engine development, Choice]
+    strength: COMMON_PATTERN
+  - option_id: asymmetric_awareness
+    name: Asymmetric awareness
+    what_it_is: Give the reader and particular characters different justified access to motives, facts or possibilities, then let their distinct knowledge shape the same encounter.
+    craft_function: Creates dramatic irony, tenderness, tension or comic double meaning without requiring characters to be less intelligent than the reader.
+    works_well_when: The knowledge difference follows from credible access and each person's actions make sense from what they actually know.
+    tradeoffs: [Reader-only knowledge can sacrifice mutual discovery or closeness to a limited viewpoint.]
+    common_beginner_failure: A character ignores available decisive evidence only to prolong a misunderstanding.
+    compatible_patterns: [dramatic irony, divided perspectives, reciprocal choice]
+    tensions: [contrived misunderstanding, forced omniscience]
+    questions: ["What does each person know, reasonably infer, or lack access to?", "What different pleasure is gained by telling the reader now rather than later?"]
+    architecture_targets: [Point of view, Relationship trajectory, Reader knowledge, Scene function]
+    strength: OPTIONAL_TECHNIQUE
+  - option_id: developing_reader_repertoire
+    name: Developing reader repertoire
+    what_it_is: Let earlier encounters teach a reusable distinction or pattern that readers can apply to a later genuinely different situation, even if no character has learned a new skill.
+    craft_function: Makes serial progression include a growing capacity to appreciate, anticipate and interpret the fictional world, not just larger stakes or stronger protagonists.
+    works_well_when: The earlier experience was worthwhile in its own right and later conditions invite transfer or a reasoned correction rather than rote repetition.
+    tradeoffs: [Refresh necessary conditions economically. Requiring mastery of an elaborate system can undermine accessibility or wonder.]
+    common_beginner_failure: Later scenes repeat the same payoff with greater scale or assume reader knowledge that was never made available.
+    compatible_patterns: [earned mastery, changing conditions, renewable pleasures]
+    tensions: [exposition overload, audience homework, mechanical escalation]
+    questions: ["What can the reader appreciate later that was unavailable at first?", "What is the same principle and what is genuinely different this time?"]
+    architecture_targets: [Series progression, Reader experience, World understanding, Payoff]
+    strength: COMMON_PATTERN
+  - option_id: revised_expectation
+    name: Revised expectation
+    what_it_is: Introduce credible new evidence that changes which outcome the reader expects or which interpretation of prior events is warranted.
+    craft_function: Supports surprising recognition, reinterpretation and new anticipation instead of a reset to ignorance.
+    works_well_when: The earlier reading was plausible and the new evidence discriminates between readings and changes the view of future possibilities.
+    tradeoffs: [An abrupt revelation can serve shock or estrangement. A promise of fair deduction does require adequate evidence.]
+    common_beginner_failure: The narrative changes an established rule or previously asserted fact without justification and calls the contradiction a clever reversal.
+    compatible_patterns: [retrospective reframing, earned revelation, bounded uncertainty]
+    tensions: [retroactive cancellation, gratuitous twist]
+    questions: ["Which established event remains true?", "Which interpretation changes and what becomes newly possible or impossible?"]
+    architecture_targets: [Reader knowledge, Theme, Mystery, Revision]
+    strength: BOUNDARY_WARNING
+teaching_notes:
+  - note_id: knowledge_not_outcome
+    concept: Reader knowledge and story events are different creative variables
+    explanation: The same choice can become a surprise, a long-awaited delight, a source of dramatic irony, or a dreaded certainty. Compare disclosure timings while holding the underlying event fixed before changing the plot.
+    question: If the same action occurs, what changes artistically if the reader learns the decisive fact earlier?
+  - note_id: anticipation_not_danger
+    concept: Anticipation need not be fear
+    explanation: A reader may await a friend's recognition, an elegant performance, a returning custom, or a long-earned possibility. Preserve the pleasure of a known favorable event when its particular realization matters.
+    question: What would be delightful to see even if the reader already knows it is likely?
+  - note_id: reader_not_character
+    concept: Reader capability does not imply character capability
+    explanation: A reader may understand several viewpoints or learn a recurring rule without any one character sharing that knowledge. Track access, inference and uncertainty separately. Intended experience is not measured reader response.
+    question: Who has access to the information that actually enables each action?
+common_failures:
+  - failure_id: withheld_access
+    name: Artificial withholding
+    symptom: A surprise depends on suppressing information plainly available in the selected viewpoint or a character ignoring an established condition.
+    correction: Give the information a credible access boundary, change the viewpoint deliberately, or choose anticipation instead of concealment.
+  - failure_id: knowledge_without_pleasure
+    name: Information without artistic effect
+    symptom: Exposition or repeated clues accumulate without changing what the reader can anticipate or appreciate.
+    correction: Let the distinction become consequential in a specific encounter; keep only what serves the intended experience.
+  - failure_id: expectation_as_certainty
+    name: Possibility treated as certainty
+    symptom: An inviting setup is described as guaranteeing an outcome or every planted detail becomes a mandatory plot obligation.
+    correction: Distinguish a promised payoff from a credible possibility and an independently worthwhile detail; give remaining uncertainty its own grounds.
+compatibility_rules:
+  - rule_id: anticipation_competence
+    other_pack_id: competence_delight
+    relation: reinforces
+    statement: Earlier skilled action can teach a reader a distinction that makes a later performance enjoyable before its outcome is known; the reader's repertoire is not the character's practiced ability.
+    strength: COMMON_PATTERN
+    suggested_question: Can the reader recognize the opportunity before seeing whether the practitioner succeeds?
+  - rule_id: anticipation_ambivalence
+    other_pack_id: emotional_ambivalence
+    relation: reinforces
+    statement: Reader-only knowledge can sustain distinct hopes or evaluations of the same encounter; a disclosure may revise one interpretation without cancelling every prior experience.
+    strength: COMMON_PATTERN
+    suggested_question: What does knowing the second perspective add without erasing the first?
+  - rule_id: anticipation_relationship
+    other_pack_id: reciprocal_expertise
+    relation: reinforces
+    statement: The reader may anticipate independent contributions or a changed relationship before the participants recognize them, provided each retains credible knowledge and meaningful agency.
+    strength: COMMON_PATTERN
+    suggested_question: Whose possible contribution can the reader anticipate, and what does the other person actually know?
+  - rule_id: anticipation_superhero
+    other_pack_id: superhero
+    relation: tension
+    statement: Knowing the limits of a power can make a heroic choice legible, but premature explanation can diminish an extraordinary first encounter or a deliberately overwhelming spectacle.
+    strength: COMMON_PATTERN
+    suggested_question: Is the desired pleasure surprise at the extraordinary event, understanding its possibility, or watching it be exercised?
+  - rule_id: anticipation_determinism
+    other_pack_id: hard_determinism
+    relation: reinforces
+    statement: A causally determined fictional world may still admit uncertainty for readers and characters; predictability, knowledge and causal necessity are not interchangeable.
+    strength: COMMON_PATTERN
+    suggested_question: What is causally fixed, what is known, and what can each viewpoint reasonably anticipate?
+decision_hooks:
+  - hook_id: disclosure_timing
+    decision: timing of consequential knowledge
+    question: Does the intended pleasure come from discovering the fact, anticipating the action it enables, or experiencing a difference in viewpoints?
+    recommended_option_id: informed_anticipation
+  - hook_id: perspective_access
+    decision: unequal knowledge
+    question: What credible differences in access support the intended encounter without taking away character agency?
+    recommended_option_id: asymmetric_awareness
+  - hook_id: reader_growth
+    decision: recurring narrative pleasure
+    question: Which earlier experience enables the reader to recognize a genuinely different later opportunity?
+    recommended_option_id: developing_reader_repertoire

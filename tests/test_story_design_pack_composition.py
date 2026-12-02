@@ -161,3 +161,29 @@ def test_ambivalence_context_preserves_moral_and_relational_tensions():
                for line in context["reinforcing_patterns"])
     assert context["actual_conflicts"] == []
     assert build_story_design_context(None) is None
+
+
+def test_reader_anticipation_composes_without_automatic_selection():
+    from auteur.story_design_packs.integration import build_story_design_context
+    from auteur.story_design_packs.registry import get_design_pack_registry
+
+    ids = ["competence_delight", "emotional_ambivalence", "reader_anticipation", "superhero"]
+    for order in (ids, ids[::-1]):
+        context = build_story_design_context(order + ["reader_anticipation"])
+        rows = context["selected_pack_knowledge"]
+        assert [row["source"]["pack_id"] for row in rows] == order
+        row = next(row for row in rows if row["source"]["pack_id"] == "reader_anticipation")
+        pack, digest = get_design_pack_registry().get("reader_anticipation")
+        assert row["knowledge"] == pack.model_dump(mode="json")
+        assert row["source"]["content_hash"] == digest
+        assert any("Reader Anticipation" in line and "Competence Delight" in line
+                   for line in context["reinforcing_patterns"])
+        assert any("Reader Anticipation" in line and "Emotional Ambivalence" in line
+                   for line in context["reinforcing_patterns"])
+        assert any("Reader Anticipation" in line and "Superhero" in line
+                   for line in context["productive_tensions"])
+        assert context["actual_conflicts"] == []
+    assert [p.pack_id for p in compose_packs(["competence_delight"]).selected_packs] == [
+        "competence_delight"
+    ]
+    assert build_story_design_context(None) is None

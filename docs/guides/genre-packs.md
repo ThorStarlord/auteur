@@ -132,3 +132,8 @@ The first Experience Pack, `competence_delight@0.1.0`, is implemented in the exi
 ### Composing intended experiences
 
 A second Experience Pack, `emotional_ambivalence@0.1.0`, distinguishes dual consequence, co-present values, divided appraisal, retrospective reframing, and plural closure. Select it explicitly, alone or with `competence_delight` and other Story Design Packs. Multiple resources of the same kind can coexist; kind is not a mutually exclusive choice. Distinguish causal costs from independent losses, appreciation of skill from endorsement, and concrete closure from emotional consensus. Do not require every success to become bittersweet or every ending ambiguous. See the [direct ambivalence construction](../qualification-evidence/genre-grounded-creative-intelligence-20261201/EMOTIONAL-AMBIVALENCE-STUDY.md). This adds a resource, not another schema, authority owner, or proven model effect.
+
+
+### Reader Anticipation
+
+The existing general Story Design Pack registry adds `reader_anticipation@0.1.0` as a third Experience Pack. It distinguishes reader knowledge from character knowledge, and anticipatory pleasure from danger or predetermined outcomes. Its five conditional techniques cover shared discovery, informed anticipation, asymmetric awareness, developing reader repertoire and revised expectation. Explicitly select it when disclosure or changing reader understanding matters. The [Tutor worked construction](../product/creative-writing-tutor.md#reader-anticipation-change-the-experience-without-changing-the-event) compares three disclosure arrangements of one fictional reunion. Direct creative knowledge development, not a new Studio Genre Pack, canon, or independently demonstrated reader/model effect.
