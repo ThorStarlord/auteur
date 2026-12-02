@@ -442,7 +442,7 @@ Selected structural bounds and reference checks; compact sizes are not applicati
     "engineDesigns": 4,
     "engineInteractions": 3,
     "phaseDevelopments": 8,
-    "compactExtensionBytes": 5213
+    "compactExtensionBytes": 5254
   },
   "stableIds": true,
   "preservedAuthorTargets": true,
@@ -453,6 +453,7 @@ Selected structural bounds and reference checks; compact sizes are not applicati
       "g-mystery",
       "tr-vanished-place",
       "en-unreturned-island",
+      "en-migration-uncertainty",
       "en-bond-maintenance",
       "thr-series-question",
       "thr-practices-tested",
@@ -484,3 +485,7 @@ Selected structural bounds and reference checks; compact sizes are not applicati
   }
 }
 ```
+
+### Follow-up continuity correction
+
+The integration replay review found one retained A-branch continuation phrase in B's independent migration engine ("beyond a completed reunion"). B now explicitly continues beyond bounded inquiry and the transformed welcome, without a reunion. This changes an eighth node record relative to A, but not its identity, independent role, the source world rule, or the early phases. The counts above have been refreshed for the corrected branch. The original research source and A remain untouched.
