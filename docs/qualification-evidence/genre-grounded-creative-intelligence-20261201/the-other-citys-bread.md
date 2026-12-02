@@ -418,7 +418,7 @@ A child asked her to make the gate stay open.
 
 Eren took the visitors to the public oven in the afternoon.
 
-Namar's houses were built close together on the hillside. Many of the smaller households baked their bread in the common oven, under the management of the baker who tended the fire and assigned the times. A little board beside the oven listed the marks people pressed into their dough so the loaves could be returned to the correct families.
+Namar's houses were built close together on the hillside. Many of the smaller households baked their bread in the common oven, under the management of the baker who tended the fire and assigned the times. A little board beside the oven listed the marks people pressed into their dough so the loaves could be returned to the correct families. Asha told Orra about Nessa's bakery in Vey, and how the blue screens made the morning light soft. Orra asked whether Nessa ever put herbs into bread. Asha promised to ask.
 
 The woman who tended it was called Orra.
 
@@ -442,19 +442,19 @@ Asha had eaten bread every day of her life. She had never eaten this.
 
 Eren bought a whole round loaf and took it to a table beside the oven. They tore it into pieces. The oil ran down Asha's fingers.
 
-She was still eating when a man in a blue coat came up to Eren.
+She was still eating when Eren's brother came up to the table.
 
-"My mother's here tomorrow," he said.
+"Mother's coming tonight," he said.
 
 Eren stopped chewing.
 
-"Tomorrow?"
+"Tonight?"
 
 "She's coming from the upper market. I told her you'd be back."
 
 Asha watched Eren's face change.
 
-For the rest of the meal he was distracted. When the others wanted to go to the spice market, he asked whether Daro could take them with a local guide. He had been away for some time and wanted to visit his mother before the next morning's guild reception.
+For the rest of the meal he was distracted. When the others wanted to go to the spice market, he asked whether Daro could take them with a local guide. He had been away for some time and wanted to spend the evening with his family.
 
 Daro agreed.
 
@@ -552,7 +552,7 @@ Sali watched the woman leave.
 
 "Now you have to make it," she said.
 
-She went to another frame. She had been trying for several years to bring out a quiet red against yellow without making the whole cloth look orange from a distance. Lio had noticed that the orientation of the weave changed what people saw in the moving sleeve. She asked him to bring his first piece back when the customer had collected her order, so they could study it together.
+She went to another frame. She had been trying for several years to bring out a quiet red against yellow without making the whole cloth look orange from a distance. Lio had noticed that the orientation of the weave changed what people saw in the moving sleeve. She asked him to bring the original sample back when the customer had collected her order, so they could study it together.
 
 "Not until she's paid for it," he said.
 
@@ -636,13 +636,13 @@ Asha studied the drawing.
 
 Tes explained that the local guides had been arguing about whether a separate path could be drawn around the hollow. She had surveyed an alternative route along a low ridge, but it took longer. On some mornings the available opening would be too short to use it.
 
-Daro and Tes compared the paths. They agreed to test the ridge on the next clear opening, as a separate ordinary expedition rather than a promise of a better crossing.
+Daro and Tes compared the paths. Tes proposed to test the ridge on a suitable opening after the Vey visitors had gone home, as a separate ordinary expedition rather than a promise of a better crossing.
 
 Asha volunteered.
 
 Eren shook his head.
 
-"The opening that day is ours. You need to be with the return party the day after."
+"You'll be back in Vey by then."
 
 She had forgotten for a moment that the Namari guild had its own expeditions and that its guides could use the court without her.
 
@@ -686,7 +686,21 @@ They agreed on a separate printed account accompanying the joint survey. The not
 
 The chairman called the printer over from the next room. They spread the sheets across a bench. Tes checked her circle and its translation. Daro put the spelling of Ilen's name right.
 
-Before the return party left, the printer delivered the first small run. Eren stood with a copy in his hand, reading the names. He looked as pleased as he had when the meadow first came into view.
+The printer brought a proof that afternoon. Eren stood with the sheet in his hand, reading the names. He looked as pleased as he had when the meadow first came into view. The first small run would be ready before the visitors left.
+
+Asha asked whether the next visits could be offered at the price of an ordinary morning excursion.
+
+The chairman took out the account for the trial. It included two sets of guide wages, provisions, the extra gate attendants and the cost of accommodation if the return had to be delayed. Some of the guests had been able to afford their place only because the Vey guild had contributed.
+
+"Could we give up the reception?" Asha asked.
+
+"Certainly," said the chairman. He showed her the cost of the reception. It was very little of the total.
+
+She stared at the figures. Orra had told her that she wanted to visit a bakery in Vey one day. A place at the next crossing would cost nearly all the money Orra could set aside in a month.
+
+Eren suggested they keep a separate account of the next journeys, so both guilds could see which of the costs might be shared. He did not propose removing the guides or promising the same schedule in different weather.
+
+Asha asked for a copy of the account to take home. She still wanted the journey to cost less. She did not yet know how to make it so.
 
 The chairman presented the visitors with a brass plaque engraved with the names of both cities.
 
@@ -802,7 +816,7 @@ They bought one from a stall near the gate.
 
 The following morning the travelers assembled with their guides. Bram came to see them off, carrying the towel over one shoulder because he had forgotten to take it home.
 
-Eren checked the outgoing list. Bram's decision to remain had been recorded; he was not a missing member of the party. He had released his return place only after he had confirmed the apprenticeship and accommodation. The next suitable visit or the sea passage remained possible.
+Eren checked the outgoing list. An attendant arrived with the first copies of the joint survey account, and gave them to Daro. Bram's decision to remain had been recorded; he was not a missing member of the party. He had released his return place only after he had confirmed the apprenticeship and accommodation. The next suitable visit or the sea passage remained possible.
 
 Lio came running into the square. He was carrying a piece of yellow cloth folded around a narrow paper package.
 
@@ -830,7 +844,7 @@ She could not think of anything to say.
 
 She hugged him.
 
-The gate was open. Beyond it the rain court lay bright and clear. The Vey window and the Namari window were overlapping as the guides had predicted.
+The gate was open. Beyond it the rain court lay bright and clear. Vey's gate had opened first that morning; the predicted overlap had begun, and Namar's opening would continue long enough for them to return if the passage failed.
 
 Asha let go of Bram.
 
