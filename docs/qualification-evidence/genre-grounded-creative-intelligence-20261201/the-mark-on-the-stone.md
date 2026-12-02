@@ -944,7 +944,7 @@ Fara had opened Leda's letter at home. She had spread the photograph of the gard
 
 She finished the letter she had begun after the failed crossing, adding where she thought the bench should go. She enclosed one of their parents' photographs.
 
-She kept the other one.
+She kept the other one. On her way to rehearsal she left the letter at the harbor office for the next ship carrying post to Leda's port.
 
 At the theatre Fara found the young man who had played the minister sitting on the floor in front of the painted door.
 
