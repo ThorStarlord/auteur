@@ -60,7 +60,7 @@ The gate attendant reached five seconds.
 
 Asha put her palm on the stone.
 
-She had twelve beats. The power began only when a gate was actually closing; if she took her hand away, the opening would finish closing at once. It could not be extended a second time. As a child she had thought twelve was an extraordinarily large number.
+She had twelve beats. She could hold the stone from either side, but the power began only when a gate was actually closing; if she took her hand away, the opening would finish closing at once. It could not be extended a second time. As a child she had thought twelve was an extraordinarily large number.
 
 The white world narrowed, stopped, and held.
 
@@ -108,7 +108,7 @@ He held up all three squares. The palest had dried to a blue so delicate she cou
 
 "Well," she said, touching it. "Look at that."
 
-### 
+---
 
 At the end of the season the guild awarded its first survey prize.
 
@@ -256,7 +256,7 @@ She was going to meet her sister in Namar for the first time in eighteen years. 
 
 She had read Asha's announcement. It had been pasted beside the butcher's counter.
 
-The rain court was gray when the party entered. Daro was leading. Halfway to the columns he stopped.
+The rain court was gray when the party entered, and the ridge hid the water mark from the gate. Namar's opening would end first; the Vey gate was due to stay open long enough for a return if the route proved unsuitable. Daro was leading. At the third column he stopped.
 
 The lower steps were under water.
 
@@ -284,7 +284,7 @@ Nobody answered.
 
 Then the white rain came across the court, and the red vanished.
 
-Returning was more difficult than coming. Daro laid his line along the path they had just taken. The party followed it toward Vey. Asha went to the gate with the first group; she took her place on the near side, looking through the arch for the others.
+Returning was more difficult than coming. Daro laid his line along the path they had just taken. One traveler had to stop and rest, and two guides waited with him. Asha went to the gate with the first group; she took her place in Vey, looking through the arch for the others. The extra time allowed for the return was running out.
 
 The closing sound came.
 
@@ -298,7 +298,7 @@ When the gate closed, everyone was back in Vey.
 
 The square applauded. Asha thought of the red awnings disappearing and found that she could not look up.
 
-### 
+---
 
 Fara came to the guild office a week later.
 
@@ -328,7 +328,7 @@ Fara put the box in her bag.
 
 The guild's representative began to describe its proposed new travel announcement. Fara asked him to send it to her in writing. Then she left.
 
-Asha stayed until the remaining business was finished. The guild withdrew her authority to endorse routes for the rest of the season. She was still able to perform her gate-holding duty under the supervised emergency arrangements. Nobody had alleged that she had failed to hold the gate when it was closing. The question was the earlier decision, which had brought people there expecting a crossing she knew was conditional.
+Asha stayed until the remaining business was finished. The guild withdrew her authority to endorse routes for the rest of the season. Its own officers would have to answer for approving the notice. She could still perform her gate-holding duty under supervision. The clerk pushed two papers toward her: the account of the safe return and the announcement she had signed. She put her name beneath each.
 
 In the corridor Daro was putting a fresh map on the wall.
 
@@ -346,11 +346,13 @@ The next summer, the two cities tried something new.
 
 Not a different kind of gate, or a new power. A house.
 
-Eren had proposed a small shelter on the sheltered meadow above the rain basin. It would allow a limited number of travelers to wait through nonoverlapping openings instead of gambling their whole visit on a few minutes of shared time. Both cities had agreed to its use, to keep the path clear and to supply a staffed trial during the season. The trial could be stopped if the shelter proved unsuitable. Nobody had announced that everyone would now be able to cross.
+The new tickets began with the words WEATHER MAY PREVENT A CROSSING. Underneath, in smaller print, were two options: a guided visit to the court or a return fare refund if the onward crossing was canceled. Asha had watched a woman at the ticket window read the sentence, consult her husband, and choose the visit.
+
+Eren had proposed a small shelter on the sheltered meadow above the rain basin. It would allow a limited number of travelers to wait through nonoverlapping openings instead of gambling their whole visit on a few minutes of shared time. Both cities had agreed to its use, to keep the path clear and to supply a staffed trial during the season. Crews from both sides had carried in the building materials over several openings. The trial could be stopped if the shelter proved unsuitable. Nobody had announced that everyone would now be able to cross.
 
 Asha joined the first Vey party. Her route-endorsement suspension had ended; Eren was the responsible guide for this expedition. Asha was there to serve at the Vey gate and, once everyone had reached the shelter, to help with the ordinary tasks assigned to the party. At the next Namar opening Eren would lead them through.
 
-Bram had offered to come back to the rain court to meet her there.
+Bram had offered to meet her when she arrived at the Namari gate.
 
 She carried two bags. One contained her things. The other contained food, a book, and a parcel of the fried onions he liked, wrapped as carefully as if they were gold.
 
@@ -370,7 +372,7 @@ They went out beneath the overhang. Across the sky the white cloud sea was turni
 
 Asha stared.
 
-All the previous expeditions had taken place in the bright morning. Nobody had seen the court like this from Vey. No one had ever told her the color of the rain could change.
+All Asha's previous expeditions had taken place in the bright morning. The guild's maps had never shown her this. No one had ever told her the color of the rain could change.
 
 She heard Bram's laughter in her mind, the little disbelieving sound he made when something worked better than he had expected.
 
@@ -386,7 +388,7 @@ He closed it.
 
 They sat on the edge of the meadow until the lights went out, and the ordinary stars appeared.
 
-### 
+---
 
 At the next opening Eren led the party into Namar.
 
@@ -426,7 +428,7 @@ She laughed too, because at last she could hear how unnecessary it was for her t
 
 Three seasons later the rain court's little house had acquired a second bench and a roofed place to leave muddy boots.
 
-Asha arrived early with a group from Vey, at the opening on the day before the Namari party was due. This was to be the first joint midsummer gathering that did not depend on an overlap of the gates. The organizers had limited the visitors to the people the shelter could accommodate. There would be no public admission beyond the agreed places. Namar's visitors would join them the following morning; departures had their own separate confirmed arrangements.
+Asha arrived early with a group from Vey, at the opening on the day before the Namari party was due. This was to be the first joint midsummer gathering that did not depend on an overlap of the gates. The organizers had limited the visitors to the people the shelter could accommodate and provision for the week. There would be no public admission beyond the agreed places. Namar's visitors would join them the following morning; each party would leave at its own next confirmed opening.
 
 Asha had been asked to greet them.
 
@@ -452,7 +454,7 @@ Fara glanced up. She gave Asha a brief, perfectly civil nod and returned to the 
 
 Asha went on to the house.
 
-The first meeting had not been restored. The two women had found another way to arrange this one. Fara had come as a traveler, not a guest of honor, and neither the invitation nor the account of the gathering mentioned her earlier journey.
+Two of the photographs were spread on the bench. Fara's sister was tapping one of them with a finger. Whatever they had intended to say on the day the route failed, they had other things to say now. Neither woman had come as a guest of honor.
 
 Later there was a contest in the meadow. The children were asked to draw the rain in the court. Some drew it falling, because that was how they had learned to draw rain; others drew shining strings pulled upward by invisible hands. Bram's favorite was a picture of a bowl full of stars. He offered its painter a square of blue cloth.
 
@@ -468,9 +470,9 @@ The boy looked at him, delighted.
 
 They went back to the house in the dark.
 
-### 
+---
 
-On departure morning, the Vey group assembled at its gate. Bram had come to see them off. The Namari visitors who were staying behind had their own guide and the shelter until their next opening.
+A week after their arrival, the Vey group assembled at its gate for departure. Bram had come to see them off. The Namari visitors who were staying behind had their own guide and the shelter until their next opening.
 
 Asha checked the faces of the people for whom she was responsible. Daro walked through with the last of his party. The attendant across the arch was already making the ordinary closing announcements.
 
