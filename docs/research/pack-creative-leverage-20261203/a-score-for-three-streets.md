@@ -34,7 +34,7 @@ It was the first time she believed it.
 
 ---
 
-The courtyard had three gates. At lunchtime the stone nearest the smallest gate was still charged because they had been interrupted during a rehearsal. A porter arrived with a basket of pears, pushed the gate open with his hip, and stepped on it.
+The courtyard had three gates, each opening on a different street. At lunchtime the stone nearest the smallest gate was still charged because they had been interrupted during a rehearsal. A porter arrived with a basket of pears, pushed the gate open with his hip, and stepped on it.
 
 A note sounded.
 
@@ -224,7 +224,7 @@ There was a queue at the western gate. Nera charged each stone again. The next t
 
 The hall's director stood on the steps with his notebook closed.
 
-Afterward he asked if she would perform the original score at the commission as agreed and prepare a separate proposal for the courtyard in the spring.
+Afterward he asked if she would perform the original score on the hall's stage, with its twelve stones and Iven's rehearsed walk, and prepare a separate proposal for the courtyard in the spring.
 
 She said yes.
 
@@ -232,11 +232,13 @@ She said yes.
 
 On the following evening Nera walked onto the stage of the hall whose name she had wanted printed beside hers for so many years.
 
+She had charged all twelve stones before the doors opened. Iven took his place at the first one. He knew the walk from their earliest rehearsals.
+
 She played the original tune.
 
 She played it well.
 
-The first phrase rose gently, the second leaned into it, and she gave the last note the particular length she had discovered during the fourth rehearsal. She could feel the audience listening to the thing she had made.
+The first phrase rose gently. At the second, Iven's step brought back one of her carefully shaped notes. She answered it on the instrument. He waited through three measures, then stepped onto the next stone. The last stored note sounded for the particular length she had discovered during the fourth rehearsal, and her live phrase came to rest beside it. She could feel the audience listening to the thing she had made.
 
 When it ended, she stood and bowed. Her mother was in the front row. Iven was behind her, smiling.
 
