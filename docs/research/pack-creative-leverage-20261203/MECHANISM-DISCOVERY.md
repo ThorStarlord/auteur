@@ -114,9 +114,9 @@ The relation changes through specific attention, not a grand reconciliation. The
 
 Brief: a municipal clock's engraved winding key has disappeared. Only three authorized staff could take it from a sealed workshop. The time of removal and the culprit must be supported by ordinary clues available before the final deduction; no hidden entrance or supernatural device.
 
-Invent the following bounded fictional inventory practice. Each of the three workers uses the same workshop alone during a logged shift. The winding key is placed on a dust-covered felt square when not in use, with a distinctive three-toothed outline. Before her shift, the senior keeper finds it there and lays a fresh sheet of inspection paper beneath the felt. At the next check, the key is gone, its outline is still on the felt, and a fresh red fiber is caught on the edge. The visitor log establishes that the clerk was outside throughout. The second authorized worker, the only person to enter between those observations, has a red-lined work apron with a new snag, but that fiber alone cannot prove anything. The third worker enters only after the missing key is recorded and later notices that the second worker has attached the engraved key to a clock case in the outer repair area, where it is visible with its unusual tooth. These observations are disclosed before the solution. The sole interval and the distinctive key establish removal; the fiber is corroboration, not decisive magic.
+Invent the following bounded fictional inventory practice. Each of the three workers uses the same workshop alone during a logged shift. The winding key is placed on a dust-covered felt square when not in use, with a distinctive three-toothed outline. Before the second worker's shift, the senior keeper confirms that the key is still on the felt and records that observation with the public clerk. At the next check, the key is gone, its outline is still on the felt, and a fresh red fiber is caught on the edge. The public clerk observes the only workshop entrance throughout and logs each sole-access interval. The second authorized worker, the only person to enter between those observations, has a red-lined work apron with a new snag, but that fiber alone cannot prove anything. The third worker enters only after the missing key is recorded and later notices that the second worker has attached the engraved key to a clock case in the outer repair area, where it is visible with its unusual tooth. These observations are disclosed before the solution. The sole interval and the distinctive key establish removal; the fiber is corroboration, not decisive magic.
 
-One investigation can begin with the snag (personal suspicion) or with the misplaced tool (professional practice). In a conventional linear story the author selects the order. In a fictional optional-order presentation the reader can choose which of two short witness interviews to read first; both are required before the reveal. The choice is of attention, not of evidence or culprit.
+One investigation can begin with the snag (personal suspicion) or with the misplaced tool (professional practice). In a conventional linear story the author selects the order. In a fictional optional-order presentation the reader can choose which of two short, undated witness interview excerpts to read first; both are required before the reveal. The fictional interviews take place in the same actual order in every presentation; only the reader's order of access changes. The choice is of attention, not of evidence or culprit.
 
 **Order 1 opening:**
 
@@ -126,7 +126,7 @@ One investigation can begin with the snag (personal suspicion) or with the mispl
 >
 > “I don't remember.”
 >
-> She had not yet seen the clock case.
+> The keeper wrote down Rowan's answer.
 
 **Order 2 opening:**
 
@@ -136,7 +136,7 @@ One investigation can begin with the snag (personal suspicion) or with the mispl
 >
 > He pointed to the middle tooth, cut in the shape of a little stair.
 >
-> The keeper wrote the description down. At this point she had no reason to ask about an apron.
+> The keeper wrote the description down.
 
 **Common reveal after both interviews and prior shift observations:**
 
