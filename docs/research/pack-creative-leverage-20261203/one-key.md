@@ -20,7 +20,7 @@ He bent until his cheek was almost against the floor.
 
 “Much.”
 
-At the entrance to the hall a clerk was pinning up the same notice that had stood outside the family's practice rooms for six months. The exhibition would be judged on the beauty and extent of the projection and on the public's ability to move through it without interrupting its support. The second condition was new. The council had asked the house to make more of its works available to ordinary visitors, and their aunt had agreed.
+At the entrance to the hall a clerk was pinning up the same notice that had stood outside the family's practice rooms for six months. The exhibition would be judged on two measures: forty points for the beauty and extent of the projection, sixty for the public's ability to move through it without interrupting its support. The second measure, and its greater weight, were new. The council had asked the house to make more of its works available to ordinary visitors, and their aunt had agreed.
 
 Eren had read the first announcement at supper and put it beside his plate.
 
