@@ -63,3 +63,41 @@ A broad inventory expansion would add sources but would not isolate the creative
 Next decision-changing responsibility: execute the first fresh A/B/C comparison in a connected environment under the common brief and candidate C boundary. The independent claim can grow only through returned artifacts and independent judgment; keep these authored responses out of fresh generation. If the native path limits the comparison, report that observed constraint and separately label any external agent-native experiment. Do not build evaluation machinery before it is needed. The existing #673 and replay responsibilities remain separate.
 
 No merge or release is authorized or performed by this research.
+
+
+## Continuation — generative creative mechanism discovery (2026-12-03)
+
+Owner authorized all previously proposed research responsibilities with ordinary repository decisions delegated. Resumed from exact #676 head 3c220c148f38fdb91f179e2586d2d482b2497f96, not from a new product-thesis exploration. Local `git ls-remote` again returned "Could not resolve host: github.com"; local Python package lookup again found no Auteur installation. GitHub connector reads and branch writes succeeded; no independent worker-launch or workflow-dispatch tool was found.
+
+### Returned direct construction
+
+- [A Score for Three Streets](a-score-for-three-streets.md): finite new fiction (~1,961 whitespace-delimited words before the construction note, including heading/introduction). The one-note, one-use musical stone rule produces a field of artist-designed possibilities with visitor-determined occurrences. The original virtuoso composition retains its value and is actually performed. The successful informal showing is not a guaranteed commission, permanent practice or measured reader response. The revision explicitly resolves the ambiguity about the commissioned performance venue, the twelve charged stones and the trained walk.
+- [Mechanism discovery](MECHANISM-DISCOVERY.md): three competing artistic identities from the same premise; three presentation contrasts of fixed events; romance and fair-play mystery transfers; heroic rescue and tragic counterexamples. The optional-order mystery was revised so the fictional interview order remains fixed and only reader access changes; the sole-entry clue chain establishes the conclusion, not the red fiber alone.
+- [The Courtyard Cycle](courtyard-cycle.md): three prospective Book-scale governing attractions (invention, rivalry, intimate craft) and four authored continuation fragments. Only Book I has short-story-scale realization. Books II and III are constructions, not complete novels. No increased stone power, compulsory reconciliation or guaranteed adoption.
+- [Distilled knowledge](DISTILLED-KNOWLEDGE.md): optional `designed_possibilities` item in the existing `DesignOption` shape, with conditions, costs, rejection cases and likely home in Competence Delight. Unregistered, not a new Pack or modified production resource.
+- [Four-condition comparison](FOUR-CONDITION-COMPARISON.md): pinned neutral C/D intervention, matched B/C source selections, corrected four-arm design, native-versus-agent-native experiment distinction, non-quota open-yield protocol and interpretation limits. Native source passes `args.candidates` to the recommendation generator; thus a native equal-count comparison cannot alone establish uncapped tenfold yield.
+
+The three governing constructions and three fixed-event renderings are not six certified distinct causal plots. These examples are post-discovery direct authored work, not independent treatments. The story and comparative examples inform the following eight competency areas without creating eight subsystems:
+
+| Area | Direct construction |
+| --- | --- |
+| Causal | One-use charging, placement, access, spacing and pacing actually constrain the score |
+| Possibility | A bounded capability enables an artistic medium rather than merely more output |
+| Relational | The gift in the romance transfer makes a meaningful use available without dictating it |
+| Experiential | The same three-walker encounter supports anticipation, shared discovery or outward wonder |
+| Transformational | Definitive performance, open score and partial encounter protect different characteristic pleasures |
+| Developmental | A finished invention enables a rival's contrasting practice and a later freely chosen pursuit |
+| Critical | Explicit rival construction and rescue/tragedy counterexamples; concrete manuscript and mystery revisions |
+| Artistic value | The new aspiration is discovered through work without voiding the original ambition |
+
+### Readback and source-shape checks
+
+All five new research files read back from the continuation branch. The five files total 8,702 whitespace-delimited words including comparison instructions, prose and criticism (1,089 + 2,223 + 2,877 + 1,676 + 837). Three Book headings and four scene headings confirmed. The candidate JSON parses; all twelve fields exactly match the inspected existing `DesignOption` field names, string and list value shapes checked, optional technique strength exists in the actual model, and the proposed ID is distinct from the five existing Competence Delight option IDs. This is a static source-shape check, not an actual Pydantic import, loader/registry execution or application test. The existing registry loads v0.1.0 built-ins by default; a second selectable version is not established simply by adding a file. No registered resource, runtime prompt, schema, author canon, tests or package code changed.
+
+### Decision and claim boundary
+
+The selected responsibility was a direct construction probe with retained reusable knowledge and a corrected experimental contrast. More generic Pack expansion would fail to isolate the mechanism, and stopping entirely at DNS would omit warranted artistic construction. A production prompt modification or new version registration now would risk conflating the research intervention with the baseline. Keep the new option unregistered until actual comparison shows it adds something to the overlapping resource knowledge.
+
+Reaffirm the existing creative-capability strategy. The designed-possibility distinction is a candidate synthesis of existing knowledge, not proof of unprecedented literary invention. It has specific failure conditions: precise authored performance, centralized heroic coordination, irreversible tragic scarcity, and evidence whose presentation must follow a particular sequence. The full story and the transfers support an authored existence claim, not Pack-caused efficacy. The 10× target remains unmeasured. The original common briefs are not a held-out set; a stronger future generalization claim needs fresh briefs.
+
+Next decisive responsibility: run the staged four-condition comparison in a connected fresh-context environment. No additional harness, mandatory method, Pack types, code changes or further speculative examples are necessary to establish that first causal comparison. Continue separate #673 runtime qualification and the earlier replay only through their actual owner surfaces. No merge, release, dispatch, independent review or live execution was performed. No owner preference question is required; the remaining prerequisite is actual connected execution.
