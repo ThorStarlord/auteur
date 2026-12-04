@@ -11,7 +11,14 @@
 5. [Heaven is inhabited](05-heaven-is-inhabited.md)
 6. [A room looking north](06-a-room-looking-north.md)
 
-Part One is drafted in full at the selected expanded chapter depth. Parts Two and Three (chapters 7–20 in the treatment) remain to be realized. Read the sequence in order.
+Part One is drafted in full at the selected expanded chapter depth. Read the sequence in order.
+
+## Part Two — The people of heaven
+
+7. [Winter on glass](07-winter-on-glass.md)
+8. [A woman with sixty-four lenses](08-a-woman-with-sixty-four-lenses.md)
+
+Chapters 9–20 remain prospective at expanded prose depth.
 
 ## Continuation at the end of chapter 6
 
@@ -25,6 +32,13 @@ Part One is drafted in full at the selected expanded chapter depth. Parts Two an
 
 The voyage timing, silver marks, ship and crew, collector terms, household details, prior practitioners' identities, and additional scholarly history are selected original fictional proposals. The father Ren's ordinary tool and Aya's blue hairpin are deliberately retained objects, not supernatural upgrades. The reported nine-day journey in Tal's old crossing is a new working detail distinguished from uninterrupted field operation; the later Silence Meridian achievement remains separate.
 
+## Continuation at the end of chapter 8
+
+- Osa has provided an authorized inert study key copied from the vacant pattern; the original remains in the archive. The first small-pool attempt briefly maintained violet while silver disappeared; the second failed to repeat even that operation and spent much of the permitted reserve. No combined vacant-interval transition or hall accomplishment has been acquired.
+- Eri can distinguish the old intended seasonal arrangement from later marks and propose an observation series for the gap in Tal's chart. The lower archive reference is a lead, not a recovered original duty report or a solution to the break.
+- Doss's offered lens has a source-supported summer attribution from household receipt/inventory, comparative marks and a limited documented light examination by Lissa and Marek. The lens remains in Doss's custody pending household review, signed consignment and harbor registration; Aya has a proposed floor and commission, not a sale or completed transfer. Karel retains the contracted viewing opportunity; Bel has no exclusive right. The shared Wen reserve remains untouched.
+- Doss, Marek, the family particulars and the proposed consignment terms are working creative choices. Lissa's paid inspection work is not the bell commission.
+
 ## Standing
 
-The six chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The larger artistic development is incomplete until the library, market, practice, senior encounter, bell repair, first failure, balcony, second attempt and homecoming are realized in sustained prose. The opening ends at the white sphere, not at a premature cultivation victory. The source biographies and treatment are reference commitments; later chapter events remain proposals.
+The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The first two chapters of Part Two extend the manuscript through the library and the consignment negotiation. The larger artistic development remains incomplete: the sustained practice, senior encounter, bell repair, first failure, balcony, second attempt and homecoming remain prospective. No cultivation victory or sale has been realized. The source biographies and treatment are reference commitments; later chapter events remain proposals.
