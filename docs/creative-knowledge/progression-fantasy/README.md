@@ -67,3 +67,12 @@ The [second-horizon reconciliation](second-horizon-reconciliation.md) supersedes
 - [Artistic desire consultations](artistic-desire-consultations.md): concrete contrasting recognition and heroic-house scenes with a limited cross-domain transfer.
 
 These are reusable creative reference materials, not registered runtime Pack resources. No independent creative effect or live Auteur journey is claimed.
+
+## 2026-12-04 — Extraordinary worlds and character lives
+
+- [The Living Constellation: great lives, lineages and sovereign worlds](living-constellation-great-lives.md): five principal biographies, three prestigious families, living institutions and the world of sovereign accomplishment.
+- [The Empty Road](the-empty-road.md): complete short working manuscript of Mei Daran's independent later accomplishment, not a change to the Jade Rain result.
+- [The Twelve Doors: academic lives](twelve-doors-academic-lives.md): five developed biographies, traditions, destinations and a new research undertaking.
+- [The Labyrinth: treasure biographies and adventurer lives](labyrinth-treasures-and-lives.md): four developed biographies, actual acquisition and ownership distinctions, build horizons and Arden's record fragment.
+
+See [construction review](extraordinary-worlds-construction-review.md) for scope, continuity and the separate connected-qualification boundary. All new material is direct-authored working fiction/reference, not accepted canon or a runtime result.
