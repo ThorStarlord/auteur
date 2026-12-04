@@ -1,388 +1,460 @@
 # The Crown of the Observatory
 
-A complete short working realization of the principal Book III expedition in *The Emperor of the Empty Star*. Follows the Jade Rain season in [Three Extraordinary Careers](three-extraordinary-careers.md) and the world and lives in [Great Lives](living-constellation-great-lives.md). Direct-authored prospective fiction; not an accepted Book or a native Auteur result.
+A complete short working realization of the principal Book III expedition in *The Emperor of the Empty Star*. Follows the Jade Rain season in [Three Extraordinary Careers](three-extraordinary-careers.md) and the world and lives in [Great Lives](living-constellation-great-lives.md). Literary revision of the [original short manuscript](https://github.com/ThorStarlord/auteur/blob/806150ef3e400310fd718365b22b17e8f6dacf7d/docs/creative-knowledge/progression-fantasy/the-crown-of-the-observatory.md), retaining its central accomplishments. Direct-authored prospective fiction; not an accepted Book or a native Auteur result.
 
 ## I. The price of a cabin
 
-Aya Wen had found the glass coat in a shop behind the auction.
+On the morning Ruan left for the Broken Heaven, a man in the street recognized him.
 
-It was black, with a fine pattern of silver on the sleeves. The shopkeeper called it an original from the Hall of Thunders. Aya turned back the collar, looked at the inscription and said it had been made three winters ago by a perfectly respectable tailor.
+The man was an old cultivator with a silver staff. He caught Ruan by the sleeve, turned him toward the light and exclaimed, to the three people nearest him, that here was the boy who had stood in the Jade Rain.
 
-Ruan bought it anyway.
+Ruan bowed. He had been practicing a less childish way of receiving admiration.
 
-He wore it to the north wharf, where the survey vessel was taking on barrels, boxes of spare fittings and sealed vessels of refined sky substance. The ship was built like a very large dark bird. Its hull could rise through the suspended harbors of the Broken Heaven on an ordinary licensed lift assembly, whose working was entirely independent of Ruan's cultivation.
+"How far north?" the man asked.
 
-Aya was on the quay with a bundle of papers.
+"The observatory."
 
-"Four cabins," she said. "Two months' provisions. Recovery rights for the three lots the keepers have actually offered. Your survey permit."
+The old cultivator let go of his sleeve.
 
-Ruan looked at the papers.
+"Oh," he said.
 
-"You've done a great deal."
+Ruan walked on in an excellent mood. He was wearing a black glass coat with silver embroidery at the cuffs. Aya Wen had demonstrated to him that the coat was only three winters old and had never belonged to anybody famous. It had cost him an embarrassing amount anyway. He thought he looked magnificent in it.
 
-"I've done a great deal of business. You owe me for the spare amber."
+The northern wharf was alive with the noise of cranes. Over the roofs the sky glowed faintly white; Sovereign Tal was maintaining the coastal boundary of his enormous domain. Entire streets lay under its light. A survey vessel, shaped like a great dark bird, hung on its licensed lift assembly above the quay. The assembly was the crew's work, not a feat of Ruan's. Boxes of replacement fittings and sealed vessels of refined sky substance went aboard beneath the eyes of a customs official.
 
-He grinned.
+Aya was waiting at the gangway with the survey contracts.
 
-She was going north to examine several lenses from an old instrument store. She had negotiated an advance from a collector and arranged for the original owners to be paid when the objects were sold. It was the largest venture she had ever undertaken.
+"Your cabin, your permit, and your share of the reserve," she said, handing him three papers. "Not the fourth. That's mine."
 
-"Will you buy the gallery?" Ruan asked.
+He reached for it anyway. She flicked his knuckles.
 
-"If I make enough."
+It was a consignment agreement for several objects from a recovered lens store, signed by a keeper household and a mainland collector. She had obtained an advance for the voyage. The original owners were to receive their agreed share at sale.
 
-"I'll come to the opening."
+"When you have your gallery," he said, "I shall buy something from you every month."
 
-"You had better."
+"When you have money."
 
-They went up the gangway together.
+"I have money."
 
-At the stern a young woman in a rather severe gray coat was watching the crew secure the lift fittings. She introduced herself as Tal Eri, a weather scholar attached to the survey.
+"You bought that coat."
 
-Ruan knew her surname at once.
+He laughed. She gave him the fourth paper to read.
 
-"Is the Sovereign coming?"
+At the stern a woman in a severe gray coat was studying the height gauge. She was Tal Eri, the survey's weather scholar. Ruan remembered seeing her name in the published records of Tal's crossing.
 
-"No. He has an assembly meeting. I'm the person you have to deal with."
+"Will your father meet us in the north?" he asked.
 
-She said it quite pleasantly. Aya laughed.
+"Unless you can move an Assembly meeting, no. I can tell you about the weather."
 
-The captain showed them the ship's survey route and the recorded supply stops. The first three would have compatible sources for Ruan's ordinary circuits. Beyond the outer observatory ring they would draw on their prepared stores until they returned to an approved settlement. The captain could take the ship to the keeper harbor; nobody had a right to order it deeper into an unmeasured storm.
+"Can you tell me about the hall?"
 
-Ruan watched the coast recede.
+"After I've seen it."
 
-Beyond the water the white outline of Tal's regional field was faintly visible. It seemed impossible that a man's work could extend so far.
+They sailed. At the third resupply stop, the captain showed Ruan the last reliably compatible pool on their outward route; beyond it they would depend on prepared stores until the keeper harbor. Ruan watched the white field on the southern horizon dwindle to a narrow crescent.
 
-He put his hands on the rail.
+The night before they reached the broken rings, the northern sky changed color three times. On the deck, he felt a silver tremor pass through the outer edge of his own field. He could quiet it with a change of phase. Above him the first stars appeared, blazing and strangely near.
 
-He wanted to see what lay north of it.
+He wanted a field vast enough that a ship leaving his country would carry the sight of it for days.
 
 ## II. The people who live in heaven
 
-The Broken Heaven appeared at sunrise on the ninth day.
+At dawn the first ring rose out of the sea.
 
-It was a chain of enormous rings hanging above the sea. Parts of the rings had fallen, leaving great spaces of air between the remaining arches. Buildings stood on the intact sections. Green roofs and glass windows caught the morning light. A waterfall ran out of one courtyard and vanished into a cloud below it.
+Ruan had seen illustrations of the Broken Heaven; none had prepared him for the distance from one arc to the next. Whole districts hung in the sky above the broken circle. In the empty center clouds traveled through spaces once occupied by instruments. A white waterfall streamed from a courtyard and frayed into mist long before it touched the ocean.
 
-Ruan had thought it would be a ruin.
+The ship climbed toward a red-tiled harbor. Someone on a balcony shook out a tablecloth. A flock of birds with dark wings flew beneath them.
 
-People were hanging washing on the balconies.
+The harbor master, Iven, came aboard in her house's blue livery. She inspected the ship's papers, greeted Eri by name and directed them to the guest houses.
 
-A harbor boat came out to meet them. It guided the survey ship to a stone quay. The harbor master was a woman named Iven whose house was built into one of the old instrument supports. She showed them the guest rooms, then told Eri which portions of the public survey were open.
+"Your father used to climb the stairs two at a time," she told Eri. "He knocked his head on that arch three times. By the third time I was quite impressed."
 
-"My father surveyed the south ring for your father," she said.
+Eri smiled. "He maintains it was once."
 
-Eri looked pleased. "I have his wind records."
+"The house has a record."
 
-"Good. Then you know better than to cross the missing bridge."
+From the quay Ruan could see a black tower crowned with something pale and round. The storm hall. Even in the quieter phase a bluish light moved around its open arches.
 
-They ate supper at Iven's house. From the table they could see the sea through the hollow center of the observatory ring. Her daughter was apprenticed to a lens grinder. Her husband was preparing a new support for the harbor bell. The keepers had a history of the great break, kept in copied accounts of the houses that had survived, the boats that had come to help and the seasons in which they had rebuilt. There were details in those accounts that no mainland astronomer had recorded.
+"Can we go there now?"
 
-Ruan asked about the storm hall.
+Iven followed his gaze. "You could see the outside. Don't step beyond the observation platform without permission."
 
-Iven brought out a folded chart.
+"People have tried it?"
 
-It was the most intact of the old inner laboratories. The passage to it was open during a measured part of the local sky cycle. A set of licensed observation platforms stood outside the hall. The field in the chamber itself had collapsed during two recent attempts by experienced visiting cultivators. The keepers could enter the adjoining rooms in the quieter periods; nobody had maintained a field inside the marked hall during its storm interval for the full observation period.
+"Two visiting cultivators this season. We have their broken instruments if you'd like to look at those."
 
-Ruan leaned forward.
+One of Iven's apprentices brought a tray of cups to the harbor office. They sat beneath a window looking down through the ring's hollow center. Iven explained which passages belonged to private houses, which were open to surveyors, and what the local sky cycle permitted. Her father had worked on the earlier surveys. Her grandmother's account of the great break was copied in the house register, with the names of the boats that had brought food and the places where the surviving families had rebuilt. No mainland expedition had thought to ask about half of it.
 
-"What happens in the interval?"
+In the afternoon she led them out onto a bridge with a magnificent view of the lower rings. At one end a keeper cultivator was holding a broad translucent windbreak over a repair crew's staging platform. Beyond it, torn clouds rushed past the stones; within it, a man worked with delicate glass fittings. The cultivator's field was far wider than Ruan's own.
 
-"The sky changes twice."
+Ruan stopped to watch.
 
-He looked at Eri.
+"White Mirror?" he asked.
 
-She took a notebook out of her coat.
+"Local practice," said Iven. "He's maintained this particular work for fifteen years. Don't ask him to compete with you while he's working."
 
-"Two phase transitions in the same measurement. I have the old records, but not the full signature of the third substance. That is one reason I'm here."
+The man saw Ruan and inclined his head. There was a tremendous, unhurried power in the way the field bent the moving air.
 
-Iven pointed to three intact stores on the chart. One housed the ancient orbit diagrams. Another was a working keeper laboratory. The third contained recovered apparatus for sale under specified rights.
+Ruan returned the bow. Fifteen years. He would like to know what else the man could do.
 
-Aya took an immediate interest in the third.
+The hall was further in, across a repaired arc. Iven showed Eri the recorded observation marks from the two collapsed fields. During the storm interval the local substance changed phase twice, and a visiting Constellation practitioner had not yet sustained a personal field through the whole measured interval. There was an approved retreat to the platform during the tested access window. The next suitable interval was marked in her book.
 
-Ruan went to the window. The storm hall was on the far side of the ring. At its center stood a tall dark tower with a white shape suspended above it.
+Ruan looked at the distant tower.
 
-He could see lights moving inside the buildings along the way.
+"How wide was the last field?"
 
-He had come for an inheritance. He began to understand that other people lived in the place he wanted to inherit.
+Iven told him.
+
+He asked the question again, to be certain.
+
+Then he went to find Osa, the keeper scholar who held the old orbit diagrams.
 
 ## III. A year drawn in glass
 
-The old diagrams were not books.
+In the keeper library the seasons were drawn on glass disks taller than a man.
 
-They were enormous disks of transparent material, stored upright in wooden frames. Each disk contained hundreds of fine lines. Where the lines crossed, a different color appeared. There were small numbered plates at the edges.
+When Osa set a lamp behind the first disk, an ancient winter came alive on the floor. Amber ran in arcs from the lamp's center; silver formed a band at its edge. A violet thread crossed both. In one quadrant, blue light curved round an empty space and met itself on the other side.
 
-Ruan and Eri spent their first morning looking at a diagram of the winter sky.
+Eri spread the records of the current storms on the table.
 
-A keeper scholar named **Osa** fitted a lamp behind it. The lines began to shine.
+"Here. After the second pulse. Father's chart stops matching."
 
-"There," said Eri. "That's the northern storm pattern."
+The marks at the edge of the disk had been scratched over in several places. Osa fetched a later inscription. Under the two lamps the change became visible: one set of marks belonged to a sky that had once been deliberately arranged, with its compatible seasons and observation stations; the later marks recorded stations no longer present.
 
-Ruan looked closer. The pattern ran around the disk and broke into three bands, each changing color at a different point.
+Ruan hardly heard the scholars debating which annotation belonged to which century. There was a beautiful, impossible interval on the old diagram.
 
-He recognized the amber and silver phases of his own cultivation. Violet appeared twice. Between the violet marks a narrow clear band had been engraved with an unfamiliar set of measurements.
+He stepped into the light.
 
-"What is that?"
+Amber: he knew what it did to his first circuit. Silver, his second. Violet, the third. The vacant interval lay between the phases where his ordinary combined field would lose its outer layer. A cultivator without the Empty Star would have needed elaborate apparatus to perform the change of phase suggested by the diagram.
 
-"The vacant interval," said Osa. "We have several of these. This one was never assigned to a functioning constellation in the surviving register."
+"Is there a key?"
 
-Eri set the copied weather charts on the table. At the old storm hall's third observation mark, the clear band appeared at exactly the position where her inherited chart ceased to predict the observed signature.
+Osa took a thin black plate from a locked cabinet. The three engraved signatures were so fine that Ruan could scarcely see them until Osa turned the plate.
 
-They did not have an answer to the breaking of the observatory. The keeper accounts described the disaster. The diagrams described an earlier system in which the compatible sky-substance seasons had been deliberately arranged, and subsequent annotations recorded the loss of several stations. The two sources did not yet explain why the ring had broken.
+"This one belongs to the vacant pattern. The register doesn't assign it to a functioning constellation."
 
-But the vacant pattern was extraordinary.
+Ruan stretched out his hand.
 
-A cultivator who could deliberately change phase between the three existing loops might use it to maintain compatibility when the local substance shifted. The ordinary practice would require an external apparatus for the transition. Ruan could attempt a different operation because of the Empty Star.
+Osa put the plate on the table, not into it.
 
-Osa pointed to a box.
+"You may examine it here. It is not for sale."
 
-"That is the key from this disk."
+For a moment Ruan considered making an offer so extravagant that the old man would change his mind. Then he remembered the harbor houses, the register with its lost names, and Aya's papers.
 
-Inside lay a thin plate of black metal with three engraved signatures. The keeper was willing to let Ruan study it and copy the measurements. The original would remain in the laboratory.
+"May I pay for a copy?"
 
-Ruan looked at the plate.
+"Certainly."
 
-He would have liked to own it.
+He bent over the plate.
 
-"I'll pay for a copy."
+Eri found him there two hours later, with the edge of the lamp's light falling across his sleeve.
 
-"That can be arranged."
+"The record doesn't tell us why the observatory broke," she said.
 
-For a week he practiced at the small keeper pool. Amber, silver, violet. The plate's pattern taught him where to attempt the shift, not how to hold it. His first transition lost the silver layer completely. The next left the violet circuit unstable. His reserves fell so quickly that Eri refused to record it as a useful attempt.
+"It tells me something better."
 
-"Again," Ruan said.
+"For you, perhaps."
 
-"You have no suitable charge left."
+He turned the three-sky key so the engraved interval caught the light.
 
-He hated how often people in this marvelous place told him things he already knew.
+"Have you ever wanted to try something nobody else can do?"
 
-They went down to supper.
+She looked at him.
+
+"Every day. My father has a great many maps. I would like the next one to be mine."
+
+They took a copy to the small compatible pool behind the library. Ruan established the three circles and attempted the transition. Silver vanished from the edge of his field as sharply as a cut thread.
+
+He tried again.
+
+The violet pulse shook so violently that he released the whole field. The gauge told him he had spent an astonishing amount of his reserve on those two attempts.
+
+Eri closed her notebook.
+
+"Tomorrow."
+
+"Once more."
+
+"With what substance?"
+
+He looked at her. She pointed at the nearly empty gauge.
+
+He went down to the harbor, furious and delighted. The pattern was real. So was the difficulty. For the first time since Jade Rain he could see a particular thing he wanted his cultivation to become, something more than the same shield made larger.
 
 ## IV. The gallery woman
 
-The recovered lens store contained sixty-four objects, most wrapped in cloth.
+Aya's first offer was refused before she had finished making it.
 
-Aya walked through it without touching anything. She wanted the original purchase records, recovery tags, the maker's inscriptions and a second lamp under which to examine the material. The local seller was surprised.
+The lens owner, a keeper named Doss, was a narrow man with a fine collection of rings. He had spread six glittering objects on a cloth and was asking what he called a mainland price.
 
-"Most visitors want the bright ones."
+Aya picked up one of the least glittering objects.
 
-"I like the bright ones too."
+"What happened to this rim?"
 
-At the far end of the room she found a clear disk with a small damaged copper rim. The pattern was beautiful, although it did not glow under the usual light.
+"An old accident. Decorative piece. You can have it cheaply if you buy the other five."
 
-She checked the tag. A previous appraiser had described it as a failed decorative lens. The tag named a keeper house that had maintained the summer observation station.
+She took out her lamp.
 
-Aya brought the owner over.
+Beneath its light a small violet band appeared in the disk. On the damaged copper rim was a maker's mark she remembered from a copied catalogue. She turned the tag over. The piece had been recovered from a keeper house associated with the summer observation station.
 
-"May I turn it?"
+She was fairly sure she had found an original instrument lens.
 
-Under the second lamp the disk showed a narrow band of pale violet. On the rim was a small symbol. She had seen it in an auction catalogue copied from the observatory before the break.
+If she kept quiet, she could buy it for the price of a decoration. If she said what she knew, the price would rise beyond what she could easily advance.
 
-It was an original summer instrument lens, made for a distinct kind of sky signature. Its price would be quite different from that of an ordinary decorative disk.
+She asked for the register.
 
-She explained what she had found. They compared the inscription with the register. The owner revised the price, and Aya negotiated an agreement to consign it in the mainland auction rather than buy it outright. If the sale succeeded, she would receive her agreed commission; the owner would receive the balance. The lens would travel with the authenticated records.
+Doss watched her compare the inscription and the tag with the original entry.
 
-Later Ruan found her sitting outside the store eating an orange.
+"Ah," he said. He reached for the lens.
 
-"Look," she said.
+"An original summer instrument. If this were mine, I wouldn't sell it for the figure you just named."
 
-She showed him the copy of the lens's inscription.
+He studied her face for a while.
 
-"Is it useful to you?"
+"Then what will you pay?"
 
-"Yes."
+"Not what you are about to ask."
 
-"What does it do?"
+She laid her draft consignment agreement on the cloth. He named a minimum price. She named her commission. He refused. She put away her lamp.
 
-"It might make me a great deal of money."
+At the door he called her back.
 
-He laughed.
+By sunset she had secured the object on consignment with its original recovery records, a price floor and an agreed division of the eventual sale. She could not be sure what the auction would bring. She knew exactly what a disappointing result would cost her.
 
-She smiled at him.
+She went back to the harbor with the papers tucked inside her coat.
 
-"Not everything beautiful has to be a cultivation treasure."
+Ruan found her on the west balcony. The sea was far below, just beginning to reflect the evening lights of the rings.
 
-He sat down beside her. She told him about the negotiation, about the gallery lease she wanted and about the buyer who had once outbid her on an engraved mirror.
+"Show me," he said.
 
-He told her about the vacant interval.
+She gave him the contract.
 
-For a long time they sat with their feet over the courtyard's low wall, looking down at the harbor. He liked listening to her when she spoke about something she wanted. She seemed very different from the people who always wanted something from him.
+He read half of it before looking up.
 
-He reached into his pocket and took out the copy of the three-sky key, newly engraved on an ordinary plate.
+"All this for one lens?"
 
-"Do you like it?"
+"One good lens. I didn't buy five bad ones."
 
-She took it in her hand.
+"How much will you have?"
 
-"Very much."
+"Enough to rent the little gallery, if the price is right. Not the one with the two windows. The narrow one near the auction stairs."
 
-"I want to have a room someday where I can put things like this."
+He had seen the little gallery in the city. Aya had made him stand outside it one evening while she explained the position of the counter and the light in the morning.
 
-"Buy a gallery."
+"Take the one with two windows," he said. "I'll lend you the rest."
 
-"Is that an offer?"
+She took the contract from him.
 
-"No," she said. "I want my gallery."
+"Would you let me buy half of your storm-hall result?"
 
-He laughed so loudly that the woman on the next balcony turned to look.
+"What?"
+
+"Exactly."
+
+He opened his mouth, closed it, then laughed. She looked away first, pleased that she had surprised him.
+
+He took the engraved copy of the three-sky key out of his pocket. She held it under the balcony lamp, turning it with her long fingers.
+
+"Don't sell that," he said.
+
+"Is it yours to sell?"
+
+"It is."
+
+"Then name your price."
+
+He stepped nearer. "Come with me next time."
+
+"Not a price."
+
+"An invitation."
+
+She handed back the plate. Her hand lingered against his for a moment.
+
+"Earn the next trip first."
+
+She said it lightly, but he understood she had no intention of arranging her life around a promise of future greatness. He had wanted to impress her. Now he wanted to be able to bring her something worth seeing that he had done himself.
+
+The first storm window was tomorrow.
 
 ## V. The white tower
 
-The first storm-hall visit took place during the quieter interval.
+The hall had been built to contain a piece of the sky.
 
-Iven led Ruan and Eri along the repaired ring. At the entrance they inspected the prepared platform and the retreat passage. Eri showed him the observation posts and the three points where the field would be measured. The full challenge required continuous personal field support across the marked interval, using the declared three compatible phase conditions. An abort remained possible before the following passage closure.
+At its center hung a white sphere, large as a house, turned slowly by a surviving part of the old instrument. Light passed through slits in the sphere and fell in moving lines across the dark metal floor. Beyond its arches the cloud deck lay thousands of feet below.
 
-The hall was beautiful.
+Ruan had never stood in a room so beautiful.
 
-Its ceiling was so high that the old white suspended shape hung inside it like a small moon. The walls were made of dark metal. Faint inscriptions ran across them. At the far end, over the sea, a series of open arches framed the northern sky.
+Eri called from the platform. She had marked three points for field width and pressure. The keepers had established the required interval, the permissible reserve margin and the latest safe retreat. Nobody was going to supply his field for him. At the first hint of a failed transition he had to abandon the attempt or risk remaining in the hall past the retreat window.
 
-When Ruan entered with his field active, the amber circuit made the floor glow around his feet.
+"Don't look at the sphere," she called. "Look at the marks."
 
-He held the silver layer easily through the first measured pulse. Then the local phase began to shift. He tried the vacant interval at the position they had marked.
+He smiled. "I can see both."
 
-The silver layer came apart.
+The first pulse arrived.
 
-He lowered the field and returned to the platform before the next interval. He was furious. Eri checked her records.
+He raised silver over amber. Violet completed the third circuit. Light spread from his feet.
 
-"Your third circuit didn't keep the new phase. The diagram isn't wrong just because you couldn't do it."
+At the first phase change he moved violet too early. Silver split. The outer layer shredded into a bright ring of sparks, and the force of the air struck his exposed side. His amber body reinforcement held long enough for him to retreat through the arch. Iven caught the platform rail as the field collapsed behind him.
 
-"I know."
+For several moments he could hear nothing but his own pulse.
 
-At the keeper pool he practiced the transition with the third loop held independently. Then he practiced while keeping the other two loops active. The old pattern required more control than the Jade Rain field. He developed reserve through the compatible sites, acquired more refined material at an agreed price, and trained the operation under the smaller apparatus.
+Eri gave him a cup.
 
-He began to recognize the moment when the old pattern required a change.
+"Well," he said.
 
-He was standing in the pool room one afternoon when he moved the violet phase forward, held it through the narrow interval and let the silver layer change with it.
+"Now you know what it feels like."
 
-The little field stayed intact.
+He did. He knew the exact moment the silver layer had disappeared. He knew how much more savage the hall's current was than the Jade Rain. He also knew that he had nearly used the right interval.
 
-Eri looked up.
+He spent the following weeks at the keeper pool. Osa let him borrow the little phase apparatus during the unoccupied hours. He practiced violet alone until he could hold it at the narrow interval; practiced it with silver until the two loops stayed distinct; brought amber in last. He exchanged the spare material Aya had arranged for compatible refined stock from the keeper store, at a price she assured him was entirely fair and therefore extortionate.
 
-"Do that again."
+On a gray morning he managed the first transition.
 
-He did.
+At the second transition the field failed.
 
-The gauges showed that the changed combination used less restorative work during that specific transition. Its stored-substance draw remained real, and he did not yet have enough reserve for the full hall interval. He spent the remaining practice period increasing his stable reserve and demonstrating the sequence for the required duration on the keeper apparatus. Osa checked the preparations; Eri set out the measurement plan.
+He went back to the small disk. The phase pattern was not symmetrical. The second interval was shorter, and the draw was different. He stopped trying to make his two hands feel the same motion. The violet loop needed to arrive earlier on the second passage.
 
-The captain had agreed to one final observation interval before the ship's departure. There was no reason to pretend they could stay indefinitely.
+One evening, with Osa watching, the two transitions passed and the silver layer remained intact.
 
-On the morning of the attempt, Aya came to the platform.
+Ruan shouted.
 
-She wore a dark green coat and had a little notebook in her pocket.
+"Again," said Osa.
 
-"Are you ready?"
+He did it again.
 
-"Yes."
+The change had not made the stored substance inexhaustible. He trained until the measured reserve in the three loops supported the whole prescribed sequence at the required field width, with a margin for the tested storm. Eri had him demonstrate the separate transition and the sustained sequence on the keeper apparatus. The captain agreed to one more suitable interval before their sailing date.
 
-"Good. I have an auction date to keep."
+On that morning Ruan found Aya outside the hall, in her dark green coat.
 
-He looked at her, then at the hall.
+She studied the black coat he was wearing.
 
-"I want you to see this."
+"Three winters old," she said.
 
-"I know."
+"Ancient treasure."
+
+She reached up and straightened its collar.
+
+"Try not to ruin it."
+
+He took her hand for a moment.
+
+"Watch."
 
 ## VI. The crown
 
-The first phase began with a sound like rain against glass.
+The first sky came down like a waterfall.
 
-Ruan raised his field. Amber held the body's work; silver formed the outer layer; violet followed the old pattern. The three loops were distinct, each drawing from its stored substance.
+Ruan lifted his hands. Amber ran from his heart to his wrists; the silver layer rose around him. Violet entered the circuit, and a globe of clear light spread until it met the three distant measurement marks.
 
-The observers marked the three measuring points.
+The storm struck it.
 
-At first the field was just a clear sphere. The hall's light fell on it and scattered into tiny stars.
+There was a tremendous sound. Across the floor the patterns of the ancient sphere shone through the shell of his own field. A thousand points of light danced around him, all held inside the same great curve.
 
-Then the first transition came.
+Eri called the first reading.
 
-Ruan felt the violet loop begin to pull away from the silver. He moved its phase in the practiced interval. The outer layer changed color. The pressure did not break it.
+He heard her from a long way off.
 
-Eri's voice rang from the platform.
+The local sky turned violet. He felt the third circuit strain toward its old phase. That was the moment. He moved it through the vacant interval and the silver boundary changed color without breaking.
 
-"First transition maintained."
+The whole hall flashed blue.
 
-He could see the white suspended shape through his field. It was slowly turning. In its curved surface he saw a reflection of himself: a very small man in a black coat, standing inside an immense luminous globe.
+From the platform came Eri's shout.
 
-The second transition was harder. The reserve gauge showed enough remaining substance, but not enough to waste. He felt the old temptation to drive the violet loop harder. Instead he moved the phase through the vacancy they had studied, and silver answered.
+"First transition!"
 
-The sphere filled with light.
+He could feel the size of the field in his body. The clear globe was larger than any he had ever maintained under these conditions. Its edge stood far from him, beyond the place where the silver had failed before. He wanted it to grow, but he had come to hold this one. There would be other skies.
 
-For the last part of the interval the field held its declared width and pressure under the observers' measurements. It was larger and more stable under the local conditions than the Jade Rain field had been. There were no auxiliary cultivators supplying it.
+The second transition rose from the floor.
 
-Outside the hall the keeper bell began to ring.
+The pressure came against him from below and then from the outer arches. Violet wanted to slip too far; the remaining reserve was falling. He remembered the shorter interval on the little disk, the hundreds of times he had made that change in the pool until it had become as familiar as opening his hand.
 
-Ruan held the field to the final mark.
+He changed phase.
 
-"Complete," Eri called.
+For one terrible heartbeat the silver dimmed.
 
-The sky changed to the quieter phase. He lowered his hands. The light folded away.
+Then it answered.
 
-For a moment he could not move.
+The field blazed.
 
-Then he turned toward the platform.
+On the white sphere above him he could see himself reflected. He stood inside a tremendous crown of light, beneath an instrument made by cultivators who had lived centuries before his birth. Outside his field the storm poured through the broken heavens. It could not reach him.
 
-Aya was standing beside Eri, applauding. Iven and Osa were on the next landing. Someone farther down the passage had begun to shout his name.
+He laughed aloud.
 
-He ran back to them.
+As a boy he had stood beside the canal while inner disciples raised their fields over the water. He had wanted the same thing with an almost physical ache. Now he could feel the three circuits carrying a sky that belonged to nobody else.
 
-Eri showed him the recorded measurements. She was almost as excited as he was.
+The last measured interval stretched out.
 
-"All three points. Both transitions. Full interval."
+He held.
 
-Osa held up the copied diagram.
+The bell rang.
 
-"We know how this one works now."
+"Complete!" Eri's voice cut through the hall.
 
-Ruan looked at his hands.
+The quieter phase returned. He let silver fold inward, then violet, then amber. For an instant the great instrument shone without him.
 
-He had not become a sovereign. He could not maintain a field over the whole observatory. The great eastern domains were still magnificent beyond anything he could do.
+He turned toward the platform. Eri was holding up the slate. Osa was looking at the old sphere with tears on his cheeks. Iven had both hands on the rail.
 
-But he had stood in the old hall and held its sky.
+Aya was smiling at him.
 
-He thought of the canal boy who had polished the measuring apparatus in the rain.
+Ruan walked out of the hall with the last light of his field still visible on his hands.
 
-Then he thought that he would very much like a portrait of himself inside that field.
+"All three points," said Eri. "Both transitions. The whole interval."
 
-Aya put a hand on his arm.
+Osa was already asking for the copies of the diagram. For the first time the keepers had a witnessed contemporary record of that vacant pattern in use. Ruan had earned a place in that history.
 
-"Come and eat something, extraordinary person."
+He looked beyond the observation platform at the coastline, the suspended rings, the far northern sky.
+
+Tal could maintain a region. Ruan could hold this hall. The distance between the two feats remained vast.
+
+He could almost taste the next ambition.
+
+Aya reached him at the rail.
+
+"You said you would show me."
+
+He bowed very deeply to her, with a splendid sweep of his black coat.
+
+She took his arm.
 
 ## VII. Two things brought home
 
-They returned to the Lantern Coast with the vessel's registered survey, copies of the three-sky key, the verified storm-hall measurements and Aya's contracted lens.
+Eri brought home a new set of measurements. The keepers kept the original disks and the local observations, with a copy of Ruan's field record. The survey vessel returned by its licensed route, carrying the three-sky copies, the agreed consignment lens and a record of a newly documented quiet-period approach toward the higher ring. That approach would require its own survey before another expedition. Ruan's feat had not repaired the Broken Heaven or explained the ancient disaster.
 
-Eri's new weather record would go to the survey archive under her own name. It identified the two local transitions and the formerly unrecorded clear band. Osa retained the original diagrams and the observations made at the keeper laboratory. A newly documented quiet-period approach opened a realistic route for a future expedition to a higher ring, with fresh survey and supply arrangements. Nobody claimed the whole broken complex had been reopened.
+In the mainland auction, the summer lens went for enough to make Aya forget every other piece in the catalogue.
 
-The lens sold at the autumn auction. Aya received her agreed commission. It did not buy her the grandest gallery in the district, but it was enough to secure the lease on a beautiful narrow room with a high window and a brass sign.
+She bought herself a very good coat. She paid the keeper's share under the contract and signed the lease on the little gallery.
 
-On the opening night Ruan brought her a small model of the observatory's white tower.
+On the opening night Ruan came carrying a model of the white tower.
 
-"Not a lens," she said.
+The gallery was narrow, with one beautiful window. There were mirrors, lenses and little glazed objects on the shelves, each with a small handwritten description. Aya's name was on the bronze sign. When she saw the model she found a place for it between two objects that were actually for sale.
 
-"No."
+"Not for sale," she told him.
 
-"Not a cultivation treasure."
+"I hope not."
 
-"No."
+A wealthy collector asked Ruan about his cultivation. Another asked Aya about a particular lens. He watched her turn it over in her hand and explain its history in that calm voice she used when she knew a thing better than anyone in the room.
 
-She put it on the shelf beside the auction catalogue.
+He liked her more than ever.
 
-The room was full of people. Several of them knew about his storm-hall performance, and several did not. They came to see Aya's objects and hear her describe where they had come from. Ruan liked watching her.
-
-Outside, after the last guests had left, they stood on the pavement and admired the bronze sign.
+After the guests left, they stood on the pavement. The lamps inside the gallery made the bronze letters shine.
 
 "Next year," he said, "I want to go back."
 
-"Of course you do."
+"Next year I'll have a better selection of stock."
 
-"Come?"
+"You'll come?"
 
-She considered it.
+"Ask me when you have a ship."
 
-"If there are things I want to buy."
+He held out his hand.
 
-He took her hand.
+She looked at it, smiled, and took it.
 
-She looked at him, smiled and held it.
+Above the roofs the distant eastern domain was a white arc in the sky.
 
-Above the wharf, the distant field of the eastern crown made the sky a pale shining blue.
+He had the storm-hall record. She had her gallery. He wanted so much more that it seemed absurd to stand still.
+
+But for a little while he stood there with her.
 
 ---
 
