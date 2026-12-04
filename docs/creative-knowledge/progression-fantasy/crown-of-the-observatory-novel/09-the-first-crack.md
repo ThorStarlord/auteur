@@ -1,6 +1,6 @@
 # Chapter 9 — The first crack
 
-On the fifth morning Ruan found a line of silver across the surface of his tea.
+One morning later that week Ruan found a line of silver across the surface of his tea.
 
 He had been thinking about the three-sky key since before he opened his eyes. The silver was not actually there. A moment later he recognized the reflection of the window, and drank the tea.
 
@@ -208,7 +208,7 @@ The thing he could learn was still marvelous.
 
 ***
 
-He bought his mother a second present at the evening market.
+He bought his father a present at the evening market.
 
 The first was the small piece of polished blue glass he had acquired upon arriving. This one was a brass star, made in a local workshop, with a little loop through which a ribbon could be passed. The maker had stamped three tiny lines on its reverse. It was not a rare object. It cost less than a single expensive practice allotment.
 
@@ -290,11 +290,9 @@ She smiled.
 
 He told her about Fen. He described the ordinary correction that he had thought he already understood and the very interesting result of applying it differently.
 
-"Will the woman get a share of your magnificent achievement?" she asked.
+"Will you tell her what you've made of it?" she asked.
 
-"She showed me something she knew. I'm not buying her technique."
-
-"Good."
+"When I can show her something worth seeing."
 
 He looked at the key again.
 
@@ -316,9 +314,9 @@ He held it up.
 
 The little brass star turned in the evening light.
 
-"Do you think my mother will like it?"
+"Do you think my father will like it?"
 
-"I think she'll ask how much you paid."
+"I think he'll want to know who made it."
 
 He laughed.
 

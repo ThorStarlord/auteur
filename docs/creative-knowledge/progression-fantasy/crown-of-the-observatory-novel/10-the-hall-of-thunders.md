@@ -74,9 +74,7 @@ He was not certain that it was a very nice smile.
 
 Iven had arranged rooms for the new visitors in a house overlooking the lower lift. Saren's steward negotiated the delivery of the cases and then took the junior scholars to the archive office. Saren came to the guest house that afternoon to work with Eri.
 
-Ruan had been looking forward to hearing him describe the great exhibition.
-
-Instead, the two began to argue about a sentence.
+Eri suspected Ruan had been looking forward to hearing him describe the great exhibition. She had been looking forward to something else: the original thunder record. Saren had hardly sat down before they began to argue about a sentence.
 
 The original observation book lay open beneath the window. Eri had placed her new notebook beside it. Saren had his school's copied statement of the older field work.
 
@@ -96,7 +94,7 @@ She laid out the copied legend from Osa's library. He read it. He asked about th
 
 Eri answered. When she was uncertain, she said so.
 
-Ruan looked at the empty bowl on the table. He could not understand how anybody could spend this much time on a single sentence when the man who had held the whole dueling court was actually sitting in the room.
+Ruan was looking at the empty bowl on the table. Eri recognized the expression. He wanted to hear about the court; she wanted to know where the observation had actually been made.
 
 At last Saren nodded.
 

@@ -190,7 +190,7 @@ He was standing inside the hall.
 
 The white sphere was above him.
 
-He could see its reflection on the curve of the silver, broken into dozens of moving lines. The field was his. He had come from the Lantern Coast in a little shared cabin, carrying a copied key and the ordinary tool his father had given him, and he had established his own sky inside the Broken Heaven.
+He could see its reflection on the curve of the silver, broken into dozens of moving lines. The field was his. He had come from the Lantern Coast in a little shared cabin, with the ordinary tool his father had given him. He had found the copied pattern here, in the library of the keepers. Now he had established his own sky inside the Broken Heaven.
 
 Then the first phase began to change.
 

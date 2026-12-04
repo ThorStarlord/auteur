@@ -93,4 +93,4 @@ The three short manuscripts above now have substantially revised literary realiz
 
 ## 2026-12-04 — Expanded Book III manuscript
 
-[The Crown of the Observatory — expanded novel manuscript](crown-of-the-observatory-novel/README.md) contains the six fully drafted chapters of Part One, Northward. It follows the existing twenty-chapter treatment and preserves the separate short specimen. The remaining fourteen chapters are prospective. See the manuscript index for the exact continuation standing and new working decisions; this is authored research, not a connected runtime result.
+[The Crown of the Observatory — expanded novel manuscript](crown-of-the-observatory-novel/README.md) contains the fourteen fully drafted chapters of Parts One and Two, Northward and The People of Heaven. It follows the existing twenty-chapter treatment and preserves the separate short specimen. Part Three (chapters 15–20) remains prospective. See the manuscript index for the exact continuation standing and new working decisions; this is authored research, not a connected runtime result.

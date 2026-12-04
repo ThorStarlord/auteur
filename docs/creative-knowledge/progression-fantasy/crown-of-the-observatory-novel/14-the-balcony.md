@@ -340,7 +340,7 @@ He stood beside her.
 
 He had seen the great fields of the mainland, the immense ring suspended above the sea, Saren's violet branches spreading over the lower landing. Yet he liked looking at this lamp very much.
 
-Aya touched the glass after it had cooled, and put the case away.
+Aya put out the lamp, waited until the glass had cooled, and put the case away.
 
 "I want it on the counter," she said.
 
@@ -422,7 +422,7 @@ She squeezed his hand, then let go.
 
 The bells sounded the next observation shift.
 
-Across the ring, the white sphere was turning in the dark tower. Ruan took the copied key back into his room and set it beside the failed attempt's record. Aya went downstairs to finish the letter to her sister.
+Across the ring, the white sphere was turning in the dark tower. Ruan took the copied key back into his room and set it beside the failed attempt's record. Aya went downstairs to put the letter and its enclosures in the envelope for the morning courier.
 
 Neither of them had the thing they had come north to obtain.
 
