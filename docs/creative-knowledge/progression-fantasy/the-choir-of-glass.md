@@ -1,332 +1,426 @@
 # The Choir of Glass
 
-A complete short working undertaking in Book III of *The Seventh Slot*, after the Frost Harbor fifth-circle milestone and Arden's earlier solo cathedral record. Continues [Treasure Biographies and Adventurer Lives](labyrinth-treasures-and-lives.md) and [Systems and Builds](systems-and-builds.md). The expedition's new objectives, technique and treasures are working fiction, not accepted game rules or a runtime result.
+A complete short working undertaking in Book III of *The Seventh Slot*, after the Frost Harbor fifth-circle milestone and Arden's earlier solo cathedral record. Continues [Treasure Biographies and Adventurer Lives](labyrinth-treasures-and-lives.md) and [Systems and Builds](systems-and-builds.md). Literary revision of the [original short manuscript](https://github.com/ThorStarlord/auteur/blob/806150ef3e400310fd718365b22b17e8f6dacf7d/docs/creative-knowledge/progression-fantasy/the-choir-of-glass.md). The expedition's new objectives, technique and treasures are working fiction, not accepted game rules or a runtime result.
 
 ## I. The plate above the gate
 
-The first thing Arden did when they arrived at the Thorn Cathedral was take Mara to see his name.
+Arden's nose was wrong on the postcard.
 
-It was engraved in a silver plate above the entrance to the competitive hall. The cathedral's previous record holders were listed beside it. A woman selling postcards outside the gate had made a little drawing of Arden running through the final arch, although he maintained that she had given him a much better nose than his own.
+"That's not my nose," he said.
 
-Mara bought three.
+"It's an improvement," Mara told him, and bought three.
 
-"One for your father," she said.
+Above the Thorn Cathedral's competitive entrance, the silver record plate had his actual name, and the actual time he had achieved on the solo course. He stood beneath it, pretending not to pose while Tess made a quick drawing. Mara had heard his account of the final barrier so many times that she could recite it for him. She was still impressed. The plate made her want a record of her own.
 
-"He already has six."
+Then she looked up.
 
-"Then one for mine."
+The cathedral was not so much a building as a forest of glass. Its towers branched from immense black stone trunks, and hundreds of translucent passages caught the sun. Right beneath the highest canopy hung the choir gallery. Mara had seen a picture of it in a retired explorer's stall when she was nine. The picture had shown a little ship flying among engraved stars. She had spent her pocket money on it and kept it long after the corners wore off.
 
-Beyond the entrance to the competition hall, the cathedral rose into the winter light. Its towers were immense translucent shapes, joined by dark branches of stone. Some of the towers had no visible stairs. High above the central court, an ancient choir gallery hung beneath a canopy of colored glass.
+She pulled the picture out of her map case.
 
-Mara had been looking at drawings of that gallery since the first citadel expedition.
+"You're going to get there," said Lio.
 
-An old explorer had reached its lower balcony thirty years earlier. The seasonal upper passages had since reopened, and the Survey House had published a new marked undertaking: chart the upper gallery and return with a verified impression of the old choir seal. The prize was a rare pane of choir glass from the sanctuary's registered collection and a specialist lesson in the cathedral's precision technique. A separate event offered a trophy for the fastest valid paired route through the lower course. Arden intended to enter both events; he particularly wanted the new trophy to stand beside his solo record.
+"Obviously."
 
-They went into the market.
+"Take a look at the price of obviously."
 
-There were stalls selling repaired cathedral lanterns, rolls of colored paper, cakes shaped like little thorns, and expensive old pieces of glass with carefully documented inscriptions. One pane, held upright in a wooden stand, made a room appear full of tiny floating stars when the seller put a light behind it.
+The Survey House's posted undertaking offered choir glass and specialist instruction for completing the upper-gallery survey, with its three residue observations and verified seal impression. Separate from it, the competitive hall had announced a paired lower-course trophy. Arden immediately wanted that as well.
 
-Mara looked at the price.
+Two routes led toward the upper gallery. The shorter aerial route needed the high spiral turn Mara had learned at the first citadel and could now perform with her fifth imprint. It still required operating the final reflected target, or taking a slow staffed lever route before its closing time. The internal route was longer and contained two target gates. It included shorter lifts that she could manage with Gale and an ordinary prepared anchor.
 
-Then she looked at the prize list again.
+Mara ran a finger along the printed routes.
 
-Tess, who had come to arrange several commissions, followed her gaze.
+Arden tapped the internal one. "I can do the targets."
 
-"Choir glass is very beautiful," she said. "Don't confuse it with the frost-glass lens. We haven't established what it does to the Eye, if anything."
+"I want to learn them."
 
-"I know."
+"Fine. But you could keep your aerial mark and let me reflect the pellets."
 
-"You want it anyway."
+"I could."
 
-"Very much."
+He knew her well enough not to pursue that answer.
 
-Lio bought a cake and pointed at the upper-gallery chart.
+The prize cabinet stood in a separate sanctuary room. A keeper allowed them to see the available collection without opening the locked doors. A pane with the pattern of a ship among stars stood in the last compartment. Light ran across it as the keeper turned his lamp.
 
-"Which route?"
+Mara put both hands against the cabinet's wooden frame.
 
-There were two recorded approaches. The aerial approach required a short spiraling turn around a prepared high anchor, a maneuver Mara could now perform with her fifth imprint. It passed directly to a lower landing; the next section led through an ordinary raised stair toward the choir seal. The alternate approach followed a long internal passage with two locked gates. Both used marked reflective target mechanisms. The second target could be operated from an accessible chamber on the internal route; on the aerial approach it stood behind an angled screen. A capable projectile reflector could complete that target without walking the long passage.
+"That one."
 
-There was also a staffed nonmagical lever route from the lower landing. It was slow, and during the declared phase would close before a group that had started the aerial shortcut could necessarily reach the upper gallery. The posted route map and time windows made the choice legible in advance. No hidden requirement was going to appear after they entered.
+Tess looked at the maker's tag. "No enhancement recorded."
 
-Mara opened her sigil book.
+"I didn't ask."
 
-Five circles.
+"You were about to ask."
 
-Gale Lift. Sundial Anchor. Lantern Eye. Return Bell. The aerial imprint.
+"I was going to ask how much."
 
-She would have liked another circle.
+"You earn it."
+
+Mara looked again at the ship in its golden sky.
+
+Five circles. Her book was full. Gale Lift, Sundial Anchor, Lantern Eye, Return Bell and the aerial imprint she loved.
+
+She wanted a sixth so badly it made her teeth hurt.
 
 ## II. The art of sending a little thing very far
 
-The cathedral had an ordinary practice sanctuary where an explorer could learn the elementary Mirror Volley imprint by completing a marked basic exercise. It did not confer the mastery prize or change the slot count.
+The practice pellet hit the side of the receiving tray, bounced into the catch net and fell to the floor.
 
-Arden had learned his reflection operation years earlier. He showed Mara the practice room.
+"Your timing," Arden said.
 
-A staff-operated launcher sent a lightweight moving practice pellet down a guarded channel. A reflective surface stood at an angle to the path. The exercise was to turn the moving pellet once into the marked target within the allowed force and trajectory. The imprint did not create the pellet or stop it in midair and redirect it later. The sanctuary supplied the practice apparatus, and the expedition's target stations used the same kind of launcher.
+"Thank you, Champion."
 
-Mara practiced over the course of several days. At first she missed the target by a considerable distance. Then the pellet struck the edge, and then one afternoon it struck the center.
+"You're welcome."
 
-The instructor certified the basic exercise. A new learned mark appeared in her book.
+The cathedral's elementary Mirror Volley exercise used a guarded launcher, a marked reflection panel and an approved lightweight pellet. The instructor let Mara try another one. She had to take an already moving projectile and reflect it once, at a useful angle. No amount of wanting it to arrive would help after it had stopped.
 
-She was delighted.
+She missed the next three.
 
-It was not going to fit.
+By the fourth day the red light on the practice target had become her mortal enemy.
 
-Arden peered over her shoulder.
+A little local boy finished his own elementary exercise at the neighboring station. His father clapped. Mara congratulated him with enormous dignity, then went back to her own target.
 
-"Take out the Bell."
+She learned the movement. Not the idea of it; she had understood the idea on the first morning. She learned the instant when the moving pellet arrived at the panel and the short, particular pull with which her new operation could send it into a different path.
 
-"No."
+The next pellet sang across the tray.
 
-"You have the route staff."
+Green.
 
-"I like being able to signal them myself."
+She threw up both arms.
 
-The Return Bell could send a signal to a sanctuary's established receiver. It did not transport an explorer anywhere. The upper-gallery undertaking passed through several chambers where the official receiver was within its declared reach, and the route plan allowed a signal for a licensed escort if the passage remained accessible. Mara liked the ability for reasons that were not simply numerical.
+The instructor looked at the next target. "And again."
 
-She could leave the Lantern Eye behind, but the survey required recognizing seasonal residue at three old passage marks. She could leave the aerial imprint behind and still use Gale Lift and Sundial Anchor for the shorter supported rises she already knew. She could not do the high spiral turn without the fifth aerial operation.
+Green.
 
-At the sanctuary's change desk, she made the decision.
+When the sanctuary certified the elementary exercise, the Mirror Volley imprint appeared among her learned marks, a tiny bright angle. She couldn't equip six things just because she knew six.
 
-She moved the aerial mark into the learned collection.
+The change desk was a miserable place.
 
-Mirror Volley went into the fifth circle.
+She could remove the Bell. Arden said so immediately. But the sanctuary signal mattered to her on a route whose receiver was within the declared range, and she wanted to have that operation herself. She could remove the Eye, except that the survey was precisely the kind of work for which she had trained it. She could remove Gale or the Anchor and give up the short rises entirely.
 
-"That hurts," she said.
+Or she could remove the beautiful aerial turn.
 
-"Try having four," Arden replied.
+Mara remembered the first time she had made that turn above the harbor: the way the world had rolled gently around her while she stayed upright, the whole wonderful impression that the sky was hers to walk through.
 
-They went to the practice yard. Mara confirmed that the new loadout could perform the shorter ascent and the basic reflection sequence, within her actual Gale output and remaining charge. She missed her aerial turn. She also liked being able to send the little pellet exactly where she intended.
+She tapped the aerial mark.
 
-On the night before the undertaking, they went to the market together. Lio ordered hot soup. Arden bought a new strap for his material case. Tess examined the straps on Mara's gear and took away a cracked fitting to replace it.
+It slipped into the learned collection.
 
-Mara watched the lights on the choir gallery.
+The little angle slid into her fifth circle.
 
-"Next time," she told the tower, "I'm bringing the aerial one."
+"Congratulations," said Arden.
 
-## III. A legitimate defeat
+"I hate everything."
 
-Arden and Mara entered the lower paired event first.
-
-The route was not the upper-gallery survey. It was a short competitive course with identical timing rules for every pair: operate one reflective target, open the first barrier by meeting its declared force threshold, pass the timed movable gate, survive the declared impact mechanism and cross the terminal line. A separately issued light practice shield could be used by contestants who had no Bastion imprint. All equipment and carried stock were declared.
-
-Mara had expected them to do rather well.
-
-For the first two sections they did. Her reflection was clean, and Arden's direct strike opened the first barrier so quickly that she laughed aloud.
-
-At the timed movable gate they had practiced the order in which the two would cross, but she entered the exchange late. The gate was open only during the declared part of its cycle. They waited through another cycle, then Arden used Bastion at the impact section.
-
-The pair that followed them did not.
-
-When the results were posted, Arden and Mara were third.
-
-The winners, two local specialists, had completed the entire course under the same published rule. They stood on the platform with the silver trophy between them.
-
-Arden looked at the time board.
-
-"We could have had that."
+"Want to see what it can do?"
 
 "Yes."
 
-He was silent for a moment.
+At the yard she checked her loaded Gale output on the shorter supported rise with the Anchor active, then practiced the new reflection. Her usual five-circle combination had been her first great personal build. This one was different. She wanted to know its possibilities before she had to rely on it. Arden's reflection was stronger and more practiced; having a second person who knew the operation gave the party another option, not an increase in their total reserves or a promise of victory.
 
-"Next year."
+That evening Tess replaced a cracked fitting on Mara's harness. She turned the old brass piece over in her hand.
 
-He did not say that their third place proved they were secretly better explorers. Mara did not tell him that trophies didn't matter. They had wanted this one.
+"Keep this?"
 
-Afterward the winners came over to discuss the course. One of them was a cheerful woman named **Nessa Pell**, who had spent three years practicing the cathedral's moving-gate timings. She told them that her first year she had finished sixth.
+"Yes."
 
-Arden wanted to know precisely how they had handled the last gate. Nessa showed him her notes.
+"You can't use it."
 
-Mara bought herself another cake.
+"I know."
 
-In the afternoon she took the newly acquired Mirror Volley mark back to the practice room, because she was still enjoying it.
+Tess put it in the little cloth bag that held Mara's first citadel souvenir.
 
-The upper-gallery undertaking was two days away.
+Mara closed the bag.
+
+Tomorrow was the paired event.
+
+## III. A legitimate defeat
+
+The first pair ran through the terminal line in a roar of applause.
+
+Mara bounced on her heels. Arden had gone very still. He always did that before a competition.
+
+One reflective target, one force barrier, a timed movable gate, the impact station, the finish. Same course for every pair. Approved stock and declared equipment. A light practice shield was available to those without Bastion. The moving gate followed a published cycle; if they missed its open interval, they would have to wait.
+
+The bell sounded.
+
+Mara ran.
+
+The first pellet came out of the channel. She caught its passage at the reflection panel, made the short pull, heard the receiving target sing.
+
+Arden was already at the barrier. A thorn from his carried stock struck the certified plate with a gorgeous, resounding crack.
+
+Green.
+
+They ran side by side into the gate section.
+
+"Now!" Arden shouted.
+
+She went half a step too late.
+
+The gate swept shut in front of her.
+
+"Oh, NO."
+
+Arden stopped beside her. The spectators had seen the whole thing. One of the officials called the interval.
+
+They stood there, neither speaking, while the gate completed its cycle.
+
+Then it opened.
+
+They flew through. At the impact station Arden's Bastion took the declared blow; Mara passed the line beside him under the event's permitted protection arrangement. They finished with an excellent time, except for the time they had spent watching a perfectly ordinary gate close.
+
+Third.
+
+Arden read the result twice.
+
+The winners, Nessa Pell and her partner, stood with the trophy between them. The light caught the cup's rim.
+
+"That should have been ours," Arden said.
+
+Mara swallowed. "My timing."
+
+"Yes."
+
+He was angry. She was angry too. She had made a real mistake, and what it had cost them was standing on a platform ten paces away. For a while she wanted him to tell her it didn't matter. She was glad, afterward, that he hadn't.
+
+Nessa came down from the platform carrying the cup.
+
+"Good barrier strike," she told Arden.
+
+"Good gate."
+
+She grinned. "I've been running that gate since I was thirteen."
+
+"I noticed."
+
+She showed them the mark on the floor that she used to judge the cycle. Arden was still looking at it when the officials began taking the apparatus down.
+
+Mara went to the reflection room. She had done her new operation well. She had also lost a competition she wanted to win. Neither fact canceled the other.
+
+She practiced until the instructor turned out the light.
 
 ## IV. The slow stairs
 
-They entered the upper route with Lio and an appointed local route keeper.
+The cathedral's inner passage opened on a shaft so deep that the air below the landing appeared blue.
 
-Tess remained in the market; she had a fitting commission of her own. Arden came because the glass gallery was something he wanted to see. His active set remained Iron Orchard, Mirror Volley, Bastion and Reserve Flare. Lio carried his established seasonal-route build. Their declared charge and carried stock were enough for the planned outward and return journey with a margin. The marked sanctuary stops offered replenishment according to posted conditions, not a free reset whenever the story needed one.
+Lio had a chart. Arden had his four familiar imprints and his material case. Mara had the swapped five-circle build. The assigned route keeper, Deren, had the opening windows, the approved equipment, and an extremely irritating habit of describing every spectacular thing as "the next landing."
 
-The first passage was a black corridor whose walls held the residue of hundreds of old seasonal changes. Through the Lantern Eye, Mara could see the faint marks: blue near the floor, silver at a high arch, an old green signature behind a repaired panel. Her frost-glass lens had been made for cold mist, not arbitrary enhancement. In this dry hall the ordinary Eye was sufficient. She put the lens back in its case.
+The expedition's outward and return resources had been planned before they left the sanctuary. The staffed routes and replenishment stations had their own posted conditions. Deren's instructions were simple: complete the three residue observations and the seal impression within the window, then return by a known route. If conditions exceeded the plan they could turn back. No pane of choir glass was worth being stranded between two phases.
 
-At the first landing they registered the initial survey mark.
+At the first passage mark, Mara raised Lantern Eye.
 
-Then the passage opened into a vast shaft.
+Light rippled down the black wall. There were old blue traces near the floor and one bright green residue behind a repaired panel. The dry air gave the ordinary Eye all the contrast she needed, so Tess's special frost-glass lens stayed wrapped in its case.
 
-Far above them the upper balcony hung against the glass ceiling.
+She sketched the green mark. Deren recorded it.
 
-A pair of aerial explorers were preparing to rise. Their guide had inspected the high anchor. One of them held a narrow golden field around her shoulders. Mara recognized the movement.
+Then they stepped out into the shaft.
 
-She wanted to watch.
+A pair of aerial explorers were waiting at the high anchor. Mara recognized the golden line in the first explorer's book.
 
-The explorer rose in a controlled spiral. At the upper bend the aerial mark flashed, her body turned, and she settled on the high landing. Her companion followed. They still had the second target to operate or the slower lever route to follow; reaching the balcony was a real advantage, not automatic completion of the survey.
+"Oh," she said.
 
-Mara looked at her book.
+The explorer rose. At the bend she turned in a beautiful spiral beneath the stone branch, the golden mark holding the movement steady. Her companion followed. They settled at the high landing and disappeared into the upper passage.
 
-She could not make that turn today.
+Mara watched with a feeling almost like homesickness.
 
-"Are you going to stand here all morning?" Arden asked.
+She could have been there.
 
-"Just another moment."
+"Come on," Lio said. "You can be miserable on the stairs."
 
-She watched the second explorer land.
+The stairs curled through the old organ tower. Wind moaned through enormous silver pipes as they climbed. Some of the passages were only visible at particular phases; Deren pointed out where the known opening would change behind them. At the second residue mark Lio spotted a trace before Mara did. Her Eye confirmed its signature, and they added it to the survey.
 
-Then she turned toward the inner stairs.
+Arden used Mirror Volley at the first target station. The pellet shot into the switch and the gate rattled up. He closed his book with that insufferable little snap of his.
 
-The internal passage was magnificent in a different way. It curved around the inside of the cathedral's old organ tower. Through narrow windows they could see colored light moving across the central court. In one little room an ancient musician's bench stood beneath a row of pipes. Lio found an old seasonal residue mark on the far wall; Mara verified it through her Eye and the keeper added the record to the survey.
+"Show-off."
 
-At the first target station Arden operated the launcher and used Mirror Volley. The moving pellet reflected once and struck the marked target. The gate opened. He checked the spent charge and they continued.
+"Yes."
 
-The next passage had a low broken bridge.
+Beyond the gate the walking surface was interrupted by a narrow gap. Deren showed them the prepared anchor across it and the secured crossing line in his equipment case. The higher spiral wasn't needed here. Mara had demonstrated the supported lift for her actual carried mass in the yard.
 
-Mara inspected the prepared anchor. The gap was within the tested Gale Lift conditions for her carried weight; the larger aerial turn was not necessary. She used Sundial Anchor to arrest unwanted rotation and rose to the opposite landing. From there she sent the ordinary secured crossing line back to the party. The keeper's equipment and inspected path allowed the others to cross without pretending that Mara could lift all of them.
+She inspected the anchor and made the pairing.
 
-At the next window she could see the market far below.
+Gale rose beneath her. She stepped into the air.
 
-"Look at that," she called.
+The wind caught the loose end of her coat. Her body began to turn, and the Sundial Anchor held it steady. For a few heartbeats she was hanging in the blue depth of the shaft. Above her were the stained glass towers; beneath her the organ pipes dropped into darkness.
 
-Arden came over.
+She laughed.
 
-From that height the towers looked like enormous colored leaves. Sunlight moved through them in bands.
+The opposite ledge came up to meet her boots. She lowered herself and sent the secured crossing line back. Deren inspected the attachment before the rest followed by the ordinary supported crossing arrangement. She could lift herself and the gear she had brought; that did not mean she could carry the whole party.
 
-"I'd buy a house here," he said.
+Arden arrived last.
 
-"Can you afford a house here?"
+"See?" he said.
 
-"No."
+"See what?"
 
-They stood there a little longer.
+"You still look pleased with yourself."
+
+She looked down into the shaft.
+
+She was.
 
 ## V. The little silver thorn
 
-The second target chamber lay inside a gallery of old glass carvings.
+The second target chamber had a view straight through the cathedral's upper arch. On the other side of the glass, the choir gallery hung beneath its canopy, so close that Mara could see the pale rim of its old seal.
 
-The mechanism was a guarded launcher, two fixed panels and a narrow marked target. The posted operation required one reflection. An ordinary direct strike from the chamber could not reach the recessed switch; the keeper showed them the approved projectile trajectory and the bounds of the target apparatus. It was a different object from the lower course's direct terminal barrier.
+A guarded launcher stood in the corner. Two fixed panels surrounded the receiving switch. The approved course required one reflection of a moving pellet into the recessed target during its opening interval. There was no line for an ordinary direct strike from this chamber. Deren checked the permitted force and the posted cycle.
 
-Arden offered to perform it.
+Arden took a step forward.
 
-"I want to try," Mara said.
+Mara caught his sleeve.
 
-"All right."
+"Mine."
 
-The first pellet missed.
+He stopped.
 
-She examined the trajectory marker. At the practice station the target had been much wider. Here the moving pellet passed the reflection panel while the receiving gate was open for a declared interval.
+The first pellet missed the receiving target by the width of a finger. She heard it strike the catch tray.
 
-She waited for the next approved attempt.
+"Again?"
 
-When the pellet crossed the marker, she applied the single reflection at the angle she had practiced.
+Deren checked the next interval and the remaining charge.
 
-The pellet struck the switch.
+"One more before we reassess."
 
-There was a little silver sound.
+Mara looked at the target. She could feel the competitive hall in her legs, the gate that had closed when she was half a step late. She made herself look at this mechanism instead.
 
-The gate opened.
+The pellet came.
 
-Mara jumped.
+There.
 
-Arden laughed and clapped her on the back.
+She made the short pull.
 
-She had not suddenly become a better reflection specialist than he was. She had learned an operation she had wanted to learn, and she had used it on a real undertaking.
+A silver line crossed the chamber. The switch sang.
 
-Beyond the gate they found the third residue mark. A narrow line of old light ran up the wall and disappeared through a high arch. Lio checked the marked seasonal phase against the keeper's chart. The route was still inside its opening window.
+The receiving gate opened.
 
-At the arch a piece of the ordinary walking surface had been replaced by a temporary inspection platform. The keeper checked the platform's load and condition before the party proceeded. Mara sent a Return Bell test signal to the registered sanctuary receiver; the keeper's instrument recorded the acknowledgement. They had sufficient return resources and an inspected descent. The Bell did not make the journey unnecessary.
+"YES!"
 
-They passed through.
+Arden hit her shoulder with the palm of his hand. Lio shouted something that echoed through the organ pipes.
+
+They crossed. There was the final residue mark, a fine thread of amber running up the arch. Mara held the Eye on it long enough to distinguish it from a current trace, and Deren noted the three observations against the known route.
+
+The wind began to change.
+
+Lio looked at the clock on his chart.
+
+"The later phase."
+
+Ahead of them the walkway had been replaced with an inspected temporary platform. Below, the light in the shaft was changing from blue to gold. Deren confirmed the platform's condition and the remaining opening margin. Mara sent her Return Bell signal to the sanctuary's registered receiver. The keeper's instrument flashed acknowledgement. It was good to know they could call the route staff if needed; the Bell could not take them home.
+
+The party had a verified descent and enough remaining reserve. They passed across.
+
+At the top of the arch, Mara could hear a sound like hundreds of tiny bells.
+
+The glass canopy was moving in the wind.
 
 ## VI. The choir
 
-The upper gallery was quiet.
+She had always imagined the choir gallery as a room.
 
-Above them the glass canopy spread like the inside of a flower. There were hundreds of panes, each with a different engraving. When the sunlight moved, the shadows beneath them became shapes: birds, branches, boats, towers and unfamiliar stars.
+It was the sky.
 
-Mara stood in the middle of the gallery.
+Glass leaves curved over them in every direction, and the light that came through them broke into birds, towers, sailing ships and stars. A golden fleet drifted across the floor as the sun moved. High above the gallery, an engraved moon turned a narrow white face toward the sea.
 
-For years she had seen little pictures of it.
+Mara stood beneath it.
 
-None of the pictures had shown the light moving over the floor.
+"I've seen this," she said.
 
-At the far end the choir seal was set into a stone table. The keeper made the authorized impression; Mara recorded the three residue observations and the actual route sequence. Arden sketched the glass ceiling for his father. Lio studied the light on the old seasonal marks, then sat on the edge of a bench and ate the last of his cake.
+Arden glanced at her.
 
-The two aerial explorers arrived from the other passage a little later. They had taken the staffed lever route when their second target proved beyond their particular loadouts. They had completed the same published survey and reached the gallery inside the allowable window, although they had enjoyed a different journey. Their success did not take Mara's completion away.
+"Where?"
 
-They all stayed as long as the keeper's declared departure margin permitted.
+She took out the worn picture.
 
-On the return path Mara was tired. Her reflection practice had used some of the reserve they had brought. She checked the remaining charge against the next ascent, used the lower supported descent rather than attempt the high turn she no longer had active, and returned through the inspected route with the others.
+The artist had drawn the ship incorrectly. The artist had simplified the stars. The artist had not known how the glass actually changed with the light.
 
-The sanctuary recorded the completed undertaking and accepted the verified survey impressions.
+She was so delighted she could scarcely speak.
 
-The reward keeper opened a long cabinet.
+Deren brought them to the stone table with the choir seal. Mara watched him make the authorized impression and checked the three recorded residue observations against her own map. The old route belonged to the cathedral's history. Her copy would be a small new part of it.
 
-Inside stood a number of choir-glass panes from the documented reserve collection.
+The two aerial explorers arrived from the upper passage a little later. They had reached the high landing quickly, but had taken the staffed lever route to deal with the second target; it was still open when they reached it. One of them carried a beautiful illustrated survey book. She and Mara compared the routes. They had each seen places the other had missed.
 
-Mara chose one with tiny stars and a drawing of a ship rising between them.
+The other explorer asked if Mara could make the high turn.
 
-The keeper wrapped it carefully.
+"Usually."
 
-"And the precision lesson," he said.
+"Then why didn't you?"
 
-She looked up.
+Mara showed her the little angle in the fifth circle.
 
-The lesson was a specialist technique for reading the moving projectile's alignment and controlling the timing of the existing Mirror Volley reflection. It did not create a sixth slot or a second reflection. She would need practice before she could use it at the harder challenge settings. She could learn it now and decide later whether to keep the underlying imprint active.
+"Oh," said the explorer. "I want that one."
 
-"Can I begin tomorrow?"
+Mara laughed.
 
-"Of course."
+She wanted both.
 
-Arden was looking at the glass pane.
+They stayed until Deren announced the departure margin. The return was tiring. At the last supported rise Mara checked her remaining charge, looked once at the high route and chose the ordinary descent. She could not wish the aerial operation back into her active book. She could change it later, at the sanctuary.
 
-"That's rather nice."
+When the survey keeper accepted the verified impression and the three observations, Mara nearly forgot the prize because she wanted to look at the finished route chart.
 
-"Isn't it?"
+Then the keeper unlocked the glass cabinet.
+
+There it was.
+
+The ship among the stars.
+
+She chose it.
+
+"And the precision lesson," the keeper said.
+
+She almost forgot to breathe. The lesson refined the timing and alignment of the existing single reflection on moving projectiles. It would take practice. It did not add another active circle, and she would have to choose when to equip the imprint again.
+
+"Tomorrow?"
+
+"Tomorrow."
+
+Arden looked at her pane.
+
+"That's a good ship."
+
+She hugged him, and he made a very unnecessary noise about the fragile glass between them.
 
 ## VII. An object in a room
 
-The next week Tess made a small standing frame for the pane.
+Tess made a small standing frame for the choir glass. No enchantment. No auxiliary operation. She chose the wood carefully, tested the fitting and left the maker's original inscription visible.
 
-She did not enchant it. The glass was valuable as an authenticated piece of the cathedral's artistic tradition. It was beautiful under a window lamp. Mara liked it exactly as it was.
+Mara paid her.
 
-At the sanctuary she returned Mirror Volley to her learned collection and placed the aerial imprint back in the fifth circle.
+At the sanctuary, she moved Mirror Volley into the learned collection and restored the aerial mark. The new reflection was hers; the specialist lesson had begun, and she could continue practicing it in the proper place. She had not forgotten anything by changing the active set.
 
-She stood looking at the marks for a moment.
+Her first high turn in the practice shaft felt like coming home.
 
-The new technique and imprint were still hers. She could choose them again for a later undertaking. But she had missed her familiar aerial movement, and the next expedition would take her toward Summer Below.
+She went to find Arden.
 
-Arden was practicing for another competition. Lio had bought a copy of the upper-gallery chart and was discussing a possible guided visit under the local keeper's rules. Tess's new commission was a set of lightweight fittings for a collector's exploration case. Each had something to do after the journey ended.
+He was already trying the gate timing again, with Nessa's note folded beside the yard clock.
 
-Mara took the glass home.
+"Next year," he said.
 
-Her cousin Perr came to see it.
+"Next year," Mara agreed.
 
-"That's the gallery?"
+Lio had bought a registered copy of the upper chart and was discussing a guided visit with the local keepers. Tess was looking at her next commissioned fitting, a lighter arrangement for a collector's exploration case.
 
-"No. That's a ship."
+Mara took the pane home.
 
-"I know that's a ship."
+Perr, her cousin, came into the room while she was setting it on the shelf. She showed him Arden's sketch and her own marked map.
 
-She unfolded the sketch Arden had made and the verified survey chart.
+"Can I make a model of it?"
 
-"That's the gallery."
+"You'll get the towers wrong."
 
-Perr put the two pictures beside one another.
+"Then show me how they looked."
 
-"I could make a model of that."
+She told him. She stood on the chair to demonstrate how the gallery hung beneath the highest canopy, and he made her climb down before she knocked the new glass off its frame.
 
-"I thought you might."
+When he had gone, she put the little worn picture beside the finished pane.
 
-She set the pane on the shelf beside her first citadel model and the little winter-harbor chart.
+She turned on the lamp.
 
-In the evening the lamp came on behind it.
+Golden stars appeared on the wall. A ship sailed silently through them.
 
-The ship appeared to float in a field of small golden stars.
+For most of her childhood she had looked at the picture and wondered if the gallery was real.
 
-Mara lay on her bed and looked at it for a long time.
-
-She had been there.
+Now she could remember the wind in the glass.
 
 ---
 
@@ -334,4 +428,4 @@ She had been there.
 
 The seven-chapter undertaking preserves Mara's five-circle award and familiar build. A separately learned basic Mirror Volley mark replaces the aerial imprint for a declared undertaking; the resulting absence changes the route and is not erased by an unearned sixth slot. The imprint operates on an already moving practice or target pellet and reflects it once. The later precision lesson refines that same operation and requires further practice. The original aerial imprint remains learned and is reequipped at a sanctuary. Gale Lift, Sundial Anchor, Lantern Eye and Return Bell keep their established bounds.
 
-The earlier Arden solo record stands. His paired-event defeat with Mara is a separate, legitimate comparison, and their completed survey is not a consolation award from that event. The glass prize is an authenticated artistic object rather than a forced stat upgrade; its ownership and later display are explicit. Neither six nor seven slots have been earned, and the expedition does not establish measured game balance. The new challenge and technique are fictional proposals. This is a direct-authored short manuscript, not a full adventure novel, independent reader assessment or native Auteur execution.
+The earlier Arden solo record stands. His paired-event defeat with Mara is a separate, legitimate comparison, and their completed survey is not a consolation award from that event. The glass prize is an authenticated artistic object rather than a forced stat upgrade; its ownership and later display are explicit. Neither six nor seven slots have been earned, and the expedition does not establish measured game balance. The new challenge and technique, Mara's childhood picture, Deren's role and the expanded competitive and interpersonal scenes are fictional proposals. The loadout choice is intentionally personal as well as practical: Arden's existing reflection makes keeping the aerial operation a viable alternative, but Mara wants the new operation and route herself. No claim is made that her choice is universally optimal. This is a direct-authored short manuscript, not a full adventure novel, independent reader assessment or native Auteur execution.
