@@ -108,13 +108,13 @@ Mara watched the lights on the choir gallery.
 
 Arden and Mara entered the lower paired event first.
 
-The route was not the upper-gallery survey. It was a short competitive course with identical timing rules for every pair: operate one reflective target, pass through the movable gate, survive the declared impact mechanism and cross the terminal line. A separately issued light practice shield could be used by contestants who had no Bastion imprint. All equipment and carried stock were declared.
+The route was not the upper-gallery survey. It was a short competitive course with identical timing rules for every pair: operate one reflective target, open the first barrier by meeting its declared force threshold, pass the timed movable gate, survive the declared impact mechanism and cross the terminal line. A separately issued light practice shield could be used by contestants who had no Bastion imprint. All equipment and carried stock were declared.
 
 Mara had expected them to do rather well.
 
-For the first two sections they did. Her reflection was clean, and Arden's direct terminal strike opened the first gate so quickly that she laughed aloud.
+For the first two sections they did. Her reflection was clean, and Arden's direct strike opened the first barrier so quickly that she laughed aloud.
 
-At the impact section he used Bastion. They had practiced the order in which the two would cross, but she entered the last exchange late. The gate was open only during the declared part of its cycle. They waited through another cycle.
+At the timed movable gate they had practiced the order in which the two would cross, but she entered the exchange late. The gate was open only during the declared part of its cycle. They waited through another cycle, then Arden used Bastion at the impact section.
 
 The pair that followed them did not.
 

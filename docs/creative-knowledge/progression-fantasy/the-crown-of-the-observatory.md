@@ -248,7 +248,7 @@ He lowered the field and returned to the platform before the next interval. He w
 
 At the keeper pool he practiced the transition with the third loop held independently. Then he practiced while keeping the other two loops active. The old pattern required more control than the Jade Rain field. He developed reserve through the compatible sites, acquired more refined material at an agreed price, and trained the operation under the smaller apparatus.
 
-The improvement came slowly, then all at once.
+He began to recognize the moment when the old pattern required a change.
 
 He was standing in the pool room one afternoon when he moved the violet phase forward, held it through the narrow interval and let the silver layer change with it.
 

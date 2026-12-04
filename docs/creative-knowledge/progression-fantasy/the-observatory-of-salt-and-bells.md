@@ -256,7 +256,7 @@ It was the closest she had ever come to the city.
 
 ## V. The returning door
 
-The next morning they checked the charged return arrangement and reopened the connection between the two installed frames. The builder's crew would dismantle the upper temporary frame after the students returned. No recovered historical key had been used to open an unverified route.
+Before dusk they checked the charged return arrangement and reopened the connection between the two installed frames. The builder's crew would dismantle the upper temporary frame after the students returned. No recovered historical key had been used to open an unverified route.
 
 Sorrel helped carry the copies down to the inn.
 
@@ -270,9 +270,9 @@ Miren looked at the drawing.
 
 Jessa marked it in her notebook.
 
-At the inn they ate salt peaches and bread with yellow butter. Miren's daughter brought a tray of little glazed lamps. Sorrel bought a blue one. Ren bought a white one that looked exactly like the old observation tower.
+That evening at the inn they ate salt peaches and bread with yellow butter. Miren's daughter brought a tray of little glazed lamps. Sorrel bought a blue one. Ren bought a white one that looked exactly like the old observation tower.
 
-They took the ferry in the afternoon.
+The next afternoon they took the ferry.
 
 On the carriage road, Sorrel opened her notebook.
 

@@ -76,3 +76,13 @@ These are reusable creative reference materials, not registered runtime Pack res
 - [The Labyrinth: treasure biographies and adventurer lives](labyrinth-treasures-and-lives.md): four developed biographies, actual acquisition and ownership distinctions, build horizons and Arden's record fragment.
 
 See [construction review](extraordinary-worlds-construction-review.md) for scope, continuity and the separate connected-qualification boundary. All new material is direct-authored working fiction/reference, not accepted canon or a runtime result.
+
+## 2026-12-04 — Extraordinary narrative experiences
+
+Three complete short working undertakings exercise the existing specialist knowledge through distinct creative experiences:
+
+- [The Crown of the Observatory](the-crown-of-the-observatory.md): Book III cultivation expedition, a magnificent personal field accomplishment, historical discovery and independent careers.
+- [The Observatory of Salt and Bells](the-observatory-of-salt-and-bells.md): Term 3 academy expedition, a bounded historical discovery and actual limited gate practice.
+- [The Choir of Glass](the-choir-of-glass.md): Book III dungeon undertaking, actual loadout tradeoffs, competition, survey and a beautiful treasure.
+
+See [construction review](extraordinary-narrative-experiences-review.md) for source continuity, artistic limitations and connected-product reentry. These are direct-authored working fiction, not accepted canon or observed native Auteur output.
