@@ -180,7 +180,156 @@ He looked at her. She pointed at the nearly empty gauge.
 
 He went down to the harbor, furious and delighted. The pattern was real. So was the difficulty. For the first time since Jade Rain he could see a particular thing he wanted his cultivation to become, something more than the same shield made larger.
 
-## IV. The gallery woman
+## IV. The house of the thunder master
+
+On the sixth morning of their practice, a second mainland vessel entered the harbor under the banner of the Hall of Thunders.
+
+Ruan went down to the quay.
+
+The cultivator who stepped ashore wore a long violet coat. He was perhaps ten years older than Ruan. A delicate black inscription ran around the wrist of each glove, and when he handed his travel papers to Iven, little threads of light moved along the cuffs.
+
+Ruan recognized him from a painted advertisement for one of the capital exhibitions.
+
+Jun Saren.
+
+Tal's disciple had been famous before Ruan entered the inner terraces. At the winter exhibition three years before, Saren had held a storm field over the whole of the dueling court while the other masters stood beneath it. Ruan had not seen that performance; he had spent several months looking at a cheap engraving of it.
+
+Saren was followed by two junior scholars and a keeper courier. He greeted Eri with unmistakable familiarity.
+
+"Your father said you might already have the outer measurements."
+
+"I do."
+
+"He asked me to bring the original thunder record."
+
+"Did you bring it?"
+
+He gave her a sealed leather case.
+
+"Is this your companion?" he asked.
+
+"Ruan Sen. Three circuits, the Jade Rain result."
+
+Saren looked him over.
+
+"Ah. The little shield."
+
+Ruan had the peculiar sensation of wanting to laugh and punch a wall at the same time.
+
+Saren had come to investigate an entirely different pattern in the old summer diagrams. The Hall of Thunders wanted a copy of an inscription associated with its own lost branch. Iven had arranged a visit to the lower ring's instrument archive. It was a lawful survey of a place the keeper families already used, not an expedition to seize an unowned treasure.
+
+Ruan asked whether he could come.
+
+Saren looked at the keeper courier.
+
+"If they have room."
+
+The courier did.
+
+They descended the next afternoon by the public harbor lift, an old carriage with a newly fitted assembly. Ruan stood beside Saren as the broken ring rose away above them. Beneath it hung an entire district of suspended green terraces. At the bottom landing a woman with a tray of ceramic cups was waiting for the lift to carry her goods uphill.
+
+The lower market was made of bridges.
+
+Its houses stood on the surviving segments of a great instrument ring, linked by narrow stone passages and licensed moving platforms. Ruan could see the sea through holes in the old metalwork. He bought a little brass ornament shaped like a falling star. Saren bought a weather chart from a woman who described its maker as a better scholar than any of the mainland visitors.
+
+"She is probably right," said Saren.
+
+At the instrument archive, the courier introduced them to its keeper, an old woman called Yara. The Hall of Thunders inscription lay on a broken section of an observation plate, protected in a cabinet of dark wood.
+
+Saren examined it without touching it.
+
+"May I light the marks?"
+
+Yara nodded.
+
+Violet light ran across the plate.
+
+The inscription answered.
+
+A pattern of branching lines rose above its surface, so fine that Ruan initially mistook it for smoke. Saren held the pattern steady with a minuscule operation of his own field, spending no more of his reserve than a man might spend lighting a lamp. The plate's response did not give him an unknown technique; he was applying something he already knew to read the existing work.
+
+Yara brought out the copy ledger.
+
+Saren studied one line that changed direction near the broken edge.
+
+"That's not the hand we thought it was."
+
+Eri moved beside him.
+
+"Your father's?"
+
+"No. Older."
+
+For an hour the two worked in the pleasant darkness of the archive. They recovered enough of the inscription to distinguish the old thunder branch's form from its later mainland copies, though not enough to reconstruct a complete technique. Saren paid the keeper's copying fee. Yara promised to send an authorized rubbing to the Hall when she next prepared the plates.
+
+On the way back to the lift, a storm passed over the lower ring.
+
+The wind came across the sea in a great white sheet. The keeper courier led them toward a prepared shelter. The marketplace's permanent windbreak was being maintained by two local cultivators, but the short passage between its edge and the lift's closed gate lay outside their cover.
+
+Saren stopped.
+
+"Here," he said.
+
+He set his feet on a dry stone mark beside the shelter. The inscriptions at his wrists glowed.
+
+His field rose.
+
+It was nothing like Ruan's. Dark violet branches extended outward in an immense shallow curve, and the driving air parted along them. The curve reached beyond the passage and sheltered the lift landing for the interval the courier needed to close its exposed shutters. Saren had prepared no new anchor, borrowed no reserve from anyone. It was his own trained operation under these local conditions.
+
+The marketplace could still be heard beyond the field. Below them the white sea flashed.
+
+Ruan stood in the shelter and stared.
+
+He could make a little sky around his body. He could not do this.
+
+The courier brought the last traveler inside and signaled clear. Saren let the field collapse. The group waited in the permanent shelter until the storm had passed and the lift operator reopened the route.
+
+"How long did it take you?" Ruan asked him.
+
+"To learn what?"
+
+"That."
+
+Saren looked at the sky.
+
+"Long enough."
+
+He smiled, but Ruan did not.
+
+"How much larger could you make it?"
+
+"Not much under that wind. On the court, considerably."
+
+"Have you tried the storm hall?"
+
+"Not with your combination. The changes there are quite inconvenient."
+
+Ruan looked at him.
+
+"Then I shall try it."
+
+"Of course you will."
+
+Saren was looking down at the brass star Ruan had bought. He turned it over in Ruan's hand, read the maker's mark, and pointed to a house on the ring.
+
+"That family makes good fittings. My first pair of inscription gloves came from their shop."
+
+He handed it back.
+
+"Come to the eastern domain after your expedition. There's an exhibition next summer. If you can hold your field through both changes, I'll be interested to see what you do on a court."
+
+He said it without ceremony and went to join Eri by the lift.
+
+Ruan put the star in his pocket.
+
+He was angry about the little shield.
+
+He wanted the invitation.
+
+Above the market, the last of the storm was moving away through the broken ring. Saren had done nothing to diminish his desire to hold the hall. He had made the desire larger.
+
+
+## V. The gallery woman
 
 Aya's first offer was refused before she had finished making it.
 
@@ -276,7 +425,7 @@ She said it lightly, but he understood she had no intention of arranging her lif
 
 The first storm window was tomorrow.
 
-## V. The white tower
+## VI. The white tower
 
 The hall had been built to contain a piece of the sky.
 
@@ -340,7 +489,7 @@ He took her hand for a moment.
 
 "Watch."
 
-## VI. The crown
+## VII. The crown
 
 The first sky came down like a waterfall.
 
@@ -416,7 +565,7 @@ He bowed very deeply to her, with a splendid sweep of his black coat.
 
 She took his arm.
 
-## VII. Two things brought home
+## VIII. Two things brought home
 
 Eri brought home a new set of measurements. The keepers kept the original disks and the local observations, with a copy of Ruan's field record. The survey vessel returned by its licensed route, carrying the three-sky copies, the agreed consignment lens and a record of a newly documented quiet-period approach toward the higher ring. That approach would require its own survey before another expedition. Ruan's feat had not repaired the Broken Heaven or explained the ancient disaster.
 
@@ -460,6 +609,6 @@ But for a little while he stood there with her.
 
 ## Standing and continuity
 
-This seven-chapter working manuscript completes the bounded observatory expedition. Actual ship transport, finite stores, keeper authority, copied signatures, practiced phase transitions, compatible recharge and a prepared retreat underpin the witnessed personal field achievement. Ruan's earlier ascent and Jade Rain results remain distinct; he is not a sovereign or automatically a Firmament practitioner. Tal's historical northern crossing and Mei's later Meridian undertaking remain separate.
+This eight-chapter working manuscript completes the bounded observatory expedition. Actual ship transport, finite stores, keeper authority, copied signatures, practiced phase transitions, compatible recharge and a prepared retreat underpin the witnessed personal field achievement. Ruan's earlier ascent and Jade Rain results remain distinct; he is not a sovereign or automatically a Firmament practitioner. Tal's historical northern crossing and Mei's later Meridian undertaking remain separate. Jun Saren's lower-ring windbreak is a distinct, greater-reach accomplishment under different conditions; the proposed future exhibition invitation is not a competitive result, a rank award or a political succession decision.
 
 The historical discovery identifies evidence of arranged sky-substance seasons without claiming the cause of the break. Aya completes a business undertaking; Eri's scholarly record and the keepers' ownership are distinct. A tentative romantic gesture is selected as an original working proposal, not author acceptance. The field test is fictional and not quantitatively simulated. The compressed manuscript is not a full novel, a reader study, or a product run.
