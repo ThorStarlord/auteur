@@ -1,0 +1,58 @@
+# Progression Fantasy — Deep Creative Domain Expertise
+
+**Status:** First retained specialist reference increment, selected by the owner on 2026-12-04 after the Artistic Accomplishment Frontier exploration. Direct authored research and construction, not runtime or independent artistic qualification.
+
+Start with [the reference v0.1](reference-v0.1.md). It is intended for selective use by the active authoring agent as an explicit source of reusable craft knowledge. It does not require the author to change a Story Vision, accept a genre commitment, or administer new machinery.
+
+## Retained work
+
+| Resource | Actual scope |
+| --- | --- |
+| [Specialist reference v0.1](reference-v0.1.md) | Source-bounded genre distinctions, contrasting artistic traditions, seven deep craft subjects, concrete repertoire, disagreement and failure cases. |
+| [The Bearing Crown](the-bearing-crown.md) | Original twelve-Book progression architecture with the first three Books developed in greater detail, six named principal characters, explicit fictional mechanics, cumulative threads and prospective later Books. |
+| [The First Span](the-first-span.md) | Complete original short-story-scale opening arc: admiration, genuine capacity development, learned precision, a direct public victory and enjoyment of accomplishment. |
+| [Specialist consultations](specialist-consultations.md) | Three concrete worked applications across professional practice, an unambiguous cultivation power threshold and adjacent craft progression; three original prose fragments. |
+
+The selected commission combines becoming powerful, becoming exceptional and discovering new worthwhile accomplishments. It deliberately permits decisive triumph, a desire for status, ordinary affection, real competition and significant magnitude growth. The fiction is not subject to a universal rule requiring collaborative, ambivalent or restrained resolution.
+
+## Domain exploration and choice
+
+The focused divergence considered spectacular ascent, fair comparative mastery, deliberate system exploration, relative improvement, adjacent craft-and-participation narratives, and renewed aspiration. The reference distinguishes capacity, technique, fluency, perception, judgment, status, access, career and legacy without redefining all change as progression fantasy. We chose a mastery-centered heroic construction because it exercises multiple attractions without making them all mandatory. The direct salt-court power victory and spellwright fragments retain meaningful rival approaches. No assertion of genre coverage completeness.
+
+The comparative work uses primary author craft essays and official/publisher descriptions, with one secondary synopsis. It does not claim to have read the complete novels or measured reader preferences. Source links and limitations are in the reference. Further actual close reading, with lawful access and specific craft questions, would deepen the resource more than a generic literature inventory.
+
+## Coverage against inspected Pack frontier
+
+Source baseline: canonical main at `b2f71016e04d11a37a8559008c8d56e59538cc24`; this branch is based on independent documentation PR #677 at `79c1ab7ff100011e79f9140be7aad759f83ff522`. The draft Pack frontier is [#674](https://github.com/ThorStarlord/auteur/pull/674) at `1c437b2480a848d9261d7b10b5816f2069009875`, #675 at `109ef78cc9b81aeea2f0577e21145ed177fa11b2`, and #676 at `a11c8448c4ea9a498e60d2a5f7d277785d5c11d9`. Those branches remain separate.
+
+| Existing knowledge (inspected draft) | What to retain | More specific development in this resource |
+| --- | --- | --- |
+| [Fantasy v0.2.0](https://github.com/ThorStarlord/auteur/blob/1c437b2480a848d9261d7b10b5816f2069009875/src/auteur/genre_packs/data/fantasy/0.2.0.yaml), profile `progression_fantasy`, engines `capability_frontier`, `competitive_mastery`, revision `frontier_counterfactual` | Capability opens actions, specialization, transfer, renewal; broad fantasy remains useful. | Explicit capacity versus technique versus fluency distinctions; meaningful non-overlapping power thresholds, singular triumph, apprenticeship to public accomplishment to vocation; extended concrete repertoire. |
+| [Competence Delight](https://github.com/ThorStarlord/auteur/blob/109ef78cc9b81aeea2f0577e21145ed177fa11b2/src/auteur/story_design_packs/data/competence_delight/0.1.0.yaml) | Calibrated perception, practiced execution, expanded repertoire, restraint and particular excellence. | A biography of mastery: desire, first limit, distinct acquired abilities, reader recognition of the old feat and a public comparative payoff. Do not equate restraint with superior artistic value. |
+| [Reader Anticipation](https://github.com/ThorStarlord/auteur/blob/109ef78cc9b81aeea2f0577e21145ed177fa11b2/src/auteur/story_design_packs/data/reader_anticipation/0.1.0.yaml) | Reader knowledge and character knowledge are distinct; developing repertoire supports anticipation. | Repeated benchmarks and increasing appreciation of the same feat, from apprentice observation to performance. |
+| [Reciprocal Expertise](https://github.com/ThorStarlord/auteur/blob/109ef78cc9b81aeea2f0577e21145ed177fa11b2/src/auteur/story_design_packs/data/reciprocal_expertise/0.1.0.yaml) | Distinct forms of expertise and changing dependency, learning and rivalry. | Direct same-standard comparison with a clear winner and noncompulsory ongoing reciprocity; actual power asymmetry need not be repaired. |
+
+Overlap is expected. The new resource is a situated elaboration, not proof that every distinction is absent from previous Packs or from model knowledge. Its particular value is the combination of discrimination, worked constructions, counterexamples and sustained artistic context.
+
+## Representation and integration decision
+
+Choose the specialist reference collection first. It provides retained, directly readable knowledge and actual artistic materials without forcing new runtime selection semantics or new Pack kinds. Link from the existing Genre Packs guide. An active coding agent can consult a specific relevant section and specimen while working in Auteur; this is document-level, agent-native availability, **not** a new Studio selection or native request-context feature. The consultations are direct same-agent worked applications, not isolated tests of reference effect.
+
+Alternatives considered:
+
+- Expand Fantasy v0.2.0 in place: rejected because immutable resource versions must not change.
+- Append a specialist profile to a new Fantasy version: plausible but automatically supplying unrelated broad fantasy knowledge would not deliver selective deep consultation.
+- Add a new explicitly selectable specialist Genre Pack in the existing envelope: plausible next reversible integration when a concrete product journey warrants it. The current draft registry and context builder use an explicit allowlist, supported versions and a 60,000-byte context ceiling. Existing tests assume both 0.1.0 and 0.2.0 for the five resources and include a historical 40,000-byte default triple bound. Registering a new ID has real selection/validation/packet-size implications; it is not just adding a YAML file. No such registration or test changes made.
+- Add new retrieval, Pack schema or specialist-agent system: not warranted by this work.
+
+The previous four-condition study's reported negative breadth result remains relevant. This work addresses a different ambition and does not refute that result. Its evidence and limitations are preserved in [Artistic Accomplishment Frontier](../../research/2026-12-04-auteur-artistic-accomplishment-frontier.md).
+
+## Construction review and next boundary
+
+Direct review identified a need to distinguish a four-block static rating from starting/braking force and to specify identical trial equipment. The fiction and architecture now establish a standardized starting assist and trained peak reserve. The trial is vertical, not unstated lateral motion. The Book III planned contest uses one published technical comparison rather than changing its rule for the protagonist. These are authored consistency checks, not engineering simulation, independent literary judgment or full continuity qualification.
+
+The resource supports direct use; it is still an initial depth increment. Books II–III are developed architectures, Books IV–XII prospective, and only the opening short story is complete. No native Auteur journey, application tests, independent reader study or matched model comparison occurred. Local GitHub DNS resolution failed during this session; the GitHub connector supplied source and remote commits. No merge or release is implied.
+
+A natural next creative responsibility is to develop a substantial Book II undertaking (not another trial) through a genuine Auteur journey if a connected checkout permits it, using this reference only where relevant. Examine whether the specialist material helps the author actually construct the professional world, changed capability and satisfying completed bridge. If existing context is sufficient, preserve the reference without inventing a runtime subsystem. If actual use reveals a concrete selection or knowledge-access problem, compare a bounded resource integration against direct consultation. Continue independently meaningful creative work without pretending the product was exercised.
+
+The current increment fulfills focused divergence, initial depth, limited source-grounded comparison, substantial authored architecture and opening realization, specialist reference/repertoire and source coverage inspection. It does not complete the whole ambition of exceptional mastery of the genre or all future Books.
