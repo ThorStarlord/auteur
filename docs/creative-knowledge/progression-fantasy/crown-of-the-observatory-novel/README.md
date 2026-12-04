@@ -34,7 +34,10 @@ Part Two is drafted in full at the selected expanded chapter depth.
 15. [The house of phases](15-the-house-of-phases.md)
 16. [The price of the second attempt](16-the-price-of-the-second-attempt.md)
 
-Chapters 17–20 remain prospective at expanded prose depth.
+17. [Before the white tower](17-before-the-white-tower.md)
+18. [The crown](18-the-crown.md)
+
+Chapters 19–20 remain prospective at expanded prose depth.
 
 ## Continuation at the end of chapter 6
 
@@ -87,6 +90,14 @@ The voyage timing, silver marks, ship and crew, collector terms, household detai
 - Aya's freight case and auction arrangements are progressing; she negotiated compatible stock for Ruan as an independent expert, without contributing to his cultivation field or accepting his financing. The consignment has not sold. The tower model is held temporarily, not purchased; the green lamp is being made.
 - Ruan and Aya's affection has continued without a settled future commitment. The full hall's conditions, withdrawal rule and separate observer protection remain unchanged.
 
+## Continuation at the end of chapter 18
+
+- Ruan completed the declared storm-hall undertaking: all three measurement positions, maintained breadth through both phase changes and the entire measured interval, controlled release and return. Voss's fixed record and Eri's separate observations support the result within its declared conditions. The observers' platform did not supply his field. His learned phase operation and developed finite reserve made the result possible; he has not become a sovereign or acquired Saren's greater-reach windbreak. The first failed attempt remains part of his actual record.
+- Saren departed with his separate scholarly inquiry; his card remains a conditional introduction to an exhibition steward. Sera has requested the later record. Osa requests a drawing of Ruan's operation for the local archive. No exhibition berth, rank, or further competitive outcome is acquired.
+- Eri's manuscript carries her name and attributed source records. The preliminary archive copy is prepared; the final hall observation will be added separately. A documented exterior quiet-period approach toward the higher ring is a future survey lead, not unrestricted access or a solved historical catastrophe.
+- Doss's lens has been inspected, packed and entrusted to Aya under the signed consignment; it awaits loading in the keeper store. Lissa's finished green lamp has been delivered and paid for separately; her further design commission is her own. Neither lens sale nor gallery lease has occurred.
+- The last two chapters must realize actual return passage, family responses, Karel's contracted viewing before the open auction, payment and settlement on the agreed terms, Aya's independent lease, Eri's deposit and the future-facing close. The tower model remains reserved, not yet purchased.
+
 ## Standing
 
-The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The eight chapters of Part Two are now drafted: they realize the library, consignment negotiation, early practice, senior encounter, lower-ring demonstration, bell restoration, first hall failure and balcony. Part Three has begun with sustained practice and the selection of the final prepared window. Four chapters remain. No storm-hall victory or sale has yet been realized in this expanded sequence. The source biographies and treatment are reference commitments; later chapter events remain proposals.
+The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The eight chapters of Part Two are now drafted: they realize the library, consignment negotiation, early practice, senior encounter, lower-ring demonstration, bell restoration, first hall failure and balcony. Part Three has realized the sustained practice, final prepared window, anticipation and witnessed storm-hall victory. The return voyage and gallery resolution remain to be drafted. No consignment sale has yet occurred in this expanded sequence. The source biographies and treatment are reference commitments; later chapter events remain proposals.
