@@ -31,7 +31,10 @@ Part Two is drafted in full at the selected expanded chapter depth.
 
 ## Part Three — Holding a sky
 
-Chapters 15–20 remain prospective at expanded prose depth.
+15. [The house of phases](15-the-house-of-phases.md)
+16. [The price of the second attempt](16-the-price-of-the-second-attempt.md)
+
+Chapters 17–20 remain prospective at expanded prose depth.
 
 ## Continuation at the end of chapter 6
 
@@ -76,6 +79,14 @@ The voyage timing, silver marks, ship and crew, collector terms, household detai
 - Ruan and Aya have kissed, but made no commitment about the future of their relationship or their careers. Their disagreement about financing her gallery remains meaningful: Ruan's proposed contribution was conditional future money, not a present ability to fund it. Aya explicitly rejected having his resources determine the origin of her professional accomplishment. Her auction obligations and the intended return sailing continue to constrain the expedition independently of his ambition.
 - The remaining weeks are available for bounded further practice, subject to actual compatible supplies, approved sessions and observation windows. Neither an extension nor a successful second attempt is promised.
 
+## Continuation at the end of chapter 16
+
+- After recovery from the first attempt, Ruan spent three weeks developing the separate violet movement, combining it with silver, then amber, distinguishing the first and shorter second transition and practicing both at small breadth. The larger sequence initially failed from sustained draw. Compatible pool refinement and paid/exchanged documented stock increased actual developed reserve capacity; efficient return to the steady operation reduced unnecessary draw. He completed the full-width, two-transition, full-duration controlled practice sequence on the keeper apparatus with a measured reserve margin. This is readiness evidence, not the actual hall result or a guarantee.
+- Sula's return date is fixed; the last suitable hall window before sailing is selected. A later passage is neither assured nor affordable together with an extended stay and practice on Ruan's remaining funds. He chooses the prepared second attempt, with no third attempt promised.
+- Eri obtained new present-day observations at the identified support, distinguishing them from the missing historical readings; her current work does not resolve the catastrophe.
+- Aya's freight case and auction arrangements are progressing; she negotiated compatible stock for Ruan as an independent expert, without contributing to his cultivation field or accepting his financing. The consignment has not sold. The tower model is held temporarily, not purchased; the green lamp is being made.
+- Ruan and Aya's affection has continued without a settled future commitment. The full hall's conditions, withdrawal rule and separate observer protection remain unchanged.
+
 ## Standing
 
-The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The eight chapters of Part Two are now drafted: they realize the library, consignment negotiation, early practice, senior encounter, lower-ring demonstration, bell restoration, first hall failure and balcony. The expanded manuscript remains incomplete until the six chapters of Part Three are realized. No storm-hall victory or sale has yet been realized in this expanded sequence. The source biographies and treatment are reference commitments; later chapter events remain proposals.
+The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The eight chapters of Part Two are now drafted: they realize the library, consignment negotiation, early practice, senior encounter, lower-ring demonstration, bell restoration, first hall failure and balcony. Part Three has begun with sustained practice and the selection of the final prepared window. Four chapters remain. No storm-hall victory or sale has yet been realized in this expanded sequence. The source biographies and treatment are reference commitments; later chapter events remain proposals.
