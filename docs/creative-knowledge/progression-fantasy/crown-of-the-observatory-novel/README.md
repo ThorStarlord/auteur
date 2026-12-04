@@ -18,7 +18,10 @@ Part One is drafted in full at the selected expanded chapter depth. Read the seq
 7. [Winter on glass](07-winter-on-glass.md)
 8. [A woman with sixty-four lenses](08-a-woman-with-sixty-four-lenses.md)
 
-Chapters 9–20 remain prospective at expanded prose depth.
+9. [The first crack](09-the-first-crack.md)
+10. [The Hall of Thunders](10-the-hall-of-thunders.md)
+
+Chapters 11–20 remain prospective at expanded prose depth.
 
 ## Continuation at the end of chapter 6
 
@@ -39,6 +42,13 @@ The voyage timing, silver marks, ship and crew, collector terms, household detai
 - Doss's offered lens has a source-supported summer attribution from household receipt/inventory, comparative marks and a limited documented light examination by Lissa and Marek. The lens remains in Doss's custody pending household review, signed consignment and harbor registration; Aya has a proposed floor and commission, not a sale or completed transfer. Karel retains the contracted viewing opportunity; Bel has no exclusive right. The shared Wen reserve remains untouched.
 - Doss, Marek, the family particulars and the proposed consignment terms are working creative choices. Lissa's paid inspection work is not the bell commission.
 
+## Continuation at the end of chapter 10
+
+- Tam's ordinary silver recovery exercise and knowledge of the receiving frame helped Ruan locate the local variation; they do not supply a hall-width solution. Ruan can repeat the separate vacant violet movement at the smaller practice setting, but silver still fails in every combined attempt at the declared practice width. The larger historical arrangement is a multi-station plan, not an acquired personal field method.
+- Ruan purchased a low-cost ceramic flying-fish ornament and a modest paper tracing, not the expensive engraved plan or tower model. His blue glass and Ren's holder remain with him.
+- Eri received Tal's old notes and certified register copies from Jun Saren. She and Saren have distinguished attribution from institutional publication; there is no finalized joint publication or transfer of her survey. Her inquiries with the other keeper houses have supplied repair records and a location lead, not a resolution of the catastrophe.
+- Saren is investigating a distinct historical thunder inscription. He takes Ruan's repeated separate violet operation seriously but does not consider him an interesting court opponent yet. The lower-ring appointment and ordinary lift permission are arranged. Neither the thunder fragment nor the later demonstration or exhibition invitation has yet occurred.
+
 ## Standing
 
-The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The first two chapters of Part Two extend the manuscript through the library and the consignment negotiation. The larger artistic development remains incomplete: the sustained practice, senior encounter, bell repair, first failure, balcony, second attempt and homecoming remain prospective. No cultivation victory or sale has been realized. The source biographies and treatment are reference commitments; later chapter events remain proposals.
+The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The first four chapters of Part Two extend the manuscript through the library, consignment negotiation, sustained practice and Saren's arrival. The larger artistic development remains incomplete: the lower ring, bell repair, first hall failure, balcony, second attempt and homecoming remain prospective. No cultivation victory or sale has been realized. The source biographies and treatment are reference commitments; later chapter events remain proposals.
