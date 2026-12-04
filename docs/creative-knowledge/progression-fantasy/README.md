@@ -90,3 +90,7 @@ See [construction review](extraordinary-narrative-experiences-review.md) for sou
 ## 2026-12-04 — Literary differentiation and expanded Book construction
 
 The three short manuscripts above now have substantially revised literary realizations. Original versions are retained at [PR #681's exact head](https://github.com/ThorStarlord/auteur/tree/806150ef3e400310fd718365b22b17e8f6dacf7d/docs/creative-knowledge/progression-fantasy/). The cultivation manuscript also includes a new chapter with a senior-master encounter. [The expanded twenty-chapter Book III treatment](the-crown-of-the-observatory-expanded-book.md) develops a prospective novel-scale construction, not a completed novel. See [literary differentiation review](literary-differentiation-review.md) for the paired scene judgments, continuity and qualification boundaries. No independent artistic effect or native product qualification is claimed.
+
+## 2026-12-04 — Expanded Book III manuscript
+
+[The Crown of the Observatory — expanded novel manuscript](crown-of-the-observatory-novel/README.md) contains the six fully drafted chapters of Part One, Northward. It follows the existing twenty-chapter treatment and preserves the separate short specimen. The remaining fourteen chapters are prospective. See the manuscript index for the exact continuation standing and new working decisions; this is authored research, not a connected runtime result.

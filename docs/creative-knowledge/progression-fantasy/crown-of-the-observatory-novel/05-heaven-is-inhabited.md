@@ -236,7 +236,7 @@ At the next stall a white-haired merchant was selling fragments of early instrum
 
 They walked on.
 
-At the edge of the market, someone called Iven's name. The young woman who had sold the lamps was coming up the passage carrying a wooden tray. Iven went to meet her.
+At the edge of the market, someone called Iven's name. The young woman from the lamp stall was coming up the passage carrying a wooden tray. Iven went to meet her.
 
 "This is my daughter," she told them. "Lissa."
 

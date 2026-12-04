@@ -1,6 +1,6 @@
 # Chapter 3 — A country at sea
 
-The first thing Eri noticed about Ruan Sen was that he was unhappy to be told to wait.
+The first thing Eri noticed about Ruan Sen that morning was that he was unhappy to be told to wait.
 
 He was waiting at the lower gangway when she boarded, wearing his beautiful black coat and holding a little package from his mother. The second thing she noticed was that he had no idea where the survey passengers were supposed to go.
 

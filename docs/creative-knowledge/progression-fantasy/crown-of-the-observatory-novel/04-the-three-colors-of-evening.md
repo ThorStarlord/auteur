@@ -2,7 +2,7 @@
 
 The northern pool was warmer than the sea.
 
-Ruan discovered this with immense relief. He had spent seven days on the *Black Tern* learning that the northern climate did not care whether a man had recently accomplished something marvelous at the White Mirror Pavilion. At night he slept under two blankets. In the morning the wind found every gap in his handsome coat.
+Ruan discovered this with immense relief. By his seventh day aboard the *Black Tern*, he had learned that the northern climate did not care whether a man had recently accomplished something marvelous at the White Mirror Pavilion. At night he slept under two blankets. In the morning the wind found every gap in his handsome coat.
 
 The harbor at the last supply station had been built around a crescent of black rock. A narrow spring issued from a crack near its center and ran through a chain of pale stone basins, whose waters carried the three substances recognized by the keeper's refinement house. The lower pools were reserved for public use. Farther up, behind the refinement sheds, the station maintained a practice court with observation marks in its stonework.
 
@@ -176,11 +176,11 @@ At the top of the stairs Aya was waiting for him. She wore the string of white b
 
 "Did you have an extraordinary day?" she asked.
 
-"Two good transitions, one bad transition. I bought some stock."
+"One good transition. The other still refuses to behave. I bought some stock."
 
-"One bad transition twice?"
+"How many times did you try the other one?"
 
-"Yes."
+"Three."
 
 She laughed.
 
