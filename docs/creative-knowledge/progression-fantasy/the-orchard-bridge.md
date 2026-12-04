@@ -4,7 +4,7 @@ Book II of [The Bearing Crown](the-bearing-crown.md), following [The First Span]
 
 ## 1. A room over the river
 
-On the first morning in her new room Iria could see a basket of peaches floating past her window.
+On the first morning in her new room Iria could see a basket of spring greens floating past her window.
 
 The basket hung beneath a rope trolley that ran along the cliff. A woman on the next balcony was drawing it toward her with a hook. Somewhere under the balconies the river made a tremendous white noise. The terraces above it were pale with blossom. Iria could smell the bread from the kitchen downstairs and wet leaves from the gardens, and she thought that she had been exceptionally clever to become a bridge bearer.
 
