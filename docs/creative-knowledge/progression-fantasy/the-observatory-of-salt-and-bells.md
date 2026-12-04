@@ -1,322 +1,342 @@
 # The Observatory of Salt and Bells
 
-A complete short working undertaking during Term 3 of *The Academy at the Edge of Everywhere*, following [the Seven Rooms exhibition](three-extraordinary-careers.md) and the [Cobalt Stair visit](twelve-doors-academic-lives.md). Original prospective fiction; the discovery does not complete Sorrel's six-term search or establish a connection to the blue capital.
+A complete short working undertaking during Term 3 of *The Academy at the Edge of Everywhere*, following [the Seven Rooms exhibition](three-extraordinary-careers.md) and the [Cobalt Stair visit](twelve-doors-academic-lives.md). Literary revision of the [original short manuscript](https://github.com/ThorStarlord/auteur/blob/806150ef3e400310fd718365b22b17e8f6dacf7d/docs/creative-knowledge/progression-fantasy/the-observatory-of-salt-and-bells.md). Original prospective fiction; the discovery does not complete Sorrel's six-term search or establish a connection to the blue capital.
 
 ## I. A holiday that counts as school
 
-On the last day of the spring term, the academy smelled of orange flowers and damp stone.
+Sorrel had a theory that all the most important things at the academy happened while one was supposed to be doing something else.
 
-Sorrel was sitting on the steps of the Noon Market with her shoes off, eating an orange ice. Across the courtyard Kio was demonstrating a rapid exchange between two prepared frames for a group of first-year students. Each time he closed one doorway the students applauded before the next opened. He looked very pleased with himself.
+She was supposed to be returning a book to the library when the letter came. Instead she was on the steps of the Noon Market, eating an orange ice and trying to draw the blue city from memory, although it was difficult to draw from memory a place she had never seen.
 
-Ren appeared with an enormous leather case.
+Ren's shadow fell across the page.
 
-"We've got the letter."
+"Twenty-seven," he said.
 
-Sorrel nearly dropped her ice.
+"Twenty-seven what?"
 
-The curator of the Cobalt Stair had sent a formal introduction to the salt observatory's archive. A retired gatewright, **Miren Doss**, still looked after a small building beside the abandoned observation works. In a catalogue copied before the old network's closure, Ren had found a possible reference to the signature they had distinguished on the blue tile.
+"An entry in the old observatory index. The curator has written. We can see the original plates."
 
-He spread the letter over his knees.
+She had imagined receiving this news in one of the academy's high reading rooms, with a professor there to acknowledge the importance of the moment. As it was, she had orange syrup running down her wrist.
 
-"We can consult the original route records."
+"Can we go?"
 
-"Can we go inside?"
+"Professor Ione says the three of us can have a week."
 
-"She says the outer rooms are still standing."
+"Three?"
 
-"Can we go inside?"
+"Jessa. She's been asking about the coastal frame house."
 
-"Yes, probably."
+Sorrel embraced him, rather stickily.
 
-Sorrel ate the rest of her ice in one mouthful.
+Ren put down the leather case he was carrying. "You can hug me again after you've washed your hands."
 
-They were allowed a week for the journey. Professor Ione agreed to supervise the excursion with a local gatewright at the destination. Jessa wanted to come because the observatory had once operated a public coastal route exposed to salt weather. Some of its frame materials might interest her.
+Across the square, Kio was finishing an exchange demonstration. The last door closed to a roar from the children watching. Sorrel waved the letter at him. He bounded over, luminous with victory.
 
-Kio declined.
+"The observatory!" she said. "Come with us."
 
-"The exchange trials start next Tuesday."
+"The silver exchange ribbon is next Tuesday."
 
-"Think of the salt," said Sorrel.
+"We're going to look for a lost city."
 
-"I'm thinking of the trophy."
+"Is the lost city going anywhere on Tuesday?"
 
-He winked at them and went back to his frames.
+"You are a very irritating person."
 
-On the evening before departure Jessa came to Sorrel's room with three folded coats and a list of what everyone had forgotten to pack.
+He grinned. He had the grace to ask to see the letter, and he read it carefully before handing it back.
 
-Ren sat on the floor among his notebooks.
+"Bring me something dreadful from the gift shop."
 
-"Do we need all these?" Jessa asked.
+On the evening before they left, Jessa knocked on Sorrel's door carrying two folded coats. She had a list of the things she intended to examine at the old station: frame supports, drainage, access from the maintenance side. At the bottom, in smaller letters, she had written *peaches*.
+
+"Have you got the return charge allocations?" she asked.
+
+"Ione has."
+
+"Your own compass?"
 
 "Yes."
 
-"Do we need all these books about doors when we're going through a door?"
+"An extra shirt?"
 
-"Especially then."
+"Jessa."
 
-She gave him an extra coat.
+"You may be surprised how often we don't find a lost capital on the first afternoon."
 
-Sorrel pinned the old blue tile in its padded case inside her satchel. She had acquired a Lens Compass and learned to distinguish the recorded signatures under supervised practice. It could measure a known signature, not tell her where in the world a door stood. In her notebook she had drawn the blue city the way she imagined it: a long harbor with blue roofs and tiled balconies.
+Sorrel opened her bag. At the bottom was the little blue tile in its padded box, the object around which her imagination had been gathering for years. It was a lovely, ordinary piece of glazed clay with a chip missing from one corner. The Lens Compass could distinguish a recorded glyph signature; it couldn't conjure a destination from that chip. She knew the distinction quite well by now. Sometimes she wished she didn't.
 
-She knew almost none of the drawing was evidence.
+Ren was in the corridor outside, trying to carry his notebooks and a rolled atlas at the same time.
 
-It was still her favorite page.
+Jessa took the atlas.
+
+Sorrel took his arm.
+
+They went downstairs to supper.
 
 ## II. The white country
 
-They took the scheduled public gate to the clay district and traveled the rest of the way by a local carriage road and a ferry.
+The gate to the clay district opened that morning on a smell of wet earth.
 
-The observatory stood on a peninsula that rose from a white salt lagoon. Long stone causeways divided the water into shining rectangles. Each rectangle was a different color: pale blue, green, rose and silver. On the distant rocks stood the bells the observatory had once used to announce public departures.
+A potter was waiting with a trolley of empty baskets; she came through just as they went out. Sorrel looked back. Between the blue pillars she could see the market she had left, the little striped awning where the orange-ice man was setting out his cups. Then the departure keeper closed the connection.
 
-Their host, Miren, met them at the ferry landing.
+Beyond the gate the road followed a river through clay hills. They traveled by carriage and then by the ordinary ferry to the observatory peninsula. Professor Ione fell asleep against the window. Ren pointed out old ceramics on the roofs until Jessa informed him that roofs would continue to exist when they arrived.
 
-She was an elderly woman in yellow boots, with a collection of keys on a long chain. The observatory's last public service had closed before Sorrel was born. Miren's family now kept a little inn and preserved the outer records. Her daughter made ceramic lamps for the market.
+It was a very good journey.
 
-"Everyone thinks we live on a dead network," Miren said. "We've got a perfectly good road, a ferry twice a day and the finest salt peaches in the country."
+The salt pans appeared first as immense squares of palest pink, like washed paint on an artist's palette. Then the bells. Three of them stood on stone posts beyond the lagoon, each with a different patina on its bronze surface. The middle bell was a great green thing that Sorrel immediately wanted to hear.
 
-The peaches were astonishing. Jessa bought six.
+Their hostess, Miren Doss, wore yellow boots. Her family kept a small inn and cared for the observatory's surviving archive. She introduced her daughter, who made blue and white lamps for the local market, and a cat named Ticket who had never in his life gone through a magical gate.
 
-After lunch Miren took them to the old frame house. Three great sockets remained in the wall. A fourth had been filled with white brick.
+"Students always want the tower first," Miren said. "The tower will be there after lunch. The peaches won't."
 
-Ren went quiet.
+The peaches tasted faintly of flowers.
 
-"Look at the material."
+Afterward, Miren unlocked the old frame house. The three surviving sockets in its wall were dark blue. Sorrel set down her bag with such haste that Ren caught it before it fell.
 
-The sockets were glazed with a dark blue ceramic. Sorrel took the tile out of its case. It looked almost exactly like the glaze on the second socket.
+The tile and the glazed socket looked almost identical.
 
-She lifted the Lens Compass.
+She took out the Lens Compass, calibrated it against the familiar reference and waited. A thin mark appeared at the edge of the glass. She looked at the tile again.
 
-The signature was different.
+Different.
 
-"Oh," she said.
+Ren did not say anything. He opened his notebook and placed a drawing of the Cobalt Stair fragment beside the two readings.
 
-Ren smiled rather apologetically.
+"Well," she said.
 
-"That's what we came to find out."
+"Blue is a color," he said gently.
 
-Miren pointed to a low building on the far side of the salt pond. Its roof was red, its walls patched in several places.
+"Yes, thank you, I know."
 
-"The route archive. We moved the books there after the western gallery flooded. There are still a few original plates in the old tower."
+Miren was looking at her with an understanding expression.
 
-Jessa wanted to see the frame supports. Ione and Miren explained how the glaze and local stone had performed through the old route's seasonal operation. A particular joint had repeatedly failed in salt weather, and the service had been discontinued when its upkeep became too costly. Nobody had sealed every door to conceal a terrible secret.
+"Did you want this place to be something else?"
 
-Jessa made three pages of drawings.
+Sorrel glanced through the doorway at the rose-colored water.
 
-"I want our town station to last longer than this."
+"No. I don't think so."
 
-Miren looked at her.
+Jessa had crouched beside the second socket. A salt stain ran down from one of its old supporting joints. Miren told her about the maintenance bills and the winter the route had been closed. The road and ferry had become more practical; the frame house had gradually stopped being a station. There had been no magnificent curse.
 
-"Then you want to know who has to repair it."
+Jessa asked if she could see the repair workshop.
 
-She took Jessa outside to show her the old maintenance workshop.
+"Of course. My late husband made the fittings for years."
 
-Sorrel followed Ren into the archive.
+Jessa took out her sketchbook. Her grandmother's house lay beyond the winter-coast station; the old carriage road was a miserable journey in the cold. She wanted to build a station that people could use and maintain for a lifetime.
+
+Ione accompanied them. Sorrel and Ren went across the yard to the archive.
+
+There was a bell by its door, a tiny one made of white porcelain. Sorrel rang it. A woman from the inn's kitchen leaned out of the neighboring window and told them that there was absolutely no need to announce their departure.
+
+Ren laughed.
+
+Sorrel rang it again as softly as she could.
 
 ## III. The wrong blue city
 
-The oldest catalogue was so large that it lay on its own table.
+The catalogue lay flat on a broad reading desk. Its margins were filled with small drawings of ships.
 
-Ren and Sorrel worked through the afternoon. The paper contained drawings of old key patterns and separate records of the stations in which they had been found. They checked them against the two signatures distinguished at the Cobalt Stair.
+Ren loved those margins. He read every marginal hand with a kind of tenderness, as if the people who had written in them could still be persuaded to sit at the next desk.
 
-One entry, numbered twenty-seven, matched the second fragment from the cliff archive. Another showed the same narrow mark they had found on Sorrel's tile, but its destination column had been crossed out.
+Sorrel loved the pages that named destinations. She kept coming back to the page that said *twenty-seven*.
 
-The entry named a place called **Seli**, not the famous capital of the old blue kingdom.
+They worked through the afternoon, comparing the old key forms with the two signatures distinguished in the cliff archive. At last Ren pointed to an entry with a narrow second stroke, the mark that matched the fragment from Sorrel's own collection.
 
-Sorrel felt terribly disappointed.
+The destination column had been crossed out.
 
-"Perhaps the name changed."
+Under it, in a different hand: *Seli*.
 
-"Perhaps," said Ren.
+Sorrel stared at the name.
 
-"Perhaps Seli was a district."
+"It isn't the capital."
 
-"Perhaps."
+"No."
 
-She looked at him.
+"It could have been called that before."
 
-"You're going to say that about everything, aren't you?"
+"Possibly."
 
-He sat back.
+"It could have been a district."
 
-"I want it to be the capital too."
+"Possibly."
 
-"Do you?"
+She pushed her chair back.
 
-He turned over the page. There was a delicate little drawing of a landing place with three towers. Beside it was an old note that the terminal had been supplied by an intermediary station, rather than a direct public connection.
+"You could at least let me be pleased for a minute."
 
-"Look at this."
+He lifted his eyes. "I am pleased."
 
-They searched for Seli in the geographical records. Miren remembered her grandmother speaking of a small tile-making island by that name. The current map put the island much nearer than the legendary capital. The old records were not conclusive, but the lead was specific enough to pursue.
+"You're always pleased with the wrong thing."
 
-Sorrel had been imagining a door opening directly onto a great city. Instead she had found an island that might have made some of its tiles, and a route fragment that might have led somewhere else.
+The words came out nastier than she had intended. Ren closed his notebook. For a little while the only sound in the room was the wind moving against the shutters.
 
-She was silent for a while.
+She knew how hard he had worked on the catalogue. She knew there were scholars who had made him look foolish at the academy because he had insisted on separating the two keys when the old index treated them as one. She had been so occupied with what his work might give her that she had not thought to ask what it gave him.
 
-Then Ren took out his notebook.
+He turned the atlas toward her.
 
-"The tower plates were copied by station, not by destination."
+"Look. It doesn't put an end to your city. It gives us a station that somebody actually wrote about."
 
-He pointed to the intermediary station's mark.
+She looked. Three towers stood on a little point of land. The entry named an intermediary that supplied the station; an annotation indicated a further connection that had been recorded separately. Miren, called in from the workshop, remembered her grandmother speaking of Seli as a tile-making island. The current atlas offered a possible location, but not a proof that the ancient name and the current place were identical.
 
-"If one of the original plates survives, we might be able to tell which direction this piece of the network continued."
+Sorrel traced the little towers.
 
-Sorrel looked again at the little drawing of the landing.
+"I'm sorry," she said.
 
-"Do you think the island was beautiful?"
+Ren nodded, and moved his chair nearer hers.
 
-"I expect so."
+"The tower's plates were filed by station, not destination. We might find the other connection there."
 
-She smiled.
+She looked at him. He was smiling now. She liked it terribly when he smiled in that particular way, because he seemed to be seeing something in the books that she hadn't reached yet.
 
-"Then I want to go there too."
+"Do you think Seli was beautiful?"
+
+"I suspect the catalogue would have said if it was especially ugly."
+
+She laughed. The room had grown rather dark. Ren lit the little lamp and they read until the shadows of the shutters lay across the table.
 
 ## IV. The room above the water
 
-The old observation tower stood on a rock beyond the lagoon.
+The tower had a door with a brass handle shaped like a shell.
 
-Its outer stair was intact, but the gallery containing the surviving plates was closed to visitors. Miren had inspected it with the local builder the previous month. The room was stable; the last section of stair was not. The builder had installed an access scaffold for a scheduled maintenance visit the following day.
+The old stair to its upper archive had become unsafe. A builder and Miren were already scheduled to inspect the surviving gallery using a temporary scaffold. At the lower workroom Professor Ione showed Sorrel the short-distance frame they had brought for their planned practice, and Jessa helped set the matching one ready to be carried up by the builder.
 
-Ione would not let Sorrel open a door to an uninspected room simply because she was impatient.
+All morning Sorrel heard footsteps on the scaffold above them. At intervals Miren called down an observation. When the two had reached the gallery, inspected the floor and confirmed that the upper frame could be placed and prepared, Ione gave permission to attempt the little connection.
 
-Instead they waited until the builder and Miren had actually reached the gallery and confirmed the condition of the floor and its old threshold. There was room for a small prepared portable frame near the archive cabinet. A corresponding frame could be assembled in the tower's lower workroom.
+A short doorway. The same kind of faculty Sorrel had trained in the academy, two compatible prepared frames, the outward charge measured and the return charge kept separate with a Return Thread. There were stairs and a scaffold if the opening failed; nobody's life depended on an undergraduate being very excited.
 
-The experiment was modest by the academy's standards. The frames were separated by the height of the tower, both physically installed and verified, using the same declared short-distance key. Ione would supervise the first opening. Sorrel's current faculty was sufficient for the short connection, not a long-distance public route. She had practiced the Anchor Mark and Key Script at the academy. Jessa had reserve for a second planned opening. They set aside distinct outward and return charges, and Sorrel prepared a Return Thread for the return to the lower workroom. The ordinary scaffold and inspected landing remained available; they were not gambling their ability to leave on a single magical connection.
+She had been excited all the same.
 
-Sorrel looked at the frame.
+The last time she had opened a door in class, the doorway had led to a room she knew almost as well as her own. This time she placed the key and saw a room she had never entered.
 
-She thought of the first little personal door she had made at school. She had been so thrilled that she had crossed the room and back until the instructor asked her to stop.
+White curtains moved in the opening.
 
-She placed the key.
+Miren leaned into view on the other side, wearing her yellow boots.
 
-The air in the frame brightened.
+"Well? Are you coming?"
 
-Through it she could see a high window with white curtains and a gray floor.
+Sorrel crossed.
 
-Miren stood on the other side.
+It was absurdly lovely to be upstairs. She stood in the white room looking out over the salt pans, and the ferry on the distant water was smaller than a button. Ren came through behind her, followed by Jessa and Ione. They closed the outward connection after the last crossing.
 
-"Come up, then."
+The room smelled of dry wood and old wool. Someone had stored the surviving plates in a cabinet whose drawers were labeled in a tiny, lovely hand.
 
-Sorrel walked through.
+Miren fetched the key.
 
-She was in a room full of light.
+They found the intermediary plate in the third drawer.
 
-Outside the window, the salt pans stretched away in pink and silver bands. Far below, two people were walking along a narrow causeway. The ferry looked like a toy.
-
-Ren followed her through with his notebooks. The remaining group crossed under Ione's supervision. Once the last person had arrived, Sorrel closed the outward connection, keeping the return charge reserved.
-
-The old room contained a great wooden cabinet. Miren unlocked it.
-
-Inside were flat plates of ceramic and glass, each bearing a small array of engraved lines.
-
-Ren found the plate for the intermediary station.
-
-He laid it on the worktable.
-
-The old engraving included two key forms. One matched the Seli entry. The other continued to a station identified by a little design of three arches.
-
-Sorrel checked the first with the compass and the prepared reference. Then she checked the second, comparing its mark with the surviving blue fragment catalogue. The second was neither of the two signatures distinguished at the Cobalt Stair. It was new to their collection, but the instrument alone did not identify its location.
+The old engraving held two distinct key forms. The first matched the Seli entry. The second carried the mark of a station represented by three arches. The second signature did not match either of the two already distinguished at the Cobalt Stair; the copied catalogue had not preserved it in this form. It was new to their collection, not a location on the compass.
 
 Ren turned the plate over.
 
-On the back, below the maker's mark, was a written name.
+On the back, below the maker's mark, somebody had written a name.
 
-**The Gate of Blue Rain.**
+*The Gate of Blue Rain.*
 
-They stared at it.
+Sorrel knew it.
 
-Miren fetched an older atlas. The name appeared once in a list of receiving stations of the old capital. There were several copies, but only the observatory plate established a particular intermediary's association with that name. The entry did not locate a surviving physical frame, or prove that the whole route remained usable.
+Not from a map. Not from a reliable place where it could be found. From a line in an old poem copied into the back of a cheap book she had owned when she was a child. There had been an illustration of a girl running beneath three arches while rain fell outside.
 
-Sorrel looked at Ren.
+"Ren."
 
-"We have a name."
+He had already taken out the atlas.
 
-He nodded.
+They found the name among the recorded receiving stations of the capital. The atlas was a later copy; there were several versions of the station list. The observatory plate supplied the specific association with the intermediary and the key form that the other records lacked.
 
-"And a signature."
+The evidence was not everything she had once imagined finding.
 
-"And a station that connects to it."
+It was more extraordinary than an illustration.
 
-He opened his notebook.
+Somebody had stood in this room, by this window, and written that name on a plate that had belonged to an actual working route.
 
-"Used to connect."
+She rested her fingers on the cabinet.
 
-She laughed.
+Miren watched her.
 
-"Used to connect."
+"Are you all right?"
 
-For a long time they copied the plate. Miren authorized the rubbings and kept the original. The builder came to the window with a cup of tea. Ione showed Jessa how to examine the old frame's supports without disturbing them.
+"Yes."
 
-Before leaving, Sorrel stood at the window.
+"What have you found?"
 
-The bells were visible on the distant rocks. One was turning in the wind.
+Sorrel could scarcely explain it. Ren came beside her. He spoke about the entry and the signature and what they could now compare. She listened. This time she did not interrupt him.
 
-She imagined a traveler in an earlier century, standing where she was standing, reading the schedule for the next departure and buying a ticket to the Gate of Blue Rain.
+They had not found a living doorway. The old frames might be broken, the key insufficient, the route long gone. There was still a great deal to do.
 
-It was the closest she had ever come to the city.
+When Miren authorized the copies, Sorrel helped Ren make a careful rubbing. Ione took Jessa to examine the surviving support near the shuttered frame socket. The original plate went back into its drawer.
+
+Then Miren opened the window.
+
+The middle bell was moving in the wind. A moment later its voice traveled across the water.
+
+Sorrel went to stand beside Ren.
+
+"Imagine," she said, "buying a ticket."
+
+He looked down at the lagoon.
+
+"I would have brought the wrong coat."
+
+She leaned against his shoulder.
+
+For a few minutes neither of them said anything.
 
 ## V. The returning door
 
-Before dusk they checked the charged return arrangement and reopened the connection between the two installed frames. The builder's crew would dismantle the upper temporary frame after the students returned. No recovered historical key had been used to open an unverified route.
+They returned through the prepared doorway before dusk, using the charge they had set aside that morning. Miren and the builder could dismantle the upper frame afterward. No one attempted the old Gate of Blue Rain key.
 
-Sorrel helped carry the copies down to the inn.
+At the inn Jessa unfolded her drawings on the dining table. Her station had become a little larger and considerably less elegant on its maintenance side.
 
-Jessa showed Miren a sketch of the new station she wanted to build. It had a small shelter, two windows and a wide entrance.
+"Grandmother's not going to see that bit," she said.
 
-"My grandmother doesn't like stairs," she said.
+Miren laughed. "She'll notice if it stops working."
 
-Miren looked at the drawing.
+Jessa drew another little access panel.
 
-"Good. Leave space to reach the fittings from behind."
-
-Jessa marked it in her notebook.
-
-That evening at the inn they ate salt peaches and bread with yellow butter. Miren's daughter brought a tray of little glazed lamps. Sorrel bought a blue one. Ren bought a white one that looked exactly like the old observation tower.
+Sorrel bought a blue ceramic lamp from Miren's daughter. Ren bought a white one that looked like the tower. They promised to exchange them if one of them began to envy the other one's choice.
 
 The next afternoon they took the ferry.
 
-On the carriage road, Sorrel opened her notebook.
+On the carriage road Sorrel opened the book she had been supposed to return to the library before the expedition. The date slip had expired. She tucked the copy of the historical plate into it anyway.
 
-She drew the original blue city again. This time she drew an island in front of it and a little station beside the sea. She put question marks on both. Then she drew three arches.
+Ren looked at her.
 
-Ren watched her.
+"That's a terrible place to keep that."
 
-"I like your map."
+"You're right."
 
-"It's not a map."
+She moved it into her own notebook. On the facing page, the imagined capital still stood above its long harbor.
 
-"It could be."
+For the first time she drew a little island in the foreground. Three towers. A question mark. Three arches farther away.
 
-"Someday."
+She handed Ren the pencil.
 
-They reached the academy by the scheduled evening gate. Kio was waiting at the Noon Market wearing a silver ribbon from the exchange trials.
+He put a second question mark beside the first.
 
-"Well?" he asked.
+She left them both.
 
-"We found the Gate of Blue Rain," Sorrel said.
+At the academy Kio was waiting with his silver ribbon from the exchange trial.
 
-He looked at her.
+"You got me something dreadful?"
 
-"Can you go there?"
+She presented him with a miniature salt bell, bought at the ferry landing.
 
-"Not yet."
+He rang it. The sound was astonishingly feeble.
 
-"Then come and see my ribbon."
+"Splendid."
 
-She laughed and embraced him.
+They sat on the steps at the market until the stalls began to close. Kio wanted the entire account of the trip, but only after they had admired his ribbon and heard how he had won it. Jessa passed around the sketches of her station. Ren tried to describe the key forms and succeeded in making Kio curious about a catalogue for the first time in his life.
 
-At supper Ren told their friends the story of the old plate. Jessa showed her station sketch. Kio demonstrated the final exchange movement with two spoons and an empty cup until someone asked him to stop.
+Later, in her room, Sorrel lit the blue lamp.
 
-Later Sorrel put her blue lamp beside the tile on the windowsill.
+The light fell across the little tile and the notebook.
 
-She wrote the name in her notebook.
+*The Gate of Blue Rain.*
 
-The blue city had a receiving station, once connected through a recorded intermediary. A particular historical key signature could now be sought in a future voyage. That did not give her a route today.
+She had a name, a historical signature, a place in a recorded network, and more questions than she had set out with. But they were different questions now. The lost capital was closer to becoming a place where she could stand.
 
-It gave her a place to want.
+She could imagine herself going there with Ren. She could imagine going there alone. She could imagine returning with a whole class of students someday.
 
-Outside her window the academy's twelve public gates were closing for the night.
+Outside, one of the academy's twelve gates closed with its familiar soft sound.
 
-She lit the little lamp.
+She took up her pencil and began to draw the station she had seen in the old atlas.
 
 ---
 
@@ -324,4 +344,4 @@ She lit the little lamp.
 
 This five-chapter undertaking realizes the Term 3 salt observatory discovery and actual limited gate practice. The new Gate of Blue Rain is a documented historical receiving-station name and key-signature lead, not a presently usable connection or a verified geographical location. The outward and return connections use real inspected temporary frames, compatible short-distance keys, separate reserved charges and supervised faculty. The ordinary access scaffold remains a fallback. Sorrel's signature sensitivity, Ren's scholarship, Jessa's career ambition and Kio's separate competitive progress remain distinct.
 
-The old public route's maintenance history and Miren's family are new fictional proposals. The exact blue-capital location, long-distance frame recovery, moving-anchor milestone and eventual first entry remain prospective. This is a complete short working undertaking, not a completed Term-length novel, independent assessment or native Auteur run.
+The old public route's maintenance history, Miren's family, the childhood poem and the increased emotional intimacy between Sorrel and Ren are new or revised fictional proposals. The poem is a memory cue, not corroborating historical evidence. The disagreement and repair do not settle their romantic future. The exact blue-capital location, long-distance frame recovery, moving-anchor milestone and eventual first entry remain prospective. This is a complete short working undertaking, not a completed Term-length novel, independent assessment or native Auteur run.
