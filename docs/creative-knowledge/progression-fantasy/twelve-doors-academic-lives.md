@@ -18,7 +18,7 @@ The present twelve public gates lead to twelve distinct destinations. The public
 
 | Tradition | Distinguished practice | Who wants it and why |
 | --- | --- | --- |
-| Venn of the First Index | Signature cataloguing, classification and comparison of old keys. Families of scholars disagree about which forms count as the same signature. | Sorrel is attracted to the work because an accurate interpretation can open the possibility of a lost place. She is not a hereditary master; Venn is a proposed surname shared by a distant, unconnected archival branch, not proof of kinship with every Venn. |
+| First Index tradition | Signature cataloguing, classification and comparison of old keys. Families of scholars disagree about which forms count as the same signature. | Sorrel is attracted to the work because an accurate interpretation can open the possibility of a lost place. Sorrel shares a surname with the tradition's proposed founder, but no kinship is established and her sensitivity is not an inherited mastery. |
 | Arlen Exchange School | Rapid, sequential compatible changes among prepared frames. Its champions maintain actual transition discipline and sufficient charge. | Kio wants his name beside the school's most famous champion. A famous exchange routine can be an artistic performance as well as a contest. |
 | Marr Coastwrights | Small durable public routes and the material craft that keeps them reliable. Some members have high reserve, others maintain supports or negotiate access. | Jessa wants a doorway that changes her family's ordinary journeys. Professional prestige arises from completed, used works, not just certificates. |
 

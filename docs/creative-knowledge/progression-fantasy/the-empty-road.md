@@ -44,7 +44,7 @@ He gave the older mare a piece of apple. In the spring he hoped to establish a c
 
 She unrolled it under the lamp.
 
-There were seven marked stations along the canyon, with an observation post at each. The public challenge had been attempted for years. No practitioner had completed all seven stations within the declared challenge period without taking reserve material or accepting an external contribution to the body field. Three people had reached the sixth.
+There were seven marked stations along the canyon, with an observation post at each. The public challenge had been attempted for years. No practitioner in the maintained challenge register had completed all seven stations within the declared challenge period without taking reserve material or accepting an external contribution to the body field. Three people had reached the sixth.
 
 A tiny blue line marked the eastern gate.
 
