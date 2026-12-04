@@ -24,7 +24,14 @@ Part One is drafted in full at the selected expanded chapter depth. Read the seq
 11. [The lower ring](11-the-lower-ring.md)
 12. [The bell maker](12-the-bell-maker.md)
 
-Chapters 13–20 remain prospective at expanded prose depth.
+13. [The first storm](13-the-first-storm.md)
+14. [The balcony](14-the-balcony.md)
+
+Part Two is drafted in full at the selected expanded chapter depth.
+
+## Part Three — Holding a sky
+
+Chapters 15–20 remain prospective at expanded prose depth.
 
 ## Continuation at the end of chapter 6
 
@@ -60,6 +67,15 @@ The voyage timing, silver marks, ship and crew, collector terms, household detai
 - Lissa has earned the bell lens commission, completed her independent fitting work, and passed the keeper's actual signal test. Her father completed the separate support bracket. Ruan's ordinary holder helped with a small supervised trial fitting; it did not repair the main lamp or enable a cultivation operation. Lissa's new fitting carries her approved mark and completion record.
 - Ruan has arranged the next measured hall attempt with Voss. His separate violet movement is established only at the earlier small practice condition; the complete combined field and sustainable hall-width operation remain unproved.
 
+## Continuation at the end of chapter 14
+
+- Voss permitted the first measured hall attempt with an established retreat arrangement, not a prediction of success. Ruan reached the three declared marks initially and maintained the early pulse, then lost the required silver breadth at the first phase change. He released the failed field and withdrew in the permitted window; no second transition or full interval was completed. His arm was bruised and he was advised to rest that day. The measured failure and stock expenditure are real; the limited persistence of violet is evidence for subsequent practice, not a disguised success.
+- The same hall conditions and independent protection/observation boundaries remain in force. No outside contribution to his attempted field occurred. Eri has the recorded first failure to compare with future exercises; the sustainable combined operation, target-width reserve and second transition remain unachieved.
+- Sera Lin witnessed the failed attempt and asked to see the later record; her own prior narrower result remains separate. Saren's conditional exhibition introduction remains an opportunity, not an earned place.
+- Aya has the registered consignment and has arranged the proposed lens packing and freight arrangements. Doss retains title; actual transport custody and sale are still future. Aya's own gallery remains unfunded and unleased; the green commissioned lamp is distinct from the antique lot and has not yet been delivered.
+- Ruan and Aya have kissed, but made no commitment about the future of their relationship or their careers. Their disagreement about financing her gallery remains meaningful: Ruan's proposed contribution was conditional future money, not a present ability to fund it. Aya explicitly rejected having his resources determine the origin of her professional accomplishment. Her auction obligations and the intended return sailing continue to constrain the expedition independently of his ambition.
+- The remaining weeks are available for bounded further practice, subject to actual compatible supplies, approved sessions and observation windows. Neither an extension nor a successful second attempt is promised.
+
 ## Standing
 
-The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The first six chapters of Part Two extend the manuscript through the library, consignment negotiation, sustained practice, Saren's arrival, the lower ring and the bell restoration. The larger artistic development remains incomplete: the first hall failure, balcony, second attempt and homecoming remain prospective. No cultivation victory or sale has been realized. The source biographies and treatment are reference commitments; later chapter events remain proposals.
+The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The eight chapters of Part Two are now drafted: they realize the library, consignment negotiation, early practice, senior encounter, lower-ring demonstration, bell restoration, first hall failure and balcony. The expanded manuscript remains incomplete until the six chapters of Part Three are realized. No storm-hall victory or sale has yet been realized in this expanded sequence. The source biographies and treatment are reference commitments; later chapter events remain proposals.
