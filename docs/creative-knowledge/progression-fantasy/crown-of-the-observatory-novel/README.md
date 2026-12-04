@@ -21,7 +21,10 @@ Part One is drafted in full at the selected expanded chapter depth. Read the seq
 9. [The first crack](09-the-first-crack.md)
 10. [The Hall of Thunders](10-the-hall-of-thunders.md)
 
-Chapters 11–20 remain prospective at expanded prose depth.
+11. [The lower ring](11-the-lower-ring.md)
+12. [The bell maker](12-the-bell-maker.md)
+
+Chapters 13–20 remain prospective at expanded prose depth.
 
 ## Continuation at the end of chapter 6
 
@@ -49,6 +52,14 @@ The voyage timing, silver marks, ship and crew, collector terms, household detai
 - Eri received Tal's old notes and certified register copies from Jun Saren. She and Saren have distinguished attribution from institutional publication; there is no finalized joint publication or transfer of her survey. Her inquiries with the other keeper houses have supplied repair records and a location lead, not a resolution of the catastrophe.
 - Saren is investigating a distinct historical thunder inscription. He takes Ruan's repeated separate violet operation seriously but does not consider him an interesting court opponent yet. The lower-ring appointment and ordinary lift permission are arranged. Neither the thunder fragment nor the later demonstration or exhibition invitation has yet occurred.
 
+## Continuation at the end of chapter 12
+
+- The lower archive's surviving station packet establishes a clock replacement and some station particulars, not the original duty report or a synchronized catastrophe sequence. The authorized thunder-script copying establishes a difference from the later mainland form; the missing corner and complete old technique remain unavailable.
+- Saren independently held a broad short-duration windbreak over the exposed landing in local storm conditions. This is a superior reach benchmark, not the storm hall's two-transition feat. His visiting card is a conditional route to possible exhibition consideration after a witnessed hall result, not admission or a promised peer contest. Ruan has purchased the small brass Varan star for Ren.
+- Doss's signed, registered consignment establishes Aya's authority for transport and sale on the agreed terms. Doss retains ownership; custody transfer and loading remain to be completed. The sale, commission and gallery lease remain future. Aya has separately ordered a newly made green lamp from Lissa using her own discretionary money.
+- Lissa has earned the bell lens commission, completed her independent fitting work, and passed the keeper's actual signal test. Her father completed the separate support bracket. Ruan's ordinary holder helped with a small supervised trial fitting; it did not repair the main lamp or enable a cultivation operation. Lissa's new fitting carries her approved mark and completion record.
+- Ruan has arranged the next measured hall attempt with Voss. His separate violet movement is established only at the earlier small practice condition; the complete combined field and sustainable hall-width operation remain unproved.
+
 ## Standing
 
-The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The first four chapters of Part Two extend the manuscript through the library, consignment negotiation, sustained practice and Saren's arrival. The larger artistic development remains incomplete: the lower ring, bell repair, first hall failure, balcony, second attempt and homecoming remain prospective. No cultivation victory or sale has been realized. The source biographies and treatment are reference commitments; later chapter events remain proposals.
+The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The first six chapters of Part Two extend the manuscript through the library, consignment negotiation, sustained practice, Saren's arrival, the lower ring and the bell restoration. The larger artistic development remains incomplete: the first hall failure, balcony, second attempt and homecoming remain prospective. No cultivation victory or sale has been realized. The source biographies and treatment are reference commitments; later chapter events remain proposals.
