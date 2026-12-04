@@ -56,3 +56,14 @@ The resource supports direct use; it is still an initial depth increment. Books 
 A natural next creative responsibility is to develop a substantial Book II undertaking (not another trial) through a genuine Auteur journey if a connected checkout permits it, using this reference only where relevant. Examine whether the specialist material helps the author actually construct the professional world, changed capability and satisfying completed bridge. If existing context is sufficient, preserve the reference without inventing a runtime subsystem. If actual use reveals a concrete selection or knowledge-access problem, compare a bounded resource integration against direct consultation. Continue independently meaningful creative work without pretending the product was exercised.
 
 The current increment fulfills focused divergence, initial depth, limited source-grounded comparison, substantial authored architecture and opening realization, specialist reference/repertoire and source coverage inspection. It does not complete the whole ambition of exceptional mastery of the genre or all future Books.
+
+## 2026-12-04 — Second-horizon continuation
+
+The [second-horizon reconciliation](second-horizon-reconciliation.md) supersedes the historical next-responsibility paragraph above for this continuation. It preserves the original research standing and records the separate connected qualification blocker.
+
+- [The Orchard Bridge](the-orchard-bridge.md): Book II now has a complete short working manuscript, directly authored; Book III and later Books are not complete manuscripts.
+- [Books III–V](bearing-crown-books-iii-v.md): developed prospective constructions and continuity ledger.
+- [Three extraordinary careers](three-extraordinary-careers.md): deeper cultivation, academy and labyrinth specialist constructions. See also [Systems and Builds](systems-and-builds.md) and [Worlds and Institutions](worlds-and-institutions.md), the earlier compendium additions.
+- [Artistic desire consultations](artistic-desire-consultations.md): concrete contrasting recognition and heroic-house scenes with a limited cross-domain transfer.
+
+These are reusable creative reference materials, not registered runtime Pack resources. No independent creative effect or live Auteur journey is claimed.
