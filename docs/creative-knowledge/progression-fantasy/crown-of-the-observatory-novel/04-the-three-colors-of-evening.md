@@ -24,11 +24,7 @@ Eri had arranged a morning measurement session with the keeper of the court. The
 
 Ruan had spent part of the voyage staring at his notes until the little diagrams appeared when he shut his eyes.
 
-He was not, as some of the inner disciples imagined, able to make unlike substances agree merely by wishing them to. He possessed a way of changing the phase of the violet loop without allowing that loop to collapse. It had taken him a long time to learn to use the way he possessed. Keeping the silver layer whole while the violet loop changed was a separate accomplishment. Drawing new substance into a loop without breaking it was another.
-
-He was getting very good at some of these things.
-
-The others made him impatient.
+People at the Amber Stair sometimes asked whether his gift simply made contrary substances agree. He wished it did. Keeping violet alive while changing its phase was one movement. Making silver survive that change was another. He could feel, in the three loops, all the things he had not yet learned.
 
 ***
 
@@ -64,15 +60,15 @@ He looked at the great northern sea beyond the court. It seemed absurd that a ma
 
 He took another turn at the second condition within the keeper's permitted practice allocation. He tried changing earlier. The silver layer dimmed before the current moved. He tried to hold the change longer. The reserve draw increased and the field contracted again.
 
-At the end of the morning session the keeper closed the supply valve. Ruan lowered his hands. His arms felt heavy in the pleasing way they did after serious practice.
+The keeper shut the supply valve. Ruan stood with his hands still raised, watching the last silver light leave the little ring.
 
-Eri handed him the record.
+Eri put the record in front of him.
 
-"You can't solve an unknown pattern from this one," she said. "But you have a more exact question for the observatory."
+"First change: yes. Second: no."
 
-He looked at the pale line on the paper.
+He looked at the pale break in the line. It was a far more enticing thing than a vague promise of becoming stronger.
 
-He wanted to solve the exact question very much.
+"Keep that sheet," he said.
 
 They went down to the warm pools.
 
@@ -128,7 +124,15 @@ They talked for another half-hour. He was knowledgeable, and he had a better eye
 
 At the end of the conversation, he asked once more for an exclusive undertaking.
 
-Aya declined. She had an existing contract with Karel for the documented lot, including its agreed viewing opportunity. She was not going to sell a second collector a vague right to anything she might discover in the north. Bel could write to her with his interests and contact details. If she acquired something outside the contracted arrangement, or if an eligible object went to open sale, she would be glad to let him know through the proper channel.
+Aya declined.
+
+"Karel already has his viewing on the named lot. I won't sell you the same chance twice. If an instrument reaches open sale, I'll tell you."
+
+"Even if he has seen it first?"
+
+"Especially then. You can outbid him."
+
+Bel looked at her with new interest.
 
 He was disappointed.
 
@@ -144,17 +148,15 @@ Then he asked whether she was going to rent one of the permanent galleries.
 
 She liked him a little more for noticing.
 
-When she left, she had his written inquiry, a copied description that he had permitted her to retain, and no sale. She put the papers in her bag. She could imagine a valuable object in the northern store now. She could also imagine discovering that no such object was for sale, or that the lovely old drawing represented an instrument that had been destroyed a century ago.
+When she left, she had his written inquiry, a copied description that he had permitted her to retain, and no sale. She tucked the copied drawing beside his letter. For the rest of the afternoon the copper-rimmed lens existed in an irritatingly precise form in her imagination. The real one might lie in a cabinet, in a ruined station, or at the bottom of the sea.
 
 She went to the public baths.
 
 ***
 
-By the evening the light at the northern pool had changed from the pale amber of the morning to a clear, almost white silver. Behind the refinement sheds the licensed attendant was filling the sealed stock vessels from their agreed allocations. Each seal identified the source and the contents; no one added an attractive-looking incompatible material merely because it was available.
+By the evening the light at the northern pool had changed from the pale amber of the morning to a clear, almost white silver. At the refinement sheds, the attendant set out the sealed vessels with their source marks facing outward. This time Ruan read every number. His mother would have approved.
 
-Ruan checked the delivery numbers himself this time.
-
-He purchased a little more compatible violet stock for the remaining practice he hoped to do at the observatory. He could afford it. He could not afford very much more than it.
+He bought a little extra compatible violet. The money remaining after that purchase would have to buy more than his impatience.
 
 The keeper had told him that visitors sometimes bought exotic northern condensates at the stall behind the bathhouse. Ruan went to look.
 
@@ -188,7 +190,7 @@ He asked her about the collector.
 
 She told him, in considerable detail. She explained the difference between a beautiful copy and an original summer lens, and why a collector who said he wanted first refusal might mean several different things depending on the object he eventually saw.
 
-Ruan found that he enjoyed listening to her when she talked about things that did not concern him. Her hands moved when she described a particularly beautiful instrument. When she was pleased with herself, her voice acquired a note that he had begun to recognize before he could see her face.
+She described the lens with her hands, making a circle in the air and turning it toward an imaginary lamp. He found himself watching the little movements of her fingers instead of following the maker's marks. He liked the way she looked when she had been very clever and was quite aware of it.
 
 They walked to the ship as the sky changed again.
 
@@ -228,9 +230,9 @@ He laughed.
 
 She moved the blanket so that it covered both their knees.
 
-He wanted to tell her what he had imagined the storm hall would look like. He wanted to describe the silver layer spreading from the floor, the first violent change of light, the field growing until the people on the observation platform had to raise their eyes.
+He had a whole speech ready about the sphere, the silver field and the faces on the observation platform. Halfway through forming the first sentence he remembered how often he had told her the story of Jade Rain.
 
-He had described the Jade Rain to her enough times.
+He wanted something better than another story told afterward.
 
 Instead he looked at the violet sky.
 
@@ -240,11 +242,11 @@ Instead he looked at the violet sky.
 
 "Yes."
 
-She put her head briefly against his shoulder.
+She leaned her head against his shoulder. He became abruptly aware of how narrow the blanket was, and how little inclination he had to move.
 
 "I'll try."
 
-The lights in the refinement house were going out one by one. On the pier a keeper was closing the storehouse doors. The ship's cargo account was complete for the next morning's departure; the prepared supplies had been checked, the last compatible replenishment recorded.
+Below them the lights in the refinement house went out, one by one. On the pier a keeper was closing the storehouse doors. The ship's cargo account was complete for the next morning's departure; the prepared supplies had been checked, the last compatible replenishment recorded.
 
 Ruan did not know how many weeks it would take him to learn what he had come to learn.
 

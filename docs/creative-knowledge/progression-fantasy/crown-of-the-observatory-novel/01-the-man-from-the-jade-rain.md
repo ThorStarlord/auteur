@@ -2,7 +2,7 @@
 
 The old man stopped Ruan in the middle of Bridge Street, put a hand on his sleeve and asked him to turn around.
 
-There was nothing threatening in this. The old man was leaning on a silver staff, and had a bag of bean cakes hanging from his other wrist. Behind him, a succession of impatient morning shoppers was obliged to divide itself into two streams.
+A bag of warm bean cakes swung from the stranger's wrist. He planted a silver staff between the paving stones with the authority of somebody accustomed to stopping traffic. Morning shoppers streamed around the two of them.
 
 "Excuse me," the old man said to them, with a conspicuous lack of regret. He peered at Ruan. "You're the boy from the rain."
 
@@ -26,7 +26,9 @@ The old man looked around for witnesses. He chose a woman with a basket of green
 
 "Forty-seven seconds, wasn't it? Magnificent body. Magnificent family. But yours was the whole minute."
 
-Ruan bowed again. He tried very hard not to smile like a child. It had taken him a long time to learn that he was permitted to receive this sort of praise without making some remark about being fortunate, or about the excellence of the other competitors. The old man knew perfectly well that Mei Daran was excellent. That was part of what made the comparison worth remembering.
+Forty-seven seconds. Ruan could still see Mei beneath the rain, her heels planted in the shining basin, refusing to give ground until the last instant. The old man had seen enough of the result to remember the number.
+
+Ruan bowed again. He had practiced accepting praise in the privacy of his room. None of the practiced expressions survived the mention of the minute.
 
 "Let me buy you a cake."
 
@@ -60,13 +62,15 @@ Ruan laughed and went on.
 
 The city was having one of its clear mornings. Across the canal the mirror merchants had set up their great turning racks, and reflected sunlight moved from the underside of the bridges to the white walls of the houses. A barge laden with amber refinement vessels slid under the eastern arch. From his childhood he remembered walking beside barges like it, watching the inner disciples go across the high bridges with their bright coats and the light of their fields following them.
 
-He could cross the bridges now. He could have his breakfast in one of the glass houses on the other bank if he wanted to. He could put the silver Jade Rain token on the table instead of a letter of introduction.
+Once, he had been sent back down from the high bridge with a box of his father's repaired instruments in his arms. The guard had not been rude. Deliveries went through the lower arch.
 
-A boy with a bucket looked at the token hanging from his belt.
+He could breakfast on the other bank now. He had done so twice. Both times he had set the silver token on the table and watched the waiter recognize it.
 
-Ruan slowed a little as he passed.
+A boy with a bucket noticed it as Ruan passed.
 
-He was going to need a coat.
+He slowed down just enough to give him a good look.
+
+What he needed was a coat.
 
 ***
 
@@ -134,7 +138,11 @@ He looked at Aya.
 
 She waited.
 
-At the end of the negotiation he had the coat for nine silver marks, rather than the fourteen the tailor had first demanded. He did not own the coat of an eminent master, which was a slight disappointment. He owned a coat that he liked, which was a considerable pleasure.
+They settled at nine silver marks instead of fourteen. For a fleeting moment Ruan mourned the distinguished owner he had imagined for the coat. Then he turned toward the mirror.
+
+Aya was looking at him rather than at the inscription.
+
+Nine marks suddenly seemed a very good price.
 
 Outside, he put it on again.
 
@@ -154,29 +162,25 @@ Aya pointed to the brass hook above the door.
 
 "That's where the sign would go."
 
-He could picture it. WEN GALLERY. Perhaps a more distinguished name would appear beneath it. The window looked directly into the afternoon light.
+A sign would catch the afternoon sun above the tall narrow window. WEN GALLERY, perhaps. He pictured Aya inside, dressed for one of the great auctions, with visitors waiting for her opinion.
 
 "Why this one?"
 
-"Rent. Position. The collector entrance is just around the corner. I can afford the deposit if the northern sale goes well."
+"The collector entrance is just around the corner. And I could pay the deposit if I do well in the north."
 
-Ruan looked across the street. On the corner there was a larger shop with two lovely windows and blue shutters.
+He nodded toward the corner shop with its blue shutters.
 
-"That one's much nicer."
+"Two windows."
 
-"Yes."
+"An enormous deposit."
 
 "Wouldn't you rather have it?"
 
-Aya studied the larger shop.
-
 "Wouldn't you rather have a sovereign's domain?"
 
-"Yes."
+He laughed. She was still looking at the little shop. Her hand rested on his sleeve without seeming to remember it.
 
-"Well."
-
-He grinned. He would have liked to see her behind the counter in the larger gallery. He would have liked to be able to buy a magnificent object from her without considering the price. He liked, also, the way she looked at the empty narrow window. It was a look he recognized in himself.
+He knew that look. He wondered if he wore it whenever he spoke about the sky.
 
 She released his arm.
 
@@ -186,7 +190,7 @@ She released his arm.
 
 The northern survey company had an office whose windows opened directly onto the wharf. The clerk wore a short uniform with a little bird embroidered on the breast pocket.
 
-There were several different kinds of passage aboard the *Black Tern*. There were no cheap cabin places left. Ruan had agreed to take one of the shared cabins, pay his own survey fee, and buy the quantity of prepared reserve required for his three-circuit work beyond the last compatible supply point. The vessel's crew carried its own supplies and operating stock. The survey permission did not make his private cultivation costs disappear.
+The cheap cabins aboard the *Black Tern* had gone. He had taken a shared berth and a place on the survey, but the clerk had put his cultivation supplies on a separate sheet. Beyond the last compatible pool, the quantity on that sheet was what he would have to work with.
 
 The clerk handed him the final account.
 
@@ -266,9 +270,11 @@ Aya was reading the clerk's inventory list.
 
 He looked down at the Jade Rain token. It was silver, and smaller than the old man's cake had been.
 
-Outside the wharf office, the sky was faintly luminous. Beyond the city roofs, across miles of roads and fields, the great white curve of the eastern sovereign domain gleamed in the daylight. Ruan's three-circuit shield could hold against the fourth Jade Rain. It had changed his life. Yet he could not stand in the harbor and spread that silver field over a single city square, let alone this coast.
+Out beyond the roofs, the eastern domain arched across the coast. A whole road ran beneath the pale margin of Tal's field and vanished among the distant farms. Ruan had stood beneath a minute of Jade Rain. How many of those little spheres would fit inside this one?
 
-The sight of it filled him with a familiar, wonderful impatience.
+He tried to imagine the answer and couldn't.
+
+Wonderful.
 
 "Come and see my parents before we leave," he said.
 

@@ -16,7 +16,9 @@ He followed her, carrying his bag and the package, and almost collided with one 
 
 Eri thought that the Broken Heaven was going to be an education for everyone.
 
-She had been traveling on survey vessels since she was fourteen, first as one of a succession of children and junior assistants attached to her father's expeditions, then as a pupil of the northern weather office. She knew the dimensions of the shared cabins, the best hour to use the little washroom before it became crowded, and the way to wedge a document case under the desk when the ship began to move. What she had never learned was how to make people at a harbor stop asking when her father would arrive.
+Eri had sailed on surveys since fourteen. She knew which cabin leaked in a heavy sea, which table was farthest from the cook's stove, and how to wedge an instrument case under a desk with one foot. She knew the question that would follow her surname at the next three harbors.
+
+She was rather tired of answering it.
 
 The captain of the *Black Tern* was a broad-shouldered woman called Sula Kest. They had worked together twice. Sula greeted her by name, told her which of the upper-deck tables she could use for her charts, and showed no curiosity about the Sovereign's present affairs.
 
@@ -36,11 +38,11 @@ The white curve of her father's domain was visible behind the city.
 
 As a girl she had played a game with the other children on the eastern road: stand in the light of the field, close one's eyes and try to feel the distant margin. The servants said one could feel it in the teeth. The children swore that they could. In fact, the sensation they were describing was mostly the change in the evening air, a little colder where the road rose.
 
-Eri could tell now where the field actually ended. Her father had shown her the marks himself on several long journeys. There were remote anchors, ordinary support structures and a continuing practice of replenishment. His great accomplishment was not a trick of light or an inscription on a map. The light on the horizon was a real field he had learned to sustain.
+Her father had taken her to the remote anchors himself, had shown her the attendants who replenished them and the particular work by which the immense boundary was maintained. She had no need to turn his achievement into a children's story to find it marvelous.
 
-She loved the sight of it.
+The last white arc glittered behind the sails.
 
-She was not going north to write another description of it.
+She opened her own notebook.
 
 ***
 
@@ -48,7 +50,7 @@ They reached the eastern lighthouse on the second morning. The little harbor had
 
 By the time she returned to the basin, a small crowd had gathered to watch the freight transfer.
 
-A local cultivator stood on a square of prepared stone above the water. He was a tall, elderly man in a blue work coat, whose external field stretched over the open edge of the transfer terrace. Its long silver margin bent the gusts away from the crates being moved between the freighter and the lifting carriage. The field reached from one end of the terrace to the other. Below it the freight workers went about their business with the remarkable casualness of people whose daily work depended on a wonderful thing.
+An elderly man in a blue work coat stood on the prepared stone at the edge of the terrace. A single silver sweep sheltered the whole transfer. Outside it the wind whipped the waves into spray; inside, a freight worker rested an elbow on a crate while his companion tied a rope. The field curved with the gusts, and not one of the men's loose papers stirred.
 
 Ruan was at the front of the crowd.
 
@@ -100,7 +102,7 @@ He considered that.
 
 Eri liked that answer.
 
-She took him to see the compatible pool where his allocated supply could be replenished. He checked its signature, and the licensed attendant charged the agreed stock vessels. No new circle appeared in him; he had not expected one to. He paid for the additional small practice allotment he had requested.
+At the keeper pool Ruan watched the attendant compare the source mark with the seal on his vessels. His allotted stock was replenished. He bought another small practice allotment with the air of a man who had just acquired a rather promising afternoon.
 
 On the way back they found Aya buying a string of white glass beads from a woman at the fish market. She held the beads up against her coat.
 
@@ -166,7 +168,7 @@ He looked at the sketch.
 
 The practice bay opened the following morning, after the lifting crew had finished its work.
 
-Its glass windows were covered with protective shutters. An ordinary calibrated practice apparatus was installed at one end, fed by the small supply allotted to that bay. Sula's lift mechanic confirmed the permitted field extent and the available source patterns before giving Eri the key.
+With the shutters closed, the bay smelled of warm wood and old varnish. The lift mechanic showed Eri which settings the small receiving frame could produce and pointed to the marks beyond which no field was permitted. She handed over the key.
 
 Ruan took off his handsome coat and folded it over a bench.
 
@@ -196,7 +198,13 @@ She gave him the second known pattern. It changed at a different interval. This 
 
 "After we look at this."
 
-She showed him the trace. In the stable portion, his combined shield did very well. The first transition cost more reserve than maintaining the unchanged layer. The second pattern had disrupted the outer boundary; reducing its width had allowed recovery. The instrument was a modest shipboard apparatus, not a reproduction of the storm hall. It was enough to tell them that his Jade Rain performance did not settle the question of a changing sky.
+She laid the two traces beside each other. On the first, the sharp rise in reserve draw returned to its earlier level. On the second, the silver boundary had narrowed.
+
+"Here," she said. "This is where you lost the mark."
+
+He leaned so close to the paper that she had to move her pencil out of the way.
+
+"The hall will be a different question again."
 
 He looked at the line where the field had contracted.
 
@@ -256,7 +264,7 @@ He sat beside her.
 
 "Why?"
 
-She thought about the question. She could have said that the gaps in the old map were important to navigation, that northern weather knowledge would improve the next survey, that the work belonged to the whole survey office. All of those things were true.
+She thought about the question. There were good answers to that question. She had rehearsed a number of them before applying for the survey. Better navigation. New observations. Work for the whole weather office. Somehow, beside the quiet islands, they sounded like answers she would give an examiner.
 
 "Because I want to be the person who made it."
 

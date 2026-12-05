@@ -10,7 +10,7 @@ Aya read it.
 
 "I am going to be a poet with thirty-seven silver marks."
 
-The man had promised payment twice, and had twice explained that his buyer had encountered unexpected difficulties. Lia had an excellent way of writing such letters. She acknowledged everything that might conceivably be true in the debtor's explanation, and then established that it had absolutely no bearing on the agreed date of payment.
+Lia had acknowledged his sick buyer, his delayed barges, and the regrettable state of the eastern market. The last line asked for the money on Thursday. She had underlined Thursday.
 
 She took the letter back.
 
@@ -38,7 +38,7 @@ Lia reached for the papers sticking out of Aya's bag.
 
 "Let me see them."
 
-The collector's proposed advance was intended for transport and inspection of a specified consignment of recovered apparatus, offered by the owners at the keeper harbor. It would be credited against the agreed costs when an eligible purchase or consignment was made. The collector retained the opportunity to bid, but not a right to acquire objects merely because they were old or because Aya had brought them south. She had insisted on the distinction. There was a list of documented lots and a ceiling on the advance.
+Lia spread the collector's list beside the proposed advance. It covered the transport and examination of the named northern lots, up to a fixed amount. Aya tapped the clause she had spent two afternoons negotiating: Karel could see and bid on the eligible consignment, not claim everything she found.
 
 Lia read the last page twice.
 
@@ -60,15 +60,25 @@ Lia put the contract down.
 
 Aya looked at her sister.
 
-Lia had been running the waterfront shop long enough to know the names of most of its customers' children. She knew which three merchants would pay on the day their cargo was sold, which two wanted another week, and which one ought not to be allowed another week under any circumstances. She had negotiated the lease for the second shop. When their mother was ill, it was Lia who had maintained the whole business without borrowing against the building.
+When their mother had fallen ill, Aya had spent the mornings making tea and the evenings trying to coax frightened customers into staying. Lia had come home at midnight with ink on her cuffs and a payroll that balanced. It was Lia who had taken the second shop without putting the first at risk.
 
-Aya admired her enormously. She also remembered the years during which their mother had said, whenever Aya proposed anything more ambitious, that Lia would know whether they could afford it.
+Aya could hardly imagine managing that year without her. She could also remember every occasion since on which her mother had said, "Ask Lia what we can afford."
+
+The contract lay between them.
 
 "I know the risk," Aya said.
 
 "Then tell me how you intend to pay for your expensive holiday."
 
-They worked through the account. Aya had put aside part of her own earnings from the earlier auction season. She could pay the uncovered passage and ordinary expenses. The shared reserve, which Lia had intended to use for the next major shipment of amber, would not be used to purchase speculative northern stock. Aya had originally hoped for permission to draw from a part of it if she found a particularly valuable piece. Lia would not agree.
+Lia drew two columns. Aya's own savings covered the rest of the passage and the ordinary expenses. The family's amber reserve occupied a separate column. Aya moved her pencil toward it.
+
+Lia covered the figure with her thumb.
+
+"That shipment is already promised."
+
+"If I find something exceptional—"
+
+"The amber money stays here."
 
 "If a piece really is valuable," Lia said, "arrange a consignment. You've done it before."
 
@@ -76,9 +86,11 @@ They worked through the account. Aya had put aside part of her own earnings from
 
 "Sometimes you need to stay in business."
 
-Aya looked at the account again. She wanted to argue that a gallery could not be founded entirely on small safe transactions. The Star Auction had its permanent galleries because people had bought stock other merchants could not afford, or recognized objects that other merchants had overlooked. To build an extraordinary collection, a person had to be willing to make a choice before it was obvious to everyone.
+In the auction district Aya had watched a modest dealer buy a set of damaged glass plates and emerge two seasons later with the finest summer collection in the city. She had known the plates were exceptional. She could still remember her frustration at watching somebody else pay for them.
 
-She knew, unfortunately, that Lia understood this.
+Lia would remember the dealers who had purchased the wrong plates. She would know their debts by name.
+
+Neither sister moved her pencil.
 
 "Keep the amber reserve," she said at last. "I won't draw against it."
 
@@ -134,7 +146,7 @@ He smiled. "You're difficult."
 
 "You're buying my attention for two months, not my business."
 
-He laughed properly at that. He agreed to the advance after asking two further questions about freight and insurance. Aya took him to the ship office and obtained a receipt for the payment. The collector's interest in a particular kind of summer instrument was written in the correspondence, but no identified original lens had been secured. She would have to examine whatever the keeper households actually offered.
+He laughed properly at that. Two questions about freight and insurance later, he signed. Aya walked him to the ship office and came away with a stamped receipt for the advance. She allowed herself to enjoy the stamp for the length of the walk back to the shop. Now she needed something worth selling.
 
 When she came back, Lia was setting out the next day's stock.
 
@@ -224,7 +236,9 @@ Ren put it into his hand.
 
 "Keep it dry."
 
-The tool had no useful relation to his three circuits. It would not reinforce a field or recover a lost phase. Ruan had wanted it as a boy because it had seemed to be the most interesting object in his father's workbox, because Ren could hold a tiny piece of glass in it while he worked and make the whole operation look effortless.
+The little hinge still had the faint catch it had possessed when he was ten. He pressed it open and shut. As a boy he had liked to watch Ren settle a fragment of glass between the pads, then work with both hands as if the glass had been suspended in the air.
+
+He had once thought his father's hands could repair anything.
 
 He put it in his bag.
 
@@ -316,17 +330,19 @@ She closed her bag.
 
 "That's particularly when you shouldn't."
 
-He was puzzled.
+He looked at her in genuine bewilderment.
 
-She looked at him.
+"I have spent half the morning asking Lia for the right to risk my own money," she said. "I didn't get on this ship so I could start asking you instead."
 
-"I have just spent half a morning explaining to my sister that I am not going to build my gallery out of her reserve. I don't want to build it out of yours, either."
+"I wouldn't make you ask."
+
+"That's worse."
+
+He was quiet. The money had been a picture in his mind: a bronze sign, two tall windows, her face when he handed her the key. She had refused a picture he had rather loved.
 
 "I only meant to help."
 
 "I know."
-
-She said it kindly, which annoyed him more than an argument would have done. He had not thought of his offer as something she would have to refuse. He had thought of the pleasure of giving her something she wanted.
 
 He looked at the folded receipt in her hand.
 
