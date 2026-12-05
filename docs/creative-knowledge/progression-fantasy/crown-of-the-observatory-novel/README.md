@@ -1,6 +1,21 @@
 # The Crown of the Observatory — expanded Book III manuscript
 
-**The Emperor of the Empty Star — Book III.** Original working novel, 2026-12-04. This is the longer-form realization of the [twenty-chapter treatment](../the-crown-of-the-observatory-expanded-book.md), preserving the [eight-chapter short version](../the-crown-of-the-observatory.md) as a distinct compressed specimen. The chapters are sequential prose, not chapter briefs. All twenty planned chapters are now realized as a complete first working draft of this bounded Book III story. No author acceptance, editorial qualification, final publication readiness or native Auteur generation is implied.
+**The Emperor of the Empty Star — Book III.** Original working novel, 2026-12-04. This is the longer-form realization of the [twenty-chapter treatment](../the-crown-of-the-observatory-expanded-book.md), preserving the [eight-chapter short version](../the-crown-of-the-observatory.md) as a distinct compressed specimen. The chapters are sequential prose, not chapter briefs. All twenty planned chapters are realized as a complete, editorially revised working manuscript of this bounded Book III story. The [complete pre-revision draft](https://github.com/ThorStarlord/auteur/tree/6c376aeabe1307779224b5ca817f67e6518e07ca/docs/creative-knowledge/progression-fantasy/crown-of-the-observatory-novel) remains recoverable at its exact commit. No author acceptance, independent editorial qualification, final publication readiness or native Auteur generation is implied.
+
+## Whole-manuscript literary revision
+
+All twenty chapters have received a prose and scene-level editorial pass. The revision retains the three movements, the first storm's genuine failure, the successive earned phase operations, the finite reserve and same-standard second attempt, and the separately achieved scholarly, commercial and artisan outcomes. It compresses recurring procedural explanation, differentiates the principal viewpoints, strengthens interiority and sensory perception, and develops emotional callbacks through the ordinary repair holder, the narrow window, the coat, the bells, the field marks and the final tower model.
+
+| Movement | Chapters | First draft words | Revised words |
+| --- | ---: | ---: | ---: |
+| Northward | 6 | 13,954 | 13,469 |
+| The People of Heaven | 8 | 20,119 | 18,744 |
+| Holding a Sky | 6 | 14,282 | 12,954 |
+| Total | 20 | 48,355 | 45,167 |
+
+Counts are whitespace-delimited chapter words including headings. Compression is descriptive evidence of editing, not a measure of literary quality. The earlier continuation snapshots below remain historical chapter-boundary records, not separate versions of the present outcome.
+
+Examples of the editorial intervention: Saren's field is perceived through reach, sound and practiced motion rather than an abstract power comparison; Eri stops an attractive historical inference at the dates; the first hall failure is bodily and emotionally immediate; Aya's objections to financing her gallery emerge through her own remembered experience and dialogue; the later practice and storm sequences use concrete recurring movements; the gallery opening resolves her commercial work rather than Ruan's finances. These are same-agent craft judgments. No independent reader test or matched generation comparison occurred.
 
 ## Part One — Northward
 
@@ -112,4 +127,4 @@ The voyage timing, silver marks, ship and crew, collector terms, household detai
 
 ## Standing
 
-The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The eight chapters of Part Two are now drafted: they realize the library, consignment negotiation, early practice, senior encounter, lower-ring demonstration, bell restoration, first hall failure and balcony. The six chapters of Part Three complete the sustained practice, final prepared window, anticipation, witnessed storm-hall victory, homecoming and independent gallery resolution. All twenty planned chapter movements have sequential prose drafts. The expanded manuscript is a complete first working draft of this Book III expedition, not final edited prose or evidence of reader response. The source biographies and treatment are reference commitments; all newly realized events and particulars remain creative proposals until author acceptance. The earlier short manuscript and treatment remain distinct.
+The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The eight chapters of Part Two are now drafted: they realize the library, consignment negotiation, early practice, senior encounter, lower-ring demonstration, bell restoration, first hall failure and balcony. The six chapters of Part Three complete the sustained practice, final prepared window, anticipation, witnessed storm-hall victory, homecoming and independent gallery resolution. All twenty planned chapter movements have sequential prose drafts. The expanded manuscript is a complete working draft of this Book III expedition with a whole-manuscript editorial pass, not publication-qualified prose or evidence of reader response. The source biographies and treatment are reference commitments; all newly realized events and particulars remain creative proposals until author acceptance. The earlier short manuscript and treatment remain distinct.
