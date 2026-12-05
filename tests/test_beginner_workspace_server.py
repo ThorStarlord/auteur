@@ -144,13 +144,38 @@ def test_create_and_read_beginner_workspace(tmp_path):
 
 
 def test_default_server_offers_deterministic_curated_discovery(tmp_path):
+    premise = (
+        "Before the winter ferry launches, Lysa must discover how the harbor wind "
+        "chart was altered and who changed it."
+    )
     with running_default_server(tmp_path) as server:
-        status, projection = post_json(server, "/api/beginner/workspaces", create_payload())
+        status, projection = post_json(
+            server,
+            "/api/beginner/workspaces",
+            {**create_payload(), "premise": premise},
+        )
         assert status == 201
         workspace_id = projection["workspace"]["workspace_id"]
         projection = command_json(server, workspace_id, "continue-architecture", projection, {})
         assert projection["discovery"]["status"] == "needs_author_choice"
-        assert len(projection["discovery"]["directions"]) >= 2
+        directions = projection["discovery"]["directions"]
+        assert len(directions) >= 2
+        assert all(premise in item["summary"] for item in directions)
+        assert len({item["summary"] for item in directions}) == len(directions)
+        assert projection["canonical_refs"] == []
+
+        selected = command_json(
+            server,
+            workspace_id,
+            "select-direction",
+            projection,
+            {"direction_id": directions[0]["direction_id"]},
+        )
+        assert selected["canonical_refs"] == []
+        accepted = command_json(server, workspace_id, "accept-direction", selected, {})
+        assert [item["milestone_id"] for item in accepted["canonical_refs"]] == ["story_direction"]
+        assert premise in accepted["identity_candidate"]["core_answer"]
+        assert not (tmp_path / "story_identity.yaml").exists()
 
 
 def test_http_projection_exposes_composed_decision_and_inspector_views(tmp_path):
