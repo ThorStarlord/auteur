@@ -6,7 +6,7 @@ import yaml
 
 from auteur.expression.book import BookExpressionStore
 from auteur.publish import publish
-from auteur.status import gather_status
+from auteur.status import _suggest_command, gather_status
 from conftest import copy_bootstrap_template
 
 
@@ -20,6 +20,13 @@ def _make_accepted_book(tmp_path: Path) -> Path:
     )
     store.accept(book["book_expression_id"])
     return project
+
+
+def test_missing_blueprint_suggestion_uses_supported_init_syntax(tmp_path: Path) -> None:
+    suggestion = _suggest_command(tmp_path)
+
+    assert suggestion is not None
+    assert "auteur init <project_path> --from blueprint.yaml" in suggestion
 
 
 def test_status_reports_a_current_local_publication(tmp_path: Path) -> None:

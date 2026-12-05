@@ -368,7 +368,7 @@ def _suggest_command(project_root: Path) -> str | None:
     if not bp_path.exists() or not bp_path.is_file():
         if identity_path.exists():
             return f"auteur blueprint init {identity_path} {project_root / 'blueprint.yaml'}"
-        return "auteur identity compile <story_identity.yaml> --output blueprint.yaml && auteur init blueprint.yaml <project_path>"
+        return "auteur identity compile <story_identity.yaml> --output blueprint.yaml && auteur init <project_path> --from blueprint.yaml"
 
     chapter_dirs = sorted(project_root.glob("chapters/*"))
     has_accepted_chapters = False
