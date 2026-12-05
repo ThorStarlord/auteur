@@ -1064,12 +1064,97 @@ def test_book_three_focus_proposal_uses_current_book_and_context(
     )
 
 
-def test_repeated_focus_rejects_legacy_book_two_route(tmp_path: Path) -> None:
+def test_cli_repeated_focus_for_book_two_uses_current_history_and_seed(
+    tmp_path: Path,
+    capsys,
+) -> None:
+    service = build_repeated_ledger(tmp_path, accepted_through_book=1)
+    history = service.load_repeated_history_for_book(2)
+    service.enter_repeated_book_planning(
+        2,
+        entered_by="archive-author",
+        intent="Carry forward the expiring access agreement.",
+        relevance_refs=history.accepted_fact_refs[:2],
+    )
+    seed = repeated_map_focus.RepeatedDecisionSeed(
+        question="How should Book 2 handle the dated access request?",
+        recommended_option_id="ask-resident-privately",
+        options=(
+            vertical_slice_models.DecisionOption(
+                option_id="ask-resident-privately",
+                label="Ask the resident privately",
+                summary="Invite the resident to renew, change, or end the arrangement.",
+                tradeoff="Access pauses until the resident makes a current choice.",
+            ),
+            vertical_slice_models.DecisionOption(
+                option_id="end-current-interval",
+                label="End the current interval",
+                summary="Return the key on the written date and invite a new request if help is still needed.",
+                tradeoff="This protects the date boundary but may delay useful help.",
+            ),
+        ),
+        rationale="A prior agreement's end date is not itself a renewal decision.",
+    )
+    seed_path = tmp_path / "book-2-focus-seed.yaml"
+    write_repeated_decision_seed(seed_path, seed)
+
+    assert (
+        main(
+            [
+                "series",
+                "journey",
+                "focus",
+                str(tmp_path),
+                "--book",
+                "2",
+                "--input",
+                str(seed_path),
+                "--repeated",
+                "--detail",
+            ]
+        )
+        == 0
+    )
+
+    output = capsys.readouterr().out
+    assert "Series Focus: Book 2" in output
+    assert "Ask the resident privately" in output
+    assert "not part of accepted Book 2 yet" in output
+    proposal_id = next(
+        line.removeprefix("Proposal ID: ")
+        for line in output.splitlines()
+        if line.startswith("Proposal ID: ")
+    )
+    proposal = service.store.load_next_decision_proposal(proposal_id)
+    assert proposal.book_number == 2
+    context = service.derive_repeated_book_context(2)
+    assert proposal.accepted_input_refs == context.generated_from
+    assert (
+        main(
+            [
+                "series",
+                "journey",
+                "decide",
+                str(tmp_path),
+                proposal_id,
+                "--choice",
+                "recommended",
+                "--repeated",
+            ]
+        )
+        == 0
+    )
+    action = service.store.load_decision_actions(proposal_id)[0]
+    assert action.selected_option_id == "ask-resident-privately"
+    assert service.load_accepted_book_direction(2) is None
+
+
+def test_repeated_focus_rejects_book_one_route(tmp_path: Path) -> None:
     service = SeriesVerticalSliceService(tmp_path)
 
-    with pytest.raises(ValueError, match="Book 3 or later"):
+    with pytest.raises(ValueError, match="Book 2 or later"):
         service.propose_repeated_next_decision(
-            2, decision_seed=book_three_decision_seed()
+            1, decision_seed=book_three_decision_seed()
         )
 
     proposal_root = service.store.root / "proposals" / "next-decision"
@@ -1507,10 +1592,10 @@ def test_cli_books_2_3_4_probe_surface_journey(
 
     Book 2 proves the two new probe-enabling CLI affordances through
     ``main(...)`` (``accepted-facts`` discovery and
-    ``plan-next-book --intent/--relevance`` intent entry), while R1 repeated
-    activation semantics are asserted through the already-qualified service
-    seam because ``journey map --book 2`` deliberately remains on the existing
-    V1 route. Books 3+ prove the repeated Map/Focus CLI route end to end.
+    ``plan-next-book --intent/--relevance`` intent entry). The legacy Book 2
+    Map/Focus route remains the default; separate tests cover explicit
+    ``--repeated`` Map/Focus selection. Books 3+ use the repeated Map/Focus
+    CLI route by default.
 
     RED baseline (before Boundary-2 surface): the ``accepted-facts`` command
     and the ``plan-next-book --intent/--relevance`` arguments do not exist yet,
@@ -2091,6 +2176,34 @@ def test_cli_map_book_2_keeps_legacy_v1_route_unrelated_to_repeated(
     assert "Next available decision" in out
     # No repeated-map language leaks into the V1 route.
     assert "Active continuity" not in out
+
+
+def test_cli_map_book_2_can_select_repeated_continuity_explicitly(
+    tmp_path: Path,
+    capsys,
+) -> None:
+    service = build_repeated_ledger(tmp_path, accepted_through_book=1)
+    enter_fixture_planning_intent(service, 2)
+
+    assert (
+        main(
+            [
+                "series",
+                "journey",
+                "map",
+                str(tmp_path),
+                "--book",
+                "2",
+                "--repeated",
+            ]
+        )
+        == 0
+    )
+
+    output = capsys.readouterr().out
+    assert "Series Map: Book 2" in output
+    assert "Current constraints" in output
+    assert "archive.founding_record state is forged" in output
 
 
 def _corrupt_accepted_realization_revision(service: SeriesVerticalSliceService) -> None:

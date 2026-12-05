@@ -1,8 +1,8 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-11-05
+**Last reconciled:** 2026-12-05 (targeted product-convergence checkpoint)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `94e52a06fea6e56e52b6fad6c3c5d35fdfddfced` (S2 correction-integrity PR #500; development integration, not host-agent or release qualification)
+**Main reviewed for this reconciliation:** `efdbaa69855d75816a5c2fe10d183291db8d94fa` (PR #687 roadmap integration; development baseline, not release qualification)
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
@@ -12,7 +12,13 @@ Short operational handoff only; history belongs in Git, PRs, issues, qualificati
 
 The owner endorsed the integrated narrative atelier as the intended development destination, with the bounded [1.0 Support Scope](docs/1.0-scope.md) as an intermediate milestone. The [Integrated Product Construction and Convergence Roadmap](docs/product/auteur-product-convergence-roadmap.md) maps the existing Mission/PRD to twelve bounded functional completion obligations, cumulative product states and a coordinated execution program. It is a development planning contract, not a change to the Mission, 1.0 release promise, architecture, existing acceptance owners or current qualification status.
 
-**Current execution anchor:** [#685](https://github.com/ThorStarlord/auteur/pull/685) was inspected at `1730e3c5b43ffeb606bc0039454ff98b2f8ffe36`; its latest evidence reports 16/16 recovered actual Chapter-owner lifecycle cases and same-agent artistic revision, with unchanged production/test blobs from `5b93ac4f978b536b1dd93a28682f01bc870e00ec`. That is bounded isolated execution, not a full package/Studio/native Book journey or original repository test pass. [#673](https://github.com/ThorStarlord/auteur/issues/673) remains the connected execution handoff; reconcile its earlier head pointer against the live candidate before running the named focused and integration suites. [#686](https://github.com/ThorStarlord/auteur/pull/686) at `9db8d348e19027c96a0b44c5404365d7516c01de` remains independently reviewable documentation and direct-authored fiction, not application efficacy evidence. No new runtime work, merge, acceptance, release, or qualification is claimed here.
+**Integrated planning and knowledge:** [#687](https://github.com/ThorStarlord/auteur/pull/687) merged as `efdbaa69855d75816a5c2fe10d183291db8d94fa`, making the owner-endorsed convergence roadmap canonical. [#686](https://github.com/ThorStarlord/auteur/pull/686) merged as `2f5d5330adeccf91435fc475cf48653c45375443`, retaining specialist knowledge and direct-authored fiction. These are development and knowledge baselines, not application or release qualification.
+
+**Native execution:** [#673](https://github.com/ThorStarlord/auteur/issues/673) is closed after source-identified native execution. The selected Project/Chapter/author-context/Bard slice passed 81 tests; Architecture/Genre/Realization/composition passed 160; Node passed 18; served-browser checks passed 3. This closes P1's named integration responsibility, not full application qualification.
+
+**Current runtime candidate:** [#685](https://github.com/ThorStarlord/auteur/pull/685) remains a draft PR, reconciled with the merged documentation baseline at `6052df6a9a52e11943b842997c45bb21e6eb6841`. A disposable accepted-Book journey exposed and repaired stale publication selection, title-only reconciliation inspection, and completion-hash projection. Focused Book reconciliation/acceptance, publishing/status, and lint checks passed on that head. The candidate has not been merged or release-qualified; M0 and P2 remain in progress.
+
+**Continuation:** finish the active C1 recovery-command correction on the #685 branch, then continue against the smallest evidenced core or author-experience gap. Preserve the historical evidence below at its original claim ceilings; do not treat these targeted checks as M6 completion.
 
 **Continuation:** retain the creative knowledge independently; complete actual integrated native use and repair observed friction when a connected executor is available; then close the existing core, authoring, creative intelligence, Book and Series journey gaps in the roadmap's cumulative order. Do not create a second tracker or turn every candidate direction into a task. This is not a full status reconciliation; the historical evidence below retains its original ceilings.
 

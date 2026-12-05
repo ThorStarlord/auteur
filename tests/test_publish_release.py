@@ -265,6 +265,36 @@ class TestCLIIntegration:
         assert result["snapshot_id"].startswith("pub_")
         assert (tmp_path / "cli.html").exists()
 
+    def test_cli_multiple_formats_rejects_single_output_without_partial_file(
+        self, tmp_path: Path, capsys: pytest.CaptureFixture[str],
+    ) -> None:
+        project = _make_book(tmp_path)
+        output = tmp_path / "combined.html"
+        from auteur.cli import main
+
+        result = main([
+            "publish", "--project", str(project), "--format", "html,epub",
+            "--output", str(output),
+        ])
+
+        assert result != 0
+        assert not output.exists()
+        assert "--output-dir" in capsys.readouterr().err
+
+    def test_cli_multiple_formats_publish_to_output_dir(self, tmp_path: Path) -> None:
+        project = _make_book(tmp_path)
+        output_dir = tmp_path / "exports"
+        from auteur.cli import main
+
+        result = main([
+            "publish", "--project", str(project), "--format", "html,epub",
+            "--output-dir", str(output_dir),
+        ])
+
+        assert result == 0
+        assert (output_dir / "book.html").is_file()
+        assert (output_dir / "book.epub").is_file()
+
 
 # ---------------------------------------------------------------------------
 # Packaging

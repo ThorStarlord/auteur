@@ -62,6 +62,7 @@ def render_bard_prompt(
     prior_draft: str | None,
     findings: list[CriticFinding] | None,
     author_context: dict[str, Any] | None = None,
+    artistic_revision: bool = False,
 ) -> tuple[str, str]:
     chars_in_outline = sorted({
         s.get("pov_character")
@@ -99,8 +100,30 @@ def render_bard_prompt(
             ),
             json.dumps(author_context, indent=2, ensure_ascii=False, sort_keys=True),
         ])
+        current_plan = author_context.get("current_plan")
+        if isinstance(current_plan, dict) and current_plan.get("artistic_goal"):
+            parts.append(
+                "Treat current_plan.artistic_goal as a requested artistic direction, "
+                "not an accepted story fact or permission to change the outline. "
+                "Use relevant supplied prior Expression to realize the requested experience "
+                "while preserving POV, contract and established events. "
+                "Do not invent missing prior events to manufacture a callback."
+            )
 
-    if prior_draft is not None and findings is not None:
+    if artistic_revision:
+        if not isinstance(prior_draft, str) or not prior_draft.strip() or findings is not None:
+            raise ValueError("artistic revision requires a nonempty Working draft without critic findings")
+        parts.extend([
+            "",
+            "## REWRITE TASK — ARTISTIC REVISION",
+            "Revise this Working draft for the requested artistic direction. "
+            "It is not accepted Expression. No rejection or critic findings are assumed. "
+            "Preserve the outline, POV, contract and accepted story facts.",
+            "",
+            "### PREVIOUS WORKING DRAFT",
+            prior_draft,
+        ])
+    elif prior_draft is not None and findings is not None:
         finding_block = "\n".join(
             f"- [{f.severity}] {f.rule}: {f.requested_change}\n    evidence: {f.evidence}"
             for f in findings

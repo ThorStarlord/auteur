@@ -1,4 +1,4 @@
-"""Served Studio: from an Atelier concept into its Book and Series plans, read-only, and back.
+"""Served Studio: from an Atelier concept into Book and Series context, read-only, and back.
 
 A concept shows a Book plan only when that Book records a reference to the concept's node id. The
 project's Series plan and Directions are offered as context, never as related plans. Opening the view
@@ -11,6 +11,7 @@ import shutil
 import sys
 import time
 from pathlib import Path
+from urllib.request import urlopen
 
 import pytest
 from playwright.sync_api import sync_playwright
@@ -19,6 +20,8 @@ from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.beginner.studio_architecture import complete_architecture, project_architecture
 from auteur.beginner.studio_store import CanvasStore
 from auteur.host_agent import HostAgentRequest, build_host_agent_response
+from auteur.series.vertical_slice_models import ArtifactRef, RealizationCandidate, StateTransition
+from auteur.series.vertical_slice_service import SeriesVerticalSliceService
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "scripts"))
@@ -59,6 +62,7 @@ def projects(tmp_path_factory):
     seed_atelier(context, "atelier-small", SPECIMENS["atelier-small"])
     shutil.copyfile(seed.FULL_PLAN, context / "series_identity.yaml")
     seed.seed_sparse(context)
+    accept_book_outcome(context)
     seed_atelier(root / "none", "atelier-small", SPECIMENS["atelier-small"])
     damaged = root / "damaged"
     seed.remove_node(seed.seed_spring(damaged), seed.REMOVED_NODE)
@@ -99,6 +103,27 @@ def choose(page, concept):
 
 def place(snapshot):
     return {key: snapshot[key] for key in ("focus", "trail", "mode", "depth", "camera", "positions")}
+
+
+def accept_book_outcome(project):
+    service = SeriesVerticalSliceService(project)
+    metadata = service.load_book_direction_metadata(1)
+    assert metadata is not None
+    candidate = RealizationCandidate(
+        candidate_id="studio-browser-book-1-outcome",
+        book_number=1,
+        summary="A resident chooses a bounded interval.",
+        transitions=[StateTransition(
+            transition_id="resident-choice",
+            subject="resident",
+            attribute="access interval",
+            after="one week, chosen by the resident",
+            explanation="The resident makes the current choice privately.",
+        )],
+        source_refs=[ArtifactRef(artifact_id="book-1-direction", revision=metadata.revision)],
+    )
+    service.propose_realization(candidate)
+    service.accept_realization(candidate.candidate_id, accepted_by="browser test author")
 
 
 def test_a_concept_opens_the_book_that_records_it_and_returns(browser, projects):
@@ -147,6 +172,7 @@ def test_project_plans_are_context_not_links_and_a_hypothesis_is_only_drafted(br
     page, errors, writes, _ = open_atelier(browser, projects["context"], "atelier-small")
     genre = next(c["id"] for c in page.evaluate(SNAP)["concepts"] if c["facet"] == "genres" and c["tier"] == 1)
     choose(page, genre)
+    assert "1 accepted Book outcome" in page.evaluate(SECTION)
     section = page.evaluate(SECTION)
     assert "Recorded in Book plans" not in section
     assert "Not linked to this concept" in section and "The Ash Empire Trilogy" in section
@@ -165,6 +191,31 @@ def test_project_plans_are_context_not_links_and_a_hypothesis_is_only_drafted(br
     assert page.evaluate("document.activeElement === document.querySelector('#architecture-creative-agent-panel textarea')")
     assert page.evaluate(SNAP)["series"]["leaf"]["from"] == genre  # the view the author left is still open
     assert not writes and not errors  # a drafted question is not a sent one
+
+
+def test_accepted_book_outcome_is_visible_in_served_series_context(browser, projects):
+    page, errors, writes, _ = open_atelier(browser, projects["context"], "atelier-small")
+    api = json.loads(urlopen(f"{projects['context']}/api/beginner/studio/canvases/atelier-small/series-context").read())
+    assert api["sources"]["series_outcomes"]["state"] == "available"
+    browser_api = page.evaluate("fetch('/api/beginner/studio/canvases/atelier-small/series-context').then(r => r.json())")
+    assert browser_api["sources"]["series_outcomes"]["state"] == "available"
+    genre = next(c["id"] for c in page.evaluate(SNAP)["concepts"] if c["facet"] == "genres" and c["tier"] == 1)
+    choose(page, genre)
+    assert page.evaluate(SNAP)["series"]["version"] == browser_api["version"]
+    page.locator('#studio-atelier [data-key="series-open"]').click()
+    page.wait_for_function(f"({SNAP}).series.status === 'ready'", timeout=10000)
+    assert not errors, errors
+    page.locator('#studio-atelier .atl-folio details summary').filter(has_text="Book 1 accepted outcome").click()
+    folio = page.evaluate(FOLIO)
+    assert "ACCEPTED BOOK OUTCOMES" in folio.upper()
+    for text in (
+        "Accepted against the current Book 1 Direction (revision 1).",
+        "one week, chosen by the resident",
+        "realization-bundle-studio-browser-book-1-outcome.yaml",
+        "They are not links to a working Architecture.",
+    ):
+        assert text in folio, text
+    assert not writes and not errors
 
 
 def test_damaged_and_stale_records_are_reported_and_withheld(browser, projects):

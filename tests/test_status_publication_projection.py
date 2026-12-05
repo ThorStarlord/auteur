@@ -1,0 +1,117 @@
+from __future__ import annotations
+
+from pathlib import Path
+
+import yaml
+
+from auteur.expression.book import BookExpressionStore
+from auteur.publish import publish
+from auteur.status import _suggest_command, gather_status
+from conftest import copy_bootstrap_template
+
+
+def _make_accepted_book(tmp_path: Path) -> Path:
+    project = tmp_path / "project"
+    project.mkdir(parents=True)
+    copy_bootstrap_template(project)
+    store = BookExpressionStore(project)
+    book = store.compose(
+        ["chapter_01", "chapter_02"], title="The Lantern at Low Water"
+    )
+    store.accept(book["book_expression_id"])
+    return project
+
+
+def test_missing_blueprint_suggestion_uses_supported_init_syntax(tmp_path: Path) -> None:
+    suggestion = _suggest_command(tmp_path)
+
+    assert suggestion is not None
+    assert "auteur init <project_path> --from blueprint.yaml" in suggestion
+
+
+def test_status_reports_a_current_local_publication(tmp_path: Path) -> None:
+    project = _make_accepted_book(tmp_path)
+    publish(project, formats=["html", "epub"], output_dir=tmp_path / "exports")
+
+    status = gather_status(project)
+
+    assert status["book"]["publication"]["status"] == "published"
+    assert status["book"]["publication"]["formats"] == ["html", "epub"]
+    assert status["book"]["publication"]["created_at"]
+    assert status["stages"]["publishing"]["complete"] is True
+    assert "html" in status["stages"]["publishing"]["detail"]
+    assert "epub" in status["stages"]["publishing"]["detail"]
+
+
+def test_status_marks_publication_stale_after_book_changes(tmp_path: Path) -> None:
+    project = _make_accepted_book(tmp_path)
+    publish(project, formats=["html"], output_dir=tmp_path / "exports")
+    store = BookExpressionStore(project)
+    updated = store.compose(
+        ["chapter_01", "chapter_02"], title="The Key Returned"
+    )
+    store.accept(updated["book_expression_id"])
+
+    status = gather_status(project)
+
+    assert status["book"]["publication"]["status"] == "stale"
+    assert status["stages"]["publishing"]["complete"] is False
+
+
+def test_status_marks_publication_stale_when_output_changes(tmp_path: Path) -> None:
+    project = _make_accepted_book(tmp_path)
+    publish(project, formats=["html"], output_dir=tmp_path / "exports")
+    run = yaml.safe_load(
+        (project / ".auteur" / "publishing" / "latest.yaml").read_text(
+            encoding="utf-8"
+        )
+    )
+    output = Path(run["renderers"][0]["output_path"])
+    output.write_text("changed after publication", encoding="utf-8")
+
+    status = gather_status(project)
+
+    assert status["book"]["publication"]["status"] == "stale"
+    assert status["stages"]["publishing"]["complete"] is False
+
+
+def test_book_reconciliation_reports_existing_inspection(tmp_path: Path) -> None:
+    project = _make_accepted_book(tmp_path)
+    inspections = project / "book" / "expression" / "reconciliation" / "inspections"
+    inspections.mkdir(parents=True)
+    (inspections / "inspection_001.yaml").write_text(
+        "inspection_id: inspection_001\n", encoding="utf-8"
+    )
+
+    status = gather_status(project)
+
+    assert status["reconciliation"]["status"] == "inspected"
+    assert status["stages"]["reconciliation"]["complete"] is False
+
+
+def test_current_reconciliation_takes_precedence_over_legacy_completion(
+    tmp_path: Path,
+) -> None:
+    project = _make_accepted_book(tmp_path)
+    current = (
+        project / "book" / "expression" / "reconciliation"
+        / "inspections" / "inspection_current.yaml"
+    )
+    current.parent.mkdir(parents=True, exist_ok=True)
+    current.write_text("inspection_id: inspection_current\n", encoding="utf-8")
+
+    legacy_completion = (
+        project / ".auteur" / "book" / "expression" / "reconciliation"
+        / "completions" / "completion_legacy.yaml"
+    )
+    legacy_completion.parent.mkdir(parents=True, exist_ok=True)
+    legacy_completion.write_text(
+        "completion_id: completion_legacy\n", encoding="utf-8"
+    )
+
+    status = gather_status(project)
+
+    assert status["book"]["completions"] == 0
+    assert status["reconciliation"]["status"] == "inspected"
+    assert status["stages"]["reconciliation"]["complete"] is False
+    assert status["suggested_command"] is not None

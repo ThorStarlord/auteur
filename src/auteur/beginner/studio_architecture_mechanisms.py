@@ -21,6 +21,7 @@ import json
 from typing import Any, Iterable
 
 from .studio_architecture_review import _COMPONENT_FIELDS, _summary, _title
+from .studio_engine_composition import composition_field
 
 MAX_MECHANISMS = 80
 MAX_HISTORICAL_VERSIONS = 6
@@ -42,6 +43,7 @@ ROUTE_MEANING = {
     "referenced_by_working_book": "a readable Working Book references this node",
     "historical_in_revision": "an earlier applied version recorded it",
     "adjacent_to": "one recorded link or interaction away from a seed node",
+    "composition_context": "directly associated by an explicit engine link or phase development reference; not a causal inference",
 }
 
 # Working Book element classes, each with a reserved share of the cap so that no class crowds out another: a Book's recorded
@@ -153,6 +155,16 @@ def mechanism_inventory(
             "historical_sha256": _digest(before) if historical and before is not None else None,
             "version_request_sha256": version,
         }
+        sides = {"historical": before} if historical else {"baseline": before, "proposed": after}
+        details = {}
+        for side, record in sides.items():
+            fields = composition_field(label, record)
+            if fields:
+                raw = json.dumps(fields, ensure_ascii=False, sort_keys=True)
+                details[side] = {"field": next(iter(fields)), "text": _clip(raw, 700),
+                                 "is_excerpt": len(raw) > 700}
+        if details:
+            found[key]["composition_details"] = details
 
     # 1. Records the proposal changes, in the owner's collection order.
     for _, _, label, _ in _COMPONENT_FIELDS:
@@ -183,6 +195,42 @@ def mechanism_inventory(
             if touched:
                 add(key, "adjacent_to:" + ",".join(touched))
 
+    # Bounded direct context for changed engines, composed links and phase movements.
+    # Inspect both sides so a removed relationship does not disappear from the inquiry.
+    # These additional associations do not grant inheritance or causality.
+    def composition_refs(key, entry):
+        if not composition_field(key[0], entry):
+            return set()
+        if key[0] == "link":
+            return {entry["source"], entry["target"]}
+        if key[0] == "phase":
+            return {ref for row in entry["development"] for ref in row["engine_ids"]}
+        return {key[1]} if key[0] == "node" else set()
+
+    keys = set(old) | set(new)
+    composition_seeds = set()
+    for key in keys:
+        before, after = old.get(key), new.get(key)
+        if before == after:
+            continue
+        if key[0] == "node" and any(row and row.get("category") == "engine" for row in (before, after)):
+            composition_seeds.add(key[1])
+        composition_seeds.update(composition_refs(key, before) | composition_refs(key, after))
+    for key in sorted(keys):
+        if key[0] not in ("link", "phase"):
+            continue
+        refs = composition_refs(key, old.get(key)) | composition_refs(key, new.get(key))
+        touched = refs & composition_seeds
+        if not touched:
+            continue
+        route = "composition_context:" + ",".join(sorted(touched))
+        if key not in found:
+            add(key, route)
+        for ref in sorted(refs):
+            node = ("node", ref)
+            if node not in found and node in keys:
+                add(node, route)
+
     ordered = list(found.values())
     kept = ordered[:limit]
     for index, row in enumerate(kept, start=1):
@@ -194,7 +242,7 @@ def mechanism_inventory(
 def seed_node_identifiers(inventory: dict[str, Any]) -> set[str]:
     """Node identifiers selected by a seed route (not only by adjacency): the nodes Working Book elements may cite."""
     return {row["record_id"] for row in inventory["items"] if row["record_kind"] == "node"
-            and any(not route.startswith("adjacent_to:") for route in row["routes"])}
+            and any(not route.startswith(("adjacent_to:", "composition_context:")) for route in row["routes"])}
 
 
 def _element_class(collection: str, question_linked: bool = False) -> int:

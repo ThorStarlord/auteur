@@ -43,6 +43,42 @@ def test_separator_edit_creates_book_proposal_without_canonical_mutation(tmp_pat
     assert book_path.read_text(encoding="utf-8") == original
 
 
+def test_title_edit_creates_book_proposal_without_canonical_mutation(tmp_path: Path) -> None:
+    project, book_id = make_book(tmp_path)
+    book_path = project / "book" / "expression" / "book_v001.md"
+    original = book_path.read_text(encoding="utf-8")
+    edited = project / "edited.md"
+    edited.write_text(original.replace("# The Lantern at Low Water", "# The Bowl Under the Lamp", 1), encoding="utf-8")
+
+    store = BookReconciliationStore(project)
+    inspection = store.inspect(edited, book_id)
+
+    assert inspection["status"] == "changed"
+    assert inspection["book_findings"] == [
+        {
+            "finding_id": "book:title",
+            "owner": "book_expression",
+            "target_id": "book_01",
+            "classification": "title_changed",
+            "source_revision": 1,
+            "source_hash": inspection["book_content_hash"],
+            "original_text": "The Lantern at Low Water",
+            "edited_text": "The Bowl Under the Lamp",
+            "recommended_proposal": "book_title_change_proposal",
+        }
+    ]
+
+    routed = store.route(inspection["inspection_id"])
+
+    assert routed["status"] == "routed"
+    assert len(routed["book_proposals"]) == 1
+    proposal = store._load_proposal(routed["book_proposals"][0])
+    assert proposal["proposal_type"] == "book_title_change_proposal"
+    assert proposal["original"] == "The Lantern at Low Water"
+    assert proposal["proposed"] == "The Bowl Under the Lamp"
+    assert book_path.read_text(encoding="utf-8") == original
+
+
 def test_stale_book_blocks_routing(tmp_path: Path) -> None:
     project, book_id = make_book(tmp_path)
     manuscript = project / "book" / "expression" / "book_v001.md"

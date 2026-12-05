@@ -41,6 +41,7 @@ from .studio_architecture_mechanisms import (
 from .studio_architecture_question_projection import project_architecture_questions
 from .studio_architecture_questions import text_digest
 from .studio_store import CanvasStore
+from .studio_engine_composition import has_engine_composition, PROSPECTIVE_GUIDANCE
 
 SCHEMA = "studio-revision-consequence/1"
 SCHEMA_V2 = "studio-revision-consequence/2"
@@ -716,7 +717,8 @@ def build_consequence_packet(store: CanvasStore, review: dict[str, Any], baselin
             endpoints=row["endpoints"], baseline_text=row["baseline_text"], proposed_text=row["proposed_text"],
             historical_text=row["historical_text"], baseline_sha256=row["baseline_sha256"],
             proposed_sha256=row["proposed_sha256"], historical_sha256=row["historical_sha256"],
-            version_request_sha256=row["version_request_sha256"])
+            version_request_sha256=row["version_request_sha256"],
+            **({"composition_details": row["composition_details"]} if "composition_details" in row else {}))
     present_nodes = {node["id"] for node in list(baseline.get("nodes", [])) + list(proposed.get("nodes", []))}
     elements = book_element_candidates(
         book_rows, seed_node_identifiers(inventory), present_nodes, question_ids=examined)
@@ -777,7 +779,12 @@ def build_consequence_packet(store: CanvasStore, review: dict[str, Any], baselin
             "mechanism_cap": MAX_MECHANISMS,
             "book_element_cap": MAX_BOOK_ELEMENTS,
         },
-        "mechanism_vocabulary": {"provenance": PROVENANCE_MEANING, "routes": ROUTE_MEANING},
+        "mechanism_vocabulary": {"provenance": PROVENANCE_MEANING, "routes": {
+            key: meaning for key, meaning in ROUTE_MEANING.items()
+            if key != "composition_context" or any(
+                route.startswith("composition_context:") for row in inventory["items"] for route in row["routes"]
+            )
+        }},
         # Which identifiers each field may take, derived from the same kinds and provenance the owner checks. It is guidance for
         # the responding agent; the owner still checks every citation against the request.
         "citation_index": _citation_index(evidence),
@@ -914,7 +921,11 @@ def prepare_architecture_consequence(store: CanvasStore, *, contract_version: in
         answer_model = ConsequenceAnswerV2 if contract_version == 2 else ConsequenceAnswerV3
         request = build_host_agent_request(
             candidate_id="studio-consequence-" + _digest({"settings": settings, "user": user})[:24],
-            role=ROLE, system=_SYSTEM_V2 if contract_version == 2 else _SYSTEM_V3, user=user, settings=settings,
+            role=ROLE, system=(_SYSTEM_V2 if contract_version == 2 else _SYSTEM_V3) + (
+                "\n" + PROSPECTIVE_GUIDANCE
+                if contract_version == 3 and (has_engine_composition(current["candidate"])
+                                             or has_engine_composition(review["candidate"])) else ""
+            ), user=user, settings=settings,
             output_contract=model_output_contract(answer_model),
         )
         base = _root(store)

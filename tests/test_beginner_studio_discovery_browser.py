@@ -229,3 +229,55 @@ def test_an_answer_that_finds_nothing_worth_recording_says_why_and_changes_nothi
         assert errors == []
     assert json.dumps(_candidate(store)["candidate"], sort_keys=True) == before_candidate
     assert book_records(project) == before_books
+
+
+def test_book_development_review_remains_advisory_without_questions(browser, identified, tmp_path):
+    project = copy_of(identified, tmp_path)
+    store = store_for(project)
+    before_candidate = json.dumps(_candidate(store)["candidate"], sort_keys=True)
+    before_books = book_records(project)
+    with served(browser, project) as (server, page, errors):
+        page.locator('#studio-atelier [data-key="discover-open"]').click()
+        page.wait_for_selector("#studio-atelier .atl-discover-request", timeout=10000)
+        page.get_by_label("Optional Working Book for opportunity review").fill("24")
+        page.locator('#studio-atelier [data-key="discover-prepare"]').click()
+        page.wait_for_selector('#studio-atelier textarea[aria-label="Prepared discovery request"]', timeout=15000)
+        request = project_architecture_discoveries(store)["pending"]["request"]
+        focus = json.loads(request["user"])["discovery_packet"]["development_focus"]
+        assert focus["book_number"] == 24
+        element = next(item for item in focus["elements"] if item["collection"] == "local_resolution")
+        response = {
+            "schema_version": 2,
+            "coverage_note": "I considered one local resolution and leave other possibilities open.",
+            "possibilities": [{
+                "title": "A consequence worth exploring",
+                "kind": "overlooked_consequence",
+                "possibility": "A participant could decline a further undertaking.",
+                "significance": "This may clarify what the local resolution actually permits.",
+                "questions": [],
+                "evidence": [{"ref_kind": "book_element", "ref_id": element["id"],
+                              "book_number": 24, "note": "A local resolution in the working Book."}],
+                "basis": "speculative",
+                "assumptions": [],
+                "counterevidence": [],
+                "gains": "A more concrete choice.",
+                "costs": "Another scene may not be worth the attention.",
+                "next_investigation": "Try a short scene if the author wants to explore the consequence.",
+            }],
+            "no_possibility_reason": None,
+            "uncertainties": [],
+        }
+        page.get_by_label("Discovery response").fill(replay(request, response))
+        page.locator('#studio-atelier [data-key="discover-validate"]').click()
+        page.wait_for_selector('#studio-atelier [data-key="discover-decision:p1"]', timeout=15000)
+        text = folio_text(page)
+        assert "Book opportunity · advisory" in text
+        assert "No existing question is claimed for this opportunity." in text
+        assert "Bounded review:" in text
+        assert page.locator('#studio-atelier [data-key="discover-investigate:p1"]').count() == 0
+        page.locator('#studio-atelier details[data-key^="discover:"][data-key$=":evidence"] summary').first.click()
+        assert "Working Book development (noncanonical)" in folio_text(page)
+        assert "Recorded working text:" in folio_text(page)
+        assert errors == []
+    assert json.dumps(_candidate(store)["candidate"], sort_keys=True) == before_candidate
+    assert book_records(project) == before_books

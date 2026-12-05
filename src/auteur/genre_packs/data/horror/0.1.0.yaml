@@ -1,0 +1,254 @@
+{
+  "pack_id": "horror",
+  "display_name": "Horror",
+  "version": "0.1.0",
+  "schema_version": 1,
+  "description": "Craft knowledge for dread, vulnerability and destabilized safety, from intimate uncanny experience to supernatural threat. Does not equate intensity with graphic harm or assume a particular moral worldview.",
+  "audience_promises": [
+    {
+      "id": "dread",
+      "description": "Anticipate a credible unwanted possibility under meaningful uncertainty.",
+      "strength": "STRONG_DEFAULT"
+    },
+    {
+      "id": "vulnerability",
+      "description": "Experience a narrowing or transformation of safe options.",
+      "strength": "STRONG_DEFAULT"
+    },
+    {
+      "id": "uncanny",
+      "description": "Recognize something familiar whose changed meaning unsettles the prior world.",
+      "strength": "STRONG_DEFAULT"
+    }
+  ],
+  "emotional_targets": [
+    {
+      "id": "dread",
+      "name": "Dread",
+      "description": "Threat becomes imaginable before its outcome is known."
+    },
+    {
+      "id": "unease",
+      "name": "Unease",
+      "description": "A small deviation destabilizes the familiar without immediate explanation."
+    },
+    {
+      "id": "grief",
+      "name": "Grief and loss",
+      "description": "Threat matters because something valued may be altered or lost."
+    }
+  ],
+  "narrative_engines": [
+    {
+      "id": "costly_response",
+      "name": "Costly response",
+      "description": "Actions that would normally protect, verify or escape carry a new consequence; the response itself can deepen exposure.",
+      "core_conflict": "The desire for safety or truth versus the cost of securing it."
+    },
+    {
+      "id": "familiar_distortion",
+      "name": "Distorted familiarity",
+      "description": "A repeated ordinary detail changes standing, making a trusted practice or space uncertain.",
+      "core_conflict": "Need for ordinary intimacy or routine versus new apprehension."
+    },
+    {
+      "id": "bounded_rule",
+      "name": "Bounded threat rule",
+      "description": "A supernatural or natural pressure has enough consistent behavior for meaningful decisions while leaving some aspects unknown.",
+      "core_conflict": "Understanding a threat versus the ability to act on that understanding."
+    }
+  ],
+  "core_conventions": [
+    {
+      "id": "valued_normality",
+      "description": "Establish what safety, routine or relationship means before destabilizing it.",
+      "strength": "STRONG_DEFAULT",
+      "revision_direction": "Construct an ordinary moment worth losing."
+    },
+    {
+      "id": "meaningful_options",
+      "description": "Constrain rather than erase all agency unless helplessness is the explicit artistic aim.",
+      "strength": "STRONG_DEFAULT",
+      "revision_direction": "Expose at least one meaningful costly choice."
+    },
+    {
+      "id": "quiet_dread",
+      "description": "Dread can intensify without adding an attack, explanation or spectacle.",
+      "strength": "OPTIONAL_TECHNIQUE",
+      "revision_direction": "Vary anticipation, sensory emphasis or knowledge access with events fixed."
+    }
+  ],
+  "scene_functions": [
+    {
+      "id": "normal_before",
+      "name": "Valued normality",
+      "description": "Let the reader inhabit an ordinary trusted practice before the deviation.",
+      "narrative_impact": "Makes the threatened value particular rather than abstract."
+    },
+    {
+      "id": "costly_test",
+      "name": "Costly test",
+      "description": "An attempted check or protective action changes risk or harms a valued relationship.",
+      "narrative_impact": "Converts epistemic desire into dramatic cost."
+    },
+    {
+      "id": "aftereffect",
+      "name": "Aftereffect",
+      "description": "Show a familiar gesture that no longer has its former meaning.",
+      "narrative_impact": "Preserves irreversible consequence without another escalation."
+    }
+  ],
+  "conflict_families": [
+    {
+      "id": "truth_safety",
+      "name": "Truth versus safety",
+      "description": "Learning what happens may itself threaten a person or relationship."
+    },
+    {
+      "id": "attachment_protection",
+      "name": "Attachment versus protection",
+      "description": "A character must weigh proximity to what they value against the risks of remaining near it."
+    }
+  ],
+  "framing_modes": [
+    "uncanny",
+    "intimate"
+  ],
+  "subgenre_profiles": [
+    {
+      "profile_id": "uncanny",
+      "display_name": "Uncanny horror",
+      "description": "Familiar life made unreliable.",
+      "base_pack_id": "horror",
+      "primary_emotions": [
+        "unease",
+        "dread"
+      ],
+      "preferred_narrative_engines": [
+        "familiar_distortion",
+        "bounded_rule"
+      ],
+      "preferred_framing": "uncanny",
+      "resolution_expectations": [],
+      "boundary_warnings": [],
+      "evaluation_priorities": []
+    },
+    {
+      "profile_id": "intimate_dread",
+      "display_name": "Intimate dread",
+      "description": "Loss of safe intimacy and costly knowledge.",
+      "base_pack_id": "horror",
+      "primary_emotions": [
+        "dread",
+        "grief"
+      ],
+      "preferred_narrative_engines": [
+        "costly_response",
+        "familiar_distortion"
+      ],
+      "preferred_framing": "intimate",
+      "resolution_expectations": [],
+      "boundary_warnings": [],
+      "evaluation_priorities": []
+    }
+  ],
+  "resolution_patterns": [
+    {
+      "id": "survive_changed",
+      "name": "Survival changed",
+      "description": "A threat ends or is escaped, but a meaningful cost persists."
+    },
+    {
+      "id": "open_dread",
+      "name": "Open dread",
+      "description": "Resolve the immediate dramatic choice while leaving a bounded threat or altered understanding."
+    }
+  ],
+  "escalation_patterns": [
+    {
+      "id": "anticipation",
+      "name": "Escalate anticipation",
+      "description": "Make a possible consequence legible before deciding whether it occurs."
+    },
+    {
+      "id": "loss_of_options",
+      "name": "Narrow safe options",
+      "description": "Change what formerly reliable actions can accomplish; keep consequences and rules consistent."
+    }
+  ],
+  "boundary_rules": [
+    {
+      "id": "boundary_harm_without_value",
+      "description": "Intensity increases but the threatened experience or relationship is not worth caring about.",
+      "strength": "BOUNDARY_WARNING",
+      "warning_message": "Establish a particular valued state before its distortion."
+    },
+    {
+      "id": "boundary_inconsistent_rule",
+      "description": "The threat changes rules solely to prolong danger.",
+      "strength": "BOUNDARY_WARNING",
+      "warning_message": "Distinguish unknown conditions from contradictory established behavior."
+    }
+  ],
+  "failure_modes": [
+    {
+      "id": "harm_without_value",
+      "name": "Harm without valued stakes",
+      "description": "Intensity increases but the threatened experience or relationship is not worth caring about.",
+      "revision_direction": "Establish a particular valued state before its distortion."
+    },
+    {
+      "id": "inconsistent_rule",
+      "name": "Conveniently inconsistent threat",
+      "description": "The threat changes rules solely to prolong danger.",
+      "revision_direction": "Distinguish unknown conditions from contradictory established behavior."
+    },
+    {
+      "id": "all_escalation",
+      "name": "Unvarying escalation",
+      "description": "Repeated shocks reduce contrast and exhaust the reader's anticipated possibilities.",
+      "revision_direction": "Use quiet, aftereffects or a different rendering of fixed events."
+    }
+  ],
+  "evaluation_rules": [
+    {
+      "id": "evaluate_harm_without_value",
+      "name": "Harm without valued stakes",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "Intensity increases but the threatened experience or relationship is not worth caring about.",
+      "revision_direction": "Establish a particular valued state before its distortion."
+    },
+    {
+      "id": "evaluate_inconsistent_rule",
+      "name": "Conveniently inconsistent threat",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "The threat changes rules solely to prolong danger.",
+      "revision_direction": "Distinguish unknown conditions from contradictory established behavior."
+    },
+    {
+      "id": "evaluate_all_escalation",
+      "name": "Unvarying escalation",
+      "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+      "severity": "WARNING",
+      "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+      "explanation": "Repeated shocks reduce contrast and exhaust the reader's anticipated possibilities.",
+      "revision_direction": "Use quiet, aftereffects or a different rendering of fixed events."
+    }
+  ],
+  "revision_strategies": [
+    {
+      "id": "separate_dread_harm",
+      "name": "Separate dread from added harm",
+      "description": "Hold the fictional event fixed and compare anticipation, focal access and aftereffect."
+    },
+    {
+      "id": "horror_romance",
+      "name": "Compose with relationship craft",
+      "description": "A trusted interaction can become precarious; preserve the partners' distinct agency rather than treating affection solely as threat fuel."
+    }
+  ]
+}

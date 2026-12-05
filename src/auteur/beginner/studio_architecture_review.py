@@ -70,15 +70,26 @@ def _summary(kind: str, entry: dict | None) -> str:
     if not entry:
         return "(not present)"
     if kind == "node":
-        return str(entry.get("summary") or "(no summary)")
+        summary = str(entry.get("summary") or "(no summary)")
+        design = entry.get("engine_design")
+        if design:
+            summary += " | Engine design: " + " · ".join(f"{key}: {value}" for key, value in design.items())
+        return summary
     if kind == "link":
-        return str(entry.get("function") or "(no relationship function)")
+        summary = str(entry.get("function") or "(no relationship function)")
+        composition = entry.get("engine_composition")
+        if composition:
+            summary += " | Proposed composition: " + " · ".join(f"{key}: {value}" for key, value in composition.items())
+        return summary
     if kind == "phase":
         parts = [str(entry.get("narrative_function") or "(no narrative function)")]
         if entry.get("reader_experience"):
             parts.append(f"Reader experience: {entry['reader_experience']}")
         if entry.get("transition"):
             parts.append(f"Transition: {entry['transition']}")
+        for row in entry.get("development", []):
+            parts.append(f"{row['dimension']} movement ({', '.join(row['engine_ids'])}): "
+                         f"{row['movement']} | Condition or cost: {row['condition_or_cost']}")
         return " | ".join(parts)
     if kind == "emotion_target":
         parts = [str(entry.get("intended_effect") or "(no intended effect)")]

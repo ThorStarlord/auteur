@@ -21,6 +21,12 @@ from typing import Any
 import yaml
 
 from auteur.expression.book import BookExpressionStore
+from auteur.expression.composition import (
+    END_MARKER_RE,
+    END_TRANSITION_MARKER_RE,
+    MARKER_RE,
+    TRANSITION_MARKER_RE,
+)
 from auteur.expression.reconciliation import ReconciliationStore
 from auteur.expression.book_accepted_sources import (
     ACCEPTED_SOURCE_KIND,
@@ -367,6 +373,19 @@ class BookManuscriptParser:
         open_kind = open_id = None
         start = 0
         for number, line in enumerate(text.splitlines(), 1):
+            chapter_owned_marker = any(
+                marker_re.match(line)
+                for marker_re in (
+                    MARKER_RE,
+                    END_MARKER_RE,
+                    TRANSITION_MARKER_RE,
+                    END_TRANSITION_MARKER_RE,
+                )
+            )
+            if chapter_owned_marker:
+                if open_kind != "chapter":
+                    findings.append({"classification": "malformed_marker", "line": number, "evidence": line, "recommended_action": "place Chapter-owned markers inside a Book Chapter"})
+                continue
             marker = CHAPTER.match(line) or SEPARATOR.match(line)
             end = END_CHAPTER.match(line) or END_SEPARATOR.match(line)
             if "<!-- auteur:" in line and not marker and not end:
@@ -434,6 +453,11 @@ class BookReconciliationStore:
             original = book._chapter_text(book._accepted_chapter(chapter_id))
             if item["text"] != original:
                 chapter_findings.append({"finding_id": f"chapter:{chapter_id}", "chapter_id": chapter_id, "source_chapter_expression": expected[chapter_id]["chapter_expression_id"], "source_revision": expected[chapter_id]["accepted_revision"], "source_hash": expected[chapter_id]["content_hash"], "classification": "modified", "change_summary": "Chapter wording changed", "original_text_hash": _hash(original), "edited_text_hash": _hash(item["text"]), "route": "chapter_reconciliation", "edited_text": item["text"]})
+        if not any(item["classification"] == "markerless" for item in parsed["findings"]):
+            original_title = metadata["book_owned_content"].get("title", "")
+            edited_title = self._external_title(external) or ""
+            if edited_title != original_title:
+                book_findings.append({"finding_id": "book:title", "owner": "book_expression", "target_id": metadata["book_id"], "classification": "title_changed", "source_revision": metadata["revision"], "source_hash": _hash(source_text), "original_text": original_title, "edited_text": edited_title, "recommended_proposal": "book_title_change_proposal"})
         if seen != [item["chapter_id"] for item in metadata["chapters"]] and seen:
             book_findings.append({"finding_id": "book:order", "owner": "book_expression", "target_id": metadata["book_id"], "classification": "order_changed", "source_revision": metadata["revision"], "source_hash": _hash(source_text), "original_text": ", ".join(item["chapter_id"] for item in metadata["chapters"]), "edited_text": ", ".join(seen), "recommended_proposal": "book_order_change_proposal"})
         # Detect cross-chapter text movement: multiple chapters modified, order unchanged
@@ -480,10 +504,21 @@ class BookReconciliationStore:
         final = self.root / "routing" / f"routing_{inspection_id}.yaml"
         proposal_dir = self.root / "proposals"
         routes, proposals, delegated_paths = [], [], []
+        delegated_manuscripts: list[Path] = []
         try:
             for finding in report["chapter_findings"]:
-                manuscript = Path(report["external_manuscript"]["path"])
-                delegated = ReconciliationStore(self.project).inspect(manuscript, finding["source_chapter_expression"])
+                delegated_manuscript = (
+                    self.root
+                    / "delegated_manuscripts"
+                    / inspection_id
+                    / f"chapter_{len(routes) + 1:03d}.md"
+                )
+                delegated_manuscript.parent.mkdir(parents=True, exist_ok=True)
+                delegated_manuscript.write_text(finding["edited_text"], encoding="utf-8")
+                delegated_manuscripts.append(delegated_manuscript)
+                delegated = ReconciliationStore(self.project).inspect(
+                    delegated_manuscript, finding["source_chapter_expression"]
+                )
                 delegated_paths.append(next(self.project.glob(f"chapters/*/expression/reconciliation/inspections/{delegated['inspection_id']}.yaml")))
                 routes.append({"chapter_id": finding["chapter_id"], "chapter_inspection_id": delegated["inspection_id"], "parent_book_inspection_id": inspection_id})
             staged.mkdir(parents=True, exist_ok=True)
@@ -540,6 +575,9 @@ class BookReconciliationStore:
             for path in delegated_paths:
                 if path.exists():
                     path.unlink()
+            delegated_dir = self.root / "delegated_manuscripts" / inspection_id
+            if delegated_dir.exists():
+                shutil.rmtree(delegated_dir, ignore_errors=True)
             raise
 
     # ------------------------------------------------------------------

@@ -231,3 +231,96 @@ def test_recording_an_intention_does_not_invalidate_the_applied_architecture(tmp
     assert project_architecture(store)["status"] == "ready"
     realization = prepare_realization(store, ["wonder-engine"])
     assert realization["status"] == "awaiting_host_agent"
+
+
+def _record_inquiry_intention(store, identifier, directive, status):
+    canvas = store.load()
+    store.apply(
+        "create-item", expected_revision=canvas.revision,
+        command_id="record-" + identifier,
+        payload={"item": {"id": identifier, "kind": "note", "title": identifier,
+                          "content": directive, "intention_status": status},
+                 "position": {"x": 30, "y": 30}},
+    )
+
+
+def test_inquiry_discloses_authorial_purpose_but_does_not_record_emergent_intention(tmp_path):
+    from auteur.beginner.studio_architecture_inquiry import project_architecture_inquiry
+
+    store = seeded_store(tmp_path)
+    _record_inquiry_intention(store, "wonder", "Preserve wonder through discovery.", "active")
+    _record_inquiry_intention(store, "intimacy", "Examine intimate cost.", "provisional")
+    _record_inquiry_intention(store, "retired", "Maximize spectacle.", "superseded")
+    _record_inquiry_intention(store, "withdrawn", "Explain every mystery.", "withdrawn")
+    before = project_architecture_resume(store)
+    pending = prepare_architecture_inquiry(store, intent(store, operation="compare"))
+    request = pending["request"]
+    user = json.loads(request["user"])
+    assert {row["id"]: row["status"] for row in user["creative_intentions"]} == {
+        "wonder": "active", "intimacy": "provisional", "retired": "superseded",
+        "withdrawn": "withdrawn",
+    }
+    assert all(row["authority"] == "author_directed_working_intention"
+               for row in user["creative_intentions"])
+    assert "intention_sha256" in request["settings"]
+    assert "any newly proposed purpose" in request["system"]
+    assert "not a newly recorded intention" in request["system"]
+    completed = complete_architecture_inquiry(store, packet(pending, {
+        "schema_version": 1,
+        "analysis": "A possible refined aim is wonder that survives an intimate cost.",
+        "recorded_observations": [],
+        "hypotheses": [],
+        "uncertainties": ["This aim is suggested, not adopted."],
+    }))
+    assert completed["status"] == "ready"
+    assert project_architecture_inquiry(store)["result"]["analysis"].startswith("A possible refined aim")
+    after = project_architecture_resume(store)
+    assert after["creative_intentions"] == before["creative_intentions"]
+    assert after["candidate_request_sha256"] == before["candidate_request_sha256"]
+
+
+def test_new_intention_stales_inflight_inquiry_without_staling_architecture(tmp_path):
+    from auteur.beginner.studio_architecture_inquiry import project_architecture_inquiry
+
+    store = seeded_store(tmp_path)
+    baseline = project_architecture(store)["candidate_request_sha256"]
+    pending = prepare_architecture_inquiry(store, intent(store))
+    assert json.loads(pending["request"]["user"])["creative_intentions"] == []
+    _record_inquiry_intention(store, "dread", "Preserve anticipatory dread.", "active")
+    assert project_architecture(store)["status"] == "ready"
+    assert project_architecture(store)["candidate_request_sha256"] == baseline
+    assert project_architecture_inquiry(store)["status"] == "stale"
+    with pytest.raises(BeginnerConcurrencyError, match="intentions or design context changed"):
+        complete_architecture_inquiry(store, packet(pending))
+    folder = store.directory / "architecture" / "inquiries" / "requests" / pending["request_sha256"]
+    assert (folder / "stale_response.json").is_file()
+    assert not (folder / "result.json").exists()
+
+
+def test_changed_intention_remains_historical_context_even_when_change_is_beyond_excerpt(tmp_path):
+    store = seeded_store(tmp_path)
+    directive = "Preserve wonder. " + "x" * 2100 + "Retain restraint."
+    _record_inquiry_intention(store, "long-purpose", directive, "active")
+    first = prepare_architecture_inquiry(store, intent(store, operation="challenge"))
+    snapshot = json.loads(first["request"]["user"])["creative_intentions"][0]
+    assert snapshot["directive_is_excerpt"] is True
+    assert snapshot["directive"] == directive[:2000]
+    complete_architecture_inquiry(store, packet(first))
+    canvas = store.load()
+    item = next(row for row in canvas.items if row.id == "long-purpose").model_dump(mode="json")
+    item["content"] = directive.replace("Retain restraint.", "Retain ambiguity.")
+    store.apply("update-item", expected_revision=canvas.revision,
+                command_id="refine-purpose-tail", payload={"item": item})
+    from auteur.beginner.studio_architecture_inquiry import project_architecture_inquiry
+    assert project_architecture_inquiry(store)["status"] == "stale"
+    follow = prepare_architecture_inquiry(store, intent(store, operation="compare"))
+    user = json.loads(follow["request"]["user"])
+    assert user["creative_intentions"][0]["directive"] == snapshot["directive"]
+    assert follow["request"]["settings"]["intention_sha256"] != first["request"]["settings"]["intention_sha256"]
+    assert user["prior_exchanges"][0]["intention_standing"] == "changed"
+    assert user["prior_exchanges"][0]["request_sha256"] == first["request_sha256"]
+    complete_architecture_inquiry(store, packet(follow))
+    latest = prepare_architecture_inquiry(store, intent(store, operation="explain"))
+    history = json.loads(latest["request"]["user"])["prior_exchanges"]
+    assert [row["intention_standing"] for row in history] == ["changed", "current"]
+    assert project_architecture(store)["status"] == "ready"

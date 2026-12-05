@@ -72,6 +72,17 @@
       '; the current Series Direction does not verify, so whether this is current cannot be told.'};
   }
 
+  // An accepted outcome is shown against the exact Book Direction revision it records.
+  function outcomeFreshness(outcome){
+    if(outcome.freshness==='current')return {tone:'ok',text:'Accepted against the current Book '+outcome.book_number+
+      ' Direction (revision '+outcome.current_book_direction_revision+').'};
+    if(outcome.freshness==='book_direction_revised')return {tone:'warn',
+      text:'Accepted against Book '+outcome.book_number+' Direction revision '+
+        (outcome.accepted_against_book_direction&&outcome.accepted_against_book_direction.revision)+
+        '; the Book Direction is now revision '+outcome.current_book_direction_revision+'. Whether it needs review is for its owner to decide.'};
+    return {tone:'warn',text:'The Book Direction this outcome was accepted against cannot be verified as current.'};
+  }
+
   // What the project keeps, owner by owner, for a one-line orientation. Counts only; no linking.
   function projectSummary(ctx){
     var s=sources(ctx),out=[];
@@ -88,6 +99,13 @@
       if(acc)parts.push(plural(acc,'accepted Book Direction'));
       if(dir.state==='unreadable')parts.push('Series journey records that could not be read');
       out.push({owner:'series_direction',tone:ser.state==='unverified'?'bad':'ok',text:parts.join(' · ')||'Series journey records'});
+    }
+    var outcomes=s.series_outcomes;
+    if(outcomes&&outcomes.state==='available'){
+      var n=(outcomes.outcomes||[]).filter(function(item){return item.state==='accepted';}).length;
+      if(n)out.push({owner:'series_outcomes',tone:'ok',text:plural(n,'accepted Book outcome')});
+    }else if(outcomes&&outcomes.state==='unreadable'){
+      out.push({owner:'series_outcomes',tone:'bad',text:'Accepted Book outcomes could not be read.'});
     }
     return out;
   }
@@ -128,7 +146,7 @@
   }
 
   global.AuteurAtelierSeries={forNode:forNode,count:count,refSummary:refSummary,bookFreshness:bookFreshness,refStanding:refStanding,
-    directionBookFreshness:directionBookFreshness,projectSummary:projectSummary,workingBooks:workingBooks,
+    directionBookFreshness:directionBookFreshness,outcomeFreshness:outcomeFreshness,projectSummary:projectSummary,workingBooks:workingBooks,
     hypothesisDraft:hypothesisDraft,unreadableBooks:unreadableBooks,proposalNote:proposalNote,sourceLine:sourceLine,shortHash:shortHash,plural:plural,
     COLLECTION:COLLECTION,AUTHORITY:AUTHORITY,DEPENDENCY:DEPENDENCY};
 })(window);

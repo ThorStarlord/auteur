@@ -17,6 +17,9 @@ def test_realization_handoff_and_working_graph_controls():
         "realization-handoff", "realization-complete", "realization-revise",
         "realization-review", "realization-apply", "realization-copy",
         "realization-inspect", "realization-feedback",
+        "realization-goal-options", "realization-creative-goal", "realization-goal-help",
+        "realization-current-goal", "realization-revision-options",
+        "realization-clear-goal", "realization-review-goal",
     ):
         assert f'id="{name}"' in html
     assert "function requestRealization" in js
@@ -62,3 +65,13 @@ def test_cross_workflow_revision_guard_and_emotional_diff_visibility():
     assert "remote.canvasId !== canvasId" in js
     assert "function applyRealizationReview" in js
     assert "requestArchitecture(" in js
+
+
+def test_realization_aim_uses_existing_prepare_and_review_owners():
+    js = (BROWSER / "studio.js").read_text(encoding="utf-8")
+    assert "function realizationPreparePayload" in js
+    assert "realizationPreparePayload(focus, instruction, goal, release)" in js
+    assert "projection.candidate_creative_goal" in js
+    assert 'hasOwnProperty.call(state.realizationReview, "creative_goal")' in js
+    assert '$("realization-current-goal").textContent' in js
+    assert '$("realization-review-goal").textContent' in js

@@ -163,3 +163,50 @@ def test_completed_inquiry_is_not_architecture_candidate(tmp_path):
     with pytest.raises(Exception):
         complete_architecture_inquiry(store, packet(pending, bad))
     assert project_architecture(store)["status"] == "ready"
+
+
+def test_whole_explore_and_selected_alternative_preserve_working_authority(tmp_path):
+    store = seeded_store(tmp_path)
+    before = project_architecture(store)
+    whole = intent(store, operation="explore")
+    whole["anchors"] = []
+    with pytest.raises(ValueError, match="focused evidence or discovery origin"):
+        prepare_architecture_inquiry(store, dict(whole, from_discovery={}))
+    pending = prepare_architecture_inquiry(store, whole)
+    user = json.loads(pending["request"]["user"])
+    assert user["graph_intent"]["scope"] == "whole_architecture"
+    assert user["graph_intent"]["anchors"] == []
+    assert user["working_candidate"] == before["candidate"]
+    assert user["story_vision"] == next(item.content for item in store.load().items if item.id == "story-vision")
+    assert "what actually" in pending["request"]["system"]
+    assert "new generator" in pending["request"]["system"]
+    assert project_architecture(store) == before
+    authored = {
+        "schema_version": 1,
+        "analysis": "A finite local discovery and a transferable skill are different governing possibilities.",
+        "recorded_observations": [],
+        "hypotheses": [
+            {"title": "Finite discovery", "description": "An encounter changes understanding and closes locally; no new capacity or later investigation is necessary.",
+             "divergence_axis": "causal_engine"},
+            {"title": "Transferable practice", "description": "If the acquired knowledge makes a practice teachable, new actors can exercise it; cooperation, not repeated discovery, becomes a distinct opportunity.",
+             "divergence_axis": "character_agency"},
+        ],
+        "uncertainties": ["Transferability is a proposed condition, not a world fact."],
+    }
+    completed = complete_architecture_inquiry(store, packet(pending, authored))
+    assert completed["result"]["intent"]["scope"] == "whole_architecture"
+    assert project_architecture(store) == before
+    selection = {"inquiry_request_sha256": completed["request_sha256"], "hypothesis_id": "h2"}
+    instruction = "Develop transferable practice while preserving the existing purpose."
+    anchored_revision = intent(store, operation="revise")
+    anchored_revision["author_text"] = instruction
+    with pytest.raises(ValueError, match="cannot be rebound"):
+        prepare_architecture(store, instruction, graph_intent=anchored_revision, selected_alternative=selection)
+    revision = prepare_architecture(store, instruction, selected_alternative=selection)
+    selected = json.loads(revision["request"]["user"])["selected_creative_alternative"]
+    assert selected["inquiry_scope"] == "whole_architecture"
+    assert selected["description"] == authored["hypotheses"][1]["description"]
+    assert project_architecture(store)["candidate"] == before["candidate"]
+    with pytest.raises(BeginnerConcurrencyError, match="outstanding architecture request"):
+        prepare_architecture(store, instruction, selected_alternative=selection)
+    assert not (tmp_path / "story_identity.yaml").exists()

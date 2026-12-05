@@ -10,7 +10,7 @@ from auteur.genre_packs.models import (
     GenreErrorCode,
     GenrePackError,
 )
-from auteur.genre_packs.registry import get_pack_registry
+from auteur.genre_packs.registry import CREATIVE_PACK_VERSIONS, get_pack_registry
 from auteur.structure.diagnostics import (
     DiagnosticLayer,
     DiagnosticSeverity,
@@ -203,6 +203,11 @@ def reconcile_identity_with_recommendation(
 
     Returns a new or updated StoryIdentity instance. Fails atomically if invalid.
     """
+    if recommendation.recommended_pack_id in CREATIVE_PACK_VERSIONS:
+        raise GenrePackError(
+            GenreErrorCode.INVALID_OVERRIDE,
+            "Creative knowledge packs are advisory Studio lenses, not profile acceptance candidates.",
+        )
     from auteur.blueprint import Genre, TargetExperience
 
     registry = get_pack_registry()
