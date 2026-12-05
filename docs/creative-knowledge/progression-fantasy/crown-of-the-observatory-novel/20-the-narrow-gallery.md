@@ -2,7 +2,7 @@
 
 Karel liked the summer lens very much.
 
-He spent nearly an hour examining it at the auction house, first under the proper lamp, then in the daylight beside the window. His assistant made a copy of the documented maker's mark and asked Aya about the older repair to the rim.
+Karel held the lens up, then took it back to the shaded lamp. He spent the greater part of an hour doing this. His assistant asked to see the old repair receipt. Aya unfolded it for him.
 
 She showed him Marek's report.
 
@@ -38,7 +38,7 @@ Karel laughed.
 
 He looked at it.
 
-After some negotiation, he did. He also bought the documented fragment Aya had thought would interest a collector with a taste for historical repairs. They agreed the individual prices on the terms of the offered lot. The relevant proceeds and charges would be entered separately from the lens's account.
+He bought it. He bought the little repaired fragment too, after examining the record of its recovery. Aya put the two prices in their proper lines and drew a line beneath them.
 
 He looked at the summer glass once more.
 
@@ -52,7 +52,7 @@ It remained below the price Doss had authorized.
 
 Aya declined.
 
-He did not have a right to buy the lens below its price floor merely because he had paid the advance. The contracted viewing opportunity had now been fulfilled. They reviewed the relevant transport and inspection entries, credited the advance against the agreed eligible expenses and closed the viewing account on its established terms. He was welcome to bid at the open auction.
+"You paid for the viewing and the freight arrangement," she said, putting the advance account between them. "Doss hasn't changed her price. I'll credit the agreed expenses here, and you can bid with everybody else if you want it."
 
 Karel put on his coat.
 
@@ -62,7 +62,7 @@ Karel put on his coat.
 
 When he had gone, Aya sat down beside the lens.
 
-She had wanted Karel to make a very good offer. It would have been pleasant to complete the transaction without taking the piece to the auction. It would also have been pleasant to tell Doss that the money was on its way.
+She had hoped to send Doss a very cheerful letter that afternoon. Instead she returned the lens to its support. She looked at the fine copper rim and tried not to imagine the little shop being rented to the painted-glass dealer.
 
 She looked at the catalogue entry she had written.
 
@@ -74,7 +74,7 @@ She went to find the auction steward.
 
 Lia came with her on the morning of the auction.
 
-She wore a plain dark coat and carried a little account book. Aya had asked her to attend, partly because Lia had a great deal of experience with the auction's ordinary settlement arrangements, and partly because she wanted her sister to see the lens sell.
+Lia arrived in her dark coat with the little account book she took to every auction. Aya was suddenly fourteen again, trying to persuade her sister to let a particular piece stay in the waterfront window.
 
 "How many people have looked at it?" Lia asked.
 
@@ -92,7 +92,7 @@ She wore a plain dark coat and carried a little account book. Aya had asked her 
 
 Aya showed her the case.
 
-The catalogue description had been published with the corrected attribution. The auction house had reviewed the evidence and accepted the piece under its agreed description and reserve price. Doss's authorized floor remained in force. If bidding did not reach it, Aya would retain the lens for return or seek new instructions from its owner; she was not at liberty to revise the floor because she wanted a gallery.
+The catalogue lay open at the summer lens. Doss's price floor was printed in the steward's book. If nobody would pay it, Aya would take the lens back or ask Doss for new terms. She had no desire to explain to her how an empty storefront on the Lantern Coast had made the glass worth less.
 
 Lia read the entry.
 
@@ -116,7 +116,7 @@ She had wanted to hear that particular sound.
 
 The auction room was almost full when the summer lens was brought forward.
 
-Several of the better lots had already sold. An early instrument case had gone for much more than its estimate, and a beautifully engraved silver plate had gone for much less. Aya was standing at the side of the room beside Lia.
+An early instrument case had just sold for a splendid price. A silver plate Aya rather admired had gone for almost nothing. The next lot came and went. She could feel the corners of the catalogue pressing into her palm.
 
 She could see Bel in the second row.
 
@@ -148,7 +148,7 @@ She laughed under her breath.
 
 Lia gave her a look.
 
-The price rose through the lower figure in Aya's calculations and then beyond the amount she had expected on the most cheerful afternoon of the outward voyage. Karel stopped. The eastern collector considered the lens for a little while before making another bid.
+The steward called a price that would have satisfied Doss handsomely. Another bid. Aya could pay the deposit at this one. Another. She could keep a little reserve as well. Karel put down his catalogue. The eastern collector lifted her hand once more.
 
 Bel answered.
 
@@ -182,15 +182,15 @@ The money took longer than the applause.
 
 Aya was very happy to wait for it.
 
-She had never before found the ordinary work of preparing settlement documents so delightful. Bel completed payment through the auction house. The lens passed to him after the agreed inspection and custody transfer. The recorded charges, eligible costs and previously credited advance were reconciled so that none was deducted a second time. Doss's owner proceeds and Aya's commission were calculated under the signed terms.
+When Bel's payment cleared, she took the lens out for his final inspection and handed over the case. Then she sat with the account: the agreed charges, the advance already credited, Doss's share and her own commission. She went through the figures with the auction clerk until she was sure nothing had been taken out twice.
 
 The realized price had exceeded Aya's better expectations.
 
 She could pay the deposit on the narrow gallery.
 
-She could also retain enough to cover the remaining expenses of opening it, including the work the owner had agreed should be done to the window and the cost of keeping a modest first selection of stock. She would not have to draw on Lia's amber reserve or accept Ruan's imagined exhibition earnings.
+She set aside the deposit, the first months' rent, the window work and the money for a small selection of stock. There was enough. She looked at the account where the family's reserve would have appeared if Lia had let her touch it. It was not there.
 
-She sent the settlement statement north with the first available registered correspondence and arranged the transfer of Doss's share through the merchant house specified in their agreement. The transfer confirmation came back from the northern agent before the gallery opened. Doss sent a letter a little later, in which she described her grandson's delight and expressed an entirely unreasonable new estimate of the value of her remaining collection.
+Doss's share went north through the agreed merchant house. The agent's confirmation arrived before the opening, followed by a letter from Doss in which she described her grandson's delight and raised her opinion of the price of every lens she still possessed.
 
 Aya read the letter twice.
 
@@ -210,7 +210,7 @@ Lia smiled.
 
 Aya sat down at the old waterfront table.
 
-She had brought the written lease terms and her completed account. Lia went through them with her. The rent was not low. The back room required work. The owner had agreed to repair the window's upper fitting before she took possession, and the proposed cabinets would have to be supported by the floor rather than the uncertain back wall.
+Lia went through the lease with her. She circled the rent, asked about the bad fitting at the top of the window and drew two little feet beneath Aya's sketch of the tall cabinets. "Not on that back wall." Aya wrote it down.
 
 Lia put the papers down.
 
@@ -262,7 +262,7 @@ Eri deposited her survey at the coastal archive on a bright afternoon.
 
 Her father came with her.
 
-He had spent the previous evening reading her record, and had made several observations in the margins of his own notebook. He was particularly pleased by the newly documented quiet-period approach and particularly dissatisfied with the absence of readings along the portion that had not yet been inspected.
+Tal had read the survey the previous evening. The pages of his own notebook were now covered in questions. He went straight to the new approach toward the higher ring and pointed to the place where Eri's line stopped.
 
 "That's another voyage," Eri said.
 
@@ -286,7 +286,7 @@ He laughed.
 
 "Yes, all right."
 
-They spent a long time over the comparison of the old seasonal scheme and the current observations. There were several matters on which he disagreed with her interpretation. There was one on which he asked her to explain the diagram a second time.
+At the diagram of the old seasonal scheme he stopped talking and followed the new readings with his finger. He asked her to explain the later marks again. She started at the beginning, with considerably more pleasure than she showed.
 
 At the archive desk, the attendant took the completed deposit and recorded its author, period and source materials.
 
@@ -298,7 +298,7 @@ He did not ask her father to sign as the author of the record.
 
 Eri checked the entry.
 
-The approved copies would remain available to the keeper archive and mainland researchers. The Hall of Thunders could cite the deposited observations under the ordinary arrangements they had discussed with Saren; her original survey would remain identified as her own.
+Eri arranged the approved copies for the keepers and mainland readers. She asked that the Hall cite the new observations under her survey's own title. The attendant wrote the reference on its card.
 
 Outside, her father asked whether she would have supper with him.
 
@@ -324,7 +324,7 @@ WEN AYA
 
 Beneath her name, in smaller letters, were the words GLASS AND INSTRUMENTS.
 
-Aya had watched the engraver finish it. She had paid him, negotiated the installation, and spent most of the previous afternoon trying to persuade the cabinet maker that a shelf placed a little higher would look considerably better.
+She had stood beside the engraver while he polished the last letter of her name. She had argued about the height of the sign, the height of the shelves and the height of the little table in the back room. Now the bronze was shining above the door.
 
 Now the sign was hanging above her own door.
 
@@ -342,7 +342,7 @@ Aya laughed and went inside.
 
 The room was narrow, with one beautiful window.
 
-The afternoon light passed through Lissa's green lamp. Aya had placed it at one end of the window, exactly as she had intended in the Broken Heaven. Along the shelves were a modest number of pieces, chosen because she knew something worth saying about each of them. Some were old, some were recent, and one was a beautiful little mirror made by a local craftsman whose work she wanted to represent.
+Lissa's green lamp stood at the end of the window. Afternoon sun passed through its foot and scattered little green leaves of light on the shelf. Aya had chosen the objects one by one: an old plate, a recent lens, a mirror whose maker she wanted people to know. There was room between them.
 
 The handwritten labels were her own.
 
@@ -408,15 +408,15 @@ Ruan looked at it.
 
 He smiled.
 
-She had sent Lissa the promised drawing of the window before the opening. Now she asked the engraver to make a more accurate picture of the lamp in its place, and she intended to send the picture north with her next correspondence.
+She called the engraver over. "When you draw the window, get the lamp in. I promised its maker."
 
 For a while Ruan stood beside the shelf and watched Aya talk to her customers.
 
-A collector asked about the northern lens. Another asked what she knew of a damaged measuring instrument in his family collection. She listened carefully to the description, asked about its mark and suggested that he bring it in for examination before she offered an opinion.
+A collector wanted to know about a damaged instrument in his family's house. Aya listened to the description, asked about the mark and drew a little shape on a scrap of paper. "Bring it in," she said. "I'll tell you when I've seen it."
 
 Ruan loved watching her do this.
 
-A man who had heard of the hall result stopped to ask him about it. Ruan told him the story, at perhaps greater length than necessary. He had sent a copy of his completed record to Sera Lin. He had also written to the exhibition steward at the Hall of Thunders, enclosing the witnessed entry as Saren had suggested. A reply had acknowledged the material and said that the spring demonstration arrangements were not yet finalized.
+A man who recognized Ruan asked about the north. Ruan drew the field with his hands until the man laughed. He had sent copies of the result to Sera and the eastern exhibition steward. The latter had written back: the spring arrangements were not yet made. Every morning Ruan looked at the little card and imagined a place on the court.
 
 He had no confirmed place.
 
@@ -490,7 +490,7 @@ He looked at her.
 
 She was watching the window.
 
-He could imagine a room much larger than this one, full of objects whose names he had not yet learned. He could imagine himself walking into it after a great exhibition, wearing a coat that really had belonged to somebody famous. He wanted her to see him in the eastern court. He wanted to watch her acquire the beautiful things she wanted.
+He looked at the narrow window. He wanted to see it full of treasures she had chosen and bought for herself. He wanted her in the eastern court when he raised a field there. He had no idea how these two wonderful futures were going to fit together.
 
 He did not know precisely what they would do next year.
 
@@ -510,7 +510,7 @@ Above the roofs, beyond the canal and the eastern road, Tal's immense white fiel
 
 Ruan looked at it.
 
-He had a record in his room with his own name upon it. He had held a magnificent field beneath an ancient sphere in the northern sky. He had an opportunity, still uncertain, to show what he could do in another place. Aya had a gallery whose light fell across the pavement in front of them.
+In his room lay the record with his name upon it. Behind them was the window with hers above it. Across the roofs the eastern field was shining, a greater thing than anything he had yet made.
 
 They went down the street together.
 

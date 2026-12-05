@@ -2,7 +2,7 @@
 
 The sea was full of white light.
 
-Ruan could see it through the openings in the bridge as he walked toward the storm hall. High above the Broken Heaven, the morning sky was changing its color. The northern wind moved along the old supports and through the little houses, catching flags and the edges of curtains.
+White light moved beneath the bridge. Wind caught the curtains in the houses along the ring; high above their roofs the sky was beginning to turn. Ruan could hear the harbor bells at his back.
 
 He wanted to walk faster.
 
@@ -12,13 +12,13 @@ He was not listening.
 
 He could see the dark arch.
 
-The last time he had walked toward it wearing this coat, he had been imagining the record that he would bring out of the chamber. He remembered how absurdly pleased with himself he had been that morning. He remembered giving the coat to Aya and seeing her raise her hand from the platform.
+The last time he had worn this coat across the bridge, he had already composed the story he was going to tell afterward. He could remember Aya raising her hand from the platform. He could remember the water trembling in his cup.
 
 He remembered the bench.
 
 He did not want the bench again.
 
-At the approach office Voss confirmed the positions and the interval. The three hall marks had not moved. The measured storm window was the same declared undertaking, with the two phase changes and the full required breadth. The platform's protection would remain separate, and the return arrangement was ready if he needed it.
+Voss opened the record at the approach office. The same three marks; both changes; the complete interval; Ruan's own field. He indicated the retreat line with his finger. Nothing about the declared undertaking had been made easier.
 
 Ruan read the entry.
 
@@ -50,11 +50,11 @@ He turned toward the chamber.
 
 The sphere was white.
 
-He had seen it from his room every morning for weeks. He had seen it from the approach and from the sheltered platform. He had spent a much less agreeable interval looking at it from beneath, after the field he had raised around himself had ceased to exist.
+The tower had occupied his window for weeks. He had looked at it every morning while putting on his coat. The last time he had been inside, he had watched its white sphere from the bench while his left hand shook.
 
 Today, as he walked toward the central mark, he found it as marvelous as on the first day.
 
-It hung high in the immense chamber, turning slowly. Through the slits in its surface fell bands of light, crossing the metal walls and sliding along the floor. The ancient supports seemed to rise toward it like the arms of a great instrument.
+Light came through the slits in the sphere and traveled over the walls. The dark supports rose toward it like the arms of a colossal instrument. The sound in the chamber was almost too low to hear, but he could feel it in the soles of his boots.
 
 He stopped at the marked position.
 
@@ -62,7 +62,7 @@ The quiet-period source was already changing.
 
 He closed his eyes for a moment.
 
-He could feel amber in the first circuit, the steady warm operation he had possessed before he was entitled to attend the inner terraces. He could feel the greater substance it now carried. The second and third circuits answered when he brought them into their established relation.
+Amber warmed his chest and arms, the old operation he had learned on the outer terraces, now carrying a fullness he could never have imagined then. Silver answered. Violet turned.
 
 He opened his eyes.
 
@@ -70,7 +70,7 @@ He lifted his hands.
 
 The field rose.
 
-At first the light occupied the space around his feet. Then silver broadened across the dark metal, and violet moved through it in the familiar fine lines. Ruan could feel the boundary extending outward, each circuit supporting the continuing operation of the others.
+Silver flowed across the metal floor. Violet ran in delicate threads through its curve. The boundary grew outward, and with every increment he felt the load divide among the three circuits.
 
 The nearest mark disappeared beneath the curve.
 
@@ -78,7 +78,7 @@ Then the second.
 
 Then the farthest.
 
-He looked at the last mark, and the sight gave him a peculiar pleasure. At the practice court he had spent so much time watching a line on yellow stone emerge from the edge of a failing field that the simple fact of seeing this one beneath the silver was wonderful.
+There it was: the mark that had appeared outside his field so many times on the yellow stone. Here it was black metal beneath a silver curve.
 
 A bell sounded.
 
@@ -90,7 +90,7 @@ The pressure struck his field from the outer arch and along its highest curve. R
 
 He held it.
 
-He knew the sensation now. The pressure was immense, but there was no need for him to meet every movement of it as though the entire field were about to disappear. He gave the circuits the force required to maintain their established relation.
+His shoulders felt the old impulse to throw everything against the pulse. He let it pass. Amber carried the draw; the other two circuits kept their relation. The curve trembled and recovered.
 
 The curve remained.
 
@@ -110,7 +110,7 @@ The sound of the sphere altered, and the silver light took on a blue edge.
 
 Ruan moved.
 
-He did not wait for the greater demand in silver to tell him what had happened. He had learned that much on the yellow stone. The first adjustment was already complete when the violet operation turned into the vacant interval.
+He began the silver adjustment at the little preceding note. Violet turned a moment later. He felt the new relation take hold before the pressure could tear them apart.
 
 For one bright instant he felt the two movements as separate things.
 
@@ -128,7 +128,7 @@ There was a shout from the platform.
 
 He did not turn.
 
-The whole chamber had become blue. Above him the suspended sphere was crossed with innumerable narrow reflections, and the floor shone as though an immense clear vessel had been placed over the dark metal.
+Blue light swept over the chamber. Reflections traveled up the sphere in long, trembling arcs. The floor beneath Ruan looked like the bottom of a deep clear pool.
 
 He was still standing where he had been standing before the change.
 
@@ -136,7 +136,7 @@ He was still holding the field.
 
 A great pleasure rose in him.
 
-He had not possessed this operation when he came north. He had stood in the little room behind the library, watching Osa turn the two glass disks. He had been delighted by the smallest surviving violet movement. He had spent weeks making it again and again, learning where the other circuits must meet it and where they must leave it.
+He saw the little blue ring on the yellow stone. He heard Tam shout, and Osa ask if he could do it again. He had done it again. Here.
 
 Here it was.
 
@@ -152,7 +152,7 @@ The pressure remained.
 
 On the platform Eri watched the readings.
 
-She had seen the movement hundreds of times in some form or other. The first early trace at the keeper pool, the sharp increase in the silver draw on the failed hall attempt, the small blue ring, the repeated narrow sequences, and finally the larger practice record had all belonged to the development of the operation now occurring beneath the sphere.
+Eri knew the line she dreaded: the sharp fall of breadth that had appeared on the first attempt. Her pencil hung over the new trace. It did not fall.
 
 The fixed measure at the farthest point had not fallen beyond its permitted limit.
 
@@ -178,7 +178,7 @@ Ruan had imagined the second transition as something rather like the first, only
 
 It was not like the first.
 
-The movement came from the lower part of the chamber. At the floor the light acquired a narrow violet brilliance, and almost at the same moment the outer pressure changed. The interval he had practiced so carefully seemed in the actual storm to be extraordinarily short.
+Violet light ran along the floor and climbed the curve from beneath. The pressure turned almost before he could recognize its direction. There was the shorter interval, the one that had seemed so brief even in Osa's room.
 
 He began the earlier movement.
 
@@ -186,7 +186,7 @@ Violet strained.
 
 He felt the force in the other two circuits rise.
 
-For an instant there was a temptation to meet the increased draw with everything he had. He remembered the last failed full-width sequence at the court, the gauge that had shown him where the reserve had gone after he had already performed the movement correctly.
+He wanted to drive everything he possessed into silver. He had done that at the court. He could see the long, expensive tail on Eri's trace. He made himself finish the movement instead.
 
 He kept the violet operation distinct.
 
@@ -212,19 +212,19 @@ He could not help it.
 
 The field had passed through the second change.
 
-Above him the white sphere blazed. The light pouring across its surface had taken on the colors of the field beneath it. In one of its polished sections he saw a tiny dark figure surrounded by an immense crown of silver and violet.
+The white sphere caught the light and returned it in great arcs. High above him was a little dark reflection with raised hands, inside a crown of silver and violet. He moved his fingers and the crown moved with him.
 
 He laughed aloud.
 
 There was still a great deal of work to do.
 
-He returned the three circuits to their sustained operation, letting the excess draw fall when the new relation had settled. He had learned that in Osa's little room and the keeper court. The field remained at the declared breadth, and the pressure continued against it.
+The moment the change had passed, he let violet return, eased the restoring draw in silver, and felt amber carry the steady load. The field stayed where he had put it.
 
 The reserve was falling.
 
 He knew it must fall.
 
-He could feel the remaining substance in the circuits, the real quantity he had acquired through weeks of refinement and compatible intake. At the court he had been able to sustain the operation through the prescribed sequence. Here the storm demanded harder work in irregular pulses, and the force against the field was not quite the force of the apparatus.
+At the pool the reserve had been a line that moved a little each morning. Now it was the warmth passing through his body, the light at the far mark, the power with which he answered each uneven pulse. He could feel it diminishing.
 
 He was using the reserve.
 
@@ -234,7 +234,7 @@ He was using it to hold the sky.
 
 Aya had not expected the field to be so beautiful.
 
-She had watched it form the first time. That had been beautiful too, before it broke. She had a rather vivid memory of the moment when the silver curve seemed to be swept toward Ruan and the white light behind it became terribly clear.
+The last time she had watched a beautiful silver curve fold toward Ruan, she had clutched the coat so hard that the embroidery left marks on her hand. She caught herself doing it again and loosened her fingers.
 
 Now the curve remained.
 
@@ -266,17 +266,15 @@ She began to laugh too.
 
 The last part of the interval seemed to last much longer than it could possibly have lasted.
 
-Ruan was no longer conscious of the sphere as a separate object. It belonged to the great arrangement of light in which he was standing. Silver and violet ran across its surface. Beyond the curve, the storm traveled through the arches in magnificent white streams.
+The sphere, the floor and the light no longer seemed to be separate things. His field gave them a single shape. White streams poured through the arches and separated around its curve. He could have stayed looking at that light for the rest of his life.
 
 He had been a child when he first saw an inner disciple hold a field over the canal.
 
 He had wanted that light.
 
-He remembered the places in which he had practiced his first small operation. The cold stone of the outer terraces. The room above the glass market. The magnificent pavilion where the Jade Rain had struck his field for an entire minute.
+He remembered watching the inner disciples from the lower canal, with a box of Ren's instruments in his arms. He remembered the attic room, the first pearl he could afford, and Mei beneath the Jade Rain.
 
-He remembered Mei's face when she had looked at the result.
-
-The farthest mark lay beyond the breadth he had held at the pavilion. The storm made this an altogether different undertaking. The distance from the boundary to the place where he stood was still not the distance across the eastern court in the engraving of Jun Saren.
+He had never held a field like this. Its farthest mark stood beyond the breadth of his pavilion field. Saren had held a greater reach across the lower landing; Tal could shelter a whole coast. Those distances could wait.
 
 He did not care about that distance for the moment.
 
@@ -312,15 +310,13 @@ The three marks were still inside his field.
 
 He lowered his hands.
 
-Carefully he allowed the silver boundary to fold inward, and returned the circuits to their ordinary movement. Violet followed. Amber remained as the familiar warmth of his own reinforcement. The great reflections on the walls vanished one by one.
+Silver folded slowly inward. Violet returned to its familiar turn, and amber warmed his limbs for the walk to the arch. The great reflections went out one by one, like lamps along a street.
 
 The white sphere continued turning.
 
 Ruan stood alone beneath it.
 
-Then he laughed.
-
-He laughed so loudly that he could hear the sound echo from the old metalwork.
+His laugh rose into the vault and came back to him from the dark metal walls.
 
 ***
 
@@ -352,7 +348,7 @@ He let go.
 
 Osa took his hand.
 
-For a moment the old man said nothing. His eyes were bright. He had been looking at the vacant pattern in the library for longer than Ruan had been alive. Ruan thought about the many people who had used the old plates in the earlier seasons of the observatory, and about the tiny blue ring they had made in the yellow court.
+Osa's hand trembled a little. His eyes were bright. Ruan thought of the years he had spent turning the glass disks in his darkened library, waiting for somebody who could do something with that particular space between the engravings.
 
 "Come to the library tomorrow," said Osa.
 
@@ -362,7 +358,7 @@ For a moment the old man said nothing. His eyes were bright. He had been looking
 
 "You'll have one."
 
-Voss had finished checking the fixed record. He showed Ruan the completed entry, including the field marks, the two transitions, the interval and the return. The observers' readings agreed with the declared accomplishment. There had been no outside contribution to the maintained personal field.
+Voss set the completed record on the bench. Three positions, two transitions, the whole interval and the return. Eri's readings agreed with the fixed measures. No contributing field was entered. Ruan ran a finger down the page to his name.
 
 Ruan looked at the page.
 
@@ -416,7 +412,7 @@ Ruan held up the record copy.
 
 Tam shouted again.
 
-A woman at the bun stall leaned across the counter and asked what had happened. Tam told her. She called to the man in the neighboring shop. By the time they reached the library, a number of people had heard that the visitor from the Lantern Coast had held the storm hall through the whole measured interval.
+The woman at the bun stall leaned out. Tam told her. She called to the man next door; he wanted to know whether it was the Jade Rain boy. Ruan held up the record again. He could see heads turning all the way down the market.
 
 Ruan enjoyed this enormously.
 

@@ -8,7 +8,7 @@ Lissa brought it herself, wrapped in two pieces of cloth. She set it down in the
 
 She put both hands around the foot of the lamp and lifted it toward the window.
 
-The glass was pale green. In the lower part, where the stem broadened into its foot, little variations in its color gave the impression of leaves growing through clear water. Lissa had altered the proportions slightly from the drawing she had made in the market. The upper rim was a little narrower, and the space between the lens and its base was more generous.
+A little forest of pale green seemed to grow from the foot of the lamp. The stem cleared it like a stalk rising from water. Lissa had narrowed the upper rim since they made the drawing in the market. Aya turned the glass slowly, watching the delicate variations in the color change places.
 
 Aya turned it.
 
@@ -18,7 +18,7 @@ Aya turned it.
 
 They laughed.
 
-Lissa showed her the two points at which the lamp would need supporting during transport. The packing was already prepared; the little lamp would travel among Aya's own belongings, not as part of Doss's consigned lot. Aya examined the finished fitting and paid the balance.
+Lissa showed her where the packing should support the lamp. Aya paid the balance and wrote her own name on its little case, separate from the consignment.
 
 She had intended to buy a beautiful lamp after she had the gallery. Now she had bought one before it.
 
@@ -52,7 +52,7 @@ Lissa smiled.
 
 The packing of the summer lens occupied most of the morning.
 
-Doss had come down from her house to see the last inspection of the case. Her grandson stood beside it, looking very serious. The supports he had designed fitted the old lens without placing its weight upon the repaired rim, and the workshop had tested the arrangement with a substitute piece of the same proportions before bringing the valuable original.
+Doss arrived with a cane she scarcely used and stood over her grandson while he opened the new case. He showed her how the supports took the weight off the old rim. The workshop had tested them with a piece of ordinary glass cut to the same size. He had never looked so much like a young man about to begin his profession.
 
 Aya watched as Doss examined the inner lining.
 
@@ -76,7 +76,7 @@ Doss smiled a little.
 
 She gave the lens to the finisher.
 
-For a moment Aya wondered whether the old woman would change her mind. She would have understood. There was something about seeing a beautiful object leave its habitual place that could make a price seem quite different from the price it had been when agreed upon.
+Doss kept her hands on the glass a little longer than Aya expected. Aya could imagine the empty stand beside the seventh window. She waited without saying anything.
 
 Doss watched the packing.
 
@@ -90,7 +90,7 @@ Doss watched the packing.
 
 The old woman laughed.
 
-They signed the custody receipt. Aya had the corresponding documentation placed with the consignment papers, and the packed lens would remain in the keeper store's secured freight area until the ship's loading. It was the first time she could look at the case and say that she really had the extraordinary object she had come to find.
+Doss signed the custody receipt. Aya added her own name, then watched the finisher close the case. It would wait for her at the keeper store. For months she had imagined coming home with something extraordinary; now the thing was inside a wooden box with her name on it and another woman's money resting upon it.
 
 Doss's grandson walked with her toward the harbor.
 
@@ -100,7 +100,7 @@ Doss's grandson walked with her toward the harbor.
 
 He smiled.
 
-He wanted to finish his training in the south. He had described to her a workshop in the eastern domain where a man could spend two years learning how to work with older glass without sacrificing its original qualities. The money from the lens would make a considerable difference to the arrangements.
+He had told her about an eastern workshop where he hoped to spend two years learning to finish old glass. He had drawn its windows for her on the back of the packing account. She had the impression that he knew every picture of the place. She hoped the lens would bring him there.
 
 Aya hoped there would be two determined bidders.
 
@@ -108,7 +108,7 @@ Aya hoped there would be two determined bidders.
 
 Eri put her name on the cover of her record that afternoon.
 
-The book was a rather handsome one, although the cover had suffered a little from being carried from the guest house to the library in the wind. On the title page she wrote the name of the northern survey, followed by the period of observations and her own name.
+The purple cover was scuffed at the corners. Eri put a fresh sheet beneath her hand and wrote the title of the survey, the period of observation, and her name.
 
 She looked at it.
 
@@ -118,11 +118,9 @@ It was a short name. There had been a time when she thought it was an inconvenie
 
 She went through the pages again.
 
-There were the inherited crossing records, properly identified. There were the keeper families' accounts, attributed in the terms they had agreed. There were copies of the old seasonal arrangements, distinctions between the earlier and later marks, and the observations she had made herself in the Broken Heaven.
+Her father's observations occupied their own pages. Iven's grandmother's bells belonged to the house account, copied in the grandmother's remembered order; the replacement clock was on another sheet. She had left the two disputed sequences unjoined.
 
-The discrepancy between the bells and the reported station reading remained.
-
-She had written a separate section explaining why the replacement-clock entry did not settle it. She had also marked a quiet-period approach toward the higher ring, observed from the permitted exterior survey positions with Voss. There were still places along that approach whose condition and suitability for travel had not been established.
+At the back of the book she unfolded the new chart. The line of the quiet-period approach curved toward the higher ring, then ended where she and Voss had run out of observed ground. She liked that white space. She wanted to go there.
 
 Her father would enjoy the chart.
 
@@ -150,7 +148,7 @@ Osa sat opposite her.
 
 He smiled.
 
-They spent the rest of the afternoon preparing the archive's copy of the observations already made. There would be a final separate addition for the next hall interval. Osa wanted that record regardless of whether Ruan succeeded.
+They made the keeper archive its copy. Osa left a fresh sheet for tomorrow's hall readings. Success or failure, he wanted the page.
 
 Eri agreed.
 
@@ -162,7 +160,7 @@ She was going to want him to succeed tomorrow all the same.
 
 Jun Saren's vessel had gone south four days earlier.
 
-Ruan had watched it leave from the quay. Saren had stopped in the market on his way to the gangway and bought another pair of ordinary gloves, for his own inscription gloves had suffered considerably from being handled while wet on the lower landing.
+Ruan had watched Saren buy a pair of ordinary gloves on his way to the gangway. The senior had carried his fine inscribed pair in a cloth ever since the storm on the lower landing.
 
 He had asked about the hall.
 
@@ -222,7 +220,7 @@ Ruan laughed.
 
 "Can I come and see?"
 
-Ruan told him that the keeper had reserved only a few places for the observation platform. Tam would be able to watch the signal from the garden's authorized viewing path, but he might not see much of the actual field from there.
+"There aren't many places on the platform," said Ruan. "You can watch from the garden path. You might see the light, anyway."
 
 Tam looked up at the tower.
 
@@ -242,7 +240,7 @@ Then Tam said, rather awkwardly, "When you go home, are you coming back?"
 
 The boy went back to collect his things.
 
-Ruan looked at the little practice court. Several weeks ago Tam's ability to hear a change in the source had seemed to him an interesting local convenience. Now he could hear that small variation even when he was falling asleep. He could perform an operation that Tam could not, partly because of something extraordinary that had become his in the Empty Star, and partly because he had spent a very great many afternoons standing on yellow stone.
+The receiving frame made its little underlying note. Ruan heard it without listening for it now. He remembered the first morning when Tam had told him he was beginning too quickly, and how very confident he had been that the boy was wrong.
 
 Tam had acquired a very good ordinary shield through six years of his own work.
 
@@ -274,13 +272,13 @@ Iven looked very pleased.
 
 Osa asked Eri about the next day's instrument positions.
 
-For a little while Ruan listened to the ordinary conversation without contributing to it. The people around the table all seemed to have something they were going to do tomorrow. Eri would make a final observation record. Lissa would draw her lamps. Aya would check her freight. Iven would go to the harbor office.
+Lissa and her father were arguing about the reading-room lamp. Iven wanted Eri to take another jar of fruit. Aya was drawing the dimensions of a shelf in the air. Osa was looking for the salt. Ruan looked from face to face. Tomorrow the rest of them would have a morning much like this morning, whatever happened in the tower.
 
 He would enter the tower.
 
 He had hoped that by the evening before the attempt he would have acquired a magnificent certainty about the result.
 
-Instead he was immensely excited, and a little frightened.
+He was pleased enough that he could scarcely sit still. Whenever he pictured the first change, his left arm remembered the rail.
 
 After supper they went out onto the high path together.
 
@@ -308,7 +306,7 @@ He held it until they reached the guest house.
 
 Before sunrise the following morning, Ruan put on his handsome black coat.
 
-He had barely slept. Nevertheless, he felt remarkably well. The keeper had confirmed the prepared reserve and its compatibility on the previous evening. Voss had accepted the declared attempt under the same field and interval standard as before. Ruan had spent no additional material on a last-minute rehearsal.
+He had barely slept. His reserve had been measured the evening before, the stock set aside and the same three-mark undertaking entered in Voss's book. For once he had not spent the night inventing another practice exercise. He had simply lain awake.
 
 He looked at himself in the small mirror.
 

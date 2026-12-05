@@ -16,11 +16,11 @@ He took the cloth off the sphere.
 
 "Now you know whether I've got the proportions right."
 
-Ruan looked at the model. The arch was a little too small, he thought, and the white sphere perhaps a little too large. Nevertheless, he could see the room in it. He could see the place where the three marks lay, the old supports and the tremendous thing that had shone above him.
+The sphere was much too large and the arch too small. He bent nearer. The model maker had even painted the shadows where the old supports met the floor. Ruan could find the place where he had stood.
 
 He liked it even better than before.
 
-The keeper had closed his practice account the previous afternoon. The remaining stock and charges had been checked; his additional purchases were paid for. There was a small amount of money left beyond what he needed for his ordinary return expenses. He counted out the agreed price.
+He opened his little account. The keeper had settled the practice charges; his return money was set aside. He could afford this absurd little tower. He counted out the marks with immense satisfaction.
 
 The model maker wrapped the tower.
 
@@ -56,7 +56,7 @@ Tam turned it over.
 
 They laughed.
 
-Ruan had given the keeper school a copy of his completed hall entry, at Tam's request. He had also written a short note beneath the practice drawings acknowledging Tam's demonstration of the local frame timing. He showed Tam that note.
+He showed Tam the copy he had left for the keeper school. At the bottom of the practice drawing, Ruan had written the apprentice's name and the little note he had taught him to hear.
 
 The apprentice looked at it for a while.
 
@@ -66,7 +66,7 @@ The apprentice looked at it for a while.
 
 Tam smiled.
 
-He was going to spend the next season learning to maintain a continuous narrow silver boundary through the garden court's more difficult exercise. His teacher had told him that he might be allowed to begin supervised work at the lower path if he did well.
+"My teacher says if I get the continuous shield, I might be allowed to work on the lower path next season," said Tam. He looked out at the gardens. "Just with her, at first."
 
 "Come and see me when you get that," said Ruan.
 
@@ -84,7 +84,7 @@ He went back down the stairs. At the turning he looked over his shoulder. Tam wa
 
 Eri had finished the archive copy.
 
-She and Osa sat at the long library table with the two sets of records. Ruan's successful field operation was drawn on a separate sheet, beside the measured condition and the previous failed attempt. He had spent the last afternoon describing the movement to Osa, who had asked a great number of questions about the second passage.
+Eri was at the long table with Osa. Beside her record lay Ruan's drawing of the two transitions, with his completed hall entry and the failed one. He had spent the previous afternoon answering the old man's increasingly minute questions about the second passage.
 
 The result occupied surprisingly little paper.
 
@@ -106,11 +106,11 @@ Osa looked up.
 
 Ruan laughed.
 
-He had been imagining a young cultivator coming to the old library in fifty years, seeing his name on the drawing, and asking the keeper where the man had learned to perform such a movement. He supposed that some of them might merely turn the page.
+He imagined a young cultivator finding the drawing fifty years from now. Perhaps the young man would ask Osa's successor about the great Sen Ruan. Perhaps he would turn the page. Ruan decided he would prefer the first possibility.
 
 He was still pleased.
 
-Eri completed the last reference entry and gave Osa the keeper-house copies. The borrowed original crossing notes would be returned to her father. She was bringing authorized reproductions of the relevant records south along with her own observations.
+Eri gave Osa the archive copies and folded the borrowed originals into her father's case. Her own observations went into a separate, battered one.
 
 Osa looked at her chart of the higher-ring approach.
 
@@ -144,7 +144,7 @@ She smiled.
 
 The *Black Tern* took most of the afternoon to load.
 
-Captain Kest stood at the gangway, where she could see both the freight assembly and the passengers. Aya was beside the summer lens's wooden case with the keeper store's attendant. She watched the crew transfer it into its marked storage position, checked the receipt and then stood looking at the case for a little while after the crew had gone.
+At the gangway, Sula called the freight numbers. Aya followed Doss's wooden case with her eyes as the crew lifted it into place. She examined the receipt and tucked it into her bag. She could not ask Doss another question now, not without sending a letter north.
 
 She could no longer go up the seven-window house and ask Doss a question about the object. It was her responsibility to bring it south in the condition in which she had received it.
 
@@ -226,7 +226,7 @@ At the northern pool, the man who had offered Ruan the uncertified spiral vial w
 
 He bought a dish of pears instead.
 
-At the narrow islands, Eri spent a morning comparing the harbor's weather readings with her outward record. Aya inspected the packed lens under the agreed ordinary freight check, without disturbing its support. Ruan used a short practice interval to repeat the smaller combined operation from the observatory. The sea at the islands had its own source, and there was no reason to suppose that the full hall field could be duplicated merely by choosing a wider mark.
+At the narrow islands Eri went to compare the weather readings; Aya checked the lens's packing without disturbing the glass. Ruan went to the permitted little practice bay and made the two changes under the local source. He would have liked a wider exercise. There was no hall apparatus here, only a narrow frame and the ship's agreed allowance. The new movement felt wonderful all the same.
 
 He was pleased to feel the familiar movement in a new place.
 
@@ -236,7 +236,7 @@ One was from Lia.
 
 Aya read it on the deck, then read it again.
 
-Her sister had written that the narrow gallery beside the engraver was still vacant. The owner was entertaining an inquiry from a dealer in painted glass. Lia had asked what deposit he actually wanted and obtained the terms in writing, without promising that Aya would take them.
+The little gallery was still empty. A dealer in painted glass had been to look at it. Lia had obtained the lease terms from the owner and written the required deposit in the margin, with a double line underneath. She had promised nothing.
 
 At the bottom of the letter she had added:
 
@@ -256,7 +256,7 @@ She told him.
 
 She looked at the letter.
 
-The sale had not happened. The possibility that another merchant might take the shop was unpleasant. But the owner's terms were very nearly the terms on which she had imagined renting it, and now there was an actual lease to consider.
+Aya read the figure again. She could pay it if the lens sold well. If the dealer took the shop first, there would be other windows. She found it remarkably difficult to think of one she wanted.
 
 She folded the letter.
 
@@ -270,13 +270,13 @@ On the tenth morning the Lantern Coast appeared.
 
 Ruan recognized the distant white arc before he recognized the first buildings.
 
-He stood on the deck with his hands on the rail. The luminous margin of Tal's domain lay over the fields and roads of the eastern shore. As the ship traveled toward the port, he saw the light extend over districts that had been beyond the range of his vision a little earlier. There was a great stretch of coast beneath that light.
+The white margin lay over roads and fields. As they approached, one district after another emerged beneath it: the eastern road, a patchwork of farms, the distant roofs of a town. The light curved over all of them.
 
 He thought of the white sphere.
 
 He thought of the farthest measurement mark.
 
-There was no disappointment in the comparison. He had spent an immense amount of time wishing he could hold a particular field in the Broken Heaven, and he had held it. Now he was returning to a country where a man could maintain a field that covered this horizon.
+He thought of the farthest mark in the hall and smiled. A little black line on the floor. How very far away it had seemed before he could hold a field over it. He looked at the coast and tried to imagine where Tal's farthest mark might be.
 
 He leaned on the rail.
 
@@ -318,7 +318,7 @@ Ruan grinned.
 
 He told them.
 
-His father took the paper and looked at the engraved keeper seal. His mother asked how the three marks had been arranged. He put down his traveling bag and drew the hall on the back of the envelope in which the record had been carried.
+Ren studied the seal. Tao wanted to know how the three marks were placed. Ruan crouched right there on the quay and drew the hall on the back of the envelope. By the time he had reached the second transition his mother was crouching beside him.
 
 He described the first attempt.
 
