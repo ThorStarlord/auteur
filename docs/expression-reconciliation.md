@@ -104,3 +104,7 @@ Cross-boundary edits preserve every affected section ID and offer manual
 mapping, Chapter divergence, replacement candidates, Structure proposals,
 Realization proposals, or discard. Automatic Scene merge, split, patch
 application, and upstream mutation are excluded.
+
+## Artistic revision is distinct from ownership classification
+
+A valid wording or replacement proposal does not establish literary merit. When the author requests a change in voice, anticipation, subjective perception, aesthetic register, or emotional payoff, recover the relevant original passages and artistic intent. The [paired-manuscript craft reference](creative-knowledge/progression-fantasy/artistic-realization-and-revision.md) illustrates selective alternatives and tradeoffs; it does not change the reconciliation contract. Keep the original material inspectable. A proposed event, relationship, factual history or structural change requires its existing review path rather than being hidden in an Expression edit. Do not treat a new narrative fact as accepted merely because an otherwise attractive passage contains it. Markerless prose is still unresolved until explicitly mapped. Reconciliation does not score artistic quality, enforce a style, or accept a candidate.

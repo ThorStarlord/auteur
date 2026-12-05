@@ -13,6 +13,8 @@ teach, compare, recommend, diagnose, and challenge, but it cannot silently
 rewrite or canonize an author's choice. Pack knowledge is not a
 recommendation, and a recommendation is not accepted `StoryIdentity` state.
 
+For the unresolved broader ambition of specialized creative expertise, see the [Artistic Accomplishment Frontier](../research/2026-12-04-auteur-artistic-accomplishment-frontier.md). It distinguishes deep domain understanding, concrete creative repertoires, artistic traditions and situated creative collaboration from simply supplying more instructions or Pack context. Its directions are advisory research candidates, not changes to the current Pack contracts, Tutor loop, resource selection or author-acceptance authority.
+
 ## Tutor loop
 
 1. Orient the author to one decision.

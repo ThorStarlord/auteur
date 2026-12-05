@@ -109,8 +109,18 @@ def _load_outline(root: Path, chapter_index: int) -> dict[str, Any]:
     return {**value, "scope": value.get("scope", "chapter"), "chapter_index": chapter_index}
 
 
-def _render(root: Path, chapter_index: int) -> tuple[str, str, dict[str, Any], str]:
-    plan = build_contextual_chapter_plan(root, chapter_index)
+def _render(
+    root: Path,
+    chapter_index: int,
+    *,
+    selected_expression_refs: list[str] | tuple[str, ...] = (),
+    artistic_goal: str | None = None,
+) -> tuple[str, str, dict[str, Any], str]:
+    plan = build_contextual_chapter_plan(
+        root, chapter_index,
+        selected_expression_refs=selected_expression_refs,
+        artistic_goal=artistic_goal,
+    )
     if not plan.draft_handoff_ready:
         raise ValueError(f"Chapter {chapter_index} is not ready for drafting")
     author_context = plan.context.get("author_context")
@@ -162,6 +172,8 @@ def prepare_chapter_generation(
     chapter_index: int,
     *,
     command_id: str,
+    selected_expression_refs: list[str] | tuple[str, ...] = (),
+    artistic_goal: str | None = None,
 ) -> PreparedChapterGeneration:
     """Prepare the exact Bard request for the active host coding agent."""
     if chapter_index < 1:
@@ -171,7 +183,11 @@ def prepare_chapter_generation(
     artifacts = _generation_dir(root, chapter_index)
     receipt_path = artifacts / f"{command_id}.receipt.json"
     request_path = artifacts / f"{command_id}.request.json"
-    system, user, settings, source_fingerprint = _render(root, chapter_index)
+    system, user, settings, source_fingerprint = _render(
+        root, chapter_index,
+        selected_expression_refs=selected_expression_refs,
+        artistic_goal=artistic_goal,
+    )
 
     if receipt_path.is_file():
         receipt = _read_json(receipt_path)
@@ -203,6 +219,9 @@ def prepare_chapter_generation(
                 "source_fingerprint": source_fingerprint,
                 "request_id": request.request_id,
                 "request_sha256": request.request_sha256,
+                **({"selected_expression_refs": list(selected_expression_refs)}
+                   if selected_expression_refs else {}),
+                **({"artistic_goal": artistic_goal} if artistic_goal is not None else {}),
             },
         )
 
@@ -290,7 +309,11 @@ def complete_chapter_generation(
     if receipt.get("status") not in {"awaiting_host_agent", "committing"}:
         raise ValueError("Chapter generation receipt has an invalid status")
 
-    _, _, _, current_fingerprint = _render(root, chapter_index)
+    _, _, _, current_fingerprint = _render(
+        root, chapter_index,
+        selected_expression_refs=receipt.get("selected_expression_refs", ()),
+        artistic_goal=receipt.get("artistic_goal"),
+    )
     if receipt.get("source_fingerprint") != current_fingerprint:
         raise ValueError("Chapter generation response is stale because story context changed")
 

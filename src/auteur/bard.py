@@ -99,6 +99,15 @@ def render_bard_prompt(
             ),
             json.dumps(author_context, indent=2, ensure_ascii=False, sort_keys=True),
         ])
+        current_plan = author_context.get("current_plan")
+        if isinstance(current_plan, dict) and current_plan.get("artistic_goal"):
+            parts.append(
+                "Treat current_plan.artistic_goal as a requested artistic direction, "
+                "not an accepted story fact or permission to change the outline. "
+                "Use relevant supplied prior Expression to realize the requested experience "
+                "while preserving POV, contract and established events. "
+                "Do not invent missing prior events to manufacture a callback."
+            )
 
     if prior_draft is not None and findings is not None:
         finding_block = "\n".join(
