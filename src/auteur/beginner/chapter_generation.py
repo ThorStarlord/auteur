@@ -374,3 +374,59 @@ def complete_chapter_generation(
 
 
 __all__ = ["CompletedChapterGeneration", "PreparedChapterGeneration", "complete_chapter_generation", "prepare_chapter_generation"]
+
+
+def main(argv: list[str] | None = None) -> int:
+    """Expose the existing Chapter owner to an active coding agent."""
+    import argparse
+    import sys
+    from dataclasses import asdict
+
+    parser = argparse.ArgumentParser(description="Inspect, prepare or complete a Chapter request.")
+    parser.add_argument("--project", type=Path, required=True)
+    parser.add_argument("--chapter", type=int, required=True)
+    actions = parser.add_subparsers(dest="action", required=True)
+    actions.add_parser("inspect", help="Read the current accepted Expression index.")
+    prepare = actions.add_parser("prepare", help="Prepare the existing host-agent request.")
+    prepare.add_argument("--command-id", required=True)
+    prepare.add_argument(
+        "--expression-ref", action="append", default=[],
+        help="Exact accepted prior Expression ref; repeat up to four times.",
+    )
+    prepare.add_argument("--artistic-goal", help="Request-specific planning guidance, not canon.")
+    complete = actions.add_parser("complete", help="Submit an actual host-agent response envelope.")
+    complete.add_argument("--command-id", required=True)
+    complete.add_argument("--response-file", type=Path, required=True)
+    args = parser.parse_args(argv)
+
+    try:
+        if args.action == "inspect":
+            plan = build_contextual_chapter_plan(args.project.resolve(), args.chapter)
+            context = plan.context["author_context"]
+            result = {
+                "chapter_index": plan.chapter_index,
+                "draft_handoff_ready": plan.draft_handoff_ready,
+                "evidence_index": context["evidence_index"],
+                "selection": context["selection"],
+            }
+        elif args.action == "prepare":
+            result = asdict(prepare_chapter_generation(
+                args.project, args.chapter, command_id=args.command_id,
+                selected_expression_refs=args.expression_ref,
+                artistic_goal=args.artistic_goal,
+            ))
+        else:
+            result = asdict(complete_chapter_generation(
+                args.project, args.chapter, command_id=args.command_id,
+                response_payload=_read_json(args.response_file),
+            ))
+    except (OSError, ValueError, RuntimeError) as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 2
+
+    print(json.dumps(result, indent=2, ensure_ascii=False, default=str))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

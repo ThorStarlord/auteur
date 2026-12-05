@@ -361,3 +361,78 @@ def test_real_owner_refuses_nonaccepted_path_before_preparing_request(tmp_path):
             root, 6, command_id="bad", selected_expression_refs=["chapters/01/draft_v1.md"],
         )
     assert not list(root.glob(".auteur/beginner/chapter_generation/chapter-06/bad.*"))
+
+
+def test_chapter_generation_cli_inspect_prepare_complete(tmp_path, capsys):
+    root = _longitudinal_project(tmp_path)
+    ref = "chapters/01/final.md"
+    goal = "Let recognition of the earlier sound carry tenderness."
+    common = ["--project", str(root), "--chapter", "6"]
+    tracked = [root / ref, root / "blueprint.yaml", root / "bible.json"]
+    before = {path: path.read_bytes() for path in tracked}
+
+    assert generation.main(common + ["inspect"]) == 0
+    inspection = json.loads(capsys.readouterr().out)
+    assert ref in inspection["evidence_index"]["accepted_expression_refs"]
+    assert not list(root.glob(".auteur/beginner/chapter_generation/chapter-06/*"))
+
+    args = common + [
+        "prepare", "--command-id", "cli-payoff", "--expression-ref", ref,
+        "--artistic-goal", goal,
+    ]
+    assert generation.main(args) == 0
+    prepared = json.loads(capsys.readouterr().out)
+    request = load_host_agent_request(Path(prepared["request_path"]))
+    assert (root / ref).read_text(encoding="utf-8") in request.user
+    assert goal in request.user
+    assert generation.main(args) == 0
+    assert json.loads(capsys.readouterr().out) == prepared
+
+    response_file = tmp_path / "response.json"
+    response_file.write_text(
+        json.dumps(build_host_agent_response(request, "A Working scene.").model_dump()),
+        encoding="utf-8",
+    )
+    assert generation.main(common + [
+        "complete", "--command-id", "cli-payoff", "--response-file", str(response_file),
+    ]) == 0
+    completed = json.loads(capsys.readouterr().out)
+    assert Path(completed["draft_path"]).read_text(encoding="utf-8") == "A Working scene.\n"
+    assert all(path.read_bytes() == content for path, content in before.items())
+    assert not (root / "chapters/06/final.md").exists()
+
+
+def test_chapter_generation_cli_refuses_invalid_selection(tmp_path, capsys):
+    root = _longitudinal_project(tmp_path)
+    args = [
+        "--project", str(root), "--chapter", "6", "prepare",
+        "--command-id", "bad-cli", "--expression-ref", "chapters/01/draft_v1.md",
+    ]
+    assert generation.main(args) == 2
+    captured = capsys.readouterr()
+    assert not captured.out
+    assert "unavailable or ambiguous" in captured.err
+    assert not list(root.glob(".auteur/beginner/chapter_generation/chapter-06/bad-cli.*"))
+
+
+def test_chapter_generation_cli_rejects_stale_response(tmp_path, capsys):
+    root = _longitudinal_project(tmp_path)
+    ref = "chapters/01/final.md"
+    common = ["--project", str(root), "--chapter", "6"]
+    assert generation.main(common + [
+        "prepare", "--command-id", "stale-cli", "--expression-ref", ref,
+    ]) == 0
+    request = load_host_agent_request(Path(json.loads(capsys.readouterr().out)["request_path"]))
+    response_file = tmp_path / "response.json"
+    response_file.write_text(
+        json.dumps(build_host_agent_response(request, "Old response.").model_dump()),
+        encoding="utf-8",
+    )
+    (root / ref).write_text("Changed accepted source.", encoding="utf-8")
+    assert generation.main(common + [
+        "complete", "--command-id", "stale-cli", "--response-file", str(response_file),
+    ]) == 2
+    captured = capsys.readouterr()
+    assert not captured.out
+    assert "stale" in captured.err
+    assert not (root / "chapters/06/draft_v1.md").exists()
