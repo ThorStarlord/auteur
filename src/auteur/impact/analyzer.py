@@ -289,7 +289,13 @@ class ImpactAnalyzer:
             if len(parts) == 2:
                 return f"chapters/{parts[1]}/{artifact_id}.yaml"
             if len(parts) >= 3:
-                return f"chapters/{parts[1]}/{parts[0]}_{parts[1]}_{parts[2]}.yaml"
+                current_path = f"chapters/{parts[1]}/scenes/{artifact_id}.yaml"
+                legacy_path = f"chapters/{parts[1]}/{artifact_id}.yaml"
+                if (self.project_root / current_path).is_file():
+                    return current_path
+                if (self.project_root / legacy_path).is_file():
+                    return legacy_path
+                return current_path
         return ""
 
     def build_graph(self) -> DependencyGraph:

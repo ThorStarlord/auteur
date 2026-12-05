@@ -585,6 +585,7 @@ def _recommend_impact_actions(project_root: Path | None) -> list[WorkflowAction]
         return []
     try:
         from auteur.impact.analyzer import ImpactAnalyzer
+        from auteur.impact.models import ImpactSeverity, PreservationStatus
         analyzer = ImpactAnalyzer(project_root)
         findings = analyzer.analyze()
     except Exception:
@@ -592,8 +593,8 @@ def _recommend_impact_actions(project_root: Path | None) -> list[WorkflowAction]
     if not findings:
         return []
     severe = [f for f in findings
-              if f.get("severity") in ("blocked", "reconcile")
-              or f.get("preservation") in ("regenerate", "blocked")]
+              if f.severity in (ImpactSeverity.BLOCKED, ImpactSeverity.RECONCILE)
+              or f.preservation in (PreservationStatus.REGENERATE, "blocked")]
     if not severe:
         return []
     return [
