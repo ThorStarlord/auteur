@@ -120,8 +120,8 @@ Issue #318 remains open. The latest full six-Chapter execution used a
 fixture-complete disposable reconstruction from source `ef5ae8c7910fe7b3db38f6e2af87d1f45ed6182c`.
 It does not recover the unavailable original workspace or replace the
 historical Windows execution below. The full report and independent Browser
-review are in [qualification evidence](qualification-evidence/glass-archive-fixture-complete-20261015.md)
-and [the X3 Browser review](qualification-evidence/glass-archive-x3-browser-review-20261015.md).
+review are in [qualification evidence](docs/qualification-evidence/glass-archive-fixture-complete-20261015.md)
+and [the X3 Browser review](docs/qualification-evidence/glass-archive-x3-browser-review-20261015.md).
 
 - **F2 narrative behavior:** bounded simulated-author pass for this six-Chapter
   reconstruction. It does not establish human creative judgment or general
@@ -161,7 +161,7 @@ The repair is committed as `c17771db218565625915fd9d90b6cb9f2fd5a396` on top of 
 
 ## Quick Draft (#310)
 
-Four core host-agent Quick Draft scenarios were run (mystery, character-driven, speculative, intentionally vague), plus the requested Sister Beatrice / convent follow-up. All generated responses remained Working drafts (`accepted: false`). The follow-up selected only Sister Beatrice and the convent for a noncanonical handoff; other detected discoveries were excluded. The complete requests, responses, outputs, hashes, and measured word counts are in [post-#436 product-use evidence](qualification-evidence/4122321-post436-product-use.json).
+Four core host-agent Quick Draft scenarios were run (mystery, character-driven, speculative, intentionally vague), plus the requested Sister Beatrice / convent follow-up. All generated responses remained Working drafts (`accepted: false`). The follow-up selected only Sister Beatrice and the convent for a noncanonical handoff; other detected discoveries were excluded. The complete requests, responses, outputs, hashes, and measured word counts are in [post-#436 product-use evidence](docs/qualification-evidence/4122321-post436-product-use.json).
 
 Observed issue: a Browser session displayed `awaiting_host_agent`, disabled its editor, and did not expose the request prompt/hash in the page. No natural notification to the active coding-agent environment was observed; this run required task context and local request inspection. The API accepted a response, but the page did not update during the observed wait; reopening the session displayed the saved draft. This does not establish a general host bridge or successful unattended fulfillment.
 
