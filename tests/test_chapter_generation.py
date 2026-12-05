@@ -436,3 +436,89 @@ def test_chapter_generation_cli_rejects_stale_response(tmp_path, capsys):
     assert not captured.out
     assert "stale" in captured.err
     assert not (root / "chapters/06/draft_v1.md").exists()
+
+
+def test_artistic_revision_creates_new_working_version_and_binds_sources(tmp_path, capsys):
+    root = _longitudinal_project(tmp_path)
+    chapter = root / "chapters/06"
+    original = chapter / "draft_v1.md"
+    original.write_text("Mara heard the sound and opened the door.\n", encoding="utf-8")
+    ref = "chapters/01/final.md"
+    goal = "Make the sound a tender recognition without changing the event."
+    tracked = [original, root / ref, root / "blueprint.yaml", root / "bible.json"]
+    before = {path: path.read_bytes() for path in tracked}
+    common = ["--project", str(root), "--chapter", "6"]
+    args = common + [
+        "prepare", "--command-id", "artistic-revision", "--revision-draft-version", "1",
+        "--expression-ref", ref, "--artistic-goal", goal,
+    ]
+    assert generation.main(args) == 0
+    prepared = json.loads(capsys.readouterr().out)
+    receipt = json.loads(Path(prepared["receipt_path"]).read_text(encoding="utf-8"))
+    request = load_host_agent_request(Path(prepared["request_path"]))
+    assert receipt["revision_draft_version"] == 1
+    assert original.read_text(encoding="utf-8") in request.user
+    assert (root / ref).read_text(encoding="utf-8") in request.user
+    assert hashlib.sha256(original.read_bytes()).hexdigest() in request.user
+    assert "working_noncanonical" in request.user
+    assert "ARTISTIC REVISION" in request.user
+    assert "previous draft was rejected" not in request.user
+    assert not (chapter / "draft_v2.md").exists()
+
+    response = build_host_agent_response(request, "Mara knew the sound before she opened the door.")
+    completed = generation.complete_chapter_generation(
+        root, 6, command_id="artistic-revision", response_payload=response,
+    )
+    assert completed.draft_version == 2
+    assert completed.draft_path.name == "draft_v2.md"
+    assert json.loads(completed.metadata_path.read_text())["generation_revision_draft_version"] == 1
+    assert all(path.read_bytes() == data for path, data in before.items())
+    assert not (chapter / "final.md").exists()
+    assert generation.complete_chapter_generation(
+        root, 6, command_id="artistic-revision", response_payload=response,
+    ) == completed
+
+
+@pytest.mark.parametrize("mutation", ["edit", "remove", "tamper_version"])
+def test_artistic_revision_refuses_stale_or_missing_working_source(tmp_path, mutation):
+    root = _longitudinal_project(tmp_path)
+    chapter = root / "chapters/06"
+    source = chapter / "draft_v1.md"
+    source.write_bytes(b"Original Working text.\n")
+    prepared = generation.prepare_chapter_generation(
+        root, 6, command_id="revision", revision_draft_version=1,
+        artistic_goal="Improve the welcome.",
+    )
+    response = build_host_agent_response(request_for(prepared), "A proposed revision.")
+    if mutation == "edit":
+        source.write_bytes(b"Original Working text.\r\n")
+    elif mutation == "remove":
+        source.unlink()
+    else:
+        (chapter / "draft_v2.md").write_bytes(source.read_bytes())
+        receipt = json.loads(prepared.receipt_path.read_text())
+        receipt["revision_draft_version"] = 2
+        prepared.receipt_path.write_text(json.dumps(receipt), encoding="utf-8")
+    with pytest.raises((ValueError, FileNotFoundError), match="stale|missing"):
+        generation.complete_chapter_generation(
+            root, 6, command_id="revision", response_payload=response,
+        )
+    assert not (chapter / "draft_v3.md").exists()
+    if mutation != "tamper_version":
+        assert not (chapter / "draft_v2.md").exists()
+
+
+@pytest.mark.parametrize("version,goal,error", [
+    (1, None, "explicit artistic_goal"),
+    (0, "Make the welcome tender.", "positive integer"),
+    (99, "Make the welcome tender.", "missing"),
+])
+def test_artistic_revision_refuses_incomplete_selection(tmp_path, version, goal, error):
+    root = _longitudinal_project(tmp_path)
+    (root / "chapters/06/draft_v1.md").write_text("Working prose.", encoding="utf-8")
+    with pytest.raises((ValueError, FileNotFoundError), match=error):
+        generation.prepare_chapter_generation(
+            root, 6, command_id="invalid-revision", revision_draft_version=version,
+            artistic_goal=goal,
+        )
+    assert not list(root.glob(".auteur/beginner/chapter_generation/chapter-06/invalid-revision.*"))

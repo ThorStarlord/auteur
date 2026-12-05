@@ -209,3 +209,26 @@ def test_artistic_aim_is_optional_planning_guidance_in_bard_rewrite(tmp_path):
     assert "not an accepted story fact or permission to change the outline" in revised
     assert "Do not invent missing prior events" in revised
     assert "REWRITE TASK" in revised
+
+
+def test_bard_artistic_revision_is_not_a_critic_rejection(tmp_path):
+    blueprint = StoryBlueprint.from_yaml(SAMPLE_YAML)
+    bible = StoryBible(tmp_path / "b.json")
+    context = {
+        "current_plan": {"authority": "planning_context", "artistic_goal": "Make the welcome tender."},
+        "working_revision_source": {"authority": "working_noncanonical", "draft_version": 1},
+    }
+    args = dict(
+        outline=OUTLINE, bible=bible, blueprint=blueprint, chapter_index=1,
+        prior_draft="The original Working prose.", findings=None,
+        author_context=context,
+    )
+    _, ordinary = render_bard_prompt(**args)
+    _, revision = render_bard_prompt(**args, artistic_revision=True)
+    assert "REWRITE TASK" not in ordinary
+    assert "REWRITE TASK — ARTISTIC REVISION" in revision
+    assert "The original Working prose." in revision
+    assert "Make the welcome tender." in revision
+    assert "It is not accepted Expression" in revision
+    assert "Your previous draft was rejected" not in revision
+    assert "### CRITIC FINDINGS" not in revision
