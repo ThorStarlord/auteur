@@ -165,3 +165,106 @@ complete -> replay on both current padded and existing legacy Chapter
 paths. Keep the broader #673 work distinct. No artistic effect, connected
 generation, independent evaluation, merge, or release follows from this
 repair.
+
+### Isolated actual Chapter-owner lifecycle and creative revision — 2026-12-05
+
+The previous exact integrated candidate `5b93ac4f978b536b1dd93a28682f01bc870e00ec` was
+recovered through GitHub file reads into a local, deliberately limited Python
+source root after another `git ls-remote` failed DNS. No checkout or installed
+Auteur package was available. This is a different, stronger boundary than the
+earlier injected-method checks: the complete actual Chapter owner, Project,
+StoryBible, host-agent packet validation, Bard, context composer, Chapter
+planner, Book orientation, critic interface/formatters and LLM interface
+were imported together.
+
+Eleven full files matched Git blob SHA-1 by `git hash-object`:
+
+| File under `src/auteur/` | Exact blob |
+| --- | --- |
+| `beginner/chapter_generation.py` | `49ed9af89a09ee1071b50800c180672f1e2e13ee` |
+| `project.py` | `0ce55aed56bd3b51b6ce5c9b4e6c81ce334eabc4` |
+| `host_agent.py` | `7a5dbc69d49d6e2b06d607974ee46fcf7a37706e` |
+| `bible.py` | `43287e789a4bc0461990d5f1f792f699e61b5b80` |
+| `bard.py` | `3f8eb0fe9325070d8b53e13945fc9e17dca6c5b8` |
+| `critic/base.py` | `6b6298b563245dbab4253e6258c96c451ad7a610` |
+| `critic/__init__.py` | `37299ff445d94f5ff5064333ed2a1d25f9e10a57` |
+| `llm/__init__.py` | `9329e66d4583fb045e860bfd6cf8708b2cda5791` |
+| `beginner/author_context.py` | `951f66f4dddc7c87876d6416c945ee1fc3987d75` |
+| `beginner/continuation.py` | `ea609f62b816fe612108b441e7fb16e6370b7d7b` |
+| `beginner/book_orientation.py` | `f64fd8039ed8baa885aecd09bc2054f73a70481a` |
+
+The invoked `project_next_chapter_context` function was recovered exactly
+from `beginner/post_draft.py` (blob `205d9ffa678d26c4658b9309641f2222d55ee017`,
+1,360 characters, FNV-1a 74101a54) with only its needed imports, not the full
+post-draft module. One deliberately substituted YAML-backed Blueprint data
+adapter supplies the fields consumed by the real Project and Bard; the actual
+Blueprint/Genre/Medium schema validation and top-level Auteur/Beginner package
+initializers are not exercised. No substitution of Chapter generation,
+request/response, Project persistence, Bard, context selection, or Book
+orientation functions. Python 3.13.5, Pydantic 2.13.5, PyYAML 6.0.3, pytest 9.0.2.
+
+**Custom lifecycle suite**: `PYTHONPATH=src python -m pytest -q tests/test_recovered_owner.py`
+in the isolated root, 16 collected, 16 passed, zero failures/errors/skips,
+rerun 0.27 seconds. This is not the normal repository test file or test
+configuration. The 16 cases were default vs explicit context (1),
+ordinary/artistic revision completion/replay in both padded and legacy
+directories (4), refusal after changing/deleting selected accepted
+Expression or prior Working source or tampering with recorded goal/version
+(6), three unqualified source refs (3), wrong request and conflicting replay
+(1), CLI inspect/prepare/complete/revise/reentry (1). These tests use
+deterministic response fixtures. Actual v3 -> v4 legacy completion and replay
+preserved the original and all accepted files without creating a padded
+sibling. The harness exposed no additional production defect.
+
+**Same-agent realized use.** [Disposable fixture and directions](../qualification-evidence/longitudinal-chapter-owner-20261205/fixture.md),
+[initial](../qualification-evidence/longitudinal-chapter-owner-20261205/initial.md)
+and [revision](../qualification-evidence/longitudinal-chapter-owner-20261205/revised.md)
+retain the actual authoring inputs and two prose outputs. Default request was
+prepared but never completed: the first passage was indexed but omitted.
+The selected request carried it verbatim. The active agent (ChatGPT GPT-6.2)
+read the actual selected request, wrote the 583-word initial response, and
+submitted its exact envelope through `complete_chapter_generation`. The same
+agent read the actual version-1-bound revision request with the requested
+artistic goal, wrote the 549-word revised response, and submitted it through
+the same owner. Working versions 1 and 2 were created; no final Chapter 6.
+Eight tracked files (Blueprint, Bible, five kept passages and v1) were
+unchanged across revision. The completed response replays preserved every
+retained byte and Book orientation stayed Chapter 6 / Working.
+
+| Identity (SHA-256) | Initial | Revision |
+| --- | --- | --- |
+| Request | `a2bed483825b4616fd31f78e2c85c409af163ce7949c70ea3842cbc779f9feec` | `efd1836020f71dd6811a3116ec900041dc967f0e3c97dbdb4b9d363995379871` |
+| Source fingerprint | `f96011aacffbb7859775b43c1afb0fa8dc09e4d2dd93cbac2e201af0e028691e` | `be2c4c4218221894561f205c166fc095f9116a3754c7bb6db6570f97fa434c56` |
+| Canonical response payload fingerprint | `f44ed0100c6b79a469fb4c6f5c224cf430e2ecd94555eb5241e18c62a6217163` | `99b554c79df956749751308222d65ecf7a2cfbaf084bccb5f04672e501a95e2f` |
+| Persisted Working prose | `4995d51fd8f633447d8522e68f3e621129f0c860caa2df17fcefdb3be58e41d7` | `f88991e8bd1faa333238641c228f6ee5291ad209dea1c7b7bcaa49c88fd59c29` |
+
+The selected response realizes the domestic signal in an official setting
+without establishing a supernatural cause. The revision moves the nearly
+automatic answering gesture before the third tap, clarifies found/current
+ledger location, and leaves the witness space unfilled rather than explaining
+the restraint abstractly. It adds incidental remembered sensory particulars
+(the kettle enamel, for example), which were not in the kept text, so these
+are creative elaborations rather than evidence of prior established facts.
+The craft assessment is same-agent editorial judgment; no independent
+reader/model or causal efficacy claim. The default context was a delivery
+comparison only, not a generated control arm.
+
+A separately exported local evidence archive
+`auteur-chapter-owner-evidence-5b93ac4.zip` (42 files, 67,165 bytes,
+SHA-256 `33ec279078f0c476406293acc79acb0fa9321f3add1802370997f6174f651b84`)
+contains the exact recovered modules, explicit adapter/excerpt, test harness,
+source/byte manifest, disposable project and raw requests, responses,
+receipts and Working outputs. The archive was verified readable, and its
+verification script checked the complete source and artifact identities and
+replayed both completions. The archive itself is delivered separately to the
+owner, not uploaded to Git; the paired prose and source/direction record are
+retained here. Do not present the custom suite as the full package's L1/L2.
+
+**Disposition:** no new code change warranted by this bounded use. The
+integrated candidate has genuine isolated owner-lifecycle and same-agent
+prose/revision evidence, beyond method excerpts. Normal checkout/package
+tests (including the five regression cases in the prior correction), named
+L2/served Studio and governing validation remain unexecuted. The broader
+connected #673 and independent literary assessment remain distinct. Retain
+draft; no merge, release or real author canon transition. Resume the actual
+connected tests, not another speculative feature or isolated repetition.
