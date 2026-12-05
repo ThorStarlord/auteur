@@ -1,8 +1,8 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-05 (M0 integration and P2/C1 continuation)
+**Last reconciled:** 2026-12-05 (M0/P1 integration, C1 workflow and C3 product use)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `f47bad246c6598d7466b07f023a6583b265ce171` (PR #685 integration; development baseline, not release qualification)
+**Main reviewed for this reconciliation:** `7fed4160b74181da39c69e136705f09e4717fd32` (PR #688 merge; current development baseline, not release qualification)
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
@@ -18,9 +18,12 @@ The owner endorsed the integrated narrative atelier as the intended development 
 
 **M1/P2 — Core path remains open:** a disposable accepted-Book journey exposed and repaired stale publication selection, title-only reconciliation inspection, completion-hash projection, and inconsistent current/legacy reconciliation status. The final status repair at `c028a85e` passed focused status projection and Book acceptance smoke checks; Book reconciliation/acceptance and publishing/status slices passed on the immediately preceding source head. No full L3 regression or release qualification was run. A coherent premise-to-completed-Book path remains to be demonstrated.
 
-**C1/C11 — Agent/CLI entry:** the invalid `auteur init` recovery suggestion is fixed. The current P2 continuation adds a structured `action_details` field to `workflow next --json` while preserving the existing string-valued `action`; focused workflow and golden-path tests pass. This improves the machine interface but does not by itself complete reachable entry or the integrated author journey.
+**C1/C11 - Agent/CLI entry:** the invalid `auteur init` recovery suggestion is fixed. [#688](https://github.com/ThorStarlord/auteur/pull/688) merged as `7fed4160b74181da39c69e136705f09e4717fd32`; `workflow next --json` now adds structured `action_details` while preserving the existing string-valued `action`. Focused workflow and golden-path tests passed. This improves the machine interface but does not by itself complete reachable entry or the integrated author journey.
 
-**Next selected gap:** use existing genre/craft knowledge owners in a bounded disposable creative undertaking to demonstrate a source-grounded composition and an honest no-fit/alternative path for C3. M1's finite accepted-Book/export journey remains an essential parallel completion gap. Preserve historical evidence below at its original claim ceilings; do not treat these targeted checks as M6 completion.
+
+**C3 - Bounded source composition:** a disposable Story Vision selected Fantasy Pack `0.2.0`; the actual Architecture request captured its source hash. The active agent separately consulted the progression-fantasy reference sections on Capability and Mastery, disclosing that this source is not automatically included in the packet. An actual Architecture inquiry compared situated craft progression with a public tournament route and labeled the latter no-fit under the stated intent. The Architecture remains working and the inquiry is noncanonical. Three focused source-composition/owner suites passed (36 tests). [Captured request, response and source evidence](docs/qualification-evidence/p4-creative-context-20261205/source-composition-session.json). This exercises one bounded composition and no-fit case; it does not establish human usability, independent model creativity, or C3 across the full support envelope.
+
+**Next selected gap:** complete a disposable core V1.0 journey through current identity, whole-work structure, realization, Chapter/Book reconciliation and acceptance, then local HTML/EPUB export. Start from a fresh project, use existing lifecycle owners, and repair the first observed defect at its owning boundary. A coherent accepted-Book/export path remains the central M1 gap; C9 Series-scale continuation remains open. Do not treat these focused checks as M6 completion.
 
 ## 2026-11-13 Working Book Architecture — targeted strategic reconciliation
 
