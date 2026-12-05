@@ -49,6 +49,15 @@ Book composition is derived until explicit Book acceptance. Acceptance updates
 only the Book pointer and preserves prior Book history; it never changes a
 Chapter pointer or upstream narrative artifact.
 
+Book reconciliation can later accept a recomposed Book through
+`accepted-book-pointer.yaml`. When that pointer exists, `auteur publish` uses
+the pointed immutable accepted Book revision and verifies its recorded hash;
+it does not export the older composition from `accepted.yaml` or fall back if
+the current pointer is invalid. If no reconciliation acceptance pointer exists,
+publishing uses the Book Expression accepted through `accepted.yaml`. The
+exported title rendering comes from the current accepted Book, with Story
+Identity used only when the Book has no title rendering.
+
 Inspection reports title, revision, lifecycle, Chapter order, source revisions,
 freshness, stale sources, and next action. Comparison reports added/removed or
 reordered Chapters, changed Chapter revisions, separator changes, and a

@@ -15,6 +15,8 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
 import yaml
 from markdown_it import MarkdownIt
 
+from auteur.expression.book_acceptance import BookAcceptanceStore
+
 
 _md = MarkdownIt("zero", {"breaks": True})
 _md.enable(["newline", "paragraph", "emphasis", "heading", "list"])
@@ -73,6 +75,64 @@ def _verify_book_integrity(manifest: dict[str, Any], manuscript_bytes: str) -> N
 
 
 def _read_accepted_book_manifest(project: Path) -> dict[str, Any]:
+    acceptance_store = BookAcceptanceStore(project)
+    pointer_path = acceptance_store.accepted_book_pointer_path()
+    if pointer_path.exists():
+        try:
+            pointer = acceptance_store.load_accepted_book_pointer()
+            if not isinstance(pointer, dict):
+                raise PublishError("Current accepted Book pointer is invalid")
+            if (
+                pointer.get("artifact_type") != "accepted_book_pointer"
+                or pointer.get("authority") != "pointer"
+                or pointer.get("lifecycle") != "current"
+            ):
+                raise PublishError("Current accepted Book pointer is invalid")
+            book_id = pointer.get("book_id")
+            revision = pointer.get("current_revision")
+            if (
+                not isinstance(book_id, str)
+                or not book_id
+                or Path(book_id).name != book_id
+                or isinstance(revision, bool)
+                or not isinstance(revision, int)
+                or revision < 1
+            ):
+                raise PublishError("Current accepted Book pointer is invalid")
+            expected_target = acceptance_store.accepted_book_revision_path(
+                book_id, revision
+            ).name
+            if pointer.get("target") != expected_target:
+                raise PublishError("Current accepted Book pointer target is invalid")
+
+            data = acceptance_store.load_accepted_book_revision(book_id, revision)
+            if (
+                not isinstance(data, dict)
+                or data.get("artifact_type") != "book_expression"
+                or data.get("authority") != "accepted"
+                or data.get("lifecycle") != "accepted"
+                or data.get("role") != "book_expression"
+                or data.get("canonical") is not True
+                or data.get("book_id") != book_id
+                or data.get("revision") != revision
+                or data.get("book_expression_id")
+                != pointer.get("accepted_book_expression_id")
+                or not isinstance(data.get("content"), str)
+                or not data.get("content_hash")
+                or data.get("content_hash") != pointer.get("content_hash")
+            ):
+                raise PublishError(
+                    "Current accepted Book revision does not match its pointer"
+                )
+            data["_accepted_book_pointer"] = pointer
+            return data
+        except PublishError:
+            raise
+        except (OSError, KeyError, TypeError, ValueError, yaml.YAMLError) as exc:
+            raise PublishError(
+                f"Could not read the current accepted Book pointer at {pointer_path}"
+            ) from exc
+
     accepted = project / "book" / "expression" / "accepted.yaml"
     if not accepted.exists():
         raise PublishError(
@@ -86,6 +146,11 @@ def _read_accepted_book_manifest(project: Path) -> dict[str, Any]:
 
 
 def _read_book_markdown(project: Path, manifest: dict[str, Any]) -> str:
+    content = manifest.get("content")
+    if content is not None:
+        if not isinstance(content, str):
+            raise PublishError("Accepted Book revision has invalid manuscript content")
+        return content
     rev = manifest["revision"]
     md_path = project / "book" / "expression" / f"book_v{rev:03d}.md"
     if not md_path.exists():
@@ -452,7 +517,7 @@ class PublishingSnapshot:
         self._snapshot_id = "pub_" + hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
     @property
     def title(self) -> str:
-        return self._identity.get("title") or self._parsed["title"] or "Untitled"
+        return self._parsed["title"] or self._identity.get("title") or "Untitled"
 
     @property
     def author(self) -> str:

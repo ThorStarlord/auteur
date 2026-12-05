@@ -68,18 +68,18 @@ class BookCompletionValidator:
                                 expression_id=accepted_expression_id, revision=accepted_revision)
 
         # 3. Accepted Book pointer targets that revision.
-        pointer = store._load_accepted_book_pointer()
-        if pointer is None:
+        accepted_book_pointer = store._load_accepted_book_pointer()
+        if accepted_book_pointer is None:
             return False, block("MISSING_POINTER", "MISSING_BOOK_POINTER",
                                 "accept the recomposed Book first; no accepted Book pointer exists")
-        if str(pointer.get("current_revision")) != str(accepted_revision):
+        if str(accepted_book_pointer.get("current_revision")) != str(accepted_revision):
             return False, block("STALE_POINTER", "BOOK_POINTER_MOVED",
                                 "the accepted Book pointer moved since acceptance; the pointer no longer targets the accepted revision",
-                                expected=accepted_revision, current=pointer.get("current_revision"))
-        if pointer.get("accepted_book_expression_id") != accepted_expression_id:
+                                expected=accepted_revision, current=accepted_book_pointer.get("current_revision"))
+        if accepted_book_pointer.get("accepted_book_expression_id") != accepted_expression_id:
             return False, block("STALE_POINTER", "BOOK_POINTER_TARGET_MISMATCH",
                                 "the accepted Book pointer targets a different expression",
-                                expected=accepted_expression_id, current=pointer.get("accepted_book_expression_id"))
+                                expected=accepted_expression_id, current=accepted_book_pointer.get("accepted_book_expression_id"))
 
         # 4. Acceptance provenance references the expected comparison.
         comparison_id = acceptance.get("source_comparison_id")
@@ -157,17 +157,17 @@ class BookCompletionValidator:
             owned_kind = src.get("owned_kind")
             target_id = src.get("target_id")
             expected_revision = src.get("revision")
-            pointer = store.current_accepted_source_pointer(target_id, owned_kind)
-            if pointer is None:
+            owned_source_pointer = store.current_accepted_source_pointer(target_id, owned_kind)
+            if owned_source_pointer is None:
                 return False, block("MISSING_BOOK_OWNED_POINTER", "BOOK_OWNED_POINTER_MISSING",
                                     f"Book-owned pointer {owned_kind}:{target_id} no longer exists",
                                     owned_kind=owned_kind, target_id=target_id)
-            if str(pointer.get("current_revision")) != str(expected_revision):
+            if str(owned_source_pointer.get("current_revision")) != str(expected_revision):
                 return False, block("STALE_BOOK_OWNED_POINTER", "BOOK_OWNED_POINTER_MOVED",
                                     f"Book-owned pointer {owned_kind}:{target_id} moved since acceptance",
                                     owned_kind=owned_kind, target_id=target_id,
-                                    expected=expected_revision, current=pointer.get("current_revision"))
-            current_accepted_id = pointer.get("current_accepted_source_id")
+                                    expected=expected_revision, current=owned_source_pointer.get("current_revision"))
+            current_accepted_id = owned_source_pointer.get("current_accepted_source_id")
             if current_accepted_id:
                 try:
                     store.load_accepted_book_owned_source(current_accepted_id)
@@ -297,8 +297,8 @@ class BookCompletionValidator:
             "book_id": book_id,
             "accepted_book_expression_id": accepted_expression_id,
             "accepted_revision": accepted_revision,
-            "pointer": pointer,
-            "content_hash": pointer.get("content_hash", ""),
+            "pointer": accepted_book_pointer,
+            "content_hash": accepted_book_pointer.get("content_hash", ""),
             "chapter_statuses": chapter_statuses,
             "book_owned_resolutions": book_owned_resolutions,
             "external_manuscript": {

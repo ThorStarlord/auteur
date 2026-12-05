@@ -981,6 +981,8 @@ def test_dogfood_1_full_completion(tmp_path: Path) -> None:
     ok, result = store.complete_book_reconciliation(acceptance_id)
     assert ok
     assert result["completion_record"]["accepted_book"]["revision"] == 2
+    pointer = store.current_accepted_book_pointer()
+    assert result["completion_record"]["accepted_book"]["content_hash"] == pointer["content_hash"]
     assert result["completion_record"]["verification"]["exact_match"] is True
 
 

@@ -453,6 +453,11 @@ class BookReconciliationStore:
             original = book._chapter_text(book._accepted_chapter(chapter_id))
             if item["text"] != original:
                 chapter_findings.append({"finding_id": f"chapter:{chapter_id}", "chapter_id": chapter_id, "source_chapter_expression": expected[chapter_id]["chapter_expression_id"], "source_revision": expected[chapter_id]["accepted_revision"], "source_hash": expected[chapter_id]["content_hash"], "classification": "modified", "change_summary": "Chapter wording changed", "original_text_hash": _hash(original), "edited_text_hash": _hash(item["text"]), "route": "chapter_reconciliation", "edited_text": item["text"]})
+        if not any(item["classification"] == "markerless" for item in parsed["findings"]):
+            original_title = metadata["book_owned_content"].get("title", "")
+            edited_title = self._external_title(external) or ""
+            if edited_title != original_title:
+                book_findings.append({"finding_id": "book:title", "owner": "book_expression", "target_id": metadata["book_id"], "classification": "title_changed", "source_revision": metadata["revision"], "source_hash": _hash(source_text), "original_text": original_title, "edited_text": edited_title, "recommended_proposal": "book_title_change_proposal"})
         if seen != [item["chapter_id"] for item in metadata["chapters"]] and seen:
             book_findings.append({"finding_id": "book:order", "owner": "book_expression", "target_id": metadata["book_id"], "classification": "order_changed", "source_revision": metadata["revision"], "source_hash": _hash(source_text), "original_text": ", ".join(item["chapter_id"] for item in metadata["chapters"]), "edited_text": ", ".join(seen), "recommended_proposal": "book_order_change_proposal"})
         # Detect cross-chapter text movement: multiple chapters modified, order unchanged

@@ -6,12 +6,15 @@ into a single author-facing summary. Read-only, never mutates any artifact.
 
 from __future__ import annotations
 
+import hashlib
 import json
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 import yaml
+
+from auteur.publish import PublishError, PublishingSnapshot
 
 
 def _safe_nested(data: Any, *keys: str, default: Any = None) -> Any:
@@ -35,6 +38,73 @@ def _read_json(path: Path) -> dict[str, Any] | None:
         return json.loads(path.read_text(encoding="utf-8")) or {}
     except (FileNotFoundError, json.JSONDecodeError):
         return None
+
+
+def _publication_status(
+    project_root: Path,
+    snapshot: PublishingSnapshot | None,
+) -> dict[str, Any]:
+    """Project the latest publish run against its accepted Book and outputs."""
+    result: dict[str, Any] = {
+        "status": "not_published",
+        "formats": [],
+        "created_at": None,
+    }
+    run_path = project_root / ".auteur" / "publishing" / "latest.yaml"
+    if not run_path.exists():
+        return result
+
+    run = _read_yaml(run_path)
+    if not isinstance(run, dict) or run.get("run_type") != "publishing_run":
+        result["status"] = "unavailable"
+        return result
+
+    renderers = run.get("renderers")
+    if not isinstance(renderers, list) or not renderers:
+        result["status"] = "unavailable"
+        return result
+    formats = [
+        renderer.get("format")
+        for renderer in renderers
+        if isinstance(renderer, dict) and renderer.get("format") in {"html", "epub"}
+    ]
+    result["formats"] = formats
+    result["created_at"] = run.get("created_at")
+    if len(formats) != len(renderers) or not formats:
+        result["status"] = "unavailable"
+        return result
+
+    source = run.get("source_book")
+    if snapshot is None or not isinstance(source, dict):
+        result["status"] = "stale"
+        return result
+
+    if (
+        source.get("book_expression_id") != snapshot._manifest.get("book_expression_id")
+        or source.get("revision") != snapshot._manifest.get("revision")
+        or source.get("content_hash") != snapshot._book_hash
+    ):
+        result["status"] = "stale"
+        return result
+
+    for renderer in renderers:
+        output_path = Path(str(renderer.get("output_path", "")))
+        try:
+            if renderer["format"] == "html":
+                output = output_path.read_text(encoding="utf-8")
+                output_bytes = output.encode("utf-8")
+            else:
+                output_bytes = output_path.read_bytes()
+        except (OSError, UnicodeError):
+            result["status"] = "stale"
+            return result
+        output_hash = "sha256:" + hashlib.sha256(output_bytes).hexdigest()
+        if output_hash != renderer.get("output_hash"):
+            result["status"] = "stale"
+            return result
+
+    result["status"] = "published"
+    return result
 
 
 def _artifact_status(path: Path) -> str:
@@ -110,42 +180,80 @@ def _book_status(project_root: Path) -> dict[str, Any]:
         "completions": 0,
         "latest_acceptance": None,
         "latest_completion": None,
+        "accepted": False,
     }
 
-    # Book expression
     book_dir = project_root / "book" / "expression"
-    accepted = book_dir / "accepted.yaml"
-    if accepted.exists():
-        data = _read_yaml(accepted)
-        if data:
-            rev = data.get("revision", "?")
-            result["expression"] = f"accepted (rev {rev})"
-            result["accepted_at"] = data.get("accepted_at", "")
+    pointer_path = book_dir / "accepted-book-pointer.yaml"
+    snapshot: PublishingSnapshot | None = None
+    try:
+        snapshot = PublishingSnapshot(project_root)
+    except (PublishError, OSError, KeyError, TypeError, ValueError, yaml.YAMLError):
+        pass
 
-    # Manuscript file
-    manuscripts = sorted(book_dir.glob("book_v*.md"))
-    if manuscripts:
-        result["manuscript"] = f"exists ({manuscripts[-1].name})"
+    if snapshot is not None:
+        manifest = snapshot._manifest
+        revision = manifest.get("revision", "?")
+        result["expression"] = f"accepted (rev {revision})"
+        result["accepted"] = True
+        pointer = manifest.get("_accepted_book_pointer")
+        if isinstance(pointer, dict):
+            result["accepted_at"] = pointer.get("updated_at", "")
+            target = pointer.get("target")
+            result["manuscript"] = f"exists ({target})" if target else "exists (accepted Book)"
+        else:
+            result["accepted_at"] = manifest.get("accepted_at", "")
+            manuscripts = sorted(book_dir.glob("book_v*.md"))
+            if manuscripts:
+                result["manuscript"] = f"exists ({manuscripts[-1].name})"
+    elif pointer_path.exists():
+        result["expression"] = "accepted Book pointer unavailable"
+        result["manuscript"] = "unavailable"
+    else:
+        accepted_manifest = _read_yaml(book_dir / "accepted.yaml")
+        if accepted_manifest and accepted_manifest.get("lifecycle") == "accepted":
+            revision = accepted_manifest.get("revision", "?")
+            result["expression"] = f"accepted (rev {revision})"
+            result["accepted"] = True
+            result["accepted_at"] = accepted_manifest.get("accepted_at", "")
+            manuscripts = sorted(book_dir.glob("book_v*.md"))
+            if manuscripts:
+                result["manuscript"] = f"exists ({manuscripts[-1].name})"
 
-    # Acceptances
-    acceptances_dir = project_root / ".auteur" / "book" / "expression" / "acceptances"
-    if acceptances_dir.exists():
-        acc_files = sorted(acceptances_dir.glob("*.yaml"))
-        result["acceptances"] = len(acc_files)
-        if acc_files:
-            last = _read_yaml(acc_files[-1])
-            if last:
-                result["latest_acceptance"] = last.get("accepted_at", "")
+    reconciliation_dir = book_dir / "reconciliation"
+    legacy_reconciliation_dir = (
+        project_root / ".auteur" / "book" / "expression" / "reconciliation"
+    )
+    if not reconciliation_dir.exists():
+        reconciliation_dir = legacy_reconciliation_dir
 
-    # Completions
-    completions_dir = project_root / ".auteur" / "book" / "expression" / "completions"
-    if completions_dir.exists():
-        comp_files = sorted(completions_dir.glob("*.yaml"))
-        result["completions"] = len(comp_files)
-        if comp_files:
-            last = _read_yaml(comp_files[-1])
-            if last:
-                result["latest_completion"] = last.get("completed_at", "")
+    acceptance_files = sorted((reconciliation_dir / "acceptances").glob("*.yaml"))
+    result["acceptances"] = len(acceptance_files)
+    acceptance_records = [
+        data
+        for path in acceptance_files
+        if (data := _read_yaml(path)) is not None
+    ]
+    if acceptance_records:
+        latest_acceptance = max(
+            acceptance_records, key=lambda data: data.get("accepted_at", "")
+        )
+        result["latest_acceptance"] = latest_acceptance.get("accepted_at", "")
+
+    completion_files = sorted((reconciliation_dir / "completions").glob("*.yaml"))
+    result["completions"] = len(completion_files)
+    completion_records = [
+        data
+        for path in completion_files
+        if (data := _read_yaml(path)) is not None
+    ]
+    if completion_records:
+        latest_completion = max(
+            completion_records, key=lambda data: data.get("completed_at", "")
+        )
+        result["latest_completion"] = latest_completion.get("completed_at", "")
+
+    result["publication"] = _publication_status(project_root, snapshot)
 
     return result
 
@@ -172,21 +280,25 @@ def _reconciliation_status(project_root: Path) -> dict[str, Any]:
     inspections = sorted(book_recon.glob("inspections/*.yaml"))
     if inspections:
         result["inspection"] = inspections[-1].stem[:20]
+        result["status"] = "inspected"
 
     # Routing
     routings = sorted(book_recon.glob("routing/*.yaml"))
     if routings:
         result["routing"] = routings[-1].stem[:20]
+        result["status"] = "routed"
 
     # Plans
     plans = sorted(book_recon.glob("plans/*.yaml"))
     if plans:
         result["plan"] = plans[-1].stem[:20]
+        result["status"] = "planned"
 
     # Publications
     publications = sorted(book_recon.glob("publications/*/publication.yaml"))
     if publications:
         result["publication"] = publications[-1].parent.name[:20]
+        result["status"] = "published"
 
     # Acceptances
     acceptances = sorted(book_recon.glob("acceptances/*.yaml"))
@@ -444,12 +556,23 @@ def gather_status(project_root: Path) -> dict[str, Any]:
         "detail": f"{book.get('acceptances', 0)} acceptances",
     }
     stages["assembly"] = {
-        "complete": book.get("expression") == "accepted",
+        "complete": book.get("accepted", False),
         "detail": book.get("expression", "missing"),
     }
+    publication = book.get("publication") or {}
+    publication_status = publication.get("status", "not_published")
+    publication_formats = publication.get("formats") or []
+    if publication_status == "published":
+        publication_detail = f"published ({', '.join(publication_formats)})"
+    elif publication_status == "stale":
+        publication_detail = "published output is stale"
+    elif publication_status == "unavailable":
+        publication_detail = "publication status unavailable"
+    else:
+        publication_detail = "not published"
     stages["publishing"] = {
-        "complete": bool(book.get("completions", 0)),
-        "detail": f"{book.get('completions', 0)} completions" if book.get("completions") else "not published",
+        "complete": publication_status == "published",
+        "detail": publication_detail,
     }
     # Find current stage
     current = "publishing"
