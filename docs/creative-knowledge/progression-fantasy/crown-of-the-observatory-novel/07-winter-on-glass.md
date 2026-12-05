@@ -10,9 +10,11 @@ He struck a little lamp.
 
 Light spread across the floor.
 
-Ruan had expected a picture. Instead, the lines on the tall glass disk seemed to separate from one another and occupy different distances in the room. A thread of amber crossed the planks at his feet, while a silver arc appeared on the opposite wall. The violet lines were finer. When Osa turned the lamp a little, they slid together into the shape of an elaborate flower.
+The disk had been dark. Now amber lines flowed under Ruan's feet and a silver arc climbed the wall behind Eri. When Osa turned the lamp, the violet threads unfolded into a flower with an empty blue heart. Ruan had to look down to persuade himself the light was not rising through the planks.
 
-Outside, somebody was calling for a lost cat. The sound came through the imperfect shutters. Inside the library, a winter that had not occurred for generations advanced toward its second month.
+Outside, somebody was calling for a lost cat.
+
+Inside, a winter dead for generations entered its second month.
 
 Eri stood up.
 
@@ -58,11 +60,11 @@ Ruan pointed to the immense outer curve.
 
 Osa showed him a book of expenditures. It contained pages of replacement apparatus, maintenance obligations, and contributions of prepared material from the old stations. One entry recorded an entire month during which a western array had operated at reduced capacity.
 
-Ruan went back to the light.
+Ruan went back into the light. The register had made the winter seem more marvelous, not less. A man had been given a portion of that vast arc to maintain; he had known the names of the houses beneath it, the amount of material left in the stores, the particular note of the sky when it began to change.
 
-He was not disappointed. The book made it possible for him to imagine the people who had built the instruments arguing about them. Somebody had conceived the winter; somebody had stood under its sky and made a part of it work.
+How much of it could Ruan have held? A single courtyard? One room?
 
-He wondered how large a part he might have made.
+He stretched his hand into the silver.
 
 ***
 
@@ -92,11 +94,11 @@ Neither of them answered.
 
 Eri was reading the damaged disk. Near the edge of the violet curve there were three marks, one of which had almost disappeared beneath a scratch. She compared them with a separate entry in the station register. The station had once kept a record of its vacant intervals, when particular receiving patterns were not assigned to a working constellation.
 
-Her father had included the adjacent observations. He had not reconstructed the interval. She looked at the two records with growing satisfaction.
+She looked again at the page in Tal's notebook where the line stopped. She could mark a place now for a new observation, and knew what she would be looking for.
 
-There was enough here to propose a new observation series.
+Her pencil hovered over the gap.
 
-Not enough to publish the missing reading as though she had made it.
+Then she drew the new observation box on a fresh sheet.
 
 "May I copy both of these?"
 
@@ -162,7 +164,7 @@ Ruan smiled.
 
 "I might."
 
-He wanted the plate. More than the coat, more than the dial in the shop window. He wanted to be able to carry it down the stairs and hold it up to the sun. He imagined it sitting beside his Jade Rain token on the shelf in his room at home.
+What would that black edge look like in the light of his own window? He had wanted the dial in the shop, and the coat on the rail, and several dozen other things since coming north. This was different. He could trace the possibility of a new movement with the end of his finger.
 
 "How much?"
 
@@ -182,7 +184,7 @@ Ruan laughed despite himself.
 
 "May I have a copy made?"
 
-Osa showed him a sample from the drawer. The archive's approved copies preserved the inscriptions and their orientation, but were made from inert material. They were study keys, not pieces of the ancient apparatus. This one could be prepared that afternoon.
+Osa showed him a sample from the drawer. "We can copy the marks in plain black material," Osa said, showing him a sample. "It won't do anything for you except show you where to look. This afternoon, if you pay the copyist."
 
 Ruan paid the fee.
 
@@ -248,7 +250,11 @@ He felt the third circuit begin to draw harder. The violet light shivered. He tr
 
 Ruan released.
 
-He had spent an alarming amount of the afternoon's allocation. The gauge was low enough that the remaining stock was not sufficient for another complete trial at the declared condition.
+The gauge had gone almost dark. Ruan stared at it in disbelief.
+
+The keeper turned the valve shut.
+
+"Not enough for another."
 
 He stood looking at it.
 
@@ -266,11 +272,11 @@ Eri put down her pencil.
 
 "On the second you lost the operation you had on the first."
 
-He wanted to protest. Instead he went to the instrument and looked at both traces.
+He was about to protest. Then he looked at the two traces.
 
-She was right.
+On the first, violet had persisted like a fine unbroken strand after silver disappeared. On the second it came apart.
 
-He had not discovered the movement that would carry the whole field. He had made the violet loop do something useful for a very short time, and on the next attempt he had failed even to repeat it.
+He reached for a pencil. The first line was the one he wanted back.
 
 Osa had come out of the library. He stood in the doorway with a bowl of fruit.
 
@@ -314,7 +320,9 @@ He turned it toward the lamp. He explained the place between the two marks, and 
 
 She put the key back into his hand.
 
-He was quite unable to keep from smiling. The two failures had been costly, and tomorrow might be worse. But what he wanted was visible now. It lay in a little interval between three engravings, and he could imagine the operation becoming his in a way that a vague promise of stronger cultivation had never allowed him to imagine.
+He held the copy so that the vacant interval caught the lamplight. He had spent a dismaying amount of money and had failed twice. Yet all through the walk from the pool he had been thinking about the little violet strand that had remained on the first trace.
+
+He couldn't remember when a failure had last left him so impatient for the morning.
 
 "How was your day?" he asked.
 

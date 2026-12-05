@@ -24,15 +24,15 @@ Aya went beside him.
 
 The observatory hung above the northern sea.
 
-Its greatest surviving ring was a vast arc of dark metal and stone. In places the old metalwork had been covered by terraces of pale green roofs. Between the surviving segments lay spaces in which the sea was visible, miles below. Clouds came through those openings. A waterfall poured from the edge of one courtyard, falling in white ribbons that dissolved into the air. Farther above, pieces of the other rings caught the morning light like broken crowns.
+Where a mountain ought to have met the water there was only open blue. An arc of black metal spanned it. Roofs clung to the arc in hundreds; terraces overlapped one another so that a red-tiled house seemed to have a garden growing from its chimney. Far above, the broken ends of the other rings shone like the teeth of a crown. Water fell from a courtyard and turned to white mist before it reached the sea.
 
-People lived there.
+The ship passed beneath a district hung with long red banners.
 
-That was the most surprising thing.
+A woman at a window shook out a tablecloth. A white bird left a roof garden and flew downward into the cloud.
 
-The *Black Tern* passed beneath a suspended district where long red banners hung from the balconies. A woman was shaking a tablecloth from a window. A white bird flew out of a little roofed garden and disappeared into the cloud.
+Aya had seen a dozen engravings of the Broken Heaven. They showed ruined arches, windblown figures with swords, the lonely grandeur of the ancient rings.
 
-Aya had bought pictures of the Broken Heaven from travelers. They generally showed the great break and the dark towers, sometimes a figure with a sword standing on a ruined arch. Very few of them showed a woman's washing.
+None had shown the tablecloth.
 
 "There," Ruan said.
 
@@ -132,7 +132,7 @@ A man in a plain pale coat stood by the terrace's prepared source station. Two a
 
 Ruan went to the edge of the permitted viewing area.
 
-The man raised one hand. The translucent curve changed shape, extending over the far end of the transfer terrace as the support passed into position. It was an astonishing movement. The shield did not simply grow in every direction; its maintained shape changed to suit the transfer.
+The glass support was almost at the edge of the terrace. The cultivator turned his wrist and the curve stretched sideways, slender as the shell of a soap bubble. A corner of the terrace that had been filled with whirling dust became suddenly quiet. The men carried the glass into the new shelter.
 
 Ruan stood perfectly still.
 
@@ -152,7 +152,9 @@ He looked at the field again.
 
 Aya knew that expression. It was exactly the expression with which he had studied the vacant shop opposite the engraver, after she had asked him whether he would rather have a sovereign's domain.
 
-At the end of the transfer the workers set the glass support into a temporary holder. The cultivator lowered his hands. One of his assistants showed him the reserve register. The field vanished from the terrace, and the ordinary wind returned.
+The workers settled the support into its holder. One assistant brought the cultivator the reserve register. He checked it and let his field fall.
+
+A gust scattered the hair of every man on the terrace. Someone swore; someone else laughed. The cultivator sat down.
 
 "Can I speak to him?" Ruan asked.
 
@@ -218,17 +220,21 @@ Ruan listened for a while.
 
 The shopkeeper smiled. "Ask them. There's a man in the east court who makes models of the old instruments."
 
-Outside, Ruan looked mildly disappointed.
+Outside, Ruan lingered in front of the dial.
 
 "I thought people came here to recover things."
 
-"They do. From the lots people offer, or under actual recovery agreements. Not from the windows of their houses."
+"That's someone's grandfather in the window."
+
+He looked at the engraved edge again.
 
 "It would look wonderful in a room."
 
-Aya looked through the glass again. It would.
+"It does. In his room."
 
-"Find a good copy," she said.
+She smiled to take the sting out of it.
+
+"Find a good copy."
 
 He went to ask about the model maker.
 
@@ -292,7 +298,7 @@ Aya looked back at the green lamp on the counter.
 
 "She should."
 
-Iven smiled. She did not say that her daughter would receive the commission. That was a decision for the bell keeper and the household responsible for the signal.
+Iven's smile lingered a moment. "She'll have to impress the bell keeper. He has a terrible eye for a bad fitting."
 
 The three of them crossed the courtyard toward the guest house.
 
@@ -334,6 +340,4 @@ He smiled.
 
 Far below, the harbor's temporary lantern came on beneath the old bell. The last light caught the windows of the suspended houses. Somebody in the next room opened a window, and the sound of ordinary conversation drifted through.
 
-Aya had come to the north for something extraordinary.
-
-She was glad that the extraordinary place had people in it.
+Aya had imagined a ruin and a lens in it. Looking down from the window, she began to imagine the houses she might call on, the people who knew how to make beautiful things, the letters she would want to write when she went home.

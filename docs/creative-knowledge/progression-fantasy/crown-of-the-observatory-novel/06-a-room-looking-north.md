@@ -44,9 +44,13 @@ She pointed to a line of text.
 
 Eri read slowly.
 
-The woman had remembered being at the lower market with an aunt when the shift bells began to ring out of order. She had seen people coming out of the shops to listen. The bell nearest the inner station rang twice, stopped, then rang again. There was a great noise overhead, and after it a period in which the bells could no longer be heard. The aunt had taken the girl along one of the ordinary stairs toward an intact house, and they had waited there until the keeper boats began their evacuation work.
+The little girl in the account had been buying fruit with her aunt. The shift bell rang twice, stopped, then rang again. People came out of the shops. The girl remembered her aunt putting down the bag of fruit.
 
-A few pages later came the names of those who had remained in the lower houses, those who had been carried to the mainland, and the families that returned to the surviving ring in the following seasons.
+A noise overhead. Afterward, no bells at all.
+
+Her aunt took her up the stairs to a house that was still standing. They waited there for the boats. At the bottom of the page the handwriting changed. Another member of the household had written the names of the people taken south and the people who returned.
+
+Eri ran her finger down the list. She had seen several of the surnames that morning on shop signs.
 
 Eri copied the names.
 
@@ -70,7 +74,11 @@ Iven leaned over the table.
 
 Eri set the two accounts beside each other.
 
-The grandmother remembered the bells and the sound of the break. The report remembered the instrument reading and the emergency signal. The two accounts were not simply two ways of saying the same thing, and their apparent disagreement did not establish which was wrong. The records had been made from different places, using different reference points. The later summary had not preserved all of those differences.
+Eri drew two lines on the page. On the first she put the bells and the noise, in the order the girl remembered them. On the second she put the irregular reading and the emergency signal, at the times the duty keeper had written down. She tried to join the lines at a common event.
+
+There wasn't one she could establish.
+
+In the published summary somebody had done it anyway.
 
 "Can I quote this passage?" Eri asked.
 
@@ -90,7 +98,7 @@ Iven looked at her, then smiled.
 
 "Then put your name on the cover before you send it south."
 
-Eri smiled back. She had been doing precisely that. Yet it was unexpectedly pleasant to have somebody else say it.
+Eri smiled back. She had already written her name on a number of pages, but for a moment she could see the book bound and finished, with Iven opening it at this table. That was a much more pleasing image than a shelf in the mainland archive.
 
 She spent the rest of the morning copying the house account and noting the missing original record. Iven provided the names of two other keeper households whose relatives had worked at the surviving stations. They might have useful records, or they might have only versions of the same story. Eri arranged a visit rather than add them to her report unseen.
 
@@ -126,7 +134,13 @@ Ruan studied the two objects.
 
 Voss took down the approach chart.
 
-The marked hall was beyond a repaired passage on the inner ring. There was an observation platform at its entrance, and three established measurement positions within the chamber. The previous attempts had used the same defined storm interval and field-width marks. Neither field had maintained the required boundary through both local phase transitions. The first practitioner had withdrawn after the first transition; the second had maintained a smaller boundary into the following phase, but had not held the declared width. Both had made their retreat during the open passage window.
+Voss unfolded a plan. Three marks occupied the floor of the chamber, well beyond the sheltered platform. He traced the first visitor's failed boundary across them, then the narrower one the second had maintained into the next phase.
+
+"Neither kept all three marks through both changes."
+
+He ran his finger back toward the arch.
+
+"Both got out here while the passage was still open."
 
 "Do you know their techniques?" Ruan asked.
 
@@ -172,7 +186,7 @@ She held up the broken instrument.
 
 "My field got smaller."
 
-She said it with cheerful irritation. She was a mature Constellation practitioner whose three cooperating loops supported a resilient external boundary. In her own coastal school she was well known for an efficient silver field under steady wind and for the remarkable work she could perform at a very modest reserve draw. Her technique had held for the first transition, but at the second she had needed to reduce the field width. She had abandoned the declared attempt and returned to the platform, clipping the slate against the entrance rail as she went.
+She tapped the cracked slate. "I can make a silver field all day on a steady coastal wind. First change in the hall, no trouble. Second one took my breadth away. I could keep the smaller shape, but not the one I'd put my name down for. Then I got out in such a fine hurry I caught this on the rail."
 
 She drew two curves in the dust on the workshop table.
 
@@ -194,7 +208,13 @@ She tapped the Jade Rain token.
 
 "I've read more than the number of seconds."
 
-For a little while they discussed the differing techniques. Lin was willing to show him the public part of her observed record. The details of her school's own phase-stabilizing method were not his to take simply because they were having a pleasant conversation. She told him that the failure had been interesting, and expensive, and that she was going home to complete a different undertaking before returning.
+They bent over her public record. She answered his questions about the field until he asked one that concerned a technique her school did not publish.
+
+"Now you're getting expensive," she said.
+
+He grinned and changed the question.
+
+She was leaving soon to complete work at home. He hoped she would come back.
 
 "Do you think it's possible?" he asked.
 
@@ -236,7 +256,13 @@ Ruan waited. He looked at the dark tower in the distance. The field he had maint
 
 They reached a corner where the surviving passage narrowed.
 
-Voss showed them the approach rail and the marked retreat route. The quiet access interval permitted a practitioner to enter the chamber, establish the field at the three marks and attempt the full measured storm interval; the subsequent retreat window would close after the declared transition to the quieter phase. A failed field had to be abandoned before the safe return margin was lost. The platform itself had its own maintained protective arrangement, independent of the candidate's field. Its protection did not count toward the field tested in the hall.
+Voss stopped at the rail.
+
+"When the quiet interval opens, you go in. Three marks, both changes, all the way to the final signal. If your field breaks, don't stay to admire the pieces."
+
+He rapped the platform's barrier.
+
+"This keeps us dry. It won't keep you dry."
 
 Eri checked the recorded phase transitions against the old chart.
 
@@ -268,11 +294,11 @@ At its center, suspended high above the dark floor, hung a white sphere. Slits i
 
 In the quieter interval, the light was almost gentle.
 
-Ruan took a step closer to the barrier.
+The floor beneath the sphere was patterned by moving light. Ruan could see where the marks lay, tiny black interruptions in a band of silver.
 
-He wanted to stand underneath it.
+He imagined that band sliding across the surface of a field of his own. He could almost feel the pressure of the air against it.
 
-He wanted to see the whole chamber from within the field he would hold there. He wanted to know what the old cultivators had done in this place, what had made the northern sky run through their great instruments, and what he could do with the extraordinary operation that had become his.
+His hands had come away from his sides.
 
 The sound changed. A band of silver light passed over the floor beyond the arch.
 

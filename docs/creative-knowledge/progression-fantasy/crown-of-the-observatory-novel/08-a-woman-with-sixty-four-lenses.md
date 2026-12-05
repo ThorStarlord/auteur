@@ -80,11 +80,9 @@ Aya recorded the family account as such.
 
 By the fourth object they had begun to argue about prices.
 
-Doss was not a woman who had been waiting in a northern house for somebody from the mainland to explain the value of her possessions. She corresponded with two auction houses, knew the recent price of an intact winter plate, and could identify a better repairer than most of the people whose names appeared in Aya's catalogues.
+Doss knew last winter's auction prices better than Karel. She knew which repairer in the eastern domain could be trusted with an old copper rim. When she called a little scratched instrument priceless, it was generally because somebody she loved had once owned it.
 
-She also overvalued three items because she had liked them for a long time.
-
-Aya would have been disappointed if she hadn't.
+Aya began to hope the afternoon would last.
 
 At noon Doss sent one of her grandchildren out for bread.
 
@@ -142,21 +140,23 @@ There was an unpleasant little period in which Aya knew that she had found somet
 
 Doss went downstairs with her grandson to look through the house papers. Aya remained at the table. She could have offered a price on the old attribution. Doss might have accepted a handsome improvement on the twelve-year-old estimate, and Aya would have had an opportunity to purchase an object whose actual identity could make it worth far more.
 
-She imagined Lia's face when she brought the lens into the waterfront shop. She imagined her mother placing it in the better window. Most of all she imagined herself putting up a catalogue description in the auction house with her own name beneath it.
+She did the arithmetic on the edge of a scrap of paper. The old price was low enough that she could buy the lens with what remained of her own money, even make Doss an apparently generous offer. If the marks meant what she suspected, there would be no difficulty finding the deposit for the gallery.
 
-The old estimate was low enough that, with what remained of her private money, she might conceivably acquire it outright.
+She could see the bronze sign already.
+
+She rubbed the figure out with her thumb.
 
 She turned the copied drawing over.
 
 On its back she had written Bel's desired conditions. One authentic summer lens. Not an imitation, not merely an object with a similar mark. It was a good offer for the right object.
 
-What would happen when Doss read the catalogue?
+Doss would read the catalogue. Of course she would. She would go to her window, hold up the glass she had sold and discover that the clever young Wen woman had known precisely what it was worth.
 
-The question was not particularly difficult.
+Aya imagined coming back next year and finding the door closed.
 
-Aya looked at the other sixty-three lenses. Doss knew families who owned more things of this kind. She knew their habits, their stories, the names of the repairers and the whereabouts of old records. There was more business here than one sale.
+She thought of her uncle, whose name still came up in houses he had visited decades ago.
 
-She also knew, from the family stories about her uncle, exactly how the Wen name could be spoken in a northern house for the next twenty years.
+There were sixty-three other lenses in this room. There were other rooms.
 
 Aya wanted the next twenty years.
 
@@ -250,11 +250,17 @@ The violet band appeared.
 
 It ran around the edge like a vein in a translucent leaf. Under the correct light the clear center remained almost colorless. Aya thought it was one of the loveliest things she had ever seen.
 
-Marek studied the mark on the copper, then compared it with the household's documented second piece and the receipt.
+Marek bent over the copper.
 
-"Older hand," he said. "And this is the original mark. The repair's on the other side."
+"Older hand. Look here."
 
-He pointed out a narrow seam where the old rim had been worked. Lissa inspected the edges of the glass with her small lamp. There was wear, but no fresh fracture or dangerous looseness visible in the examination. They recorded what they had inspected and what they had not. Neither of them offered to disassemble a valuable original merely to satisfy a distant collector.
+He pointed out the little seam on the other side, where the repair had been made. Lissa followed the edge of the glass with her lamp, hunting for a fracture. The three of them compared what they could see with the old receipt.
+
+"That's as far as I'm taking it apart," said Lissa.
+
+"Good," said Aya. "Write down what you saw."
+
+Doss sat by the window and waited.
 
 Doss sat beside the window, watching.
 
@@ -296,9 +302,25 @@ Aya found herself enjoying the conversation immensely. Doss was difficult in way
 
 She could not promise a sale that had not happened.
 
-They worked through the cost of the special packing and insurance, which would be allocated under the agreed eligible-lot terms rather than charged twice against the collector's advance. Doss insisted that the documented light examination travel with the piece. Aya agreed, and arranged for copies to remain in the house. No transfer of possession would occur until the packing was approved and the consignment signed and recorded with the harbor office.
+They quarreled over the packing, the insurance, and who would have to pay for both if the piece came back unsold. Aya brought out the advance account.
 
-They agreed a minimum sale price. It was substantially higher than the old appraiser's estimate and lower than Doss's opening demand. Aya's commission would be a stated share of the realized price above the applicable costs, with the agreed allocation written separately. Below the floor, the lens would be returned unless Doss gave new instructions. Karel retained the viewing opportunity from his existing agreement; after that, if unsold, the lot could be offered at the open auction on the agreed terms. Bel acquired no priority merely because he had supplied a useful drawing.
+"These expenses are already covered here. Not twice."
+
+Doss tapped Lissa's report.
+
+"That travels with the glass."
+
+"You keep a copy. And nothing leaves this house until we've signed at the harbor office and you've seen the packing."
+
+In the end Doss drew a line beneath a figure much higher than the old estimate.
+
+"Nothing below that."
+
+"Agreed."
+
+Aya wrote her commission as a share of what the sale actually realized after the agreed costs. If the bidding stopped below the line, the lens came home unless Doss said otherwise. Karel could look first under the existing contract; then came the open auction. Bel would have to compete there like everybody else.
+
+They read the terms back to one another.
 
 Doss read the page twice.
 
@@ -336,21 +358,19 @@ She considered telling her sister how much money she might earn at the upper pri
 
 She touched the blue hairpin.
 
-When Ruan came to the guest house, he found her sitting at the window with the letter folded on her knee.
+When Ruan came to the guest house she had the letter folded on her knee.
 
 "Did you get it?"
 
-"Almost."
+"Nearly."
 
-He grinned.
+He crouched beside the window seat. "Show me."
 
-"I want to see it."
+She unfolded Bel's drawing and turned it toward the lamp. She described the mark, then the color of the glass under Lissa's light. Halfway through she discovered that she had put her hand on his shoulder to steady the paper.
 
-"When the owner says you may."
+He was listening as if she were describing a new constellation.
 
-She told him about the lens. She found herself talking faster as she described the way the color appeared in the lamp. Ruan, who had no particular gift for reading maker's marks, listened with the same expression he wore when a great cultivator began to raise a field.
-
-She liked that very much.
+She left her hand where it was.
 
 "How was the pool?"
 
