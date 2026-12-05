@@ -192,6 +192,11 @@ def register_series_subcommands(sub) -> None:
         action="store_true",
         help="Show artifact and revision IDs hidden by default.",
     )
+    p.add_argument(
+        "--repeated",
+        action="store_true",
+        help="Use the repeated continuity Map for this Book.",
+    )
     p = journey_commands.add_parser(
         "accepted-facts",
         help="List accepted historical facts in understandable language.",
@@ -389,7 +394,7 @@ def handle_series_journey_command(args) -> int:
             return 0
 
         if args.journey_command == "map":
-            if args.book > 2:
+            if args.book > 2 or args.repeated:
                 context = service.derive_repeated_book_context(args.book)
                 print(format_repeated_series_map(context, detail=args.detail))
             else:

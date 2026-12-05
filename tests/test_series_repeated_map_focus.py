@@ -2093,6 +2093,34 @@ def test_cli_map_book_2_keeps_legacy_v1_route_unrelated_to_repeated(
     assert "Active continuity" not in out
 
 
+def test_cli_map_book_2_can_select_repeated_continuity_explicitly(
+    tmp_path: Path,
+    capsys,
+) -> None:
+    service = build_repeated_ledger(tmp_path, accepted_through_book=1)
+    enter_fixture_planning_intent(service, 2)
+
+    assert (
+        main(
+            [
+                "series",
+                "journey",
+                "map",
+                str(tmp_path),
+                "--book",
+                "2",
+                "--repeated",
+            ]
+        )
+        == 0
+    )
+
+    output = capsys.readouterr().out
+    assert "Series Map: Book 2" in output
+    assert "Current constraints" in output
+    assert "archive.founding_record state is forged" in output
+
+
 def _corrupt_accepted_realization_revision(service: SeriesVerticalSliceService) -> None:
     """Bump an accepted realization bundle sidecar revision to simulate drift.
 
