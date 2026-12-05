@@ -219,7 +219,7 @@ def compose_author_context(
             raise ValueError(f"selected Expression reference is unavailable or ambiguous: {ref!r}")
     expression_candidates.sort(key=lambda row: row[:4], reverse=True)
     selected_expression = [row[4] for row in expression_candidates[:_MAX_EXPRESSION_CHAPTERS]]
-    selected_expression_refs = {item["source_ref"] for item in selected_expression}
+    included_expression_refs = {item["source_ref"] for item in selected_expression}
 
     history_refs = [
         str(ref["path"])
@@ -255,7 +255,7 @@ def compose_author_context(
             "accepted_chapter_refs": history_refs,
             "accepted_expression_refs": all_expression_refs,
             "omitted_accepted_expression_refs": [
-                ref for ref in all_expression_refs if ref not in selected_expression_refs
+                ref for ref in all_expression_refs if ref not in included_expression_refs
             ],
             "accepted_event_refs": all_event_refs,
             "structure_refs": list(structure_refs),
