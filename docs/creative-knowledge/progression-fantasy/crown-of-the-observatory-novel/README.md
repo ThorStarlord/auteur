@@ -1,6 +1,6 @@
 # The Crown of the Observatory — expanded Book III manuscript
 
-**The Emperor of the Empty Star — Book III.** Original working novel, 2026-12-04. This is the longer-form realization of the [twenty-chapter treatment](../the-crown-of-the-observatory-expanded-book.md), preserving the [eight-chapter short version](../the-crown-of-the-observatory.md) as a distinct compressed specimen. The chapters are sequential prose, not chapter briefs. No author acceptance, full-novel completion or native Auteur generation is implied.
+**The Emperor of the Empty Star — Book III.** Original working novel, 2026-12-04. This is the longer-form realization of the [twenty-chapter treatment](../the-crown-of-the-observatory-expanded-book.md), preserving the [eight-chapter short version](../the-crown-of-the-observatory.md) as a distinct compressed specimen. The chapters are sequential prose, not chapter briefs. All twenty planned chapters are now realized as a complete first working draft of this bounded Book III story. No author acceptance, editorial qualification, final publication readiness or native Auteur generation is implied.
 
 ## Part One — Northward
 
@@ -37,7 +37,10 @@ Part Two is drafted in full at the selected expanded chapter depth.
 17. [Before the white tower](17-before-the-white-tower.md)
 18. [The crown](18-the-crown.md)
 
-Chapters 19–20 remain prospective at expanded prose depth.
+19. [Home from heaven](19-home-from-heaven.md)
+20. [The narrow gallery](20-the-narrow-gallery.md)
+
+Part Three is drafted in full at the selected expanded chapter depth. Read all twenty chapters in sequence.
 
 ## Continuation at the end of chapter 6
 
@@ -98,6 +101,15 @@ The voyage timing, silver marks, ship and crew, collector terms, household detai
 - Doss's lens has been inspected, packed and entrusted to Aya under the signed consignment; it awaits loading in the keeper store. Lissa's finished green lamp has been delivered and paid for separately; her further design commission is her own. Neither lens sale nor gallery lease has occurred.
 - The last two chapters must realize actual return passage, family responses, Karel's contracted viewing before the open auction, payment and settlement on the agreed terms, Aya's independent lease, Eri's deposit and the future-facing close. The tower model remains reserved, not yet purchased.
 
+## Standing at the end of chapter 20
+
+- Ruan's completed hall result and the earlier failure are both retained in the record. He has paid his practice costs and returned by the licensed Black Tern; the trained operation and greater developed reserve remain his, without an implied universal field expansion, sovereign rank or ability to operate a vessel. He bought the tower model from the market after settling his stock account, brought the brass star and ordinary holder to Ren, and gave the blue glass to Tao.
+- The conditional exhibition introduction has become a submitted, acknowledged record; spring arrangements remain undecided. No exhibition berth, competition victory, sovereign appointment or new expedition has occurred. Sera received a copy of the result. The higher-ring exterior route remains a survey lead with its further stretch unobserved.
+- Eri's individually authored survey was copied to the keeper archive and deposited at the coastal archive, with attribution to her father, local households and earlier records as appropriate. Tal reads and discusses it with her; it does not settle the cause of the break or resolve the bell/clock discrepancy. Saren's future citation of her work is not a co-authorship or transfer.
+- Karel exercised his contracted viewing, purchased separate items and declined to meet the summer lens's floor. The open auction met the authorized reserve; Bel won the bidding and paid. Owner proceeds, commission and the advance/eligible costs were settled on their agreed terms, with Doss's transfer confirmed. Aya took the narrow gallery lease using her own earnings and retained an opening reserve; the Wen shared shop reserve and Ruan's resources were not used. The green lamp and white tower model remain distinct possessions, not speculative assets.
+- Lissa's lamp work and Tam's ongoing practice belong to their own careers. Iven and Osa retain their roles; the inhabited observatory continues after departure.
+- Ruan and Aya are affectionate and physically intimate, without a settled long-term relationship, shared ownership of their professional accomplishments or an agreement to undertake a future voyage together. Their next ambitions remain independent.
+
 ## Standing
 
-The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The eight chapters of Part Two are now drafted: they realize the library, consignment negotiation, early practice, senior encounter, lower-ring demonstration, bell restoration, first hall failure and balcony. Part Three has realized the sustained practice, final prepared window, anticipation and witnessed storm-hall victory. The return voyage and gallery resolution remain to be drafted. No consignment sale has yet occurred in this expanded sequence. The source biographies and treatment are reference commitments; later chapter events remain proposals.
+The six opening chapters create a bounded opening movement and give distinct narrative attention to Ruan, Aya and Eri. The eight chapters of Part Two are now drafted: they realize the library, consignment negotiation, early practice, senior encounter, lower-ring demonstration, bell restoration, first hall failure and balcony. The six chapters of Part Three complete the sustained practice, final prepared window, anticipation, witnessed storm-hall victory, homecoming and independent gallery resolution. All twenty planned chapter movements have sequential prose drafts. The expanded manuscript is a complete first working draft of this Book III expedition, not final edited prose or evidence of reader response. The source biographies and treatment are reference commitments; all newly realized events and particulars remain creative proposals until author acceptance. The earlier short manuscript and treatment remain distinct.
