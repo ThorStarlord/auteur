@@ -155,6 +155,11 @@ def register_series_subcommands(sub) -> None:
     )
     p.add_argument("project", type=Path)
     p.add_argument("--input", type=Path, required=True)
+    p.add_argument(
+        "--use-current-book-expression",
+        action="store_true",
+        help="Pin the current accepted Book Expression as this outcome's source.",
+    )
 
     p = journey_commands.add_parser(
         "accept-outcome", help="Accept a bounded outcome candidate."
@@ -356,11 +361,30 @@ def handle_series_journey_command(args) -> int:
             return 0
 
         if args.journey_command == "propose-outcome":
-            candidate = service.propose_realization(
-                _load_journey_input(args.input, RealizationCandidate)
-            )
+            candidate = _load_journey_input(args.input, RealizationCandidate)
+            if args.use_current_book_expression:
+                if candidate.source_book_expression is not None:
+                    raise ValueError(
+                        "A Book Expression source is already specified in the input"
+                    )
+                candidate = candidate.model_copy(
+                    update={
+                        "source_book_expression":
+                            service.current_accepted_book_expression_ref(
+                                candidate.book_number
+                            )
+                    }
+                )
+            candidate = service.propose_realization(candidate)
             print(f"Book {candidate.book_number} outcome proposal saved.")
             print(f"Candidate ID: {candidate.candidate_id}")
+            if candidate.source_book_expression is not None:
+                source = candidate.source_book_expression
+                print(
+                    "Book Expression source: "
+                    f"{source.expression_id} (revision {source.revision}, "
+                    f"acceptance {source.acceptance_id})"
+                )
             return 0
 
         if args.journey_command == "accept-outcome":

@@ -7,8 +7,11 @@ from pathlib import Path
 from typing import Iterable, Literal
 from uuid import uuid4
 
+import yaml
+
 from auteur.provenance import ArtifactMetadata
 from auteur.series.repeated_map_focus import (
+    AcceptedBookExpressionSourceStatus,
     AcceptedHistorySnapshot,
     CurrentStateEvidence,
     RepeatedBookPlanningContext,
@@ -21,6 +24,7 @@ from auteur.series.repeated_map_focus import (
 )
 from auteur.series.vertical_slice_models import (
     AcceptedFactRef,
+    AcceptedBookExpressionRef,
     AcceptedBookDirection,
     AcceptedRealizationBundle,
     AcceptedSeriesDirection,
@@ -250,6 +254,119 @@ class SeriesVerticalSliceService:
             revision=metadata.revision,
         )
 
+    def current_accepted_book_expression_ref(
+        self, book_number: int
+    ) -> AcceptedBookExpressionRef:
+        from auteur.expression.book_acceptance import BookAcceptanceStore
+
+        acceptance_store = BookAcceptanceStore(self.store.project_root)
+        pointer = acceptance_store.load_accepted_book_pointer()
+        if pointer is None:
+            raise ValueError("No accepted Book Expression pointer is available")
+        try:
+            source = AcceptedBookExpressionRef(
+                book_number=book_number,
+                book_id=pointer["book_id"],
+                revision=pointer["current_revision"],
+                expression_id=pointer["accepted_book_expression_id"],
+                acceptance_id=pointer["acceptance_id"],
+                content_hash=pointer["content_hash"],
+            )
+        except (KeyError, TypeError, ValueError) as error:
+            raise ValueError("Invalid accepted Book Expression pointer") from error
+        status = self._inspect_accepted_book_expression_source(
+            source, realization_artifact_id=""
+        )
+        if status.currentness != "current":
+            raise ValueError(
+                "The accepted Book Expression pointer does not resolve to a "
+                "current accepted revision"
+            )
+        return source
+
+    def _inspect_accepted_book_expression_source(
+        self,
+        source: AcceptedBookExpressionRef,
+        *,
+        realization_artifact_id: str,
+    ) -> AcceptedBookExpressionSourceStatus:
+        from auteur.expression.book_acceptance import BookAcceptanceStore
+
+        acceptance_store = BookAcceptanceStore(self.store.project_root)
+        try:
+            revision = acceptance_store.load_accepted_book_revision(
+                source.book_id, source.revision
+            )
+            acceptance = acceptance_store.load_book_acceptance(
+                source.acceptance_id
+            )
+            pointer = acceptance_store.load_accepted_book_pointer()
+        except (OSError, UnicodeError, yaml.YAMLError, ValueError) as error:
+            raise ValueError(
+                "The accepted Book Expression source is unavailable"
+            ) from error
+
+        if (
+            revision.get("book_expression_id") != source.expression_id
+            or revision.get("book_id") != source.book_id
+            or revision.get("revision") != source.revision
+            or revision.get("authority") != "accepted"
+            or revision.get("lifecycle") != "accepted"
+            or revision.get("content_hash") != source.content_hash
+            or acceptance.get("acceptance_id") != source.acceptance_id
+            or acceptance.get("accepted_book_expression_id")
+            != source.expression_id
+            or acceptance.get("accepted_book_revision") != source.revision
+        ):
+            raise ValueError("Invalid accepted Book Expression source identity")
+
+        if pointer is None:
+            currentness = "unavailable"
+        elif (
+            pointer.get("book_id") == source.book_id
+            and pointer.get("current_revision") == source.revision
+            and pointer.get("accepted_book_expression_id")
+            == source.expression_id
+            and pointer.get("acceptance_id") == source.acceptance_id
+            and pointer.get("content_hash") == source.content_hash
+        ):
+            currentness = "current"
+        else:
+            currentness = "historical"
+
+        return AcceptedBookExpressionSourceStatus(
+            realization_artifact_id=realization_artifact_id,
+            source=source,
+            currentness=currentness,
+            current_expression_id=(
+                None if pointer is None else pointer.get("accepted_book_expression_id")
+            ),
+            current_revision=(
+                None if pointer is None else pointer.get("current_revision")
+            ),
+        )
+
+    def _validate_current_book_expression_source(
+        self,
+        book_number: int,
+        source: AcceptedBookExpressionRef | None,
+    ) -> None:
+        if source is None:
+            return
+        if source.book_number != book_number:
+            raise ValueError(
+                "Realization candidate Book Expression source does not match "
+                "its Book number"
+            )
+        status = self._inspect_accepted_book_expression_source(
+            source, realization_artifact_id=""
+        )
+        if status.currentness != "current":
+            raise ValueError(
+                "Realization candidate does not reference the current accepted "
+                "Book Expression"
+            )
+
     def _accepted_series_for_entry_form(
         self,
     ) -> AcceptedSeriesDirection | None:
@@ -394,6 +511,9 @@ class SeriesVerticalSliceService:
     def propose_realization(
         self, candidate: RealizationCandidate
     ) -> RealizationCandidate:
+        self._validate_current_book_expression_source(
+            candidate.book_number, candidate.source_book_expression
+        )
         current_source = self._current_book_source_ref(candidate.book_number)
         if candidate.source_refs != [current_source]:
             raise ValueError(
@@ -414,6 +534,9 @@ class SeriesVerticalSliceService:
         rationale: str | None = None,
     ) -> AcceptedRealizationBundle:
         candidate = self.store.load_realization_candidate(candidate_id)
+        self._validate_current_book_expression_source(
+            candidate.book_number, candidate.source_book_expression
+        )
         accepted_series, _series_metadata = self._accepted_series_source()
         known_commitment_ids = {
             commitment.commitment_id
@@ -440,6 +563,7 @@ class SeriesVerticalSliceService:
             book_number=candidate.book_number,
             transitions=candidate.transitions,
             resolved_commitment_ids=candidate.resolved_commitment_ids,
+            source_book_expression=candidate.source_book_expression,
         )
         previous_state = self.store.snapshot_canonical_state()
         metadata = self.store.save_accepted_realization_bundle(
@@ -478,6 +602,9 @@ class SeriesVerticalSliceService:
         if current is None:
             raise ValueError(f"Unknown accepted realization: {artifact_id}")
         candidate = self.store.load_realization_candidate(candidate_id)
+        self._validate_current_book_expression_source(
+            candidate.book_number, candidate.source_book_expression
+        )
         if candidate.book_number != current.book_number:
             raise ValueError("Realization revision cannot change books")
         accepted_series, _series_metadata = self._accepted_series_source()
@@ -506,6 +633,7 @@ class SeriesVerticalSliceService:
             book_number=current.book_number,
             transitions=candidate.transitions,
             resolved_commitment_ids=candidate.resolved_commitment_ids,
+            source_book_expression=candidate.source_book_expression,
         )
         self.store.save_accepted_realization_bundle(
             accepted,
@@ -660,6 +788,25 @@ class SeriesVerticalSliceService:
             for transition in bundle.transitions
         )
 
+        book_expression_sources = tuple(
+            self._inspect_accepted_book_expression_source(
+                bundle.source_book_expression,
+                realization_artifact_id=bundle.artifact_id,
+            )
+            for bundle in realizations
+            if bundle.source_book_expression is not None
+        )
+        for bundle in realizations:
+            if (
+                bundle.source_book_expression is not None
+                and bundle.source_book_expression.book_number
+                != bundle.book_number
+            ):
+                raise ValueError(
+                    "Accepted realization Book Expression source does not "
+                    "match its Book number"
+                )
+
         return AcceptedHistorySnapshot(
             planning_book_number=book_number,
             series=accepted_series,
@@ -675,6 +822,7 @@ class SeriesVerticalSliceService:
             canonical_state=self._canonical_state_from_bundles(
                 realizations, allow_conflicts=True
             ),
+            book_expression_sources=book_expression_sources,
         )
 
     def derive_current_state_evidence(

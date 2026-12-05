@@ -21,6 +21,17 @@ class ArtifactRef(BaseModel):
     revision: int
 
 
+class AcceptedBookExpressionRef(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    book_number: int = Field(ge=1)
+    book_id: str = Field(min_length=1)
+    revision: int = Field(ge=1)
+    expression_id: str = Field(min_length=1)
+    acceptance_id: str = Field(min_length=1)
+    content_hash: str = Field(pattern=r"^sha256:[0-9a-f]{64}$")
+
+
 class AcceptedFactRef(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
@@ -139,6 +150,7 @@ class RealizationCandidate(BaseModel):
     transitions: list[StateTransition] = Field(min_length=1)
     source_refs: list[ArtifactRef] = Field(min_length=1)
     resolved_commitment_ids: list[str] = Field(default_factory=list)
+    source_book_expression: AcceptedBookExpressionRef | None = None
 
     @field_validator("transitions")
     @classmethod
@@ -157,6 +169,7 @@ class AcceptedRealizationBundle(BaseModel):
     book_number: int = Field(ge=1)
     transitions: list[StateTransition] = Field(min_length=1)
     resolved_commitment_ids: list[str] = Field(default_factory=list)
+    source_book_expression: AcceptedBookExpressionRef | None = None
 
     @field_validator("transitions")
     @classmethod

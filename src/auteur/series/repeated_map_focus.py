@@ -2,9 +2,11 @@ from __future__ import annotations
 
 import hashlib
 from dataclasses import dataclass
+from typing import Literal
 
 from auteur.series.vertical_slice_models import (
     AcceptedBookDirection,
+    AcceptedBookExpressionRef,
     AcceptedContinuitySourceRef,
     AcceptedFactRef,
     AcceptedRealizationBundle,
@@ -109,6 +111,15 @@ def validate_repeated_decision_proposal(
 
 
 @dataclass(frozen=True)
+class AcceptedBookExpressionSourceStatus:
+    realization_artifact_id: str
+    source: AcceptedBookExpressionRef
+    currentness: Literal["current", "historical", "unavailable"]
+    current_expression_id: str | None = None
+    current_revision: int | None = None
+
+
+@dataclass(frozen=True)
 class AcceptedHistorySnapshot:
     planning_book_number: int
     series: AcceptedSeriesDirection
@@ -120,6 +131,7 @@ class AcceptedHistorySnapshot:
     explicitly_resolved_commitment_ids: tuple[str, ...]
     accepted_fact_refs: tuple[AcceptedFactRef, ...]
     canonical_state: CanonicalState
+    book_expression_sources: tuple[AcceptedBookExpressionSourceStatus, ...] = ()
 
 
 def _fact_entry_id(source_ref: AcceptedFactRef) -> str:

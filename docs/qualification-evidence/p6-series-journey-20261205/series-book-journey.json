@@ -1,0 +1,144 @@
+{
+  "record_type": "agent_product_use",
+  "recorded_at": "2026-12-05",
+  "repository": "ThorStarlord/auteur",
+  "workspace": {
+    "root": "H:/GithubRepositories/auteur/.worktrees/c9-series-journey-20261205",
+    "git_common_dir": "H:/GithubRepositories/auteur/.git",
+    "branch": "codex/c9-series-journey-20261205",
+    "journey_source_base_sha": "10d3df01c307a56611d05a4ff6102ab935c3e4c4"
+  },
+  "runtime": {
+    "python": "3.14.0",
+    "source_execution": "PYTHONPATH=src",
+    "external_model_requests": 0,
+    "browser": "not exercised in this Series journey"
+  },
+  "project": {
+    "root": "C:/Users/Admin/AppData/Local/Temp/auteur-c9-series-107ba51012814230806ea9a1087e4b11",
+    "disposable": true,
+    "preexisting_user_project": false,
+    "copied_from_retained_journey": "docs/qualification-evidence/m1-core-journey-20261205/source-book-journey.json",
+    "accepted_book_expression": {
+      "book_id": "book_01",
+      "revision": 2,
+      "expression_id": "book_01:accepted_v002",
+      "acceptance_id": "book_acceptance_641424f8ed1a61919085e5266afa3f31",
+      "content_hash": "sha256:7df5a2403813b5a4fb4d0f1e897a4ddd4afab9bf4b078bea56480778ae43fed1",
+      "title": "A Mark in the Wind",
+      "source_currentness_when_read": "current"
+    },
+    "identity_note": "The copied project still reports StoryIdentity title 'The Wrong Wind'; the accepted Book Expression title is 'A Mark in the Wind'. This journey preserved both owners and did not reconcile the title across them."
+  },
+  "journey": [
+    {
+      "step": "series_direction",
+      "owner": "auteur series journey propose-series / accept-series",
+      "artifact_id": "series-direction",
+      "revision": 1,
+      "title": "The Harbor Marks",
+      "commitments": [
+        "public-evidence",
+        "nolls-clean-chart",
+        "shared-records"
+      ],
+      "acceptance": "explicit simulated-author acceptance through the CLI owner"
+    },
+    {
+      "step": "book_one_direction",
+      "owner": "auteur series journey propose-book / accept-book",
+      "artifact_id": "book-1-direction",
+      "revision": 1,
+      "title": "A Mark in the Wind",
+      "acceptance": "explicit simulated-author acceptance through the CLI owner"
+    },
+    {
+      "step": "book_one_outcome",
+      "owner": "auteur series journey propose-outcome / accept-outcome",
+      "artifact_id": "realization-bundle-mark-in-the-wind-public-record-and-clean-chart-v2",
+      "revision": 1,
+      "candidate_id": "mark-in-the-wind-public-record-and-clean-chart-v2",
+      "source_book_expression": {
+        "book_number": 1,
+        "book_id": "book_01",
+        "revision": 2,
+        "expression_id": "book_01:accepted_v002",
+        "acceptance_id": "book_acceptance_641424f8ed1a61919085e5266afa3f31",
+        "content_hash": "sha256:7df5a2403813b5a4fb4d0f1e897a4ddd4afab9bf4b078bea56480778ae43fed1"
+      },
+      "accepted_facts": [
+        "Lysa keeps the chartroom key while pinning the original log and changed mark side by side for public examination.",
+        "Pilot Noll stays to answer for the false chart and help prepare a clean one from the original readings.",
+        "Tavi reads both marks aloud to the crew beside the pinholes and shifted vellum.",
+        "The winter ferry leaves after the wind turns and the flags and log agree on a verified window."
+      ],
+      "acceptance": "explicit simulated-author acceptance through the CLI owner"
+    },
+    {
+      "step": "book_two_planning",
+      "owner": "auteur series journey plan-next-book / map / focus",
+      "planning_intent": "Explore a spring storm that extinguishes the harbor beacon while a new crew needs rescue; test whether Lysa can share authority with Tavi and rely on Noll's navigation knowledge only through an inspectable method.",
+      "selected_history_facts": [
+        "realization-bundle-mark-in-the-wind-public-record-and-clean-chart-v2@1/noll-owes-a-clean-chart",
+        "realization-bundle-mark-in-the-wind-public-record-and-clean-chart-v2@1/lysa-makes-evidence-public"
+      ],
+      "decision_proposal_id": "book-2-next-decision-b4fa086b8d9846948ce8ecec32e6fada",
+      "decision_question": "When the beacon fails during the spring-storm rescue, who should lead the next crossing decision?",
+      "recorded_choice": {
+        "action": "choose_recommended",
+        "selected_option_id": "tavi-leads-open-signal-check"
+      },
+      "choice_authority": "noncanonical planning decision recorded by the existing Series workflow owner"
+    },
+    {
+      "step": "book_two_direction",
+      "owner": "auteur series journey propose-book / accept-book",
+      "artifact_id": "book-2-direction",
+      "revision": 1,
+      "title": "When the Beacon Goes Dark",
+      "distinct_attraction": "A spring-storm beacon failure and rescue beyond the shoal, rather than a repeated forged-chart investigation.",
+      "character_trajectories": {
+        "Lysa": "growth toward sharing signal authority under pressure",
+        "Tavi": "growth from reading evidence aloud to leading its verification",
+        "Pilot Noll": "accountability expressed through checkable shared navigation work"
+      },
+      "changed_prior_obligation": "Noll's promise to help prepare a clean chart becomes an inspectable navigation practice needed during a rescue, not a private apology.",
+      "acceptance": "explicit simulated-author acceptance through the CLI owner"
+    },
+    {
+      "step": "fresh_process_review",
+      "owner": "auteur series review / focus",
+      "fresh_cli_processes": true,
+      "review_freshness": "fresh",
+      "semantic_impact": "clear",
+      "revision_warnings": [],
+      "source_history": [
+        "series-direction@1",
+        "book-1-direction@1",
+        "realization-bundle-mark-in-the-wind-public-record-and-clean-chart-v2@1"
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "command": "PYTHONPATH=src py -3.14 -m pytest tests/test_series_accepted_book_source.py tests/test_series_vertical_slice_models.py tests/test_series_vertical_slice_service.py tests/test_series_vertical_slice_cli.py tests/test_series_vertical_slice_e2e.py tests/test_series_repeated_map_focus.py -q",
+      "result": "passed; exit code 0"
+    },
+    {
+      "command": "py -3.14 -m ruff check on the changed Series code and focused tests",
+      "result": "passed; All checks passed"
+    },
+    {
+      "command": "git diff --check",
+      "result": "passed"
+    }
+  ],
+  "limitations": [
+    "This is one agent-authored disposable journey, not C9 or M5 qualification.",
+    "Book 2 has an accepted Book Direction but no Book 2 Structure, Chapters, prose or Expression acceptance.",
+    "The repeated Book 2 context classified Tavi's earlier reading-practice fact as dormant because the planning intent did not select that fact; it remains a visible author choice and was not silently promoted.",
+    "Human usability and browser integration were not exercised.",
+    "The existing core workflow next/status surfaces still describe the copied Book 1 project and do not surface the accepted Book 2 Series Direction."
+  ],
+  "claim_ceiling": "A source-qualified, owner-mediated Book 1 to Book 2 Series planning and direction journey was exercised on a disposable project. This advances C9/P6 but does not complete C9, M5, C11, or M6."
+}

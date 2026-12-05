@@ -80,9 +80,36 @@ def format_accepted_facts(
     """
     lines: list[str] = [f"Accepted facts through Book {snapshot.planning_book_number - 1}"]
     counters: dict[int, int] = {}
+    source_status_by_realization = {
+        status.realization_artifact_id: status
+        for status in snapshot.book_expression_sources
+    }
     for bundle, realization_ref in zip(
         snapshot.realizations, snapshot.realization_refs, strict=True
     ):
+        if detail and bundle.source_book_expression is not None:
+            source = bundle.source_book_expression
+            status = source_status_by_realization.get(bundle.artifact_id)
+            lines.extend(
+                [
+                    f"Book Expression source: {source.expression_id} "
+                    f"(Book {source.book_number}, revision {source.revision})",
+                    f"  Acceptance: {source.acceptance_id}",
+                    f"  Content hash: {source.content_hash}",
+                    "  Currentness: "
+                    + ("unavailable" if status is None else status.currentness),
+                ]
+            )
+            if (
+                status is not None
+                and status.currentness == "historical"
+                and status.current_expression_id is not None
+            ):
+                lines.append(
+                    "  Current accepted Book Expression: "
+                    f"{status.current_expression_id} "
+                    f"(revision {status.current_revision})"
+                )
         position = counters.get(bundle.book_number, 0)
         for transition in bundle.transitions:
             position += 1
@@ -196,7 +223,8 @@ def format_repeated_series_focus(
         "Principal tradeoff",
         recommended.tradeoff,
         "",
-        f"This is a planning choice, not part of accepted Book {book_number} yet.",
+        f"This is a planning choice, not Book {book_number} canon.",
+        f"It is not part of accepted Book {book_number} yet.",
         "Choosing an option records what you want to explore next. You can "
         f"change or develop it before accepting a Book {book_number} direction.",
         "",
