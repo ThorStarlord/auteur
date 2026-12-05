@@ -22,6 +22,7 @@ import yaml
 from auteur.expression.book import BookExpressionStore
 from auteur.expression.composition import ChapterExpressionStore
 from auteur.expression.book_reconciliation import (
+    BookManuscriptParser,
     BookPublicationRejected,
     BookReconciliationStore,
 )
@@ -102,6 +103,34 @@ def _publication_id(plan_id: str) -> str:
     return "book_publication_" + plan_id.removeprefix("book_application_set_")
 
 
+def test_book_parser_preserves_chapter_owned_markers_inside_book_chapter() -> None:
+    chapter_text = "\n".join(
+        [
+            "<!-- auteur:scene id=scene_01_01 expression_revision=1 -->",
+            "The first scene.",
+            "<!-- auteur:end-scene id=scene_01_01 -->",
+            "<!-- auteur:transition id=transition_01 revision=1 -->",
+            "A short transition.",
+            "<!-- auteur:end-transition id=transition_01 -->",
+            "<!-- auteur:scene id=scene_01_02 expression_revision=1 -->",
+            "The second scene.",
+            "<!-- auteur:end-scene id=scene_01_02 -->",
+        ]
+    )
+    manuscript = "\n".join(
+        [
+            "<!-- auteur:chapter id=chapter_01 expression_revision=1 -->",
+            chapter_text,
+            "<!-- auteur:end-chapter id=chapter_01 -->",
+        ]
+    )
+
+    parsed = BookManuscriptParser().parse(manuscript)
+
+    assert parsed["findings"] == []
+    assert parsed["chapters"][0]["text"] == chapter_text
+
+
 # ----------------------------------------------------------------------------
 # 1. Planning
 # ----------------------------------------------------------------------------
@@ -157,6 +186,37 @@ def test_plan_compatible_mix_one_plan_multiple_outputs(tmp_path: Path) -> None:
     plan = store.plan(inspection["inspection_id"], routed["book_proposals"])
     assert plan["readiness"]["status"] == "ready"
     assert len(plan["planned_outputs"]) == len(routed["book_proposals"]) == 1
+
+
+def test_book_route_delegates_only_the_edited_chapter_to_chapter_owner(tmp_path: Path) -> None:
+    project, book_id = _make_book(tmp_path)
+    source = _book_md(project).read_text(encoding="utf-8")
+    edited = project / "edited_chapter.md"
+    edited.write_text(
+        source.replace(
+            "The river wind carries Tomas's warning up the tower.",
+            "The river wind carries Tomas's solemn warning up the tower.",
+        ),
+        encoding="utf-8",
+    )
+    store = BookReconciliationStore(project)
+    inspection = store.inspect(edited, book_id)
+
+    routed = store.route(inspection["inspection_id"])
+
+    assert len(routed["chapter_routes"]) == 1
+    chapter_inspection_id = routed["chapter_routes"][0]["chapter_inspection_id"]
+    chapter_inspection_path = next(
+        project.glob(
+            f"chapters/*/expression/reconciliation/inspections/{chapter_inspection_id}.yaml"
+        )
+    )
+    chapter_inspection = yaml.safe_load(chapter_inspection_path.read_text(encoding="utf-8"))
+    delegated_manuscript = Path(chapter_inspection["external_manuscript"]["path"])
+
+    assert delegated_manuscript.read_text(encoding="utf-8") == inspection["chapter_findings"][0]["edited_text"]
+    assert "<!-- auteur:chapter" not in delegated_manuscript.read_text(encoding="utf-8")
+    assert [item["classification"] for item in chapter_inspection["findings"]] == ["markerless"]
 
 
 def test_plan_rejects_unresolved_missing_proposal(tmp_path: Path) -> None:
