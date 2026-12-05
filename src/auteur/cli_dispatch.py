@@ -392,6 +392,9 @@ def dispatch(args: argparse.Namespace) -> int:
     # === publish ===
     if args.command == "publish":
         formats = [f.strip() for f in args.format.split(",")]
+        if args.output is not None and len(formats) > 1:
+            _err("--output accepts one format; use --output-dir for multiple formats")
+            return 1
         css = args.css.read_text(encoding="utf-8") if args.css else None
         result = handle_publish(
             args.project,
