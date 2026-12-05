@@ -112,7 +112,7 @@ He nodded. "And you're here."
 
 "Davit is flying the supervised run. I'll see the record when he comes back."
 
-The trial was not a race. Each candidate had to bring a loaded ship through a succession of shifting harbor gates without disturbing a set of delicate glass pendulums below the deck. Speed mattered after steadiness, not before it. Sera's principal rival, a veteran called Oran, had commanded cargo ships for fourteen years. He knew more about the three-part sail than Sera did.
+Sera already had the winter appointment; the company required every new commander to demonstrate practical mastery of the unfamiliar sail. The yard published the results. The trial was not a race. Each candidate had to bring a loaded ship through a succession of shifting harbor gates without disturbing a set of delicate glass pendulums below the deck. Speed mattered after steadiness, not before it. Sera's principal rival, a veteran called Oran, had commanded cargo ships for fourteen years. He knew more about the three-part sail than Sera did.
 
 Oran made an almost perfect run. From the platform Ines could see the little figures of the judges moving at the far gate. Then Sera came out.
 
@@ -124,7 +124,7 @@ The ship seemed to lean toward the wind and then to find a new kind of balance. 
 
 The last gate passed. The pendulums had not struck their stops.
 
-Oran won the time mark. Sera had the best stability result of the day. The company chose her for the trial command on the strength of the published combined result. Oran congratulated her in the yard, then asked how she had practiced opening the outer sail while the middle panel was still drawing.
+Oran won the time mark. Sera had the best stability result of the day. She earned the highest combined mark and completed the practical requirement for her promised command. Oran congratulated her in the yard, then asked how she had practiced opening the outer sail while the middle panel was still drawing.
 
 Sera took a pencil from her pocket and began to draw on his glove.
 
