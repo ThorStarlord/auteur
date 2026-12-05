@@ -87,3 +87,31 @@ def test_book_reconciliation_reports_existing_inspection(tmp_path: Path) -> None
 
     assert status["reconciliation"]["status"] == "inspected"
     assert status["stages"]["reconciliation"]["complete"] is False
+
+
+def test_current_reconciliation_takes_precedence_over_legacy_completion(
+    tmp_path: Path,
+) -> None:
+    project = _make_accepted_book(tmp_path)
+    current = (
+        project / "book" / "expression" / "reconciliation"
+        / "inspections" / "inspection_current.yaml"
+    )
+    current.parent.mkdir(parents=True, exist_ok=True)
+    current.write_text("inspection_id: inspection_current\n", encoding="utf-8")
+
+    legacy_completion = (
+        project / ".auteur" / "book" / "expression" / "reconciliation"
+        / "completions" / "completion_legacy.yaml"
+    )
+    legacy_completion.parent.mkdir(parents=True, exist_ok=True)
+    legacy_completion.write_text(
+        "completion_id: completion_legacy\n", encoding="utf-8"
+    )
+
+    status = gather_status(project)
+
+    assert status["book"]["completions"] == 0
+    assert status["reconciliation"]["status"] == "inspected"
+    assert status["stages"]["reconciliation"]["complete"] is False
+    assert status["suggested_command"] is not None

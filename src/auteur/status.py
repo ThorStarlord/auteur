@@ -107,6 +107,14 @@ def _publication_status(
     return result
 
 
+def _book_reconciliation_dir(project_root: Path) -> Path:
+    """Return the current Book reconciliation root, falling back to its legacy path."""
+    current = project_root / "book" / "expression" / "reconciliation"
+    if current.exists():
+        return current
+    return project_root / ".auteur" / "book" / "expression" / "reconciliation"
+
+
 def _artifact_status(path: Path) -> str:
     data = _read_yaml(path)
     if data is None:
@@ -220,12 +228,7 @@ def _book_status(project_root: Path) -> dict[str, Any]:
             if manuscripts:
                 result["manuscript"] = f"exists ({manuscripts[-1].name})"
 
-    reconciliation_dir = book_dir / "reconciliation"
-    legacy_reconciliation_dir = (
-        project_root / ".auteur" / "book" / "expression" / "reconciliation"
-    )
-    if not reconciliation_dir.exists():
-        reconciliation_dir = legacy_reconciliation_dir
+    reconciliation_dir = _book_reconciliation_dir(project_root)
 
     acceptance_files = sorted((reconciliation_dir / "acceptances").glob("*.yaml"))
     result["acceptances"] = len(acceptance_files)
@@ -268,13 +271,9 @@ def _reconciliation_status(project_root: Path) -> dict[str, Any]:
         "completion": None,
     }
 
-    # Check for book reconciliation artifacts in .auteur namespace
-    book_recon = project_root / ".auteur" / "book" / "expression" / "reconciliation"
+    book_recon = _book_reconciliation_dir(project_root)
     if not book_recon.exists():
-        # Legacy path
-        book_recon = project_root / "book" / "expression" / "reconciliation"
-        if not book_recon.exists():
-            return result
+        return result
 
     # Inspections
     inspections = sorted(book_recon.glob("inspections/*.yaml"))
