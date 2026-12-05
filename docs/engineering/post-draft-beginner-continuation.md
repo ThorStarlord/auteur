@@ -136,3 +136,32 @@ tests cover read-only resolution, legacy writes, padded precedence and
 ordinary/artistically directed Chapter completion and replay on an existing
 legacy directory. Actual package-level tests remain necessary; this is not
 full owner or release qualification.
+
+**Returned focused evidence.** At code-bearing head `56a994707037e2f0f59499a30d7984552b8c594a`,
+Project blob `0ce55aed56bd3b51b6ce5c9b4e6c81ce334eabc4` and Chapter
+owner blob `49ed9af89a09ee1071b50800c180672f1e2e13ee`, local Python
+3.13.5 executed exact connector-readback method excerpts: shared resolver
+(305 characters, FNV-1a 58f8da43), Project method (158 / ae597ee3), and
+Chapter reader (118 / 631c0782); unchanged version/write and revision
+methods matched the baseline lengths and checksums above. Six of six custom
+filesystem cases passed: read-only absent path, new padded Chapter, legacy
+revision-source/version/write continuity, legacy exclusive-create refusal,
+padded precedence with an existing legacy sibling, and two-digit Chapter.
+The corrected legacy case allocates version 4 in the original directory,
+leaves the original draft and kept prose byte-identical, and still resolves
+version 3 afterward. No padded sibling is created. These are executable
+method-level checks with a minimal Project root fixture, not a full-blob
+verification or normal package pytest pass.
+
+Five new repository pytest cases (three Project cases, two parameterized
+ordinary/artistic Chapter owner completion cases) are committed, not run
+locally. The current connected checkout prerequisite remains unavailable
+(`git ls-remote` DNS failure; Auteur not installed; no exact-head
+pull-request Actions run observed before this correction). Before a
+code-bearing merge, include `tests/test_project.py` alongside the existing
+Chapter owner, context, and Bard suites and run the normal governing
+checks. The affected named L2 boundary is read -> prepare -> reserve ->
+complete -> replay on both current padded and existing legacy Chapter
+paths. Keep the broader #673 work distinct. No artistic effect, connected
+generation, independent evaluation, merge, or release follows from this
+repair.
