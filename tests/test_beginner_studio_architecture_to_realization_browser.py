@@ -471,3 +471,117 @@ def test_legacy_footer_is_kept_and_a_duplicate_copy_is_never_restored(tmp_path, 
         server.stop()
         thread.join(timeout=2)
         assert not thread.is_alive()
+
+
+def test_creative_aim_browser_develop_retain_replace_and_release(tmp_path, browser):
+    store = store_with_architecture(tmp_path, "creative-aim")
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    proposal = {
+        "schema_version": 1, "summary": "A working encounter.",
+        "elements": [{
+            "id": "assembly", "kind": "scene", "title": "The allocation",
+            "description": "Neighbors disagree about the price of a gift.",
+            "architecture_refs": ["allocation_engine"],
+        }],
+        "links": [], "architecture_feedback": [], "open_questions": [],
+    }
+    goal = " Explore dread while preserving the cause. "
+    replacement = "Contrast different reader access to the same event."
+
+    def prepare(button):
+        with page.expect_response(lambda response: response.request.method == "POST"
+                                  and response.url.endswith("/realization/prepare")) as result:
+            page.locator(button).click()
+        response = result.value
+        assert response.ok
+        request = response.json()["request"]
+        page.wait_for_function(
+            "sha => document.querySelector('#realization-request').value.includes(sha)",
+            arg=request["request_sha256"],
+        )
+        return request
+
+    def complete(request):
+        response = build_host_agent_response(
+            HostAgentRequest(**request), json.dumps(proposal), runtime="browser-test", model="fixture",
+        )
+        projected = complete_realization(store, response.model_dump())
+        page.locator("#realization-refresh").click()
+        if projected["status"] == "review_ready":
+            page.locator("#realization-review").wait_for(state="visible")
+        else:
+            page.wait_for_function(
+                "document.querySelector('#realization-request').value === ''"
+            )
+        return projected
+
+    def apply_review():
+        with page.expect_response(lambda response: response.request.method == "POST"
+                                  and response.url.endswith("/realization/apply")) as result:
+            page.locator("#realization-apply").click()
+        assert result.value.ok
+        page.locator("#realization-review").wait_for(state="hidden")
+
+    try:
+        page.goto(f"http://127.0.0.1:{server.port}/studio.html?canvas=creative-aim")
+        page.locator('#nodes .node.candidate[data-item-id="allocation_engine"]').wait_for()
+        page.get_by_role("button", name="Story Realization").click()
+        page.locator("#realization-goal-options summary").click()
+        page.locator("#realization-creative-goal").fill(goal)
+        request = prepare("#realization-develop")
+        user = json.loads(request["user"])
+        assert user["creative_goal"] == goal
+        assert user["revision_instruction"] == ""
+        assert request["settings"]["operation"] == "develop"
+        assert page.locator("#realization-creative-goal").input_value() == ""
+        initial = complete(request)
+        assert initial["candidate_creative_goal"] == goal
+        assert page.locator("#realization-current-goal").text_content() == "Current creative aim: " + goal
+
+        page.locator("#realization-revision-options summary").click()
+        page.locator("#realization-instruction").fill("Try another encounter.")
+        request = prepare("#realization-revise")
+        assert json.loads(request["user"])["creative_goal"] == goal
+        review = complete(request)["review"]
+        assert review["creative_goal"] == goal
+        assert page.locator("#realization-review-goal").text_content() == "Proposed creative aim: " + goal
+        apply_review()
+
+        page.locator("#realization-creative-goal").fill(replacement)
+        page.locator("#realization-clear-goal").check()
+        page.locator("#realization-revise").click()
+        assert "not both" in page.locator("#realization-status").text_content()
+        assert project_realization(store)["candidate_creative_goal"] == goal
+        assert project_realization(store)["request"] is None
+        page.locator("#realization-clear-goal").uncheck()
+        page.locator("#realization-instruction").fill("Change the artistic inquiry.")
+        request = prepare("#realization-revise")
+        assert json.loads(request["user"])["creative_goal"] == replacement
+        reviewed = complete(request)
+        assert reviewed["candidate_creative_goal"] == goal
+        assert reviewed["review"]["creative_goal"] == replacement
+        assert page.locator("#realization-review-goal").text_content() == "Proposed creative aim: " + replacement
+        apply_review()
+        assert project_realization(store)["candidate_creative_goal"] == replacement
+        assert page.locator("#realization-current-goal").text_content() == "Current creative aim: " + replacement
+
+        page.locator("#realization-clear-goal").check()
+        page.locator("#realization-instruction").fill("Release the previous purpose.")
+        request = prepare("#realization-revise")
+        assert "creative_goal" not in json.loads(request["user"])
+        reviewed = complete(request)
+        assert reviewed["review"]["creative_goal"] is None
+        assert page.locator("#realization-review-goal").text_content() == "Proposed creative aim: released."
+        apply_review()
+        assert "candidate_creative_goal" not in project_realization(store)
+        assert page.locator("#realization-current-goal").is_hidden()
+        assert not (tmp_path / "story_identity.yaml").exists()
+        assert not (tmp_path / "blueprint.yaml").exists()
+        assert not (tmp_path / "chapters").exists()
+    finally:
+        page.close()
+        server.stop()
+        thread.join(timeout=2)
+        assert not thread.is_alive()

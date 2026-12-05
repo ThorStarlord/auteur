@@ -43,6 +43,13 @@ def _write_project_metadata(path: Path, data: dict[str, Any]) -> None:
     p.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
 
 
+def resolve_chapter_directory(root: Path, n: int) -> Path:
+    """Resolve an existing legacy Chapter directory without creating another."""
+    padded = root / "chapters" / f"{n:02d}"
+    unpadded = root / "chapters" / str(n)
+    return unpadded if unpadded.is_dir() and not padded.is_dir() else padded
+
+
 class Project:
     def __init__(self, path: Path, blueprint: StoryBlueprint, bible: StoryBible):
         self.path = path
@@ -87,7 +94,7 @@ class Project:
         return cls(path, blueprint, bible)
 
     def chapter_dir(self, n: int) -> Path:
-        d = self.path / "chapters" / f"{n:02d}"
+        d = resolve_chapter_directory(self.path, n)
         d.mkdir(parents=True, exist_ok=True)
         return d
 

@@ -25,6 +25,8 @@ Therefore the more useful construction question is:
 The roadmap should expand the **story stress envelope** that the complete author
 workflow can survive.
 
+A complementary advisory research perspective is the [Artistic Accomplishment Frontier](../research/2026-12-04-auteur-artistic-accomplishment-frontier.md): what artistically extraordinary work should Auteur become capable of helping authors create? Narrative stress, continuity and usability remain necessary product concerns, but handling more complex story state does not itself establish artistic richness, distinctiveness or appeal. That research preserves candidate development directions, not an additional formal frontier ladder or a change to this roadmap's qualification and selection rules.
+
 This prevents two recurring failure modes:
 
 ```text

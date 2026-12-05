@@ -21,7 +21,7 @@ from auteur.host_agent import (
     write_host_agent_request,
     write_host_agent_response,
 )
-from auteur.project import Project
+from auteur.project import Project, resolve_chapter_directory
 
 from .continuation import build_contextual_chapter_plan
 
@@ -56,9 +56,7 @@ def _safe_command_id(command_id: str) -> str:
 
 
 def _chapter_dir(root: Path, chapter_index: int) -> Path:
-    padded = root / "chapters" / f"{chapter_index:02d}"
-    unpadded = root / "chapters" / str(chapter_index)
-    return unpadded if unpadded.is_dir() and not padded.is_dir() else padded
+    return resolve_chapter_directory(root, chapter_index)
 
 
 def _generation_dir(root: Path, chapter_index: int) -> Path:
@@ -109,8 +107,44 @@ def _load_outline(root: Path, chapter_index: int) -> dict[str, Any]:
     return {**value, "scope": value.get("scope", "chapter"), "chapter_index": chapter_index}
 
 
-def _render(root: Path, chapter_index: int) -> tuple[str, str, dict[str, Any], str]:
-    plan = build_contextual_chapter_plan(root, chapter_index)
+def _revision_source(
+    root: Path,
+    chapter_index: int,
+    version: int,
+) -> tuple[str, dict[str, Any]]:
+    """Read one explicitly named Working draft, not arbitrary or accepted prose."""
+    if type(version) is not int or version < 1:
+        raise ValueError("revision_draft_version must be a positive integer")
+    path = _chapter_dir(root, chapter_index) / f"draft_v{version}.md"
+    if path.is_symlink() or not path.resolve().is_relative_to(root):
+        raise ValueError("revision source must be a project-local Working draft")
+    if not path.is_file():
+        raise FileNotFoundError(f"Working revision source is missing: {path.name}")
+    raw = path.read_bytes()
+    text = raw.decode("utf-8")
+    if not text.strip():
+        raise ValueError("Working revision source must not be empty")
+    return text, {
+        "source_ref": path.relative_to(root).as_posix(),
+        "draft_version": version,
+        "sha256": hashlib.sha256(raw).hexdigest(),
+        "authority": "working_noncanonical",
+    }
+
+
+def _render(
+    root: Path,
+    chapter_index: int,
+    *,
+    selected_expression_refs: list[str] | tuple[str, ...] = (),
+    artistic_goal: str | None = None,
+    revision_draft_version: int | None = None,
+) -> tuple[str, str, dict[str, Any], str]:
+    plan = build_contextual_chapter_plan(
+        root, chapter_index,
+        selected_expression_refs=selected_expression_refs,
+        artistic_goal=artistic_goal,
+    )
     if not plan.draft_handoff_ready:
         raise ValueError(f"Chapter {chapter_index} is not ready for drafting")
     author_context = plan.context.get("author_context")
@@ -121,15 +155,23 @@ def _render(root: Path, chapter_index: int) -> tuple[str, str, dict[str, Any], s
     if not (root / "bible.json").is_file():
         raise FileNotFoundError("accepted story state is required before Chapter-N drafting")
 
+    prior_draft = None
+    if revision_draft_version is not None:
+        if not isinstance(artistic_goal, str) or not artistic_goal.strip():
+            raise ValueError("artistic revision requires an explicit artistic_goal")
+        prior_draft, source = _revision_source(root, chapter_index, revision_draft_version)
+        author_context = {**author_context, "working_revision_source": source}
+
     project = Project.load(root)
     system, user = render_bard_prompt(
         outline=_load_outline(root, chapter_index),
         bible=project.bible,
         blueprint=project.blueprint,
         chapter_index=chapter_index,
-        prior_draft=None,
+        prior_draft=prior_draft,
         findings=None,
         author_context=author_context,
+        **({"artistic_revision": True} if revision_draft_version is not None else {}),
     )
     settings = {"temperature": TEMPERATURE, "max_tokens": MAX_TOKENS}
     source_fingerprint = hashlib.sha256(
@@ -162,6 +204,9 @@ def prepare_chapter_generation(
     chapter_index: int,
     *,
     command_id: str,
+    selected_expression_refs: list[str] | tuple[str, ...] = (),
+    artistic_goal: str | None = None,
+    revision_draft_version: int | None = None,
 ) -> PreparedChapterGeneration:
     """Prepare the exact Bard request for the active host coding agent."""
     if chapter_index < 1:
@@ -171,7 +216,12 @@ def prepare_chapter_generation(
     artifacts = _generation_dir(root, chapter_index)
     receipt_path = artifacts / f"{command_id}.receipt.json"
     request_path = artifacts / f"{command_id}.request.json"
-    system, user, settings, source_fingerprint = _render(root, chapter_index)
+    system, user, settings, source_fingerprint = _render(
+        root, chapter_index,
+        selected_expression_refs=selected_expression_refs,
+        artistic_goal=artistic_goal,
+        revision_draft_version=revision_draft_version,
+    )
 
     if receipt_path.is_file():
         receipt = _read_json(receipt_path)
@@ -203,6 +253,11 @@ def prepare_chapter_generation(
                 "source_fingerprint": source_fingerprint,
                 "request_id": request.request_id,
                 "request_sha256": request.request_sha256,
+                **({"selected_expression_refs": list(selected_expression_refs)}
+                   if selected_expression_refs else {}),
+                **({"artistic_goal": artistic_goal} if artistic_goal is not None else {}),
+                **({"revision_draft_version": revision_draft_version}
+                   if revision_draft_version is not None else {}),
             },
         )
 
@@ -290,7 +345,12 @@ def complete_chapter_generation(
     if receipt.get("status") not in {"awaiting_host_agent", "committing"}:
         raise ValueError("Chapter generation receipt has an invalid status")
 
-    _, _, _, current_fingerprint = _render(root, chapter_index)
+    _, _, _, current_fingerprint = _render(
+        root, chapter_index,
+        selected_expression_refs=receipt.get("selected_expression_refs", ()),
+        artistic_goal=receipt.get("artistic_goal"),
+        revision_draft_version=receipt.get("revision_draft_version"),
+    )
     if receipt.get("source_fingerprint") != current_fingerprint:
         raise ValueError("Chapter generation response is stale because story context changed")
 
@@ -342,6 +402,8 @@ def complete_chapter_generation(
         "generation_backend": response.backend,
         "generation_runtime": response.runtime,
         "generation_model": response.model,
+        **({"generation_revision_draft_version": receipt["revision_draft_version"]}
+           if receipt.get("revision_draft_version") is not None else {}),
     }
     if response.elapsed_seconds is not None:
         metadata["generation_elapsed_seconds"] = response.elapsed_seconds
@@ -351,3 +413,64 @@ def complete_chapter_generation(
 
 
 __all__ = ["CompletedChapterGeneration", "PreparedChapterGeneration", "complete_chapter_generation", "prepare_chapter_generation"]
+
+
+def main(argv: list[str] | None = None) -> int:
+    """Expose the existing Chapter owner to an active coding agent."""
+    import argparse
+    import sys
+    from dataclasses import asdict
+
+    parser = argparse.ArgumentParser(description="Inspect, prepare or complete a Chapter request.")
+    parser.add_argument("--project", type=Path, required=True)
+    parser.add_argument("--chapter", type=int, required=True)
+    actions = parser.add_subparsers(dest="action", required=True)
+    actions.add_parser("inspect", help="Read the current accepted Expression index.")
+    prepare = actions.add_parser("prepare", help="Prepare the existing host-agent request.")
+    prepare.add_argument("--command-id", required=True)
+    prepare.add_argument(
+        "--expression-ref", action="append", default=[],
+        help="Exact accepted prior Expression ref; repeat up to four times.",
+    )
+    prepare.add_argument("--artistic-goal", help="Request-specific planning guidance, not canon.")
+    prepare.add_argument(
+        "--revision-draft-version", type=int,
+        help="Revise a specific existing Working draft; requires an artistic goal.",
+    )
+    complete = actions.add_parser("complete", help="Submit an actual host-agent response envelope.")
+    complete.add_argument("--command-id", required=True)
+    complete.add_argument("--response-file", type=Path, required=True)
+    args = parser.parse_args(argv)
+
+    try:
+        if args.action == "inspect":
+            plan = build_contextual_chapter_plan(args.project.resolve(), args.chapter)
+            context = plan.context["author_context"]
+            result = {
+                "chapter_index": plan.chapter_index,
+                "draft_handoff_ready": plan.draft_handoff_ready,
+                "evidence_index": context["evidence_index"],
+                "selection": context["selection"],
+            }
+        elif args.action == "prepare":
+            result = asdict(prepare_chapter_generation(
+                args.project, args.chapter, command_id=args.command_id,
+                selected_expression_refs=args.expression_ref,
+                artistic_goal=args.artistic_goal,
+                revision_draft_version=args.revision_draft_version,
+            ))
+        else:
+            result = asdict(complete_chapter_generation(
+                args.project, args.chapter, command_id=args.command_id,
+                response_payload=_read_json(args.response_file),
+            ))
+    except (OSError, ValueError, RuntimeError) as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 2
+
+    print(json.dumps(result, indent=2, ensure_ascii=False, default=str))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

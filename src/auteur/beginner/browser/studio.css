@@ -490,3 +490,25 @@ body.scene-docked #inspector { display:none; }
 .atelier-return{display:block;margin:6px 0 8px;padding:5px 12px;border-radius:999px;border:1px solid #cdbfe0;
   background:#f6f1fa;color:#4d3d66;font-weight:600;cursor:pointer}
 .atelier-return:hover{background:#eee5f7}
+
+/* Genre knowledge is progressively disclosed, not another graph workspace. */
+#architecture-genre-knowledge[open] {
+  flex: 1 0 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+#architecture-genre-content > section { margin: .65rem 0; }
+#architecture-genre-content details { margin: .5rem 0; padding-inline-start: .65rem; }
+#architecture-genre-content h3, #architecture-genre-content h4 { margin: .7rem 0 .35rem; }
+#architecture-genre-content p, #architecture-genre-content li { max-width: 85ch; }
+
+/* Composition reading order: craft before technical attribution; exact source remains inspectable. */
+.engine-composition-record { margin: 8px 0; padding: 9px 10px; border: 1px solid #e6e1ec; border-radius: 8px; overflow-wrap: anywhere; }
+.engine-composition-record > summary { font-weight: 600; cursor: pointer; line-height: 1.45; }
+.engine-composition-record > p { margin: 8px 0; font-size: .83rem; line-height: 1.5; }
+.engine-composition-source { margin: 8px 0; font-size: .76rem; overflow-wrap: anywhere; }
+.engine-composition-source > summary { cursor: pointer; }
+.engine-composition-source > p { margin: 6px 0; overflow-wrap: anywhere; }
+
+.engine-composition-record > .facet-link { width: auto; display: inline-block; margin: 5px 8px 0 0; white-space: normal; max-width: 100%; }

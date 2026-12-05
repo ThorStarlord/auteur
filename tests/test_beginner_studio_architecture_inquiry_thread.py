@@ -1,7 +1,7 @@
 """Creative deliberation continuity for read-only architecture inquiries.
 
 Inquiries remain noncanonical and never write a working ArchitectureCandidate. These tests cover
-explore differentiation (distinct titles and distinct declared divergence axes), stable alternative IDs,
+explore differentiation (distinct titles/descriptions and declared divergence axes), stable alternative IDs,
 same-baseline prior exchanges, history projection, lineage across a changed baseline, operation-specific
 instructions and the host-agent CLI bridge.
 """
@@ -218,3 +218,229 @@ def test_inquiry_cli_prepares_shows_and_completes_without_http(tmp_path, capsys)
     assert completed["result"]["hypotheses"][0]["id"] == "h1"
     inquiry_main(["--project", str(tmp_path), "--canvas", "story-one", "show"])
     assert json.loads(capsys.readouterr().out)["status"] == "ready"
+
+
+def test_presentation_exploration_keeps_fixed_events_and_distinct_reader_access(tmp_path):
+    store = seeded_store(tmp_path)
+    before = project_architecture(store)
+    explore = intent(store, operation="explore")
+    explore["author_text"] = (
+        "Keep the fictional events fixed. Compare ways of revealing the cost of discovery."
+    )
+    pending = prepare_architecture_inquiry(store, explore)
+    request = pending["request"]
+    assert "A presentation alternative may hold the same fictional events fixed" in request["system"]
+    assert "Do not invent a new event, clue or decision" in request["system"]
+    assert "A causal alternative changes a fictional event" in request["system"]
+    assert "not observed responses" in request["system"]
+    assert json.loads(request["user"])["author_question"] == explore["author_text"]
+    completed = complete_architecture_inquiry(store, packet(pending, _result([
+        _hypothesis("Cost before discovery", "reader_emotion",
+                    "The same survey and loss occur. Reveal the loss first; "
+                    "the discovery carries anticipated cost."),
+        _hypothesis("Discovery before cost", "reader_emotion",
+                    "The same survey and loss occur. Reveal the discovery first; "
+                    "the later loss may reframe earlier wonder."),
+    ])))
+    assert completed["status"] == "ready"
+    assert [h["id"] for h in completed["result"]["hypotheses"]] == ["h1", "h2"]
+    assert all(h["divergence_axis"] == "reader_emotion"
+               for h in completed["result"]["hypotheses"])
+    assert project_architecture(store) == before
+
+
+def test_comparison_and_reflective_challenge_use_the_existing_inquiry_thread(tmp_path):
+    store = seeded_store(tmp_path)
+    before = project_architecture(store)
+    first = prepare_architecture_inquiry(store, intent(store, operation="explore"))
+    complete_architecture_inquiry(store, packet(first, _result(_pair())))
+    comparison = intent(store, operation="compare", anchors=[
+        {"kind": "node", "id": "wonder-engine"},
+        {"kind": "node", "id": "dread-engine"},
+    ])
+    comparison["author_text"] = "Compare the two alternatives for wonder and agency."
+    pending = prepare_architecture_inquiry(store, comparison)
+    request = pending["request"]
+    assert "supplied prior_exchanges" in request["system"]
+    assert "stronger for one purpose and weaker for another" in request["system"]
+    assert "conditional preference" in request["system"]
+    assert "without invoking it or revising the story" in request["system"]
+    previous = json.loads(request["user"])["prior_exchanges"]
+    assert [h["id"] for h in previous[-1]["hypotheses"]] == ["h1", "h2"]
+    complete_architecture_inquiry(store, packet(pending, _result(
+        [], analysis="The first may support wonder; the second may preserve a different agency. "
+                     "Investigate reader access before changing either event."
+    )))
+    challenge = intent(store, operation="challenge")
+    challenge["author_text"] = "Challenge the assumption that a different event is necessary."
+    pending = prepare_architecture_inquiry(store, challenge)
+    assert "Do not prescribe a plot change for a presentation problem" in pending["request"]["system"]
+    assert "keep it advisory" in pending["request"]["system"]
+    assert len(json.loads(pending["request"]["user"])["prior_exchanges"]) == 2
+    complete_architecture_inquiry(store, packet(pending, _result([])))
+    assert project_architecture(store) == before
+
+
+def test_generative_comparison_recovers_full_alternatives_and_stays_provisional(tmp_path):
+    store = seeded_store(tmp_path)
+    before = project_architecture(store)
+    left = "The survey reveals the loss early. " + "Consider reader knowledge. " * 24 + "Keep the final decision voluntary."
+    right = "The survey reveals the loss late. " + "Consider character agency. " * 24 + "Do not alter the underlying event."
+    analysis = "Compare the conditions. " * 60 + "The timing of the loss is fixed."
+    first = prepare_architecture_inquiry(store, intent(store, operation="explore"))
+    answer = _result([
+        _hypothesis("Early knowledge", "reader_emotion", left),
+        _hypothesis("Late knowledge", "reader_emotion", right),
+    ], analysis=analysis)
+    answer["uncertainties"] = ["Uncertainty " * 40]
+    original = complete_architecture_inquiry(store, packet(first, answer))
+    assert original["history"][0]["hypotheses"][0]["description"] == left[:500]
+    assert original["history"][0]["analysis"] == analysis[:1200]
+    assert "excerpted_fields" not in original["history"][0]
+
+    explain = prepare_architecture_inquiry(store, intent(store, operation="explain"))
+    legacy = json.loads(explain["request"]["user"])["prior_exchanges"][0]
+    assert legacy["hypotheses"][0]["description"] == left[:500]
+    assert legacy["analysis"] == analysis[:1200]
+    assert "excerpted_fields" not in legacy
+
+    comparison = intent(store, operation="compare", anchors=[
+        {"kind": "node", "id": "wonder-engine"},
+        {"kind": "node", "id": "dread-engine"},
+    ])
+    comparison["author_text"] = "Construct a distinct alternative if their valuable conditions can coexist."
+    pending = prepare_architecture_inquiry(store, comparison)
+    request = pending["request"]
+    earlier = json.loads(request["user"])["prior_exchanges"][0]
+    assert earlier["request_sha256"] == first["request"]["request_sha256"]
+    assert [h["description"] for h in earlier["hypotheses"]] == [left, right]
+    assert earlier["analysis"] == analysis
+    assert earlier["excerpted_fields"] == ["uncertainties"]
+    assert "instead of forcing a hybrid" in request["system"]
+    assert "not a complete history" in request["system"]
+    assert "Keep new hypotheses noncanonical" in request["system"]
+    composition = _hypothesis(
+        "Separated knowledge and choice", "structure",
+        "Reveal the loss to the reader early but let the character discover it late. "
+        "The event and voluntary decision stay fixed; the cost is reduced shared discovery.",
+    )
+    combined = complete_architecture_inquiry(store, packet(pending, _result(
+        [composition], analysis="Early knowledge and late character discovery need not coincide.",
+    )))
+    assert combined["status"] == "ready"
+    assert combined["result"]["authority"] == "noncanonical_inquiry"
+    assert combined["result"]["hypotheses"][0]["id"] == "h1"
+    assert project_architecture(store) == before
+    challenge = intent(store, operation="challenge")
+    challenge["author_text"] = "Test whether the new separation sacrifices too much shared wonder."
+    follow = prepare_architecture_inquiry(store, challenge)
+    thread = json.loads(follow["request"]["user"])["prior_exchanges"]
+    assert thread[-1]["hypotheses"][0]["description"] == composition["description"]
+    assert "test the compatibility" in follow["request"]["system"]
+    complete_architecture_inquiry(store, packet(follow, _result([])))
+    assert project_architecture(store) == before
+
+    revision = prepare_architecture(
+        store, instruction="Investigate the separated access without adopting it as fact.",
+        selected_alternative={
+            "inquiry_request_sha256": request["request_sha256"], "hypothesis_id": "h1",
+        },
+    )
+    selected = json.loads(revision["request"]["user"])["selected_creative_alternative"]
+    assert selected["description"] == composition["description"]
+    assert selected["authority"] == "noncanonical_creative_alternative"
+    assert selected["operation"] == "compare"
+    assert project_architecture(store)["candidate_request_sha256"] == before["candidate_request_sha256"]
+
+
+def test_generative_comparison_can_leave_incompatible_alternatives_uncombined(tmp_path):
+    store = seeded_store(tmp_path)
+    first = prepare_architecture_inquiry(store, intent(store, operation="explore"))
+    complete_architecture_inquiry(store, packet(first, _result(_pair())))
+    comparison = intent(store, operation="compare", anchors=[
+        {"kind": "node", "id": "wonder-engine"},
+        {"kind": "node", "id": "dread-engine"},
+    ])
+    comparison["author_text"] = "Do their merits require incompatible conditions?"
+    pending = prepare_architecture_inquiry(store, comparison)
+    completed = complete_architecture_inquiry(store, packet(pending, _result(
+        [], analysis="The same community cannot both possess and lack the record at the same time.",
+    )))
+    assert completed["status"] == "ready"
+    assert completed["result"]["hypotheses"] == []
+    assert completed["history"][1]["hypotheses"][0]["title"] == _pair()[0]["title"]
+
+
+def test_whole_comparison_recovers_original_purpose_and_earlier_designs(tmp_path):
+    store = seeded_store(tmp_path)
+    before = project_architecture(store)
+    whole = intent(store, operation="explore")
+    whole["anchors"] = []
+    first = prepare_architecture_inquiry(store, whole)
+    original = complete_architecture_inquiry(store, packet(first, _result(_pair())))
+    assert original["history"][0]["scope"] == "whole_architecture"
+
+    # More recent focused exchanges must not displace the earlier whole designs.
+    for i in range(4):
+        focused = intent(store, operation="explain")
+        focused["author_text"] = f"Explain recorded mechanism {i}."
+        pending = prepare_architecture_inquiry(store, focused)
+        complete_architecture_inquiry(store, packet(pending, _result([])))
+
+    comparison = dict(whole, operation="compare",
+                      author_text="Compare the two whole designs. Keep both if their merits conflict.")
+    pending = prepare_architecture_inquiry(store, comparison)
+    user = json.loads(pending["request"]["user"])
+    assert user["graph_intent"]["scope"] == "whole_architecture"
+    assert user["story_vision"] == next(item.content for item in store.load().items if item.id == "story-vision")
+    assert user["working_candidate"] == before["candidate"]
+    earlier, = user["prior_exchanges"]
+    assert earlier["request_sha256"] == first["request"]["request_sha256"]
+    assert earlier["scope"] == "whole_architecture"
+    assert [row["description"] for row in earlier["hypotheses"]] == [row["description"] for row in _pair()]
+    assert "may return no new hypotheses" in pending["request"]["system"]
+    compared = complete_architecture_inquiry(store, packet(pending, _result(
+        [], analysis="The two designs can remain separate because they serve different purposes."
+    )))
+    assert compared["result"]["hypotheses"] == []
+    assert project_architecture(store) == before
+
+    # A constructive comparison can alternatively propose a genuinely new construction.
+    next_compare = dict(comparison, author_text="Could their merits coexist without forcing a resolution?")
+    pending = prepare_architecture_inquiry(store, next_compare)
+    composed = _hypothesis(
+        "Voluntary restoration", "character_agency",
+        "Discovery makes an informed choice to restore knowledge possible; accepting it is not required for comfort."
+    )
+    answer = complete_architecture_inquiry(store, packet(pending, _result([composed])))
+    assert answer["result"]["intent"]["scope"] == "whole_architecture"
+    assert project_architecture(store) == before
+    revision = prepare_architecture(
+        store, "Develop voluntary restoration provisionally.",
+        selected_alternative={"inquiry_request_sha256": answer["request_sha256"], "hypothesis_id": "h1"},
+    )
+    selected = json.loads(revision["request"]["user"])["selected_creative_alternative"]
+    assert selected["operation"] == "compare"
+    assert selected["inquiry_scope"] == "whole_architecture"
+    assert selected["description"] == composed["description"]
+    assert project_architecture(store)["candidate"] == before["candidate"]
+
+
+def test_cli_requires_explicit_whole_architecture_scope(tmp_path, capsys):
+    from auteur.beginner.studio_architecture_inquiry import main as inquiry_main
+
+    seeded_store(tmp_path)
+    question = tmp_path / "question.txt"
+    question.write_text("Compare whole designs.", encoding="utf-8")
+    args = ["--project", str(tmp_path), "--canvas", "story-one", "prepare",
+            "--op", "compare", "--text-file", str(question)]
+    with pytest.raises(SystemExit) as missing:
+        inquiry_main(args)
+    assert missing.value.code == 2
+    with pytest.raises(SystemExit) as conflict:
+        inquiry_main(args + ["--whole-architecture", "--anchor", "node:wonder-engine"])
+    assert conflict.value.code == 2
+    capsys.readouterr()
+    assert inquiry_main(args + ["--whole-architecture"]) == 0
+    prepared = json.loads(capsys.readouterr().out)
+    assert json.loads(prepared["request"]["user"])["graph_intent"]["scope"] == "whole_architecture"

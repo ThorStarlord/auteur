@@ -301,3 +301,41 @@ def test_the_instruction_states_the_limits_the_model_enforces():
             "title": "t", "possibility": "x" * (POSSIBILITY_LIMIT + 1), "significance": "s",
             "questions": ["q-a", "q-b"], "evidence": [{"ref_kind": "node", "ref_id": "n", "note": "n"}],
             "basis": "grounded", "next_investigation": "n"})
+
+
+def test_selected_discovery_inquiry_carries_question_history_into_realization(project):
+    from auteur.beginner.studio_realization import complete_realization, prepare_realization
+
+    store = store_for(project)
+    before = json.dumps(_candidate(store)["candidate"], sort_keys=True)
+    complete(store, prepare(store), answer([possibility(_candidate(store)["candidate"], [Q_A, Q_B])]))
+    origin = {"request_sha256": only_discovery(store)["request_sha256"], "possibility_id": "p1"}
+    pending = prepare_architecture_inquiry(store, {
+        "version": 1, "canvas_id": store.canvas_id, "operation": "compare", "target": "current",
+        "expected_candidate_request_sha256": _candidate(store)["request_sha256"],
+        "anchors": [{"kind": "question", "id": Q_A}, {"kind": "question", "id": Q_B}],
+        "author_text": "Does the count bind, or should it remain a way to recognize contributions?",
+        "from_discovery": origin,
+    })
+    response = build_host_agent_response(HostAgentRequest(**pending["request"]), json.dumps({
+        "schema_version": 1, "analysis": "Binding the count is not the same as recognizing the work.",
+        "hypotheses": [{"title": "A nonbinding count", "description": "Record the hours without imposing a debt."}],
+    }), runtime="discovery-realization-test")
+    complete_architecture_inquiry(store, response.model_dump())
+    ref = pending["request"]["request_sha256"] + "#h1"
+    realization = prepare_realization(store, ["eng_ledger"], inquiry_refs=[ref])
+    context = json.loads(realization["request"]["user"])["source"]["creative_context"]
+    (row,) = context["sources"]
+    assert row["from_discovery_as_read"]["request_sha256"] == origin["request_sha256"]
+    assert row["from_discovery_as_read"]["possibility_id"] == origin["possibility_id"]
+    assert {q["id"] for q in row["deliberation_as_read"]["questions"]} == {Q_A, Q_B}
+    reply = build_host_agent_response(HostAgentRequest(**realization["request"]), json.dumps({
+        "schema_version": 2, "summary": "Provisional scene.",
+        "elements": [{"id": "scene-count", "kind": "scene", "title": "Hours without a debt",
+                      "description": "The keeper recognizes work but does not impose a return obligation.",
+                      "architecture_refs": ["eng_ledger"], "context_refs": [row["ref"]]}],
+    }), runtime="discovery-realization-test")
+    ready = complete_realization(store, reply.model_dump())
+    assert ready["status"] == "ready"
+    assert json.dumps(_candidate(store)["candidate"], sort_keys=True) == before
+    assert only_discovery(store)["possibilities"][0]["applied"] is False

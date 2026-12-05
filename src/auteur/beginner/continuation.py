@@ -306,6 +306,9 @@ def _structure_divergences(
 def build_contextual_chapter_plan(
     project_root: Path,
     chapter_index: int,
+    *,
+    selected_expression_refs: list[str] | tuple[str, ...] = (),
+    artistic_goal: str | None = None,
 ) -> ContextualChapterPlan:
     """Build Chapter N planning context without mutating Structure or canon."""
     if chapter_index < 1:
@@ -362,6 +365,8 @@ def build_contextual_chapter_plan(
         ],
         structure_refs=context["whole_story_structure"],
         accepted_expressions=accepted_expressions,
+        selected_expression_refs=selected_expression_refs,
+        artistic_goal=artistic_goal,
         pending_updates=[
             item.model_dump(mode="json") for item in orientation.pending_updates
         ],

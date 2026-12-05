@@ -180,3 +180,55 @@ def test_draft_chapter_forwards_author_context_to_llm(tmp_path):
     assert prose == "The chapter prose."
     assert "AUTHOR CONTEXT — PROVENANCE PRESERVED" in client.calls[0].user
     assert "pump disaster was already prevented" in client.calls[0].user
+
+def test_artistic_aim_is_optional_planning_guidance_in_bard_rewrite(tmp_path):
+    blueprint = StoryBlueprint.from_yaml(SAMPLE_YAML)
+    bible = StoryBible(tmp_path / "b.json")
+    context = {
+        "schema": "beginner_author_context_v1",
+        "current_plan": {"authority": "planning_context"},
+        "accepted_expression": [{
+            "source_ref": "chapters/01/final.md",
+            "text": "Two taps, a pause, then one.",
+            "authority": "accepted_expression",
+        }],
+    }
+    args = dict(
+        outline=OUTLINE, bible=bible, blueprint=blueprint, chapter_index=6,
+        prior_draft="The previous draft.", findings=[],
+    )
+    system, baseline = render_bard_prompt(**args, author_context=context)
+    assert "current_plan.artistic_goal" not in baseline
+    aimed = {**context, "current_plan": {
+        **context["current_plan"], "artistic_goal": "Make the recognition tender and uncanny."
+    }}
+    revised_system, revised = render_bard_prompt(**args, author_context=aimed)
+    assert revised_system == system
+    assert "Make the recognition tender and uncanny." in revised
+    assert "Two taps, a pause, then one." in revised
+    assert "not an accepted story fact or permission to change the outline" in revised
+    assert "Do not invent missing prior events" in revised
+    assert "REWRITE TASK" in revised
+
+
+def test_bard_artistic_revision_is_not_a_critic_rejection(tmp_path):
+    blueprint = StoryBlueprint.from_yaml(SAMPLE_YAML)
+    bible = StoryBible(tmp_path / "b.json")
+    context = {
+        "current_plan": {"authority": "planning_context", "artistic_goal": "Make the welcome tender."},
+        "working_revision_source": {"authority": "working_noncanonical", "draft_version": 1},
+    }
+    args = dict(
+        outline=OUTLINE, bible=bible, blueprint=blueprint, chapter_index=1,
+        prior_draft="The original Working prose.", findings=None,
+        author_context=context,
+    )
+    _, ordinary = render_bard_prompt(**args)
+    _, revision = render_bard_prompt(**args, artistic_revision=True)
+    assert "REWRITE TASK" not in ordinary
+    assert "REWRITE TASK — ARTISTIC REVISION" in revision
+    assert "The original Working prose." in revision
+    assert "Make the welcome tender." in revision
+    assert "It is not accepted Expression" in revision
+    assert "Your previous draft was rejected" not in revision
+    assert "### CRITIC FINDINGS" not in revision

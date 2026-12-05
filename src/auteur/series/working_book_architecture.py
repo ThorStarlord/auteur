@@ -939,8 +939,8 @@ def _prepare_develop(
             "series_request_sha256": series["request_sha256"],
             "source_sha256": _digest(source),
             "freshness_format": 1,
-            # Version 2 of the develop instruction (2026-11-28). Requests from before it carry no such key.
-            "develop_instruction": 2,
+            # Historical requests retain their own instruction and settings.
+            "develop_instruction": 3,
         }
         if proposals:
             settings["series_proposals"] = sorted(proposals)
@@ -1013,6 +1013,77 @@ def _prior_changed(store: CanvasStore, settings: dict) -> list[int]:
         if record is None or record["content_sha256"] != sha:
             changed.append(int(key))
     return changed
+
+
+def realization_book_elements(store: CanvasStore, refs: tuple[str, ...]) -> list[dict]:
+    """Resolve selected accepted working elements, not realized facts or author source.
+
+    Unlike the predecessor packet, this projection is element-selected. Include the
+    recorded identity and direct refs; do not infer transitive authority from them.
+    """
+    records: dict[int, tuple[dict, dict[str, BookElement]]] = {}
+    rows: list[dict] = []
+    if len(refs) != len(set(refs)):
+        raise ValueError("realization Book element references must be distinct")
+    for ref in sorted(refs):
+        match = re.fullmatch(r"book-([1-9][0-9]*)#([a-z][a-z0-9_-]{0,79})", ref)
+        if not match:
+            raise ValueError(f"{ref!r} is not a Book element reference")
+        number = int(match[1])
+        _check_number(number)
+        if number not in records:
+            record = _read(_book_root(store, number) / "current.json")
+            if record is None:
+                raise ValueError(f"Book {number} has no accepted working record")
+            if _digest(record["artifact"]) != record["content_sha256"]:
+                raise ValueError(f"Book {number} working record does not match its content digest")
+            artifact = WorkingBookArchitecture.model_validate_json(json.dumps(record["artifact"]))
+            if artifact.book_number != number:
+                raise ValueError(f"Book {number} working record has the wrong Book identity")
+            records[number] = (record, {element.id: element for element in _elements(artifact)})
+        record, elements = records[number]
+        element = elements.get(match[2])
+        if element is None:
+            raise ValueError(f"no accepted working Book element {ref}")
+        source_items = {item["id"]: item for item in record.get("source_items", [])}
+        direct_refs = []
+        for source in element.refs:
+            row = source.model_dump(mode="json")
+            if source.kind == "source_item":
+                item = source_items.get(source.id)
+                if item and item.get("source_authority") == "operator_placeholder":
+                    row["recorded_source_authority"] = "operator_construction_placeholder"
+                else:
+                    row["recorded_source_authority"] = "not_classified_here"
+            elif source.kind == "prior_book_element":
+                predecessor, _, _element = source.id.partition("#")
+                number_key = predecessor.removeprefix("book-")
+                pinned = (record.get("prior_books") or {}).get(number_key)
+                if pinned:
+                    row["recorded_predecessor_content_sha256"] = pinned
+            direct_refs.append(row)
+        rows.append({
+            "kind": "book_element", "ref": f"book_element:{ref}", "source_ref": ref,
+            "book_number": number, "revision_number": record.get("revision_number", 0),
+            "request_sha256": record["request_sha256"], "content_sha256": record["content_sha256"],
+            "authority": "accepted_noncanonical_working_record", "realization": "not_realized_prose",
+            "text": element.text, "attribution": element.attribution,
+            "epistemic_status": element.epistemic_status, "legacy_provenance": element.provenance,
+            "direct_refs": direct_refs,
+        })
+    return rows
+
+
+def _inheritance_currentness(store: CanvasStore, record: dict | None) -> dict:
+    """An advisory currentness signal; keep the historical record and its status."""
+    if not record or not record.get("prior_books"):
+        return {}
+    changed = _prior_changed(store, record)
+    return {"inheritance_currentness": {
+        "status": "needs_reconsideration" if changed else "current",
+        "changed_predecessors": changed,
+        "recorded_predecessors": dict(record["prior_books"]),
+    }}
 
 
 def _carried_refs(packet: dict) -> tuple[frozenset[str], frozenset[str], frozenset[str]]:
@@ -1095,6 +1166,7 @@ def book_project(store: CanvasStore, book_number: int) -> dict:
         "pending_request_sha256": pending.request_sha256 if pending is not None else None,
         "review": {key: value for key, value in review.items() if key != "candidate"} if review else None,
         "artifact": record["artifact"] if record else None,
+        **_inheritance_currentness(store, record),
     }
 
 
@@ -1374,6 +1446,7 @@ def book_resume(store: CanvasStore, book_number: int) -> dict:
         "book_number": book_number,
         "authority": "working_noncanonical",
         **_freshness(store, book_number, record),
+        **_inheritance_currentness(store, record),
         "packet": packet,
         "inherited_provenance": _inherited_provenance(
             artifact, (series or {}).get("candidate", {}),
@@ -2630,6 +2703,7 @@ def _prepare_revision(
             "allowed_ids": None if holistic else sorted(target_set | dependents),
             "attempt": _revision_attempt(base, current["request_sha256"]),
             "freshness_format": 2,
+            "revision_instruction": 2,
             **({"requested_question_associations": [
                 {"element_id": row["element_id"], "question_id": row["question_id"]} for row in requested]}
                if requested else {}),
@@ -2824,6 +2898,7 @@ def book_withdraw(store: CanvasStore, book_number: int, element_id: str, rationa
             "allowed_ids": [element_id],
             "attempt": _revision_attempt(base, current["request_sha256"]),
             "freshness_format": 2,
+            "revision_instruction": 2,
         }
         user = json.dumps({
             "schema": REVISION_KIND, "operation": "withdraw", "book_number": book_number,
@@ -3032,8 +3107,8 @@ Preserve the source's causal, motivational and prospective substance; do not com
 
 # Version 2 of the develop instruction (2026-11-28). It states the rules the owner enforces on a first-pass answer, the
 # reference kinds the packet carries, and the honest status of a construction placeholder. Every new develop request
-# records `develop_instruction: 2`.
-_BOOK_SYSTEM = """You are developing ONE Book's working architecture for a long-form Series. Output exactly one JSON object, schema_version 1, and nothing else. This is a noncanonical proposal: never accept, never write prose or chapters, never create character identities, character commitments or relationship states.
+# recorded `develop_instruction: 2`. Keep this text for historical requests.
+_BOOK_SYSTEM_V2 = """You are developing ONE Book's working architecture for a long-form Series. Output exactly one JSON object, schema_version 1, and nothing else. This is a noncanonical proposal: never accept, never write prose or chapters, never create character identities, character commitments or relationship states.
 
 Top level: schema_version, book_number, title, function, inherited, engines, agents, choice, local_resolution, series_consequences, later_possibilities, assumptions, alternatives, unresolved, open_author_decisions, typed_edges.
 Every element: id (lowercase, starts with a letter), attribution, epistemic_status, text (the substance, as long as it needs to be, under 8000 characters), refs, and interpretation only where the element is source-derived.
@@ -3060,7 +3135,7 @@ Every element: id (lowercase, starts with a letter), attribution, epistemic_stat
 Preserve the source's causal, motivational and prospective substance; do not compress it into labels. Do not fabricate attribution, reversal conditions or references to make the object valid. Cite what the source says and mark what it does not say."""
 
 
-_BOOK_REVISION_SYSTEM = """You are revising ONE existing working Book architecture. Output exactly one JSON object with schema_version 1 and nothing else. It is the COMPLETE revised Book object, not a patch. This is a noncanonical working proposal: never accept, never write prose or chapters, never create character identities, character commitments or relationship states.
+_BOOK_REVISION_SYSTEM_V1 = """You are revising ONE existing working Book architecture. Output exactly one JSON object with schema_version 1 and nothing else. It is the COMPLETE revised Book object, not a patch. This is a noncanonical working proposal: never accept, never write prose or chapters, never create character identities, character commitments or relationship states.
 
 Scope. Change only the elements whose ids appear in permitted_ids. Copy every other element exactly as it appears in the baseline (the record you are given in full for scoped elements, and the unchanged_elements manifest for the rest). You may refer to unchanged elements by id in refs. Keep a stable id wherever the same narrative responsibility continues. Introduce a new id only for a genuinely new element, and make it reference a permitted element.
 
@@ -3074,6 +3149,40 @@ Instruction. The instruction is a working revision requested by the operator. Tr
 
 Carried citations. The packet lists the series_proposal, creative_proposal and prior_book_element references this Book was developed from. Cite those kinds only from the lists the packet carries. Keep an existing citation on an element that still engages what it cites; a citation you remove is recorded as released, and you should say in the element's text why it no longer applies. Do not attach a proposal's citation to a new element merely because the two resemble each other.
 """
+
+
+# Version 3 repairs the inherited-source and interpretation omissions observed in PR #660.
+# These instructions do not extend deterministic authority or rebind stored requests.
+_INHERITED_SOURCE_RULE = (
+    "\n- Inherited claims marked derived require a visible source_item from the author's source. "
+    "A series_node, series_proposal, creative_proposal, prior_book_element, book_element, or "
+    "series_question alone is not author source. A source_item marked operator_placeholder "
+    "is not author material even if its id is visible. For inherited material grounded only "
+    "in these working sources, use agent_proposed and retain its references and uncertainty. "
+    "Never cite an unrelated author source merely to satisfy the rule. This rule concerns "
+    "inherited claims; an open_author_decisions item is derived from its exact question binding."
+    "\n- Only a derived element may contain interpretation. Put your contribution to an "
+    "agent_proposed or unattributed element in text; omit interpretation. A creative proposal's "
+    "source.label (including author-fixed) does not adopt the proposal or establish an author fact."
+)
+
+_BOOK_SYSTEM = _BOOK_SYSTEM_V2.replace(
+    "When this element develops it, say in interpretation what this Book makes of it.",
+    "When this element develops it, explain in text what this Book makes of it; "
+    "use interpretation only for a genuinely derived element.",
+).replace(
+    "label your use of it as your own inference or derivation",
+    "label an inherited claim based only on it as agent_proposed",
+) + _INHERITED_SOURCE_RULE
+
+_BOOK_REVISION_SYSTEM = _BOOK_REVISION_SYSTEM_V1 + _INHERITED_SOURCE_RULE + (
+    "\nFor a changed conditional element, cite an assumption or open author decision as "
+    "a book_element ref; keep every unresolved item unresolved. Open author decisions "
+    "are derived and unresolved with their exact question binding, not series_question "
+    "associations. A typed edge targets a Book element or Series node only. "
+    "Unchanged historical elements retain their exact representation."
+)
+
 
 if __name__ == "__main__":
     raise SystemExit(main())

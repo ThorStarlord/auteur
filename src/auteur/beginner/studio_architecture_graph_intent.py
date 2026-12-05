@@ -23,13 +23,13 @@ COLLECTIONS: dict[str, tuple[str,str]] = {
 }
 # These are source-owned schema properties, never virtual component identities.
 FIELDS = {
-    'node':{'id','title','category','summary','scope','parent_id'},
-    'link':{'id','source','target','function'},
+    'node':{'id','title','category','summary','scope','parent_id','genre_contributions','engine_design'},
+    'link':{'id','source','target','function','engine_composition'},
     'genre_interaction':{'id','source_genre_id','target_genre_id','kind','mechanism','risk'},
     'emotion_target':{'id','emotion','role','intended_effect','eliciting_condition','aesthetic_strategy','provenance'},
     'complex_emotion':{'id','title','basic_emotions','context'},
     'genre_contract':{'genre_node_id','role','emotion_target_ids','complex_emotion_ids','trope_functions','narrative_engine','structural_pattern','aesthetic_strategies','payoff_expectations'},
-    'phase':{'id','title','order','scope','genres','genre_activations','reader_experience','aesthetic','narrative_function','transition','parallel_with'},
+    'phase':{'id','title','order','scope','genres','genre_activations','reader_experience','aesthetic','narrative_function','transition','parallel_with','development'},
 }
 REFERENCE_TARGETS = {
     ('node','parent_id'):'node',
@@ -74,15 +74,21 @@ class GraphIntent(BaseModel):
     anchors: list[GraphAnchor] = Field(default_factory=list,max_length=3)
     author_text: str = Field(min_length=1,max_length=4000)
 
+    @property
+    def whole_architecture(self) -> bool:
+        """An explicitly chosen read-only whole scope, never an omitted graph selection."""
+        return (self.target == 'current' and self.operation in ('explore', 'compare')
+                and not self.anchors and 'anchors' in self.model_fields_set)
+
     @model_validator(mode='after')
     def check_intent(self):
         if not self.author_text.strip(): raise ValueError('author_text must not be blank')
-        if not self.anchors and self.target != 'pending_review':
-            raise ValueError('at least one graph anchor is required')
+        if not self.anchors and self.target != 'pending_review' and not self.whole_architecture:
+            raise ValueError('at least one graph anchor is required; whole-architecture Explore or Compare uses explicit empty anchors')
         if self.operation == 'connect_to_ask' and len(self.anchors) != 2:
             raise ValueError('connect_to_ask requires exactly two anchors')
-        if self.operation == 'compare' and len(self.anchors) < 2:
-            raise ValueError('compare requires at least two anchors')
+        if self.operation == 'compare' and len(self.anchors) < 2 and not self.whole_architecture:
+            raise ValueError('compare requires at least two anchors or explicit whole-architecture scope')
         identifiers=[(a.kind,a.id,a.field,a.index,
             (a.reference.field,a.reference.target_kind,a.reference.target_id) if a.reference else None)
             for a in self.anchors]
@@ -232,7 +238,10 @@ def resolve_graph_intent(candidate:dict,actual_candidate_request_sha256:str,inte
         raise ValueError('current candidate request SHA mismatch')
     if candidate.get('schema_version')!=2:raise ValueError('ArchitectureCandidate v2 required')
     anchors=resolve_anchors(candidate,intent.anchors)
-    return dict(version=1,target=intent.target,operation=intent.operation,canvas_id=intent.canvas_id,
+    resolved = dict(version=1,target=intent.target,operation=intent.operation,canvas_id=intent.canvas_id,
         expected_candidate_request_sha256=intent.expected_candidate_request_sha256,
         author_text=intent.author_text,anchors=anchors,
         recorded_relations=_recorded_relations(candidate,anchors),between=_between(candidate,anchors))
+    if intent.whole_architecture:
+        resolved['scope'] = 'whole_architecture'
+    return resolved
