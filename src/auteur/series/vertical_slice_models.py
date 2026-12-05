@@ -24,7 +24,13 @@ class ArtifactRef(BaseModel):
 class AcceptedBookExpressionRef(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
-    book_number: int = Field(ge=1)
+    book_number: int = Field(
+        ge=1,
+        description=(
+            "Author-declared Series Book association for this project-local "
+            "Book Expression; BookAcceptanceStore does not infer a Series number."
+        ),
+    )
     book_id: str = Field(min_length=1)
     revision: int = Field(ge=1)
     expression_id: str = Field(min_length=1)

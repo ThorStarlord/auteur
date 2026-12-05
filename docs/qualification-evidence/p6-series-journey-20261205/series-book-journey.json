@@ -137,8 +137,9 @@
     "This is one agent-authored disposable journey, not C9 or M5 qualification.",
     "Book 2 has an accepted Book Direction but no Book 2 Structure, Chapters, prose or Expression acceptance.",
     "The repeated Book 2 context classified Tavi's earlier reading-practice fact as dormant because the planning intent did not select that fact; it remains a visible author choice and was not silently promoted.",
+    "The Series Book number on a Book Expression source is an explicit author-declared association; BookAcceptanceStore has only a project-local Book ID and does not provide a Series-number crosswalk. This journey used a known Book 1 project and displayed both identifiers before acceptance.",
     "Human usability and browser integration were not exercised.",
     "The existing core workflow next/status surfaces still describe the copied Book 1 project and do not surface the accepted Book 2 Series Direction."
   ],
-  "claim_ceiling": "A source-qualified, owner-mediated Book 1 to Book 2 Series planning and direction journey was exercised on a disposable project. This advances C9/P6 but does not complete C9, M5, C11, or M6."
+  "claim_ceiling": "An owner-mediated Series outcome was pinned to the exact current accepted Book Expression pointer and immutable revision, with its Series Book number declared by the candidate; a subsequent Book 2 planning and direction journey was exercised on a disposable project. This advances C9/P6 but does not complete C9, M5, Book 2 literary realization, C11, or M6."
 }

@@ -198,6 +198,12 @@ def test_series_outcome_pins_and_displays_actual_accepted_book_source(
     )
     proposal_output = capsys.readouterr().out
     assert "Candidate ID: mara-keeps-ledger-and-repairs-tower" in proposal_output
+    assert (
+        "Declared Series Book 1 Book Expression source: project Book book_01, "
+        "book_01:accepted_v002"
+    ) in proposal_output
+    assert pointer["acceptance_id"] in proposal_output
+    assert pointer["content_hash"] in proposal_output
     proposed = service.store.load_realization_candidate(
         "mara-keeps-ledger-and-repairs-tower"
     )
@@ -236,6 +242,8 @@ def test_series_outcome_pins_and_displays_actual_accepted_book_source(
     )
     facts = capsys.readouterr().out
     assert "mara-keeps-ledger" in facts
+    assert "Book Expression source declared for Series Book 1" in facts
+    assert "project Book ID book_01" in facts
     assert pointer["accepted_book_expression_id"] in facts
     assert pointer["acceptance_id"] in facts
     assert pointer["content_hash"] in facts
@@ -308,4 +316,84 @@ def test_series_outcome_refuses_a_book_source_that_changed_after_proposal(
         service.accept_realization(
             candidate.candidate_id, accepted_by="simulated-author"
         )
+    assert service.store.load_accepted_realization_bundles() == []
+
+
+def test_cli_shows_author_declared_series_number_beside_project_book_id(
+    tmp_path: Path, capsys
+) -> None:
+    project = tmp_path / "project"
+    _accept_book_expression(
+        project,
+        draft_title="The Lantern at Low Water",
+        accepted_title="The Beacon's Ledger",
+    )
+    service, _book_one_source = _prepare_series_book_one(
+        project, "The Beacon's Ledger"
+    )
+    book_one = service.load_accepted_book_direction(1)
+    assert book_one is not None
+    book_two_direction = BookDirection(
+        book_number=2,
+        identity=book_one.direction.identity.model_copy(
+            update={"title": "A New Harbor Story"}
+        ),
+        series_commitment_ids=["public-safety"],
+    )
+    book_two_proposal = service.propose_book_direction(book_two_direction)
+    service.accept_book_direction(
+        book_two_proposal.proposal_id, accepted_by="simulated-author"
+    )
+    book_two_metadata = service.load_book_direction_metadata(2)
+    assert book_two_metadata is not None
+    candidate = RealizationCandidate(
+        candidate_id="book-two-project-local-source-declaration",
+        book_number=2,
+        summary="A bounded later-Book outcome candidate.",
+        transitions=[
+            StateTransition(
+                transition_id="book-two-rescue",
+                subject="rescue-crew",
+                attribute="outcome",
+                after="candidate remains unaccepted",
+                explanation="The source display is checked before acceptance.",
+            )
+        ],
+        source_refs=[
+            ArtifactRef(
+                artifact_id="book-2-direction",
+                revision=book_two_metadata.revision,
+            )
+        ],
+    )
+    input_path = tmp_path / "book-two-outcome.yaml"
+    input_path.write_text(
+        yaml.safe_dump(
+            candidate.model_dump(
+                mode="json", exclude={"source_book_expression"}
+            ),
+            sort_keys=False,
+        ),
+        encoding="utf-8",
+    )
+
+    assert (
+        main(
+            [
+                "series",
+                "journey",
+                "propose-outcome",
+                str(project),
+                "--input",
+                str(input_path),
+                "--use-current-book-expression",
+            ]
+        )
+        == 0
+    )
+    output = capsys.readouterr().out
+    assert (
+        "Declared Series Book 2 Book Expression source: project Book book_01, "
+        "book_01:accepted_v002"
+    ) in output
     assert service.store.load_accepted_realization_bundles() == []

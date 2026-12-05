@@ -92,8 +92,9 @@ def format_accepted_facts(
             status = source_status_by_realization.get(bundle.artifact_id)
             lines.extend(
                 [
-                    f"Book Expression source: {source.expression_id} "
-                    f"(Book {source.book_number}, revision {source.revision})",
+                    f"Book Expression source declared for Series Book "
+                    f"{source.book_number}: {source.expression_id} "
+                    f"(project Book ID {source.book_id}, revision {source.revision})",
                     f"  Acceptance: {source.acceptance_id}",
                     f"  Content hash: {source.content_hash}",
                     "  Currentness: "

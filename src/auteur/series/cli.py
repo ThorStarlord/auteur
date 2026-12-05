@@ -158,7 +158,10 @@ def register_series_subcommands(sub) -> None:
     p.add_argument(
         "--use-current-book-expression",
         action="store_true",
-        help="Pin the current accepted Book Expression as this outcome's source.",
+        help=(
+            "Declare the current project Book Expression as this Series Book's "
+            "source; the Series Book number comes from the candidate."
+        ),
     )
 
     p = journey_commands.add_parser(
@@ -381,9 +384,11 @@ def handle_series_journey_command(args) -> int:
             if candidate.source_book_expression is not None:
                 source = candidate.source_book_expression
                 print(
-                    "Book Expression source: "
+                    f"Declared Series Book {source.book_number} Book Expression "
+                    f"source: project Book {source.book_id}, "
                     f"{source.expression_id} (revision {source.revision}, "
-                    f"acceptance {source.acceptance_id})"
+                    f"acceptance {source.acceptance_id}, "
+                    f"{source.content_hash})"
                 )
             return 0
 

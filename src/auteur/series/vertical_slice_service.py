@@ -257,6 +257,13 @@ class SeriesVerticalSliceService:
     def current_accepted_book_expression_ref(
         self, book_number: int
     ) -> AcceptedBookExpressionRef:
+        """Bind the current project Book Expression to an explicit Series number.
+
+        BookAcceptanceStore has a project-local Book ID but no Series mapping.
+        The caller supplies that association through ``book_number``; this
+        method verifies the exact accepted pointer and immutable revision, not
+        the author's cross-project Series-to-Book mapping.
+        """
         from auteur.expression.book_acceptance import BookAcceptanceStore
 
         acceptance_store = BookAcceptanceStore(self.store.project_root)
