@@ -12,6 +12,8 @@ This document keeps promising directions for evolving Auteur in one place withou
 
 This file answers **“what directions are worth considering?”** `STATUS.md`, approved issues, bounded plans, and qualification records answer **“what are we actually building now?”**
 
+**Cumulative product construction:** the [Integrated Product Construction and Convergence Roadmap](product/auteur-product-convergence-roadmap.md) defines the owner-endorsed bounded narrative atelier target, its functional completeness contract, current-to-target gap map, cumulative product milestones and executable work program. The existing 1.0 support scope remains an intermediate milestone. This document retains its advisory candidate landscape; the convergence roadmap coordinates how selected capabilities accumulate into the intended product. Capability/Experience Frontier selection and ordinary evidence/authority rules remain controlling at each changed boundary.
+
 For UI-specific, **unranked pre-selection exploration**, see the
 [UI Possibility Landscape](research/auteur-ui-possibility-landscape.md).
 It cross-references already-selected, implemented, partial and speculative
@@ -610,6 +612,7 @@ docs/PRD.md                    product contract
 docs/narrative-architecture.md canonical semantic model
 docs/architecture-roadmap.md   architecture integrity / extension history
 docs/product-evolution-roadmap.md candidate future directions
+docs/product/auteur-product-convergence-roadmap.md target-to-completion construction
 STATUS.md                      current selected/pending work
 issues + bounded plans         implementation contracts
 qualification / releases       proof and release claims
