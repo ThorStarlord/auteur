@@ -110,7 +110,7 @@ The third movement realizes the prior alternatives rather than leaving them as p
 
 A concrete new literary opportunity arose: the protagonist can experience the place she has learned to use professionally as a passenger rather than an operator. The last crossing has no emergency and need not be a more dangerous version of the first crossing. The experience of the magnificent country changes because her work has changed her relationship to it. The father's simple admiration of the view completes a relationship already established by technical conversation. No authoring rule requires an echo at every culmination; the earlier bell and kettle already completed their particular local returns.
 
-The girl's apprenticeship provides an ordinary desirable consequence of a new road. She is not a device to justify Ines's ambition morally; the surveyor also wants a fine desk, income, beauty, and a career of her own. The uncle's continuing economic interest and the different weather domains allow a meaningful negotiation without turning an affectionate family into an obligatory adversary.
+The girl's apprenticeship provides an ordinary desirable consequence of greater access: her mother and Salma have already funded the costly outward journey, and the new seasonal route makes her return less expensive. She is not a device to justify Ines's ambition morally; the surveyor also wants a fine desk, income, beauty, and a career of her own. The uncle's continuing economic interest and the different weather domains allow a meaningful negotiation without turning an affectionate family into an obligatory adversary.
 
 ### Scope and use
 

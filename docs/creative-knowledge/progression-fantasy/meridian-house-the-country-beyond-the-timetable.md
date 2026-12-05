@@ -50,7 +50,7 @@ She sat in her office with the winter chart spread over the floor. She had grown
 
 Hala arrived in a new coat, carrying a basket of instrument cases.
 
-"I have six orders from Oriel," she said. "Three from the glassworks, two from the northern station and one from a man who wants to put the instrument in a cabinet because he likes the needles."
+"I have six orders from Oriel," she said. "Three from the harbor office, two from the northern station and one from a man who wants to put the instrument in a cabinet because he likes the needles."
 
 "Can you spare the two you brought?"
 
@@ -158,7 +158,7 @@ The morning of the first passenger departure, Ines went aboard as an observer, n
 
 At the entrance to the Blank she recognized the edge of the turning cloud. Davit gave an instruction to the crew. She waited for the ship to climb, and it did.
 
-The girl with the glaze samples was traveling in the front row. She had been visiting her aunt in Kest during the apprenticeship interviews and would return to Oriel for a week before her term began. She carried a folded letter from the glassworks. Ines had not seen the letter, but she had seen the girl's mother in the market, smiling at everybody.
+The girl with the glaze samples was traveling in the front row. Her mother and Salma had shared the cost of the outward ticket on the North Stair so she could attend the apprenticeship interviews in Kest. Now she was returning to Oriel for a week before her term began. She carried a folded letter from the glassworks. Ines had not seen the letter, but she had seen the girl's mother in the market, smiling at everybody.
 
 A child pressed both hands against the window. His sister was trying to explain the clouds to him.
 
@@ -206,7 +206,7 @@ Her father brought her a cup of tea.
 
 She laughed. She thought of the blue channel and the first silver bell, of Davit in his carrier's jacket and Sera's letter, of the young woman who would arrive at the glassworks next week with a book of colored squares.
 
-She wanted to go north someday. She wanted to learn a great many things. But she had an office here, and a ship that would leave in the morning if the air permitted it, and a table at which she could invite her family to dinner.
+She wanted to go north someday. She wanted to learn a great many things. But she had an office here, and a freight ship that would leave in the morning if the air permitted it, and a table at which she could invite her family to dinner.
 
 For a little while she wanted nothing else.
 
