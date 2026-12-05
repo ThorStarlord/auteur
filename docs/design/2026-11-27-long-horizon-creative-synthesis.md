@@ -541,3 +541,19 @@ The integrated creative-development studies (#665–669) exercise a distinction 
 #### 16.4.1 Author-facing artistic aim in the existing Realization controls
 
 Expose the already-defined optional goal in Studio's existing Story Realization tools; this is a text entry, not a graphical source picker or a new creative workflow. The same explicit develop/revise actions send the optional `creative_goal` through the existing prepare endpoint. A blank input omits the field (no aim for independent development, retain the current aim on revision); a nonempty input sends the exact entered text without trimming. A separate explicit release checkbox applies only to revision and sends the empty string. Refuse a simultaneous replacement and release before preparing. Show the current aim from the owning projection, and the proposed retained/replaced/released aim from the review before application, without making it a narrative fact. Clear staged controls after successful preparation only if the author has not changed them during the request; clear the controls and readouts when loading another canvas. Keep the original no-goal payload, explicit request/apply actions, focus, source pinning and noncanonical status. The HTTP owner remains the validation authority. The new served regression covers initial aim, default retention, replacement, release, and a contradictory selection. This is a source construction on the existing draft; browser/runtime qualification is still required.
+
+
+## 17. Accepted Book Expression sources in Series continuity (bounded C9/P6 increment, 2026-12-05)
+
+### 17.1 Observed gap
+
+The Series Vertical Slice currently pins a continuity realization to its accepted Book Direction. It has no typed link to the exact accepted Book Expression owned by Book Reconciliation. A later-Book context can therefore use Series facts that were re-entered from prose, but cannot prove which accepted Book revision supplied them or detect a changed acceptance pointer.
+
+### 17.2 Owner-preserving decision
+
+- Keep `BookAcceptanceStore` authoritative for the accepted Book expression and `SeriesVerticalSliceService` authoritative for explicit acceptance of Series continuity facts. The Series owner may cite the Book source; it must not accept, rewrite, or supersede it.
+- Add an optional typed source reference to a Series Realization candidate and its accepted bundle. It identifies the Series book number, Book ID, accepted revision, expression ID, Book acceptance ID, and accepted content hash.
+- `BookAcceptanceStore` exposes a project-local Book ID, not a Series Book-number mapping. The Series Book number in this reference is therefore an explicit author-declared association from the candidate, not an inferred or independently verified cross-project mapping. Before acceptance, CLI output must show both the declared Series number and the exact project-local Book ID, expression ID, acceptance ID, and content hash.
+- When that reference is present, the Series owner validates it against the current accepted Book pointer and immutable accepted revision before proposal and again before acceptance. Store the exact source reference with the accepted realization. On later inspection, verify that the pinned revision still exists and report whether it is still the current Book acceptance or has become historical; never substitute a newer Book acceptance silently.
+- Keep legacy Series realization candidates without an accepted Book source compatible. They remain Series-owned evidence and are not upgraded to Book-expression provenance.
+- Expose the pinned accepted Book identity and currentness through the existing accepted-facts detail view. No automatic fact extraction, relevance selection, Book acceptance, Identity mutation, Book 2 Direction, or prose acceptance follows from this reference or a Focus decision.
