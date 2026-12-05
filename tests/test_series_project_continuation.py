@@ -15,6 +15,7 @@ from auteur.series.vertical_slice_models import (
 from auteur.series.vertical_slice_service import SeriesVerticalSliceService
 from auteur.status import format_status, gather_status
 from auteur.workflow.engine import WorkflowEngine
+from auteur.workflow.models import AuthorityLevel, WorkflowAction
 
 
 FIXTURE_ROOT = Path(__file__).parent / "fixtures" / "archive_of_lies_vertical_slice"
@@ -203,6 +204,39 @@ def test_workflow_executes_quoted_continuity_review_path(
         "2",
     ]
     assert dispatched["cwd"] == str(project)
+
+
+def test_workflow_preserves_unquoted_windows_absolute_paths(
+    tmp_path: Path,
+    monkeypatch,
+) -> None:
+    project = tmp_path / "project"
+    engine = WorkflowEngine(project)
+    action = WorkflowAction(
+        label="Inspect Series status",
+        command=r"auteur series status --project C:\Users\Admin\Books",
+        authority=AuthorityLevel.READ_ONLY,
+    )
+    dispatched: dict[str, object] = {}
+
+    monkeypatch.setattr("auteur.workflow.engine._find_auteur_command", lambda: "auteur")
+
+    def capture_command(command, **kwargs):
+        dispatched["command"] = command
+        return SimpleNamespace(returncode=0, stdout="", stderr="")
+
+    monkeypatch.setattr("auteur.workflow.engine.subprocess.run", capture_command)
+
+    result = engine.execute(action)
+
+    assert result["executed"] is True
+    assert dispatched["command"] == [
+        "auteur",
+        "series",
+        "status",
+        "--project",
+        "C:/Users/Admin/Books",
+    ]
 
 
 def test_status_does_not_infer_a_later_book_without_author_planning(

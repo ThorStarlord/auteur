@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import shutil
+import re
 import shlex
 import subprocess
 from pathlib import Path
@@ -27,6 +28,21 @@ from auteur.workflow.rules import (
 # Characters that have special meaning in shells and must not appear
 # in command arguments when dispatching via subprocess with a list.
 _SHELL_METACHARACTERS = frozenset(";&|`$(){}[]!#~")
+_WINDOWS_PATH_TOKEN = re.compile(
+    r'''(?<!\S)(?P<quoted>"(?:[A-Za-z]:\\|\\\\)[^"]*"|'(?:[A-Za-z]:\\|\\\\)[^']*')|(?P<bare>(?:[A-Za-z]:\\|\\\\)[^\s]+)'''
+)
+
+
+def _normalize_windows_paths(command: str) -> str:
+    """Protect Windows path separators before POSIX-style CLI tokenization."""
+    def normalize(match: re.Match[str]) -> str:
+        token = match.group("quoted") or match.group("bare")
+        if token[0] in {"'", '"'}:
+            quote = token[0]
+            return quote + token[1:-1].replace("\\", "/") + quote
+        return token.replace("\\", "/")
+
+    return _WINDOWS_PATH_TOKEN.sub(normalize, command)
 
 
 def _find_auteur_command() -> str | None:
@@ -313,7 +329,7 @@ class WorkflowEngine:
 
         # Parse command into structured argument list (no shell=True)
         try:
-            parts = shlex.split(action.command)
+            parts = shlex.split(_normalize_windows_paths(action.command))
         except ValueError as exc:
             return {
                 "action": action.label,
