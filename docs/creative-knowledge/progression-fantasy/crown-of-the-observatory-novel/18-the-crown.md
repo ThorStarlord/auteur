@@ -276,8 +276,6 @@ He remembered watching the inner disciples from the lower canal, with a box of R
 
 He had never held a field like this. Its farthest mark stood beyond the breadth of his pavilion field. Saren had held a greater reach across the lower landing; Tal could shelter a whole coast. Those distances could wait.
 
-He did not care about that distance for the moment.
-
 The thing he had come to the Broken Heaven to do was occurring.
 
 He was doing it.

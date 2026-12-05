@@ -58,7 +58,7 @@ He had felt both things occur, but his recollection of their relation was largel
 
 They looked at the diagram and the reading.
 
-He drew the beginning of the movement, then the steep line in silver's draw. Osa moved the little mark back to the place where Ruan ought to have begun the other adjustment. Ruan stared at the distance between them.
+He drew the beginning of the movement, then the steep line in silver's draw. Osa moved the little mark back to the point where the silver draw began to rise. Ruan stared at the distance between them.
 
 Osa brought the two colored arcs closer together.
 

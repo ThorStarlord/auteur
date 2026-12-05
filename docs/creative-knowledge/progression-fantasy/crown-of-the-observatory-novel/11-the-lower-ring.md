@@ -278,7 +278,7 @@ No one had brought him a reserve vessel. No one had arranged an anchor for him. 
 
 It had been his.
 
-Ruan looked through the shutter. He tried to picture his Jade Rain sphere in the open passage: its edge would scarcely have reached the lift gate. Saren had covered the gate, the shutter, the landing beyond it, and the distance from all of them to the market. And he had bent the field into that shape, as casually as Ren used to turn a piece of glass in his holder.
+Ruan looked through the shutter. He tried to picture his Jade Rain sphere in the open passage. It would have looked very small. Saren had covered the gate, the shutter, the landing beyond it, and the distance from all of them to the market. And he had bent the field into that shape, as casually as Ren used to turn a piece of glass in his holder.
 
 He had never felt the difference so strongly.
 

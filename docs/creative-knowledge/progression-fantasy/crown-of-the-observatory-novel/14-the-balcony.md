@@ -54,11 +54,11 @@ Then Aya asked, "How's your arm?"
 
 "No."
 
-She smiled.
+She raised her eyebrows.
 
 "How remarkable."
 
-He laughed a little.
+He nearly choked on a dumpling.
 
 They ate the rest of their dinner.
 
@@ -392,9 +392,7 @@ He looked at her.
 
 "I think you've got to earn your next expedition first."
 
-He laughed too.
-
-She handed the card back to him.
+He turned the card over. The steward's name was still on it, and the hall record was still incomplete. He slipped it into his pocket.
 
 "And I have to sell my lens."
 
@@ -408,7 +406,7 @@ Ruan had been thinking about kissing Aya for some time.
 
 On the northern deck, when her head rested against his shoulder. In the market, when she caught his sleeve to look at a mark. Once in the doorway of her room when he had stood there for such a ridiculous length of time that she had asked whether he needed a pencil.
 
-He had rather liked the idea of kissing her after the hall. Well, here he was: one bruised arm, one empty reserve, and no triumph to speak of.
+He had rather liked the idea of kissing her after the hall. Well, here he was: one bruised arm, a badly depleted reserve, and no triumph to speak of.
 
 Aya was looking down at the harbor.
 
@@ -420,11 +418,9 @@ She looked at it.
 
 "Nothing."
 
-She smiled.
+She examined his hand as if it were an instrument he had brought to her shop.
 
 "Then you're very odd."
-
-He laughed.
 
 She put her hand over his.
 
@@ -452,7 +448,7 @@ Eventually she sat back.
 
 "Don't get any ideas about that big gallery."
 
-He laughed.
+He had been looking at her mouth.
 
 "Never."
 

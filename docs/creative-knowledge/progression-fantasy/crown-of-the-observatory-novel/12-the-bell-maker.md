@@ -74,7 +74,7 @@ She laughed.
 
 They heard the keeper calling from the door.
 
-"You've got the lens work," said the keeper. "Your father finishes the bracket under his agreement. We'll pay you for the fitting, and the balance when the signal passes. You can have the housing on Thursday, while we've got the temporary lantern."
+"You've got the lens work," said the keeper. "Your father's bracket is under his own agreement. We'll pay you for the fitting, and the balance when the signal passes. You can have the housing during the next repair interval, while we've got the temporary lantern."
 
 Lissa stared at him until her father nudged the terms toward her.
 

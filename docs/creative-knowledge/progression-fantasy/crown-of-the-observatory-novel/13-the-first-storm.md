@@ -248,7 +248,7 @@ She looked at Eri.
 
 Eri brought the measurement record.
 
-Eri put her pencil against the line. "There. All three marks until here. Silver goes in at the first change. Violet lasts a little longer." She moved the pencil to the empty space afterward.
+Eri put her pencil against the line. "There. All three marks until here. Silver contracts at the first change. Violet lasts a little longer." She moved the pencil to the empty space afterward.
 
 Ruan knew what was missing.
 

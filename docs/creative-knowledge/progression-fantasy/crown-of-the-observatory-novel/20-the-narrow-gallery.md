@@ -52,7 +52,7 @@ It remained below the price Doss had authorized.
 
 Aya declined.
 
-"You paid for the viewing and the freight arrangement," she said, putting the advance account between them. "Doss hasn't changed her price. I'll credit the agreed expenses here, and you can bid with everybody else if you want it."
+"Your advance covers the agreed transport and inspection expenses," she said, putting the account between them. "You've had your viewing. Doss hasn't changed her price. I'll reconcile the advance here, and you can bid with everybody else if you want it."
 
 Karel put on his coat.
 
@@ -356,11 +356,11 @@ He was wearing a much better coat than the one he had worn at the northern pool.
 
 "May I have first refusal?"
 
-She laughed.
+She picked up her pencil.
 
 "Ask me when I have one."
 
-He laughed too.
+He bowed, conceding the point.
 
 He bought the little mirror for his sister.
 
@@ -376,7 +376,7 @@ He opened it.
 
 The white tower appeared.
 
-She laughed with delight.
+She reached for it with both hands.
 
 "Oh, it's lovely."
 
@@ -452,7 +452,7 @@ He put his hand in hers.
 
 "Both."
 
-She laughed.
+She looked up at the sign.
 
 "Of course."
 
@@ -500,7 +500,7 @@ Aya turned toward him.
 
 "Both."
 
-She laughed.
+She pulled him toward her by the silver cuff of his coat.
 
 He kissed her.
 

@@ -86,7 +86,7 @@ Ruan was certain the bun in his hand had been more appetizing a moment before.
 
 Ruan swallowed the last bite of his bun.
 
-"I've been working on the little part."
+"For now."
 
 "Good."
 
