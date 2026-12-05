@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 from pydantic import BaseModel, ConfigDict, Field
@@ -117,6 +118,65 @@ class SeriesProductizationService:
 
     def __init__(self, project_root: Path) -> None:
         self.service = SeriesVerticalSliceService(project_root)
+
+    def project_status(self) -> dict[str, object] | None:
+        """Return the current accepted Series Book and its review handoff."""
+        accepted_series = self.service.load_accepted_series_direction()
+        if accepted_series is None:
+            return None
+
+        accepted_root = self.service.store.root / "accepted"
+        book_numbers: set[int] = set()
+        for path in accepted_root.glob("book-*-direction.yaml"):
+            match = re.fullmatch(r"book-(\d+)-direction", path.stem)
+            if match is None:
+                continue
+            book_number = int(match.group(1))
+            if self.service.load_accepted_book_direction(book_number) is not None:
+                book_numbers.add(book_number)
+
+        current_book = None
+        next_action = None
+        next_command = None
+        if book_numbers:
+            book_number = max(book_numbers)
+            accepted_book = self.service.load_accepted_book_direction(book_number)
+            if accepted_book is not None:
+                planning_intent = (
+                    self.service.store.load_book_planning_intent(book_number)
+                    if book_number > 1
+                    else None
+                )
+                freshness = self.service.store.artifact_store.status(
+                    self.service.store.accepted_book_direction_path(book_number),
+                    "book_direction",
+                ).freshness
+                current_book = {
+                    "number": book_number,
+                    "title": accepted_book.direction.identity.title,
+                    "direction": "accepted",
+                    "freshness": freshness,
+                    "planning_intent": (
+                        "present" if planning_intent is not None else "not entered"
+                    ),
+                }
+                if book_number > 1 and planning_intent is not None:
+                    project = self.service.store.project_root.resolve().as_posix()
+                    next_action = f"Review Series continuity for Book {book_number}"
+                    command_path = f'"{project}"' if any(
+                        character.isspace() for character in project
+                    ) else project
+                    next_command = (
+                        "auteur series review "
+                        f"{command_path} --book {book_number}"
+                    )
+
+        return {
+            "title": accepted_series.direction.title,
+            "current_book": current_book,
+            "next_action": next_action,
+            "next_command": next_command,
+        }
 
     def build_global_map(self, horizon: int):
         """Build the disposable Map from the current accepted project state."""

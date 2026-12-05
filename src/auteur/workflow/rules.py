@@ -31,10 +31,14 @@ STAGE_ORDER = [
 _STAGE_INDEX = {s: i for i, s in enumerate(STAGE_ORDER)}
 
 
-def detect_stages(project_root: Path) -> list[StageProgress]:
+def detect_stages(
+    project_root: Path,
+    *,
+    status: dict[str, Any] | None = None,
+) -> list[StageProgress]:
     """Detect completeness for each workflow stage. Read-only."""
     root = Path(project_root)
-    status = gather_status(root)
+    status = status if status is not None else gather_status(root)
     blocks = status.get("blocks", [])
 
     identity_paths = [
@@ -335,6 +339,11 @@ def recommend_actions(
     impact_actions = _recommend_impact_actions(project_root)
     actions.extend(impact_actions)
 
+    # Keep the accepted Series Book continuation visible beside Book-level
+    # workflow recommendations.
+    series_continuation = _recommend_series_continuation_actions(status)
+    actions.extend(series_continuation)
+
     # Generate series-aware actions when a series identity exists
     series_actions = _recommend_series_actions(project_root)
     actions.extend(series_actions)
@@ -488,6 +497,41 @@ def recommend_actions(
         ))
 
     return actions
+
+
+def _recommend_series_continuation_actions(
+    status: dict[str, Any] | None,
+) -> list[WorkflowAction]:
+    """Expose an available accepted-Series continuity review in the workflow."""
+    series = status.get("series") if isinstance(status, dict) else None
+    if not isinstance(series, dict):
+        return []
+    command = series.get("next_command")
+    label = series.get("next_action")
+    current_book = series.get("current_book")
+    if (
+        not isinstance(command, str)
+        or not command
+        or not isinstance(label, str)
+        or not isinstance(current_book, dict)
+    ):
+        return []
+    book_number = current_book.get("number")
+    if not isinstance(book_number, int):
+        return []
+    return [
+        WorkflowAction(
+            label=label,
+            command=command,
+            authority=AuthorityLevel.DERIVED_ARTIFACT,
+            description=(
+                f"An accepted Book {book_number} Direction and explicit planning "
+                "intent are available. Review continuity against accepted history "
+                "before continuing Book construction; this does not accept or "
+                "change story canon."
+            ),
+        )
+    ]
 
 
 def _recommend_lifecycle_actions(lifecycle: dict[str, Any] | None) -> list[WorkflowAction]:

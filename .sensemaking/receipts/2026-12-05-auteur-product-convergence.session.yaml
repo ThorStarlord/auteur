@@ -3,7 +3,7 @@ schema_version: 1
 session_ref: 2026-12-05-auteur-product-convergence
 state: in_progress
 created_at: "2026-12-05T18:02:43Z"
-updated_at: "2026-12-05T18:55:00Z"
+updated_at: "2026-12-05T19:25:40Z"
 target_repository: ThorStarlord/auteur
 source_identity:
   start_ref: 10d3df01c307a56611d05a4ff6102ab935c3e4c4
@@ -40,16 +40,24 @@ responsibilities:
   - id: R-2
     responsibility: Reconcile the Series continuation with the ordinary author workflow entry
     capability: ordinary_coding under the portable construction loop
-    status: in_progress
-    reason: On the exercised project, workflow next/status still described Book 1 and did not expose the accepted Book 2 Series Direction or its next action, leaving the Series journey separate from the common entry surfaces.
-    artifact_refs: [STATUS.md, docs/qualification-evidence/p6-series-journey-20261205/series-book-journey.json, src/auteur/series/cli.py]
-    validation: []
+    status: completed
+    reason: The current Series Direction and accepted Book Direction now appear in project status, and workflow next returns the existing Book continuity review when explicit later-Book planning intent is present. A source-executed review on the disposable P6 project was current and warning-free; the Series and Book acceptance owners remain unchanged.
+    artifact_refs: [STATUS.md, docs/qualification-evidence/p6-series-journey-20261205/series-book-journey.json, src/auteur/series/productization.py, src/auteur/status.py, src/auteur/workflow/rules.py, src/auteur/workflow/engine.py, tests/test_series_project_continuation.py]
+    validation:
+      - command: PYTHONPATH=src py -3.14 -m pytest tests/test_series_project_continuation.py tests/test_workflow_cli.py tests/test_workflow_engine.py tests/test_status_publication_projection.py tests/test_author_golden_path.py tests/test_lifecycle_workflow.py -q
+        result: PASS
+      - command: py -3.14 -m ruff check on changed Series, status, workflow, and focused test files
+        result: PASS
+      - command: Source-executed status --json, workflow next --json, and series review on the retained disposable P6 project
+        result: PASS; Book 2 continuation surfaced and review returned current / no warnings
+      - command: Two Series productization formatter tests on exact pre-change main 676c535b
+        result: KNOWN BASELINE FAILURE; same heading/wording expectation failures reproduced before this change; formatter implementation is unchanged
 findings:
   - id: F-1
-    statement: The Book 1 to Book 2 Series path is usable through separate owners and commands, but the ordinary workflow next/status surface remains on the copied Book 1 project and does not make the accepted Book 2 continuation reachable.
+    statement: The Book 1 to Book 2 Series path was separate from ordinary workflow next/status on baseline; the current candidate exposes its accepted Book Direction and a source-grounded continuity-review action while leaving construction in its existing owner.
     epistemic_status: OBSERVED
     evidence_refs: [docs/qualification-evidence/p6-series-journey-20261205/series-book-journey.json]
-    disposition: handed_off
+    disposition: implemented_in_candidate
   - id: F-2
     statement: The selected Book 2 intent referenced Lysa's public-evidence fact and Noll's clean-chart obligation; Tavi's earlier reading-practice fact remained dormant, and the review displayed that classification.
     epistemic_status: OBSERVED
@@ -65,9 +73,9 @@ stop:
   disposition: IN_PROGRESS
   reason: The bounded C9/P6 journey is retained; ordinary author-workflow integration is the next selected responsibility.
 next:
-  warranted_responsibility: Add a source-grounded Series continuation handoff to the common workflow next/status path while preserving current Book and Series acceptance owners.
+  warranted_responsibility: Exercise the owner-selected live Studio journey from one Story Vision through an actual host-agent Architecture response, natural-language revision, refreshed projections, and fresh-process recovery.
   blocked_on: []
-persistence: working_tree_only
-claim_ceiling: One source-qualified, owner-mediated Book 1 to Book 2 Series planning and direction journey was exercised on a disposable project. It does not establish complete C9/M5, Book 2 literary realization, C11, M6, human usability, or release qualification.
+persistence: committed
+claim_ceiling: One source-qualified, owner-mediated Book 1 to Book 2 Series planning and direction journey was exercised on a disposable project, and the common CLI surfaces now expose that Book 2 continuity review. It does not establish complete C9/M5, Book 2 literary realization, a live host-agent Studio journey, complete C11, M6, human usability, or release qualification.
 action_authorized_by_receipt: false
 immutable: false

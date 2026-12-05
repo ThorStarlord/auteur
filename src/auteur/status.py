@@ -573,6 +573,16 @@ def gather_status(project_root: Path) -> dict[str, Any]:
         "complete": publication_status == "published",
         "detail": publication_detail,
     }
+    # Accepted Series work is a separate scope from this project's Book.
+    # Project its current direction and an existing-owner review handoff
+    # without changing either lifecycle.
+    try:
+        from auteur.series.productization import SeriesProductizationService
+
+        series = SeriesProductizationService(root).project_status()
+    except Exception as exc:
+        series = {"status": "unavailable", "error": str(exc)}
+
     # Find current stage
     current = "publishing"
     for sk in ["identity","structure","realization","drafting","reasoning","reconciliation","acceptance","assembly","publishing"]:
@@ -582,6 +592,8 @@ def gather_status(project_root: Path) -> dict[str, Any]:
 
     # Suggested command
     suggested = _suggest_command(root)
+    if series and series.get("next_command"):
+        suggested = str(series["next_command"])
 
     # Freshness overview
     stale_items = [b["artifact"] for b in blocks if b.get("severity") == "warning"]
@@ -596,6 +608,7 @@ def gather_status(project_root: Path) -> dict[str, Any]:
         "current_stage": current,
         "chapters": chapters,
         "book": book,
+        "series": series,
         "reconciliation": reconciliation,
         "lifecycle": lifecycle_data,
         "commitment": commitment_data,
@@ -683,6 +696,29 @@ def format_status(status: dict[str, Any], verbose: bool = False) -> str:
     lines.append(f"  Acceptances: {book.get('acceptances', 0)}")
     if book.get("completions"):
         lines.append(f"  Completions: {book.get('completions', 0)}")
+
+    series = status.get("series")
+    if series:
+        lines.append(f"\nSeries: {series.get('title', 'status unavailable')}")
+        current_book = series.get("current_book")
+        if isinstance(current_book, dict):
+            lines.append(
+                "  Current Book: "
+                f"{current_book['number']} — {current_book['title']} "
+                f"(accepted direction, {current_book.get('freshness', 'unknown')})"
+            )
+            if current_book.get("planning_intent") == "present":
+                lines.append("  Planning intent: present")
+        elif series.get("status") == "unavailable":
+            lines.append("  Status: unavailable")
+        else:
+            lines.append("  No accepted Book Direction yet")
+        if series.get("next_action"):
+            lines.append(f"  Next: {series['next_action']}")
+        if series.get("next_command"):
+            lines.append(f"  {series['next_command']}")
+        if series.get("error"):
+            lines.append(f"  Detail: {series['error']}")
 
     # Reconciliation
     recon = status.get("reconciliation", {})
