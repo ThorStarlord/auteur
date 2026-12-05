@@ -231,6 +231,12 @@ Recover the working Architecture, question history, relevant Book or realization
 
 These are not mandatory phases, a numeric selection rule or a persisted routing schema. A no-op, useful independence, unresolved author choice, or decision to keep a discovery local is a valid outcome. Do not generate a new question or association solely to fit an operation.
 
+### Artistic realization of an established design
+
+If the design is already suitable but the scene feels procedural, emotionally thin, interchangeable or aesthetically undifferentiated, consult the [paired-manuscript craft reference](../creative-knowledge/progression-fantasy/artistic-realization-and-revision.md) selectively. Recover the actual passage, chosen POV, artistic intention and relevant earlier occurrences or established facts. Decide whether the problem is the governing mechanism, a missing concrete scene, the presentation of an existing event, or unavailable source context. Try a concrete alternative that preserves the intended events and conditions where possible; distinguish a changed artistic presentation from a proposed new event, motive or commitment. Do not make every detail a clue, force ambivalence into a triumphant scene, or treat compression as a universal improvement.
+
+Use existing Realization focus and anchors when the mechanism or intended experience remains abstract. If the event is already concretely established, a prose/Expression revision may be the appropriate responsibility instead; preserve accepted sources and route changed event or structure claims through the existing review boundaries. A Realization JSON sketch, abbreviated working item, or source fingerprint is not a full manuscript. If an owner-prepared request omits a passage needed for a longitudinal payoff, identify the concrete missing source and artistic consequence; do not invent accepted history or report direct contextual construction as native generation. No new mandatory phase or automatic prompt addition.
+
 ### Transfer using existing owner APIs rather than textual imitation
 
 The browser's discovery-to-deliberation-to-revision path has previously been exercised. The following call shapes are for an active coding agent with an existing CanvasStore on the correct project; they are not claims that the current document executed the calls. For exact arguments inspect the owner source and the request it prepares. Some operations are exposed through the Python owner rather than the CLI flags above.
