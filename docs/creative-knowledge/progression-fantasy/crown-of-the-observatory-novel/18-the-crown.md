@@ -276,7 +276,7 @@ He remembered the places in which he had practiced his first small operation. Th
 
 He remembered Mei's face when she had looked at the result.
 
-The field around him was greater than the field he had held at the pavilion under its own particular test. It was a different sky and a different undertaking, and the distance from its boundary to the place where he stood was still not the distance across the eastern court in the engraving of Jun Saren.
+The farthest mark lay beyond the breadth he had held at the pavilion. The storm made this an altogether different undertaking. The distance from the boundary to the place where he stood was still not the distance across the eastern court in the engraving of Jun Saren.
 
 He did not care about that distance for the moment.
 

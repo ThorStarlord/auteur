@@ -200,7 +200,7 @@ The lamp seemed to move upward, along with the red roofs and the white stone hou
 
 Ruan looked for the tower.
 
-There it was, dark against the pale morning sphere.
+There it was, dark beneath the pale sphere.
 
 He watched it for as long as he could.
 
@@ -222,7 +222,7 @@ He read his name once more.
 
 The voyage south took ten days.
 
-At the northern pool, the woman who had sold Ruan the uncertified spiral vial was still in the market. He went to look at the vials again. There was a new one with a remarkably beautiful red signature, and he could not find any better documentation of its origin.
+At the northern pool, the man who had offered Ruan the uncertified spiral vial was still in the market. He went to look at the vials again. There was a new one with a remarkably beautiful red signature, and he could not find any better documentation of its origin.
 
 He bought a dish of pears instead.
 
@@ -367,6 +367,16 @@ He found the brass star and gave it to his father. Ren turned it over.
 Ruan laughed.
 
 He described the hinge in the lower market, and the beautiful gloves Saren wore. His father asked several questions about the hinge.
+
+He found the little ceramic fish with its ridiculous wings.
+
+"What's that supposed to be?" Tao asked.
+
+"A northern flying fish."
+
+Ren laughed.
+
+"That can go in the window."
 
 Then Ruan brought out the old padded holder.
 
