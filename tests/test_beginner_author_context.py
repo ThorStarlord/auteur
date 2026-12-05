@@ -1,3 +1,5 @@
+import pytest
+
 from auteur.beginner.author_context import compose_author_context
 
 
@@ -119,3 +121,107 @@ def test_inputs_are_not_mutated():
         structure_refs=[],
     )
     assert repr((events, outline)) == snapshot
+
+def _longitudinal_inputs():
+    passages = [
+        "Two taps came from the pantry, then a pause, then one. Nell always answered before the third.",
+        "The lease expired. Rooms were repainted.",
+        "Visitors returned. The landlord changed the lock.",
+        "A storm delayed her departure.",
+        "Clara considers the possibility of a visitor.",
+        "Clara anticipates a visitor, but the house is empty.",
+    ]
+    expressions = [
+        {"chapter_index": i, "source_ref": f"chapters/{i:02d}/final.md", "text": text}
+        for i, text in enumerate(passages, 1)
+    ]
+    return {
+        "chapter_index": 7,
+        "role": "Clara encounters an unexpected visitor; recognition creates dread",
+        "role_ref": "chapters/07/outline.yaml",
+        "current_outline": {"purpose": "Clara encounters an unexpected visitor; recognition creates dread"},
+        "accepted_events": [],
+        "prior_chapter_refs": [
+            {"chapter_index": row["chapter_index"], "path": row["source_ref"]}
+            for row in expressions
+        ],
+        "structure_refs": [],
+        "accepted_expressions": expressions,
+    }
+
+
+def test_explicit_expression_selection_recovers_distant_prose_without_overlap():
+    inputs = _longitudinal_inputs()
+    early = inputs["accepted_expressions"][0]
+    baseline = compose_author_context(**inputs)
+    assert early["source_ref"] in baseline["evidence_index"]["omitted_accepted_expression_refs"]
+    assert [row["chapter_index"] for row in baseline["accepted_expression"]] == [6, 5]
+
+    result = compose_author_context(
+        **inputs, selected_expression_refs=[early["source_ref"]],
+        artistic_goal="Let recognition of the earlier sound generate tenderness and dread.",
+    )
+    selected = result["accepted_expression"]
+    assert [row["chapter_index"] for row in selected] == [1, 6, 5]
+    assert selected[0]["text"] == early["text"]
+    assert selected[0]["authority"] == "accepted_expression"
+    assert selected[0]["relevance_reasons"] == ["explicit_expression_selection"]
+    assert early["source_ref"] not in result["evidence_index"]["omitted_accepted_expression_refs"]
+    assert result["selection"]["selected_expression_refs"] == [early["source_ref"]]
+    assert result["selection"]["accepted_expression_chapter_limit"] == 4
+    assert result["accepted_state"] == baseline["accepted_state"] == {}
+    assert result["accepted_history"] == baseline["accepted_history"]
+    assert result["current_plan"]["authority"] == "planning_context"
+    assert result["current_plan"]["artistic_goal"].startswith("Let recognition")
+    assert "artistic_goal" not in baseline["current_plan"]
+
+
+def test_explicit_selection_order_and_existing_cap():
+    inputs = _longitudinal_inputs()
+    refs = ["chapters/03/final.md", "chapters/01/final.md", "chapters/04/final.md"]
+    result = compose_author_context(**inputs, selected_expression_refs=refs)
+    assert [row["source_ref"] for row in result["accepted_expression"]] == [
+        *refs, "chapters/06/final.md"
+    ]
+    assert len(result["accepted_expression"]) == 4
+    assert "chapters/05/final.md" in result["evidence_index"]["omitted_accepted_expression_refs"]
+
+
+def test_no_options_preserves_default_packet_and_aim_alone_preserves_selection():
+    inputs = _longitudinal_inputs()
+    original = compose_author_context(**inputs)
+    assert original == compose_author_context(**inputs, selected_expression_refs=[], artistic_goal=None)
+    aimed = compose_author_context(**inputs, artistic_goal="Use a restrained, uncanny register.")
+    assert aimed["accepted_expression"] == original["accepted_expression"]
+    assert aimed["selection"] == original["selection"]
+    assert aimed["current_plan"]["artistic_goal"] == "Use a restrained, uncanny register."
+
+
+@pytest.mark.parametrize("refs", [
+    "chapters/01/final.md", None, [""], [123], ["chapters/01/final.md"] * 2,
+    [f"chapters/{i:02d}/final.md" for i in range(1, 6)],
+    ["chapters/07/final.md"], ["chapters/08/final.md"], ["../outside.md"],
+    ["chapters/01/draft_v1.md"],
+])
+def test_invalid_explicit_selection_fails_closed(refs):
+    with pytest.raises(ValueError, match="selected_expression_refs|selected Expression reference"):
+        compose_author_context(**_longitudinal_inputs(), selected_expression_refs=refs)
+
+
+def test_ambiguous_and_unreadable_selected_sources_are_refused():
+    inputs = _longitudinal_inputs()
+    source = inputs["accepted_expressions"][0]
+    ref = source["source_ref"]
+    inputs["accepted_expressions"].append(dict(source))
+    with pytest.raises(ValueError, match="unavailable or ambiguous"):
+        compose_author_context(**inputs, selected_expression_refs=[ref])
+    inputs["accepted_expressions"].pop()
+    source["text"] = None
+    with pytest.raises(ValueError, match="unavailable or ambiguous"):
+        compose_author_context(**inputs, selected_expression_refs=[ref])
+
+
+@pytest.mark.parametrize("goal", ["", "  ", 12, "x" * 2001])
+def test_invalid_artistic_goal_is_not_accepted(goal):
+    with pytest.raises(ValueError, match="artistic_goal"):
+        compose_author_context(**_longitudinal_inputs(), artistic_goal=goal)
