@@ -102,3 +102,7 @@ The [artistic realization and revision companion](artistic-realization-and-revis
 ## 2026-12-04 — Independent creative continuation
 
 [The Meridian House: A Line of Her Own](the-meridian-house-a-line-of-her-own.md) is a complete original opening movement for the separate progression/heroic-family commission. [The companion consultation](meridian-house-extraordinary-families.md) develops the specific pleasures of family greatness, recognition, independent careers and later expressive returns through concrete source-linked contrasts. This is a bounded adjacent-domain depth increment, not a registered new Pack or a claim of comprehensive expertise. The longer Book and Series remain prospective. Retained as direct authored fiction and working knowledge independently of the connected execution blocker.
+
+## 2026-12-05 — The Meridian House: sustained Book construction
+
+[The Open Season](meridian-house-the-open-season.md) is the complete second working movement of the existing commission. It preserves the opening's limited crossing and develops a materially different achievement: a teachable, limited freight route with an independently qualified pilot and actual paid consignments. The [Book I construction and creative source map](meridian-house-extraordinary-families.md#7-book-i-construction--the-pleasure-of-a-line-becoming-a-road-2026-12-05) now situates both completed movements and a prospective finale. This is direct-authored literary work with selective specialist consultation, not a completed novel, native execution or new Pack.
