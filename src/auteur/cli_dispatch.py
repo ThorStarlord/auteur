@@ -1545,6 +1545,7 @@ def dispatch(args: argparse.Namespace) -> int:
             handle_workflow_next,
             handle_workflow_status,
         )
+        from auteur.workflow.models import WorkflowAction
         if args.workflow_command == "status":
             result = handle_workflow_status(args.project)
             if not result.is_success:
@@ -1563,7 +1564,11 @@ def dispatch(args: argparse.Namespace) -> int:
                 _err(result.error or "workflow next failed")
                 return result.exit_code
             if args.json:
-                print(json.dumps(result.data, indent=2, default=str))
+                data = result.data
+                action = data.get("action") if isinstance(data, dict) else None
+                if isinstance(data, dict) and isinstance(action, WorkflowAction):
+                    data = {**data, "action_details": action.to_dict()}
+                print(json.dumps(data, indent=2, default=str))
             else:
                 data = result.data
                 action = data.get("action")
