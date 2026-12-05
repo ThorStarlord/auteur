@@ -14,7 +14,7 @@ Aya looked first.
 
 Ruan did not look first.
 
-He knew the intended date. He knew the captain had allowed for a range of suitable departure conditions, and that the ship's return freight had to be assembled within the keeper harbor's approved arrangement. He had been avoiding thinking about the exact day at which the possibility of another hall attempt ceased to exist.
+The timetable had been a vague thing all the way from the Lantern Coast. Now it was sitting beside his breakfast, with one day underlined.
 
 Sula pointed to a line on the timetable.
 
@@ -34,7 +34,7 @@ He smiled.
 
 "No."
 
-She told him about the coastal freight arrangements, the weather allowance on the route and the other passengers' intended connections. He had heard versions of all three before. He had not previously been so offended by them.
+"I've got freight for three ports, a weather allowance and passengers who have ships to catch after mine," Sula said. "None of them are paying me to admire your field."
 
 "What if I stayed here?"
 
@@ -56,7 +56,7 @@ Aya put down her drawing.
 
 "I know."
 
-He did know. She had arranged the eligible-lot viewing with Karel's agent and the subsequent auction entry if no sale was made during the agreed viewing. Doss's grandson was traveling separately on a later vessel to begin his training; the consignment proceeds mattered to him, and they mattered to Doss.
+He knew. Karel's agent was expecting to see the lens; the auction steward had assigned it a date. Somewhere in a northern packing shop a young man was making a case for the glass that might pay for his training.
 
 Ruan wanted to be back in time to see Aya at the auction.
 
@@ -92,7 +92,7 @@ Hesh gave him an indicative price for a passenger berth if one became available.
 
 Ruan stared at it.
 
-He had bought the northern passage as part of a survey arrangement, sharing several expedition expenses with the other travelers. A later berth on a different vessel would not be a continuation of that arrangement. He had almost enough money to reserve a passage at the lower end of Hesh's estimate. He did not also have enough for the additional lodging, meals and further practice at the scale he required.
+Hesh wrote an estimate for a berth. Ruan opened his own book. The figure was possible. He wrote a second figure for a room, a third for food, and a fourth for the stock he would need. Then he crossed the first figure out. He could not buy all four.
 
 He asked about work in the keeper district.
 
@@ -116,11 +116,7 @@ Hesh looked sympathetic.
 
 Ruan thanked him.
 
-Outside, he stood beneath the harbor arch and looked at the immense red-roofed arc of the settlement.
-
-He could stay. He could sell the expensive coat if he found a buyer, take some ordinary work and wait for a later vessel. He had lived in an attic above the glass market while preparing for Jade Rain. He was not afraid of a small room.
-
-But he would still have to secure the later hall window and the compatible material to prepare for it. His body had acquired greater reserve through the northern pool. The question was whether the field he could now carry at the small setting could last at the full width.
+Outside, he stopped beneath the restored harbor lamp. He could sell his coat, perhaps find a room under some noisy stair, carry crates at the store for a few marks a week. He had lived in worse rooms while preparing for Jade Rain. The difficulty was getting another practice allocation, another hall window, and eventually another ship. He might spend a season here and still be looking at the tower from outside.
 
 There were eight days.
 
@@ -130,7 +126,7 @@ He went back to the court.
 
 Eri had brought the large measuring frame out of storage.
 
-It was not the apparatus ordinarily used by the junior keeper school. The local practitioners used it for larger controlled field work, and the keepers had agreed to let Eri establish a series of practice conditions corresponding to the recorded hall sequence. The actual storm would remain a different environment: its irregularities, exposure and the great instrument's behavior could not be reproduced in a courtyard.
+The local masters used this frame for their broad exercises. Eri had arranged the marks and the recorded changes to match the hall's measured sequence. She pointed to the quiet yard around them. "I can give you the breadth and the interval. Not the storm."
 
 The breadth and measured sequence, however, could be brought into meaningful comparison.
 
@@ -158,7 +154,7 @@ The keeper called the time.
 
 Ruan went to the readings.
 
-He had not lost the silver operation at the first transition, as he had in the hall. He had made both movements without the earlier complete break, but had not sustained the required width through the full second interval and the remaining steady draw.
+Both transitions had passed. He wanted to enjoy that fact. At the far end of the court the last mark was lying outside his field.
 
 He sat on the yellow stone.
 
@@ -170,7 +166,7 @@ He looked.
 
 "You're still drawing more than you need after the movement's complete."
 
-He had been preserving the restorative effort through the rest of the interval, as though the second change had not quite finished. It was an old habit. At the Jade Rain he had learned to restore the boundary rapidly in response to repeated strikes; in the new operation he was carrying some of that response longer than the particular change required.
+He had learned in Jade Rain to expect another strike before the last one had quite finished. Here he was still feeding the silver layer as if the second change were happening again. He had spent the last part of the interval paying for a danger that had already passed.
 
 He studied the two readings.
 
@@ -180,7 +176,7 @@ She handed it to him.
 
 He put the two sheets together.
 
-The new operation did not need the additional draw to persist quite so long. At the smaller setting he had already learned to let the circuits return to their sustained relation after the change. At the larger breadth, he had been afraid to let go.
+At the small setting he could feel the operation settle. At the far mark he was too afraid of seeing the silver go out to trust the same sensation.
 
 He could feel the shape of that fear in his hands.
 
@@ -190,7 +186,7 @@ He went to find Osa.
 
 Five days before the final window, the pool keeper showed Ruan his new reserve reading.
 
-He had been refining material almost every morning for weeks. The change was not spectacular when considered one morning at a time. The line had moved a little farther on the gauge after a good period of stable circulation, then remained still on days when he had been unable to settle more substance. The first hall attempt had depleted the charge he could actually carry; it had not removed the developed capacity of his circuits.
+The keeper laid the first day's fully replenished reading next to the new one. A little gain here, a week with scarcely a gain there. Ruan had spent the charge on the failed attempt, and filled the circuits again. The amount they could hold now was greater.
 
 Now the fully replenished measure was higher than it had been before that attempt.
 
@@ -204,7 +200,7 @@ Ruan grinned.
 
 He put the earlier reading beside the new one.
 
-He remembered his first inner-terrace winter, when he had been able to carry one stable circuit and had spent days thinking about the little increment a compatible pearl might allow him to acquire. The greater capacity he possessed now had come through so many ordinary mornings that he had almost ceased to see it as an extraordinary thing.
+He remembered the little pearl he had coveted in his first terrace winter. How many mornings had he got up to pursue a gain that once seemed enormous? The difference between the two marks on the gauge was his. He looked at it for a long time.
 
 He saw it.
 
@@ -212,7 +208,7 @@ He was getting stronger.
 
 Not only more skillful. Stronger.
 
-The keeper told him how much of the refined stock remained under his allocation. There was enough to replenish the developed reserve for the remaining permitted practice, the prepared hall attempt and its margin, provided he did not spend another full sequence every time he became impatient.
+The keeper tapped the stock account. "Enough for today's sequence, the remaining practice allowance and your prepared attempt, with the margin. Don't spend tomorrow's charge on today's disappointment."
 
 Ruan looked toward the large court.
 
@@ -234,7 +230,7 @@ On the table the two teaching disks lay in their supports.
 
 He turned them slowly.
 
-He had learned to bring the new operation into being. Now he had to let it end. Silver did not need to carry the force required at the moment of transition throughout the steady portion that followed. Violet had to return to its ordinary cooperating relation, not remain indefinitely in the vacant movement. Amber had to bear the established draw rather than the sudden demand he was expecting.
+He moved his hands over the teaching disk. Violet turned into the interval; silver answered; amber bore the draw. Then came the part he kept failing to perform: he had to allow the three to settle into the familiar steady relation again. He practiced the return as intently as he had practiced the change.
 
 He made the movement with his hands.
 
@@ -258,7 +254,7 @@ Eri stood beside the gauges. Voss had come down to observe the practice, and Tam
 
 Ruan stepped into the large ring.
 
-He had spent the previous day alternating rest and small exercises. The keeper had replenished the charge from his remaining certified stock under the prepared allocation. His reserve was close to the developed capacity recorded five days earlier.
+He had rested the day before, working only the smallest movements. The keeper filled his developed reserve from the remaining compatible stock. Ruan stood on the central mark without the familiar desire to squeeze in one more rehearsal.
 
 He brought the circuits into their familiar movement.
 
@@ -322,7 +318,7 @@ He smiled.
 
 He knew the difference.
 
-The yellow court could not reproduce everything that happened beneath the sphere. He had felt that difference in his own body. But the full-width exercise had been the thing he could not do, and he had done it now. He possessed the trained movements and a measured reserve that could support the local practice sequence. A second attempt in the actual hall was a real possibility.
+The yellow stones were dry. There was no sphere, no white wind through the arches, no weight of the actual storm against his chest. Yet the three marks had stayed beneath his field for the entire sequence. He wanted to see those same marks on the dark floor of the hall.
 
 He looked at Voss.
 
@@ -348,7 +344,9 @@ Ruan stopped to look.
 
 The man laughed.
 
-Ruan asked whether he might reserve it for a day after the hall attempt. The price was quite modest for a model of such careful work, but he did not want to commit his last discretionary money before the keeper had finalized the stock account. The man said he would hold it through the departure preparations.
+"Keep it for me until we sail?" Ruan asked. He still had the last of the stock account to settle.
+
+The old man put the model under his counter. "If you come back for it."
 
 Ruan thanked him.
 
@@ -376,7 +374,7 @@ She squeezed his fingers.
 
 "Good."
 
-He wanted to say a great many things. He wanted to tell her about the last mark, the final draw and the extraordinary sight of the entire curve remaining where he had put it.
+He could scarcely get the words out quickly enough. He tried to show her the size of the field with his arms and almost knocked the packing drawing out of her hand.
 
 She was smiling at him.
 

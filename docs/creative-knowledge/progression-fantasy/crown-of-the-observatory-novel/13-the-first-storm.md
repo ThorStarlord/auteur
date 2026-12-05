@@ -4,17 +4,15 @@ The morning of the attempt was beautiful.
 
 Ruan resented this a little afterward. He felt that the day ought to have given him some indication of the way it was going to end.
 
-He woke before the bells and opened both shutters. The white sphere was visible over the roofs, pale against a wonderfully clear sky. He dressed in his ordinary practice clothes, washed his face, and spent a considerable time deciding whether to put on his good coat for the walk to the hall.
+Before the bells, he threw both shutters open. The sphere was white against the blue, and the wind carried the smell of bread from the harbor. He dressed in his practice clothes. Then he stood in front of the mirror with his good coat in his hands.
 
 He put it on.
 
-He had prepared his reserve vessels the previous evening with the pool keeper. The refined material he had brought north and the additional compatible stock he had purchased were entered under his own allocation. The remaining amount was sufficient for the declared trial and a margin for the retreat work he might need to perform. He would not have the same amount afterward.
+The previous evening the pool keeper had measured out enough of his compatible stock for the attempt and the retreat margin. Now he had only to spend it. His steady three-layer shield was sound; he could make violet change by itself. The silver layer still went out when he tried to make the two operations meet.
 
-He had also spent another morning at the practice frame. The familiar three-layer shield could reach a useful width in the steady exercise. At a small setting, he could carry the violet operation across its separate interval. The combined attempts at the changed condition remained unsatisfactory.
+Voss had watched him demonstrate a controlled release and return during the quiet approach. He had approved the trial, not predicted its result.
 
-He knew this.
-
-He knew, equally, that the particular receiving conditions of the hall differed from those of the practice frame. The keeper had approved an attempt during the measured interval, with a mandatory withdrawal if the field could no longer meet the declared marks. Voss had seen him establish his ordinary shield and demonstrate a controlled release and return during the quiet approach.
+Ruan knew perfectly well what that meant.
 
 He was not required to promise a victory in order to be permitted to attempt one.
 
@@ -48,7 +46,7 @@ She sat down.
 
 He was glad both women would be there.
 
-He had been imagining the moment when he came back out of the hall and saw their faces. He had imagined Saren hearing the result later, and Tam running down from the gardens, and the little piece of paper that would travel south to the White Mirror Pavilion.
+He could almost see the paper traveling south. The keeper's seal, the three marked positions, his name. He imagined Saren unfolding it. He imagined Tam running down from the gardens. He ate another mouthful of bread without tasting it.
 
 He ate the rest of his bread very quickly.
 
@@ -80,11 +78,11 @@ They crossed the bridge.
 
 The sea was visible through the arches. From somewhere below them came the sounds of the morning market. A boat was rising toward the harbor under its lifting assembly.
 
-Ruan had crossed the bridge several times since the first survey walk, but always with the hall closed or with the practice record occupying his thoughts. Today he was aware of the way the old stones felt beneath his feet, the extraordinary drop beneath the rail, the dark metal of the tower.
+He had walked this bridge many times. Today he kept noticing the joints between the stones, the drop at the rail, the places where centuries of hands had worn the dark metal smooth.
 
 He was going to enter it.
 
-At the platform Voss read the declared undertaking into the record. Ruan was to maintain his own continuous field through the measured storm interval, retaining the required breadth at the three marks through both phase changes. The platform's own protective arrangement remained separate from the chamber. The observers and their instruments would provide no material support to his field.
+Voss opened the record board. "Three marks. Both changes. The whole interval. Your own field." He touched the platform barrier. "And this stays on our side of the arch." Ruan signed.
 
 The retreat arrangement had been inspected. Ruan was to abandon the attempt at a loss of the declared field rather than continue deeper into a storm after the necessary return margin had been spent.
 
@@ -116,7 +114,7 @@ She folded the coat over her arm.
 
 The chamber was much larger from inside.
 
-Ruan passed through the entrance during the quiet access interval. For the first time he could see the three marks in their actual relation to the suspended sphere. They occupied a broad section of the dark floor. Above them, white bands moved across the walls.
+He stepped through the arch. White bands traveled across the floor and up the walls. The three marks were suddenly not three little points on a drawing. To see the farthest one he had to look almost to the edge of the light.
 
 He could hear the great low note of the sphere.
 
@@ -126,7 +124,7 @@ Aya, Eri, Sera and the keeper stood beyond the platform's boundary. They looked 
 
 He went to the central mark.
 
-The quiet source was cool and familiar enough that the first part of his preparation gave him immense pleasure. He brought amber into its circulating movement. Silver followed, tracing the inner curve of the field. He introduced violet into the third loop.
+Amber warmed his arms. Silver traced the familiar inner curve; violet began its turn. He felt the three movements meet with the ease that had once taken him months to acquire.
 
 The light appeared at his feet.
 
@@ -152,7 +150,7 @@ He laughed aloud.
 
 It was wonderful.
 
-The first sustained pressure was unlike the yellow practice court. The field seemed to have acquired weight, as though the whole surface were a thing he had to hold against his body. Yet the three loops retained their relation, and the outer light remained where he wanted it to remain.
+The first pulse struck him with the weight of a body. He had never felt a boundary so broad and so solidly present in his limbs. Amber drew hard; the silver curve shuddered and came back into shape.
 
 He looked at the far mark.
 
@@ -174,7 +172,7 @@ He felt it separate.
 
 Silver bent.
 
-He moved the second circuit, trying to carry the outer layer into the altered source before it contracted. The pressure across the boundary changed so abruptly that the motion he had expected to be small became immense. The far edge of the silver field rushed toward him.
+He moved silver. The adjustment should have been small. Instead a great fold appeared in the outer light. He felt it drag at his arm. The far mark began to emerge.
 
 He pushed substance into it.
 
@@ -194,7 +192,7 @@ The violet loop had held briefly. Silver had not. The shape of the field bore no
 
 The wind reached him.
 
-It struck his face and shoulders with a force that made him stumble. His ordinary body reinforcement kept him upright, but the loss of the external boundary exposed him to the chamber's actual conditions. He felt pain along his left arm where he had been supporting the combined operation.
+The wind hit him in the face. His boots slid; he caught himself on his reinforced legs, then felt a sharp pain run up his left arm. He could taste something metallic. The silver light was gone.
 
 He heard Voss call again.
 
@@ -204,7 +202,7 @@ Ruan released the failed broad field.
 
 The silver light went out.
 
-He brought his familiar reinforcement into the controlled retreat operation he had rehearsed. It gave him a narrow protection appropriate to his return, not a replacement for the declared hall field. The chamber was full of brilliant lines. The far mark was plainly visible now, and looked terribly far away.
+He brought amber into the retreat movement he had rehearsed. A little warmth came into his limbs. The white lines crossed his coat and skin; nothing now stood between him and the far mark.
 
 He turned toward the near rail.
 
@@ -212,7 +210,7 @@ The wind caught him again.
 
 He put one hand against the rail and walked.
 
-It was not a heroic walk. The closer he came to the entrance, the more intensely he wanted to turn around. The attempt had failed at the first change, and he could not recover its continuity by raising another shield inside the chamber. He knew all of that perfectly well.
+He was ashamed of how badly he wanted to turn back. If he raised another field, it would not be the one he had undertaken to hold. He knew it. His feet kept moving.
 
 He hated walking away.
 
@@ -238,7 +236,7 @@ Eri came to the bench.
 
 He did.
 
-Voss checked him and called the keeper attendant. Ruan was able to answer the ordinary questions and accept a cup of water. His arm was bruised where he had caught the rail, and the effort had left him exhausted. The attendant found no injury requiring the expedition's medical arrangements, but told him not to resume practice that day and to return for assessment if the pain worsened.
+The attendant had him open and close his hand, examined the bruise and asked him where it hurt. He told Ruan to rest for the day and come back if the pain grew worse. Then he put a cup of water into his unsteady hand.
 
 Sera stood nearby, holding her repaired slate.
 
@@ -250,7 +248,9 @@ She looked at Eri.
 
 Eri brought the measurement record.
 
-The initial field had reached the declared marks. Under the first pulse it had retained its width for the early portion of the interval. At the first phase change, the silver layer had contracted beyond the allowed boundary. The violet operation had persisted briefly, then Ruan had released the combined field and withdrawn.
+Eri put her pencil against the line. "There. All three marks until here. Silver goes in at the first change. Violet lasts a little longer." She moved the pencil to the empty space afterward.
+
+Ruan knew what was missing.
 
 The record did not contain a second completed transition.
 
@@ -278,7 +278,7 @@ He had spent weeks imagining the length of time during which the silver boundary
 
 She showed him.
 
-He stared at the sharp change in the recorded draw. The movement that had seemed to require a small adjustment at the practice frame had demanded much more of the silver circuit under the first full pulse. He could not establish from this attempt whether he would have been able to manage the later change even if the first had held.
+At the court the extra silver draw had been a little hump on the page. Here the line rose like a wall. He had never reached the second change. It lay beyond the part of the record he had filled in.
 
 He was learning something.
 
@@ -308,7 +308,7 @@ The sphere made its beautiful sound. Another white band passed through the chamb
 
 He wanted to go back in so badly that the desire felt almost physical.
 
-The retreat period had ended. Even if he had possessed enough prepared stock to repeat the attempt, there would be no return to the chamber until a different measured access window. The keepers were already preparing the instruments for the rest of the observation interval.
+Voss had closed the return window. The keepers were preparing the rest of the observations. Ruan looked at his nearly spent reserve and hated the simple finality of all of it.
 
 Sera put her slate into its case.
 
@@ -366,7 +366,7 @@ She had seen the field.
 
 She had also seen it break.
 
-He wanted, rather childishly, to give her a different memory of the morning. He wanted to be standing on this side of the barrier holding a completed record, with her looking at him in the way he had imagined for weeks.
+For weeks he had imagined her at this rail, with a completed entry in his hand. He wanted to ask her to forget what she had seen. Of all the people who had watched him go into the hall, she was the one he least wanted to have watched him come out.
 
 "I thought I could do it," he said.
 
@@ -384,7 +384,7 @@ She touched the sleeve of his good coat, then left with the keeper attendant who
 
 Ruan remained on the bench.
 
-Eri had gone to compare her readings with the fixed hall instruments. Voss brought him the entry for the failed attempt and explained when the full copy would be available. Ruan read the recorded conditions and the reason for the withdrawal. He signed that he had received the entry.
+Voss brought the entry for the failed attempt. Ruan read his own name, the interval and the loss of breadth. He signed for the copy, trying to keep his hand still.
 
 He put the paper in his bag, beside the black study key.
 

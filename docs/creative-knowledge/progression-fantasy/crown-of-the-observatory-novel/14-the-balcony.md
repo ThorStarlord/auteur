@@ -2,9 +2,7 @@
 
 Aya came home late.
 
-Her freight appointment had become two appointments. The ship's storekeeper wanted to see the amended dimensions of the lens's packing case, and the insurance clerk wanted to know how the old copper rim had been supported during the light examination.
-
-She had answered both questions. She had also arranged for Doss's grandson to be present when the final packing was inspected. The family had no intention of sending the lens south in a case that somebody had assembled in a hurry.
+The storekeeper had wanted another drawing of the case, the insurance clerk had wanted a description of its rim supports, and Doss's grandson wanted to see the thing packed himself. By the time Aya got out of the office she had missed the good bread at the market.
 
 By the time she returned to the guest house, the harbor lamps were coming on.
 
@@ -34,7 +32,7 @@ Then he got up.
 
 The dumplings were very good.
 
-Aya told him about the freight arrangements. She described the rather magnificent packing case that Doss's grandson had designed, the trouble they had had over its dimensions, and the difference between packing a lens for an ordinary coastal voyage and packing one that would be carried down from a suspended harbor on a licensed lifting assembly.
+Aya drew the new case on the back of an envelope. Doss's grandson had made a clever arrangement of supports; unfortunately, the first drawing had been too wide for the assigned freight space. She told Ruan about the argument with the storekeeper.
 
 Ruan listened.
 
@@ -96,7 +94,7 @@ She took him upstairs.
 
 There was a balcony at the end of the guest house's upper corridor.
 
-It had probably been a small observation recess before somebody decided to put chairs in it. From its stone floor they could see the open center of the ring, the west gardens, and the whole sweep of the inhabited arc toward Iven's harbor.
+The chairs stood in an old stone recess. Below them lay the west gardens, the dim roofs and the shining hollow of the ring. The wind reached them carrying the smell of cooking oil and the sea.
 
 The restored bell lamp was shining.
 
@@ -110,7 +108,7 @@ Ruan sat beside her.
 
 "That's the one I want."
 
-She showed him where the counter would stand. There was space for two tall cabinets, if the back wall was strong enough to support them. The little room behind the shop would be used for examination and packing. She wanted a table where two people could look at a piece under proper light without blocking the entire front room.
+She put a finger on the narrow window. Two cabinets here, if the floor would take them. A table at the back where a customer could examine a lens without standing in the way of everybody else. She had drawn the table three times.
 
 Ruan pointed at the other end of the street in the drawing.
 
@@ -154,7 +152,7 @@ He looked surprised.
 
 She regarded him for a moment.
 
-He was very pleased with the idea. She could see that. His own account showed that he had spent a good deal of his prepared reserve that morning, and he did not possess the money needed for a large gallery. He was imagining a later opportunity. He imagined, apparently, that a sum of money he had acquired from some wonderful cultivation accomplishment would be placed in her hand, and that she would be delighted.
+He leaned over the drawing, quite pleased. A man who had spent his morning's reserve under a white sphere was already spending the proceeds of some future exhibition on two very large windows. It had apparently not occurred to him that he was buying a thing she wanted to buy.
 
 She had heard a version of this proposal on the Lantern Coast.
 
@@ -268,7 +266,7 @@ He gave the notebook back.
 
 They smiled at one another.
 
-The argument was not over in quite the way either of them would have preferred. Ruan still thought that if he possessed a very great deal of money, and Aya wanted a very beautiful gallery, the natural thing would be to give her the gallery. Aya was fairly sure that she would enjoy being given a number of beautiful things by him. She did not intend to receive the foundation of her career as one of them.
+He looked again at the corner of the street as though the two windows were still an argument in his favor. Aya could think of several very lovely things she would enjoy receiving from him. The key to that shop was not one of them.
 
 She put the notebook away.
 
@@ -288,13 +286,13 @@ He was looking toward the white tower.
 
 "I wanted you to see the whole thing."
 
-She remembered the silver boundary rising inside the chamber. He had been a small figure beneath an immense white sphere. The field had become extraordinarily beautiful in a matter of moments. Then its outer edge had broken and he had staggered.
+She saw again the white sphere and the little figure beneath it. The silver curve had filled the room. Then the curve had folded so rapidly that she could see the walls through it, and he had stumbled.
 
 She had been frightened.
 
 Not at the beginning. At the beginning she had been very happy. She had wanted the field to reach the marks and for him to come out of the hall looking insufferably pleased with himself.
 
-When the silver layer vanished, she had discovered that she knew very little about what happened to a cultivator in that particular chamber. She had known where Voss said Ruan would have to retreat. She had known that his ordinary reinforcement would help him do so. She had been unable to tell, for several terrible moments, whether he was going to turn toward the entrance.
+She had seen the retreat rail. She had heard Voss describe the return. None of that had been of any use to her while Ruan stood looking at the ruined field, with the wind tearing at him. She had wanted to shout his name and discovered that she could hardly breathe.
 
 She was angry with him now for the length of those moments.
 
@@ -328,7 +326,7 @@ She was glad of it, and angry that she was glad of it.
 
 She nodded.
 
-She had not meant to ask him to stop attempting things like the storm hall. She had known what he wanted long before they boarded the *Black Tern*. She was attracted to precisely the part of him that made him stand beneath the sphere and try to hold the whole field.
+She could no more ask him to give up the hall than she could imagine him asking her to close the gallery. She knew what his face looked like when he saw a great field. She liked that face. What she wanted was for him to turn toward the arch a little sooner.
 
 She wished it were possible to remove just the moment in which he seemed unwilling to walk away.
 
@@ -352,7 +350,7 @@ She recognized it immediately. He held it toward the restored harbor lamp.
 
 The fine engraved signatures appeared along the edge.
 
-He explained what had happened in the hall. He had been able to find the beginning of the violet movement. The pressure on the silver layer had been much greater than he could manage during the change. He had a record of the failure, and it showed him some of the work he would have to do.
+He took her finger and moved it along one of the engravings. "I got that part. Then silver went." He traced a shorter line. "I need to find out how to make these two things happen together."
 
 She looked at the key.
 
@@ -408,11 +406,9 @@ The harbor bells rang. The wind moved across the balcony, carrying the smell of 
 
 Ruan had been thinking about kissing Aya for some time.
 
-He had thought about it on the deck at the northern pool, when she put her head on his shoulder. He had thought about it while she was examining the collar of his coat in the market. He had thought about it several times at the guest house window, and on each occasion something immensely inconvenient had happened, usually involving his own inability to decide what to do.
+On the northern deck, when her head rested against his shoulder. In the market, when she caught his sleeve to look at a mark. Once in the doorway of her room when he had stood there for such a ridiculous length of time that she had asked whether he needed a pencil.
 
-He had imagined, more than once, doing it after an extraordinary accomplishment.
-
-Now he was sitting on a balcony with a bruised arm, a failed result in his room, and considerably less prepared reserve than he had possessed that morning.
+He had rather liked the idea of kissing her after the hall. Well, here he was: one bruised arm, one empty reserve, and no triumph to speak of.
 
 Aya was looking down at the harbor.
 
@@ -432,9 +428,7 @@ He laughed.
 
 She put her hand over his.
 
-For a little while they remained like that.
-
-It was extraordinarily pleasant. He could feel the warmth of her hand and the small movement of her fingers whenever she laughed. He turned toward her.
+Her thumb moved over the back of his hand. He had never been so attentive to so small a movement. He turned toward her.
 
 She saw him.
 
@@ -448,15 +442,11 @@ It was a brief kiss. She pulled away first.
 
 He sat very still.
 
-She laughed at his expression.
+She studied his face with undisguised delight.
 
 "Oh, dear."
 
-He smiled.
-
-Then he kissed her.
-
-For a while he forgot the great white sphere. He forgot the record on his table and the visiting card in his pocket. He could hear the bells, and the wind in the old metalwork above the balcony, and Aya laughing against his shoulder.
+He kissed her in return. Her hand came up to his collar, and he felt her laugh against his mouth. Beyond the balcony the harbor bell rang, quite unreasonably loud. He scarcely heard it.
 
 Eventually she sat back.
 
@@ -500,7 +490,7 @@ He went to his room.
 
 The failure record was still on the table. He opened it.
 
-Tomorrow he would visit the pool keeper about the remaining compatible stock and ask Osa to look at the separate movement again. He had several weeks before the return passage's intended departure, but no guarantee that an acceptable second attempt would fit inside the remaining windows. Aya's auction arrangements would not be postponed merely because he needed more time.
+Tomorrow he would take the failed reading to Osa. He would count his remaining stock, and find out whether there was another window before Sula sailed. Aya's auction would not wait for his shield to improve. He had weeks, not a lifetime.
 
 He would have to find out what he could actually do.
 

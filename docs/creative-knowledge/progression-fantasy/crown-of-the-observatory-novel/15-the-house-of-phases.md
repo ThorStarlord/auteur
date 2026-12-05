@@ -2,7 +2,7 @@
 
 For three mornings Ruan had to watch Tam practice.
 
-There was nothing wrong with Tam's practice. It was very fine, particularly on the third morning, when he restored the shape of his silver shield so quickly that the keeper called his teacher over from the adjoining court. Ruan congratulated him. Then he went back to the bench on which the attendant had told him to remain until the pain in his arm had subsided.
+On the third morning Tam recovered his little silver curve so neatly that his teacher came over from the next court. Ruan clapped. Then he returned to the bench where the attendant had ordered him to sit until his arm stopped hurting.
 
 The bench had a view of the yellow court and the library's little back door. It also had a crack in one of its boards, which he had been examining for much of the second morning.
 
@@ -20,7 +20,7 @@ It was a basket of old glass plates.
 
 "Inside."
 
-The old man led him through the rear chamber, past the disks on their stands, into a narrow room Ruan had not previously seen. At one end stood a little receiving apparatus on a table. Its lamp could be moved from side to side, and two overlapping disks divided the light into a series of colored lines. A window looked into the yard where the library's attendants grew herbs.
+Osa led him past the great disks into a room that smelled of lamp oil and rosemary. Two overlapping glass plates stood above a small receiving frame. Through the window an attendant was cutting herbs. Ruan put the basket down on a stool.
 
 Osa set the first glass plate on the table.
 
@@ -38,7 +38,7 @@ Osa lit the lamp. On the wall, a violet arc approached a narrow blue crescent.
 
 "Tell me what you did in the hall."
 
-Ruan did not want to tell the story again. He had told it to Aya, to Tam, to the pool keeper and to the attendant who had examined his arm. Sera Lin had already sent him a courteous note before her departure, saying she hoped he would send her his next record. He had put her note inside the failed attempt's folded cover.
+He had told the story so many times that he knew exactly where the hearer was going to look sorry. Sera had sent a note before leaving. Send me the next record, she had written. He kept it inside the folded cover of the failed one.
 
 He described the movement he had tried.
 
@@ -58,7 +58,7 @@ He had felt both things occur, but his recollection of their relation was largel
 
 They looked at the diagram and the reading.
 
-He had begun to move violet at the preceding change, as he had learned to do at the yellow court. For a short interval it had entered a different relation to the changing source. The silver layer had then demanded a great deal more restorative work. He had attempted to shift silver after the draw had already increased.
+He drew the beginning of the movement, then the steep line in silver's draw. Osa moved the little mark back to the place where Ruan ought to have begun the other adjustment. Ruan stared at the distance between them.
 
 Osa brought the two colored arcs closer together.
 
@@ -78,13 +78,13 @@ He came back the following morning.
 
 His first week of resumed practice was exceedingly small.
 
-He had hoped to return to the full yellow ring as soon as the attendant cleared him. Instead he spent much of the week working with the narrow receiving apparatus and a single violet operation. The keeper could supply the modest compatible material required for the exercise without drawing on the much larger allocation he needed for combined-field work.
+When his arm had healed, Osa sent him to the narrow apparatus. A little violet work consumed a fraction of the material demanded by the full ring. Ruan could not argue with the account; he could be annoyed with the size of his field.
 
 His arm had ceased to hurt.
 
 His pride had not.
 
-At first the operation remained difficult to repeat at the precise point shown on Osa's teaching copy. Ruan could hold violet while its surroundings changed; he could not always begin that movement in the narrow interval he intended. He learned to distinguish a change he had deliberately made from one he had corrected afterward. The distinction was painfully obvious on the gauge.
+He would make the movement, hear the keeper call, and go to the gauge expecting to see a clean line. Often he found the little hook that meant he had begun too late and corrected himself. He grew to hate that hook.
 
 On the fifth afternoon Tam found him sitting on the steps.
 
@@ -130,7 +130,9 @@ He wanted to do the splendid thing again, with silver present.
 
 Eri came to the pool with a new drawing in the second week.
 
-She had been working with Voss and the keepers on a series of observations from the outer passage. At one of the surviving station supports, the old gauge's position had been established from the household records and a mark on the metal. The present instruments had recorded the corresponding local variation during two ordinary access intervals. They had not reconstructed her father's missing reading; they had made their own.
+She spread her new station drawings on the ledge. The household's name and an old mark on the support had let her identify the original gauge position. She and Voss had taken readings there during two ordinary access intervals. She drew a line between the old chart and her new ones.
+
+"These are ours," she said. "Don't put them in Father's blank."
 
 She laid a copy of the local phase record beside Ruan's exercise.
 
@@ -154,7 +156,7 @@ Eri showed him the actual readings.
 
 He went to find Osa.
 
-The old man set the teaching disks in their holders. When they turned the lamp to represent the later annotations, Ruan could see a second line approach the vacant interval from a different direction. He had been reading the earlier arrangement as though it described the timing of both of the present changes.
+Osa turned the lamp. The later marks slid into view and the two violet lines approached the dark interval from different directions. Ruan took his paper tracing out of his pocket and held it against the wall. He had been trying to make the same motion twice.
 
 He examined the copy until he could draw the difference without looking.
 
@@ -176,7 +178,7 @@ He was beginning to be quite fond of the old man's dreadful little qualification
 
 On the tenth morning of resumed practice, silver remained alight.
 
-Ruan had been practicing violet with the second circuit at a much smaller breadth than the hall required. He had brought the layers toward the change together, making the initial silver adjustment before its restoring draw rose. At the instant the violet loop entered the vacant relation, the silver layer dimmed.
+He raised a narrow silver layer with violet turning behind it. This time he began the silver adjustment before its draw rose. At the instant violet entered the dark interval, the pale boundary dimmed.
 
 He expected it to vanish.
 
@@ -214,7 +216,7 @@ The second attempt failed.
 
 He was so annoyed that he nearly laughed.
 
-It had been real. The silver layer had remained where he wanted it. Yet there was still a small portion of the movement that he had performed too late on the second attempt, and when he tried to make up the difference, the reserve draw rose and the boundary contracted.
+There was the hook again. He had begun the movement late and spent his reserve trying to correct it. He put the good trace beside the bad one. There was no arguing with the difference.
 
 He rested for a while.
 
@@ -248,7 +250,7 @@ Aya looked at him.
 
 He laughed.
 
-They went to the west gardens for supper. They had been spending more evenings together since the balcony, although Aya's appointments with the offered-lot owners were increasingly occupying her afternoons. She had sent a letter south arranging the auction entry and had received a reply through a returning survey vessel. The dates were fixed. Doss's grandson was now spending his mornings at the packing workshop.
+They had begun to spend their evenings in the west gardens whenever Aya could get away. A returning survey ship had brought her the confirmed auction dates. Doss's grandson was making his case at the workshop. She was forever producing a new scrap of paper from her pocket and drawing something on it between mouthfuls of supper.
 
 Ruan took the little glass sample from her box and held it against the sky.
 
@@ -290,7 +292,7 @@ She kissed him on the cheek and finished her supper.
 
 At the beginning of the third week the keeper store received a delivery of refined silver and violet substance from its northern collection station.
 
-Aya had inspected the delivery's documentation with the merchant. Ruan exchanged a small portion of his unused expedition material, which was still sound and had a real use in the store's other preparations, against certified compatible stock for his work. The difference in price came from his remaining practice money.
+At Aya's introduction the store merchant laid the certificates beside his stock. She went through them with Ruan and helped him negotiate an exchange of his unused material for compatible silver and violet. Ruan paid the difference himself, out of the money in his practice account.
 
 He had intended to spend part of that money on the splendid engraved plan in Osa's drawer.
 
@@ -298,15 +300,13 @@ He went to look at it one more time.
 
 Then he bought the stock.
 
-In the mornings he used the compatible keeper pool to refine material through his existing circuits. There were days when the work was excellent and days when the last portion of the absorbed substance failed to settle into the circulating reserve. He was obliged to wait for the stable operation rather than simply take in more.
+Every morning he went down to the compatible pool. On good days the new substance settled into his circuits and the keeper's mark advanced. On bad days the line wandered instead of settling. He came out tired, with the same capacity he had gone in with, and waited for another morning.
 
 In the afternoons he practiced.
 
-The narrow first transition became something he could perform without looking at the gauge. He brought amber into the combined field last, and discovered that the timing he had learned with two circuits did not immediately carry over to the three. At first the added draw ruined the little ring. He had to change the relation of the operations again.
+He learned the first narrow change until he could do it without looking at the gauge. Then he brought amber into the field and broke it again. The third circuit altered the draw, and all the delicate timing he had acquired with two had to be adjusted.
 
-One morning the two changes began to feel entirely different to him.
-
-On the first passage the movement seemed almost leisurely. On the second there was a much earlier decision: violet had to enter the vacant relation before the changing source carried silver into the harder draw. The movement was short enough that a correction after the fact could not restore the declared continuity.
+The two passages acquired different rhythms in his hands. The first turned and came back. The second had to begin before he felt the hard pull on silver; by the time he felt it there was nothing left to correct.
 
 He practiced them separately.
 
@@ -328,7 +328,7 @@ He went to the gauge.
 
 There was a new difficulty there.
 
-When he broadened the field toward the required hall dimensions, even with the new timing, the continuing draw demanded too much of the reserve he could presently sustain. At the target breadth the layer contracted before the full local practice sequence was complete.
+He widened the field. The far mark came beneath the silver. Both changes passed. Then, before the last signal, the light began to retreat. The reserve gauge was low. He had learned the movement; he could not yet pay for its full length.
 
 Ruan was tired enough that he could barely stand.
 
@@ -340,7 +340,7 @@ He looked from the gauge to the white tower beyond the rooftops.
 
 He was enormously happy.
 
-For the first time, he could imagine the field inside the chamber remaining alive after the first change. He could imagine the second passage. The things he had wanted to do were no longer quite the things he had wanted three weeks ago. They had become particular movements in his own body.
+He could close his eyes now and feel the first change, the second, the steady curve afterward. A few weeks ago he had wanted a magnificent light. He still wanted it. But part of that light was already a movement he knew how to make.
 
 Now he needed to make them last.
 
