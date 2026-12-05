@@ -52,7 +52,7 @@ Tam's mother kept the upper gardens sheltered. On a windy day he could point to 
 
 "That's where I want to work," he said. "Mother says I need to get through the second garden exercise first."
 
-He had spent three years on the yellow stone. Ruan looked down at his own dusty boots.
+He had spent years on the yellow stone. Ruan looked down at his own dusty boots.
 
 "Show me when you move," Ruan said.
 

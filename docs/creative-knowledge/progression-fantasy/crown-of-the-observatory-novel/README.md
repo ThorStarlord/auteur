@@ -9,9 +9,9 @@ All twenty chapters have received a prose and scene-level editorial pass. The re
 | Movement | Chapters | First draft words | Revised words |
 | --- | ---: | ---: | ---: |
 | Northward | 6 | 13,954 | 13,469 |
-| The People of Heaven | 8 | 20,119 | 18,744 |
+| The People of Heaven | 8 | 20,119 | 18,739 |
 | Holding a Sky | 6 | 14,282 | 12,954 |
-| Total | 20 | 48,355 | 45,167 |
+| Total | 20 | 48,355 | 45,162 |
 
 Counts are whitespace-delimited chapter words including headings. Compression is descriptive evidence of editing, not a measure of literary quality. The earlier continuation snapshots below remain historical chapter-boundary records, not separate versions of the present outcome.
 

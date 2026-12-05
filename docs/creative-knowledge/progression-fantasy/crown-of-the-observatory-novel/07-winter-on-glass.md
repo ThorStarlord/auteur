@@ -184,7 +184,7 @@ Ruan laughed despite himself.
 
 "May I have a copy made?"
 
-Osa showed him a sample from the drawer. "We can copy the marks in plain black material," Osa said, showing him a sample. "It won't do anything for you except show you where to look. This afternoon, if you pay the copyist."
+Osa showed him a sample from the drawer. "We can copy the marks in plain black material," he said. "It won't do anything for you except show you where to look. This afternoon, if you pay the copyist."
 
 Ruan paid the fee.
 
