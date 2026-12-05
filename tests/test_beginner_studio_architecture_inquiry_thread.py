@@ -254,7 +254,10 @@ def test_comparison_and_reflective_challenge_use_the_existing_inquiry_thread(tmp
     before = project_architecture(store)
     first = prepare_architecture_inquiry(store, intent(store, operation="explore"))
     complete_architecture_inquiry(store, packet(first, _result(_pair())))
-    comparison = intent(store, operation="compare")
+    comparison = intent(store, operation="compare", anchors=[
+        {"kind": "node", "id": "wonder-engine"},
+        {"kind": "node", "id": "dread-engine"},
+    ])
     comparison["author_text"] = "Compare the two alternatives for wonder and agency."
     pending = prepare_architecture_inquiry(store, comparison)
     request = pending["request"]
@@ -301,7 +304,10 @@ def test_generative_comparison_recovers_full_alternatives_and_stays_provisional(
     assert legacy["analysis"] == analysis[:1200]
     assert "excerpted_fields" not in legacy
 
-    comparison = intent(store, operation="compare")
+    comparison = intent(store, operation="compare", anchors=[
+        {"kind": "node", "id": "wonder-engine"},
+        {"kind": "node", "id": "dread-engine"},
+    ])
     comparison["author_text"] = "Construct a distinct alternative if their valuable conditions can coexist."
     pending = prepare_architecture_inquiry(store, comparison)
     request = pending["request"]
@@ -351,7 +357,10 @@ def test_generative_comparison_can_leave_incompatible_alternatives_uncombined(tm
     store = seeded_store(tmp_path)
     first = prepare_architecture_inquiry(store, intent(store, operation="explore"))
     complete_architecture_inquiry(store, packet(first, _result(_pair())))
-    comparison = intent(store, operation="compare")
+    comparison = intent(store, operation="compare", anchors=[
+        {"kind": "node", "id": "wonder-engine"},
+        {"kind": "node", "id": "dread-engine"},
+    ])
     comparison["author_text"] = "Do their merits require incompatible conditions?"
     pending = prepare_architecture_inquiry(store, comparison)
     completed = complete_architecture_inquiry(store, packet(pending, _result(
