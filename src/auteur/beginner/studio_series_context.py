@@ -18,6 +18,9 @@ The Studio serves one project, which may also keep two Series planning contracts
   (``VerticalSliceStore``) under ``.auteur/series/vertical-slice``. Only a
   record whose acceptance metadata verifies is shown as accepted; a file that
   no longer matches its acceptance record is reported and its content withheld.
+* accepted Book outcome transitions, read from the same vertical-slice owner.
+  Their Book Direction dependency is shown at its recorded revision; no link to
+  a working Architecture is inferred.
 
 Nothing here writes, accepts, migrates or links anything. No relationship
 between the project-level plans and a working Architecture is recorded anywhere,
@@ -46,7 +49,7 @@ from auteur.series.working_book_architecture import (
     book_series_references,
 )
 
-SCHEMA = "studio-series-context/1"
+SCHEMA = "studio-series-context/2"
 SERIES_PLAN_PATH = "series_identity.yaml"
 NO_LINK = (
     "Nothing in the working Architecture or in these plans records that they refer to each other. "
@@ -283,6 +286,89 @@ def _series_direction(root: Path) -> dict[str, Any]:
     return result
 
 
+def _series_outcomes(root: Path) -> dict[str, Any]:
+    owner = "series_vertical_slice"
+    base: dict[str, Any] = {
+        "owner": owner,
+        "label": "Accepted Book outcomes",
+        "path": ".auteur/series/vertical-slice/accepted/realization",
+        "authority": "owner_accepted_records",
+        "authority_note": (
+            "These are Book state transitions accepted through the Series journey. "
+            "Each outcome keeps its acceptance revision and the Book Direction revision it was accepted against. "
+            "They are not links to a working Architecture."
+        ),
+    }
+    store = VerticalSliceStore(root)
+    try:
+        accepted = store.load_accepted_realization_bundles()
+    except Exception as exc:  # noqa: BLE001 - damaged owner history is withheld as a whole
+        return {**base, "state": "unreadable", "reason": _first_line(exc), "outcomes": []}
+    if not accepted:
+        return {**base, "state": "absent", "outcomes": []}
+
+    outcomes: list[dict[str, Any]] = []
+    for bundle, metadata in accepted:
+        dependency = next(
+            item for item in metadata.dependencies if item.artifact_type == "book_direction"
+        )
+        try:
+            current_book = store.load_accepted_book_direction(bundle.book_number)
+            current_book_metadata = store.load_book_direction_metadata(bundle.book_number)
+        except Exception:  # noqa: BLE001 - currentness is unknown when the source owner cannot be read
+            current_book = None
+            current_book_metadata = None
+        current_revision = current_book_metadata.revision if current_book is not None and current_book_metadata else None
+        current_hash = current_book_metadata.content_hash if current_book is not None and current_book_metadata else None
+        if current_book is not None and current_revision == dependency.revision and current_hash == dependency.full_content_hash:
+            freshness = "current"
+        elif current_book is not None and current_book_metadata is not None:
+            freshness = "book_direction_revised"
+        else:
+            freshness = "unknown"
+
+        rel = store.accepted_realization_bundle_path(bundle.bundle_id).relative_to(root).as_posix()
+        source = _src(
+            owner,
+            rel,
+            None,
+            artifact=bundle.artifact_id,
+            revision=metadata.revision,
+            content_hash=metadata.content_hash,
+        )
+        book_source = {
+            **_src(
+                owner,
+                dependency.path,
+                None,
+                artifact=dependency.artifact_id,
+                revision=dependency.revision,
+                content_hash=dependency.full_content_hash,
+            ),
+            "artifact_type": dependency.artifact_type,
+        }
+        outcomes.append({
+            "state": "accepted",
+            "book_number": bundle.book_number,
+            **_metadata_view(metadata),
+            "source": source,
+            "accepted_against_book_direction": book_source,
+            "current_book_direction_revision": current_revision,
+            "freshness": freshness,
+            "resolved_commitment_ids": list(bundle.resolved_commitment_ids),
+            "transitions": [{
+                "transition_id": transition.transition_id,
+                "subject": _clip(transition.subject),
+                "attribute": _clip(transition.attribute),
+                "before": _clip(transition.before) or None,
+                "after": _clip(transition.after),
+                "explanation": _clip(transition.explanation),
+                "source": {**source, "ref": f"transitions[{i}]"},
+            } for i, transition in enumerate(bundle.transitions)],
+        })
+    return {**base, "state": "available", "outcomes": outcomes}
+
+
 def _working_books(store: CanvasStore) -> dict[str, Any]:
     owner = "working_book_architecture"
     base: dict[str, Any] = {
@@ -425,7 +511,8 @@ def project_series_context(project_root: Path, canvas_id: str) -> dict[str, Any]
     working = _guarded(lambda: _working_books(store), "working_book_architecture", "Working Book architectures")
     plan = _guarded(lambda: _series_plan(root), "series_identity", "Series plan")
     direction = _guarded(lambda: _series_direction(root), "series_vertical_slice", "Series and Book Directions")
-    sources = [working, plan, direction]
+    outcomes = _guarded(lambda: _series_outcomes(root), "series_vertical_slice", "Accepted Book outcomes")
+    sources = [working, plan, direction, outcomes]
     available = [s for s in sources if s["state"] not in {"absent"}]
     fingerprint = json.dumps([
         [(b.get("book_number"), b.get("state"), b.get("source", {}).get("content_hash"), b.get("freshness"),
@@ -436,6 +523,10 @@ def project_series_context(project_root: Path, canvas_id: str) -> dict[str, Any]
         [(b.get("book_number"), b.get("state"), b.get("revision"), b.get("content_hash"))
          for b in direction.get("books", [])],
         direction.get("other_proposals"),
+        [(b.get("book_number"), b.get("revision"), b.get("content_hash"), b.get("freshness"),
+          b.get("accepted_at"), b.get("accepted_by"))
+         for b in outcomes.get("outcomes", [])],
+        outcomes.get("state"), outcomes.get("reason"),
     ], sort_keys=True)
     return {
         "schema": SCHEMA,
@@ -450,5 +541,6 @@ def project_series_context(project_root: Path, canvas_id: str) -> dict[str, Any]
         if plan["state"] != "absent" and direction["state"] != "absent" else None,
         "available": bool(available),
         "version": "sha256:" + hashlib.sha256(fingerprint.encode("utf-8")).hexdigest(),
-        "sources": {"working_books": working, "series_plan": plan, "series_direction": direction},
+        "sources": {"working_books": working, "series_plan": plan, "series_direction": direction,
+                    "series_outcomes": outcomes},
     }

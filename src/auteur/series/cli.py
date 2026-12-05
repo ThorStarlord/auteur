@@ -224,6 +224,11 @@ def register_series_subcommands(sub) -> None:
         default=None,
         help="Load a caller-supplied bounded repeated Focus seed.",
     )
+    p.add_argument(
+        "--repeated",
+        action="store_true",
+        help="Use repeated continuity for this Book's Focus.",
+    )
 
     p = journey_commands.add_parser(
         "decide", help="Record a bounded, non-authoritative workflow choice."
@@ -235,6 +240,11 @@ def register_series_subcommands(sub) -> None:
         required=True,
         metavar="recommended|<presented-option-id>|defer",
         help="Choose the recommendation, a presented option ID, or defer.",
+    )
+    p.add_argument(
+        "--repeated",
+        action="store_true",
+        help="Validate the choice against repeated continuity context.",
     )
 
 
@@ -408,7 +418,7 @@ def handle_series_journey_command(args) -> int:
             return 0
 
         if args.journey_command == "focus":
-            if args.book > 2:
+            if args.book > 2 or args.repeated:
                 if args.input is None:
                     raise ValueError(
                         f"Book {args.book} Focus requires --input with a "
@@ -446,6 +456,7 @@ def handle_series_journey_command(args) -> int:
                 args.proposal_id,
                 action=action,
                 selected_option_id=selected_option_id,
+                repeated=args.repeated,
             )
             print(f"Recorded decision action: {recorded.action}")
             return 0

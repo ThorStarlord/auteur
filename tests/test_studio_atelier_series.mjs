@@ -16,8 +16,9 @@ const X = load();
 const plain = (value) => JSON.parse(JSON.stringify(value));
 const ref = (node_id, extra = {}) => ({node_id, present: true, title: node_id, changed_since_book: false,
   elements: [{id: 'e1', collection: 'engines', text: 'Ledger engine words', commitment_authority: 'agent_working'}], edges: [], ...extra});
-const ctx = (books, plan = {state: 'absent'}, direction = {state: 'absent'}) => ({version: 'v',
-  sources: {working_books: {state: books.length ? 'available' : 'absent', books}, series_plan: plan, series_direction: direction}});
+const ctx = (books, plan = {state: 'absent'}, direction = {state: 'absent'}, outcomes = {state: 'absent'}) => ({version: 'v',
+  sources: {working_books: {state: books.length ? 'available' : 'absent', books}, series_plan: plan,
+    series_direction: direction, series_outcomes: outcomes}});
 
 test('a concept is joined to a Book only by its recorded node id', () => {
   const book = {state: 'working', book_number: 24, title: 'B', freshness: 'ready', semantic_impact: 'clear',
@@ -52,6 +53,19 @@ test('project plans are summarised by owner and never as linked', () => {
   assert.match(lines[1], /accepted, revision 2 · 1 accepted Book Direction$/);
   assert.equal(X.projectSummary(ctx([], {state: 'invalid', path: 'series_identity.yaml'})).at(0).tone, 'bad');
   assert.equal(X.projectSummary(ctx([])).length, 0);
+});
+
+test('accepted Book outcomes keep their own source and Book Direction freshness', () => {
+  const current = X.outcomeFreshness({book_number: 2, freshness: 'current', current_book_direction_revision: 3});
+  assert.equal(current.tone, 'ok');
+  assert.match(current.text, /current Book 2 Direction \(revision 3\)/);
+  const revised = X.outcomeFreshness({book_number: 2, freshness: 'book_direction_revised', current_book_direction_revision: 4,
+    accepted_against_book_direction: {revision: 3}});
+  assert.equal(revised.tone, 'warn');
+  assert.match(revised.text, /Accepted against Book 2 Direction revision 3; the Book Direction is now revision 4/);
+  const outcomes = {state: 'available', outcomes: [{state: 'accepted'}, {state: 'accepted'}]};
+  assert.match(X.projectSummary(ctx([], undefined, undefined, outcomes)).map((line) => line.text).join(' '), /2 accepted Book outcomes/);
+  assert.equal(X.projectSummary(ctx([], undefined, undefined, {state: 'unreadable'}))[0].tone, 'bad');
 });
 
 test('a hypothesis draft names the source and asserts no link', () => {

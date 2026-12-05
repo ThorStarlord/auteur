@@ -16,6 +16,8 @@ import pytest
 
 from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.beginner.studio_series_context import project_series_context
+from auteur.series.vertical_slice_models import ArtifactRef, RealizationCandidate, StateTransition
+from auteur.series.vertical_slice_service import SeriesVerticalSliceService
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "scripts"))
@@ -102,6 +104,99 @@ def test_full_plan_and_directions_are_separate_unlinked_owners(context):
     assert direction["other_proposals"] == {"series_direction": 1, "book_direction": 0}
 
 
+def test_accepted_book_outcomes_are_projected_with_owner_provenance(context, tmp_path):
+    project = tmp_path / "accepted-outcome"
+    shutil.copytree(context, project)
+    service = SeriesVerticalSliceService(project)
+    book_metadata = service.load_book_direction_metadata(1)
+    assert book_metadata is not None
+    candidate = RealizationCandidate(
+        candidate_id="studio-context-book-1-outcome",
+        book_number=1,
+        summary="The resident chooses a bounded access interval.",
+        transitions=[
+            StateTransition(
+                transition_id="resident-choice",
+                subject="resident",
+                attribute="access interval",
+                before=None,
+                after="one week, chosen by the resident",
+                explanation="The resident makes the current choice privately.",
+            )
+        ],
+        source_refs=[
+            # The accepted Book Direction is the owner-qualified source for this outcome.
+            ArtifactRef(artifact_id="book-1-direction", revision=book_metadata.revision)
+        ],
+    )
+    service.propose_realization(candidate)
+    service.accept_realization(
+        candidate.candidate_id,
+        accepted_by="projection test author",
+        rationale="Keep the resident's choice visible to later Books.",
+    )
+
+    before = tree_digest(project)
+    result = project_series_context(project, "atelier-small")
+    assert tree_digest(project) == before
+    assert result["schema"] == "studio-series-context/2"
+    outcomes = result["sources"]["series_outcomes"]
+    assert outcomes["state"] == "available"
+    (outcome,) = outcomes["outcomes"]
+    assert outcome["book_number"] == 1
+    assert outcome["accepted_by"] == "projection test author"
+    assert outcome["freshness"] == "current"
+    assert outcome["accepted_against_book_direction"]["revision"] == book_metadata.revision
+    assert outcome["source"]["artifact"] == "realization-bundle-studio-context-book-1-outcome"
+    assert outcome["transitions"][0]["after"] == "one week, chosen by the resident"
+    assert outcome["transitions"][0]["source"]["ref"] == "transitions[0]"
+
+    accepted_book = service.load_accepted_book_direction(1)
+    assert accepted_book is not None
+    revised_identity = accepted_book.direction.identity.model_copy(
+        update={"title": accepted_book.direction.identity.title + " (revised)"}
+    )
+    proposal = service.propose_book_direction(
+        accepted_book.direction.model_copy(update={"identity": revised_identity})
+    )
+    service.accept_book_direction(proposal.proposal_id, accepted_by="projection test author")
+    revised = project_series_context(project, "atelier-small")["sources"]["series_outcomes"]["outcomes"][0]
+    assert revised["freshness"] == "book_direction_revised"
+    assert revised["accepted_against_book_direction"]["revision"] == book_metadata.revision
+    assert revised["current_book_direction_revision"] == book_metadata.revision + 1
+
+
+def test_damaged_accepted_outcome_history_is_withheld_without_hiding_directions(context, tmp_path):
+    project = tmp_path / "damaged-outcome"
+    shutil.copytree(context, project)
+    service = SeriesVerticalSliceService(project)
+    book_metadata = service.load_book_direction_metadata(1)
+    assert book_metadata is not None
+    candidate = RealizationCandidate(
+        candidate_id="studio-context-damaged-outcome",
+        book_number=1,
+        summary="A bounded accepted outcome.",
+        transitions=[StateTransition(
+            transition_id="choice",
+            subject="resident",
+            attribute="interval",
+            after="one week",
+            explanation="The resident chooses.",
+        )],
+        source_refs=[ArtifactRef(artifact_id="book-1-direction", revision=book_metadata.revision)],
+    )
+    service.propose_realization(candidate)
+    accepted = service.accept_realization(candidate.candidate_id, accepted_by="author")
+    payload = service.store.accepted_realization_bundle_path(accepted.bundle_id)
+    payload.write_text(payload.read_text(encoding="utf-8").replace("one week", "two weeks"), encoding="utf-8")
+
+    result = project_series_context(project, "atelier-small")
+    outcomes = result["sources"]["series_outcomes"]
+    assert outcomes["state"] == "unreadable"
+    assert outcomes["outcomes"] == []
+    assert result["sources"]["series_direction"]["series"]["state"] == "accepted"
+
+
 def test_damaged_owner_records_are_reported_not_shown(context, tmp_path):
     project = tmp_path / "damaged"
     shutil.copytree(context, project)
@@ -150,7 +245,8 @@ def test_a_project_without_plans_says_so(tmp_path):
     result = project_series_context(tmp_path, "atelier-small")
     assert result["available"] is False
     assert {k: v["state"] for k, v in result["sources"].items()} == {
-        "working_books": "absent", "series_plan": "absent", "series_direction": "absent"}
+        "working_books": "absent", "series_plan": "absent", "series_direction": "absent",
+        "series_outcomes": "absent"}
 
 
 def test_route_is_read_only_and_canvas_scoped(context):
@@ -160,7 +256,7 @@ def test_route_is_read_only_and_canvas_scoped(context):
         base = f"http://127.0.0.1:{server.port}/api/beginner/studio/canvases"
         before = tree_digest(context)
         body = json.loads(urlopen(f"{base}/atelier-small/series-context").read())
-        assert body["schema"] == "studio-series-context/1" and body["canvas_id"] == "atelier-small"
+        assert body["schema"] == "studio-series-context/2" and body["canvas_id"] == "atelier-small"
         assert tree_digest(context) == before
         for bad, code in (("missing-canvas", 404), ("..%2F..", 400)):
             with pytest.raises(HTTPError) as raised:

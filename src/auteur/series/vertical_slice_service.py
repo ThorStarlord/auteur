@@ -1417,9 +1417,9 @@ class SeriesVerticalSliceService:
         decision_seed: RepeatedDecisionSeed,
     ) -> NextDecisionProposal:
         """Build a bounded proposal from the current repeated context."""
-        if book_number <= 2:
+        if book_number < 2:
             raise ValueError(
-                "Repeated Next Decision proposals require Book 3 or later"
+                "Repeated Next Decision proposals require Book 2 or later"
             )
         context = self.derive_repeated_book_context(book_number)
         proposal = NextDecisionProposal(
@@ -1464,6 +1464,7 @@ class SeriesVerticalSliceService:
         *,
         action: Literal["choose_recommended", "choose_other", "defer"],
         selected_option_id: str | None = None,
+        repeated: bool = False,
     ) -> DecisionAction:
         proposal = self.store.load_next_decision_proposal(proposal_id)
         existing_actions = self.store.load_decision_actions(proposal_id)
@@ -1507,7 +1508,9 @@ class SeriesVerticalSliceService:
                 "Next Decision proposal already has a conflicting action"
             )
 
-        if proposal.book_number == 2:
+        if repeated:
+            self.validate_repeated_decision_proposal(proposal)
+        elif proposal.book_number == 2:
             current_context = self.derive_book_context(proposal.book_number)
             self._validate_next_decision_context(current_context)
             if proposal.accepted_input_refs != current_context.generated_from:
@@ -1522,7 +1525,7 @@ class SeriesVerticalSliceService:
             recorded_at=datetime.now(timezone.utc),
         )
         self.store.validate_decision_action(proposal, recorded)
-        if proposal.book_number > 2:
+        if proposal.book_number > 2 and not repeated:
             self.validate_repeated_decision_proposal(proposal)
         self.store.save_decision_action_with_status(
             recorded,

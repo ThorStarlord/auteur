@@ -1468,8 +1468,8 @@
       S.model.concepts.forEach(function(cn){var b=starEls[cn.id];if(b)b.classList.toggle('is-revised',!!t[cn.id]);});
     }
     /* ---------- Series and Book context (read-only) ----------
-       The canvas's working Book architectures, the project's Series plan and its Series and Book Directions,
-       each read through its own owner. A concept is joined to a Book plan only by a reference that Book
+       The canvas's working Book architectures, the project's Series plan, its Series and Book Directions,
+       and accepted Book outcomes, each read through its own owner. A concept is joined to a Book plan only by a reference that Book
        records to the concept's node id; the project-level plans are shown beside the Architecture, never
        linked to it. Opening this view changes nothing, and Back returns to the concept the author left. */
     var SERIES_MAX_AGE=20000;
@@ -1489,8 +1489,8 @@
         var changed=!!(prev&&data&&prev!==data.version);
         S.seriesCtx={status:'ready',data:data,readAt:new Date(),prevVersion:prev,changed:changed};
         renderFolio();
-        if(announceResult)announce(changed?'Read again: the Book and Series plans changed since you last read them.':'Read again: nothing changed.');
-        else if(changed&&!quiet)announce('The Book and Series plans changed since you last read them.');
+        if(announceResult)announce(changed?'Read again: the Book and Series context changed since you last read it.':'Read again: nothing changed.');
+        else if(changed&&!quiet)announce('The Book and Series context changed since you last read it.');
         againAfter();
       },function(error){
         if(seq!==S.seriesSeq)return;
@@ -1506,10 +1506,10 @@
     function renderSeriesSection(cn){
       if(!binding.getSeriesContext)return;
       readSeries(false);
-      var c=S.seriesCtx,wrap=el('section','atl-series');wrap.setAttribute('aria-label','Series and Book plans');
-      wrap.append(el('h4','atl-section-title','Series and Book plans'));
-      if(!c||(c.status==='loading'&&!c.data)){wrap.append(el('p','atl-note','Reading the Book and Series plans this canvas and project keep…'));folio.append(wrap);return;}
-      if(c.status==='error'){wrap.append(el('p','atl-note','Could not read the Book and Series plans: '+c.error));
+      var c=S.seriesCtx,wrap=el('section','atl-series');wrap.setAttribute('aria-label','Series and Book context');
+      wrap.append(el('h4','atl-section-title','Series and Book context'));
+      if(!c||(c.status==='loading'&&!c.data)){wrap.append(el('p','atl-note','Reading the Book and Series context this canvas and project keep…'));folio.append(wrap);return;}
+      if(c.status==='error'){wrap.append(el('p','atl-note','Could not read the Book and Series context: '+c.error));
         actionButton(wrap,'Try again',function(){readSeries(true);},'series-retry');folio.append(wrap);return;}
       var d=c.data,hits=cn?X.forNode(d,cn.nodeId):[],wbs=X.workingBooks(d),bad=X.unreadableBooks(d),proj=X.projectSummary(d);
       if(hits.length){
@@ -1599,7 +1599,7 @@
       folio.append(el('p','atl-kicker-line','Series and Book context'));
       var recorded=from&&d?X.forNode(d,from.nodeId).length:0;
       folio.append(el('h3','atl-folio-title',l.impact?'Working Books after the Architecture changes':
-        recorded?'Plans that record “'+from.title+'”':'Book and Series plans in this canvas and project'));
+        recorded?'Plans that record “'+from.title+'”':'Book and Series context in this canvas and project'));
       if(from&&!recorded)folio.append(el('p','atl-folio-detail','Opened from “'+from.title+'”. '+(d&&X.unreadableBooks(d).length?
         'No readable plan here records a reference to it; a Book that could not be read might.':'No plan here records a reference to it.')));
       var nav=el('div','atl-look');
@@ -1616,12 +1616,13 @@
       var bookFirst=!!(l.book&&!l.impact);
       if(!bookFirst)renderImpactOverview(d,from,l);
       renderLeafBooks(d,from,l);
-      if(bookFirst)renderImpactOverview(d,from,l);renderLeafPlan(d,from);renderLeafDirections(d,from);
+      if(bookFirst)renderImpactOverview(d,from,l);renderLeafPlan(d,from);renderLeafDirections(d,from);renderLeafOutcomes(d);
       if(d.separate_owners_note)folio.append(el('p','atl-note',d.separate_owners_note));
       var s=d.sources,missing=[];
       if(s.working_books.state==='absent')missing.push('working Book architectures for this canvas');
       if(s.series_plan.state==='absent')missing.push('a Series plan (series_identity.yaml)');
       if(s.series_direction.state==='absent')missing.push('Series or Book Directions');
+      if(s.series_outcomes&&s.series_outcomes.state==='absent')missing.push('accepted Book outcomes');
       if(missing.length)folio.append(el('p','atl-note','Not kept here: '+missing.join(' · ')+'.'));
       var end=el('div','atl-actions');
       var bk2=actionButton(end,l.returnQuestion?'← Back to the open question':from?'← Back to '+from.name:'← Back to the atlas',closeLeaf,'series-back-end');bk2.classList.add('atl-action-primary');
@@ -3183,6 +3184,36 @@
       });
       sec.append(el('p','atl-note',X.proposalNote(dir)));
       sec.append(el('p','atl-note',d.architecture_link.statement));
+    }
+    function renderLeafOutcomes(d){
+      var source=d.sources.series_outcomes;if(!source||source.state==='absent')return;
+      var sec=leafSection('Accepted Book outcomes · this project',source.authority_note);
+      if(source.state==='unreadable'){
+        sec.append(toneLine({tone:'bad',text:'Accepted Book outcome history could not be read ('+source.reason+'). Nothing from it is shown.'}));
+        return;
+      }
+      (source.outcomes||[]).forEach(function(outcome){
+        var det=el('details','atl-series-record');
+        det.append(el('summary','','Book '+outcome.book_number+' accepted outcome · revision '+outcome.revision));
+        if(outcome.freshness!=='current')det.open=true;
+        var chips=el('p','atl-provenance');
+        chips.append(chip('Accepted · revision '+outcome.revision+(outcome.accepted_by?' · by '+outcome.accepted_by:'')+
+          (outcome.accepted_at?' · '+day(outcome.accepted_at):''),'accepted'),sourceChip(outcome.source));
+        det.append(chips,toneLine(X.outcomeFreshness(outcome)));
+        det.append(sourceChip(outcome.accepted_against_book_direction));
+        var list=el('ul','atl-series-elements');
+        outcome.transitions.forEach(function(transition){
+          var li=el('li','');
+          li.append(el('span','atl-series-kind',transition.subject+' · '+transition.attribute),
+            factList([['Before',transition.before||'No previous value recorded'],['After',transition.after],['Explanation',transition.explanation]]),
+            sourceChip(transition.source));
+          list.append(li);
+        });
+        det.append(el('p','atl-series-kicker','Accepted state transitions'),list);
+        if(outcome.resolved_commitment_ids&&outcome.resolved_commitment_ids.length)
+          det.append(el('p','atl-note','Resolves Series commitments: '+outcome.resolved_commitment_ids.join(', ')+'.'));
+        sec.append(det);
+      });
     }
     /* What is waiting in the Studio's own workflow, stated where the author is looking. */
     function renderWorking(){
