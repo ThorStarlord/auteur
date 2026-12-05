@@ -1,0 +1,153 @@
+{
+  "record_type": "agent_product_use",
+  "recorded_at": "2026-12-05",
+  "repository": "ThorStarlord/auteur",
+  "workspace": {
+    "root": "H:/GithubRepositories/auteur/.worktrees/m1-core-journey-20261205",
+    "git_common_dir": "H:/GithubRepositories/auteur/.git",
+    "branch": "codex/m1-core-journey-20261205",
+    "journey_source_base_sha": "71a2b3efdc59ba1f6de9ebdc44dd89c35cbe3594",
+    "workflow_reentry_fix_sha": "410b195af46328509fa42070a38a1fc426963d92"
+  },
+  "runtime": {
+    "python": "3.14.0",
+    "node": "24.14.1",
+    "source_execution": "PYTHONPATH=src",
+    "external_model_requests": 0
+  },
+  "project": {
+    "root": "C:/Users/Admin/AppData/Local/Temp/auteur-m1-book-journey-rafesoxz/the-wrong-wind",
+    "disposable": true,
+    "preexisting_user_project": false,
+    "title": "The Wrong Wind",
+    "selected_scope": "short_story",
+    "genre": "mystery",
+    "selected_premise": "Before a winter ferry launch, harbor keeper Lysa must discover how the wind chart was altered and who changed it before anyone trusts the route again.",
+    "authorial_boundaries": [
+      "The final explanation is supported by clues available before the reveal.",
+      "The chart change and route safety have material evidence in the story.",
+      "The cause of the moving sky remains unexplained."
+    ]
+  },
+  "journey": [
+    {
+      "step": "story_identity",
+      "owner": "auteur story-discovery accept",
+      "result": "accepted",
+      "identity_validation": "passed",
+      "identity_sha256": "3a077515b4b1716b9913c16e518ad21576041bd3f1e66eb33d904b5d7356473e"
+    },
+    {
+      "step": "blueprint",
+      "owner": "auteur identity compile",
+      "result": "compiled from the accepted Identity",
+      "blueprint_sha256": "db5aa34fc148988aaf43dd1d651b34c096c9ead52d4540ecf9bc53a206bc3dad",
+      "whole_story_diagnosis": {
+        "errors": 0,
+        "warnings": 5,
+        "information": 1,
+        "notable_rules": [
+          "character.identity.missing",
+          "genre.setup_contract.insufficient_runway",
+          "theme.motifs_unrepresented",
+          "theme.target_experience_disconnected",
+          "theme.thesis_looks_auto_generated"
+        ]
+      }
+    },
+    {
+      "step": "chapter_structure_and_scene_realization",
+      "owner": "Project.write_outline and ArtifactStore.accept",
+      "result": "one Chapter outline and three typed Scene Realizations explicitly accepted",
+      "scene_ids": ["scene_01_01", "scene_01_02", "scene_01_03"],
+      "temporal_validation": "passed",
+      "knowledge_validation": "passed after carrying established facts into the resolution scene"
+    },
+    {
+      "step": "scene_expression",
+      "owner": "ExpressionStore.generate and ExpressionStore.accept",
+      "executor": "human-authored",
+      "result": "three prose candidates explicitly accepted",
+      "deterministic_prose_findings": 0
+    },
+    {
+      "step": "chapter_expression",
+      "owner": "ChapterExpressionStore.compose and ChapterExpressionStore.accept",
+      "result": "chapter_01:expression_v001 accepted",
+      "freshness": "fresh",
+      "validation_findings": 0
+    },
+    {
+      "step": "book_expression",
+      "owner": "BookExpressionStore.compose and BookExpressionStore.accept",
+      "result": "book_01:expression_v001 accepted"
+    },
+    {
+      "step": "book_reconciliation",
+      "owner": "BookReconciliationStore",
+      "author_decision": "accept the title change from The Wrong Wind to A Mark in the Wind",
+      "comparison": "exact match; ready for acceptance",
+      "acceptance_id": "book_acceptance_641424f8ed1a61919085e5266afa3f31",
+      "completion_id": "book_completion_19d2ce26e2259cbcebc5711f0acbf77e",
+      "accepted_book": "book_01:accepted_v002"
+    },
+    {
+      "step": "local_publication",
+      "owner": "auteur publish",
+      "result": "passed",
+      "accepted_book_revision": 2,
+      "title": "A Mark in the Wind",
+      "files": [
+        {
+          "format": "html",
+          "path": "exports/book.html",
+          "bytes": 6586,
+          "file_sha256": "0a8e946e85868c0049d92d7c272a77153ed1d4e0453c82f3cfd30681f92c1ab7"
+        },
+        {
+          "format": "epub",
+          "path": "exports/book.epub",
+          "bytes": 8404,
+          "file_sha256": "4cefbc71fb66f8468fbea4a122b8f1b2d14e3a1d8a7662c36638e37113177195"
+        }
+      ]
+    }
+  ],
+  "fresh_process_reentry": {
+    "source_sha": "410b195af46328509fa42070a38a1fc426963d92",
+    "workflow_next_exit_code": 0,
+    "status_exit_code": 0,
+    "project_status": {
+      "book": "accepted (rev 2)",
+      "reconciliation": "completed",
+      "publication": "published"
+    },
+    "impact_findings": 4,
+    "false_removed_scene_findings": 0,
+    "workflow_action": "Inspect 4 open decision(s) — no simulation scenarios",
+    "workflow_alerts": ["4 decisions have lifecycle gaps"]
+  },
+  "focused_tests": {
+    "python": "3.14.0",
+    "source_sha": "410b195af46328509fa42070a38a1fc426963d92",
+    "result": "passed",
+    "suites": [
+      "tests/impact/test_workflow_integration.py",
+      "tests/test_workflow_engine.py",
+      "tests/test_workflow_cli.py",
+      "tests/test_lifecycle_workflow.py",
+      "tests/test_expression_pilot.py",
+      "tests/test_expression_composition.py",
+      "tests/test_expression_book.py",
+      "tests/test_book_acceptance_smoke.py"
+    ]
+  },
+  "limitations": [
+    "This is one simulated-author short-story case, not evidence of human usability or independent creative effectiveness.",
+    "Whole-story diagnosis returned five warnings and one information finding; the Blueprint was not cleanly diagnosed.",
+    "Cartographer chapter-outline generation was not called because it requires an external LLM provider; the Chapter and Scene inputs were authored locally and accepted through existing owners.",
+    "The post-completion workflow suggestion still reports four lifecycle decisions without simulation scenarios; no synthetic simulation or acceptance records were created.",
+    "This does not establish the complete V1.0 support envelope, M1 completion, M6 completeness, installed-wheel qualification, full regression qualification, release readiness, or human author experience."
+  ],
+  "next_selected_responsibility": "Repair the deterministic Beginner Story Discovery fallback so generated directions preserve the supplied premise and offer meaningfully distinct causal choices; do not accept a generic direction as Story Identity."
+}

@@ -92,3 +92,62 @@ class TestUnresolvedImpact:
 
         actions = analyzer.workflow_actions([])
         assert len(actions) == 0
+
+
+def test_workflow_recommendations_consume_typed_impact_findings(monkeypatch, tmp_path: Path) -> None:
+    """Workflow adapts the typed result returned by ImpactAnalyzer."""
+    import auteur.impact.analyzer as impact_analyzer
+    from auteur.impact.models import (
+        ArtifactRef,
+        ImpactFinding,
+        ImpactSeverity,
+        PreservationStatus,
+    )
+    from auteur.workflow.rules import _recommend_impact_actions
+
+    findings = [
+        ImpactFinding(
+            affected_artifact=ArtifactRef(artifact_id="chapter_01"),
+            severity=ImpactSeverity.RECONCILE,
+            preservation=PreservationStatus.PRESERVE_WITH_REVIEW,
+        ),
+        ImpactFinding(
+            affected_artifact=ArtifactRef(artifact_id="scene_01_01"),
+            severity=ImpactSeverity.REVIEW,
+            preservation=PreservationStatus.PRESERVE,
+        ),
+    ]
+    monkeypatch.setattr(impact_analyzer.ImpactAnalyzer, "analyze", lambda self: findings)
+
+    actions = _recommend_impact_actions(tmp_path)
+
+    assert [action.label for action in actions] == [
+        "Resolve 1 impact finding(s)",
+        "Review impact plan",
+    ]
+
+
+def test_impact_analyzer_resolves_current_scene_directory(tmp_path: Path) -> None:
+    """Accepted Scene Realization paths use the current Chapter-owned directory."""
+    from auteur.provenance import ArtifactStore
+
+    scene = tmp_path / "chapters" / "01" / "scenes" / "scene_01_01.yaml"
+    legacy_scene = tmp_path / "chapters" / "01" / "scene_01_02.yaml"
+    _write_yaml(scene, {"id": "scene_01_01", "chapter_id": "chapter_01"})
+    _write_yaml(legacy_scene, {"id": "scene_01_02", "chapter_id": "chapter_01"})
+    ArtifactStore(tmp_path).accept(scene, "scene_realization")
+    ArtifactStore(tmp_path).accept(legacy_scene, "scene_realization")
+
+    analyzer = ImpactAnalyzer(tmp_path)
+    graph = analyzer.build_graph()
+    ref = graph.get_node("scene_01_01")
+    assert ref is not None
+    assert ref.file_path == "chapters/01/scenes/scene_01_01.yaml"
+    legacy_ref = graph.get_node("scene_01_02")
+    assert legacy_ref is not None
+    assert legacy_ref.file_path == "chapters/01/scene_01_02.yaml"
+    assert not any(
+        change.artifact_ref is not None
+        and change.artifact_ref.artifact_id in {"scene_01_01", "scene_01_02"}
+        for change in analyzer.detect_changes(graph)
+    )
