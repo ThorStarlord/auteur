@@ -1,0 +1,216 @@
+# Auteur — Integrated Product Construction and Convergence Roadmap
+
+**Date:** 2026-12-05  
+**Status:** owner-authorized development planning direction; documentation candidate, not an implementation or qualification claim.  
+**Baseline:** canonical main `b2f71016e04d11a37a8559008c8d56e59538cc24`; separately inspected runtime candidate [#685](https://github.com/ThorStarlord/auteur/pull/685) at `1730e3c5b43ffeb606bc0039454ff98b2f8ffe36`; independent artistic knowledge candidate [#686](https://github.com/ThorStarlord/auteur/pull/686) at `9db8d348e19027c96a0b44c5404365d7516c01de`.  
+**Governing contracts:** [Mission](../../MISSION.md), [PRD](../PRD.md), [Narrative Architecture](../narrative-architecture.md), [Architecture Constitution](../architecture-constitution.md), [1.0 Support Scope](../1.0-scope.md), [release evidence policy](../engineering/release-qualification.md).  
+**Related roadmaps:** [Product Evolution Roadmap](../product-evolution-roadmap.md), [Capability Frontier](auteur-capability-frontier-construction-roadmap.md), [Experience Frontier](auteur-experience-frontier-construction-roadmap.md), [Unified Author Experience](auteur-unified-author-experience-architecture.md).
+
+## 1. Governing decision and purpose
+
+The owner requested a coherent development roadmap to complete Auteur's intended product, not another inventory of promising improvements or isolated tasks. The owner endorsed the proposed integrated narrative atelier and delegated ordinary planning and implementation decisions. Select **the evolved atelier as the target; the existing bounded 1.0 support scope is an intermediate milestone**, not a replacement or enlargement of the 1.0 release promise.
+
+This choice realizes the existing Mission and November 15 PRD: sustained creative collaboration and realized narrative value. It does not select a new product thesis, change a permanent non-goal, create a new semantic layer, or authorize automatic acceptance, merging, publication or release.
+
+Distinguish four things:
+
+- **Capability development:** acquire or deepen an ability.
+- **Product convergence:** integrate those abilities into useful, continuous, comprehensible author journeys.
+- **Functional product completeness:** the defined bounded target is operable end to end, with essential capabilities, interfaces, persistence and authority behavior working together.
+- **Maturity and creative effectiveness:** deepen knowledge, scale, usability, reliability and artistic contribution through ongoing use; demonstrate broader or comparative claims separately.
+
+Completion is relative to the defined scope, not the exhaustion of all future possibilities. Feature presence, green tests, research manuscripts, release readiness and demonstrated artistic superiority are different claims.
+
+## 2. Target product model: the integrated narrative atelier
+
+Auteur is a local-first, single-author, backend-neutral author-agent environment for conceiving, constructing, developing, realizing, transforming and sustaining literary works. Guided authoring with progressive disclosure is the default experience; CLI/library/artifacts remain first-class advanced and agent surfaces. The active host agent is preferred when capable; explicit provider adapters remain optional. The same story authority must govern every surface.
+
+The target is an environment, not a prescribed linear pipeline:
+
+```text
+author + creative agent
+    artistic desire / situated judgment / delegated exploration
+                  |
+  discover <-> construct <-> realize <-> revise <-> resume
+      |             |            |           |        |
+  creative expertise / context / reasoning / mentorship
+                  |
+  existing narrative compiler and lifecycle owners
+                  |
+  Ontology -> Identity -> Structure -> Realization -> Expression
+  Universe / Series / Book / Chapter / Scene (independent scope)
+                  |
+  working possibilities | explicit decisions | accepted literary work
+```
+
+The author's recurring loop is: orient to what matters in the work; discover or develop meaningful alternatives; inspect concrete consequences or realized material; decide explicitly where authority changes; continue with the correct accumulated context. It may begin from a premise, a desire, a scene draft, an existing Book or a revision. No mandatory questionnaire, all-stage ceremony, manual graph construction, or universal ranking is imposed.
+
+### Six cooperating product responsibilities
+
+| Responsibility | What the author experiences | Existing foundations |
+| --- | --- | --- |
+| Creative desire and opportunity discovery | Explore different artistic attractions; compare concrete premises or passages; refine or reject without premature commitment | Story Opportunity Discovery, Premise Fitness, Story Discovery, Vision, inquiry, opportunity discovery, Quick Draft |
+| Situated creative expertise | Receive relevant genre/craft/world knowledge and credible contrasting constructions when they help the work; no forced template | Ontology, Genre Packs, Story Design Packs, Tutor, specialist references and exemplars |
+| Narrative construction | Rich, inspectable, holistically revisable architecture of character lives, worlds, causal, emotional, relational and thematic development | Studio Architecture, Structure, relationship/state contracts, Working Book, Series and Global Map |
+| Literary realization | Work on concrete scenes and chapters; carry earlier Expression, artistic aim and intended experience into drafting and selective revision | Realization, Cartographer, Bard, chapter context/generation, review, Book/Chapter reconciliation |
+| Reflective development | Explore consequences, challenge weak directions, compare and transform, distinguish preserving an event from preserving its presentation | Inquiry, reasoning, diagnostics, impact, simulation, portfolio, revision, Mentor |
+| Sustained collaboration | Reopen a work, understand accepted vs working state, recover decisions and relevant history, continue or conclude without re-interviewing the author | Project/CanvasStore, provenance, freshness, author authority, continuity, workflow, Book and Series owners |
+
+These are product responsibilities, not new modules, schemas, personas, ontology entities, or autonomous agents. The architecture's existing ownership boundaries remain controlling. Knowledge is delivered selectively at the request boundary; the presence of a reference in the repository is not proof of its use by a generating agent.
+
+## 3. Product completeness contract
+
+The completion target is a **bounded, operable narrative atelier**: an author and a capable agent can work from uncertain desire through construction and a completed literary work, revise it and sustain a connected later-Book undertaking, while recovering accumulated meaning and retaining explicit control. Complete means the following obligations are jointly satisfied in one supported development baseline, not that each subsystem has a separate demonstration.
+
+| ID | Required product outcome | Concrete acceptance observation |
+| --- | --- | --- |
+| C1 | Reachable entry and orientation | In guided entry, a new author can begin with a meaningful Vision or rough prose and understand the next action; agent/advanced entry reaches the same project and authority, without raw schema editing being mandatory. |
+| C2 | Meaningful creative discovery | From a partially articulated desire, the agent can produce materially different plausible directions or concrete scenes, explain artistic tradeoffs, accept rejection/refinement, and route a chosen direction through existing explicit acceptance. |
+| C3 | Contextual creative knowledge | A real owner-prepared request consumes relevant source-qualified genre/craft or specialist knowledge when explicitly selected or warranted; unavailable/irrelevant knowledge is disclosed or omitted; it is neither story canon nor a forced convention. Demonstrate one composition of multiple lenses and one honest no-fit/alternative route. |
+| C4 | Coherent whole-work construction | A real working Architecture/Book candidate connects consequential character, world, event and experience relationships; the author can inspect meaning in ordinary language, use optional graph views, request a holistic revision and review the result without a parallel authority owner. |
+| C5 | Consequence-aware exploration and transformation | A materially different causal or presentational alternative can be explored, compared, traced to relevant sources and carried into reviewed working revision; unchanged commitments and uncertainty remain explicit. An opportunity may be discovered without a pre-existing question. |
+| C6 | Realization and artistic revision | Existing Realization and Chapter owners prepare, complete and reopen an actual draft, with intentional scene/Chapter context; an explicitly selected older accepted passage and artistic aim reach the agent when needed; revise one specific Working draft without overwriting it or accepting canon. |
+| C7 | Book completion and editorial reconciliation | A finite multi-Chapter work proceeds through planning, drafting, explicit Chapter decisions, Book assembly, one meaningful editorial change/reconciliation, Book acceptance/completion and supported local HTML/EPUB export; accepted source and working candidates remain distinguishable. |
+| C8 | Persistent creative continuity | A fresh process/session resumes actual working/accepted material, decisions, relevant source references and author intentions. A stale response is rejected or clearly treated as historical; ordinary continuation does not silently substitute a newer accepted source. |
+| C9 | Connected Series-scale development | From actual accepted prior-Book history, plan/develop a subsequent Book with meaningful new attractions, independent character trajectories and at least one earlier obligation or relationship whose significance changes. Explain relevance, inspect source/currentness, and make a bounded cross-Book revision or continuation decision without reconstructing all history manually. Support consolidation/conclusion as well as expansion. |
+| C10 | Authority, compatibility and recovery | The five layers/scopes, explicit owning acceptance actions, atomic writes, provenance, stale refusal, no data loss, and versioned compatibility survive the selected journeys and meaningful failure/reopen cases. No automatic canon mutation. |
+| C11 | Integrated author experience | The guided browser and agent/CLI paths expose an understandable current work, next creative action, review and resumption; material transitions are reachable without hunting for unrelated commands or manually transferring opaque artifacts. Advanced inspectability remains accessible. |
+| C12 | Operable supported baseline | One identified source/install baseline supports the scoped journeys, with relevant focused and integration validation, documented setup, supported limits, and reproducible execution evidence; defects that prevent the target journeys are repaired or the specific support claim is narrowed transparently. |
+
+### Finite support envelope and evidence
+
+For initial functional completeness, choose representative bounded works, not exhaustive literary benchmarks:
+
+- A fresh finite premise-to-accepted direction journey, including a meaningful discovery and a real owner-prepared creative request; may be part of the Book journey.
+- A compact multi-Chapter Book (a coherent finite work, not a length quota), using actual owner-mediated planning, realization, revision, acceptance, reopen and export. Reuse valid prior evidence where source/behavior still applies; F2/X3 fixture reconstruction is bounded supporting evidence, not proof of every later journey.
+- A connected Series undertaking with accepted earlier Book material and meaningful later-Book development, a fresh context resumption and a cross-horizon decision. A compact completed Book plus developed subsequent Book is sufficient for this initial functional support boundary; do not claim successful native realization across dozens/hundreds of Books from a plan or fixture. The Capability Frontier continues expanding stress and horizon as warranted.
+- Exercise the guided experience and advanced/agent routes at materially different transitions; one underlying project/authority model. Deterministic fixtures can verify mechanical paths; actual agent returns verify that requests/outputs travel through real owners. Human ease of use and comparative artistic efficacy need claim-appropriate human or independent evidence and are not prerequisites for every reversible build.
+
+Functional completion requires all C1–C12 at their declared bounded envelope, with no unresolved essential journey blocker and a known exact integrated development baseline. A deliberately narrowed promise must be recorded as a narrower outcome, not treated as a pass for this target. Passing mechanical checks cannot establish that a work is compelling. Author satisfaction, comparative advantage over a capable general LLM, broad artistic depth, naturally recurring multi-Book value, arbitrary horizon scale and human usability remain separate PRD creative-value/maturity claims until warranted. Publication of an Auteur release uses the existing separate freeze/source/artifact/release process; local literary export is not external auto-publication.
+
+Do not select new mandatory experiments merely to prove the roadmap; use normal meaningful construction and proportionate verification. Do not substitute a direct-authored manuscript, stubbed owner, prepared packet, source integration, or simulated-author workflow for a different native or independent claim. Record successes, partial runs, scope and unavailable evidence honestly.
+
+## 4. Baseline and convergence gap map
+
+Evidence snapshot, not a second status tracker. Re-read exact refs and issue/PR evidence at execution time. The latest retrieved `main` is November 30. [STATUS](../../STATUS.md) has a November 5 reconciliation header and a November 13 targeted update; later PRs must be considered separately. `pyproject.toml` 1.0.0 is development metadata; published release [v0.37.1](https://github.com/ThorStarlord/auteur/releases/tag/v0.37.1) is distinct.
+
+Legend: **I** = integrated mechanism on main (not necessarily full end-to-end qualified); **D** = draft/source-level candidate or bounded component evidence outside main; **R** = retained research/advisory method; **G** = unresolved integration, usability, depth or evidence gap. Labels describe individual observations, not maturity scores.
+
+| Product area / obligations | Current source and evidence | Remaining target gap |
+| --- | --- | --- |
+| Foundation and authority (C10,C12) | I: [Architecture Constitution](../architecture-constitution.md), [1.0 scope](../1.0-scope.md); Story Identity, Structure, Realization, Expression lifecycle and Book reconciliation exist. Historical exact-head tests and baseline failures documented in STATUS. | Establish contemporary integrated exact-head focused verification, compatibility and operability; don't infer release qualification from metadata. |
+| Discovery and guided entry (C1,C2,C11) | I: Story Discovery, Tutor, Beginner, Vision, Quick Draft and working Architecture; R: [Story Opportunity Discovery](../story-opportunity-discovery.md), [Premise Fitness](../premise-fitness.md). STATUS records a waiting host-agent UI seam and manual refresh in a prior run. | Close actual prepare/respond/reopen and transition friction; demonstrate meaningfully distinct possibilities and recoverable working intention through one real journey, not mandatory new discovery UI. |
+| Creative knowledge (C3) | I: existing Genre/Story Design Packs and Tutor; D: [#671](https://github.com/ThorStarlord/auteur/pull/671), [#674](https://github.com/ThorStarlord/auteur/pull/674), integrated #685. [#673](https://github.com/ThorStarlord/auteur/issues/673) reports isolated actual resource/context cases: 10 resources, 130 selections; no full owner/served run. R: #686 specialist collection, [#675](https://github.com/ThorStarlord/auteur/pull/675)–[676](https://github.com/ThorStarlord/auteur/pull/676) contextual research. | Deliver appropriate knowledge through actual requests; select useful references without universal retrieval or automatic pack selection. Demonstrate fit/absence and interactions, not quantity or superiority. |
+| Architecture / creative inquiry (C4,C5) | I: graph-first Studio, working Book develop/review/resume (#556–560 as recorded in STATUS), ontology-grounded generation and revision; D: [#662](https://github.com/ThorStarlord/auteur/pull/662), [#664](https://github.com/ThorStarlord/auteur/pull/664), [#670](https://github.com/ThorStarlord/auteur/pull/670), [#672](https://github.com/ThorStarlord/auteur/pull/672), #685. | Actual integrated Vision→Architecture→inquiry/develop→reviewed revision; contextual Realization and source-bound Book opportunities; accessible author transitions. Avoid requiring every possible operation in every session. |
+| Literary realization (C6,C7) | I: Chapter/Book owners, Bard, Cartographer, reconciliation, export; D: [#684](https://github.com/ThorStarlord/auteur/pull/684) selected older Expression, artistic aim; #685 adds Working revision and directory resolver. Latest #685 reports actual recovered owner 16/16 custom cases and 583→549-word same-agent Working revision; full package/original tests unexecuted. | Execute actual installed/connected owner boundaries, then a complete finite Book trajectory using real preceding Expression; fix only observed missing context or persistence/interaction defects. |
+| Continuity and Series (C8,C9) | I: accepted-history reconstruction, derived maps, guided continuity review, Working Book lifecycle; R: [long-horizon campaign state](../campaign/auteur-long-horizon-campaign-state.md), Spring Ledger/30-Book drafts, Wandering Islands research; F2/X3 automated six-Chapter fixture evidence bounded by STATUS. | Prove material later-Book continuation with accumulated accepted history and relevant obligations, recovery across fresh context, consequences and artistic renewal. No automatic sequel or arbitrary-scale claim. |
+| Artistic accomplishment (C2–C9) | R: [Artistic Accomplishment Frontier #677](https://github.com/ThorStarlord/auteur/pull/677), [Crown #683](https://github.com/ThorStarlord/auteur/pull/683) 20-Chapter revised working manuscript and specialist craft; #686 complete compact Meridian House Book I (reported 6,471 words). Direct authored, not native product-caused uplift. | Retain and consult knowledge independently; learn from meaningful creative work through actual owners; preserve literary standards without universal scores. |
+| Operational convergence (C11,C12) | I: local-first CLI and served Studio, existing evidence policy. D: #685 is principal combined runtime candidate; #686 independently reviewable Markdown. Numerous historical/stacked open PRs; do not confuse branch inventory with product backlog. | Integrate or disposition current heads based on evidence/authority; one coherent supported baseline, bounded issue ownership, useful docs and explicit limits. |
+
+#685's latest evidence commit `1730e3c5b43ffeb606bc0039454ff98b2f8ffe36` reports unchanged production/test blobs from exercised source `5b93ac4f978b536b1dd93a28682f01bc870e00ec`, with a minimal Blueprint adapter and namespace-package import; this strengthens the Chapter component evidence but not full application qualification. The earlier #673 handoff still names the older source; reconcile its exact-head pointer and existing test responsibilities before execution, not by repeating already satisfied isolated checks. Prior Git DNS/archive/dispatch limitations are recorded, not evidence of a product defect.
+
+## 5. Cumulative construction roadmap
+
+A milestone is a recognizable usable product state, not a sprint, test gate for unrelated work, package version, or exhaustive feature list. Milestones build on one another; a later capability may already exist, and independently useful work may proceed in parallel. The dependency order is about integrated completion claims, not a rigid coding queue.
+
+```text
+M0 coherent development baseline / independent retained knowledge
+          |
+M1 bounded core narrative compiler (existing 1.0 support scope)
+          |
+M2 continuous author-agent atelier (one coherent interaction system)
+          |
+M3 situated creative intelligence in real construction
+          |
+M4 complete literary Book journey
+          |
+M5 connected Book/Series journey and continuity
+          |
+M6 bounded functional product completeness
+          |
+M7 ongoing maturity, horizon expansion and creative effectiveness
+```
+
+M0/M1 and M2/M3 integration may overlap; M4/M5 may exercise existing later-scope owners before earlier milestones are declared complete. M6 is an aggregation of actual outcomes, not a new feature or permanent campaign. The existing F/X ladders describe stress and exposure envelopes within these milestones: F2/X3 are relevant to M4, F3+ and X4+ may inform M4/M5 extensions, not a compulsory pass of every future ladder rung. The artistic accomplishment lens informs all construction, not a parallel mandatory gate.
+
+| Milestone | Starting position | Product-state exit | Main obligations / dependency |
+| --- | --- | --- | --- |
+| M0 — Baseline coherence | Substantial main plus #685 code draft and #686 docs candidate; some isolated lifecycle evidence | Traceable current integration candidate, explicit evidence/branch disposition, no lost creative source, named actionable next responsibility. An external block remains visible; no claim of runtime ready merely from source union. | C12 enabling; no prerequisite for independent docs/knowledge work. |
+| M1 — Core narrative compiler | Existing supported path and historical tests; not current exact-head 1.0 qualified | Actual supported premise→identity→structure→bounded scene/chapter→review/accept→local HTML/EPUB path, with safety/recovery, setup and focused boundary evidence. 1.0 release qualification remains separate if chosen. | C1,C4,C6,C7,C10,C12 at existing bounded 1.0 promise; M0 identifies tested baseline. |
+| M2 — Integrated authoring environment | Existing Studio/guided CLI plus working lifecycle and pending #685 interactions | A fresh author/agent can enter, create rich working Architecture, explore, revise, move toward Realization, reopen and understand the next action without manually wiring subsystems. Graph optional, source identity and working/accepted distinction intact. | C1,C4,C5,C8,C10,C11; consumes M1 shared lifecycle, can be constructed alongside core checks. |
+| M3 — Situated creative intelligence | Pack and specialist research; source-level composition candidate | Relevant genre/craft/exemplar/author context actually reaches owner-prepared creative work, meaningful different possibilities and artistic tradeoffs result, and selected knowledge and alternatives carry into later work. Author can challenge or reject. No claim of general creative uplift. | C2,C3,C4,C5,C6; M2 interaction/owner boundaries. |
+| M4 — Complete literary Book environment | Chapter/Book owners, bounded F2/X3 fixture, #685 Expression improvement | A coherent finite multi-Chapter work is developed, completed, revised and locally exported; old prose is available when it matters; actual working/accepted state resumes correctly. Book completion and reconciliation stay separate. | C6,C7,C8,C10,C11; consumes M1 core, M2/M3 creative collaboration. |
+| M5 — Long-horizon narrative atelier | Book/Series working architecture, continuity review and retained research | Accepted prior Book history informs a meaningful subsequent Book development, preserves prior meaning, supports a later creative decision and re-entry without manual reconstruction; a cross-Book relationship/obligation is handled honestly. | C8,C9,C10,C11; M4 completed/accepted source, or valid existing accepted material with clear provenance. |
+| M6 — Functional convergence | All above bounded capabilities may exist at different evidence levels | Reconcile C1–C12 against one exact integrated supported baseline, usable journeys and documented limitations. No essential unresolved target blocker. Explicitly label remaining maturity questions. | All obligations; not a declaration based on file count, merge, or tests alone. |
+| M7 — Progressive maturity | After bounded functional completion; knowledge and research can also grow earlier | Ongoing artistic domain depth, longer horizons, human usefulness, reliability, performance, real comparative advantage and richer workflow scope; evidence and support claims expand together. | No terminal exhaustion; separate deliberate version/support extensions. |
+
+### Six development directions as coordinated streams
+
+| Stream | Primary milestone contribution | Cross-stream connection |
+| --- | --- | --- |
+| Repository and product consolidation | M0,M1,M6 | Integrates and preserves, keeps executable evidence legible; not bulk branch closure. |
+| Integrated Creative Atelier | M2,M6 | Connects the author loop, source-bound requests, review and persistence. |
+| Artistic Desire Discovery | M2,M3 | Feeds desired experience into Architecture and Realization; do not conflate inferred taste with consent. |
+| Deep Creative Domain Expertise | M3,M4,M7 | Contextual craft knowledge informs concrete construction, receives lessons back from real literary work. |
+| Longitudinal Literary Realization | M3,M4,M5 | Realized prose and artistic aims inform subsequent development; working revision preserves selected source. |
+| Long-Horizon Narrative Architecture | M4,M5,M7 | Supports growth, renewal, thematic and relational trajectories, and knowing when to conclude. |
+
+## 6. Executable work program
+
+Work packages are bounded transitions serving milestones and C obligations. The first lane is already selected by existing [#673](https://github.com/ThorStarlord/auteur/issues/673); the roadmap does not create a duplicate issue. Remaining packages are ordered actionable intentions: use existing owners and issues, inherit work only after verifying the prerequisite that could change scope, and select the next smallest useful responsibility from real evidence. Multiple independent lanes may proceed. Do not automatically implement every possible feature within a package.
+
+| WP / state at snapshot | Target, prerequisite, retained deliverable | Completion evidence and next decision |
+| --- | --- | --- |
+| P0 — independent docs retention; reviewable | M0/M3. Review #686 independently of runtime, retain specialist references and original works at direct-authored research ceiling; verify exact Markdown-only diff and links, preserve ancestry. | Existing doc review or equivalent exact-head checks; separately authorized integration. Does not discharge any runtime claim. |
+| P1 — active native integration, external dependency | M0/M2/M3/M4. Resume #673 on **current #685 head**, reconcile its source/evidence-only movement, real checkout and package setup, affected Chapter/Project/Bard and Studio/Genre/Realization suites. Repair actual failures only in owning modules. | Source/import identity, exact focused L1 and named L2/served boundary checks; real owner use or precise partial boundary. No repeated isolated reconstruction solely to make progress. Code-bearing merge only under governing evidence/authority. |
+| P2 — core V1 path closure | M1. Use known canonical reference and actual installed source; map supported 1.0 path and check concrete remaining gaps in Story Discovery/Identity, Blueprint/Structure, Scene/Chapter, Book reconciliation, local exports. Reuse applicable exact-head tests. | Supported paths have documented runnable commands, bounded owner outcomes and failure safety; identify omissions separately. Do not require F3+/advanced Book intelligence for this milestone. |
+| P3 — continuous authoring spine | M2. Exercise current Studio entry, working Vision/Architecture, actual agent response, review/revision, Realization handoff and resume. Inspect host bridge and visible pending/complete interaction, where the prior Quick Draft friction matters. | Native request/response/currentness records and usable guided/CLI re-entry. Repair concrete navigation/response/persistence seams; no second orchestrator, new mandatory manual editor or new owner. |
+| P4 — context and creative composition | M3. On the integrated candidate after P1 prerequisites, use an actual creative undertaking and relevant selected genre/design/specialist sources, purpose-sensitive Explore/Compare and contextual Realization. Develop alternatives that serve the work; optionally use direct consultation even before runtime qualification. | Captured sources, exact actual owner request and real output; source-bounded contextual decision and review, no forced pack. Repair missing context or misleading presentation when observed. No required four-arm experiment or arbitrary alternative count. |
+| P5 — sustained Book construction | M4. Use the native P2/P3 owners, a meaningful finite project or valid existing accepted material. Develop contiguous Chapters, early Expression recall, artistic Working revision, reviewed acceptance, Book assembly, one meaningful reconciliation and export. | Actual retained accepted and working artifact identities, re-entry, context delivery, accepted-source reconciliation, safe export. Separate creative judgment from mechanical completion. F2/X3 evidence may inform cases; no artificial six-Chapter quota or novel word-count target. |
+| P6 — connected Series construction | M5. Use P5 accepted work or legitimate prior Book history; existing Series/Working Book/Global Map/continuity owners. Develop a subsequent Book's distinctive attraction, prior obligation, character/relationship development, review and fresh-context resume; handle a real cross-Book decision. | Source-qualified accepted history, a substantive subsequent Book candidate, consequence/uncertainty handling, preserved author control; honest limits on horizon. Expand frontier only if actual construction requires it. |
+| P7 — product experience and closure reconciliation | M2–M6 continuous; final pass at M6. Crosswalk all C obligations to actual evidence at current integrated baseline; remove observed user-facing duplication, document supported journey entry, setup, ordinary continuation, limits and advanced paths. | No essential journey gap hidden behind isolated subsystem success; issue/evidence disposition and focused validation. Separate unmet C obligations from deferred maturity and release work. |
+| P8 — ongoing artistic knowledge and maturity | Independent valuable research may proceed alongside M0–M6; post-M6 sustained evolution. Select next creative commission/knowledge deepening from desired accomplishment and actual use, not automatic sequel. | Retained original work or genuinely reusable contextual knowledge; any runtime change traces to actual gap and existing owner. Comparative/human/scale claims use appropriate evidence when selected. |
+
+P1 exact reentry: read the current #673 execution package and verify latest #685 ref. At the recorded source, first run the existing Project/Chapter/context/Bard pytest slice; then the named Architecture/Genre/Realization/engine-composition owner suites, Node bridge/composition tests and served Studio browser checks from #673. The 16/16 recovered lifecycle cases and real revision at #685's latest evidence checkpoint reduce uncertainty at that boundary; they do not replace the actual checkout or the listed integration tests. If a connected executor is unavailable, retain the blocker, proceed only on independently warranted work such as P0 and bounded useful planning/knowledge, and do not invent source changes to compensate.
+
+P2–P7 are not permission to merge drafts, alter the permanent scope, perform unrelated maintenance or pre-build all possible features. Before each package starts, inspect the current baseline and applicable product/authority contract; identify the owning boundary, concrete user outcome, cheapest sufficient evidence, stop condition and exact next action. Prefer direct retained construction plus use over duplicative experiment when safe and warranted.
+
+## 7. Operational execution and progress
+
+### Stable destination, adaptive path
+
+- Keep the target model and completion obligations stable unless evidence/owner intent materially changes the target. Do not reopen the product thesis merely because a branch advanced or a local defect appeared.
+- At an actual milestone transition, reconcile what capability or experience changed, which C obligations have sufficient evidence, what remains, and the next package. Ordinary commits update PR/issue evidence and STATUS as appropriate, not the roadmap every time.
+- Prioritize a missing prerequisite of the next meaningful integrated user journey; do not let an isolated opportunity displace the roadmap simply because it is interesting. A cheap valuable independent increment can proceed when it serves the target without bypassing a blocked claim.
+- A work package is complete when its declared deliverable and appropriate evidence are returned, not when a long-horizon product is declared complete. A later required milestone may be blocked while independently useful construction continues.
+- Treat superseded/intermediate PRs as historical evidence, candidates or integration ancestors; verify exact ancestry and unique content before proposing closure. Never delete or close creative research merely to improve counts.
+
+### Progress representation (no new tracker or score)
+
+Use the existing [STATUS](../../STATUS.md), PRs/issues and qualification records for current execution state. At meaningful reentry, reconstruct the following compact view from actual evidence; it is a reporting convention, not a new schema or runtime:
+
+| Question | Initial snapshot |
+| --- | --- |
+| Target | Bounded functional narrative atelier; M6 |
+| Current product state | Substantial M1/M2 mechanisms; M3/M4 candidate/research; M5 partial. None newly declared complete by this plan. |
+| Leading responsibility | P1 / #673, integrated candidate #685; newer recovered Chapter evidence available, full native execution still outstanding |
+| Independent responsibility | P0 / #686 docs candidate, independently reviewable; no requirement for a new manuscript |
+| Next product-state decision | On actual integration results, repair the lowest owning defect or proceed to core/continuous authoring closure; no new foundation selected |
+| Remaining scope | C1–C12 gap closure through P2–P7; P8 maturity is nonterminal |
+| Claim boundaries | Code candidate not merged/qualified; direct-authored fiction not native product efficacy; local release scope separate |
+
+At any review, mark an obligation as demonstrated only with an identified supported baseline, source path/issue or actual receipt, relevant context, outcome and explicit claim ceiling. Partial/unavailable evidence stays partial/unavailable. No percentage-complete claim from number of files, PRs, or C rows. Reuse valid previous work rather than rerun every milestone at every head; reverify affected boundaries when evidence/currentness warrants.
+
+### Terminal condition and autonomous continuation
+
+Continue within the granted repository envelope until the authorized responsibility is done, a new independently warranted one is selected, or a genuine external, protected authority or scope boundary is reached. The **program's functional terminal condition** is M6 at the defined support envelope with C1–C12 reconciled. This is distinct from the terminal condition for a particular execution session. Do not equate completion of this planning document, a merged feature, or an externally blocked test with completion of the atelier. Do not indefinitely add new directions to the completion contract. Once M6 is established, maintain and expand the product under M7 rather than reopening its foundational completion on every useful idea.
+
+## 8. Deliberate non-goals and residual decisions
+
+No sixth semantic layer, parallel canon, mandatory new retrieval/orchestration system, global persona taxonomy, automatic acceptance, cloud/collaboration/native GUI, billing, scraping or external auto-publishing. No new artistic score or required comparison protocol. No automatic release or merge. No exhaustive genre coverage, full-length novel quota, fixed Book count beyond the bounded representative journey, or guaranteed artistic quality.
+
+The delegated planning decisions in this document are the evolved target, bounded support envelope, milestone dependencies, lead integration lane and parallel knowledge lane. The existing PRD's artistic-value ambition remains controlling. A change to permanent product constraints, canonical semantic ownership, irreversible migration, protected publication/release, or a different product thesis requires the applicable separate authority. This plan itself does not change user story canon or expand the 1.0 release guarantee.
+
+The role of this document is the durable target-to-completion construction plan. The Product Evolution Roadmap retains candidate directions; Capability and Experience Frontiers retain stress and selection guidance; PRD and Mission govern purpose and scope; STATUS/issues/PRs own operational truth. Earlier strategic artifacts remain historical, not overwritten. Implementation and evidence return through existing repository surfaces, not a new master strategic controller.
+
+> A development milestone is a new usable product state, not merely an accumulation of tasks. The architecture enables the work; the literary work is the purpose.
