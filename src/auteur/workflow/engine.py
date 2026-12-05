@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import shutil
+import shlex
 import subprocess
 from pathlib import Path
 from typing import Any
@@ -101,7 +102,8 @@ class WorkflowEngine:
 
     def analyze(self) -> WorkflowState:
         """Analyze project state and return a complete WorkflowState."""
-        stages = detect_stages(self.root)
+        project_status = gather_status(self.root)
+        stages = detect_stages(self.root, status=project_status)
         errors: list[str] = []
 
         # Probe lifecycle data if a lifecycle service is configured
@@ -165,14 +167,13 @@ class WorkflowEngine:
                 details={"source": "workflow_probe"},
             ))
 
-        actions = recommend_actions(stages, decisions=decisions, lifecycle=lifecycle_data,
+        actions = recommend_actions(stages, status=project_status,
+                                    decisions=decisions, lifecycle=lifecycle_data,
                                     commitment=commitment_data, project_root=self.root)
         if cs is not None and cs.value == "identity" and not decisions:
             from auteur.story_discovery_workflow import apply_story_discovery_workflow_routing
 
             actions = apply_story_discovery_workflow_routing(self.root, actions)
-        gather_status(self.root)
-
         summary = self._build_summary(stages, cs, blockers, lifecycle=lifecycle_data,
                                       commitment=commitment_data)
 
@@ -300,7 +301,9 @@ class WorkflowEngine:
 
         # Re-evaluate project state before dispatching
         state = self.analyze()
-        if state.current_stage is None:
+        if state.current_stage is None and (
+            action not in state.actions or not action.command
+        ):
             return {
                 "action": action.label,
                 "executed": False,
@@ -309,7 +312,15 @@ class WorkflowEngine:
             }
 
         # Parse command into structured argument list (no shell=True)
-        parts = action.command.split()
+        try:
+            parts = shlex.split(action.command)
+        except ValueError as exc:
+            return {
+                "action": action.label,
+                "executed": False,
+                "exit_code": 2,
+                "error": f"Cannot parse command: {exc}",
+            }
         if len(parts) < 2 or parts[0] != "auteur":
             return {
                 "action": action.label,
