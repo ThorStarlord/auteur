@@ -101,6 +101,16 @@ class WorkflowAction:
     description: str = ""
     auto_executable: bool = False
 
+    def to_dict(self) -> dict[str, Any]:
+        """Serialize an action for stable machine-readable workflow output."""
+        return {
+            "label": self.label,
+            "command": self.command,
+            "authority": self.authority.value,
+            "description": self.description,
+            "auto_executable": self.auto_executable,
+        }
+
 
 @dataclass
 class StageProgress:

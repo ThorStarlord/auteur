@@ -1,26 +1,26 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-05 (targeted product-convergence checkpoint)
+**Last reconciled:** 2026-12-05 (M0 integration and P2/C1 continuation)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `efdbaa69855d75816a5c2fe10d183291db8d94fa` (PR #687 roadmap integration; development baseline, not release qualification)
+**Main reviewed for this reconciliation:** `f47bad246c6598d7466b07f023a6583b265ce171` (PR #685 integration; development baseline, not release qualification)
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
 Short operational handoff only; history belongs in Git, PRs, issues, qualification, and evidence records. Read [MISSION.md](MISSION.md), [docs/narrative-architecture.md](docs/narrative-architecture.md), and [docs/product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
 
-## 2026-12-05 Product convergence planning — targeted handoff
+## 2026-12-05 Product convergence — operational checkpoint
 
 The owner endorsed the integrated narrative atelier as the intended development destination, with the bounded [1.0 Support Scope](docs/1.0-scope.md) as an intermediate milestone. The [Integrated Product Construction and Convergence Roadmap](docs/product/auteur-product-convergence-roadmap.md) maps the existing Mission/PRD to twelve bounded functional completion obligations, cumulative product states and a coordinated execution program. It is a development planning contract, not a change to the Mission, 1.0 release promise, architecture, existing acceptance owners or current qualification status.
 
-**Integrated planning and knowledge:** [#687](https://github.com/ThorStarlord/auteur/pull/687) merged as `efdbaa69855d75816a5c2fe10d183291db8d94fa`, making the owner-endorsed convergence roadmap canonical. [#686](https://github.com/ThorStarlord/auteur/pull/686) merged as `2f5d5330adeccf91435fc475cf48653c45375443`, retaining specialist knowledge and direct-authored fiction. These are development and knowledge baselines, not application or release qualification.
+**M0 — Integrated baseline:** [#687](https://github.com/ThorStarlord/auteur/pull/687) merged as `efdbaa69855d75816a5c2fe10d183291db8d94fa`, making the owner-endorsed convergence roadmap canonical. [#686](https://github.com/ThorStarlord/auteur/pull/686) merged as `2f5d5330adeccf91435fc475cf48653c45375443`, retaining specialist knowledge and direct-authored fiction. [#685](https://github.com/ThorStarlord/auteur/pull/685), whose exact head was `c028a85e34926c56b7e4b1b43f4313f3d863f807`, merged as `f47bad246c6598d7466b07f023a6583b265ce171`; #684 was included as an exact ancestor. This is an integrated development baseline, not release qualification.
 
 **Native execution:** [#673](https://github.com/ThorStarlord/auteur/issues/673) is closed after source-identified native execution. The selected Project/Chapter/author-context/Bard slice passed 81 tests; Architecture/Genre/Realization/composition passed 160; Node passed 18; served-browser checks passed 3. This closes P1's named integration responsibility, not full application qualification.
 
-**Current runtime candidate:** [#685](https://github.com/ThorStarlord/auteur/pull/685) remains a draft PR, reconciled with the merged documentation baseline at `6052df6a9a52e11943b842997c45bb21e6eb6841`. A disposable accepted-Book journey exposed and repaired stale publication selection, title-only reconciliation inspection, and completion-hash projection. Focused Book reconciliation/acceptance, publishing/status, and lint checks passed on that head. The candidate has not been merged or release-qualified; M0 and P2 remain in progress.
+**M1/P2 — Core path remains open:** a disposable accepted-Book journey exposed and repaired stale publication selection, title-only reconciliation inspection, completion-hash projection, and inconsistent current/legacy reconciliation status. The final status repair at `c028a85e` passed focused status projection and Book acceptance smoke checks; Book reconciliation/acceptance and publishing/status slices passed on the immediately preceding source head. No full L3 regression or release qualification was run. A coherent premise-to-completed-Book path remains to be demonstrated.
 
-**Continuation:** finish the active C1 recovery-command correction on the #685 branch, then continue against the smallest evidenced core or author-experience gap. Preserve the historical evidence below at its original claim ceilings; do not treat these targeted checks as M6 completion.
+**C1/C11 — Agent/CLI entry:** the invalid `auteur init` recovery suggestion is fixed. The current P2 continuation adds a structured `action_details` field to `workflow next --json` while preserving the existing string-valued `action`; focused workflow and golden-path tests pass. This improves the machine interface but does not by itself complete reachable entry or the integrated author journey.
 
-**Continuation:** retain the creative knowledge independently; complete actual integrated native use and repair observed friction when a connected executor is available; then close the existing core, authoring, creative intelligence, Book and Series journey gaps in the roadmap's cumulative order. Do not create a second tracker or turn every candidate direction into a task. This is not a full status reconciliation; the historical evidence below retains its original ceilings.
+**Next selected gap:** use existing genre/craft knowledge owners in a bounded disposable creative undertaking to demonstrate a source-grounded composition and an honest no-fit/alternative path for C3. M1's finite accepted-Book/export journey remains an essential parallel completion gap. Preserve historical evidence below at its original claim ceilings; do not treat these targeted checks as M6 completion.
 
 ## 2026-11-13 Working Book Architecture — targeted strategic reconciliation
 

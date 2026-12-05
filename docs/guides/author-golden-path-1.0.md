@@ -15,7 +15,10 @@ auteur workflow next
 
 The command reports the first useful action, its command, its authority level,
 and a description. `workflow next --json` is the stable machine-readable
-projection for automation. Actions marked `read_only`, `derived_artifact`, or
+projection for automation. It preserves the existing string-valued `action`
+field and adds `action_details`, with `label`, `command`, `authority`,
+`description`, and `auto_executable` fields when an action is recommended.
+Actions marked `read_only`, `derived_artifact`, or
 `candidate_generation` may be safely dispatched by the workflow executor;
 `authority_bearing` and `canonical_mutation` actions require the author.
 

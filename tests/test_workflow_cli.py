@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path
 
 import pytest
@@ -181,3 +182,27 @@ class TestFormatters:
         output = format_workflow_status(result)
         for stage in ["identity", "structure", "drafting"]:
             assert stage in output
+
+
+class TestJsonProjection:
+    def test_workflow_next_json_exposes_structured_action_details(
+        self, project_root: Path, capsys
+    ) -> None:
+        from auteur.cli import main
+
+        assert main(["workflow", "next", str(project_root), "--json"]) == 0
+        payload = json.loads(capsys.readouterr().out)
+
+        assert isinstance(payload["action"], str)
+        details = payload["action_details"]
+        assert set(details) == {
+            "label",
+            "command",
+            "authority",
+            "description",
+            "auto_executable",
+        }
+        assert details["label"]
+        assert details["command"]
+        assert details["authority"]
+        assert isinstance(details["auto_executable"], bool)
