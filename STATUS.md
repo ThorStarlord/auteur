@@ -8,6 +8,14 @@
 
 Short operational handoff only; history belongs in Git, PRs, issues, qualification, and evidence records. Read [MISSION.md](MISSION.md), [docs/narrative-architecture.md](docs/narrative-architecture.md), and [docs/product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
 
+## 2026-12-05 Product convergence planning — targeted handoff
+
+The owner endorsed the integrated narrative atelier as the intended development destination, with the bounded [1.0 Support Scope](docs/1.0-scope.md) as an intermediate milestone. The [Integrated Product Construction and Convergence Roadmap](docs/product/auteur-product-convergence-roadmap.md) maps the existing Mission/PRD to twelve bounded functional completion obligations, cumulative product states and a coordinated execution program. It is a development planning contract, not a change to the Mission, 1.0 release promise, architecture, existing acceptance owners or current qualification status.
+
+**Current execution anchor:** [#685](https://github.com/ThorStarlord/auteur/pull/685) was inspected at `1730e3c5b43ffeb606bc0039454ff98b2f8ffe36`; its latest evidence reports 16/16 recovered actual Chapter-owner lifecycle cases and same-agent artistic revision, with unchanged production/test blobs from `5b93ac4f978b536b1dd93a28682f01bc870e00ec`. That is bounded isolated execution, not a full package/Studio/native Book journey or original repository test pass. [#673](https://github.com/ThorStarlord/auteur/issues/673) remains the connected execution handoff; reconcile its earlier head pointer against the live candidate before running the named focused and integration suites. [#686](https://github.com/ThorStarlord/auteur/pull/686) at `9db8d348e19027c96a0b44c5404365d7516c01de` remains independently reviewable documentation and direct-authored fiction, not application efficacy evidence. No new runtime work, merge, acceptance, release, or qualification is claimed here.
+
+**Continuation:** retain the creative knowledge independently; complete actual integrated native use and repair observed friction when a connected executor is available; then close the existing core, authoring, creative intelligence, Book and Series journey gaps in the roadmap's cumulative order. Do not create a second tracker or turn every candidate direction into a task. This is not a full status reconciliation; the historical evidence below retains its original ceilings.
+
 ## 2026-11-13 Working Book Architecture — targeted strategic reconciliation
 
 **Targeted evidence checkpoint:** [PR #561](https://github.com/ThorStarlord/auteur/pull/561) merged as `14c290ea`; this section is **not** a full repository-status, release, or F2/X3 frontier reconciliation. [Strategic synthesis](docs/research/2026-11-13-working-book-architecture-strategic-reconciliation.md).
@@ -112,8 +120,8 @@ Issue #318 remains open. The latest full six-Chapter execution used a
 fixture-complete disposable reconstruction from source `ef5ae8c7910fe7b3db38f6e2af87d1f45ed6182c`.
 It does not recover the unavailable original workspace or replace the
 historical Windows execution below. The full report and independent Browser
-review are in [qualification evidence](qualification-evidence/glass-archive-fixture-complete-20261015.md)
-and [the X3 Browser review](qualification-evidence/glass-archive-x3-browser-review-20261015.md).
+review are in [qualification evidence](docs/qualification-evidence/glass-archive-fixture-complete-20261015.md)
+and [the X3 Browser review](docs/qualification-evidence/glass-archive-x3-browser-review-20261015.md).
 
 - **F2 narrative behavior:** bounded simulated-author pass for this six-Chapter
   reconstruction. It does not establish human creative judgment or general
@@ -153,7 +161,7 @@ The repair is committed as `c17771db218565625915fd9d90b6cb9f2fd5a396` on top of 
 
 ## Quick Draft (#310)
 
-Four core host-agent Quick Draft scenarios were run (mystery, character-driven, speculative, intentionally vague), plus the requested Sister Beatrice / convent follow-up. All generated responses remained Working drafts (`accepted: false`). The follow-up selected only Sister Beatrice and the convent for a noncanonical handoff; other detected discoveries were excluded. The complete requests, responses, outputs, hashes, and measured word counts are in [post-#436 product-use evidence](qualification-evidence/4122321-post436-product-use.json).
+Four core host-agent Quick Draft scenarios were run (mystery, character-driven, speculative, intentionally vague), plus the requested Sister Beatrice / convent follow-up. All generated responses remained Working drafts (`accepted: false`). The follow-up selected only Sister Beatrice and the convent for a noncanonical handoff; other detected discoveries were excluded. The complete requests, responses, outputs, hashes, and measured word counts are in [post-#436 product-use evidence](docs/qualification-evidence/4122321-post436-product-use.json).
 
 Observed issue: a Browser session displayed `awaiting_host_agent`, disabled its editor, and did not expose the request prompt/hash in the page. No natural notification to the active coding-agent environment was observed; this run required task context and local request inspection. The API accepted a response, but the page did not update during the observed wait; reopening the session displayed the saved draft. This does not establish a general host bridge or successful unattended fulfillment.
 
