@@ -30,7 +30,7 @@ def project(tmp_path: Path) -> Path:
 
 
 def install_context(monkeypatch, state: dict[str, str]) -> None:
-    def contextual_plan(project_root: Path, chapter_index: int):
+    def contextual_plan(project_root: Path, chapter_index: int, **_options):
         return SimpleNamespace(
             draft_handoff_ready=True,
             context={"author_context": {
@@ -274,3 +274,90 @@ def test_completion_does_not_mutate_existing_accepted_artifacts(tmp_path, monkey
     )
     after = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in tracked}
     assert before == after
+
+def _longitudinal_project(tmp_path: Path) -> Path:
+    root = project(tmp_path)
+    passages = {
+        1: "Two taps came from the pantry, then a pause, then one.",
+        4: "The street was empty.",
+        5: "Mara waits for the morning.",
+    }
+    for index, prose in passages.items():
+        chapter = root / "chapters" / f"{index:02d}"
+        chapter.mkdir(parents=True, exist_ok=True)
+        (chapter / "final.md").write_text(prose, encoding="utf-8")
+    return root
+
+
+def test_real_owner_prepares_selected_expression_and_artistic_aim(tmp_path):
+    root = _longitudinal_project(tmp_path)
+    ref = "chapters/01/final.md"
+    early = (root / ref).read_text(encoding="utf-8")
+    baseline = generation.prepare_chapter_generation(root, 6, command_id="baseline")
+    assert early not in request_for(baseline).user
+    baseline_receipt = json.loads(baseline.receipt_path.read_text())
+    assert "selected_expression_refs" not in baseline_receipt
+    assert "artistic_goal" not in baseline_receipt
+
+    goal = "Let recognition of the sound carry tenderness and dread without changing established events."
+    options = {"selected_expression_refs": [ref], "artistic_goal": goal}
+    prepared = generation.prepare_chapter_generation(root, 6, command_id="payoff", **options)
+    request = request_for(prepared)
+    receipt = json.loads(prepared.receipt_path.read_text())
+    assert early in request.user
+    assert goal in request.user
+    assert "explicit_expression_selection" in request.user
+    assert "not an accepted story fact" in request.user
+    assert receipt["selected_expression_refs"] == [ref]
+    assert receipt["artistic_goal"] == goal
+    assert prepared.source_fingerprint != baseline.source_fingerprint
+    assert generation.prepare_chapter_generation(root, 6, command_id="payoff", **options) == prepared
+    with pytest.raises(ValueError, match="stale"):
+        generation.prepare_chapter_generation(root, 6, command_id="payoff", selected_expression_refs=[ref])
+    tracked = [root / ref, root / "blueprint.yaml", root / "bible.json"]
+    before = {p: p.read_bytes() for p in tracked}
+    # Deterministic response fixture exercises lifecycle only, not creative quality.
+    response = build_host_agent_response(request, "A Working recognition scene.")
+    result = generation.complete_chapter_generation(
+        root, 6, command_id="payoff", response_payload=response,
+    )
+    assert result.draft_path.read_text(encoding="utf-8") == "A Working recognition scene.\n"
+    assert all(p.read_bytes() == content for p, content in before.items())
+    assert not (root / "chapters/06/final.md").exists()
+
+
+@pytest.mark.parametrize("mutation", ["edit", "remove", "tamper_goal", "tamper_selection"])
+def test_real_owner_rejects_stale_or_unavailable_selected_source(tmp_path, mutation):
+    root = _longitudinal_project(tmp_path)
+    ref = "chapters/01/final.md"
+    prepared = generation.prepare_chapter_generation(
+        root, 6, command_id="payoff", selected_expression_refs=[ref],
+        artistic_goal="Use the earlier sound in a moment of recognition.",
+    )
+    response = build_host_agent_response(request_for(prepared), "A now stale response.")
+    if mutation == "edit":
+        (root / ref).write_text("A different established sound.", encoding="utf-8")
+    elif mutation == "remove":
+        (root / ref).unlink()
+    else:
+        receipt = json.loads(prepared.receipt_path.read_text())
+        if mutation == "tamper_goal":
+            receipt["artistic_goal"] = "A different aim."
+        else:
+            receipt["selected_expression_refs"] = ["chapters/04/final.md"]
+        prepared.receipt_path.write_text(json.dumps(receipt), encoding="utf-8")
+    with pytest.raises(ValueError, match="stale|unavailable or ambiguous"):
+        generation.complete_chapter_generation(
+            root, 6, command_id="payoff", response_payload=response,
+        )
+    assert not (root / "chapters/06/draft_v1.md").exists()
+
+
+def test_real_owner_refuses_nonaccepted_path_before_preparing_request(tmp_path):
+    root = _longitudinal_project(tmp_path)
+    (root / "chapters/01/draft_v1.md").write_text("Unaccepted proposal.", encoding="utf-8")
+    with pytest.raises(ValueError, match="unavailable or ambiguous"):
+        generation.prepare_chapter_generation(
+            root, 6, command_id="bad", selected_expression_refs=["chapters/01/draft_v1.md"],
+        )
+    assert not list(root.glob(".auteur/beginner/chapter_generation/chapter-06/bad.*"))
