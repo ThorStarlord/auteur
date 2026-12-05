@@ -99,16 +99,37 @@ def compose_author_context(
     accepted_expressions: list[dict[str, Any]] | tuple[dict[str, Any], ...] = (),
     pending_updates: list[dict[str, Any]] | tuple[dict[str, Any], ...] = (),
     needs_attention: list[dict[str, Any]] | tuple[dict[str, Any], ...] = (),
+    selected_expression_refs: list[str] | tuple[str, ...] = (),
+    artistic_goal: str | None = None,
 ) -> dict[str, Any]:
     """Compose a bounded Chapter-N context while preserving full evidence access.
 
     Selection is intentionally modest: retain events from the prior two Chapters
     plus older events whose accepted summary/state overlaps the current plan's
     existing text. This is deterministic lexical relevance over accepted data,
-    not semantic search, embeddings, or a new source of story truth.
+    not semantic search, embeddings, or a new source of story truth. Explicit
+    selections take precedence within the same Expression chapter limit.
     """
     if chapter_index < 1:
         raise ValueError("chapter_index must be positive")
+    if (
+        not isinstance(selected_expression_refs, (list, tuple))
+        or len(selected_expression_refs) > _MAX_EXPRESSION_CHAPTERS
+        or any(not isinstance(ref, str) or not ref for ref in selected_expression_refs)
+    ):
+        raise ValueError("selected_expression_refs must contain at most four nonempty references")
+    if len(set(selected_expression_refs)) != len(selected_expression_refs):
+        raise ValueError("selected_expression_refs must be distinct")
+    if artistic_goal is not None and (
+        not isinstance(artistic_goal, str)
+        or not artistic_goal.strip()
+        or len(artistic_goal) > 2000
+    ):
+        raise ValueError("artistic_goal must be nonblank text of at most 2000 characters")
+    explicit_priority = {
+        ref: len(selected_expression_refs) - position
+        for position, ref in enumerate(selected_expression_refs)
+    }
 
     focus = _outline_focus(current_outline, role)
     recent_floor = max(1, chapter_index - _RECENT_CHAPTER_WINDOW)
@@ -158,7 +179,7 @@ def compose_author_context(
     # synchronization is incomplete. Select at Chapter granularity so the
     # composer stays deterministic and inspectable rather than inventing a
     # semantic summarizer or hidden retrieval layer.
-    expression_candidates: list[tuple[bool, int, int, dict[str, Any]]] = []
+    expression_candidates: list[tuple[int, bool, int, int, dict[str, Any]]] = []
     all_expression_refs: list[str] = []
     for item in accepted_expressions:
         if not isinstance(item, dict):
@@ -178,21 +199,26 @@ def compose_author_context(
         all_expression_refs.append(source_ref)
         overlap = focus & _tokens(text)
         recent = expression_chapter >= recent_floor
-        if recent or overlap:
+        priority = explicit_priority.get(source_ref, 0)
+        if recent or overlap or priority:
             expression_candidates.append(
-                (recent, len(overlap), expression_chapter, {
+                (priority, recent, len(overlap), expression_chapter, {
                     "chapter_index": expression_chapter,
                     "text": text,
                     "source_ref": source_ref,
                     "authority": "accepted_expression",
                     "relevance_reasons": (
-                        (["recent_accepted_expression"] if recent else [])
+                        (["explicit_expression_selection"] if priority else [])
+                        + (["recent_accepted_expression"] if recent else [])
                         + (["current_plan_overlap:" + ",".join(sorted(overlap)[:6])] if overlap else [])
                     ),
                 })
             )
-    expression_candidates.sort(key=lambda row: (row[0], row[1], row[2]), reverse=True)
-    selected_expression = [row[3] for row in expression_candidates[:_MAX_EXPRESSION_CHAPTERS]]
+    for ref in selected_expression_refs:
+        if all_expression_refs.count(ref) != 1:
+            raise ValueError(f"selected Expression reference is unavailable or ambiguous: {ref!r}")
+    expression_candidates.sort(key=lambda row: row[:4], reverse=True)
+    selected_expression = [row[4] for row in expression_candidates[:_MAX_EXPRESSION_CHAPTERS]]
     selected_expression_refs = {item["source_ref"] for item in selected_expression}
 
     history_refs = [
@@ -218,6 +244,7 @@ def compose_author_context(
             "role": role,
             "source_ref": role_ref,
             "authority": "planning_context",
+            **({"artistic_goal": artistic_goal} if artistic_goal is not None else {}),
         },
         "accepted_history": accepted_history,
         "accepted_expression": selected_expression,
@@ -235,7 +262,12 @@ def compose_author_context(
             "omitted_accepted_event_refs": omitted_event_refs,
         },
         "selection": {
-            "mode": "bounded_recency_plus_current_plan_overlap",
+            "mode": (
+                "explicit_selection_plus_bounded_recency_and_overlap"
+                if selected_expression_refs else "bounded_recency_plus_current_plan_overlap"
+            ),
+            **({"selected_expression_refs": list(selected_expression_refs)}
+               if selected_expression_refs else {}),
             "recent_chapter_window": _RECENT_CHAPTER_WINDOW,
             "accepted_events_considered": len(all_event_refs),
             "accepted_events_selected": len(accepted_history),
