@@ -457,7 +457,8 @@ def test_artistic_revision_creates_new_working_version_and_binds_sources(tmp_pat
     receipt = json.loads(Path(prepared["receipt_path"]).read_text(encoding="utf-8"))
     request = load_host_agent_request(Path(prepared["request_path"]))
     assert receipt["revision_draft_version"] == 1
-    assert original.read_text(encoding="utf-8") in request.user
+    # Preserve the source's stored line endings; Path.read_text() normalizes on Windows.
+    assert original.read_bytes().decode("utf-8") in request.user
     assert (root / ref).read_text(encoding="utf-8") in request.user
     assert hashlib.sha256(original.read_bytes()).hexdigest() in request.user
     assert "working_noncanonical" in request.user
