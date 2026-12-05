@@ -16,11 +16,9 @@ At the next landing three schoolchildren got off.
 
 Then they emerged into the open air.
 
-Below them lay a whole district of green roofs, connected by pale bridges. The buildings occupied pieces of the lower observation ring. The old instrument supports extended past the ends of the inhabited arcs, some of them ending abruptly in the clouds. A great bronze curve hung over a garden where somebody was growing fruit trees. At its farthest point a little white house stood alone.
+Green roofs hung in the open sky. A bronze instrument support, wide enough for a road, curved over a garden full of red fruit. A woman in a blue skirt was sweeping the bridge to the garden. At the end of the surviving arc, a white house stood alone above the sea.
 
-Ruan looked down.
-
-Through a gap between the terraces he could see the sea. It was of such an extraordinary blue that he felt for a moment as though he could have reached out and touched it.
+Ruan pressed closer to the carriage window. The sea, visible through the terraces, was an impossible blue. The little house seemed to have been set there for the pleasure of looking down.
 
 The carriage swung gently as the operator brought the lift assembly toward the lower landing. Above them the red roofs of Iven's harbor were already small.
 
@@ -128,19 +126,19 @@ She asked Yara about the packet of station papers.
 
 Eri gave her the reference from Osa's catalogue.
 
-Yara brought a ledger from the next room. They found the packet's entry. A portion of the old station inventory had survived, with a later note describing the removal of some damaged papers to another house. The original duty keeper's report was not listed among the surviving leaves.
+Yara traced the entry in a ledger. "We have part of the inventory. These leaves went to another house after the break. The report you're asking for isn't listed here."
 
 Eri requested an examination of the packet.
 
 It was not large.
 
-She read it beside the window, with one of the archive attendants beside her. The surviving papers contained equipment accounts, two duty names, and a reference to a clock that had been taken out of service before the catastrophe. A later repair note referred to the station's replacement clock.
+Eri spread the few surviving leaves beside the window. Equipment accounts. Two duty names. Then a line about a clock removed from the station before the catastrophe, and a later repair note about its replacement.
 
-For a moment she thought she had found the explanation for the disagreement between Iven's grandmother and the station report.
+She sat up so quickly that the attendant looked over.
 
-Then she looked again at the dates.
+For one moment she could see the whole argument in her head, the erroneous time, the bells, the neat correction to the published account. Then she put her finger on the dates.
 
-She could establish that the clock had been replaced. She could not establish that the reading time in the published report referred to the old clock, or that the error she imagined had occurred at all. Nor did the repair note supply a common time reference for the market bell.
+Neither entry said which clock the duty keeper had consulted. Neither gave her a time for the market bell. She turned back to her notebook and copied the words she actually had.
 
 She copied the entry.
 
@@ -188,11 +186,9 @@ Saren turned back to the plate.
 
 They spent another hour at the cabinet.
 
-Ruan watched the senior's tiny field illuminating marks which had been hidden in ordinary light. It was a modest operation for him, controlled with an ease that Ruan could not imagine possessing at that scale. The two scholars argued about the order of the strokes. Saren agreed with one of them and then changed his mind after the second drew a line over the copied plate.
+The two young scholars leaned across one another to see the line. One traced it to the lower mark. Saren agreed with her, until the other turned the copied drawing and showed him where the stroke crossed. He let out a delighted exclamation.
 
-At the end Yara prepared the copying entry.
-
-The surviving portion was sufficient to establish a difference from the later thunder-script form. The absent corner was still absent. Saren paid for the authorized copy and arranged for the archive to send the finished rubbing to the Hall of Thunders. He also asked for the record of the plate's recovery, which he intended to cite in his study.
+Yara brought the ledger. Saren paid for the rubbing, asked for the plate's recovery record, and left the missing corner empty on his sketch.
 
 Eri stood beside the window, finishing her own notes.
 
@@ -250,17 +246,17 @@ Then the dark lines on his gloves filled with light.
 
 They ran outward.
 
-Ruan saw the first branch cross the stone at Saren's feet, divide, and rise into the air. Another went through the space above the lift gate. A third extended far beyond the edge of the shelter. The branches joined into a great shallow curve that seemed to reach the air itself before the air reached them.
+A dark violet branch ran over the stone, divided, and leapt upward. Its fork passed over the lift gate. Another reached past the shutter, out into the white air. They joined in a shallow arc so broad that Ruan had to turn his head to see where it ended.
 
-The wind changed its sound.
+The wind's roar split in two.
 
-White cloud struck the violet surface and divided into streams. The whole landing appeared inside a beautiful, enormous piece of glass. Beyond the field, the signs on the outer wall shook violently. Inside it, Ruan felt only the movement of the ordinary sheltered air.
+Cloud slid across the violet branches in streams. A loose sign outside the field hammered against the wall. Inside, a strand of the keeper's hair lay quiet against his cheek.
 
 He turned.
 
 Saren had raised one hand.
 
-He was watching the edge of the field where the wind struck hardest. His beautiful coat moved a little at the hem. He gave the operation a small adjustment; one of the branches broadened and the exposed portion of the landing became quiet enough for the keeper to reach the shutter catch.
+Saren watched the far edge. A little movement of two fingers widened the branch above the shutter. The attendant reached the catch.
 
 The two travelers crossed.
 
@@ -282,7 +278,7 @@ No one had brought him a reserve vessel. No one had arranged an anchor for him. 
 
 It had been his.
 
-Ruan went to the shutter and looked through its little viewing opening. Outside, the passage was full of white air. He imagined trying to reach its far edge with his own shield. At the fourth Jade Rain setting he had made a beautiful sphere, sufficient to protect himself and maintain the declared boundary for a minute. Here the distance from the market's windbreak to the far edge of Saren's field would have been large even under conditions in which Ruan's silver layer behaved perfectly.
+Ruan looked through the shutter. He tried to picture his Jade Rain sphere in the open passage: its edge would scarcely have reached the lift gate. Saren had covered the gate, the shutter, the landing beyond it, and the distance from all of them to the market. And he had bent the field into that shape, as casually as Ren used to turn a piece of glass in his holder.
 
 He had never felt the difference so strongly.
 
@@ -346,7 +342,7 @@ He took a small visiting card from his case. On it was the seal of the Hall of T
 
 Ruan took the card.
 
-It was not an agreement to compete. The senior had not suggested that the two of them should meet in the main court. There were many demonstrations at a great exhibition, and Ruan could easily imagine being given a small place in the morning, before the famous practitioners arrived.
+Ruan knew what sort of place this might mean: one of the little morning demonstrations, perhaps, before the great masters came into the court. The card promised only that somebody would look at his result.
 
 He wanted that place.
 
@@ -368,11 +364,9 @@ On the way up, the lower market came into view beneath them again. People were r
 
 Ruan stood at the carriage window.
 
-In his bag he had a brass star, a little ceramic fish, two paper copies and a visiting card. He had acquired no new technique that day. His next practice session would still be at the yellow court, where the whole silver layer would probably go out when he tried to move violet.
+He touched the card through the cloth of his bag. Tomorrow the yellow court would be waiting for him. Silver might go out again at the first change.
 
-He imagined Saren's field nevertheless.
-
-The curve had extended beyond the gate with such extraordinary ease. The senior had watched the far edge as though it were close enough to touch.
+He kept seeing Saren's fingers move, and the far edge of the field answer.
 
 Ruan looked at the distant white tower.
 

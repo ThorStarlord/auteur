@@ -8,7 +8,7 @@ He was buying breakfast in the market when someone told him.
 
 He took his breakfast to the harbor.
 
-The arriving vessel was smaller than the *Black Tern*, with four lifting ribs instead of six and a remarkable silver figure on its bow. The figure had the shape of a bird with a long, narrow tail. Its head turned a little as the vessel rose into the harbor, not from any mysterious life within the metal but because the head had been made to turn on a beautifully balanced fitting.
+Four lifting ribs unfolded beneath the arriving vessel. A silver bird perched on its bow, its long tail shining as the ship ascended. The bird's head turned into the wind. Ruan knew his father would have wanted to see the little bearing beneath its neck.
 
 Ruan was admiring the fitting when he saw the man in the violet coat.
 
@@ -18,7 +18,7 @@ Jun Saren walked down the gangway carrying his own traveling case. Two younger s
 
 Ruan had owned a picture of Saren.
 
-He had bought it from a print seller outside the White Mirror Pavilion. The print depicted a court in the eastern domain, where Saren had held a branching storm field over the entire playing surface during a winter exhibition. Several masters had appeared beneath it as very small figures. Saren himself had been drawn with a rather ridiculous amount of hair blowing behind him.
+He had bought the picture outside the White Mirror Pavilion. A violet storm spread above the eastern court; beneath it the other masters stood no taller than a thumbnail. He used to stare at it on the wall of his room while waiting for the morning bell. Saren's hair streamed almost to the edge of the print.
 
 The actual man's hair was shorter.
 
@@ -84,9 +84,9 @@ Eri introduced him.
 
 Ruan was certain the bun in his hand had been more appetizing a moment before.
 
-He smiled.
+Ruan swallowed the last bite of his bun.
 
-"I intend to make it considerably larger."
+"I've been working on the little part."
 
 "Good."
 
@@ -122,11 +122,9 @@ He laughed.
 
 Eri had known Saren since she was a girl.
 
-Her father had selected him for a long period of private study after a demonstration at the eastern school's summer court. Saren had been a tall, serious young man who took terrible care of his own notebooks and exceptionally good care of other people's instruments. He had once spent most of an afternoon helping her recover a page she had dropped into a narrow space beneath an observation desk.
+When Eri was nine, Saren had crawled under an observation desk in his best training coat to retrieve a page of hers. He had emerged covered in dust and carrying the page in both hands. Her father had chosen him for private study not long before; his own notebooks were a calamity, but he treated other people's work as if it were glass.
 
-When he had begun to be famous, she had been proud of him.
-
-When people began to ask her about him whenever she attended an exhibition, she had been rather less proud.
+She had been proud when he became famous. Then people at exhibitions began introducing her as the girl who knew Saren. At the last one, a man had asked whether he would review a paper of hers. She had wondered whether the man knew what the paper was about.
 
 They sat at a table in Osa's library. Saren opened the leather case. Inside were Tal's old crossing notes, a set of certified copies from the mainland station register, and a separate working survey belonging to the Hall of Thunders. He handed the first two sets to Eri.
 
@@ -188,7 +186,7 @@ She took the chart out from under his hand.
 
 "Naturally. I was thinking of the Hall's survey series. It would reach a good many more people."
 
-It would. The Hall's winter publications were read throughout the eastern schools. To be included in one of them was a distinction. Eri had once hoped that her own observations might appear in the back of one of her father's reports, and her father would have been glad to arrange it.
+She could see the Hall's winter volume: thick paper, black binding, copies on the desks of half the eastern masters. At nineteen she would have been thrilled to find a page of her own work in it. She had actually asked her father once whether he thought her measurements good enough for his next publication.
 
 She had changed her ambition.
 
@@ -220,7 +218,7 @@ He laughed.
 
 "Then imagine my delight."
 
-He studied the chart again. She knew he was considering the matter seriously now. He wanted the eastern school to remain the place where the best work on the ancient thunder tradition was done. That was not a foolish ambition, nor was it entirely distinct from his pride in his own work.
+Saren turned the chart toward the light. He knew what the Hall's name could do for a young scholar. He knew, too, what a distinguished northern survey could do for the Hall. Eri waited for him to finish deciding which of these things he meant.
 
 "I'd still like the published record to be available to us," he said.
 
@@ -234,7 +232,11 @@ He nodded, rather more slowly this time.
 
 "All right."
 
-There was no contract between them yet. Eri was glad of the agreement on principle, and she intended to send the relevant terms through the archives when the report was prepared. She was equally glad she had not promised the Hall a new section before making the new observations.
+"Send me the terms when the archive has them," he said.
+
+"Gladly."
+
+She folded her chart. It was a good feeling to be able to put it back in her own case.
 
 Saren took out a folded plate drawing.
 
@@ -242,7 +244,7 @@ Saren took out a folded plate drawing.
 
 She went round the table.
 
-It concerned a separate question, the older form of an inscription associated with the Hall's inherited thunder branch. The mainland copies all descended from a comparatively recent reading. In the station register Saren had found a reference to another form, possibly preserved on the lower ring.
+A line on the drawing appeared twice in two different forms. The eastern school had taught the later version for years. Saren pointed out the reference in the station register to an older plate on the lower ring. He had carried three notebooks all the way north because of that one line.
 
 "That's a very fine problem," she said.
 
@@ -254,11 +256,9 @@ He smiled.
 
 Ruan found Saren later at the keeper practice court.
 
-The senior had come to arrange use of the ordinary source under his own allocation. The two junior scholars were measuring a very small violet operation associated with a rubbing they had brought from the mainland. Saren wore a lighter coat than the splendid one he had worn at the harbor. The inscriptions on his gloves were the same.
+Saren stood at the far end of the court in a lighter coat. One of his junior scholars was holding a mainland rubbing beneath a lamp; the other watched a narrow thread of violet suspend itself above the ink. He released the thread at the keeper's signal.
 
-Ruan waited.
-
-When the keeper signaled the end of the operation, Saren released it and went to look at the readings. One of the scholars pointed to an irregularity. Saren asked her to repeat a measurement at the next approved interval, with the lamp turned differently.
+"Again at the next interval," he said, after looking at the reading. "Turn the lamp. I want to know whether that branch is ours or the engraver's."
 
 Then he saw Ruan.
 
@@ -270,7 +270,13 @@ Saren laughed.
 
 "Come here."
 
-He had read the public account of the Jade Rain performance. He asked how the fourth setting had been established, what Ruan had retained through the final part of the minute, and how the previous changes had differed from the one in which Mei had lost her field.
+"Fourth setting," said Saren. "Same draw as the Daran girl's trial?"
+
+"Yes."
+
+"And what changed at forty-seven seconds?"
+
+Ruan looked at him with sudden delight. He had found a man who wanted to know exactly what had happened in the Jade Rain.
 
 Ruan told him.
 
@@ -316,7 +322,9 @@ Saren shook his head at the first failed combined trace.
 
 Ruan was both relieved and annoyed.
 
-Saren's own field did not use the three-layer arrangement Ruan possessed. He could discuss the relation between a held boundary and a changing interior operation from considerable experience, but the school techniques he used to spread his thunder field were not ready-made answers to the problem shown on Ruan's gauge.
+Saren drew a branching curve on the back of a spare sheet. "I would move the boundary here. But mine has no silver layer to keep alive. You'd have to find where yours answers that movement."
+
+Ruan took the sheet. The drawing was beautiful and the answer was not on it.
 
 He indicated the width of the small ring.
 
@@ -346,7 +354,7 @@ The senior turned toward him.
 
 Saren told him.
 
-Ruan had known the answer, approximately, for years. Hearing the man give the court dimensions made him want to see the place with his own eyes. He asked about the duration of the field and the preparation for the performance. Saren explained that the exhibition condition was established in advance, with the school's ordinary source arrangements and an agreed measurement interval. It had not been the same as the northern hall.
+He had known the dimensions for years. Saren gave him the actual interval, described the prepared source at the court, and showed him how far the field had extended from the observation stands. Ruan wished there were a carriage going straight from the yellow stones to the eastern domain.
 
 "Could you do it now?"
 
@@ -382,7 +390,7 @@ He wanted to change it.
 
 That evening Eri told him about the trip to the lower ring.
 
-Osa had identified a section of old plate in the lower archive's catalogue. Saren's survey had an appointment with its keeper, Yara, and Eri intended to inquire there about the station papers. The courier had confirmed room for another visitor on the public lift, provided the archive visit remained within its ordinary permission.
+Yara, the lower archive's keeper, had agreed to show Saren the old plate. Eri would come to ask about the station papers; the courier had a spare place on the public lift.
 
 Ruan asked to come before she finished the sentence.
 
@@ -404,7 +412,7 @@ She laughed, and for once he could not.
 
 He went to his room and took the new key from its case.
 
-From the window he could see the top of the storm hall above the roofs. The white sphere caught the last light. He remembered the court in the old engraving, the tiny figures beneath Saren's field, the enormous reach that the man himself had described without apparent excitement.
+The last light touched the sphere. He set the key against the window frame. In the old engraving the famous masters had looked like children beneath Saren's field. He wondered how small he would look.
 
 He wanted Saren to come to the Lantern Coast someday and ask to see him.
 

@@ -2,7 +2,7 @@
 
 The second morning was worse than the first.
 
-Ruan could not find the moment in which he had separated violet from silver. He spent the first quarter of his practice session producing a perfectly respectable three-layer shield and the next quarter destroying it. When the receiving frame changed the source, the little dark space he was looking for seemed to be somewhere outside his operation altogether.
+He could still remember the delicious instant when violet had moved free of silver. He could not persuade it to happen again. By midmorning he had raised seven perfectly respectable shields and destroyed every one of them. The vacant interval might as well have been on the other side of the sea.
 
 Osa had lent him a stool on which to put his key.
 
@@ -48,9 +48,11 @@ Ruan laughed.
 
 "Three."
 
-Tam's mother maintained a section of the upper garden's ordinary windbreak. He was learning to carry a local silver shield, first as a single operation, then with the control required of somebody who might work at one of the exposed paths. The keeper school did not permit him to maintain even a small part of the public field until he had demonstrated that he could perform the relevant operation reliably.
+Tam's mother kept the upper gardens sheltered. On a windy day he could point to her portion of the field from the market and tell Ruan precisely where her neighbor's began.
 
-He was considerably more familiar with the yellow court than Ruan was.
+"That's where I want to work," he said. "Mother says I need to get through the second garden exercise first."
+
+He had spent three years on the yellow stone. Ruan looked down at his own dusty boots.
 
 "Show me when you move," Ruan said.
 
@@ -58,7 +60,7 @@ Tam stood on the first mark. He waited for the keeper to open the frame. The sil
 
 Ruan watched.
 
-It was not a continuous full-width field. Tam's exercise was explicitly concerned with the recovery of the silver shape after the source change. Yet he performed the change in a peculiar fashion: the opening movement and the restoration were separate, very brief operations.
+There was a little contraction before the change, followed by a wonderfully neat return. Tam was practicing recovery, not the unbroken width required in the hall. But Ruan had never seen anybody make those two ordinary movements so cleanly.
 
 "Do you always bring it in first?"
 
@@ -76,17 +78,15 @@ Ruan heard only the ordinary hiss of the apparatus.
 
 Tam performed the movement again.
 
-This time Ruan heard it: a very slight change in the note made by the current at the receiving frame. There was a smaller variation before the keeper's main signal. Tam had learned to associate the two in the particular exercise he had done so many times.
+The second time Ruan heard it, just below the hiss: a low note like a fingernail running around the rim of a glass. He had heard something similar aboard the ship and paid no attention.
 
-Ruan went to the ledge where Eri's measurements from yesterday lay beneath a stone.
-
-He could not use Tam's contraction to preserve the width demanded by the hall. Nor could Tam's experience with this one apparatus tell him precisely how the unquiet sky inside the tower would behave. But he could begin to understand where, in the local change of source, his own moment of separation had occurred.
+He fetched Eri's readings. The change occurred a little before the keeper's main signal. If he deliberately shrank his field as Tam did, he would lose the hall's far mark. The note, though. That might tell him when to move violet.
 
 He asked the keeper whether they might measure the earlier variation.
 
 The keeper permitted it.
 
-For the rest of the morning Ruan and Tam worked in their separate circles. Ruan noticed that when Tam got a movement right, he did it again at almost exactly the same pace. When he got one wrong, he did not immediately invent a new movement.
+They worked until lunch. Tam repeated a good movement so faithfully that Ruan began to anticipate its rhythm from the next circle. Ruan, when he failed, had a tendency to invent three better ideas before he had finished failing.
 
 Tam had become very good at something Ruan had hardly learned to do.
 
@@ -140,7 +140,7 @@ He found that he was still hearing the little change of note in his head.
 
 On the third day Eri brought a second gauge.
 
-She had spent the previous afternoon in Iven's neighborhood, speaking to the two families Iven had named. One had a book of post-break repairs. The other had lost its station papers during a move, but the granddaughter of the house could identify the old name of a damaged instrument support that appeared in a survey drawing. Eri had arranged to inspect the support with Voss when the next ordinary walk permitted it.
+Eri came with dust on her sleeves. Iven's second family had lost their station papers, but a granddaughter had recognized a support in the old drawing. She had written its house name in Eri's notebook. The first family had provided a book of repairs. Eri had arranged a survey walk with Voss and intended to spend the rest of the day preparing for it.
 
 She had no intention of sitting beside the practice pool for the whole expedition.
 
@@ -158,7 +158,7 @@ The faint note came.
 
 He moved.
 
-He had learned, in the Amber Stair, to think of violet as something that he kept turning even when everything around it altered. Now, for a little while, he could feel the turning pass through an interval in which it did not try to follow the ordinary relation of the other two circuits.
+At the Amber Stair he had learned to feel violet as a turning movement, like a cup revolved in his hands. Now the turning continued when the light around it changed. For one delicious instant he could feel its independence from the other two loops.
 
 It was a lovely sensation.
 
@@ -184,7 +184,7 @@ He pointed to the silver trace.
 
 He looked at the apparatus.
 
-There was an immensely tempting experiment he could make, one that involved pushing more silver into the existing circuit before the separation. He had enough substance for a small attempt, but not enough to recover from an extravagant failure and repeat the exercise. After a little argument with himself, he tried the violet movement alone at an agreed smaller setting.
+He could feel the silver boundary in his hands, and wanted very much to throw more substance into it. One extravagant failure would use the afternoon's remaining stock. He went back to the narrow violet operation instead, with considerable ill grace.
 
 It held.
 
@@ -246,7 +246,9 @@ Ruan studied the largest.
 
 Osa brought him a plan.
 
-The whole arrangement had extended along an observation arc of the old ring. At several points the plan indicated separate stations. The record described their relative settings; it did not describe a lone cultivator holding all the circles by means of a single personal operation.
+The lines joined one station to another along the ring. Little circles indicated receiving arrays. Ruan followed them with his finger until Osa put a nail on the diagram.
+
+"There's another house here. And another here. You'd have needed a great many hands to make that drawing work."
 
 Ruan sat down.
 
@@ -256,7 +258,7 @@ Ruan sat down.
 
 He laughed.
 
-Osa pointed to a row of blank spaces in the record. The pattern he had given Ruan was clearly associated with vacant receiving intervals in the station apparatus. There were annotations concerning different capacities of receiving glass. None established a way for Ruan to maintain a larger personal shield, let alone a sovereign domain.
+The old man laid out the surviving notes on receiving glass. They described a very fine arrangement of apparatus, and nowhere in them was the movement Ruan had hoped to find: one man raising all those circles together. He put his chin in his hand and looked at the missing corner.
 
 Ruan asked whether he might have a copy of the larger drawing.
 
@@ -286,7 +288,7 @@ He asked the old man how many people had come to look at the vacant key.
 
 "With the old apparatus, yes. With a personal violet circuit, I don't remember one."
 
-He would have liked a declaration that nobody had ever done what he was doing. He received instead the considerably more exciting possibility that something in his cultivation might make the pattern useful to him in a new way.
+Nobody Osa remembered had tried it with a personal violet circuit. Ruan would have liked a more spectacular declaration. He put the folded tracing in his bag and discovered he was smiling anyway.
 
 He put the folded plan into his bag.
 
@@ -330,7 +332,7 @@ He went back to the practice court.
 
 Tam was there, preparing the second ring for his afternoon exercise. They waved to one another.
 
-The two of them worked until the light began to leave the upper windows of the library. Ruan had saved enough of his allocation to make two combined attempts. Both lost silver. In the second he thought he had found a place where the boundary might survive for a little longer, but the recorded width did not support his impression.
+He had kept enough stock for two combined attempts. At the second, silver seemed to hang on longer; he went to the gauge with a very good story already forming in his head. The line on the page was just as short as before.
 
 He took the loss seriously enough to copy the reading.
 

@@ -16,7 +16,7 @@ He examined it.
 
 She would have liked him to say so rather more enthusiastically.
 
-He had spent the previous three days fitting the replacement bracket for the signal lamp's copper support. The bracket was his responsibility, and the bell keeper had inspected it that morning. The lens and its housing were a separate commission. Lissa had applied to perform the glass work, submitting a practice piece and a plan for retaining the sound original fittings.
+For three days her father had been at the harbor arch, replacing the lamp bracket. His part had passed inspection that morning. Her part was still a drawing on the bench. She wanted the keeper to see a lens resting in the old decorated rim with no fracture, no bad join, nothing that might bring it back to her father for repair.
 
 The bell keeper had invited her to demonstrate the fitting at the workshop.
 
@@ -28,7 +28,7 @@ Her father had told her to bring the practice piece and not the one she had fini
 
 Now the keeper was standing at the bench, beside two members of the household responsible for the harbor signal. Lissa arranged her tools.
 
-The lamp's central lens was substantially larger than her demonstration piece. She had prepared a ring of comparable profile and a mock section of the housing, in which the dangerous points of contact were represented by narrow copper ridges. The actual historic housing remained at the bell arch until the approved repair interval.
+She laid the practice ring on the cloth. Little copper ridges represented the points where the old housing could bear against the glass. Her hands were dry. She had washed them three times.
 
 She showed the keeper the damaged section of the old lens in the drawings, then fitted the practice glass.
 
@@ -74,7 +74,9 @@ She laughed.
 
 They heard the keeper calling from the door.
 
-The household had accepted her proposal. The commission would be paid in two portions: one for the prepared fitting and completed glass work, the other after the bell keeper's examination and signal test. Her father would remain responsible for the bracket under his own agreement. The old housing was to be handled only during the scheduled period when the temporary lantern could cover the ordinary departure duties.
+"You've got the lens work," said the keeper. "Your father finishes the bracket under his agreement. We'll pay you for the fitting, and the balance when the signal passes. You can have the housing on Thursday, while we've got the temporary lantern."
+
+Lissa stared at him until her father nudged the terms toward her.
 
 Lissa listened very carefully.
 
@@ -100,7 +102,7 @@ He put a cup beside her.
 
 She took the cup.
 
-She had sold quite a number of little lamps from the market stall. People had liked them. Some of them had been given as presents. But a lamp from the harbor arch was visible to every boat that came into the northern ring. The keeper's record would carry her name, and the name would remain there after a particular buyer had forgotten what they had paid for a small green lamp.
+The little lamps she sold in the market went into rooms she would never visit. This one would hang above the quay. Ships would sail from the north beneath her light; her own mother would go to work beneath it. Even when she was old, there would be an entry in the harbor book saying who had fitted the lens.
 
 She had wanted this for years.
 
@@ -136,7 +138,7 @@ She turned it over.
 
 "My father has something like this. It's much larger."
 
-Ruan showed her how the hinge could be held partly open while a fragile component was being positioned. Ren had let him practice on ordinary broken pieces when he was a boy. He was quite good at the simple movement and rather poor at most of the work that followed it.
+He opened the holder halfway, just as Ren had taught him. His father had let him grip broken glass with it when he was a boy. This was about the extent of Ruan's competence in the repair room.
 
 Lissa compared the opening with a small inspection piece she had prepared.
 
@@ -144,11 +146,13 @@ Lissa compared the opening with a small inspection piece she had prepared.
 
 "Of course."
 
-She checked the pads first. Then she put the piece in the holder and showed him where to support it. He sat beside the bench while she adjusted the fine fitting against a separate trial support. He held the component in the position she specified, moved it only when she asked, and watched the contact points emerge under her lamp.
+She inspected the pads, put her trial piece between them and moved his thumb a little. "There. Stay like that."
+
+He stayed. Under her lamp the minute contact points appeared; she altered the fitting until all three lay against the trial support.
 
 She worked for a surprisingly long time.
 
-He remembered sitting in his father's room on hot afternoons, desperate to leave before the repair was finished. Ren would be watching a little piece of glass with the concentration of a man looking into a great instrument chamber. Sometimes he would ask Ruan to fetch a tool. Sometimes he would ask him to hold something, and Ruan would be so impatient to get back to the street that he scarcely saw what his father was doing.
+On hot afternoons at home he had used to count the footsteps in the street outside his father's room, waiting for Ren to finish looking at a piece of glass. Now he caught himself looking at the same pale line Lissa was looking at. He could imagine Ren's face when he described the way she had fitted it.
 
 Now he watched.
 
@@ -164,7 +168,7 @@ She put the piece down.
 
 He took the holder back.
 
-He wanted to tell Ren about the harbor bell. He wanted to tell him that a young woman in the northern observatory had recognized the value of the ordinary tool he had given away. There would be a great deal of conversation about the fitting when he returned home.
+He would have to remember precisely which edge she had adjusted. Ren would ask. He slipped the holder into its cloth and made a little drawing in his notebook.
 
 He liked the thought.
 
@@ -198,11 +202,9 @@ Doss sided with her.
 
 They laughed.
 
-The remaining eligible items had now been documented for the consignment, with the individual descriptions and conditions attached to the lot record. The pieces requiring further work had been excluded unless later examination justified a separate agreement. Aya checked the completed summer-lens packet against the household receipt, the makers' observations and the agreed viewing arrangement.
+Aya crossed the disputed pieces off the list. The summer lens and the other documented pieces were the ones she was going to bring south.
 
-They signed the final consignment.
-
-At the harbor office Iven's assistant entered the terms in the register. The collector's existing advance would be reconciled against its specified eligible costs, and the lens would travel in approved packing under the agreed freight and insurance arrangement. Its owner was still Doss. Aya would take custody for transport and sale once the packing and loading arrangements were complete.
+They signed. At the harbor office, Iven's assistant copied the owner's name, the floor, the freight and insurance arrangements, and the terms of Karel's viewing into the register. Doss kept the lens while the packing was prepared. Aya could take it south for sale once custody was transferred.
 
 Doss put her seal on the last page.
 
@@ -214,7 +216,7 @@ Doss put her seal on the last page.
 
 Aya smiled. She hoped he would.
 
-She sent a copy of the finalized terms to the ship office and prepared an update for Lia. There was no longer anything provisional about her right to bring the offered lens south for sale. There was still everything provisional about how much it would earn.
+Aya wrote to Lia, sent the ship office its copy, and took a moment to look at the signed page. She had an extraordinary lens to sell. Whether she could sell it was now quite delightfully her problem.
 
 She felt enormously pleased.
 
@@ -252,11 +254,11 @@ Lissa smiled.
 
 "How high a foot?"
 
-They discussed the shape. Aya drew the proportions she had imagined. She wanted a lamp that would stand at one end of the small gallery's window, where the afternoon light would pass through it without disturbing the colors of the objects on display. Lissa explained how a larger foot would alter the proportions of the support. She showed Aya a drawing.
+Aya drew a taller foot in her notebook. Lissa took the pencil from her and narrowed the upper rim.
 
-Aya liked the second version.
+"Better," said Aya.
 
-They agreed a price within Aya's own remaining discretionary money, separate from the collector's freight advance and the costs of the consigned lot. She would take the new lamp home rather than offer it for speculative resale. The deposit would secure the order, and Lissa would prepare it after the signal-lamp work.
+She put the deposit on the counter, out of her own money. The new lamp would go home with her. She had no intention of selling it.
 
 Ruan came into the market just as Aya was putting the receipt away.
 
@@ -304,7 +306,7 @@ She touched the worn metal.
 
 Ruan smiled.
 
-She liked him when he talked about his father. He seemed in those conversations to belong to a very particular place and to a very particular set of people, which was something she sometimes forgot when he described the sky he wanted to hold.
+When he spoke of Ren his hands acquired the movements of a repairer's son. Aya had seen him draw the shape of a sovereign's field with those same hands. She liked the smaller movements too.
 
 He put the holder away.
 
@@ -316,7 +318,7 @@ He put the holder away.
 
 The repair was completed during the approved afternoon interval.
 
-Lissa's father had finished his own work on the bracket. The bell keeper checked it before Lissa began. With the workshop's assistant beside her, she brought the new lens into the housing and fitted the small supports she had made. She used her own larger holders and the workshop's lifting arrangement for the heavy glass. Ren's little tool was back in Ruan's bag.
+Her father's bracket was already in place and inspected. With her assistant and the workshop's lifting frame, Lissa brought the heavy glass into its housing. She fitted the supports one at a time. At the last, she could slide the little inspection strip between rim and glass exactly where she had intended it to go. She breathed again.
 
 The old copper rim remained.
 
@@ -352,7 +354,7 @@ For a moment its light was little more than a pale circle within the old copper 
 
 The harbor arch shone.
 
-Ruan could see the light all the way along the quay. Its color was warm near the center and clear at the edges. At the end of the marked viewing path, the bell keeper raised his hand. An assistant farther along the landing confirmed the agreed signal. The keeper made a note in the register.
+The light reached the quay. A golden band moved over the copper support and the keeper's blue coat. At the far viewing point, the attendant lifted a white flag. Lissa waited for the second confirmation. When it came, she gripped her father's sleeve.
 
 Then he told Lissa that the lamp had passed its test.
 
@@ -366,9 +368,13 @@ The people in the courtyard clapped. Lissa looked up at the lamp and laughed so 
 
 Ruan clapped until his hands hurt.
 
-He had seen far greater lights in the last few days. He had seen an ancient winter on the floor of the library, the violet branches of Saren's field above the lower landing, and the white sphere suspended in the storm hall. Yet he was very glad he had come to this courtyard.
+The light fell across Ren's little tool in Ruan's memory: the worn brass, the soft pads, his father's thumb. This was Lissa's work. He shouted her name with the rest of the courtyard.
 
-Lissa stood beneath the lamp with her parents. The bell keeper gave her the signed completion record. Somebody asked whether she would make a lens for a house on the west terraces, and her father said that they should speak to her about it tomorrow.
+The keeper handed her the signed completion record. Somebody from the west terraces asked her father about a lamp for their house.
+
+"Ask her," he said.
+
+Lissa turned toward the woman.
 
 Aya looked at Ruan.
 
