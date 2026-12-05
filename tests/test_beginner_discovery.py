@@ -79,6 +79,37 @@ def test_deterministic_discovery_offers_distinct_directions_without_a_recommenda
     assert result.authority_status == "DERIVED / NOT CANON"
 
 
+def test_deterministic_discovery_preserves_the_supplied_premise_in_each_direction() -> None:
+    from auteur.beginner.architecture_analysis import DeterministicArchitectureAnalyzer
+    from auteur.beginner.discovery import DeterministicDiscoveryRecommender
+
+    premise = (
+        "Before the winter ferry launches, Lysa must discover how the harbor wind "
+        "chart was altered and who changed it."
+    )
+    analysis = DeterministicArchitectureAnalyzer().analyze(
+        premise=premise,
+        source_provenance=(),
+    )
+
+    result = DeterministicDiscoveryRecommender().recommend(
+        premise=premise,
+        analysis=analysis,
+    )
+
+    assert len(result.directions) >= 2
+    assert all(premise in direction.summary for direction in result.directions)
+    assert all(
+        premise in direction.identity_candidate.core_answer
+        for direction in result.directions
+    )
+    proposed_actions = {
+        direction.identity_candidate.central_engine.want
+        for direction in result.directions
+    }
+    assert len(proposed_actions) >= 2
+
+
 def test_deterministic_discovery_candidate_identity_is_valid() -> None:
     from auteur.beginner.architecture_analysis import DeterministicArchitectureAnalyzer
     from auteur.beginner.discovery import DeterministicDiscoveryRecommender

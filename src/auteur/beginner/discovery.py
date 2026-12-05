@@ -452,10 +452,17 @@ def _identity_from_template(
     template: _DirectionTemplate,
     genre: Genre,
     experience_override: str | None = None,
+    source_premise: str = "",
 ) -> StoryIdentity:
+    premise = source_premise.strip()
+    # The deterministic template cannot paraphrase the source without inference.
     return StoryIdentity(
         title=template.title,
-        core_answer=template.core_answer,
+        core_answer=(
+            f"{premise}\n\n{template.core_answer}"
+            if premise
+            else template.core_answer
+        ),
         story_type=StoryType(genre=genre, mode=StoryMode.OTHER),
         target_experience=TargetExperience(
             primary=experience_override or template.target_experience,
@@ -487,7 +494,6 @@ class DeterministicDiscoveryRecommender:
         premise: str,
         analysis: NarrativeArchitectureAnalysis,
     ) -> DiscoveryRecommendation:
-        del premise
         basis = analysis_basis_fingerprint(analysis)
         active = tuple(
             component
@@ -558,14 +564,18 @@ class DeterministicDiscoveryRecommender:
                 else (component.component_id,)
             )
             digest = hashlib.sha256(f"{basis}|{template.title}".encode("utf-8")).hexdigest()[:16]
+            identity_candidate = _identity_from_template(
+                template,
+                primary_genre,
+                experience_override,
+                source_premise=premise,
+            )
             directions.append(
                 DiscoveryDirection(
                     direction_id=f"direction:{digest}",
                     title=template.title,
-                    summary=template.core_answer,
-                    identity_candidate=_identity_from_template(
-                        template, primary_genre, experience_override
-                    ),
+                    summary=identity_candidate.core_answer,
+                    identity_candidate=identity_candidate,
                     architecture_summary=architecture_summary,
                     tradeoffs=(template.resistance,),
                     risks=(template.conflict,),
@@ -582,7 +592,8 @@ class DeterministicDiscoveryRecommender:
             recommended_direction_id=None,
             rationale=(
                 "Deterministic curated directions derived from the current working "
-                "architecture; choose the direction this story should take."
+                "architecture and retaining the supplied premise; choose the "
+                "direction this story should take."
             ),
             directions=tuple(directions),
         )
