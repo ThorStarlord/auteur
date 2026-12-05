@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pytest
 
-from auteur.project import Project
+from auteur.project import Project, resolve_chapter_directory
 from auteur.blueprint import StoryBlueprint
 
 
@@ -132,3 +132,43 @@ def test_write_draft_refuses_to_overwrite_existing_version(tmp_path):
 
     with pytest.raises(FileExistsError, match="already exists"):
         project.write_draft(1, 1, "replacement")
+
+def test_chapter_directory_resolution_is_read_only_and_new_paths_are_padded(tmp_path):
+    root = tmp_path / "book"
+    assert resolve_chapter_directory(root, 6) == root / "chapters/06"
+    assert not root.exists()
+
+
+def test_legacy_chapter_writes_reuse_existing_directory(tmp_path):
+    project = Project.init(tmp_path / "book", StoryBlueprint.from_yaml(SAMPLE_YAML))
+    legacy = project.path / "chapters/6"
+    legacy.mkdir()
+    original = legacy / "draft_v3.md"
+    original.write_bytes(b"Original Working draft.\n")
+    kept = legacy / "final.md"
+    kept.write_bytes(b"Previously kept Chapter.\n")
+
+    assert project.chapter_dir(6) == legacy
+    assert project.has_final(6)
+    assert project.next_draft_version(6) == 4
+    new = project.write_draft(6, 4, "Revised Working draft.\n")
+    assert new == legacy / "draft_v4.md"
+    assert original.read_bytes() == b"Original Working draft.\n"
+    assert kept.read_bytes() == b"Previously kept Chapter.\n"
+    assert not (project.path / "chapters/06").exists()
+    with pytest.raises(FileExistsError, match="already exists"):
+        project.write_draft(6, 4, "Unexpected replacement")
+
+
+def test_padded_directory_precedence_preserves_existing_legacy_sibling(tmp_path):
+    project = Project.init(tmp_path / "book", StoryBlueprint.from_yaml(SAMPLE_YAML))
+    padded = project.chapter_dir(6)
+    legacy = project.path / "chapters/6"
+    legacy.mkdir()
+    (legacy / "draft_v9.md").write_text("Legacy sibling.", encoding="utf-8")
+    project.write_draft(6, 2, "Current padded draft.")
+
+    assert resolve_chapter_directory(project.path, 6) == padded
+    assert project.next_draft_version(6) == 3
+    assert project.write_draft(6, 3, "New padded draft.").parent == padded
+    assert (legacy / "draft_v9.md").read_text(encoding="utf-8") == "Legacy sibling."

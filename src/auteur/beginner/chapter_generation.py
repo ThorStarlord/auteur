@@ -21,7 +21,7 @@ from auteur.host_agent import (
     write_host_agent_request,
     write_host_agent_response,
 )
-from auteur.project import Project
+from auteur.project import Project, resolve_chapter_directory
 
 from .continuation import build_contextual_chapter_plan
 
@@ -56,9 +56,7 @@ def _safe_command_id(command_id: str) -> str:
 
 
 def _chapter_dir(root: Path, chapter_index: int) -> Path:
-    padded = root / "chapters" / f"{chapter_index:02d}"
-    unpadded = root / "chapters" / str(chapter_index)
-    return unpadded if unpadded.is_dir() and not padded.is_dir() else padded
+    return resolve_chapter_directory(root, chapter_index)
 
 
 def _generation_dir(root: Path, chapter_index: int) -> Path:

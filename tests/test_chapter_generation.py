@@ -522,3 +522,42 @@ def test_artistic_revision_refuses_incomplete_selection(tmp_path, version, goal,
             artistic_goal=goal,
         )
     assert not list(root.glob(".auteur/beginner/chapter_generation/chapter-06/invalid-revision.*"))
+
+@pytest.mark.parametrize("revision", [False, True])
+def test_generation_completion_reuses_legacy_current_chapter_directory(tmp_path, revision):
+    root = _longitudinal_project(tmp_path)
+    padded = root / "chapters/06"
+    legacy = root / "chapters/6"
+    padded.rename(legacy)
+    source = legacy / "draft_v3.md"
+    source.write_bytes(b"Original Working prose.\n")
+    kept = root / "chapters/01/final.md"
+    tracked = [source, kept, root / "blueprint.yaml", root / "bible.json"]
+    before = {path: path.read_bytes() for path in tracked}
+    options = ({
+        "revision_draft_version": 3,
+        "artistic_goal": "Make the recognition tender without changing established events.",
+        "selected_expression_refs": ["chapters/01/final.md"],
+    } if revision else {})
+
+    prepared = generation.prepare_chapter_generation(
+        root, 6, command_id="legacy", **options,
+    )
+    request = request_for(prepared)
+    if revision:
+        assert "chapters/6/draft_v3.md" in request.user
+    assert not padded.exists()
+    response = build_host_agent_response(request, "New Working prose.")
+    completed = generation.complete_chapter_generation(
+        root, 6, command_id="legacy", response_payload=response,
+    )
+    assert completed.draft_version == 4
+    assert completed.draft_path == legacy / "draft_v4.md"
+    assert completed.draft_path.read_bytes() == b"New Working prose.\n"
+    assert completed.metadata_path.parent == legacy
+    assert not padded.exists()
+    assert not (legacy / "final.md").exists()
+    assert all(path.read_bytes() == data for path, data in before.items())
+    assert generation.complete_chapter_generation(
+        root, 6, command_id="legacy", response_payload=response,
+    ) == completed

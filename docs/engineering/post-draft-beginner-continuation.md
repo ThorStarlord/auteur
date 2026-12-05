@@ -105,3 +105,34 @@ python -m auteur.beginner.chapter_generation --project PROJECT --chapter 7 compl
 The explicitly selected positive draft version resolves only to the current Chapter's existing project-local `draft_vN.md`. A nonblank artistic goal is required. The prior draft is supplied as Working, not accepted, prose; its exact relative source, version and byte SHA-256 are included in the request's contextual data. Earlier accepted Expression refs retain their separate authority. No arbitrary input filename, implicit latest-draft substitution, invented critic finding or inferred acceptance is allowed. The existing request fingerprint binds the draft identity/bytes, rendered text and aim. The receipt retains the explicit version; completion reconstructs the original input, so changed or missing draft content or a changed selection refuses an outstanding response. Choosing an older existing version is deliberate and not an implicit claim that it is the latest. A successful complete writes the next Working draft and records the source version in existing draft metadata. The source draft, kept final and accepted Bible/blueprint are not replaced. Completed replay retains the prior owner's idempotency semantics; it does not re-evaluate a finished historical result.
 
 The specialist consultation is still agent-native: use a relevant source section to determine the artistic direction, not to manufacture accepted events or claim that the entire reference was injected into the request. Existing post-draft review, divergence handling and author acceptance remain separate. No new registered Pack, automatic retrieval or publication. The added tests cover actual owner prepare/complete and refusal cases; connected execution remains outstanding, so this is a source-level development increment.
+
+### Chapter directory ownership correction — 2026-12-05
+
+The integrated Chapter owner already resolves an existing unpadded Chapter
+directory when its padded counterpart does not exist. However, the original
+`Project.chapter_dir` always creates the padded directory. A revision of
+`chapters/6/draft_v3.md` can therefore reserve version 1 and write to
+`chapters/06/draft_v1.md`; the newly created directory then takes precedence
+and hides the original revision source from the owner. This is a concrete
+read/write ownership inconsistency, not an artistic-judgment failure.
+
+Reproduced using connector-readback excerpts from integrated
+`2fe5a6ec8ab5f607ee111363dd7460743619a23a`: Chapter directory reader (247 characters,
+FNV-1a b43b789e), Project directory writer (154 / 5fa4d92a), version/write
+methods (901 / d9b3edde), and Working revision-source reader (1,023 /
+1f8020a1), executed against disposable files. A minimal Project instance
+supplied only its root path; no full package, preparation or completion
+lifecycle was executed. The baseline read version 3 from the unpadded path,
+reserved version 1, created the padded sibling, and subsequently failed to
+resolve the original revision source.
+
+The correction shares the existing non-mutating directory selection rule
+between Project and Chapter generation. Existing unpadded directories are
+reused only when there is no padded directory; new directories remain padded,
+and padded precedence is unchanged if both exist. No relocation, merging,
+renumbering of existing drafts, or migration is performed. Version allocation
+and exclusive-create behavior remain owned by Project. The new regression
+tests cover read-only resolution, legacy writes, padded precedence and
+ordinary/artistically directed Chapter completion and replay on an existing
+legacy directory. Actual package-level tests remain necessary; this is not
+full owner or release qualification.
