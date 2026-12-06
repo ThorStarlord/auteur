@@ -1,0 +1,59 @@
+artifact_id: chapter_12:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_12
+  revision: 1
+  content_hash: sha256:aed5018a72fb7151018933aaad1792c0a7699921643b436b184257328879af4c
+source_scenes:
+- scene_id: propose-a-shared-watch
+  expression_candidate_id: propose-a-shared-watch:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:177b84ef56034f52a15743b5aed4152821136d46faa21ad2eeb76d9f275b0938
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:65e9efd00b914dbd3f4750ec3afd3591b04104b0517f7c06bc77bb5c602f20cb
+  freshness: fresh
+  review_state: none
+- scene_id: dispute-the-public-roster
+  expression_candidate_id: dispute-the-public-roster:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:92692205e1b71f8be26c4e7bf949c483b94d631755eb7b7750d4dfea7a698632
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:cb5599e138f04b3942e12b45790aef846b8b1989aa3b7f0c9c284df4e6b174e5
+  freshness: fresh
+  review_state: none
+- scene_id: table-the-cross-gate-question
+  expression_candidate_id: table-the-cross-gate-question:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:42907751be20d41bcbcebf71c911234b0c1d121e26ef2ea5603e03f806697c77
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:deaae65d06eb1c050f153886079613e726ea1d0b212d90a810ddeff896c843d3
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- propose-a-shared-watch
+- dispute-the-public-roster
+- table-the-cross-gate-question
+section_map:
+- section_id: propose-a-shared-watch
+  kind: scene
+  expression_revision: 1
+- section_id: dispute-the-public-roster
+  kind: scene
+  expression_revision: 1
+- section_id: table-the-cross-gate-question
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:999ab73b0cbf9070361b88ea08e8b6dcc61915df9f9e38bb0342a663516a5ff2
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T19:27:38.370559+00:00'
+accepted_by: delegated-simulated-author

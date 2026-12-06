@@ -1,0 +1,40 @@
+candidate_id: table-the-cross-gate-question:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: table-the-cross-gate-question
+  revision: 1
+  content_hash: sha256:deaae65d06eb1c050f153886079613e726ea1d0b212d90a810ddeff896c843d3
+  path: chapters\12\scenes\table-the-cross-gate-question.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:0219be7f228fc391f24d04f8e942ba4579052c197d7c3321eb366e5a281da553
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: The meeting ends without a shared roster; the local evidence remains
+    useful, and future protection remains uncertain.
+  content_boundaries: []
+content_hash: sha256:42907751be20d41bcbcebf71c911234b0c1d121e26ef2ea5603e03f806697c77
+generated_at: '2026-12-06T19:26:31.248514+00:00'
+accepted_at: '2026-12-06T19:27:20.861172+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -1,0 +1,22 @@
+﻿id: dispute-the-public-roster
+chapter_id: chapter_12
+participants:
+- mara
+- davin
+pov_character_id: davin
+location: Shared ground-floor stores, community table
+goal: Help the neighbors make a record that supports safety without misrepresenting people.
+opposition: A proposed public roster could make names and times appear to be standing duties.
+turn: One neighbor argues for a visible list while another objects to having availability displayed as an obligation.
+decision: Davin separates the equipment note from any current voluntary attendance choice; Mara does not assign anyone a time.
+outcome: The safety question remains unresolved, and no names or future times are added.
+knowledge:
+- The equipment record describes a physical observation, not a person's reason or availability.
+- Neighbors have a practical safety concern about knowing who may be near the stores.
+- No resident has agreed to a recurring watch.
+emotional_changes:
+- 'Davin: certain personal details do not belong in the equipment record -> aware that neighbors also need a safe way to know who chose to attend'
+- 'Mara: ready to accept a recurring watch as practical protection -> caught between immediate reassurance and resident-controlled choice'
+arc_realizations:
+- Davin separates equipment facts from a voluntary attendance choice.
+- Mara recognizes the safety need without assigning other residents' time.

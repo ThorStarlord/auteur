@@ -1,0 +1,43 @@
+artifact_id: dispute-the-public-roster
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:cb5599e138f04b3942e12b45790aef846b8b1989aa3b7f0c9c284df4e6b174e5
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_12
+  projected_hash: sha256:80bb82176f8fd6b2d0d0cf6c4ffbf6f4d67daac720e50f09cfa3f4c2040471c6
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_12
+  revision: null
+- artifact_id: chapter_12
+  artifact_type: chapter_outline
+  path: chapters\12\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:aed5018a72fb7151018933aaad1792c0a7699921643b436b184257328879af4c
+  full_content_hash: sha256:aed5018a72fb7151018933aaad1792c0a7699921643b436b184257328879af4c
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

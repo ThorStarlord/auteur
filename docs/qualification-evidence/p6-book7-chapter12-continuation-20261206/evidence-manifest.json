@@ -1,0 +1,602 @@
+{
+  "artifact_id": "p6-book7-chapter12-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_12.yaml",
+      "bytes": 1879,
+      "sha256": "245e8bb78608174c10589dd1e2e22a0558c9323754224a7b688098be683b098b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/.auteur/state/artifacts/dispute-the-public-roster.yaml",
+      "bytes": 1260,
+      "sha256": "70488f6058e18def3f66e5a8dcb7f160c0a7962ab36ed57a08bb528f4690f241"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/.auteur/state/artifacts/propose-a-shared-watch.yaml",
+      "bytes": 1257,
+      "sha256": "401b3cc7d0b1edc8c0b09e4846e161ad9eb41e34f0582841f3509fe76d50ffd8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_12/000001.yaml",
+      "bytes": 1879,
+      "sha256": "245e8bb78608174c10589dd1e2e22a0558c9323754224a7b688098be683b098b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/dispute-the-public-roster/000001.yaml",
+      "bytes": 1260,
+      "sha256": "70488f6058e18def3f66e5a8dcb7f160c0a7962ab36ed57a08bb528f4690f241"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/propose-a-shared-watch/000001.yaml",
+      "bytes": 1257,
+      "sha256": "401b3cc7d0b1edc8c0b09e4846e161ad9eb41e34f0582841f3509fe76d50ffd8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/table-the-cross-gate-question/000001.yaml",
+      "bytes": 1264,
+      "sha256": "b7282451dd1b5f8ac99eb1502f9137261cd4cb237f8ea3011f085d4479685e5f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/.auteur/state/artifacts/table-the-cross-gate-question.yaml",
+      "bytes": 1264,
+      "sha256": "b7282451dd1b5f8ac99eb1502f9137261cd4cb237f8ea3011f085d4479685e5f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/book/expression/book_v012.md",
+      "bytes": 70730,
+      "sha256": "c95133ce66f9b1ba328dc782fe311b346b7793da6eb3db8ef48e797bf7919a6f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/book/expression/book_v012.yaml",
+      "bytes": 2827,
+      "sha256": "0759826d861b066b40b26f38e56e893722ba715b11158711a03547d267819d02"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 197,
+      "sha256": "c6b1b9808cebc7ae67f00c59db4a39e620d6d3676eaab4acf6746ef35f60c6a3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/expression/accepted.yaml",
+      "bytes": 2227,
+      "sha256": "b01d15043efa37a2b84237de89ab5db8f52fc773c87dfaf554b1b890e9acd1f8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/expression/chapter_v001.md",
+      "bytes": 3072,
+      "sha256": "5e7c63c57e065c6176d64d721b9e4b7b3635ba45a6611307638528a16787199b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/expression/chapter_v001.yaml",
+      "bytes": 2227,
+      "sha256": "b01d15043efa37a2b84237de89ab5db8f52fc773c87dfaf554b1b890e9acd1f8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/outline.yaml",
+      "bytes": 6204,
+      "sha256": "6a41a1610453947b705b743b91eabf804d03040886f0765968c8043d2a7b1844"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/scenes/dispute-the-public-roster.yaml",
+      "bytes": 1392,
+      "sha256": "14b29b9b5ca4b5ee8cd0d8cd8fe9f75ec24ac16f8645bb15a28439aceabdb2b9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/scenes/dispute-the-public-roster/accepted.yaml",
+      "bytes": 1317,
+      "sha256": "2daa6597acd0f0464e35b0e316d78dea999e613d8447aa89547473ba10ed22c5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/scenes/dispute-the-public-roster/prose_v001.md",
+      "bytes": 930,
+      "sha256": "5363a3d97416f119d2949bcc57663a90ab6235f96e81f15d4b065f98683185f5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/scenes/dispute-the-public-roster/prose_v001.yaml",
+      "bytes": 1317,
+      "sha256": "2daa6597acd0f0464e35b0e316d78dea999e613d8447aa89547473ba10ed22c5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/scenes/propose-a-shared-watch.yaml",
+      "bytes": 1290,
+      "sha256": "daa031b440474bfa7ffd8b13a24aade620295add57982726f4568aa24c08dd4b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/scenes/propose-a-shared-watch/accepted.yaml",
+      "bytes": 1297,
+      "sha256": "be3df8d848898f5641332bdc99e0d824ccc4eee346a58ef479bd99535ed269ec"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/scenes/propose-a-shared-watch/prose_v001.md",
+      "bytes": 978,
+      "sha256": "8a18d35842cf75ffd79864d9b3187cfab939d8f28b843a71f7758cf32d5ba24b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/scenes/propose-a-shared-watch/prose_v001.yaml",
+      "bytes": 1297,
+      "sha256": "be3df8d848898f5641332bdc99e0d824ccc4eee346a58ef479bd99535ed269ec"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/scenes/table-the-cross-gate-question.yaml",
+      "bytes": 1274,
+      "sha256": "583e0ee3bd38e34bc0b8b71de09c2ed48a4c4e1f6d8d5d9d73daf91c5e14044e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/scenes/table-the-cross-gate-question/accepted.yaml",
+      "bytes": 1331,
+      "sha256": "38d419f6d2568e07f1d8b5d431090129bddc803d4b563e23f6d46f290c005c16"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/scenes/table-the-cross-gate-question/prose_v001.md",
+      "bytes": 768,
+      "sha256": "7e8a066e7b340ace129fdd58e0dc7028356906756e102d78444629de53c1e660"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/book7-project/chapters/12/scenes/table-the-cross-gate-question/prose_v001.yaml",
+      "bytes": 1331,
+      "sha256": "38d419f6d2568e07f1d8b5d431090129bddc803d4b563e23f6d46f290c005c16"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/build_journey.py",
+      "bytes": 10448,
+      "sha256": "5ec8c6f3d6662f9b3ed68641632a12e880db64348ea14f5f077710c7724ef60d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/build_manifest.py",
+      "bytes": 1536,
+      "sha256": "fc1735358c59cb7e78bcc317ddd17a10a7373bcd233c1f40958b1279fd02e389"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/capture_cli.py",
+      "bytes": 2491,
+      "sha256": "0aa0ccd140f64cfbc6e36cb75be2a47bbf553f7588085660902701cf759c3539"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/capture_project_delta.py",
+      "bytes": 5052,
+      "sha256": "e562ee22df5abd75dbb296b7f18b64360b4701df26c2ea6441889cd4170f10e5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/capture_project_tree.py",
+      "bytes": 893,
+      "sha256": "7b9f361d2babf6638f13d8c6cb538580e147aa87e14e6cc199886ad4b0d2a8f8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-book-expression-compose.json",
+      "bytes": 1548,
+      "sha256": "48b40464fa42338d89ed0f9f19202935c69ea04fab63a73c5b213eaf8aff8538"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "95fe20929446ae21f52576f6f779b6434265b43c94efaa72ffc38850d77547e4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-book-expression-inspect.json",
+      "bytes": 1171,
+      "sha256": "c23e7fab2b3d80b1dc833a96f89929c02391c5fdeef7ae7b4305a0bfc207bed8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-book-expression-inspect.stdout.txt",
+      "bytes": 7214,
+      "sha256": "c1a222e5aa4e799dfb217ac2e81960127fc651b9437271c811da53439cca1375"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-chapter-expression-accept.json",
+      "bytes": 1215,
+      "sha256": "6d40abb73952a224749c96bd6c373ce42082744dec7c9d58e9a69c5e441e1908"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-chapter-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-chapter-expression-accept.stdout.txt",
+      "bytes": 2777,
+      "sha256": "aba5100cc0ad7fa89fa91733e1d39b3a9764a07e81ff1f9ff6e5eb83e46fb195"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-chapter-expression-compose.json",
+      "bytes": 1153,
+      "sha256": "acb7b6c46b1a096a02b47596ddc7a9970eb1ceed60f8cb2abae9ce59d19c7168"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "6988b6e500b9b6b71db73c4532cc1c582afce99abc7b4dba817d9364aa13671c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-chapter-expression-inspect.json",
+      "bytes": 1170,
+      "sha256": "c8af09bc20b2ec274513cd4a1cddcd6f5c74f2c0e1cc43cc6c5f4940ffeb7730"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-chapter-expression-inspect.stdout.txt",
+      "bytes": 220,
+      "sha256": "a1ec2852ba43923c58ab440f45873ab8af619d9f40c2e0e711788db0c7fcc859"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-dispute-the-public-roster-generate.json",
+      "bytes": 1720,
+      "sha256": "b9fdcf5753fcaeb61dc3e7117fce6e193eefd2396006fab0d2bbe58159b62ad5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-dispute-the-public-roster-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-dispute-the-public-roster-generate.stdout.txt",
+      "bytes": 38,
+      "sha256": "aa4c07088f94f31e04a8ea851c84ea6bf36b48f2fe97070783198ccf33327733"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-dispute-the-public-roster-inspect.json",
+      "bytes": 1227,
+      "sha256": "ba8e82353f759c8caaf4f412edba49aca570c17fffda5bae1c811019cf3400c4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-dispute-the-public-roster-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-dispute-the-public-roster-inspect.stdout.txt",
+      "bytes": 2160,
+      "sha256": "cd06c1fcb8fd8fd8df4f25cbec994ed8e895ad55c20adeb73dc3e41bd90f4b37"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-dispute-the-public-roster-prose_v001-accept.json",
+      "bytes": 1304,
+      "sha256": "06d9a836b919ac6982b55934b8da67e45bf708057e1bc55307bd3e8a6f51d149"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-dispute-the-public-roster-prose_v001-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-dispute-the-public-roster-prose_v001-accept.stdout.txt",
+      "bytes": 1577,
+      "sha256": "519b66518dbe5d246ce652c96a8f271c4be7d310407c44637911c177924957c8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-propose-a-shared-watch-generate.json",
+      "bytes": 1694,
+      "sha256": "39ef6707c850c362bff2eb2228d3487883cc8678e942f3b4462f52ca0eaa1ace"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-propose-a-shared-watch-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-propose-a-shared-watch-generate.stdout.txt",
+      "bytes": 35,
+      "sha256": "70e0ad15d21602116256a45b12d28187bc397110da964576858edbb0dbefcda9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-propose-a-shared-watch-inspect.json",
+      "bytes": 1215,
+      "sha256": "5ae180df3376a499dce8179b4977c11d745910ee90a27a259581b116efa5e3ce"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-propose-a-shared-watch-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-propose-a-shared-watch-inspect.stdout.txt",
+      "bytes": 2131,
+      "sha256": "5c7136a0eb3136aa27cf988b15590e1346de92bdac1c46013ef250b251700ffb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-propose-a-shared-watch-prose_v001-accept.json",
+      "bytes": 1292,
+      "sha256": "a6b0ac8a747599ad90736be323578acb0cc516ad2a3f0f571570dfc9a09f349d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-propose-a-shared-watch-prose_v001-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-propose-a-shared-watch-prose_v001-accept.stdout.txt",
+      "bytes": 1557,
+      "sha256": "c21acc287396490512c1df8ce0ee3ebd3caa3b1c5568c97b6e5db4bc4ecd7e9c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-table-the-cross-gate-question-generate.json",
+      "bytes": 1742,
+      "sha256": "b92cc621e824ff3cdf4c08ba62794aee903fc9e955c51c57c16e0c1a2c304a5a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-table-the-cross-gate-question-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-table-the-cross-gate-question-generate.stdout.txt",
+      "bytes": 42,
+      "sha256": "66918e441271e8f513f8128af8f1422ac264d241dd61b2176a92df435f3b6f44"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-table-the-cross-gate-question-inspect.json",
+      "bytes": 1243,
+      "sha256": "479b5771d6c3ae42758da14bbf6236bdbd8df4e640c7b33c83527e8b4eb16c96"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-table-the-cross-gate-question-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-table-the-cross-gate-question-inspect.stdout.txt",
+      "bytes": 2186,
+      "sha256": "d397b0298d7d38647c1c9baa9a074cd0442b20dad0327a2d00edab5640e986b1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-table-the-cross-gate-question-prose_v001-accept.json",
+      "bytes": 1320,
+      "sha256": "e18afe1f3f6707bc252caf44883b3af90b94128c038d6066efbfe9db40eeb2b9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-table-the-cross-gate-question-prose_v001-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-expression-table-the-cross-gate-question-prose_v001-accept.stdout.txt",
+      "bytes": 1591,
+      "sha256": "776b2ec61206e4852b21d8c32c1c7f4e5556dc23e5ac51b58a64cd8a5af99267"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-outline-accept.json",
+      "bytes": 1127,
+      "sha256": "38be5b89fef8e21b5c9d3b07b4ef16fa122ace71126ec6bc007f7a9dde28f7c9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-outline-validated.yaml",
+      "bytes": 6204,
+      "sha256": "6a41a1610453947b705b743b91eabf804d03040886f0765968c8043d2a7b1844"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-outline-validation.json",
+      "bytes": 1153,
+      "sha256": "3c2ddd4b9dc9a57cca50e303c9fbff80a114f15ed063adac03888c987983bcb4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "b3f60f99f0b8c64012be9f0cb112fb1c577616bff6e65712825002d53bac38ae"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-outline.yaml",
+      "bytes": 6204,
+      "sha256": "6a41a1610453947b705b743b91eabf804d03040886f0765968c8043d2a7b1844"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-plan-render.json",
+      "bytes": 1111,
+      "sha256": "d82fb777ffd5a4f2e0ea1eafade2c8f0a7deaeba09e949d20079a96902ba64e0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-plan-render.stdout.txt",
+      "bytes": 21052,
+      "sha256": "8874a55958415d5467a1eca3dab1c885a40067b96f62f61aa240df11f9b2f6f1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-scene-dispute-the-public-roster-accept.json",
+      "bytes": 1226,
+      "sha256": "6ac915fbfeaebea71d84e107d370979fb691b669dbd60a42f23cb7ae233e4198"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-scene-dispute-the-public-roster-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-scene-dispute-the-public-roster-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-scene-dispute-the-public-roster.yaml",
+      "bytes": 1392,
+      "sha256": "14b29b9b5ca4b5ee8cd0d8cd8fe9f75ec24ac16f8645bb15a28439aceabdb2b9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-scene-propose-a-shared-watch-accept.json",
+      "bytes": 1214,
+      "sha256": "b1cb41ef3c8ea5fe7c7cb7d01f0b6f9c8fecaff7fbdb2fbd54a5d70764e6b74e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-scene-propose-a-shared-watch-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-scene-propose-a-shared-watch-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-scene-propose-a-shared-watch.yaml",
+      "bytes": 1290,
+      "sha256": "daa031b440474bfa7ffd8b13a24aade620295add57982726f4568aa24c08dd4b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-scene-table-the-cross-gate-question-accept.json",
+      "bytes": 1242,
+      "sha256": "bcef5bcc162e81e813b9d6c42610f0afb872feaa29a546c893eaef9a2e8c2fc0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-scene-table-the-cross-gate-question-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-scene-table-the-cross-gate-question-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-scene-table-the-cross-gate-question.yaml",
+      "bytes": 1274,
+      "sha256": "583e0ee3bd38e34bc0b8b71de09c2ed48a4c4e1f6d8d5d9d73daf91c5e14044e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-state-check-after-scenes.json",
+      "bytes": 1148,
+      "sha256": "6d535dc5e73b99aa03a5b855499e1b39871978c4d90108de80483ea1ed7c8b20"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-state-check-after-scenes.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-state-check-after-scenes.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-state-check-before-acceptance.json",
+      "bytes": 1163,
+      "sha256": "076402520e9b0a06dc9a9eb62b6266ec1534822b7a6a22568e883fced160c175"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-state-check-before-acceptance.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-state-check-before-acceptance.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-state-check-final.json",
+      "bytes": 1127,
+      "sha256": "cd78b4bf78c58dfc59b7bcb4be68b4df92b3dec9befc7b98e3fd99103157c0ce"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-state-check-final.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-state-check-final.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-status.json",
+      "bytes": 1063,
+      "sha256": "721018759d18943f24c69257456ddc21e2be012ac8fa1cd004f57b8a13e1db49"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-status.stdout.txt",
+      "bytes": 4315,
+      "sha256": "432ff541d517b13caaa11a5749cf00b4a4a4044e48765923b7f2c3027d56cbd5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-workflow-next.json",
+      "bytes": 1080,
+      "sha256": "c6f5975eb9d54be1281a1d9b33cc6e1a8916535a363ee415a0044be132b26e94"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/chapter12-workflow-next.stdout.txt",
+      "bytes": 781,
+      "sha256": "d8730d33398875b307f0d325aaa914e64bdd5ccff10c8edb44282e5e1fd420d4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/journey.json",
+      "bytes": 44304,
+      "sha256": "f3b1e77831056a97f9440639648a3452b47dc54dbe44e9fd9e21bdfb12a36395"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json",
+      "bytes": 7611,
+      "sha256": "f7365369f966cc71becba44ba3e69e0ae246a259ea7b42236f00b0feea73880d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-tree-after-render.json",
+      "bytes": 60873,
+      "sha256": "0eb525b1e81ee97e3681fd85b58ce0c9eb835051058db4de9089b76c003a90ad"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-tree-before-render.json",
+      "bytes": 60873,
+      "sha256": "0eb525b1e81ee97e3681fd85b58ce0c9eb835051058db4de9089b76c003a90ad"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/scene-prose-inputs/dispute-the-public-roster.md",
+      "bytes": 922,
+      "sha256": "168d2dd92270b5770f901b0076f093a18649ab84a59c5c7aec1c836cd73c4bcd"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/scene-prose-inputs/propose-a-shared-watch.md",
+      "bytes": 968,
+      "sha256": "9a7b02bd03b1a45e7baf5c4ac5c81b1b081be27aaf0e5eb97369d038a2c6082c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/scene-prose-inputs/table-the-cross-gate-question.md",
+      "bytes": 764,
+      "sha256": "5e416c10678d900de6e2d78e62173ce01ff4cdbe5bd3397b5ef894791b728320"
+    }
+  ]
+}

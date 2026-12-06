@@ -1,0 +1,185 @@
+{
+  "artifact_id": "p6-book7-chapter12-project-delta",
+  "algorithm": "sha256",
+  "predecessor_snapshot": "Chapter 3 full project plus Chapter 4 through Chapter 11 project deltas",
+  "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+  "previous_deltas": [
+    "docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json"
+  ],
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_file_count": 365,
+  "reconstructed_predecessor_file_count": 339,
+  "changed_or_added_count": 27,
+  "deleted_since_predecessor": [],
+  "captured_files": [
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_12.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "245e8bb78608174c10589dd1e2e22a0558c9323754224a7b688098be683b098b"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/dispute-the-public-roster.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "70488f6058e18def3f66e5a8dcb7f160c0a7962ab36ed57a08bb528f4690f241"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/propose-a-shared-watch.yaml",
+      "change": "added",
+      "bytes": 1257,
+      "sha256": "401b3cc7d0b1edc8c0b09e4846e161ad9eb41e34f0582841f3509fe76d50ffd8"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_12/000001.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "245e8bb78608174c10589dd1e2e22a0558c9323754224a7b688098be683b098b"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/dispute-the-public-roster/000001.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "70488f6058e18def3f66e5a8dcb7f160c0a7962ab36ed57a08bb528f4690f241"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/propose-a-shared-watch/000001.yaml",
+      "change": "added",
+      "bytes": 1257,
+      "sha256": "401b3cc7d0b1edc8c0b09e4846e161ad9eb41e34f0582841f3509fe76d50ffd8"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/table-the-cross-gate-question/000001.yaml",
+      "change": "added",
+      "bytes": 1264,
+      "sha256": "b7282451dd1b5f8ac99eb1502f9137261cd4cb237f8ea3011f085d4479685e5f"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/table-the-cross-gate-question.yaml",
+      "change": "added",
+      "bytes": 1264,
+      "sha256": "b7282451dd1b5f8ac99eb1502f9137261cd4cb237f8ea3011f085d4479685e5f"
+    },
+    {
+      "path": "book7-project/book/expression/book_v012.md",
+      "change": "added",
+      "bytes": 70730,
+      "sha256": "c95133ce66f9b1ba328dc782fe311b346b7793da6eb3db8ef48e797bf7919a6f"
+    },
+    {
+      "path": "book7-project/book/expression/book_v012.yaml",
+      "change": "added",
+      "bytes": 2827,
+      "sha256": "0759826d861b066b40b26f38e56e893722ba715b11158711a03547d267819d02"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "change": "changed",
+      "bytes": 197,
+      "sha256": "c6b1b9808cebc7ae67f00c59db4a39e620d6d3676eaab4acf6746ef35f60c6a3"
+    },
+    {
+      "path": "book7-project/chapters/12/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 2227,
+      "sha256": "b01d15043efa37a2b84237de89ab5db8f52fc773c87dfaf554b1b890e9acd1f8"
+    },
+    {
+      "path": "book7-project/chapters/12/expression/chapter_v001.md",
+      "change": "added",
+      "bytes": 3072,
+      "sha256": "5e7c63c57e065c6176d64d721b9e4b7b3635ba45a6611307638528a16787199b"
+    },
+    {
+      "path": "book7-project/chapters/12/expression/chapter_v001.yaml",
+      "change": "added",
+      "bytes": 2227,
+      "sha256": "b01d15043efa37a2b84237de89ab5db8f52fc773c87dfaf554b1b890e9acd1f8"
+    },
+    {
+      "path": "book7-project/chapters/12/outline.yaml",
+      "change": "added",
+      "bytes": 6204,
+      "sha256": "6a41a1610453947b705b743b91eabf804d03040886f0765968c8043d2a7b1844"
+    },
+    {
+      "path": "book7-project/chapters/12/scenes/dispute-the-public-roster.yaml",
+      "change": "added",
+      "bytes": 1392,
+      "sha256": "14b29b9b5ca4b5ee8cd0d8cd8fe9f75ec24ac16f8645bb15a28439aceabdb2b9"
+    },
+    {
+      "path": "book7-project/chapters/12/scenes/dispute-the-public-roster/accepted.yaml",
+      "change": "added",
+      "bytes": 1317,
+      "sha256": "2daa6597acd0f0464e35b0e316d78dea999e613d8447aa89547473ba10ed22c5"
+    },
+    {
+      "path": "book7-project/chapters/12/scenes/dispute-the-public-roster/prose_v001.md",
+      "change": "added",
+      "bytes": 930,
+      "sha256": "5363a3d97416f119d2949bcc57663a90ab6235f96e81f15d4b065f98683185f5"
+    },
+    {
+      "path": "book7-project/chapters/12/scenes/dispute-the-public-roster/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1317,
+      "sha256": "2daa6597acd0f0464e35b0e316d78dea999e613d8447aa89547473ba10ed22c5"
+    },
+    {
+      "path": "book7-project/chapters/12/scenes/propose-a-shared-watch.yaml",
+      "change": "added",
+      "bytes": 1290,
+      "sha256": "daa031b440474bfa7ffd8b13a24aade620295add57982726f4568aa24c08dd4b"
+    },
+    {
+      "path": "book7-project/chapters/12/scenes/propose-a-shared-watch/accepted.yaml",
+      "change": "added",
+      "bytes": 1297,
+      "sha256": "be3df8d848898f5641332bdc99e0d824ccc4eee346a58ef479bd99535ed269ec"
+    },
+    {
+      "path": "book7-project/chapters/12/scenes/propose-a-shared-watch/prose_v001.md",
+      "change": "added",
+      "bytes": 978,
+      "sha256": "8a18d35842cf75ffd79864d9b3187cfab939d8f28b843a71f7758cf32d5ba24b"
+    },
+    {
+      "path": "book7-project/chapters/12/scenes/propose-a-shared-watch/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1297,
+      "sha256": "be3df8d848898f5641332bdc99e0d824ccc4eee346a58ef479bd99535ed269ec"
+    },
+    {
+      "path": "book7-project/chapters/12/scenes/table-the-cross-gate-question.yaml",
+      "change": "added",
+      "bytes": 1274,
+      "sha256": "583e0ee3bd38e34bc0b8b71de09c2ed48a4c4e1f6d8d5d9d73daf91c5e14044e"
+    },
+    {
+      "path": "book7-project/chapters/12/scenes/table-the-cross-gate-question/accepted.yaml",
+      "change": "added",
+      "bytes": 1331,
+      "sha256": "38d419f6d2568e07f1d8b5d431090129bddc803d4b563e23f6d46f290c005c16"
+    },
+    {
+      "path": "book7-project/chapters/12/scenes/table-the-cross-gate-question/prose_v001.md",
+      "change": "added",
+      "bytes": 768,
+      "sha256": "7e8a066e7b340ace129fdd58e0dc7028356906756e102d78444629de53c1e660"
+    },
+    {
+      "path": "book7-project/chapters/12/scenes/table-the-cross-gate-question/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1331,
+      "sha256": "38d419f6d2568e07f1d8b5d431090129bddc803d4b563e23f6d46f290c005c16"
+    }
+  ]
+}

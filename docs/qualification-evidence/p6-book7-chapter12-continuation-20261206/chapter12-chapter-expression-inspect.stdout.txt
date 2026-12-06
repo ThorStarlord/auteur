@@ -1,0 +1,4 @@
+Chapter chapter_12 | assembly revision 1 | draft | fresh | valid
+  propose-a-shared-watch -> prose_v001 (fresh)
+  dispute-the-public-roster -> prose_v001 (fresh)
+  table-the-cross-gate-question -> prose_v001 (fresh)

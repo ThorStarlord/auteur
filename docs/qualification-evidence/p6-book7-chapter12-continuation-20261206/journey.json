@@ -1,0 +1,1158 @@
+{
+  "artifact_id": "p6-book7-chapter12-continuation-journey",
+  "responsibility": "Continue disposable Book 7 through the midpoint Chapter 12 using the accepted Blueprint and actual Chapter, Scene, Expression, and Book owners.",
+  "source": {
+    "repository": "ThorStarlord/auteur",
+    "code_source_commit": "aa0f0ed8c7f30bfad826b694e62b271e1b45229a",
+    "captured_branch_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pull_request": "https://github.com/ThorStarlord/auteur/pull/703",
+    "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "python_version": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "project": {
+    "path": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+    "disposable": true,
+    "title": "The Gate at Low Tide",
+    "planned_chapters": 25,
+    "accepted_chapters": 12,
+    "accepted_scenes": {
+      "total": 35,
+      "accepted": 35
+    },
+    "accepted_chapter_expressions": 12
+  },
+  "chapter_context": {
+    "chapter_index": 12,
+    "target_tension": 7,
+    "command": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "plan",
+        "render",
+        "blueprint.yaml",
+        "12",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-plan-render.stdout.txt",
+        "bytes": 21052,
+        "sha256": "8874a55958415d5467a1eca3dab1c885a40067b96f62f61aa240df11f9b2f6f1"
+      },
+      "stderr": {
+        "path": "chapter12-plan-render.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "project_tree_before": {
+      "file_count": 339,
+      "inventory": "project-tree-before-render.json"
+    },
+    "project_tree_after": {
+      "file_count": 339,
+      "inventory": "project-tree-after-render.json"
+    },
+    "project_unchanged": true,
+    "context_included_accepted_chapters_1_through_11": true,
+    "construction_choice": "Used the accepted Series-thread question about transferable resident-controlled practice; did not reopen the resolved collar mechanism or assert a new gate failure."
+  },
+  "chapter": {
+    "outline": {
+      "path": "book7-project/chapters/12/outline.yaml",
+      "bytes": 6204,
+      "sha256": "6a41a1610453947b705b743b91eabf804d03040886f0765968c8043d2a7b1844"
+    },
+    "owner_state": {
+      "artifact_id": "chapter_12",
+      "artifact_type": "chapter_outline",
+      "revision": 1,
+      "authority": "canonical",
+      "lifecycle": "accepted",
+      "content_hash": "sha256:aed5018a72fb7151018933aaad1792c0a7699921643b436b184257328879af4c",
+      "stale_reasons": [],
+      "invalid_reasons": [],
+      "provenance_state": "tracked"
+    },
+    "validation": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "cartographer",
+        "validate",
+        "chapters/12/outline.yaml",
+        "--blueprint",
+        "blueprint.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-outline-validation.stdout.txt",
+        "bytes": 53,
+        "sha256": "b3f60f99f0b8c64012be9f0cb112fb1c577616bff6e65712825002d53bac38ae"
+      },
+      "stderr": {
+        "path": "chapter12-outline-validation.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "acceptance": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "state",
+        "accept",
+        "chapters/12/outline.yaml",
+        "--type",
+        "chapter_outline"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-outline-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter12-outline-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "scenes": [
+      {
+        "scene_id": "propose-a-shared-watch",
+        "realization": {
+          "path": "book7-project/chapters/12/scenes/propose-a-shared-watch.yaml",
+          "bytes": 1290,
+          "sha256": "daa031b440474bfa7ffd8b13a24aade620295add57982726f4568aa24c08dd4b"
+        },
+        "realization_owner": {
+          "artifact_id": "propose-a-shared-watch",
+          "artifact_type": "scene_realization",
+          "revision": 1,
+          "authority": "canonical",
+          "lifecycle": "accepted",
+          "content_hash": "sha256:65e9efd00b914dbd3f4750ec3afd3591b04104b0517f7c06bc77bb5c602f20cb",
+          "stale_reasons": [],
+          "invalid_reasons": [],
+          "provenance_state": "tracked"
+        },
+        "expression_candidate": "propose-a-shared-watch:prose_v001",
+        "expression_revision": 1,
+        "expression_lifecycle": "accepted",
+        "accepted_by": "delegated-simulated-author",
+        "prose": {
+          "path": "book7-project/chapters/12/scenes/propose-a-shared-watch/prose_v001.md",
+          "bytes": 978,
+          "sha256": "8a18d35842cf75ffd79864d9b3187cfab939d8f28b843a71f7758cf32d5ba24b"
+        }
+      },
+      {
+        "scene_id": "dispute-the-public-roster",
+        "realization": {
+          "path": "book7-project/chapters/12/scenes/dispute-the-public-roster.yaml",
+          "bytes": 1392,
+          "sha256": "14b29b9b5ca4b5ee8cd0d8cd8fe9f75ec24ac16f8645bb15a28439aceabdb2b9"
+        },
+        "realization_owner": {
+          "artifact_id": "dispute-the-public-roster",
+          "artifact_type": "scene_realization",
+          "revision": 1,
+          "authority": "canonical",
+          "lifecycle": "accepted",
+          "content_hash": "sha256:cb5599e138f04b3942e12b45790aef846b8b1989aa3b7f0c9c284df4e6b174e5",
+          "stale_reasons": [],
+          "invalid_reasons": [],
+          "provenance_state": "tracked"
+        },
+        "expression_candidate": "dispute-the-public-roster:prose_v001",
+        "expression_revision": 1,
+        "expression_lifecycle": "accepted",
+        "accepted_by": "delegated-simulated-author",
+        "prose": {
+          "path": "book7-project/chapters/12/scenes/dispute-the-public-roster/prose_v001.md",
+          "bytes": 930,
+          "sha256": "5363a3d97416f119d2949bcc57663a90ab6235f96e81f15d4b065f98683185f5"
+        }
+      },
+      {
+        "scene_id": "table-the-cross-gate-question",
+        "realization": {
+          "path": "book7-project/chapters/12/scenes/table-the-cross-gate-question.yaml",
+          "bytes": 1274,
+          "sha256": "583e0ee3bd38e34bc0b8b71de09c2ed48a4c4e1f6d8d5d9d73daf91c5e14044e"
+        },
+        "realization_owner": {
+          "artifact_id": "table-the-cross-gate-question",
+          "artifact_type": "scene_realization",
+          "revision": 1,
+          "authority": "canonical",
+          "lifecycle": "accepted",
+          "content_hash": "sha256:deaae65d06eb1c050f153886079613e726ea1d0b212d90a810ddeff896c843d3",
+          "stale_reasons": [],
+          "invalid_reasons": [],
+          "provenance_state": "tracked"
+        },
+        "expression_candidate": "table-the-cross-gate-question:prose_v001",
+        "expression_revision": 1,
+        "expression_lifecycle": "accepted",
+        "accepted_by": "delegated-simulated-author",
+        "prose": {
+          "path": "book7-project/chapters/12/scenes/table-the-cross-gate-question/prose_v001.md",
+          "bytes": 768,
+          "sha256": "7e8a066e7b340ace129fdd58e0dc7028356906756e102d78444629de53c1e660"
+        }
+      }
+    ],
+    "chapter_expression": {
+      "artifact_id": "chapter_12:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "authority": "derived",
+      "content_hash": "sha256:999ab73b0cbf9070361b88ea08e8b6dcc61915df9f9e38bb0342a663516a5ff2",
+      "source_order": [
+        "propose-a-shared-watch",
+        "dispute-the-public-roster",
+        "table-the-cross-gate-question"
+      ],
+      "acceptance": {
+        "argv": [
+          "python",
+          "-m",
+          "auteur.cli",
+          "expression",
+          "accept-chapter",
+          "chapter_12:expression_v001",
+          "--project",
+          ".",
+          "--by",
+          "delegated-simulated-author"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter12-chapter-expression-accept.stdout.txt",
+          "bytes": 2777,
+          "sha256": "aba5100cc0ad7fa89fa91733e1d39b3a9764a07e81ff1f9ff6e5eb83e46fb195"
+        },
+        "stderr": {
+          "path": "chapter12-chapter-expression-accept.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        },
+        "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+        "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+      },
+      "inspection": {
+        "argv": [
+          "python",
+          "-m",
+          "auteur.cli",
+          "expression",
+          "inspect-chapter",
+          "chapter_12:expression_v001",
+          "--project",
+          "."
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter12-chapter-expression-inspect.stdout.txt",
+          "bytes": 220,
+          "sha256": "a1ec2852ba43923c58ab440f45873ab8af619d9f40c2e0e711788db0c7fcc859"
+        },
+        "stderr": {
+          "path": "chapter12-chapter-expression-inspect.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        },
+        "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+        "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+      }
+    },
+    "final_state_check": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "state",
+        "check",
+        ".",
+        "--outline",
+        "chapters/12/outline.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-state-check-final.stdout.txt",
+        "bytes": 3628,
+        "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+      },
+      "stderr": {
+        "path": "chapter12-state-check-final.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    }
+  },
+  "book_proposal": {
+    "expression_id": "book_01:expression_v012",
+    "revision": 12,
+    "lifecycle": "proposed",
+    "authority": "derived",
+    "freshness": "fresh",
+    "stale_sources": [],
+    "included_chapters": [
+      "chapter_01",
+      "chapter_02",
+      "chapter_03",
+      "chapter_04",
+      "chapter_05",
+      "chapter_06",
+      "chapter_07",
+      "chapter_08",
+      "chapter_09",
+      "chapter_10",
+      "chapter_11",
+      "chapter_12"
+    ],
+    "manuscript": {
+      "path": "book7-project/book/expression/book_v012.md",
+      "bytes": 70730,
+      "sha256": "c95133ce66f9b1ba328dc782fe311b346b7793da6eb3db8ef48e797bf7919a6f"
+    },
+    "inspection": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "inspect-book",
+        "book_01:expression_v012",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-book-expression-inspect.stdout.txt",
+        "bytes": 7214,
+        "sha256": "c1a222e5aa4e799dfb217ac2e81960127fc651b9437271c811da53439cca1375"
+      },
+      "stderr": {
+        "path": "chapter12-book-expression-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "accepted": false,
+    "reconciled": false,
+    "completed": false,
+    "exported_or_published": false
+  },
+  "status_projection": {
+    "current_stage": "reasoning",
+    "structure_diagnostics": {
+      "errors": 0,
+      "warnings": 9,
+      "total": 12
+    },
+    "drafted_chapters": "12 chapters with content",
+    "accepted_scenes": {
+      "total": 35,
+      "accepted": 35
+    },
+    "book": {
+      "expression": "proposed (rev 12)",
+      "manuscript": "candidate (book_v012.md)",
+      "acceptances": 0,
+      "completions": 0,
+      "latest_acceptance": null,
+      "latest_completion": null,
+      "accepted": false,
+      "proposal": {
+        "expression_id": "book_01:expression_v012",
+        "revision": 12,
+        "freshness": "fresh",
+        "manuscript": "book_v012.md"
+      },
+      "publication": {
+        "status": "not_published",
+        "formats": [],
+        "created_at": null
+      }
+    },
+    "workflow_next": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "workflow",
+        "next",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-workflow-next.stdout.txt",
+        "bytes": 781,
+        "sha256": "d8730d33398875b307f0d325aaa914e64bdd5ccff10c8edb44282e5e1fd420d4"
+      },
+      "stderr": {
+        "path": "chapter12-workflow-next.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    }
+  },
+  "project_delta": {
+    "source_file_count": 365,
+    "predecessor_file_count": 339,
+    "changed_or_added_count": 27,
+    "deleted_count": 0,
+    "artifact": "project-delta.json",
+    "verification": "capture_project_delta.py --verify passed; reconstructed Chapter 11 predecessor plus this delta equals the disposable Chapter 12 project byte-for-byte"
+  },
+  "commands": {
+    "chapter12-book-expression-compose": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "compose-book",
+        ".",
+        "--chapter",
+        "chapter_01",
+        "--chapter",
+        "chapter_02",
+        "--chapter",
+        "chapter_03",
+        "--chapter",
+        "chapter_04",
+        "--chapter",
+        "chapter_05",
+        "--chapter",
+        "chapter_06",
+        "--chapter",
+        "chapter_07",
+        "--chapter",
+        "chapter_08",
+        "--chapter",
+        "chapter_09",
+        "--chapter",
+        "chapter_10",
+        "--chapter",
+        "chapter_11",
+        "--chapter",
+        "chapter_12"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-book-expression-compose.stdout.txt",
+        "bytes": 25,
+        "sha256": "95fe20929446ae21f52576f6f779b6434265b43c94efaa72ffc38850d77547e4"
+      },
+      "stderr": {
+        "path": "chapter12-book-expression-compose.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-book-expression-inspect": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "inspect-book",
+        "book_01:expression_v012",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-book-expression-inspect.stdout.txt",
+        "bytes": 7214,
+        "sha256": "c1a222e5aa4e799dfb217ac2e81960127fc651b9437271c811da53439cca1375"
+      },
+      "stderr": {
+        "path": "chapter12-book-expression-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-chapter-expression-accept": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "accept-chapter",
+        "chapter_12:expression_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-chapter-expression-accept.stdout.txt",
+        "bytes": 2777,
+        "sha256": "aba5100cc0ad7fa89fa91733e1d39b3a9764a07e81ff1f9ff6e5eb83e46fb195"
+      },
+      "stderr": {
+        "path": "chapter12-chapter-expression-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-chapter-expression-compose": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "compose-chapter",
+        "chapter_12",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-chapter-expression-compose.stdout.txt",
+        "bytes": 28,
+        "sha256": "6988b6e500b9b6b71db73c4532cc1c582afce99abc7b4dba817d9364aa13671c"
+      },
+      "stderr": {
+        "path": "chapter12-chapter-expression-compose.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-chapter-expression-inspect": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "inspect-chapter",
+        "chapter_12:expression_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-chapter-expression-inspect.stdout.txt",
+        "bytes": 220,
+        "sha256": "a1ec2852ba43923c58ab440f45873ab8af619d9f40c2e0e711788db0c7fcc859"
+      },
+      "stderr": {
+        "path": "chapter12-chapter-expression-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-expression-dispute-the-public-roster-generate": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "generate",
+        "chapters/12/scenes/dispute-the-public-roster.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter12-continuation-20261206\\scene-prose-inputs\\dispute-the-public-roster.md",
+        "--pov",
+        "Davin",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "The need to protect the stores collides with the risk of turning public names and times into standing obligations.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-expression-dispute-the-public-roster-generate.stdout.txt",
+        "bytes": 38,
+        "sha256": "aa4c07088f94f31e04a8ea851c84ea6bf36b48f2fe97070783198ccf33327733"
+      },
+      "stderr": {
+        "path": "chapter12-expression-dispute-the-public-roster-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-expression-dispute-the-public-roster-inspect": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "inspect",
+        "dispute-the-public-roster:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-expression-dispute-the-public-roster-inspect.stdout.txt",
+        "bytes": 2160,
+        "sha256": "cd06c1fcb8fd8fd8df4f25cbec994ed8e895ad55c20adeb73dc3e41bd90f4b37"
+      },
+      "stderr": {
+        "path": "chapter12-expression-dispute-the-public-roster-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-expression-dispute-the-public-roster-prose_v001-accept": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "accept",
+        "dispute-the-public-roster:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-expression-dispute-the-public-roster-prose_v001-accept.stdout.txt",
+        "bytes": 1577,
+        "sha256": "519b66518dbe5d246ce652c96a8f271c4be7d310407c44637911c177924957c8"
+      },
+      "stderr": {
+        "path": "chapter12-expression-dispute-the-public-roster-prose_v001-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-expression-propose-a-shared-watch-generate": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "generate",
+        "chapters/12/scenes/propose-a-shared-watch.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter12-continuation-20261206\\scene-prose-inputs\\propose-a-shared-watch.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "A protective schedule seems useful until Mara tests whether one gate's one-tide evidence can support it.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-expression-propose-a-shared-watch-generate.stdout.txt",
+        "bytes": 35,
+        "sha256": "70e0ad15d21602116256a45b12d28187bc397110da964576858edbb0dbefcda9"
+      },
+      "stderr": {
+        "path": "chapter12-expression-propose-a-shared-watch-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-expression-propose-a-shared-watch-inspect": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "inspect",
+        "propose-a-shared-watch:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-expression-propose-a-shared-watch-inspect.stdout.txt",
+        "bytes": 2131,
+        "sha256": "5c7136a0eb3136aa27cf988b15590e1346de92bdac1c46013ef250b251700ffb"
+      },
+      "stderr": {
+        "path": "chapter12-expression-propose-a-shared-watch-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-expression-propose-a-shared-watch-prose_v001-accept": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "accept",
+        "propose-a-shared-watch:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-expression-propose-a-shared-watch-prose_v001-accept.stdout.txt",
+        "bytes": 1557,
+        "sha256": "c21acc287396490512c1df8ce0ee3ebd3caa3b1c5568c97b6e5db4bc4ecd7e9c"
+      },
+      "stderr": {
+        "path": "chapter12-expression-propose-a-shared-watch-prose_v001-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-expression-table-the-cross-gate-question-generate": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "generate",
+        "chapters/12/scenes/table-the-cross-gate-question.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter12-continuation-20261206\\scene-prose-inputs\\table-the-cross-gate-question.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "The meeting ends without a shared roster; the local evidence remains useful, and future protection remains uncertain.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-expression-table-the-cross-gate-question-generate.stdout.txt",
+        "bytes": 42,
+        "sha256": "66918e441271e8f513f8128af8f1422ac264d241dd61b2176a92df435f3b6f44"
+      },
+      "stderr": {
+        "path": "chapter12-expression-table-the-cross-gate-question-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-expression-table-the-cross-gate-question-inspect": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "inspect",
+        "table-the-cross-gate-question:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-expression-table-the-cross-gate-question-inspect.stdout.txt",
+        "bytes": 2186,
+        "sha256": "d397b0298d7d38647c1c9baa9a074cd0442b20dad0327a2d00edab5640e986b1"
+      },
+      "stderr": {
+        "path": "chapter12-expression-table-the-cross-gate-question-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-expression-table-the-cross-gate-question-prose_v001-accept": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "accept",
+        "table-the-cross-gate-question:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-expression-table-the-cross-gate-question-prose_v001-accept.stdout.txt",
+        "bytes": 1591,
+        "sha256": "776b2ec61206e4852b21d8c32c1c7f4e5556dc23e5ac51b58a64cd8a5af99267"
+      },
+      "stderr": {
+        "path": "chapter12-expression-table-the-cross-gate-question-prose_v001-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-outline-accept": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "state",
+        "accept",
+        "chapters/12/outline.yaml",
+        "--type",
+        "chapter_outline"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-outline-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter12-outline-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-outline-validation": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "cartographer",
+        "validate",
+        "chapters/12/outline.yaml",
+        "--blueprint",
+        "blueprint.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-outline-validation.stdout.txt",
+        "bytes": 53,
+        "sha256": "b3f60f99f0b8c64012be9f0cb112fb1c577616bff6e65712825002d53bac38ae"
+      },
+      "stderr": {
+        "path": "chapter12-outline-validation.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-plan-render": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "plan",
+        "render",
+        "blueprint.yaml",
+        "12",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-plan-render.stdout.txt",
+        "bytes": 21052,
+        "sha256": "8874a55958415d5467a1eca3dab1c885a40067b96f62f61aa240df11f9b2f6f1"
+      },
+      "stderr": {
+        "path": "chapter12-plan-render.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-scene-dispute-the-public-roster-accept": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "state",
+        "accept",
+        "chapters/12/scenes/dispute-the-public-roster.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-scene-dispute-the-public-roster-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter12-scene-dispute-the-public-roster-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-scene-propose-a-shared-watch-accept": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "state",
+        "accept",
+        "chapters/12/scenes/propose-a-shared-watch.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-scene-propose-a-shared-watch-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter12-scene-propose-a-shared-watch-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-scene-table-the-cross-gate-question-accept": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "state",
+        "accept",
+        "chapters/12/scenes/table-the-cross-gate-question.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-scene-table-the-cross-gate-question-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter12-scene-table-the-cross-gate-question-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-state-check-after-scenes": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "state",
+        "check",
+        ".",
+        "--outline",
+        "chapters/12/outline.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-state-check-after-scenes.stdout.txt",
+        "bytes": 3628,
+        "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+      },
+      "stderr": {
+        "path": "chapter12-state-check-after-scenes.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-state-check-before-acceptance": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "state",
+        "check",
+        ".",
+        "--outline",
+        "chapters/12/outline.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-state-check-before-acceptance.stdout.txt",
+        "bytes": 3628,
+        "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+      },
+      "stderr": {
+        "path": "chapter12-state-check-before-acceptance.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-state-check-final": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "state",
+        "check",
+        ".",
+        "--outline",
+        "chapters/12/outline.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-state-check-final.stdout.txt",
+        "bytes": 3628,
+        "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+      },
+      "stderr": {
+        "path": "chapter12-state-check-final.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-status": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "status",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-status.stdout.txt",
+        "bytes": 4315,
+        "sha256": "432ff541d517b13caaa11a5749cf00b4a4a4044e48765923b7f2c3027d56cbd5"
+      },
+      "stderr": {
+        "path": "chapter12-status.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    },
+    "chapter12-workflow-next": {
+      "argv": [
+        "python",
+        "-m",
+        "auteur.cli",
+        "workflow",
+        "next",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter12-workflow-next.stdout.txt",
+        "bytes": 781,
+        "sha256": "d8730d33398875b307f0d325aaa914e64bdd5ccff10c8edb44282e5e1fd420d4"
+      },
+      "stderr": {
+        "path": "chapter12-workflow-next.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "source_head": "e7cf84288b6839a0f9ed6f1b9cad9dc679be89f3",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+    }
+  },
+  "evidence_limits": [
+    "This is one host-agent-authored continuation in a disposable project with explicit delegated simulated-author acceptance; it is not independent creative assessment or human usability qualification.",
+    "The Book Expression is a fresh proposal and remains unaccepted; Book reconciliation, completion, local export, and Series import have not occurred.",
+    "The project contains 12 of 25 planned accepted Chapters. The next workflow route must be read from the captured Chapter 12 status rather than inferred from this chapter alone.",
+    "This evidence does not establish C7, C9/M5, M6, full application qualification, or release readiness."
+  ],
+  "next_responsibility": "Continue the disposable Book 7 according to the actual workflow next action after Chapter 12, then select the next warranted product-completeness gap."
+}
