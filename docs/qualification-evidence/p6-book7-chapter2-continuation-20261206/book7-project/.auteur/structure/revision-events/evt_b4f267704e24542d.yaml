@@ -1,0 +1,6 @@
+event_id: evt_b4f267704e24542d
+plan_id: plan_246dca4f006a9845317d3b51
+event_type: created
+timestamp: '2026-12-06T13:52:02.310043+00:00'
+data:
+  source: proposal

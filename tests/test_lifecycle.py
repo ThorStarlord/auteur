@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+import os
 from pathlib import Path
+import subprocess
+import sys
 
 import pytest
 
@@ -169,3 +172,37 @@ class TestCLI:
         assert rc2 == 0
         rc3 = main(["lifecycle", "summary", "--project", str(project_root)])
         assert rc3 == 0
+
+    def test_lifecycle_status_runs_with_cp1252_console_and_open_decision(self, tmp_path):
+        project = tmp_path / "project"
+        marker = project / ".auteur"
+        marker.mkdir(parents=True)
+        identity = project / "story_identity.yaml"
+        blueprint = project / "blueprint.yaml"
+        identity.write_text("title: Test\ncore_answer: first\ngenre: mystery\n", encoding="utf-8")
+        blueprint.write_text("story_identity: story_identity\nchapters: {}\n", encoding="utf-8")
+
+        from auteur.provenance import ArtifactStore
+        store = ArtifactStore(project)
+        store.accept(identity, "story_identity")
+        store.accept(blueprint, "blueprint")
+        identity.write_text("title: Test\ncore_answer: changed\ngenre: mystery\n", encoding="utf-8")
+
+        from auteur.lifecycle.service import LifecycleService
+        entries = LifecycleService(project).status()
+        assert entries
+
+        source = Path(__file__).resolve().parents[1] / "src"
+        env = dict(os.environ, PYTHONPATH=str(source), PYTHONIOENCODING="cp1252")
+        env.pop("PYTHONUTF8", None)
+        code = "from auteur.cli import main; import sys; sys.exit(main(sys.argv[1:]))"
+        result = subprocess.run(
+            [sys.executable, "-c", code, "lifecycle", "status", "--project", str(project)],
+            capture_output=True,
+            text=True,
+            encoding="cp1252",
+            env=env,
+        )
+
+        assert result.returncode == 0, result.stderr
+        assert "Decision" in result.stdout

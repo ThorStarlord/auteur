@@ -537,12 +537,12 @@ def format_state_check(result: HandlerResult) -> str | None:
     for d in data.diagnostics:
         groups[d.layer].append(d)
 
-    BOX_TL = "\u2554"
-    BOX_H = "\u2550"
-    BOX_BL = "\u255a"
-    BOX_V = "\u2551"
-    BOX_TR = "\u2557"
-    BOX_BR = "\u255d"
+    BOX_TL = "+"
+    BOX_H = "-"
+    BOX_BL = "+"
+    BOX_V = "|"
+    BOX_TR = "+"
+    BOX_BR = "+"
 
     lines = []
     lines.append(f"{BOX_TL}{BOX_H * 3} Story State Report {BOX_H * 39}{BOX_TR}")

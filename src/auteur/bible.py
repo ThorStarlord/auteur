@@ -46,10 +46,18 @@ class StoryBible:
         existing.update(fields)
         self.data["characters"][name] = existing
 
-    def record_event(self, chapter_index: int, summary: str, deltas: dict[str, Any] | None = None) -> None:
-        self.data["events"].append(
-            {"chapter_index": chapter_index, "summary": summary, "deltas": deltas or {}}
-        )
+    def record_event(
+        self,
+        chapter_index: int,
+        summary: str,
+        deltas: dict[str, Any] | None = None,
+        *,
+        accepted_content_sha256: str | None = None,
+    ) -> None:
+        event = {"chapter_index": chapter_index, "summary": summary, "deltas": deltas or {}}
+        if accepted_content_sha256 is not None:
+            event["accepted_content_sha256"] = accepted_content_sha256
+        self.data["events"].append(event)
 
     def record_tension(self, chapter_index: int, score: int) -> None:
         if not 1 <= score <= 10:

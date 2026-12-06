@@ -380,6 +380,32 @@ def dispatch(args: argparse.Namespace) -> int:
         from auteur.reasoning.cli import dispatch_reasoning
 
         return dispatch_reasoning(args, _err)
+    if args.command == "impact":
+        from auteur.impact.cli import (
+            handle_impact_analyze,
+            handle_impact_explain,
+            handle_impact_plan,
+            handle_impact_status,
+        )
+
+        if args.impact_command == "status":
+            return handle_impact_status(args.project, as_json=args.json)
+        if args.impact_command == "analyze":
+            return handle_impact_analyze(
+                args.project,
+                chapter=args.chapter,
+                artifact=args.artifact,
+                as_json=args.json,
+                save=args.save,
+            )
+        if args.impact_command == "explain":
+            return handle_impact_explain(
+                args.project, args.target, as_json=args.json
+            )
+        if args.impact_command == "plan":
+            return handle_impact_plan(args.project, as_json=args.json, save=args.save)
+        _err(f"unknown impact command: {args.impact_command}")
+        return 2
     # === status ===
     if args.command == "status":
         from auteur.status import gather_status, format_status

@@ -224,6 +224,28 @@ def test_pilot_dependencies_are_inferred_on_acceptance(tmp_path: Path) -> None:
     assert {item.artifact_id for item in scene_metadata.dependencies} == {"blueprint", "chapter_07"}
 
 
+def test_scene_dependency_resolves_numbered_chapter_outline_directory(tmp_path: Path) -> None:
+    project = tmp_path / "project"
+    outline = project / "chapters" / "01" / "outline.yaml"
+    scene = project / "chapters" / "01" / "scenes" / "scene_01_01.yaml"
+    outline.parent.mkdir(parents=True)
+    scene.parent.mkdir()
+    write_yaml(outline, {"scope": "chapter", "chapter_index": 1, "scenes": []})
+    write_yaml(scene, {"id": "scene_01_01", "chapter_id": "chapter_01", "outcome": "reference remains uncertain"})
+    store = ArtifactStore(project)
+    store.accept(outline, "chapter_outline")
+
+    metadata = store.accept(scene, "scene_realization")
+
+    assert metadata is not None
+    assert len(metadata.dependencies) == 1
+    dependency = metadata.dependencies[0]
+    assert dependency.artifact_id == "chapter_01"
+    assert dependency.path == "chapters\\01\\outline.yaml"
+    assert dependency.revision == 1
+    assert dependency.full_content_hash == store.content_hash(outline)
+
+
 def test_acceptance_never_overwrites_source_content(tmp_path: Path) -> None:
     store, identity, _, _, _ = make_pilot(tmp_path)
     original = identity.read_text(encoding="utf-8")

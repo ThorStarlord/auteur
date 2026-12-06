@@ -1,0 +1,9 @@
+{
+  "status": "awaiting_host_agent",
+  "command_id": "m6-book7-chapter1",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-m6-book7-chapter1",
+  "source_fingerprint": "e0919547bde1b29a2fbd3e1a1612e2a6dc70acab93aee1918609e6ff7f2aabdc",
+  "request_id": "chapter-01-m6-book7-chapter1:0ad8aeedf70f1956",
+  "request_sha256": "0ad8aeedf70f195605aef3c27cc4ce353be16bb9dbc967d5ebbe4db4a643326b"
+}

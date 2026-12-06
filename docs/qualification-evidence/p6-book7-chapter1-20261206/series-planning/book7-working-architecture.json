@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "book_number": 7,
+  "title": "The Gate at Low Tide",
+  "function": {
+    "id": "book_function",
+    "text": "A fair local mystery carries the ongoing Rooms in Common Series from care records into one shared piece of harbor equipment. Curiosity becomes concern as the gate resets after each tide, then earned relief follows when the physical evidence distinguishes a copied temporary mark from the gate's fixed datum.",
+    "question": "Why does the harbor flood gate return to its old stop after each tide even though the work notes call the mechanism stable?",
+    "pressure": "The copied paint mark sits on a replaceable bracket, the failure appears after tide pressure, and the next tide is close enough to make a safe explanation matter. The lead must distinguish physical evidence from claims about people's motives or availability.",
+    "refs": [
+      {
+        "kind": "source_item",
+        "id": "series-book-direction-7-cd37eccf680b"
+      },
+      {
+        "kind": "series_node",
+        "id": "local_mystery_engine"
+      }
+    ],
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted"
+  },
+  "inherited": [
+    {
+      "id": "fresh_ask_boundary",
+      "text": "Read-only Series history supplies Book 4 artifact realization-bundle-rooms-in-common-book-4-open-square-v2, revision 1, fact book4-renewal-by-asking: future intervals require a fresh ask and current offers do not renew themselves. This is continuity context, not a Book 7 offer or an assumption about who is available for the test.",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "offer_interval_thread"
+        },
+        {
+          "kind": "series_node",
+          "id": "resident_choice_theme"
+        },
+        {
+          "kind": "source_item",
+          "id": "story-vision"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    },
+    {
+      "id": "ended_offer_boundary",
+      "text": "Read-only Series history supplies Book 5 artifact realization-bundle-rooms-in-common-book-5-count-for-this-week, revision 1, fact book5-anonymous-offer-window: its one-week offer ended Sunday, the next interval was declined, and a later invitation remains open. This Book's equipment question must not turn that history into a new coverage or offer-interval dispute.",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "offer_interval_thread"
+        },
+        {
+          "kind": "source_item",
+          "id": "story-vision"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    },
+    {
+      "id": "no_standing_check",
+      "text": "Read-only Series history supplies Book 6 artifact realization-bundle-rooms-in-common-book-6-open-interval-v3, revision 1, fact book6-ren-check-is-not-standing: Ren confirms one posted date when asked; no further check is needed, and a later change needs its own evidence. Book 7 creates no standing role or duty from this fact.",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "resident_choice_theme"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    }
+  ],
+  "engines": [
+    {
+      "id": "flood_gate_mystery",
+      "text": "The working mystery follows a local maintenance lead who wants to learn why the harbor flood gate resets after each tide. Work notes record settings without separating a fixed reference from a temporary copied mark; tide pressure returns the retaining collar to its old stop. The accepted Book Direction supplies the core answer: the collar was fitted against a copied paint mark rather than the gate datum, and ordinary pressure walks it back. A retained alignment scratch and a controlled one-tide test make that answer physically inferable without blaming a person.",
+      "condition": "The gate returns to its old stop after tide pressure despite work notes that describe it as stable; the visible paint marks were copied onto a replaceable bracket.",
+      "choice": "The lead compares the copied mark, retained alignment scratch, and fixed datum, then pursues a bounded test only within a safe, qualified maintenance window.",
+      "consequence": "A dated record of the collar relative to the fixed datum can show what moves under ordinary tide pressure and distinguish the physical cause from unsupported suspicion.",
+      "changed_state": "The working answer shifts the maintenance evidence from copied paint alignment to a fixed-datum check and a dated, purpose-bounded test record; it does not decide the exact repair or governance practice.",
+      "new_possibility": "Equipment evidence can support a later proportionate maintenance choice while resident consent and availability remain separate, current questions.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-7-cd37eccf680b"
+        },
+        {
+          "kind": "series_node",
+          "id": "fixed_datum_clue"
+        },
+        {
+          "kind": "series_node",
+          "id": "mystery_genre"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    }
+  ],
+  "agents": [
+    {
+      "id": "maintenance_lead",
+      "text": "The local maintenance lead wants a physical explanation for the repeated reset and must make a safe plan before the next tide. The Book Direction gives no name, so this proposal assigns none.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-7-cd37eccf680b"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    },
+    {
+      "id": "qualified_maintenance_specialist",
+      "text": "A qualified maintenance role can advise whether a one-tide comparison is safe and visible. This is a provisional functional role, not a named character or accepted identity; the role and point of view remain open for author review.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-7-cd37eccf680b"
+        },
+        {
+          "kind": "series_node",
+          "id": "fixed_datum_clue"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    }
+  ],
+  "choice": {
+    "id": "investigation_choice",
+    "text": "Provisional architecture choice for how the physical mystery becomes fairly knowable. It does not select a real safety procedure or the exact repair.",
+    "refs": [
+      {
+        "kind": "source_item",
+        "id": "series-book-direction-7-cd37eccf680b"
+      },
+      {
+        "kind": "series_node",
+        "id": "fixed_datum_clue"
+      }
+    ],
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted",
+    "options": [
+      {
+        "id": "compare_fixed_datum",
+        "text": "Preserve the copied paint mark as evidence of the old setup, compare it with the retained alignment scratch and fixed datum, and, after qualified safety review, record the collar through one bounded tide cycle. The record names the equipment reference and interval, not resident availability.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-7-cd37eccf680b"
+          }
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted"
+      },
+      {
+        "id": "paper_record_only",
+        "text": "Compare the work notes and copied marks without observing one safe tide cycle. This minimizes access but may leave the reader unable to distinguish the collar's movement under pressure from a mismatch already present in the notes.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "fixed_datum_clue"
+          }
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical"
+      },
+      {
+        "id": "replace_before_testing",
+        "text": "Replace or reset the collar immediately, then infer the mechanism from the changed behavior. This might reduce exposure to another reset but risks erasing the comparison that lets the reader follow the cause fairly.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-7-cd37eccf680b"
+          }
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical"
+      }
+    ],
+    "chosen_option_id": "compare_fixed_datum",
+    "costs_kept_visible": [
+      {
+        "id": "tide_window_cost",
+        "text": "A one-tide test uses time while the shared stores remain at risk from another reset. If the qualified safety window is unavailable, the story should show the cost of deferring the test rather than justify unsafe access.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-7-cd37eccf680b"
+          }
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted"
+      },
+      {
+        "id": "availability_boundary_cost",
+        "text": "A clear equipment record cannot stand in for a person's consent or availability. Arranging the test may require coordination, but no prior offer, date check, or anonymous invitation supplies current permission.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "resident_choice_theme"
+          },
+          {
+            "kind": "series_node",
+            "id": "offer_interval_thread"
+          }
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted"
+      }
+    ],
+    "transformation": {
+      "id": "evidence_reference_shift",
+      "text": "The lead stops treating a copied bracket mark as the fixed gate setting. The provisional practice anchors the test to the fixed datum and records its date and bounded interval, while resident identity, reasons, and present availability remain outside that equipment evidence.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-7-cd37eccf680b"
+        },
+        {
+          "kind": "series_node",
+          "id": "fixed_datum_clue"
+        },
+        {
+          "kind": "series_node",
+          "id": "resident_choice_theme"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    }
+  },
+  "local_resolution": [
+    {
+      "id": "mystery_answer",
+      "text": "The working resolution is the accepted Book Direction's physical answer: the retaining collar was aligned against a copied mark rather than the gate's fixed datum; ordinary tide pressure moves it back toward its old stop. The retained scratch and bounded test let the reader reconstruct this without a culprit reveal or an unsupported sabotage claim.",
+      "closure": true,
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-7-cd37eccf680b"
+        },
+        {
+          "kind": "series_node",
+          "id": "fixed_datum_clue"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    },
+    {
+      "id": "repair_governance_open",
+      "text": "The exact mechanical repair and the continuing governance practice remain open for author review after the mystery explains what moved. This proposal does not silently turn a provisional datum check into accepted Structure or Series canon.",
+      "closure": false,
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-7-cd37eccf680b"
+        },
+        {
+          "kind": "series_node",
+          "id": "local_mystery_engine"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    }
+  ],
+  "series_consequences": [
+    {
+      "id": "provisional_equipment_practice",
+      "text": "This Book provisionally introduces a fixed-datum comparison and dated bounded test record for this gate. The Series source describes it as a Book 7 local clue and does not establish equipment repair as a recurring Series rule. It engages Series question q-shared-practice-after-resolution only as a local possibility; the question remains unresolved, and this proposal does not select a Series-wide practice.",
+      "kind": "changes",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "fixed_datum_clue"
+        },
+        {
+          "kind": "series_node",
+          "id": "local_mystery_engine"
+        },
+        {
+          "kind": "series_question",
+          "id": "q-shared-practice-after-resolution"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    },
+    {
+      "id": "preserve_resident_choice",
+      "text": "The equipment question does not reopen Books 3 through 6 as a coverage dispute, establish anyone's current availability, renew a prior offer, or add a standing date-check duty. Any necessary access remains tied to its own purpose and interval, with names and reasons kept private. The no-standing-check boundary is supplied by accepted Book 6 history: realization-bundle-rooms-in-common-book-6-open-interval-v3, revision 1, fact book6-ren-check-is-not-standing.",
+      "kind": "preserves",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "offer_interval_thread"
+        },
+        {
+          "kind": "series_node",
+          "id": "resident_choice_theme"
+        },
+        {
+          "kind": "source_item",
+          "id": "story-vision"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    },
+    {
+      "id": "maintenance_record_boundary",
+      "text": "The test record must explain the equipment clearly enough for fair deduction without becoming a public record of a resident's identity, reason, consent, or future availability. How the neighborhood governs the record remains provisional.",
+      "kind": "complicates",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "bounded_public_record"
+        },
+        {
+          "kind": "series_node",
+          "id": "resident_choice_theme"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    }
+  ],
+  "later_possibilities": [
+    {
+      "id": "other_bounded_system_mysteries",
+      "text": "If this local equipment mystery works, later Books may investigate other shared systems through fair physical or procedural evidence. This only demonstrates possibility; it does not promise a recurring equipment arc or alter the ongoing Series Direction.",
+      "kind": "enabled",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "local_mystery_engine"
+        },
+        {
+          "kind": "series_node",
+          "id": "mystery_genre"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "safe_test_window",
+      "text": "The lead can obtain qualified maintenance guidance and a safe opportunity for one bounded tide-cycle comparison without requiring unconsented entry or treating a resident's old offer as current availability.",
+      "reversal": "If qualified guidance or safe access cannot be arranged before the tide, the test must be deferred and the story must carry the resulting risk or use another safe source of evidence.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-7-cd37eccf680b"
+        },
+        {
+          "kind": "series_node",
+          "id": "resident_choice_theme"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    },
+    {
+      "id": "visible_alignment_trace",
+      "text": "The retained alignment scratch can be compared with the copied paint mark and fixed datum in a way the lead and reader can understand without private testimony.",
+      "reversal": "If the scratch is damaged, inaccessible, or too ambiguous to distinguish the references, another fair physical clue must be established before the lead can claim the collar mechanism is proven.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-7-cd37eccf680b"
+        },
+        {
+          "kind": "series_node",
+          "id": "fixed_datum_clue"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "defer_until_safe",
+      "text": "Wait for the next qualified safe maintenance window instead of forcing a one-tide test before the immediate tide.",
+      "title": "Safety-first deferred test",
+      "status": "hypothetical",
+      "rationale": "This preserves the safety and consent boundary if the proposed window is unavailable, but it changes the immediate evidence and stakes and may not deliver the Direction's bounded test before the next tide.",
+      "responsibility": "alternative_responsibility",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-7-cd37eccf680b"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "point_of_view_and_specialist",
+      "text": "Which local point of view and specialist role best carry the investigation? The accepted Book Direction leaves this open; this proposal supplies only an unnamed functional maintenance role.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-7-cd37eccf680b"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "safe_visible_test",
+      "text": "What one-tide comparison can be performed safely and made legible to the reader? The Book Direction leaves the specific method open; this proposal offers a fixed-datum comparison conditional on qualified safety review.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-7-cd37eccf680b"
+        },
+        {
+          "kind": "series_node",
+          "id": "fixed_datum_clue"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "final_repair_and_governance",
+      "text": "The exact collar repair and the ongoing maintenance-record practice remain for author review; the working mystery answer does not settle this decision.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-7-cd37eccf680b"
+        },
+        {
+          "kind": "series_node",
+          "id": "local_mystery_engine"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    }
+  ],
+  "open_author_decisions": [
+    {
+      "id": "series_shared_practice_after_offer_arc",
+      "text": "Which shared practice best carries resident-controlled choice and privacy forward after the current offer arc is resolved?",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "resident_choice_theme"
+        }
+      ],
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "interpretation": "Book 7 offers an equipment-specific record as one local possibility to examine. This does not settle the Series-wide practice question; the local repair and governance choices remain open for author review.",
+      "series_question_index": 0,
+      "series_question_sha256": "026c933627a8b353b33c8a669039627b1b09dadd98ad328c31ab6166434ffebe"
+    }
+  ],
+  "typed_edges": [
+    {
+      "id": "mystery_sets_up_test",
+      "source": "flood_gate_mystery",
+      "target": {
+        "kind": "book_element",
+        "id": "compare_fixed_datum"
+      },
+      "dependency": "sets_up",
+      "function": "The mismatch between the copied mark and fixed datum motivates the bounded test rather than an unsupported accusation."
+    },
+    {
+      "id": "test_pays_off_mystery",
+      "source": "compare_fixed_datum",
+      "target": {
+        "kind": "book_element",
+        "id": "mystery_answer"
+      },
+      "dependency": "pays_off",
+      "function": "A visible one-tide comparison makes the collar's movement under pressure legible and pays off the local mystery."
+    },
+    {
+      "id": "answer_changes_local_practice",
+      "source": "mystery_answer",
+      "target": {
+        "kind": "series_node",
+        "id": "local_mystery_engine"
+      },
+      "dependency": "transforms",
+      "function": "The physical answer supports a proportionate equipment-record proposal while preserving resident choice."
+    }
+  ]
+}

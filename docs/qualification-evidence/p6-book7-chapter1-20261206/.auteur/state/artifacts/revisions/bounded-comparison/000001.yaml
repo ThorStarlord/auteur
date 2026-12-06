@@ -1,0 +1,56 @@
+artifact_id: bounded-comparison
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:98440e1eb9036ed5b3946edb37a62fb293fa4cee71c45a7dc964de39f6e65989
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_01
+  projected_hash: sha256:1b4552fc072d0972a10f2feb3167858246609417c17894e7949a43cda5ac54d0
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_01
+  revision: null
+- artifact_id: chapter_01
+  artifact_type: chapter_outline
+  path: chapters\01\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:5c538be05249229bda384906bc17b2ad0f1e21b353a591da5e85815e276d5a3d
+  full_content_hash: sha256:5c538be05249229bda384906bc17b2ad0f1e21b353a591da5e85815e276d5a3d
+  fields: []
+  revision: 1
+- artifact_id: inherited-reference
+  artifact_type: scene_realization
+  path: chapters\01\scenes\inherited-reference.yaml
+  kind: state_order
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:89a27c751cb1e81779996100206f518a67e47e96209141cbb712cfe147c40225
+  full_content_hash: sha256:89a27c751cb1e81779996100206f518a67e47e96209141cbb712cfe147c40225
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

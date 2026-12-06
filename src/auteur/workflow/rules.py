@@ -57,6 +57,15 @@ def detect_stages(
         for ch in chapter_dirs if ch.is_dir()
     )
 
+    planned_chapter_progress = _planned_chapter_progress(status)
+    planned_chapters_complete = (
+        planned_chapter_progress is None
+        or all(
+            number in planned_chapter_progress[1]
+            for number in range(1, planned_chapter_progress[0] + 1)
+        )
+    )
+
     book_acc = root / "book" / "expression" / "accepted.yaml"
     has_book = book_acc.exists()
 
@@ -136,7 +145,7 @@ def detect_stages(
     ))
 
     # Reasoning
-    reasoning_complete = has_accepted
+    reasoning_complete = has_accepted and planned_chapters_complete
     reasoning_blockers = []
     if has_drafts and not has_accepted:
         stale = any(
@@ -157,7 +166,7 @@ def detect_stages(
 
     # Reconciliation
     recon_blockers = []
-    if has_accepted and not _detect_recon_complete:
+    if reasoning_complete and not _detect_recon_complete:
         recon_blockers.append(WorkflowBlocker(
             category=BlockerCategory.UNRESOLVED_RECONCILIATION,
             severity=BlockerSeverity.WARNING,
@@ -208,6 +217,34 @@ def current_stage(stages: list[StageProgress]) -> WorkflowStage | None:
         if not sp.is_complete:
             return sp.stage
     return None
+
+
+def _planned_chapter_progress(
+    status: dict[str, Any] | None,
+) -> tuple[int, tuple[int, ...]] | None:
+    """Return a planned Chapter count and its accepted numeric Chapters."""
+    blueprint = status.get("blueprint") if isinstance(status, dict) else None
+    planned = blueprint.get("planned_chapters") if isinstance(blueprint, dict) else None
+    if type(planned) is not int or planned < 1:
+        return None
+
+    chapter_rows = status.get("chapters") if isinstance(status, dict) else None
+    accepted: set[int] = set()
+    if isinstance(chapter_rows, list):
+        for row in chapter_rows:
+            if not isinstance(row, dict):
+                continue
+            expression = row.get("expression")
+            chapter_id = row.get("chapter_id")
+            if not isinstance(expression, str) or not expression.lower().startswith("accepted"):
+                continue
+            if not isinstance(chapter_id, str):
+                continue
+            number = chapter_id.removeprefix("chapter_")
+            if number.isdigit():
+                accepted.add(int(number))
+
+    return planned, tuple(sorted(accepted))
 
 
 def collect_blockers(stages: list[StageProgress]) -> list[WorkflowBlocker]:
@@ -434,12 +471,29 @@ def recommend_actions(
                 description="Draft chapter 1 through the planning and iteration pipeline.",
             ))
         elif cs == WorkflowStage.REASONING:
-            actions.append(WorkflowAction(
-                label="Review reasoning findings",
-                command="auteur reasoning review PATH_TO_REVIEW --project .",
-                authority=AuthorityLevel.READ_ONLY,
-                description="Inspect derived reasoning reviews.",
-            ))
+            progress = _planned_chapter_progress(status)
+            planned, accepted = progress or (0, ())
+            next_chapter = next(
+                (number for number in range(1, planned + 1) if number not in accepted),
+                None,
+            )
+            if planned and accepted and next_chapter is not None:
+                actions.append(WorkflowAction(
+                    label=f"Continue with Chapter {next_chapter}",
+                    command=f"auteur plan render blueprint.yaml {next_chapter}",
+                    authority=AuthorityLevel.READ_ONLY,
+                    description=(
+                        "Use the accepted whole-story Structure to continue the next planned Chapter. "
+                        f"Book reconciliation follows after all {planned} planned Chapters have accepted expressions."
+                    ),
+                ))
+            else:
+                actions.append(WorkflowAction(
+                    label="Review reasoning findings",
+                    command="auteur reasoning review PATH_TO_REVIEW --project .",
+                    authority=AuthorityLevel.READ_ONLY,
+                    description="Inspect derived reasoning reviews.",
+                ))
         elif cs == WorkflowStage.RECONCILIATION:
             actions.append(WorkflowAction(
                 label="Inspect reconciliation",
