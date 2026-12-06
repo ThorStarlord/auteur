@@ -1,0 +1,40 @@
+candidate_id: take-the-public-position:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: take-the-public-position
+  revision: 1
+  content_hash: sha256:9e7aa9e4d5290da61790b24c28274b3a1509133501b0484f3981e96dc85b8195
+  path: chapters\10\scenes\take-the-public-position.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:74f4dc708791e14b7190fbb8fb1e9484ae588081a2cd41d58603189361d214e1
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Wary attention gives way to a bounded willingness to observe from
+    public access.
+  content_boundaries: []
+content_hash: sha256:23978e537274ce44628934ad8fa619380e23694603006f78ecf7ef1c06823166
+generated_at: '2026-12-06T18:41:36.126784+00:00'
+accepted_at: '2026-12-06T18:42:17.966086+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -1,0 +1,181 @@
+{
+  "artifact_id": "p6-book7-chapter10-project-delta",
+  "algorithm": "sha256",
+  "predecessor_snapshot": "Chapter 3 full project plus Chapter 4 through Chapter 9 project deltas",
+  "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+  "chapter4_delta": "docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/project-delta.json",
+  "chapter5_delta": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+  "chapter6_delta": "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json",
+  "chapter7_delta": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json",
+  "chapter8_delta": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json",
+  "chapter9_delta": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json",
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_file_count": 311,
+  "reconstructed_predecessor_file_count": 285,
+  "changed_or_added_count": 27,
+  "deleted_since_predecessor": [],
+  "captured_files": [
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_10.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "61b4655765c66d03dda4b6becfe63ba31d49cec42c916286673c7d2d57f9fca5"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/report-one-tide.yaml",
+      "change": "added",
+      "bytes": 1250,
+      "sha256": "cf7803d52b44b70a9f3e6f72727f755bf51d30f57b6c8af9b24b4879292dcf55"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_10/000001.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "61b4655765c66d03dda4b6becfe63ba31d49cec42c916286673c7d2d57f9fca5"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/report-one-tide/000001.yaml",
+      "change": "added",
+      "bytes": 1250,
+      "sha256": "cf7803d52b44b70a9f3e6f72727f755bf51d30f57b6c8af9b24b4879292dcf55"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/take-the-public-position/000001.yaml",
+      "change": "added",
+      "bytes": 1259,
+      "sha256": "63d29111b1aafc78e92605ad45cd1081b7704d6ab92cf4c98993c401d49eca55"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/watch-the-high-water/000001.yaml",
+      "change": "added",
+      "bytes": 1255,
+      "sha256": "b3744235ffcee040654d66193b0edd9dba9eee702a7fda7a6daaf32da2effa2f"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/take-the-public-position.yaml",
+      "change": "added",
+      "bytes": 1259,
+      "sha256": "63d29111b1aafc78e92605ad45cd1081b7704d6ab92cf4c98993c401d49eca55"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/watch-the-high-water.yaml",
+      "change": "added",
+      "bytes": 1255,
+      "sha256": "b3744235ffcee040654d66193b0edd9dba9eee702a7fda7a6daaf32da2effa2f"
+    },
+    {
+      "path": "book7-project/book/expression/book_v010.md",
+      "change": "added",
+      "bytes": 64806,
+      "sha256": "524358bedb9a4606abefdb7905a87679a9dd664ce59ad924163843e7ac495df2"
+    },
+    {
+      "path": "book7-project/book/expression/book_v010.yaml",
+      "change": "added",
+      "bytes": 2411,
+      "sha256": "c14dc699ae4d0528fcc83ccaa52c8bb517a70a09159872957bbcf6905108ca4d"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "change": "changed",
+      "bytes": 169,
+      "sha256": "0379c9bd5ab0178f13141e4fb0d86820212d1509344454ffba69186b352ab7ba"
+    },
+    {
+      "path": "book7-project/chapters/10/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 2159,
+      "sha256": "cfa71e4d51dcdbbd0e19a180ad86b7439e19f8c28c56fb0b9f74baab9826c09f"
+    },
+    {
+      "path": "book7-project/chapters/10/expression/chapter_v001.md",
+      "change": "added",
+      "bytes": 3917,
+      "sha256": "1bad0273b167d39f0fa1604aac358ab3463dac5f4261594542cd983b7c82955f"
+    },
+    {
+      "path": "book7-project/chapters/10/expression/chapter_v001.yaml",
+      "change": "added",
+      "bytes": 2159,
+      "sha256": "cfa71e4d51dcdbbd0e19a180ad86b7439e19f8c28c56fb0b9f74baab9826c09f"
+    },
+    {
+      "path": "book7-project/chapters/10/outline.yaml",
+      "change": "added",
+      "bytes": 5620,
+      "sha256": "2b84ec3cb5b7b52148dcbd80a80c7849115d475be9df86e10ad81ae605bc14db"
+    },
+    {
+      "path": "book7-project/chapters/10/scenes/report-one-tide.yaml",
+      "change": "added",
+      "bytes": 1368,
+      "sha256": "e3e59f74d7298506537aaf107c93e657b1c9a5a1b7f733b4ee0509d63c1efa41"
+    },
+    {
+      "path": "book7-project/chapters/10/scenes/report-one-tide/accepted.yaml",
+      "change": "added",
+      "bytes": 1236,
+      "sha256": "f6721f183218e36f008ee8eff224152ee0b480f51b83e1a1b3283fd8da1c940a"
+    },
+    {
+      "path": "book7-project/chapters/10/scenes/report-one-tide/prose_v001.md",
+      "change": "added",
+      "bytes": 1215,
+      "sha256": "126f897e57efe0d92fe0176eede786e8db76d8d988cb79ab7e46072ddc9bbb3d"
+    },
+    {
+      "path": "book7-project/chapters/10/scenes/report-one-tide/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1236,
+      "sha256": "f6721f183218e36f008ee8eff224152ee0b480f51b83e1a1b3283fd8da1c940a"
+    },
+    {
+      "path": "book7-project/chapters/10/scenes/take-the-public-position.yaml",
+      "change": "added",
+      "bytes": 1213,
+      "sha256": "2be3d66ce547df0557f441432650c830c01e476d656ce417d9d68d4c049b8d47"
+    },
+    {
+      "path": "book7-project/chapters/10/scenes/take-the-public-position/accepted.yaml",
+      "change": "added",
+      "bytes": 1279,
+      "sha256": "7fed45e165ffc16f4537e1f56ff05bafd28f434256e942c7e9a7d06b57a98c7f"
+    },
+    {
+      "path": "book7-project/chapters/10/scenes/take-the-public-position/prose_v001.md",
+      "change": "added",
+      "bytes": 1143,
+      "sha256": "24fb9cad919a19e153b25fd7d04df30294330af58df90b8d8e8fddff79354564"
+    },
+    {
+      "path": "book7-project/chapters/10/scenes/take-the-public-position/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1279,
+      "sha256": "7fed45e165ffc16f4537e1f56ff05bafd28f434256e942c7e9a7d06b57a98c7f"
+    },
+    {
+      "path": "book7-project/chapters/10/scenes/watch-the-high-water.yaml",
+      "change": "added",
+      "bytes": 1425,
+      "sha256": "f0a41e7f978ddeaeb4b4f91b0f2d133f7c076a17b2c572d93476bb32217670e5"
+    },
+    {
+      "path": "book7-project/chapters/10/scenes/watch-the-high-water/accepted.yaml",
+      "change": "added",
+      "bytes": 1275,
+      "sha256": "c1a447923a26626e38571cf43f1d0e00fa426b0c62693b719c5f09b22b521a9c"
+    },
+    {
+      "path": "book7-project/chapters/10/scenes/watch-the-high-water/prose_v001.md",
+      "change": "added",
+      "bytes": 1197,
+      "sha256": "0a4de7d9e99a328da95a719b0ac213bb72df4ca545364a466a11927028c5384a"
+    },
+    {
+      "path": "book7-project/chapters/10/scenes/watch-the-high-water/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1275,
+      "sha256": "c1a447923a26626e38571cf43f1d0e00fa426b0c62693b719c5f09b22b521a9c"
+    }
+  ]
+}

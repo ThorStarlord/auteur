@@ -1,0 +1,557 @@
+{
+  "artifact_id": "p6-book7-chapter10-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_10.yaml",
+      "bytes": 1879,
+      "sha256": "61b4655765c66d03dda4b6becfe63ba31d49cec42c916286673c7d2d57f9fca5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/.auteur/state/artifacts/report-one-tide.yaml",
+      "bytes": 1250,
+      "sha256": "cf7803d52b44b70a9f3e6f72727f755bf51d30f57b6c8af9b24b4879292dcf55"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_10/000001.yaml",
+      "bytes": 1879,
+      "sha256": "61b4655765c66d03dda4b6becfe63ba31d49cec42c916286673c7d2d57f9fca5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/report-one-tide/000001.yaml",
+      "bytes": 1250,
+      "sha256": "cf7803d52b44b70a9f3e6f72727f755bf51d30f57b6c8af9b24b4879292dcf55"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/take-the-public-position/000001.yaml",
+      "bytes": 1259,
+      "sha256": "63d29111b1aafc78e92605ad45cd1081b7704d6ab92cf4c98993c401d49eca55"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/watch-the-high-water/000001.yaml",
+      "bytes": 1255,
+      "sha256": "b3744235ffcee040654d66193b0edd9dba9eee702a7fda7a6daaf32da2effa2f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/.auteur/state/artifacts/take-the-public-position.yaml",
+      "bytes": 1259,
+      "sha256": "63d29111b1aafc78e92605ad45cd1081b7704d6ab92cf4c98993c401d49eca55"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/.auteur/state/artifacts/watch-the-high-water.yaml",
+      "bytes": 1255,
+      "sha256": "b3744235ffcee040654d66193b0edd9dba9eee702a7fda7a6daaf32da2effa2f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/book/expression/book_v010.md",
+      "bytes": 64806,
+      "sha256": "524358bedb9a4606abefdb7905a87679a9dd664ce59ad924163843e7ac495df2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/book/expression/book_v010.yaml",
+      "bytes": 2411,
+      "sha256": "c14dc699ae4d0528fcc83ccaa52c8bb517a70a09159872957bbcf6905108ca4d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 169,
+      "sha256": "0379c9bd5ab0178f13141e4fb0d86820212d1509344454ffba69186b352ab7ba"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/expression/accepted.yaml",
+      "bytes": 2159,
+      "sha256": "cfa71e4d51dcdbbd0e19a180ad86b7439e19f8c28c56fb0b9f74baab9826c09f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/expression/chapter_v001.md",
+      "bytes": 3917,
+      "sha256": "1bad0273b167d39f0fa1604aac358ab3463dac5f4261594542cd983b7c82955f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/expression/chapter_v001.yaml",
+      "bytes": 2159,
+      "sha256": "cfa71e4d51dcdbbd0e19a180ad86b7439e19f8c28c56fb0b9f74baab9826c09f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/outline.yaml",
+      "bytes": 5620,
+      "sha256": "2b84ec3cb5b7b52148dcbd80a80c7849115d475be9df86e10ad81ae605bc14db"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/scenes/report-one-tide.yaml",
+      "bytes": 1368,
+      "sha256": "e3e59f74d7298506537aaf107c93e657b1c9a5a1b7f733b4ee0509d63c1efa41"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/scenes/report-one-tide/accepted.yaml",
+      "bytes": 1236,
+      "sha256": "f6721f183218e36f008ee8eff224152ee0b480f51b83e1a1b3283fd8da1c940a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/scenes/report-one-tide/prose_v001.md",
+      "bytes": 1215,
+      "sha256": "126f897e57efe0d92fe0176eede786e8db76d8d988cb79ab7e46072ddc9bbb3d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/scenes/report-one-tide/prose_v001.yaml",
+      "bytes": 1236,
+      "sha256": "f6721f183218e36f008ee8eff224152ee0b480f51b83e1a1b3283fd8da1c940a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/scenes/take-the-public-position.yaml",
+      "bytes": 1213,
+      "sha256": "2be3d66ce547df0557f441432650c830c01e476d656ce417d9d68d4c049b8d47"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/scenes/take-the-public-position/accepted.yaml",
+      "bytes": 1279,
+      "sha256": "7fed45e165ffc16f4537e1f56ff05bafd28f434256e942c7e9a7d06b57a98c7f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/scenes/take-the-public-position/prose_v001.md",
+      "bytes": 1143,
+      "sha256": "24fb9cad919a19e153b25fd7d04df30294330af58df90b8d8e8fddff79354564"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/scenes/take-the-public-position/prose_v001.yaml",
+      "bytes": 1279,
+      "sha256": "7fed45e165ffc16f4537e1f56ff05bafd28f434256e942c7e9a7d06b57a98c7f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/scenes/watch-the-high-water.yaml",
+      "bytes": 1425,
+      "sha256": "f0a41e7f978ddeaeb4b4f91b0f2d133f7c076a17b2c572d93476bb32217670e5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/scenes/watch-the-high-water/accepted.yaml",
+      "bytes": 1275,
+      "sha256": "c1a447923a26626e38571cf43f1d0e00fa426b0c62693b719c5f09b22b521a9c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/scenes/watch-the-high-water/prose_v001.md",
+      "bytes": 1197,
+      "sha256": "0a4de7d9e99a328da95a719b0ac213bb72df4ca545364a466a11927028c5384a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/book7-project/chapters/10/scenes/watch-the-high-water/prose_v001.yaml",
+      "bytes": 1275,
+      "sha256": "c1a447923a26626e38571cf43f1d0e00fa426b0c62693b719c5f09b22b521a9c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/build_journey.py",
+      "bytes": 14864,
+      "sha256": "7dc206cb514a405958ac9fd2b18a8a1127183f2f6458ecfbf6d6f654ce8ea368"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/build_manifest.py",
+      "bytes": 1589,
+      "sha256": "c24b21bf45cd2bed1d57aa10bf5e4a18666efe48e55dbcf7979a5b1e7f2ba2f6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/capture_cli.py",
+      "bytes": 2491,
+      "sha256": "0aa0ccd140f64cfbc6e36cb75be2a47bbf553f7588085660902701cf759c3539"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/capture_project_delta.py",
+      "bytes": 5605,
+      "sha256": "8a1f37e9f89ecd4193a1613537abf3518ad0b12ae898b3977a946e22c99efddc"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-book-expression-compose.json",
+      "bytes": 1474,
+      "sha256": "ef23c89081d7581a984559bb45456838c7520f625640e4cc6155632ef8c14ed5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "f6bc8085ec0a83e304a4d7bd31aebaf343c4c7086697e804c1df94acf290ef98"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-book-expression-inspect-book.json",
+      "bytes": 1186,
+      "sha256": "228a2c4e1d462972372b7cf8522a17de95dd2da0484678eae7347a89fa7654d9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-book-expression-inspect-book.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-book-expression-inspect-book.stdout.txt",
+      "bytes": 6106,
+      "sha256": "6723e0dfccffa27e3cf9bcd5921d4eadd53d1e2b852cd4ba893190b991e65902"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-book-expression-inspect.json",
+      "bytes": 1149,
+      "sha256": "75c2d13fa40c9c830bc620d4125d606292059832667763c45d94b122ef5e5ca0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-book-expression-inspect.stderr.txt",
+      "bytes": 1498,
+      "sha256": "313e8367c265fbfc9073425734695060c6d315d08e2b07af9c0f7f29fdbccc8c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-book-expression-inspect.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-chapter-expression-accept.json",
+      "bytes": 1215,
+      "sha256": "865b6cb65ef7cde8fd32369c187f09a66059df791133252bc4b5b63af5ebfef0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-chapter-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-chapter-expression-accept.stdout.txt",
+      "bytes": 2709,
+      "sha256": "eb060029c38bfbb6ca550cb09dc6afa5aef514971bfcd0ed0f9036174d10b2e9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-chapter-expression-compose.json",
+      "bytes": 1153,
+      "sha256": "d98d7a38e0543ecf8c9d905ebcdde0f547795625fcc5e18428d87478b5e4c180"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "1452eef2f6d4d68b5fa3c336826fc9a5b9f73092fc8efc512f782e3b8f00cfe6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-chapter-expression-inspect.json",
+      "bytes": 1186,
+      "sha256": "2fceb4cec369aadaaf539dddce0fab217caf1b4ebe25da5a4a604fc935722db9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-chapter-expression-inspect.stdout.txt",
+      "bytes": 3029,
+      "sha256": "2d7be6a88993e93e6aa3dfb079d18e648ea628e9cf721836f36b0d6eb2e9b384"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-report-one-tide-accept.json",
+      "bytes": 1231,
+      "sha256": "f09f77a7105b068aa50927bec29232e864b2ecda51cdd7f17e09d6b1fb0beb0d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-report-one-tide-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-report-one-tide-accept.stdout.txt",
+      "bytes": 1501,
+      "sha256": "6ee804e203201d1668f81b09a4f1a934d6a1eca82bddebc1917f2d935a97a671"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-report-one-tide-generate.json",
+      "bytes": 1624,
+      "sha256": "6950be9d764039bc2ce0002c21202fea34b45e2048bba30fbea61b5b3ffdef66"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-report-one-tide-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-report-one-tide-generate.stdout.txt",
+      "bytes": 28,
+      "sha256": "acd57186705223fefdc1c09780e1f89640c85c6c9af04e5dd5c6784775296a94"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-report-one-tide-inspect.json",
+      "bytes": 1187,
+      "sha256": "bad613ee543128469cadf74685a9d94fa218a01a58c357b1bf84496c69e88050"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-report-one-tide-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-report-one-tide-inspect.stdout.txt",
+      "bytes": 2054,
+      "sha256": "5f18458261736e548f86d87dc8d23813d208bd8bce82ad9796937b5e79a5bba7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-take-the-public-position-accept.json",
+      "bytes": 1267,
+      "sha256": "57e9bc74a54f555d7e9975dc09cc3fcff8d799f7f5af68938292e50f12c2bf8e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-take-the-public-position-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-take-the-public-position-accept.stdout.txt",
+      "bytes": 1539,
+      "sha256": "f3ad4a8b79ec9e51325cdbc5f73fad3fec1a4ec329438f2b656ae737029c2e55"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-take-the-public-position-generate.json",
+      "bytes": 1680,
+      "sha256": "050b68af7ac42b27381cb55bfcf5cc560777ad60c5f44a5dc440879f5c847c9f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-take-the-public-position-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-take-the-public-position-generate.stdout.txt",
+      "bytes": 37,
+      "sha256": "75b9f4784f8636c9c244f04cd28f3d206144010627c3c15f373464ff1c1d65c0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-take-the-public-position-inspect.json",
+      "bytes": 1223,
+      "sha256": "869df00df5a7261ab26bdca4c8052537ca636f5831ead8af40a53ef4cece52a0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-take-the-public-position-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-take-the-public-position-inspect.stdout.txt",
+      "bytes": 2119,
+      "sha256": "7f4b3266551c3d13f9c21b3596984b24f182a3e1de35eb2b10207a0cc2b67bb3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-watch-the-high-water-accept.json",
+      "bytes": 1251,
+      "sha256": "d29d0f6fd120a69eb69845ff2b12fcc91a4a660ffaf2a69b16187f9f2c53d464"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-watch-the-high-water-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-watch-the-high-water-accept.stdout.txt",
+      "bytes": 1535,
+      "sha256": "e20e722208453f4dd1d3e92d8d8aa1ed3ca2cc9b9155410d8957ea3abf52ad9d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-watch-the-high-water-generate.json",
+      "bytes": 1668,
+      "sha256": "df8672530d0252f0a8b3a173e75e9bcea23ec7b5137083d87a41caa48bdf87e9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-watch-the-high-water-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-watch-the-high-water-generate.stdout.txt",
+      "bytes": 33,
+      "sha256": "ba43f807f051f158961139434fcd0f3b0efb612e802696d8e7cb474877a69e0e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-watch-the-high-water-inspect.json",
+      "bytes": 1207,
+      "sha256": "138886e02068014983e168608af30856e16819e03a078f7a810333acaddb4226"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-watch-the-high-water-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-expression-watch-the-high-water-inspect.stdout.txt",
+      "bytes": 2103,
+      "sha256": "4813bcd2954a0f36d4839eac649b9af487f3e08159eb4f3129eac6061ea4145e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-outline-acceptance.json",
+      "bytes": 1270,
+      "sha256": "e18164d9ffef52589233e4bc5c804b5522f79a8a48cff4f0e5b42a49c1d7b524"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "8b916e89dafe3e3e3263ed6c29e451a2b9219b58ccef9f86a89ba34e63a778c3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-plan-render.json",
+      "bytes": 964,
+      "sha256": "40605d6fbe69ca49f2abd47ade3027bdaf07392a8baa107c83f6547ee1437870"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-plan-render.stdout.txt",
+      "bytes": 17919,
+      "sha256": "586459809fa545604df3a2fb7eb3f4d04e708b915ee3506b32dbacd26b9233e8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-postaccept-state-check.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-postaccept-state-check.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-preacceptance-checks.json",
+      "bytes": 1438,
+      "sha256": "ab5d4d317f5cfde6f2fcedd9170f8460887c4de50face745fcc4f8c9e318517b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-scene-acceptances.json",
+      "bytes": 2110,
+      "sha256": "a7be315570effd51da172e7757ba7d8bc24411ff110cabb4a9daf30720bbf74e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-scene-report-one-tide-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-scene-report-one-tide-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-scene-take-the-public-position-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-scene-take-the-public-position-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-scene-watch-the-high-water-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-scene-watch-the-high-water-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-state-check-final.json",
+      "bytes": 1127,
+      "sha256": "53cf94bb567c7323eea62ebafb3dc76e00644c5d9ad1bb60383e4ce549c92669"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-state-check-final.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-state-check-final.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-state-check.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-state-check.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-status.json",
+      "bytes": 1063,
+      "sha256": "d23ab6d8415c61c6aee7af4f0e75bdd76d6fa0ea7de98e92c510633f6657fa5e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-status.stdout.txt",
+      "bytes": 3977,
+      "sha256": "6cc7317ed405ea8cf41c214fdf589fa0c01ca98c6dfd90225852fbb89263891f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-workflow-next.json",
+      "bytes": 1080,
+      "sha256": "337712d3fd2aee8875fa0f5fb293c9ab4b5315b17a8a39433a35e0d26c0948be"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/chapter10-workflow-next.stdout.txt",
+      "bytes": 781,
+      "sha256": "4ca12f1ea61b73def500ff03c9e664d737e6d38b1081c9bd28e3ae106f095cae"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/journey.json",
+      "bytes": 42641,
+      "sha256": "0725f315a23252caf16f31b072fabb363dd32439cac15a994b531107983a803c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json",
+      "bytes": 7386,
+      "sha256": "a6c737641fde3597d0ea89e03e5f8cdfeef31564c46a4ba23e72d543b478fd25"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/scene-prose-inputs/report-one-tide.md",
+      "bytes": 1206,
+      "sha256": "290ae6583ffc5e4f6476b8e23ebbe94dc508dcacfff6b681765135a7bf4d6aa2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/scene-prose-inputs/take-the-public-position.md",
+      "bytes": 1136,
+      "sha256": "23978e537274ce44628934ad8fa619380e23694603006f78ecf7ef1c06823166"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/scene-prose-inputs/watch-the-high-water.md",
+      "bytes": 1190,
+      "sha256": "b9121a4546517bfdda5fa4bc9f4e518926a73d0ab928c24de213e494f1d51d06"
+    }
+  ]
+}
