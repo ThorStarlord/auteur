@@ -792,5 +792,58 @@
       "series_project": "temporary project was disposed after the replay"
     },
     "claim_ceiling": "This demonstrates the actual retained Book 3 accepted pointer flowing through Series import, outcome acceptance, and fresh Book 4 continuity context in a disposable replay. The earlier Book 1/2 state was reconstructed from summaries, not restored from original artifacts; no Book 4 Direction, structure, prose, or expression was created. It does not qualify C9/M5 or M6."
+  },
+  "book4_direction_identity_and_structure_20261206": {
+    "status": "COMPLETED / BOOK 4 DIRECTION AND IDENTITY ACCEPTED; STRUCTURE DIAGNOSED",
+    "project": "Fresh disposable Series and Book 4 projects; project files were deleted after capture.",
+    "prior_state_limit": "Books 1 and 2 had minimal Direction reconstructions from retained review summaries and no accepted outcomes in this replay. These are not original Series artifacts. The separate prior Series replay remains the evidence for its fuller Book 1/2 summary reconstruction and warning-free Book 4 review.",
+    "book3_source": {
+      "series_receipt_id": "book-expression-source-557e5179a15d7306b4270ca4834365a4",
+      "project_local_book_id": "book_01",
+      "expression_id": "book_01:accepted_v002",
+      "acceptance_id": "book_acceptance_548b67285bb15121c7d2e42ee805ce8f",
+      "accepted_outcome_artifact_id": "realization-bundle-rooms-in-common-book-3-for-book4-context",
+      "book4_context_trigger_refs": [
+        "realization-bundle-rooms-in-common-book-3-for-book4-context@1/book3-resident-keeps-offer-private-name",
+        "realization-bundle-rooms-in-common-book-3-for-book4-context@1/book3-rota-covers-interval-without-name",
+        "realization-bundle-rooms-in-common-book-3-for-book4-context@1/book3-ren-chooses-bounded-witness-role"
+      ]
+    },
+    "book4_direction": {
+      "artifact_id": "book-4-direction",
+      "title": "After the Repair",
+      "accepted_by": "simulated-author through the Series Book Direction owner",
+      "core_answer": "The post-repair rota appears fully assigned because a caretaker copied the temporary lift-repair schedule, not because neighbors volunteered again. Inez traces the copy and the residents choose how each future interval is offered; Ren decides which record checks he will take when asked.",
+      "accepted_direction_sha256": "sha256:e106ca450359bd3c7cb4f2eaaa4a8e39897195a1d1774ce39953c4ab964fbdb5",
+      "series_direction_sha256": "sha256:a78bc111fbad8f2a9e5a06785590dea420c1ef3697623909b03513b94a6c9cef",
+      "distinctive_turn": "Continues the post-repair opt-in rota question through schedule-copy provenance, not another missing-name or key-expiry mystery."
+    },
+    "identity_and_structure": {
+      "identity_acceptance": "auteur identity accept-candidate completed through the existing Identity owner.",
+      "identity_compile": "auteur identity compile completed and produced the Book 4 Blueprint.",
+      "whole_story_diagnosis": {
+        "command": "auteur structure diagnose <blueprint.yaml> --output <structure_report.json>",
+        "exit_code": 0,
+        "errors": 0,
+        "warnings": 6,
+        "information": 1,
+        "rules": [
+          "theme.thesis_unrepresented",
+          "character.identity.missing",
+          "character.identity.missing",
+          "genre.setup_contract.insufficient_runway",
+          "theme.motifs_unrepresented",
+          "theme.target_experience_disconnected",
+          "theme.thesis_looks_auto_generated"
+        ]
+      }
+    },
+    "immutability": {
+      "retained_book3_project_files": 90,
+      "retained_book3_project_tree_sha256": "6ed68fb65ce05c29ca6209d0f74e1442e3068d3de64c6403edb6c03959568cce",
+      "retained_book3_project_unchanged": true,
+      "book3_copy_unchanged_during_import": true
+    },
+    "claim_ceiling": "This demonstrates accepted Book 3 source use in Book 4 planning, an accepted distinct Book 4 Direction and Identity, Blueprint compilation, and deterministic whole-story diagnosis. The current Blueprint still has 6 warnings and 1 information finding. No Book 4 Structure, Chapter, prose, or Book Expression was accepted; this does not qualify C9/M5 or M6."
   }
 }
