@@ -463,7 +463,6 @@ def realization_handoff(store: CanvasStore, *, status: str, request: HostAgentRe
     handoff: dict[str, str] = {
         "show": f"{base} show",
         "guide": REALIZATION_GUIDE,
-        "environment": "PYTHONUTF8=1",
     }
     if status == "awaiting_host_agent":
         handoff["complete"] = f"{base} complete-file --candidate <realization.json>"
@@ -480,8 +479,7 @@ def realization_handoff(store: CanvasStore, *, status: str, request: HostAgentRe
             f"2. Write the complete realization candidate as ONE JSON object, following the request's instructions "
             f"and {REALIZATION_GUIDE}.\n"
             f"3. Submit it: {handoff['complete']}\n"
-            f"{outcome} Every realization is a noncanonical proposal and never accepts prose. "
-            "Set PYTHONUTF8=1 first (PowerShell: $env:PYTHONUTF8 = '1')."
+            f"{outcome} Every realization is a noncanonical proposal and never accepts prose."
         )
     elif status == "review_ready":
         handoff["message"] = (
@@ -798,7 +796,7 @@ def main(argv: list[str] | None = None) -> int:
         result = complete_realization(store, reply.model_dump())
     else:
         result = project_realization(store)
-    print(json.dumps(result, indent=2, ensure_ascii=False))
+    print(json.dumps(result, indent=2, ensure_ascii=True))
     return 0
 
 
