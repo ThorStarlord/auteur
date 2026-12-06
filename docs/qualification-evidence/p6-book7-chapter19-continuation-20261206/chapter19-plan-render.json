@@ -1,0 +1,29 @@
+{
+  "name": "chapter19-plan-render",
+  "captured_at": "2026-12-06T21:05:02.598354+00:00",
+  "source_head": "a68997c144e3ac7df635e7d4a9f8519939af8bf6",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "argv": [
+    "plan",
+    "render",
+    "blueprint.yaml",
+    "19",
+    "--project",
+    "."
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "chapter19-plan-render.stdout.txt",
+    "bytes": 32877,
+    "sha256": "d07efaef2ee51821d2ec23cdb457c4d9c0898e6c0bc141b6a6c6eb14bfd7b9ea"
+  },
+  "stderr": {
+    "path": "chapter19-plan-render.stderr.txt",
+    "bytes": 246,
+    "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+  }
+}

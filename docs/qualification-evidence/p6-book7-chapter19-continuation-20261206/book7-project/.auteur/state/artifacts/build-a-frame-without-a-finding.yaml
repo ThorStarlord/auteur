@@ -1,0 +1,43 @@
+artifact_id: build-a-frame-without-a-finding
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:1febd5672eb495c4d4a8a231070e9ccf2c7921b23b8ee749201e96b644a36541
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_19
+  projected_hash: sha256:db571982b755771e7de6fff1038e31cb4e927e64715887393232f10776aa6bf7
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_19
+  revision: null
+- artifact_id: chapter_19
+  artifact_type: chapter_outline
+  path: chapters\19\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:ac2fadc7b963a5ff7786279a04e5bc38eb8dd44b35f7f308e232b28c2919edfc
+  full_content_hash: sha256:ac2fadc7b963a5ff7786279a04e5bc38eb8dd44b35f7f308e232b28c2919edfc
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

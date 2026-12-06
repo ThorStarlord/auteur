@@ -1,0 +1,192 @@
+{
+  "artifact_id": "p6-book7-chapter17-project-delta",
+  "algorithm": "sha256",
+  "predecessor_snapshot": "Chapter 3 full project plus Chapter 4 through Chapter 16 project deltas",
+  "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+  "previous_deltas": [
+    "docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/project-delta.json"
+  ],
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_file_count": 550,
+  "reconstructed_predecessor_file_count": 524,
+  "changed_or_added_count": 27,
+  "deleted_since_predecessor": [],
+  "captured_files": [
+    {
+      "path": "book7-project/.auteur/state/artifacts/ask-for-one-status.yaml",
+      "change": "added",
+      "bytes": 1253,
+      "sha256": "ebb09017f661f5b72dee0fc5f77620f65380c64f09703d75e2fe2d51dbb52876"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/build-a-frame-without-a-finding.yaml",
+      "change": "added",
+      "bytes": 1266,
+      "sha256": "d52d64403ba4f9fceb26d5d1ce1fb9367c562f6148cf4cf7c32a77547a31b8c0"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_19.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "8da2b73a21a4018f629b703cb05f640adbf2d5fc631f14efb31aad36433edadf"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/ask-for-one-status/000001.yaml",
+      "change": "added",
+      "bytes": 1253,
+      "sha256": "ebb09017f661f5b72dee0fc5f77620f65380c64f09703d75e2fe2d51dbb52876"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/build-a-frame-without-a-finding/000001.yaml",
+      "change": "added",
+      "bytes": 1266,
+      "sha256": "d52d64403ba4f9fceb26d5d1ce1fb9367c562f6148cf4cf7c32a77547a31b8c0"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_19/000001.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "8da2b73a21a4018f629b703cb05f640adbf2d5fc631f14efb31aad36433edadf"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/three-cards-one-display/000001.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "afe3d976e7a187c0922000899aa689da96a6a08a77ca8cac4f58ca4bfc76ff87"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/three-cards-one-display.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "afe3d976e7a187c0922000899aa689da96a6a08a77ca8cac4f58ca4bfc76ff87"
+    },
+    {
+      "path": "book7-project/book/expression/book_v019.md",
+      "change": "added",
+      "bytes": 97703,
+      "sha256": "2edf83c1e7397cc79589133b52237e3263ec570f3fd9a563a6dcb53ced252b69"
+    },
+    {
+      "path": "book7-project/book/expression/book_v019.yaml",
+      "change": "added",
+      "bytes": 4283,
+      "sha256": "15374c470cba0097e791cac0896e4d861738ccf3bb903599dca87127b4af073a"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "change": "changed",
+      "bytes": 295,
+      "sha256": "9ecf376275492c123ee25763834e840e1e131f8aaac928f02e5da0f44c2692ce"
+    },
+    {
+      "path": "book7-project/chapters/19/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 2211,
+      "sha256": "3f07af49d5ad97d400e0bef5843e4ba92c3b0280152ac8654a7e0c8883c4b4d7"
+    },
+    {
+      "path": "book7-project/chapters/19/expression/chapter_v001.md",
+      "change": "added",
+      "bytes": 4889,
+      "sha256": "e2e60c3b91888732b3eff6a23e8264e4eb38e8e183bcd6568406e968a546a37c"
+    },
+    {
+      "path": "book7-project/chapters/19/expression/chapter_v001.yaml",
+      "change": "added",
+      "bytes": 2211,
+      "sha256": "3f07af49d5ad97d400e0bef5843e4ba92c3b0280152ac8654a7e0c8883c4b4d7"
+    },
+    {
+      "path": "book7-project/chapters/19/outline.yaml",
+      "change": "added",
+      "bytes": 6554,
+      "sha256": "9f811ede8e0f9a131e0bc6e605f0fc233ff508833b6a0d536755a5ffc5159fcc"
+    },
+    {
+      "path": "book7-project/chapters/19/scenes/ask-for-one-status.yaml",
+      "change": "added",
+      "bytes": 1249,
+      "sha256": "447af9b5504057641fe42786fe4a48fed949c8c17e7ca14a94c1af975ec80b5a"
+    },
+    {
+      "path": "book7-project/chapters/19/scenes/ask-for-one-status/accepted.yaml",
+      "change": "added",
+      "bytes": 1267,
+      "sha256": "f89f213a8cbfc51a6e64a39dee5ca1ad4851e2943ff82601f1492acdace55b46"
+    },
+    {
+      "path": "book7-project/chapters/19/scenes/ask-for-one-status/prose_v001.md",
+      "change": "added",
+      "bytes": 1476,
+      "sha256": "7c75ca4ad1bac3ea05c7ff8a0d766646bc375f86c5b0138deb31404d3dc1172d"
+    },
+    {
+      "path": "book7-project/chapters/19/scenes/ask-for-one-status/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1267,
+      "sha256": "f89f213a8cbfc51a6e64a39dee5ca1ad4851e2943ff82601f1492acdace55b46"
+    },
+    {
+      "path": "book7-project/chapters/19/scenes/build-a-frame-without-a-finding.yaml",
+      "change": "added",
+      "bytes": 1549,
+      "sha256": "1b430fbf3c39aa2c0f4c216561ad5e44ded054f463335c80ab81d2c1a34e5d75"
+    },
+    {
+      "path": "book7-project/chapters/19/scenes/build-a-frame-without-a-finding/accepted.yaml",
+      "change": "added",
+      "bytes": 1307,
+      "sha256": "89a1411f3cb1590fd839eb1f9f85a80f8a38dc07fdcf282fd02639fe62f6289d"
+    },
+    {
+      "path": "book7-project/chapters/19/scenes/build-a-frame-without-a-finding/prose_v001.md",
+      "change": "added",
+      "bytes": 1538,
+      "sha256": "3ad65af4ec059b06f0515f9ae7bfba1e9b27d574d446ef6c7ac17e162f79d611"
+    },
+    {
+      "path": "book7-project/chapters/19/scenes/build-a-frame-without-a-finding/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1307,
+      "sha256": "89a1411f3cb1590fd839eb1f9f85a80f8a38dc07fdcf282fd02639fe62f6289d"
+    },
+    {
+      "path": "book7-project/chapters/19/scenes/three-cards-one-display.yaml",
+      "change": "added",
+      "bytes": 1447,
+      "sha256": "7fe66ee37d38929606c69900af1d33b1a7d1c2aa05813ab3fbbc83062f126276"
+    },
+    {
+      "path": "book7-project/chapters/19/scenes/three-cards-one-display/accepted.yaml",
+      "change": "added",
+      "bytes": 1303,
+      "sha256": "991ddfc3a0a26215c244b80ef930b74b944b4604fc802bea0f8583f62cf14b9e"
+    },
+    {
+      "path": "book7-project/chapters/19/scenes/three-cards-one-display/prose_v001.md",
+      "change": "added",
+      "bytes": 1481,
+      "sha256": "ec9b0ea0d1b21cad48d1ddc76b1ecad934b7fb46ba9948210933ce86abdfc92c"
+    },
+    {
+      "path": "book7-project/chapters/19/scenes/three-cards-one-display/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1303,
+      "sha256": "991ddfc3a0a26215c244b80ef930b74b944b4604fc802bea0f8583f62cf14b9e"
+    }
+  ]
+}
