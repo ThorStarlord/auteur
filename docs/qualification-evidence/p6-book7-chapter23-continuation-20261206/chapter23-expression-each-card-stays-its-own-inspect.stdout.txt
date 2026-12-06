@@ -1,0 +1,63 @@
+Scene draft each-card-stays-its-own:prose_v001 (each-card-stays-its-own)
+Status: draft; freshness: fresh; review: none
+Recommended actions: accept the candidate; reject the candidate
+{
+  "metadata": {
+    "candidate_id": "each-card-stays-its-own:prose_v001",
+    "artifact_type": "expression_scene_prose",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "candidate",
+    "source_scene": {
+      "artifact_id": "each-card-stays-its-own",
+      "revision": 1,
+      "content_hash": "sha256:dd7fcdd3dc8ac03db02c2fcc9f29373fe2ce718983db4d592205d55c549aebf7",
+      "path": "chapters\\23\\scenes\\each-card-stays-its-own.yaml"
+    },
+    "transformation": {
+      "id": "realization.generate_expression",
+      "category": "generation",
+      "family": "knowledge_creation",
+      "version": 1
+    },
+    "executor": {
+      "kind": "host-agent",
+      "provider": null,
+      "model": null,
+      "configuration_hash": "sha256:011696f7d0849a5cb5caf8101d424302acc501d4d52898226c439cf36712bb52"
+    },
+    "expression_constraints": {
+      "pov": "Mara",
+      "tense": "past",
+      "narrative_distance": "close",
+      "voice_id": null,
+      "target_effect": "Preserve each group authority and future choices on a shared display.",
+      "content_boundaries": []
+    },
+    "content_hash": "sha256:250dc7d511cb300952f1b7cc07d52c8d19fe8f758d2e190243d8c720cd31d5c2",
+    "generated_at": "2026-12-06T22:04:38.791379+00:00",
+    "accepted_at": null,
+    "accepted_by": null,
+    "accepted_revision": null,
+    "validation_findings": [],
+    "review_state": "none",
+    "metadata_revision": 1,
+    "review_history": [],
+    "realization_evidence": {},
+    "rejection": null,
+    "reviewed_source": null
+  },
+  "status": {
+    "candidate_id": "each-card-stays-its-own:prose_v001",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "draft",
+    "review_state": "none",
+    "review_required": false,
+    "findings": [],
+    "recommended_actions": [
+      "accept the candidate",
+      "reject the candidate"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+id: each-card-stays-its-own
+chapter_id: chapter_23
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Public board, as each group reviews its card
+goal: Leave a shared view that preserves each group choice about its own evidence.
+opposition: A board that looks permanent could imply future checking or shared responsibility.
+turn: The third group chooses whether to keep its historical note beside the other groups local
+  cards.
+decision: Each group separately approves its current card, and nobody assigns an update or review
+  duty.
+outcome: The cards remain separately owned under a small legend, with future use open.
+knowledge:
+- The third group labels its missing interval rather than supplying an unsupported date.
+- Mara and Davin list their two observed intervals and local reference only.
+- The neighboring group keeps its paired readings separate.
+- No common status, automatic expiry, or future review schedule is created.
+emotional_changes:
+- 'Mara: calmer, while clear that two intervals do not promise the next one -> quietly satisfied
+  that a shared view can preserve separate choices.'
+- 'Davin: satisfied that a small legend can expose gaps without claiming to resolve them -> at
+  ease with a record whose use does not depend on a hidden reviewer.'
+arc_realizations:
+- Mara keeps a useful correction distinct from a transferable procedure.
+- Davin keeps a public record distinct from personal identity and availability.

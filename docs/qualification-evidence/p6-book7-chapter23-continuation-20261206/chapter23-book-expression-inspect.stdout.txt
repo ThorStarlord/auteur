@@ -1,0 +1,348 @@
+{
+  "metadata": {
+    "book_expression_id": "book_01:expression_v023",
+    "book_id": "book_01",
+    "revision": 23,
+    "authority": "derived",
+    "lifecycle": "proposed",
+    "freshness": "fresh",
+    "chapters": [
+      {
+        "chapter_id": "chapter_01",
+        "chapter_expression_id": "chapter_01:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:73c7e6d5c56ba1a94c416d32a9aec3d3f7fcbc591b3c015762dc6d07e1bc0c9c",
+        "position": 1
+      },
+      {
+        "chapter_id": "chapter_02",
+        "chapter_expression_id": "chapter_02:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:ab7bb47105bea1c137e6c227507a95cef5e55e7651a0e7f24684d28703347207",
+        "position": 2
+      },
+      {
+        "chapter_id": "chapter_03",
+        "chapter_expression_id": "chapter_03:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:bc3e0a7dfcb97485730d85e3052f28e423fc560ddbf5c321b88af2a68d4a2cd2",
+        "position": 3
+      },
+      {
+        "chapter_id": "chapter_04",
+        "chapter_expression_id": "chapter_04:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:920103a16f13505e8cc4f90efc387cd4e97c872f24f7c6b08751aa4ef7365acb",
+        "position": 4
+      },
+      {
+        "chapter_id": "chapter_05",
+        "chapter_expression_id": "chapter_05:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:22499cb5bfe49c9a4f2946bf6e7de731a8741e19e346f8197c071f816cc50d38",
+        "position": 5
+      },
+      {
+        "chapter_id": "chapter_06",
+        "chapter_expression_id": "chapter_06:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:7a231793224b1686714e0d5de4aef960a764783c138cc572288cd9bf42f7570d",
+        "position": 6
+      },
+      {
+        "chapter_id": "chapter_07",
+        "chapter_expression_id": "chapter_07:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:dd25c0d9e7a9c5e59c657293f6690d0e46bf8816ee1ae1b31e25daa7ea22e099",
+        "position": 7
+      },
+      {
+        "chapter_id": "chapter_08",
+        "chapter_expression_id": "chapter_08:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:ddf3d103a64b0355097f5cc5530a071365fd242465b91e139946d6e4b6e4ae61",
+        "position": 8
+      },
+      {
+        "chapter_id": "chapter_09",
+        "chapter_expression_id": "chapter_09:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:644fc78a5c2a15a3aabdea88a5b70e85378203854f59c673dffc23f70e6a5de8",
+        "position": 9
+      },
+      {
+        "chapter_id": "chapter_10",
+        "chapter_expression_id": "chapter_10:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:14c5ef8fb47e84b80193324a9782bfd588c6b17ffea2ec3a219a0cc432353459",
+        "position": 10
+      },
+      {
+        "chapter_id": "chapter_11",
+        "chapter_expression_id": "chapter_11:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:38dcade74a25666dee5ec45a8550388c1b1adad090f5a5ce7d5f513f2725e85c",
+        "position": 11
+      },
+      {
+        "chapter_id": "chapter_12",
+        "chapter_expression_id": "chapter_12:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:999ab73b0cbf9070361b88ea08e8b6dcc61915df9f9e38bb0342a663516a5ff2",
+        "position": 12
+      },
+      {
+        "chapter_id": "chapter_13",
+        "chapter_expression_id": "chapter_13:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:035253271c4f63df91dedbba39c8f836a46e4121635111363670d81cfed9e2a0",
+        "position": 13
+      },
+      {
+        "chapter_id": "chapter_14",
+        "chapter_expression_id": "chapter_14:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:c648d18df28ec9b6c1e2a00c6e80b7d31362f135e28c082dd64b378c077023ba",
+        "position": 14
+      },
+      {
+        "chapter_id": "chapter_15",
+        "chapter_expression_id": "chapter_15:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:1a29a3474e54f29b58d085cda303811a282e60c6697dfa459afb0af88011c0fd",
+        "position": 15
+      },
+      {
+        "chapter_id": "chapter_16",
+        "chapter_expression_id": "chapter_16:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:00df7dacf323f324de836cc17ab813249a3b75abb4fa2128a7f3ce6fb773aa8a",
+        "position": 16
+      },
+      {
+        "chapter_id": "chapter_17",
+        "chapter_expression_id": "chapter_17:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:25ed4065d8805bc26d31833849afd72f5b25acb57357b68d6640a36e37b2c2d3",
+        "position": 17
+      },
+      {
+        "chapter_id": "chapter_18",
+        "chapter_expression_id": "chapter_18:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:29df033025a17ce8d335b5145e7bf8e19ca236f2eb3cc1fa8aa1707f5105f668",
+        "position": 18
+      },
+      {
+        "chapter_id": "chapter_19",
+        "chapter_expression_id": "chapter_19:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:552840b50352c6a2efb607c0d4534d3cd5186bf17a49908e87644d953a3616f3",
+        "position": 19
+      },
+      {
+        "chapter_id": "chapter_20",
+        "chapter_expression_id": "chapter_20:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:919c524e4dc92cb5b7eb70f88eda0948b03fd9f60811f70a37e2cbe1925a9f6a",
+        "position": 20
+      },
+      {
+        "chapter_id": "chapter_21",
+        "chapter_expression_id": "chapter_21:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:585655e377b8343ad1fda9439b9efeead696ef2e2183d850f0c511dc80f2a634",
+        "position": 21
+      },
+      {
+        "chapter_id": "chapter_22",
+        "chapter_expression_id": "chapter_22:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:c3ff63ea9783643fb52954c92a7ad6cbc1fdb5d47fa0ef37c4b82b845ce5f483",
+        "position": 22
+      },
+      {
+        "chapter_id": "chapter_23",
+        "chapter_expression_id": "chapter_23:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:df9512efcf26f2a3295aa1e0b1378a03c1cf62211b8a81a81ce8d0cfcd4b068c",
+        "position": 23
+      }
+    ],
+    "book_owned_content": {
+      "title": "",
+      "separator": "---"
+    },
+    "transformation": {
+      "id": "expression.compose_book",
+      "version": 1
+    },
+    "dependencies": [
+      {
+        "chapter_id": "chapter_01",
+        "chapter_expression_id": "chapter_01:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:73c7e6d5c56ba1a94c416d32a9aec3d3f7fcbc591b3c015762dc6d07e1bc0c9c",
+        "position": 1
+      },
+      {
+        "chapter_id": "chapter_02",
+        "chapter_expression_id": "chapter_02:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:ab7bb47105bea1c137e6c227507a95cef5e55e7651a0e7f24684d28703347207",
+        "position": 2
+      },
+      {
+        "chapter_id": "chapter_03",
+        "chapter_expression_id": "chapter_03:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:bc3e0a7dfcb97485730d85e3052f28e423fc560ddbf5c321b88af2a68d4a2cd2",
+        "position": 3
+      },
+      {
+        "chapter_id": "chapter_04",
+        "chapter_expression_id": "chapter_04:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:920103a16f13505e8cc4f90efc387cd4e97c872f24f7c6b08751aa4ef7365acb",
+        "position": 4
+      },
+      {
+        "chapter_id": "chapter_05",
+        "chapter_expression_id": "chapter_05:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:22499cb5bfe49c9a4f2946bf6e7de731a8741e19e346f8197c071f816cc50d38",
+        "position": 5
+      },
+      {
+        "chapter_id": "chapter_06",
+        "chapter_expression_id": "chapter_06:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:7a231793224b1686714e0d5de4aef960a764783c138cc572288cd9bf42f7570d",
+        "position": 6
+      },
+      {
+        "chapter_id": "chapter_07",
+        "chapter_expression_id": "chapter_07:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:dd25c0d9e7a9c5e59c657293f6690d0e46bf8816ee1ae1b31e25daa7ea22e099",
+        "position": 7
+      },
+      {
+        "chapter_id": "chapter_08",
+        "chapter_expression_id": "chapter_08:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:ddf3d103a64b0355097f5cc5530a071365fd242465b91e139946d6e4b6e4ae61",
+        "position": 8
+      },
+      {
+        "chapter_id": "chapter_09",
+        "chapter_expression_id": "chapter_09:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:644fc78a5c2a15a3aabdea88a5b70e85378203854f59c673dffc23f70e6a5de8",
+        "position": 9
+      },
+      {
+        "chapter_id": "chapter_10",
+        "chapter_expression_id": "chapter_10:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:14c5ef8fb47e84b80193324a9782bfd588c6b17ffea2ec3a219a0cc432353459",
+        "position": 10
+      },
+      {
+        "chapter_id": "chapter_11",
+        "chapter_expression_id": "chapter_11:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:38dcade74a25666dee5ec45a8550388c1b1adad090f5a5ce7d5f513f2725e85c",
+        "position": 11
+      },
+      {
+        "chapter_id": "chapter_12",
+        "chapter_expression_id": "chapter_12:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:999ab73b0cbf9070361b88ea08e8b6dcc61915df9f9e38bb0342a663516a5ff2",
+        "position": 12
+      },
+      {
+        "chapter_id": "chapter_13",
+        "chapter_expression_id": "chapter_13:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:035253271c4f63df91dedbba39c8f836a46e4121635111363670d81cfed9e2a0",
+        "position": 13
+      },
+      {
+        "chapter_id": "chapter_14",
+        "chapter_expression_id": "chapter_14:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:c648d18df28ec9b6c1e2a00c6e80b7d31362f135e28c082dd64b378c077023ba",
+        "position": 14
+      },
+      {
+        "chapter_id": "chapter_15",
+        "chapter_expression_id": "chapter_15:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:1a29a3474e54f29b58d085cda303811a282e60c6697dfa459afb0af88011c0fd",
+        "position": 15
+      },
+      {
+        "chapter_id": "chapter_16",
+        "chapter_expression_id": "chapter_16:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:00df7dacf323f324de836cc17ab813249a3b75abb4fa2128a7f3ce6fb773aa8a",
+        "position": 16
+      },
+      {
+        "chapter_id": "chapter_17",
+        "chapter_expression_id": "chapter_17:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:25ed4065d8805bc26d31833849afd72f5b25acb57357b68d6640a36e37b2c2d3",
+        "position": 17
+      },
+      {
+        "chapter_id": "chapter_18",
+        "chapter_expression_id": "chapter_18:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:29df033025a17ce8d335b5145e7bf8e19ca236f2eb3cc1fa8aa1707f5105f668",
+        "position": 18
+      },
+      {
+        "chapter_id": "chapter_19",
+        "chapter_expression_id": "chapter_19:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:552840b50352c6a2efb607c0d4534d3cd5186bf17a49908e87644d953a3616f3",
+        "position": 19
+      },
+      {
+        "chapter_id": "chapter_20",
+        "chapter_expression_id": "chapter_20:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:919c524e4dc92cb5b7eb70f88eda0948b03fd9f60811f70a37e2cbe1925a9f6a",
+        "position": 20
+      },
+      {
+        "chapter_id": "chapter_21",
+        "chapter_expression_id": "chapter_21:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:585655e377b8343ad1fda9439b9efeead696ef2e2183d850f0c511dc80f2a634",
+        "position": 21
+      },
+      {
+        "chapter_id": "chapter_22",
+        "chapter_expression_id": "chapter_22:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:c3ff63ea9783643fb52954c92a7ad6cbc1fdb5d47fa0ef37c4b82b845ce5f483",
+        "position": 22
+      },
+      {
+        "chapter_id": "chapter_23",
+        "chapter_expression_id": "chapter_23:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:df9512efcf26f2a3295aa1e0b1378a03c1cf62211b8a81a81ce8d0cfcd4b068c",
+        "position": 23
+      }
+    ],
+    "created_at": "2026-12-06T22:06:35.299441+00:00"
+  },
+  "freshness": "fresh",
+  "stale_sources": [],
+  "recommended_action": "none"
+}

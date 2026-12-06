@@ -1,0 +1,127 @@
+scope: chapter
+chapter_index: 23
+chapter_summary: >-
+  After the second natural tide observation, residents feel relief but ask
+  whether the local gate can now be called safe for future tides. Mara keeps
+  the result bounded to the two intervals they observed. Davin proposes a small
+  legend that identifies a card's record date, observation interval, reference,
+  and limits. Each group decides whether and how its own card appears; the third
+  group retains its historical note with the missing interval visible. The
+  board helps readers distinguish records without becoming a shared status,
+  permanent procedure, or assigned maintenance duty.
+scenes:
+  - scene_id: two-tides-are-not-a-promise
+    pov_character: Mara
+    location: Public board after the high tide
+    summary: >-
+      Residents are relieved that their stores stayed dry through the second
+      observed tide, but one asks whether the gate is now safe for future
+      high water. Mara states the two local intervals and the fixed-datum
+      result without turning them into a guarantee or a finding about other
+      gates.
+    key_events:
+      - Residents return to the board after the tide has passed and the stores remain dry.
+      - A neighbor asks whether two observed tides mean the local gate is safe for future tides.
+      - Mara says the collar stayed aligned to the fixed datum during the two intervals they observed.
+      - Mara distinguishes their local result from the third group's historical note and the neighboring group's paired readings.
+      - The residents agree that the card can offer relief without an all-clear.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: relieved that a useful result could be shared without turning uncertainty into blame
+        after: calmer, while clear that two intervals do not promise the next one
+    arc_advancements:
+      - character: Mara
+        milestone_touched: States what the dated test establishes and what it cannot establish about people.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: relieved but careful
+  - scene_id: make-the-legend-small
+    pov_character: Davin
+    location: Community table with the three groups' record owners
+    summary: >-
+      Davin suggests a small legend for the public board: record date,
+      observation interval, reference, and limits. The third group's steward
+      asks how an old note should appear when its interval was not retained.
+      They choose to label that gap rather than fill it with a present status;
+      each other group keeps the fields its own card can support.
+    key_events:
+      - Davin drafts a legend naming record date, observation interval, physical reference, and limits.
+      - The third group's steward says the old source note has no retained reference or observation interval.
+      - Davin leaves that field visibly unknown instead of substituting the annotation date.
+      - The neighboring group keeps its paired readings and absent baseline distinct.
+      - Mara's card names the fixed datum and the two local tide intervals without predicting the next tide.
+      - The three owners approve the legend for the current display without combining their findings.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: confident in the note's auditability while clear about its unknowns
+        after: satisfied that a small legend can expose gaps without claiming to resolve them
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Separates the shape of a public record from the evidence and authority inside it.
+        delta_pct: 0
+      - character: Mara
+        milestone_touched: Keeps a useful correction distinct from a transferable procedure.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: practical and provisional
+  - scene_id: each-card-stays-its-own
+    pov_character: Mara
+    location: Public board, as each group reviews its card
+    summary: >-
+      Each group's owner reviews its own entry and decides what to leave on the
+      board. The third group keeps the historical note with its missing interval
+      marked; Mara and Davin keep their bounded result under their gate's name.
+      The legend describes the cards but adds no cross-gate status, update
+      schedule, or person responsible for future maintenance.
+    key_events:
+      - Each group separately approves whether and how its own card appears in the current display.
+      - The third group's card labels its source interval as not retained.
+      - Mara and Davin's card remains under their gate name and lists only the two observed intervals.
+      - No shared safe-or-unsafe status or automatic expiry is added.
+      - No one is assigned to update the display or return for another observation.
+      - The groups leave future use of the legend open.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: calmer, while clear that two intervals do not promise the next one
+        after: quietly satisfied that a shared view can preserve separate choices
+      - character: Davin
+        field: emotional
+        before: satisfied that a small legend can expose gaps without claiming to resolve them
+        after: at ease with a record whose use does not depend on a hidden reviewer
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Keeps a useful correction distinct from a transferable procedure.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Keeps a public record distinct from personal identity and availability.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: neighborly and open-ended
+arc_pushes:
+  - Two successful local observations bring relief without guaranteeing future performance.
+  - A small legend makes source, interval, reference, and limits visible without merging findings.
+  - Each group controls whether and how its own record appears in the current display.
+  - The display creates no shared safety status, automatic expiry, future review, or maintenance duty.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The record legend addresses missing information without suggesting a person caused the old mark.
+  - rule: No villain reveal.
+    how_honored: The aftermath turns on bounded evidence and the groups' separate choices.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: No inspection, upkeep, or future attendance is assumed or assigned.
+  - rule: No Series-ending resolution.
+    how_honored: The groups leave future use of the board open and other gates' conditions unresolved.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or availability
+  - Series-ending resolution
+estimated_chapter_tension: 5
+thematic_reinforcement: >-
+  A shared display can help a community compare what its records say while
+  leaving each group in control of its own evidence and choices.
+conflict_report: null

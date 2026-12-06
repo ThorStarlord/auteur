@@ -1,0 +1,63 @@
+Scene draft two-tides-are-not-a-promise:prose_v001 (two-tides-are-not-a-promise)
+Status: draft; freshness: fresh; review: none
+Recommended actions: accept the candidate; reject the candidate
+{
+  "metadata": {
+    "candidate_id": "two-tides-are-not-a-promise:prose_v001",
+    "artifact_type": "expression_scene_prose",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "candidate",
+    "source_scene": {
+      "artifact_id": "two-tides-are-not-a-promise",
+      "revision": 1,
+      "content_hash": "sha256:cbf261168f0260bcad5e8e47f361adf6c8fbfa796c36e1b73186bae6e911d391",
+      "path": "chapters\\23\\scenes\\two-tides-are-not-a-promise.yaml"
+    },
+    "transformation": {
+      "id": "realization.generate_expression",
+      "category": "generation",
+      "family": "knowledge_creation",
+      "version": 1
+    },
+    "executor": {
+      "kind": "host-agent",
+      "provider": null,
+      "model": null,
+      "configuration_hash": "sha256:fb1644a991ef4d8a234d595b8f827a551ea1c35048f0053829adce7725c727d4"
+    },
+    "expression_constraints": {
+      "pov": "Mara",
+      "tense": "past",
+      "narrative_distance": "close",
+      "voice_id": null,
+      "target_effect": "Show earned local relief without guaranteeing future performance.",
+      "content_boundaries": []
+    },
+    "content_hash": "sha256:01530b2be00ca09ef2d9bb31253dd83218111f7d58d5f822944cf12df0474642",
+    "generated_at": "2026-12-06T22:04:30.281217+00:00",
+    "accepted_at": null,
+    "accepted_by": null,
+    "accepted_revision": null,
+    "validation_findings": [],
+    "review_state": "none",
+    "metadata_revision": 1,
+    "review_history": [],
+    "realization_evidence": {},
+    "rejection": null,
+    "reviewed_source": null
+  },
+  "status": {
+    "candidate_id": "two-tides-are-not-a-promise:prose_v001",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "draft",
+    "review_state": "none",
+    "review_required": false,
+    "findings": [],
+    "recommended_actions": [
+      "accept the candidate",
+      "reject the candidate"
+    ]
+  }
+}

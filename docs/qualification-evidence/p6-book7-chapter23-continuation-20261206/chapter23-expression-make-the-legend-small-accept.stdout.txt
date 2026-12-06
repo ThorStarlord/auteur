@@ -1,0 +1,45 @@
+{
+  "candidate_id": "make-the-legend-small:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "make-the-legend-small",
+    "revision": 1,
+    "content_hash": "sha256:c8dd9b7c64adc187bd530ba2301db409409a44a62d03ae0bba88b60ce1b67a2c",
+    "path": "chapters\\23\\scenes\\make-the-legend-small.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:e6869a3b50c242c0a10a4bbfd3f5acb5a95007aedde341602550d0026e1c6f5f"
+  },
+  "expression_constraints": {
+    "pov": "Davin",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "Make separate records easier to read without merging their findings.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:e42c4c847b8f6bfc9010bc5e6027f64d7bf41ea50f8e20b52b4adec163bba3d6",
+  "generated_at": "2026-12-06T22:04:34.791688+00:00",
+  "accepted_at": "2026-12-06T22:05:24.066730+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

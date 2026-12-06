@@ -1,0 +1,43 @@
+artifact_id: two-tides-are-not-a-promise
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:cbf261168f0260bcad5e8e47f361adf6c8fbfa796c36e1b73186bae6e911d391
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_23
+  projected_hash: sha256:a70da85fc4312af3527b4c47a4b3a38fcb993ddd6eafaa34f48727d4594c48cc
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_23
+  revision: null
+- artifact_id: chapter_23
+  artifact_type: chapter_outline
+  path: chapters\23\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:deba30da3701c0d8d55412a7269042d90c8ff19fa2fb435b2b7604e9e980493e
+  full_content_hash: sha256:deba30da3701c0d8d55412a7269042d90c8ff19fa2fb435b2b7604e9e980493e
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null
