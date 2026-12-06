@@ -470,7 +470,16 @@ Run the repository verification stack:
 python scripts/check.py
 ```
 
-CI runs the same verification entrypoint with `python scripts/check.py --skip-pytest` in the focused development gate. Ordinary PR/main CI uses the L1 focused gate in `.github/workflows/validation.yml`. L3 full regression and exact-SHA release qualification are separate explicit workflows and are not normal inner-loop PR costs. Real-provider smoke checks remain separate because they spend external API tokens.
+That default form runs the historical full `ruff check src tests` scope. Current
+`main` carries inherited Ruff violations in that scope, so the default command
+is not the green focused gate. For the focused gate that CI runs, pass the
+changed Python paths explicitly:
+
+```powershell
+python scripts/check.py --skip-pytest --ruff-paths <changed-python-paths>
+```
+
+CI runs the same verification entrypoint with `python scripts/check.py --skip-pytest --ruff-paths $RUFF_PATHS` in the focused development gate. Ordinary PR/main CI uses the L1 focused gate in `.github/workflows/validation.yml`. L3 full regression and exact-SHA release qualification are separate explicit workflows and are not normal inner-loop PR costs. Real-provider smoke checks remain separate because they spend external API tokens. The inherited full-scope Ruff violations are not suppressed and are not mass-remediated here.
 
 ## Versioning
 

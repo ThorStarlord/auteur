@@ -59,7 +59,7 @@ def _contract(
     if create_verifier:
         _write(tmp_path, verifier, b"# stub verifier\n")
     return {
-        "schema_version": 2,
+        "schema_version": 3,
         "contract_name": "demo-contract",
         "status": "intentional_curated_subset",
         "verifier": verifier,
@@ -114,10 +114,26 @@ def _load(tmp_path: Path, manifest) -> dict:
     return vvc.load_manifest(path)
 
 
+def _modernization():
+    return {
+        "capability": "demo",
+        "adopted_from": PIN,
+        "upstream_blobs": {"skills/demo-skill/SKILL.md": HEAD},
+        "paths": ["skills/demo-skill/SKILL.md"],
+        "intentional_deviations": [
+            {
+                "path": "skills/demo-skill/SKILL.md",
+                "change": "omitted a demo section",
+                "reason": "the demo section names unvendored scripts",
+            }
+        ],
+    }
+
+
 class TestManifest:
     def test_real_manifest_records_pin_and_comparison(self):
         manifest = vvc.load_manifest()
-        assert manifest["schema_version"] == 2
+        assert manifest["schema_version"] == 3
         assert manifest["verifier"] == "scripts/verify_vendored_contract.py"
         assert (
             manifest["source"]["revision"]
@@ -141,7 +157,13 @@ class TestManifest:
     def test_schema_1_manifest_is_rejected(self, tmp_path):
         path = tmp_path / "VENDORED.yaml"
         path.write_text("schema_version: 1\n", encoding="utf-8")
-        with pytest.raises(ValueError, match="schema_version 2"):
+        with pytest.raises(ValueError, match="schema_version 3"):
+            vvc.load_manifest(path)
+
+    def test_schema_2_manifest_is_rejected(self, tmp_path):
+        path = tmp_path / "VENDORED.yaml"
+        path.write_text("schema_version: 2\n", encoding="utf-8")
+        with pytest.raises(ValueError, match="schema_version 3"):
             vvc.load_manifest(path)
 
     def test_missing_comparison_metadata_is_rejected(self, tmp_path):
@@ -165,7 +187,7 @@ class TestManifest:
     def test_duplicate_yaml_key_is_rejected(self, tmp_path):
         path = tmp_path / "VENDORED.yaml"
         path.write_text(
-            "schema_version: 2\ncontent:\n"
+            "schema_version: 3\ncontent:\n"
             "  skills/demo-skill/SKILL.md: {relation: identical_to_pin, sha256: "
             + "0" * 64
             + "}\n"
@@ -176,6 +198,71 @@ class TestManifest:
         )
         with pytest.raises(ValueError, match="duplicate manifest key"):
             vvc.load_manifest(path)
+
+    def test_real_manifest_records_handoff_modernization(self):
+        manifest = vvc.load_manifest()
+        modernization = manifest["modernization"]
+        assert modernization["capability"] == "handoff"
+        assert (
+            modernization["adopted_from"]
+            == "1458f9210c79336175878b8527ed7ecba1e0b6a3"
+        )
+        assert set(modernization["paths"]) == {
+            "skills/handoff/SKILL.md",
+            "skills/handoff/agents/openai.yaml",
+            "skills/handoff/references/prompt-handoff-template.md",
+        }
+        assert [row["path"] for row in modernization["intentional_deviations"]] == [
+            "skills/handoff/SKILL.md"
+        ]
+
+    def test_valid_modernization_block_is_accepted(self, tmp_path):
+        manifest = _base(tmp_path)
+        manifest["modernization"] = _modernization()
+        assert (
+            _load(tmp_path, manifest)["modernization"]["capability"] == "demo"
+        )
+
+    def test_modernization_with_empty_capability_is_rejected(self, tmp_path):
+        manifest = _base(tmp_path)
+        modernization = _modernization()
+        modernization["capability"] = ""
+        manifest["modernization"] = modernization
+        with pytest.raises(ValueError, match=r"modernization\.capability"):
+            _load(tmp_path, manifest)
+
+    def test_modernization_with_bad_adopted_from_is_rejected(self, tmp_path):
+        manifest = _base(tmp_path)
+        modernization = _modernization()
+        modernization["adopted_from"] = "not-a-revision"
+        manifest["modernization"] = modernization
+        with pytest.raises(ValueError, match=r"modernization\.adopted_from"):
+            _load(tmp_path, manifest)
+
+    def test_modernization_blob_path_must_be_content(self, tmp_path):
+        manifest = _base(tmp_path)
+        modernization = _modernization()
+        modernization["upstream_blobs"]["skills/ghost/SKILL.md"] = "d" * 40
+        modernization["paths"].append("skills/ghost/SKILL.md")
+        manifest["modernization"] = modernization
+        with pytest.raises(ValueError, match="not declared in content"):
+            _load(tmp_path, manifest)
+
+    def test_modernization_paths_must_match_blobs(self, tmp_path):
+        manifest = _base(tmp_path)
+        modernization = _modernization()
+        modernization["paths"].append("scripts/demo-script.py")
+        manifest["modernization"] = modernization
+        with pytest.raises(ValueError, match="must match"):
+            _load(tmp_path, manifest)
+
+    def test_modernization_deviation_path_must_be_content(self, tmp_path):
+        manifest = _base(tmp_path)
+        modernization = _modernization()
+        modernization["intentional_deviations"][0]["path"] = "skills/ghost/SKILL.md"
+        manifest["modernization"] = modernization
+        with pytest.raises(ValueError, match="deviation path is not declared"):
+            _load(tmp_path, manifest)
 
     def test_content_path_traversal_is_rejected(self, tmp_path):
         manifest = _base(tmp_path)

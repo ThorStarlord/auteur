@@ -1,4 +1,10 @@
 # Skill Registry: Sensemaking Toolkit
+#
+# Resolution policy: `resolution: vendored` means the skill directory is present
+# under skills/ and declared in skills/VENDORED.yaml. An id without that marker
+# requires host installation and is not verified by this repository.
+
+resolution_policy: "An id marked resolution: vendored has a directory under skills/ and is declared in skills/VENDORED.yaml. Any id without that marker requires host installation and is not verified by this repository."
 
 ecosystems:
   core:
@@ -8,36 +14,45 @@ ecosystems:
         purpose: frame the problem behind the problem
         artifact: problem_frame
         availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+        resolution: vendored
       - id: unknowns-mapper
         purpose: map knowns, unknowns, and assumptions
         artifact: unknowns_map
         availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+        resolution: vendored
       - id: repo-sensemaker
         purpose: diagnose repository shape and weakest boundary
         artifact: repository_sensemaking_brief
         availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
         invocation: { runtime: claude_code, command: "/repo-sensemaker" }
+        resolution: vendored
       - id: prompt-handoff
-        purpose: prepare a handoff prompt for the next agent
+        purpose: "legacy alias of handoff; kept for historical artifact compatibility"
         artifact: prompt_handoff
+        alias_of: handoff
         availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+        resolution: vendored
       - id: sensemaking-docs-reconciler
         purpose: align repository docs, registries, and contracts
         artifact: docs_contract_reconciliation_report
         availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
         capabilities: [write_files]
+        resolution: vendored
       - id: handoff
-        purpose: summarize a session and prepare the next handoff
+        purpose: convert an artifact into a ready-to-copy prompt for the next skill
         artifact: prompt_handoff
         availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+        resolution: vendored
       - id: skill-maintainer
         purpose: translate usage research into auditable skill improvements
         artifact: skill_improvement_plan
         availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+        resolution: vendored
       - id: usage-researcher
         purpose: evaluate skill performance in realistic scenarios
         artifact: usage_research_report
         availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+        resolution: vendored
 
   drafting:
     name: Implementation Drafting
@@ -47,31 +62,48 @@ ecosystems:
         artifact: domain_alignment_report
         availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
         invocation: { runtime: claude_code, command: "/docs-aligner" }
+        resolution: vendored
       - id: to-prd
         purpose: transform alignment report into a PRD
         artifact: prd
         availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
         invocation: { runtime: claude_code, command: "/to-prd", input_artifact: domain_alignment_report, output_artifact: prd }
+        resolution: vendored
       - id: to-issues
         purpose: transform PRD into specific implementation issues
         artifact: issue_list
         availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
         invocation: { runtime: claude_code, command: "/to-issues", input_artifact: prd, output_artifact: issue_list }
+        resolution: vendored
       - id: triage
         purpose: assign issues to agent briefs
         artifact: agent_brief
         availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
         invocation: { runtime: claude_code, command: "/triage", input_artifact: issue_list, output_artifact: agent_brief }
+        resolution: vendored
       - id: tdd
         purpose: execute implementation with TDD loop
         artifact: code_patch
         availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
         invocation: { runtime: claude_code, command: "/tdd", input_artifact: agent_brief, output_artifact: code_patch }
+        resolution: vendored
       - id: ui-brief
         purpose: create a high-fidelity UI specification
         artifact: ui_specification
         availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
         invocation: { runtime: claude_code, command: "/ui-brief", input_artifact: prd, output_artifact: ui_specification, can_write_files: false }
+
+  vendored_support:
+    name: Vendored Support Skills
+    skills:
+      - id: setup-sensemaking-skills
+        purpose: configure a repository for the curated Sensemaking subset
+        availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+        resolution: vendored
+      - id: data-access-layer-auditor
+        purpose: audit missing or incomplete data-access functions
+        availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+        resolution: vendored
 
   product:
     name: Product Management

@@ -1,8 +1,8 @@
 """Verify Auteur's curated vendored Sensemaking subset against skills/VENDORED.yaml.
 
 Drift detection for the vendoring contract (owner decision 2026-08-14:
-curated vendored subset is intentional; schema 2 adds a complete file
-inventory with per-path content digests). Enforces:
+curated vendored subset is intentional; schema 3 adds a machine-read
+`modernization` block for selectively adopted capabilities). Enforces:
 
 - every declared file still exists and its normalized content still matches
   the recorded digest (a content change must be an explicit manifest change);
@@ -29,7 +29,6 @@ from __future__ import annotations
 import datetime
 import hashlib
 import re
-import sys
 from pathlib import Path
 
 import yaml
@@ -264,6 +263,89 @@ def _validate_dispositions(data: dict) -> None:
         )
 
 
+def _validate_modernization(data: dict) -> None:
+    modernization = data.get("modernization")
+    if modernization is None:
+        return
+    _require(
+        isinstance(modernization, dict),
+        "modernization block must be a mapping",
+    )
+    capability = modernization.get("capability")
+    _require(
+        isinstance(capability, str) and bool(capability.strip()),
+        "modernization.capability must be a non-empty string",
+    )
+    adopted_from = modernization.get("adopted_from")
+    _require(
+        isinstance(adopted_from, str) and bool(_REVISION.fullmatch(adopted_from)),
+        "modernization.adopted_from must be a 40-character lowercase hex revision",
+    )
+
+    blobs = modernization.get("upstream_blobs")
+    _require(
+        isinstance(blobs, dict) and bool(blobs),
+        "modernization.upstream_blobs must be a non-empty mapping",
+    )
+    content = data["content"]
+    for path, blob in blobs.items():
+        _validate_path_value(path)
+        _require(
+            isinstance(blob, str) and bool(_REVISION.fullmatch(blob)),
+            f"modernization blob for {path} must be a 40-character lowercase hex revision",
+        )
+        _require(
+            path in content,
+            f"modernization path is not declared in content: {path}",
+        )
+
+    paths = modernization.get("paths")
+    _require(
+        isinstance(paths, list) and bool(paths),
+        "modernization.paths must be a non-empty list",
+    )
+    seen: set[str] = set()
+    for path in paths:
+        value = _validate_path_value(path)
+        _require(value not in seen, f"duplicate modernization path: {value}")
+        seen.add(value)
+        _require(
+            value in content,
+            f"modernization path is not declared in content: {value}",
+        )
+    _require(
+        seen == set(blobs),
+        "modernization.paths must match modernization.upstream_blobs keys",
+    )
+
+    deviations = modernization.get("intentional_deviations", [])
+    _require(
+        isinstance(deviations, list), "modernization.intentional_deviations must be a list"
+    )
+    seen_deviations: set[str] = set()
+    for item in deviations:
+        _require(
+            isinstance(item, dict),
+            "modernization.intentional_deviations entry must be a mapping",
+        )
+        path = _validate_path_value(item.get("path"))
+        _require(
+            path in content,
+            f"modernization deviation path is not declared in content: {path}",
+        )
+        _require(
+            path not in seen_deviations,
+            f"duplicate modernization deviation path: {path}",
+        )
+        seen_deviations.add(path)
+        for key in ("change", "reason"):
+            value = item.get(key)
+            _require(
+                isinstance(value, str) and bool(value.strip()),
+                f"modernization deviation for {path} needs a non-empty {key}",
+            )
+
+
 def _validate_manifest(data: dict) -> None:
     for key in ("contract_name", "status"):
         value = data.get(key)
@@ -280,6 +362,7 @@ def _validate_manifest(data: dict) -> None:
     _validate_included(data)
     _validate_content(data)
     _validate_dispositions(data)
+    _validate_modernization(data)
 
     content = data["content"]
     for skill in data["included"]["skills"]:
@@ -315,9 +398,9 @@ def load_manifest(path: Path = MANIFEST) -> dict:
         data = yaml.safe_load(text)
     except yaml.YAMLError as exc:
         raise ValueError(f"malformed vendoring manifest: {path} ({exc})") from exc
-    if not isinstance(data, dict) or data.get("schema_version") != 2:
+    if not isinstance(data, dict) or data.get("schema_version") != 3:
         raise ValueError(
-            f"malformed vendoring manifest: {path} (schema_version 2 required)"
+            f"malformed vendoring manifest: {path} (schema_version 3 required)"
         )
     _validate_manifest(data)
     return data

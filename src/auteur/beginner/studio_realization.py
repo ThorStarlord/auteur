@@ -465,6 +465,7 @@ def realization_handoff(store: CanvasStore, *, status: str, request: HostAgentRe
         "guide": REALIZATION_GUIDE,
     }
     if status == "awaiting_host_agent":
+        handoff["check"] = f"{base} check-file --candidate <realization.json>"
         handoff["complete"] = f"{base} complete-file --candidate <realization.json>"
         revision = bool(request and request.settings.get("operation") == "revise")
         outcome = (
@@ -478,8 +479,12 @@ def realization_handoff(store: CanvasStore, *, status: str, request: HostAgentRe
             f"1. Read the request: {handoff['show']}\n"
             f"2. Write the complete realization candidate as ONE JSON object, following the request's instructions "
             f"and {REALIZATION_GUIDE}.\n"
-            f"3. Submit it: {handoff['complete']}\n"
-            f"{outcome} Every realization is a noncanonical proposal and never accepts prose."
+
+            f"3. Check it, and fix every reported error: {handoff['check']}\n"
+            f"4. Submit only when the check exits 0: {handoff['complete']}\n"
+            f"{outcome} Every realization is a noncanonical proposal and never accepts prose. "
+            "Stop after submitting; do not apply or accept it yourself."
+
         )
     elif status == "review_ready":
         handoff["message"] = (
@@ -607,25 +612,47 @@ def prepare_realization(
     return project_realization(store)
 
 
-def _assert_refs(proposal: RealizationCandidate | ContextualRealizationCandidate, source: dict) -> None:
+def _reference_errors(
+    proposal: RealizationCandidate | ContextualRealizationCandidate, source: dict
+) -> list[dict[str, str]]:
+    """Reference/coverage checks shared by submit and pre-submission check."""
+    errors: list[dict[str, str]] = []
     valid = {node["id"] for node in source["architecture"]["nodes"]}
     if any(ref not in valid for item in proposal.elements for ref in item.architecture_refs):
-        raise ValueError("realization elements must link to existing architecture nodes")
+        errors.append({
+            "code": "ARCHITECTURE_REF_UNKNOWN",
+            "message": "realization elements must link to existing architecture nodes",
+        })
     covered = {ref for item in proposal.elements for ref in item.architecture_refs}
     if not set(source["focus_ids"]).issubset(covered):
-        raise ValueError("realization elements must cover each selected architecture focus")
+        errors.append({
+            "code": "FOCUS_NOT_COVERED",
+            "message": "realization elements must cover each selected architecture focus",
+        })
     anchor_keys = {anchor["ref"] for anchor in source.get("creative_anchors", [])}
     if any(ref not in anchor_keys for item in proposal.elements for ref in item.anchor_refs):
-        raise ValueError("realization elements may only cite supplied creative anchors")
+        errors.append({
+            "code": "ANCHOR_REF_UNSUPPLIED",
+            "message": "realization elements may only cite supplied creative anchors",
+        })
     if any(x.architecture_node_id not in valid for x in proposal.architecture_feedback):
-        raise ValueError("architecture feedback must reference an existing architecture node")
+        errors.append({
+            "code": "FEEDBACK_REF_UNKNOWN",
+            "message": "architecture feedback must reference an existing architecture node",
+        })
     if isinstance(proposal, ContextualRealizationCandidate):
         supplied = {row["ref"] for row in source["creative_context"]["sources"]}
         cited = {ref for item in proposal.elements for ref in item.context_refs}
         if not cited.issubset(supplied):
-            raise ValueError("realization elements may only cite supplied supplementary context")
+            errors.append({
+                "code": "CONTEXT_REF_UNSUPPLIED",
+                "message": "realization elements may only cite supplied supplementary context",
+            })
         if not supplied.issubset(cited):
-            raise ValueError("realization elements must cover each selected supplementary context source")
+            errors.append({
+                "code": "CONTEXT_NOT_COVERED",
+                "message": "realization elements must cover each selected supplementary context source",
+            })
         alternatives = {row["ref"] for row in source["creative_context"]["sources"]
                         if row["kind"] == "inquiry_alternative"}
         if len(alternatives) > 1:
@@ -637,10 +664,93 @@ def _assert_refs(proposal: RealizationCandidate | ContextualRealizationCandidate
                     continue
                 branch = alternatives.intersection(item.context_refs)
                 if len(branch) > 1:
-                    raise ValueError("a comparative scene must not conflate inquiry alternatives")
+                    errors.append({
+                        "code": "COMPARATIVE_SCENE_CONFLICT",
+                        "message": "a comparative scene must not conflate inquiry alternatives",
+                    })
                 scene_coverage.update(branch)
             if scene_coverage != alternatives:
-                raise ValueError("comparative realization requires a separate scene for each inquiry alternative")
+                errors.append({
+                    "code": "COMPARATIVE_SCENE_MISSING",
+                    "message": "comparative realization requires a separate scene for each inquiry alternative",
+                })
+    return errors
+
+
+def _assert_refs(
+    proposal: RealizationCandidate | ContextualRealizationCandidate, source: dict
+) -> None:
+    errors = _reference_errors(proposal, source)
+    if errors:
+        raise ValueError(errors[0]["message"])
+
+
+def _check_failure(
+    code: str, message: str, request_sha256: str | None = None
+) -> dict:
+    return {
+        "ok": False,
+        "request_sha256": request_sha256,
+        "errors": [{"code": code, "message": message}],
+    }
+
+
+def check_realization_candidate(store: CanvasStore, candidate_text: str) -> dict:
+    """Validate a candidate exactly as submit would, without writing anything."""
+    pointer = _read(_root(store) / "latest_request.json")
+    if not pointer:
+        return _check_failure("NO_PENDING_REQUEST", "no Story Realization request exists")
+    sha = pointer.get("request_sha256")
+    if not isinstance(sha, str) or not re.fullmatch(r"[a-f0-9]{64}", sha):
+        return _check_failure("NO_PENDING_REQUEST", "invalid realization request identity")
+    try:
+        request = load_host_agent_request(_root(store) / "requests" / sha / "request.json")
+    except (FileNotFoundError, ValueError):
+        return _check_failure("NO_PENDING_REQUEST", "no Story Realization request exists")
+    try:
+        response = build_host_agent_response(request, candidate_text)
+        response = validate_host_agent_response(request, response.model_dump())
+    except ValueError as exc:
+        return _check_failure("RESPONSE_INVALID", str(exc), sha)
+    submitted = json.loads(request.user)
+    original_source = submitted["source"]
+    model = ContextualRealizationCandidate if "creative_context" in original_source else RealizationCandidate
+    try:
+        proposal = model.model_validate_json(response.text)
+    except ValueError as exc:
+        return _check_failure("CANDIDATE_SCHEMA_INVALID", str(exc), sha)
+
+    current = _current(store)
+    instruction = submitted.get("revision_instruction", "")
+    previous = current["candidate"] if instruction.strip() and current else None
+    try:
+        source = _source_snapshot(
+            store, original_source["focus_ids"], previous,
+            source_format=_source_format(original_source),
+            anchors=original_source.get("creative_anchors"),
+            creative_context=original_source.get("creative_context"),
+        )
+    except (ValueError, KeyError, OSError) as exc:
+        return _check_failure("SOURCE_UNAVAILABLE", str(exc), sha)
+    changed = (_dependencies_changed(store, request.settings, original_source, previous)
+               if request.settings.get("freshness_format") == 3
+               else ["working_story"] if _digest(source) != request.settings["source_sha256"] else [])
+    if changed:
+        return {
+            "ok": False,
+            "request_sha256": sha,
+            "errors": [{
+                "code": "SOURCE_STALE",
+                "message": "a source this realization depends on changed (" + ", ".join(changed) + ")",
+            }],
+            "changed_sources": changed,
+        }
+    errors = _reference_errors(
+        proposal, original_source if "creative_context" in original_source else source
+    )
+    if errors:
+        return {"ok": False, "request_sha256": sha, "errors": errors}
+    return {"ok": True, "request_sha256": sha, "errors": []}
 
 
 def complete_realization(store: CanvasStore, payload: dict) -> dict:
@@ -776,6 +886,8 @@ def main(argv: list[str] | None = None) -> int:
                          help="Artistic aim for development or revision; empty text clears a retained aim")
     finish = commands.add_parser("complete-file")
     finish.add_argument("--candidate", required=True)
+    check = commands.add_parser("check-file")
+    check.add_argument("--candidate", required=True)
     args = parser.parse_args(argv)
     store = CanvasStore(Path(args.project), args.canvas)
     if args.command == "prepare":
@@ -785,6 +897,12 @@ def main(argv: list[str] | None = None) -> int:
             creative_refs=args.creative_refs, book_element_refs=args.book_element_refs,
             inquiry_refs=args.inquiry_refs, creative_goal=args.creative_goal,
         )
+    elif args.command == "check-file":
+        result = check_realization_candidate(
+            store, Path(args.candidate).read_text(encoding="utf-8")
+        )
+        print(json.dumps(result, indent=2, ensure_ascii=True))
+        return 0 if result["ok"] else 1
     elif args.command == "complete-file":
         pending = project_realization(store)
         if pending["status"] != "awaiting_host_agent" or not pending["request"]:

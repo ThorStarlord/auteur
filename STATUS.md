@@ -8,6 +8,12 @@
 
 Short operational handoff only; history belongs in Git, PRs, issues, qualification, and evidence records. Read [MISSION.md](MISSION.md), [docs/narrative-architecture.md](docs/narrative-architecture.md), and [docs/product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
 
+## 2026-12-06 Selective modernization and agent-first bridge hardening
+
+**Selective handoff modernization (branch candidate, not merged):** `skills/handoff` is vendored from the comparison pin with one recorded deviation (its unvendored execution protocol omitted); `prompt-handoff` remains the explicit legacy alias, the three former workflow steps use `handoff`, and 15 vendored skill ids carry `resolution: vendored`. The artifact contract has one canonical producer. Evidence: contract/registry tests and the verifier; limits: not integrated or qualified, and the retained alias remains an owner decision.
+
+**Bridge JSON and pre-submission check (branch candidate, not merged):** The Studio bridge CLIs emit ASCII-safe JSON (`ensure_ascii=True`), so non-ASCII story text is escaped and decodes correctly on a cp1252 host without `PYTHONUTF8`. This adopts the encoding convention of open PR #698 rather than adding a second emission helper. `studio_realization check-file` runs the same model, reference, coverage and dependency checks as `complete-file`, writes nothing, reports stable codes and exits 0 only when submission would pass; its handoff names check → fix → complete with an explicit stop condition. Focused subprocess tests run each CLI under `PYTHONIOENCODING=cp1252` and assert ASCII-only bytes plus exact non-ASCII round-trip. Limits: not integrated or qualified; the Studio review Check/Apply UI is not part of this record; no narrative meaning, canon or authority changed.
+
 ## 2026-12-05 Product convergence — operational checkpoint
 
 The owner endorsed the integrated narrative atelier as the intended development destination, with the bounded [1.0 Support Scope](docs/1.0-scope.md) as an intermediate milestone. The [Integrated Product Construction and Convergence Roadmap](docs/product/auteur-product-convergence-roadmap.md) maps the existing Mission/PRD to twelve bounded functional completion obligations, cumulative product states and a coordinated execution program. It is a development planning contract, not a change to the Mission, 1.0 release promise, architecture, existing acceptance owners or current qualification status.
@@ -75,6 +81,7 @@ This advances C9/P6 with a substantive later-Book chain grounded in accepted his
 **C11/P3 - Realization Check, Apply, and resume exercised:** on a disposable Studio project, an agent-produced whole-story Realization candidate went through the served HostAgentResponse fallback, Check, a source-bound natural-language revision with a visible review diff, Apply, and a fresh cp1252 process. The owner restored the updated candidate as `ready`; no Story Identity or Blueprint was written. The full request hashes, applied content, CLI behavior, project snapshot and test slice are retained in [C11 Studio journey evidence](docs/qualification-evidence/c11-studio-story-vision-journey-20261205/journey.json). This is one coding-agent-run path and does not establish human usability or C11/M2 completion.
 
 **Next selected responsibility - complete the current #698 integration, then advance P7:** finish exact-head validation of the retargeted main-based PR #698, preserve the Book 6 evidence and claim limits, and integrate when live requirements permit. Then reconcile C1-C12 against that one current development baseline and select the smallest remaining essential product journey; M6, human usability, and release qualification remain separate claims.
+
 
 ## 2026-11-13 Working Book Architecture — targeted strategic reconciliation
 

@@ -27,9 +27,10 @@ def commands_for(
     """Build the verification command sequence for the requested evidence scope.
 
     ``ruff_paths=None`` preserves the historical full ``src tests`` Ruff check.
-    Passing an explicit tuple scopes Ruff to those paths; an empty tuple omits
-    Ruff, which is useful for a focused CI change with no Python files in the
-    historical Ruff scope.
+    That full scope currently carries inherited violations on ``main``; it is
+    not the green focused gate. Passing an explicit tuple scopes Ruff to those
+    paths; an empty tuple omits Ruff, which is useful for a focused CI change
+    with no Python files in the historical Ruff scope.
     """
 
     commands = list(CHECK_COMMANDS)
@@ -110,7 +111,9 @@ def main(argv: list[str] | None = None) -> int:
         default=None,
         help=(
             "Scope Ruff to the listed paths. Omit this option for the historical "
-            "full 'src tests' Ruff check; pass it with no paths to skip Ruff."
+            "full 'src tests' Ruff check, which currently reports inherited "
+            "violations on main and is not the green focused gate; pass it with "
+            "no paths to skip Ruff."
         ),
     )
     args = parser.parse_args(argv)

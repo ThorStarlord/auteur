@@ -13,7 +13,7 @@
 # content relation to the pin and a SHA-256 digest of the normalized local
 # content (one UTF-8 BOM stripped, CRLF normalized to LF), so a content change
 # is a visible contract change on Windows and Linux.
-schema_version: 2
+schema_version: 3
 contract_name: vendored-sensemaking-subset
 status: intentional_curated_subset
 verifier: scripts/verify_vendored_contract.py
@@ -33,6 +33,27 @@ source:
     upstream_version_at_pin: "0.2.2"
     upstream_version_at_comparison: "1.0.0rc5.dev0"
 
+# The first selective modernization adopted beyond the blanket vendoring
+# baseline. Machine-read by scripts/verify_vendored_contract.py: `paths` must
+# all be declared in `content`, and every intentional deviation names a
+# declared path. The upstream blob SHAs pin the exact source bytes for audit;
+# they are not compared by the offline verifier.
+modernization:
+  capability: handoff
+  adopted_from: 1458f9210c79336175878b8527ed7ecba1e0b6a3
+  upstream_blobs:
+    skills/handoff/SKILL.md: edc97977d65c377b2eae62c259b0b47533cd99ff
+    skills/handoff/agents/openai.yaml: 71dbc612b7b2738bdfdb2c41e1d43cf1438f4e16
+    skills/handoff/references/prompt-handoff-template.md: d4e4036d86e633c1d8cb1fd4090e4c7a0f87330e
+  paths:
+    - skills/handoff/SKILL.md
+    - skills/handoff/agents/openai.yaml
+    - skills/handoff/references/prompt-handoff-template.md
+  intentional_deviations:
+    - path: skills/handoff/SKILL.md
+      change: "Omitted the pin's '## Execution Protocol' section."
+      reason: "That section instructs scripts/run-ledger.py, scripts/create-artifact.py and scripts/validate-and-record.py, which Auteur does not vendor and must not duplicate. Auteur's orchestration runtime owns artifact paths; importing those scripts would create a second path owner and repeat the recorded path-recompute failure mode."
+
 historical_provenance:
   previous_revision: UNRECORDED
   provenance_status: unrecoverable_for_pinning
@@ -50,6 +71,7 @@ included:
     - problem-framer
     - unknowns-mapper
     - prompt-handoff
+    - handoff
     - setup-sensemaking-skills
     - sensemaking-docs-reconciler
     - skill-maintainer
@@ -108,6 +130,9 @@ content:
   skills/prompt-handoff/agents/openai.yaml: {relation: absent_from_pin, sha256: 89aeff6ef5b4c71d1f58342fbe93c2818c3e8f8e5d40192436da805a3a06cd38}
   skills/prompt-handoff/references/prompt-handoff-template.md: {relation: absent_from_pin, sha256: 6ace0c6e84bab3e1e595fae89cdddb54e32f18b631099850a9f3e06a1d0a43da}
   skills/prompt-handoff/SKILL.md: {relation: absent_from_pin, sha256: 0c51e2fc5f25aaf67ff997262e1f671ca5ac25bb279714ef9f199136c6379c05}
+  skills/handoff/SKILL.md: {relation: differs_from_pin, sha256: 3f6699681748954cf46ce29714978c6dad0b6502545ea93fab6753a3fbe40f08}
+  skills/handoff/agents/openai.yaml: {relation: identical_to_pin, sha256: 89aeff6ef5b4c71d1f58342fbe93c2818c3e8f8e5d40192436da805a3a06cd38}
+  skills/handoff/references/prompt-handoff-template.md: {relation: identical_to_pin, sha256: 7a234c4e3b2f48cdc08d3efd68ab6ad06fa864a86f2e12267f155a2553c5e3d3}
   skills/setup-sensemaking-skills/agents/openai.yaml: {relation: identical_to_pin, sha256: 3d18fdcd5a996622a92842e7a804300030b1d77e0abc82dfa771caf53451ea2e}
   skills/setup-sensemaking-skills/references/agent-block-template.md: {relation: differs_from_pin, sha256: d94ead81800ec6820f617d57fb9d071cb24261dabfd9f9da33a671c51fb57b10}
   skills/setup-sensemaking-skills/references/sensemaking-config-template.md: {relation: differs_from_pin, sha256: 381782acebc75bf1cc5c0cdd9cfcc2b2677a039248c5956d8febd7497753b7ee}
@@ -123,17 +148,17 @@ content:
   skills/usage-researcher/SKILL.md: {relation: identical_to_pin, sha256: dcd6d6b1a450de749663ac8c76d6fdb13e7290c2e7d1b3e5667aac0a0c1fda10}
   skills/workflow-orchestrator/agents/openai.yaml: {relation: absent_from_pin, sha256: ddab8a246c0a5cd5ac559f96c7eadc26891439b7becb994752b6ed26728e11e1}
   skills/workflow-orchestrator/references/approval-gates.md: {relation: absent_from_pin, sha256: 4a69b0996af10076d3809b277934668f63e4fa6c3b9ae50d89daf7851a390f82}
-  skills/workflow-orchestrator/references/artifact-contracts.yaml: {relation: absent_from_pin, sha256: d59a4d0fde2eab224b2ab116517c9a9850c74af3fc62c92d234c7bcf72c3485a}
+  skills/workflow-orchestrator/references/artifact-contracts.yaml: {relation: absent_from_pin, sha256: 6b57ea1bec0545965d2fb966e68470e48d25afe75105a6e99045bec6ee550163}
   skills/workflow-orchestrator/references/execution-modes.md: {relation: absent_from_pin, sha256: 5e7eb9d047d61affb369ecf7c6326e3e90dd947ff56d90f49323f25c462f83e0}
   skills/workflow-orchestrator/references/git-safety-policy.md: {relation: absent_from_pin, sha256: 9100aff0ed3ebf7d055996ca31e048a349673b006d56f544a6d5631e4e71926b}
   skills/workflow-orchestrator/references/recovery-policy.md: {relation: absent_from_pin, sha256: b4db538b5669a0444b8eb21f5bad582a846465a18705cbc367ef56b48d151e75}
   skills/workflow-orchestrator/references/run-log-template.md: {relation: absent_from_pin, sha256: b6d6ceffd1d16794f356f1edca8a86dc30453cb56d143b0211a9239a3a160fbb}
-  skills/workflow-orchestrator/references/skill-registry.yaml: {relation: absent_from_pin, sha256: 9f3a15ef6812ffb610d07d6b1e2c3fafec326a40d1bf6bf65f264a3fa9e10de9}
+  skills/workflow-orchestrator/references/skill-registry.yaml: {relation: absent_from_pin, sha256: f9201115f1cf2d40a699507af25e2fa338fcab7ad9dc377b18505b5af6ccc325}
   skills/workflow-orchestrator/references/usage-research-report-template.md: {relation: absent_from_pin, sha256: a52e2f057ba4577b6a101d6341a7146aea9f1c712593d42ebbf6d3df47595194}
   skills/workflow-orchestrator/references/usage-research-scenarios.yaml: {relation: absent_from_pin, sha256: 38c9299946a9ce8a4dc9b703c34b3ca3f0a9c181fb551748f141989baa6cd274}
   skills/workflow-orchestrator/references/validator-stack-policy.md: {relation: absent_from_pin, sha256: 832b1ebb26757a5544824f6a62b58872d90c267e0dacd7ca6757cfe9208a179d}
   skills/workflow-orchestrator/references/workflow-orchestration-template.md: {relation: absent_from_pin, sha256: 29d7af574659577f32704be669d186185a35c50983236e9174ccc82282dfabc3}
-  skills/workflow-orchestrator/references/workflow-registry.yaml: {relation: absent_from_pin, sha256: 452d01cdd703915c66085e59c842f27a72f7b042acc006d5419852065ed4c27c}
+  skills/workflow-orchestrator/references/workflow-registry.yaml: {relation: absent_from_pin, sha256: 9cdcf81c2e52d9e0159a842296898509bbcc224da0f08ecdb8158d24235b55bc}
   skills/workflow-orchestrator/SKILL.md: {relation: absent_from_pin, sha256: ab138fd0c45051f4909ee21af9603eaebcd10d60f072555c0d8a6ac7ea224224}
   skills/docs-aligner/references/domain-alignment-report-template.md: {relation: identical_to_pin, sha256: 44e6b9a39903ceb7f3cf19a38750f34b9fdd0df0e5f3f1b4b55505365073af18}
   skills/docs-aligner/SKILL.md: {relation: identical_to_pin, sha256: 737a8f3659c00bc5b856947210ab16c2c09b03b3ba1657b9def63c60c6223801}
@@ -158,7 +183,7 @@ content:
   scripts/validate-output.py: {relation: differs_from_pin, sha256: b8b769bf27ae572ad1400c9219d27182970daf5ecbf86b6d39834833ed2fe435}
   scripts/validate-plan.py: {relation: differs_from_pin, sha256: 9d05b7a336fd6f3bbd9a4564ccfed73b5ad103cb6a1bcbded4320b9bda0be8a5}
   scripts/validate-prompt-handoff.py: {relation: differs_from_pin, sha256: 535b1ff07913770192bea1d72068cacbfa303ff4383f212b039c558a1092e456}
-  scripts/validate-repo.py: {relation: differs_from_pin, sha256: eb55b494759963df5bfe4f6a314a144f9d664f60ab6c608f651d892dc6191695}
+  scripts/validate-repo.py: {relation: differs_from_pin, sha256: 34b73fb591bb79b890f9590dda7d3588d733261ce7ad8e71b7b9f23e944ff4d0}
   scripts/validate-run-log.py: {relation: identical_to_pin, sha256: 85e8d60e2637c9ee6327975d4b733ef401d791c75bb1e6031bd314a48572ef30}
   scripts/validate-skill-improvement-plan.py: {relation: identical_to_pin, sha256: 6878b11e06e29d802926f97a83862f66e87fbfcecff946b01c2fe53f68a65b88}
   scripts/validate-unknowns-map.py: {relation: identical_to_pin, sha256: 7ca2a3f528950712dc99b75c16f3877b3597afbea53ca52cf3b3f942ff5358f6}
@@ -181,7 +206,7 @@ retained_legacy_deviations:
   skills:
     - path: skills/prompt-handoff
       disposition: RETAIN_PENDING_RECONCILIATION
-      note: "Upstream baseline uses the newer handoff capability; Auteur retains prompt-handoff compatibility for now."
+      note: "The newer handoff identity is now vendored. prompt-handoff remains as the explicit legacy alias for historical artifact compatibility; its three former workflow steps migrated to handoff, and removing the alias is a separate owner decision."
     - path: skills/workflow-orchestrator
       disposition: RETAIN_PENDING_RECONCILIATION
       note: "Upstream baseline uses workflow-planner; Auteur has live cross-references to workflow-orchestrator, so rename/migration is a separate engineering slice."
@@ -230,10 +255,17 @@ excluded:
   - scripts/repo_probes.py
   - scripts/validate-probe-report.py
   - scripts/brief_skeleton.py
+  # Upstream's run-ledger/create-artifact/validate-and-record runtime. The
+  # adopted handoff skill omits its Execution Protocol because these scripts
+  # would create a second artifact-path owner beside Auteur's orchestration
+  # runtime; their presence here is drift.
+  - scripts/run-ledger.py
+  - scripts/create-artifact.py
+  - scripts/validate-and-record.py
 
 known_characteristics:
   - "The vendored validate-repo.py reports exactly six non-critical warnings: recursive workflow-orchestrator steps in fast-path-workflow and full-fog-workflow; and four unregistered-artifact warnings in ui-implementation-workflow (ui_flows and screen_specs produced and consumed). These are characteristics of the retained compatibility surface and the gate treats them as warnings (non-blocking)."
-  - "The vendored workflow-orchestrator skill-registry.yaml is an inherited Sensemaking-era catalog: it declares 39 skill ids with requires_installed_skill: true, but that flag is not read by any Auteur code and only 12 of the 39 ids belong to this subset. It is not the authority for Auteur's supported skill set."
+  - "The vendored workflow-orchestrator skill-registry.yaml is an inherited Sensemaking-era catalog: it declares 41 skill ids, 15 of which are vendored and marked `resolution: vendored`; the rest require host installation and are not verified by this repository. `workflow-orchestrator` is vendored but deliberately left unregistered as the retained legacy identity. The registry is a catalog, not the authority for Auteur's supported skill set."
   - "Root CONTRIBUTING.md is a 2026-05-era Sensemaking-derived file outside this contract. It is still titled 'Contributing to Sensemaking Skills' and describes the upstream Full Fog Path. It is not declared in content, excluded, or auteur_owned_paths; whether to govern, replace, or declare it Auteur-owned is an owner decision."
 
 update_policy:
