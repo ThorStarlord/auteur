@@ -1,0 +1,4 @@
+Chapter chapter_14 | assembly revision 1 | draft | fresh | valid
+  a-separate-note-review -> prose_v001 (fresh)
+  one-position-is-not-movement -> prose_v001 (fresh)
+  leave-the-next-measurement-local -> prose_v001 (fresh)

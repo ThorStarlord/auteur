@@ -1,0 +1,59 @@
+artifact_id: chapter_14:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_14
+  revision: 2
+  content_hash: sha256:698e5b5a021dd8fb4917857db26a317789e8e2d858b3cd93b3b1461239683b62
+source_scenes:
+- scene_id: a-separate-note-review
+  expression_candidate_id: a-separate-note-review:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:690e8849d38c081fe28f143a24147c61665fc5f1b60e0a5d87459d5a228bd33e
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:59979ac5efa5901c33a328a3348a8dd5ef6d5aa1dd6e0ae4b09e4cf949a73368
+  freshness: fresh
+  review_state: none
+- scene_id: one-position-is-not-movement
+  expression_candidate_id: one-position-is-not-movement:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:46a744cec9d9b77e960bf7ac6d77343930055b8002836a6f0578bba3d1946b90
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:0b77566f151483c7e3514c47bb29b91ed2ce96d4e8252addcb002421f4274948
+  freshness: fresh
+  review_state: none
+- scene_id: leave-the-next-measurement-local
+  expression_candidate_id: leave-the-next-measurement-local:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:71660c9d868e055b51ecc445f8572d3b117649e569996156e5a9a74859646db4
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:e3ba6408a7ac7c0e08f7cac6e961724d5860f8db2c5fcb58d4563dcea0279fc8
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- a-separate-note-review
+- one-position-is-not-movement
+- leave-the-next-measurement-local
+section_map:
+- section_id: a-separate-note-review
+  kind: scene
+  expression_revision: 1
+- section_id: one-position-is-not-movement
+  kind: scene
+  expression_revision: 1
+- section_id: leave-the-next-measurement-local
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:c648d18df28ec9b6c1e2a00c6e80b7d31362f135e28c082dd64b378c077023ba
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T19:54:40.573393+00:00'
+accepted_by: delegated-simulated-author

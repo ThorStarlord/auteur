@@ -1,0 +1,632 @@
+{
+  "artifact_id": "p6-book7-chapter14-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "107294993b7ea7b0ca2e197564c9ab5609aec33c",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/.auteur/state/artifacts/a-separate-note-review.yaml",
+      "bytes": 1257,
+      "sha256": "f7e80a2886d5b2ef1437e13c51b689357cd71622fe654330fa02fdb89aee7f63"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_14.yaml",
+      "bytes": 1879,
+      "sha256": "ddcf1941814f098b7d313509c15e967de2960ad83a40a99b18287ccd93feb302"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/.auteur/state/artifacts/leave-the-next-measurement-local.yaml",
+      "bytes": 1267,
+      "sha256": "e990ae048a285cbc2573bb700cc8de7019275b443a753414c188cea6ff9846ca"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/.auteur/state/artifacts/one-position-is-not-movement.yaml",
+      "bytes": 1263,
+      "sha256": "cf8dcceae6fdd7bba6e2015c52605aaeb0e1091c4f89b649c2b350cdb2b240e6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/a-separate-note-review/000001.yaml",
+      "bytes": 1257,
+      "sha256": "f7e80a2886d5b2ef1437e13c51b689357cd71622fe654330fa02fdb89aee7f63"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_14/000001.yaml",
+      "bytes": 1879,
+      "sha256": "bdd609d5f2c69a71ece62ae5f3dc06ee9efd3591bfe83faebf75723d3c62f76c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_14/000002.yaml",
+      "bytes": 1879,
+      "sha256": "ddcf1941814f098b7d313509c15e967de2960ad83a40a99b18287ccd93feb302"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/leave-the-next-measurement-local/000001.yaml",
+      "bytes": 1267,
+      "sha256": "e990ae048a285cbc2573bb700cc8de7019275b443a753414c188cea6ff9846ca"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/one-position-is-not-movement/000001.yaml",
+      "bytes": 1263,
+      "sha256": "cf8dcceae6fdd7bba6e2015c52605aaeb0e1091c4f89b649c2b350cdb2b240e6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/book/expression/book_v014.md",
+      "bytes": 76805,
+      "sha256": "6fed8944e3968c7f3f8303c82eb5d20c752225e3344a08943042dcb7363fa5d7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/book/expression/book_v014.yaml",
+      "bytes": 3243,
+      "sha256": "e5bda2c994808edf3517c964baa9a53d639d89068338f0eb8555919609943903"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 225,
+      "sha256": "6ba1176dbcd9abcc39eb00a143eb4ca88cf3635f797ab6daea206b9e607127bb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/expression/accepted.yaml",
+      "bytes": 2251,
+      "sha256": "461062c9427da7e3afa71118e56ca1451b892cf04567d218bb35e9c99ac0e1f9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/expression/chapter_v001.md",
+      "bytes": 3637,
+      "sha256": "760c1a5878851a87fbb3d28d42a6bcd1e397f033586f0c155049248b4a890e62"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/expression/chapter_v001.yaml",
+      "bytes": 2251,
+      "sha256": "461062c9427da7e3afa71118e56ca1451b892cf04567d218bb35e9c99ac0e1f9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/outline.yaml",
+      "bytes": 6568,
+      "sha256": "c132077445bd714cf64491186e33f2128bcdcca7892cc5e19679e283c6d367e8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/scenes/a-separate-note-review.yaml",
+      "bytes": 1091,
+      "sha256": "fb35676b6066faa07cd79f35160d2eaee2f05901b922198008359653da5e6a8a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/scenes/a-separate-note-review/accepted.yaml",
+      "bytes": 1269,
+      "sha256": "e2a747e87b6c3cd4120bcebf3823b63f274f13147df64cff462df14e81e0e77b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/scenes/a-separate-note-review/prose_v001.md",
+      "bytes": 954,
+      "sha256": "cf0657e7eced37ff1acb51a40b8afc8456a957cff1c3755e952b9a15c6514396"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/scenes/a-separate-note-review/prose_v001.yaml",
+      "bytes": 1269,
+      "sha256": "e2a747e87b6c3cd4120bcebf3823b63f274f13147df64cff462df14e81e0e77b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/scenes/leave-the-next-measurement-local.yaml",
+      "bytes": 1346,
+      "sha256": "92d0eaf27ce31e8af8289d19ee9760da749803508f178d92756d4b4e5492a427"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/scenes/leave-the-next-measurement-local/accepted.yaml",
+      "bytes": 1323,
+      "sha256": "c14a7abc73ac4094994ee9b50146d8e9e81779f17b854237c09da9d45eb30d15"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/scenes/leave-the-next-measurement-local/prose_v001.md",
+      "bytes": 1137,
+      "sha256": "9ebf3a8093e911a08b9699997001f3fb905490effe67b643079104b528c5be1d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/scenes/leave-the-next-measurement-local/prose_v001.yaml",
+      "bytes": 1323,
+      "sha256": "c14a7abc73ac4094994ee9b50146d8e9e81779f17b854237c09da9d45eb30d15"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/scenes/one-position-is-not-movement.yaml",
+      "bytes": 1528,
+      "sha256": "94b554c3b6b033e66de0042370b91f28358cdc898b6f9af84875e532eee043ea"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/scenes/one-position-is-not-movement/accepted.yaml",
+      "bytes": 1303,
+      "sha256": "c8609b2f7e8af70dc4690bed03df8f71138d234bb077770936f72247975dd7e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/scenes/one-position-is-not-movement/prose_v001.md",
+      "bytes": 1132,
+      "sha256": "a27a10d283c31e843c381a34bb95fe8b03efa27ee210f8ba07e04f1762194c2a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/book7-project/chapters/14/scenes/one-position-is-not-movement/prose_v001.yaml",
+      "bytes": 1303,
+      "sha256": "c8609b2f7e8af70dc4690bed03df8f71138d234bb077770936f72247975dd7e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/build_manifest.py",
+      "bytes": 1577,
+      "sha256": "4b2b0b2ce646e98bf000b8c274f4a9f80e8f292a5da1570715db4d17786620e5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/capture_cli.py",
+      "bytes": 2491,
+      "sha256": "0aa0ccd140f64cfbc6e36cb75be2a47bbf553f7588085660902701cf759c3539"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/capture_project_delta.py",
+      "bytes": 5263,
+      "sha256": "fa14a056b9b1c7ba8cd46599766b768b395b7424609dfab20217cea34347f736"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/capture_project_tree.py",
+      "bytes": 893,
+      "sha256": "7b9f361d2babf6638f13d8c6cb538580e147aa87e14e6cc199886ad4b0d2a8f8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-book-expression-compose.json",
+      "bytes": 1622,
+      "sha256": "b531fc624e573ceb27e64f9d0d2a67d08cf270a8bc615c4f37126b560fac7047"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "0e9d3b0c08deef79f32ba2364faf6f8d8fb1468cf510a55f4c4ddb409b09ce20"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-book-expression-inspect.json",
+      "bytes": 1171,
+      "sha256": "7e45a6982c3774fd40285a66b8956517a38cbda0ef7bfba480c4b7d8e476ecc0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-book-expression-inspect.stdout.txt",
+      "bytes": 8322,
+      "sha256": "1f080b33d6eb0abe40520921852279c043536523e4edbe4645ee5b66b3c84211"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-chapter-expression-accept.json",
+      "bytes": 1215,
+      "sha256": "0877e23f05fd52e714de03694a8bde1964bb59a35372fc2b8d0fb36cff51181f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-chapter-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-chapter-expression-accept.stdout.txt",
+      "bytes": 2801,
+      "sha256": "b10c3966d40078999479a1bd169e8043c79b93cdc2850cb6027d6bbe84493eb4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-chapter-expression-compose.json",
+      "bytes": 1153,
+      "sha256": "3d8692f999a5270e284cadacfed780010259ae601f4dead77a19d4a168b5a5ec"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "98d2f239514964081c94f76ae01772dba8fa8bc770e594c4ca978017927f15d6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-chapter-expression-inspect.json",
+      "bytes": 1170,
+      "sha256": "5e1f1ecf5a6fe2b4d5a2f59d697364e7ceaac2f4f7c174b2b102e57851f57119"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-chapter-expression-inspect.stdout.txt",
+      "bytes": 226,
+      "sha256": "99c27bd6584abc5d8f8ea9362f6fdf1215588d9023d091e688a9af83875abaad"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-a-separate-note-review-accept.json",
+      "bytes": 1259,
+      "sha256": "97a20bef5a9fbdf5480b65dc5fa050c5d70470a7a9de442ce792b4fb88c2b4b7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-a-separate-note-review-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-a-separate-note-review-accept.stdout.txt",
+      "bytes": 1529,
+      "sha256": "30c36a6502ee50d1c8c3fa7091da9b38264bbd8b7826ddddde875be40743dfac"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-a-separate-note-review-generate.json",
+      "bytes": 1666,
+      "sha256": "d6a1297ad974afd425129cad3a08fcd6a1df3185d51109b8cc477904ab8f6338"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-a-separate-note-review-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-a-separate-note-review-generate.stdout.txt",
+      "bytes": 35,
+      "sha256": "a85a8eeda27cfc2726ddf72a2819eb91207d9ef4bfdbd009a074a65e55a867b3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-a-separate-note-review-inspect.json",
+      "bytes": 1215,
+      "sha256": "c22af2164c8b579b71173d3f6f37e92e49c5ad8ba755c6288e573d155042c6e4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-a-separate-note-review-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-a-separate-note-review-inspect.stdout.txt",
+      "bytes": 2103,
+      "sha256": "ec1e744c2ce3716613f2389293b3a3c153eb4fc635a14a4d9bfc16be947084bc"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-leave-the-next-measurement-local-accept.json",
+      "bytes": 1299,
+      "sha256": "3ed8714677c66d6197d0679b92e99bc5fe1d1f474675ec59f8cff593ae6ab5df"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-leave-the-next-measurement-local-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-leave-the-next-measurement-local-accept.stdout.txt",
+      "bytes": 1583,
+      "sha256": "ed351cc1f774826a2e72375fa17d7ad895149fd2a94e0124609474a8194be441"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-leave-the-next-measurement-local-generate.json",
+      "bytes": 1740,
+      "sha256": "bae8ec12360beb015ef38adbfd92e06faf6b74190d4fcaacc20d8393b4027eb4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-leave-the-next-measurement-local-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-leave-the-next-measurement-local-generate.stdout.txt",
+      "bytes": 45,
+      "sha256": "fd16875d5a23b14deba24ae19709fb163df529fe874b5753a62e711f3756db06"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-leave-the-next-measurement-local-inspect.json",
+      "bytes": 1255,
+      "sha256": "71c928d80b6b4b92979e1014e3aade213df6bda467fc3bb777f3e3663f1cd3df"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-leave-the-next-measurement-local-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-leave-the-next-measurement-local-inspect.stdout.txt",
+      "bytes": 2187,
+      "sha256": "f1f163d3f1e5ae9988b19149aad292640dcbc48a6d8c251dc01d210878d6096c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-one-position-is-not-movement-accept.json",
+      "bytes": 1283,
+      "sha256": "507c50851782b1cf5a43b6f38e4b25fb0b726389bd530b0f4a8a3a0d1e6b0fb3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-one-position-is-not-movement-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-one-position-is-not-movement-accept.stdout.txt",
+      "bytes": 1563,
+      "sha256": "2f31ffb9dc116dc0d1249c4721e816e6f0ee6a0a7aaaa38f9970642bc6d65cb6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-one-position-is-not-movement-generate.json",
+      "bytes": 1712,
+      "sha256": "1890eb9f6aff74f296aa017f2b799fa3a68db86ec40f8b3d234b80344b462c50"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-one-position-is-not-movement-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-one-position-is-not-movement-generate.stdout.txt",
+      "bytes": 41,
+      "sha256": "f89d69d9455b94341e9f3b18df5ac5b2febbab9ca681039e92e2224f21d9a6cd"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-one-position-is-not-movement-inspect.json",
+      "bytes": 1239,
+      "sha256": "8d92da8a85c094f6c56e72c91161f9a290eacfe651aeab528e23cde679762908"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-one-position-is-not-movement-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-expression-one-position-is-not-movement-inspect.stdout.txt",
+      "bytes": 2155,
+      "sha256": "51b2293503031c77febc2e53c4613eb22fc4666b84f348724a4f6e68f1baf38e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-outline-accept.json",
+      "bytes": 1127,
+      "sha256": "1514ffca184e69b3c783989625f591e75fbe06f2da540a166c1c913e55352904"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-outline-reaccept.json",
+      "bytes": 1133,
+      "sha256": "b2a7cd2aee56e5a1ce9ed31788a1a1c7503b8551f2ebd731cbca8634d4d65f89"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-outline-reaccept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-outline-reaccept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-outline-validation-revised.json",
+      "bytes": 1177,
+      "sha256": "e79d8e04437fb4481cfc193331f6c14b393031d96e04ebdffbad09f80554fd42"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-outline-validation-revised.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-outline-validation-revised.stdout.txt",
+      "bytes": 53,
+      "sha256": "31be4a71e18dfb8720ba10961c539389a4405b66878e9162db84ef4a1a998de6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-outline-validation.json",
+      "bytes": 1153,
+      "sha256": "8906f25fff940302e8244960340f42a605e87f01d973a93880f5e99f7f720977"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "31be4a71e18dfb8720ba10961c539389a4405b66878e9162db84ef4a1a998de6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-outline.yaml",
+      "bytes": 6568,
+      "sha256": "c132077445bd714cf64491186e33f2128bcdcca7892cc5e19679e283c6d367e8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-plan-render.json",
+      "bytes": 1111,
+      "sha256": "7e3ad7e758c0afd31d3613a35e91584d752cd29d91ca2340c1b738b46d6f0ad1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-plan-render.stdout.txt",
+      "bytes": 24407,
+      "sha256": "ecf43c110acff84d7ba34a97ee5b1068a90b5728637645765f7b9410c6dddd25"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-scene-a-separate-note-review-accept.json",
+      "bytes": 1214,
+      "sha256": "5e7a4b348961acf4c179e681145c75940d6ce3798e74c556b28f8a7a298b7747"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-scene-a-separate-note-review-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-scene-a-separate-note-review-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-scene-leave-the-next-measurement-local-accept.json",
+      "bytes": 1254,
+      "sha256": "126edea05e2ea023c5e7622cea006d49c44795752df7a1a4e2792ec43d6bd829"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-scene-leave-the-next-measurement-local-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-scene-leave-the-next-measurement-local-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-scene-one-position-is-not-movement-accept.json",
+      "bytes": 1238,
+      "sha256": "3cfb2ad19f8b1fc8442b9451880d872151d371d231e545f48fec09f12e192513"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-scene-one-position-is-not-movement-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-scene-one-position-is-not-movement-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-state-check-after-outline.json",
+      "bytes": 1151,
+      "sha256": "89e98488147b467ceacc9c61f30f128ae9b951d4653401eebf01a1fe37ebf1a6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-state-check-after-outline.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-state-check-after-outline.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-state-check-after-scenes.json",
+      "bytes": 1148,
+      "sha256": "82f8494d2c04a101642e53acab31a7dc078bdf471d854896efbba4152233ffc2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-state-check-after-scenes.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-state-check-after-scenes.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-state-check-before-acceptance.json",
+      "bytes": 1163,
+      "sha256": "9e1c77e3d59870eee7b5f9e71b63a6d40add8c05d85bad3d1749d553c4329e31"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-state-check-before-acceptance.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-state-check-before-acceptance.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-state-check-final.json",
+      "bytes": 1127,
+      "sha256": "c0b4b5804a7dc2d83f900cfd2323b0b1de5c0ad33751482ad26cd331ddef9677"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-state-check-final.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-state-check-final.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-status.json",
+      "bytes": 1063,
+      "sha256": "c143bc87b3d5d4303b972a323fb9982ef01378d3e8a66ee44dffccbc3f8ec2d7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-status.stdout.txt",
+      "bytes": 4653,
+      "sha256": "7db7e454dd066efcdfabbbad1a0c70844384e3b818345f3a0f6c8fb1aab0669f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-workflow-next.json",
+      "bytes": 1080,
+      "sha256": "2c07e02a42d7da6497dd528c0a1e0edb2e583b603202a3c020cd723c4e6069c0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/chapter14-workflow-next.stdout.txt",
+      "bytes": 781,
+      "sha256": "4b745d00c6344d03caf351113b750f2876f3772baad333c2dc945706205ac290"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/journey.json",
+      "bytes": 48812,
+      "sha256": "7ef248526f255a2aeb40ce04ceefc1a1fb27c78c76d337143fe4387e71fab21d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json",
+      "bytes": 8077,
+      "sha256": "cf550f2fa2d0f24f4077c1d45664a7d1819c9bf0857ce759fe63ade1ee37450b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-tree-after-construction.json",
+      "bytes": 75290,
+      "sha256": "de8bcb37b565b22f05cb531d0c62b115456b1ed7fdb75607b2c71f91d9e415f2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-tree-after-render.json",
+      "bytes": 70341,
+      "sha256": "64d23a9b3920cc89f65d691e21a99bb49623b3f39928c9dae7e342f9c6acb5de"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-tree-before-render.json",
+      "bytes": 70341,
+      "sha256": "64d23a9b3920cc89f65d691e21a99bb49623b3f39928c9dae7e342f9c6acb5de"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/scene-prose-inputs/a-separate-note-review.md",
+      "bytes": 954,
+      "sha256": "cf0657e7eced37ff1acb51a40b8afc8456a957cff1c3755e952b9a15c6514396"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/scene-prose-inputs/leave-the-next-measurement-local.md",
+      "bytes": 1137,
+      "sha256": "9ebf3a8093e911a08b9699997001f3fb905490effe67b643079104b528c5be1d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/scene-prose-inputs/one-position-is-not-movement.md",
+      "bytes": 1132,
+      "sha256": "a27a10d283c31e843c381a34bb95fe8b03efa27ee210f8ba07e04f1762194c2a"
+    }
+  ]
+}

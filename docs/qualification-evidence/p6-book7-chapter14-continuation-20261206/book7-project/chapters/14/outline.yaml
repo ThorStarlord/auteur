@@ -1,0 +1,118 @@
+scope: chapter
+chapter_index: 14
+chapter_summary: >-
+  After the first bounded review, a neighboring gate group makes a separate
+  current request to discuss its revised maintenance note. The note now names
+  its own fixed reference and one authorized observation interval, but preserves
+  only a single position with no earlier baseline. Mara and Davin distinguish
+  that useful observation from proof of movement or cause, return one remaining
+  question, and leave any next measurement to the group's own current authority.
+scenes:
+  - scene_id: a-separate-note-review
+    pov_character: Mara
+    location: Community table, a later neighborhood meeting
+    summary: >-
+      After checking its own authorization and record, the neighboring gate group
+      brings a revised note and makes a separate request for one more table
+      review. Mara agrees to read this version within the meeting, while making
+      clear that the earlier conversation granted neither equipment access nor
+      a continuing advisory role.
+    key_events:
+      - The neighboring group presents a revised note under a fresh, bounded request.
+      - Mara accepts one table review and keeps the scope separate from the prior request.
+      - Davin notes that no one has requested or received access to either gate.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: willing to leave the other group's finding to its own evidence
+        after: cautiously interested in whether the revised record answers the earlier question
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Responds to one current request without turning it into recurring help.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: cautious curiosity
+  - scene_id: one-position-is-not-movement
+    pov_character: Davin
+    location: Community table, during the second one-time review
+    summary: >-
+      The revised note names the other gate's fixed housing edge as its reference
+      and gives the interval for one authorized ebb observation. It records a
+      sliding collar two millimeters below a witness line cut into that fixed
+      edge, but has no earlier reading for comparison. Davin recognizes the improved record while asking
+      the group to keep one position distinct from movement, cause, or diagnosis.
+    key_events:
+      - The note identifies the fixed housing edge carrying its witness line and the interval of one authorized observation.
+      - The recorded two-millimeter position has no earlier baseline for comparison.
+      - Davin distinguishes the measured position from a claim that the collar moved or why.
+      - Mara keeps their local gate's confirmed mechanism out of the other group's interpretation.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: focused on asking what the other group's note can establish
+        after: encouraged by its clearer limits while attentive to the absent comparison
+      - character: Mara
+        field: emotional
+        before: cautious about transferring a local conclusion
+        after: reassured that the group is making its own observation legible
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Uses the local evidence lesson as a question, not a diagnosis of another gate.
+        delta_pct: 0
+      - character: Mara
+        milestone_touched: Keeps a second record's ambiguous wording separate from the local mechanical finding.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: careful and engaged
+  - scene_id: leave-the-next-measurement-local
+    pov_character: Mara
+    location: Community table, at the end of the separate review
+    summary: >-
+      Mara and Davin return the note with one remaining question: whether the
+      group's own authority can permit a comparable observation against the named
+      reference. A member chooses to take that question to the group's equipment
+      steward. The review closes without a diagnosis, cross-gate procedure,
+      equipment visit, or promise of another meeting.
+    key_events:
+      - Mara writes one question about whether the group can obtain a comparable reading under its own authority.
+      - A member of the neighboring group takes responsibility for asking its equipment steward.
+      - Davin leaves any later request, result, and participation undecided.
+      - The two records remain evidence about separate gates, not a shared finding or policy.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: willing to leave the other gate's finding to its own evidence and current authority
+        after: satisfied that the group has a bounded next question without needing her to own it
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Offers a bounded inquiry without transferring a local conclusion.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Leaves the record's limits explicit and future attendance undecided.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: thoughtful and open
+arc_pushes:
+  - A separate current request lets the neighboring group show what changed after the first review.
+  - Naming a reference and interval makes one position legible while leaving movement and cause unproven.
+  - The neighboring group identifies its own next authority question without creating a cross-gate service or policy.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The other gate's record is treated as bounded observation; neither intent nor cause is assigned.
+  - rule: No villain reveal.
+    how_honored: The group's equipment note is examined without inventing a culprit or hidden motive.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: The second table review follows a separate current request and ends without another commitment.
+  - rule: No Series-ending resolution.
+    how_honored: The other gate's baseline, result, and any shared practice remain open.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or availability
+  - Series-ending resolution
+estimated_chapter_tension: 5
+thematic_reinforcement: >-
+  Better records make evidence more useful, while a named reference and interval
+  still cannot answer what was never compared or authorize who acts next.
+conflict_report: null
