@@ -67,6 +67,31 @@ def test_cross_workflow_revision_guard_and_emotional_diff_visibility():
     assert "requestArchitecture(" in js
 
 
+def test_realization_review_check_is_advisory_and_state_bound():
+    html = (BROWSER / "studio.html").read_text(encoding="utf-8")
+    js = (BROWSER / "studio.js").read_text(encoding="utf-8")
+    for name in (
+        "realization-check", "realization-check-result",
+        "realization-copy-check-errors",
+    ):
+        assert f'id="{name}"' in html
+    assert 'id="realization-check-result" role="status" aria-live="polite"' in html
+    assert "Checking is advisory" in html
+    assert "Applying re-validates authoritatively and can still refuse" in html
+    for function in (
+        "function checkRealizationBeforeApply", "function renderRealizationCheck",
+        "function clearRealizationCheck", "function realizationRecovery",
+        "function renderApplyFailure",
+    ):
+        assert function in js
+    assert '"/realization/check"' in js
+    assert "clearRealizationCheck()" in js
+    assert "not evidence that apply should have succeeded" in js
+    assert "Applied fiction and canon are unchanged" not in js
+    assert "Accepted fiction and canon are unchanged" in js
+    assert "realizationCheck" in js
+
+
 def test_realization_aim_uses_existing_prepare_and_review_owners():
     js = (BROWSER / "studio.js").read_text(encoding="utf-8")
     assert "function realizationPreparePayload" in js

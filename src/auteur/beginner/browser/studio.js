@@ -204,12 +204,20 @@
   state.realization = null; state.realizationRequestSha = null;
   state.realizationStale = false;
   state.realizationReview = null; state.realizationPositions = {}; state.selectedRealization = null;
+  state.realizationCheck = null;
   function showRecoveryAction() {
     $("restore-deleted").hidden = !remote.ready || remote.failed || !Object.keys(state.deleted).length;
   }
   function apiJson(response) {
     return response.json().then(function (body) {
-      if (!response.ok) throw new Error(body.error || "HTTP " + response.status);
+      if (!response.ok) {
+        var error = new Error(body.error || "HTTP " + response.status);
+        error.code = body.code || null;
+        error.errors = Array.isArray(body.errors) ? body.errors : [];
+        error.changed_sources = Array.isArray(body.changed_sources) ? body.changed_sources : [];
+        error.payload = body;
+        throw error;
+      }
       return body;
     });
   }
@@ -230,6 +238,7 @@
         body: JSON.stringify({ expected_revision: remote.revision, command_id: command, payload: payload })
       }).then(apiJson).then(function (doc) {
         remote.revision = doc.revision;
+        clearRealizationCheck();
         remote.savedSnapshot = JSON.stringify(payload);
         state.deleted = doc.deleted || {}; showRecoveryAction();
         var saved = "Working canvas saved locally · revision " + remote.revision;
@@ -1266,7 +1275,113 @@
       title: element.title, content: element.description, group: element.scope
     });
   }
+  function clearRealizationCheck() {
+    state.realizationCheck = null;
+    var region = $("realization-check-result");
+    if (region) { region.replaceChildren(); region.hidden = true; }
+    var copy = $("realization-copy-check-errors");
+    if (copy) { copy.hidden = true; copy.textContent = "Copy check details"; }
+  }
+  function realizationRecovery(code) {
+    var key = String(code || "").replace(/^REALIZATION_/, "");
+    if (key === "SUPERSEDED") return "A newer request replaced this review. Refresh or reload the working canvas.";
+    if (key === "BASELINE_CHANGED") return "The working realization changed since this review was prepared. Prepare the revision again.";
+    if (key === "SOURCE_STALE") return "The named changed sources invalidate this review. Prepare a new revision or ask your coding agent to redo the request.";
+    if (key === "NO_REVIEW") return "Nothing is stored to apply. Submit the first realization through your coding agent.";
+    if (key === "CANDIDATE_INVALID") return "The stored proposal violates the contract. Give these errors to your coding agent and resubmit the revision.";
+    return "Refresh the working canvas, then prepare the revision again if the state changed.";
+  }
+  function renderRealizationCheck(payload, heading) {
+    state.realizationCheck = payload;
+    var region = $("realization-check-result");
+    if (!region) return;
+    region.replaceChildren();
+    region.hidden = false;
+    var lead = document.createElement("p");
+    lead.textContent = heading || (payload.ok
+      ? "The stored revision still satisfied the same checks against the current working state at " +
+        (payload.checked_at || "the checked time") + ". This check is advisory; applying re-validates authoritatively and can still refuse."
+      : "The check did not establish that this revision can be applied. Nothing was changed.");
+    region.appendChild(lead);
+    if (payload.changed_sources && payload.changed_sources.length) {
+      var changed = document.createElement("p");
+      changed.textContent = "Changed sources: " + payload.changed_sources.join(", ") + ". " +
+        realizationRecovery("SOURCE_STALE");
+      region.appendChild(changed);
+    }
+    var errors = payload.errors || [];
+    if (errors.length) {
+      var list = document.createElement("ul");
+      errors.forEach(function (error) {
+        var li = document.createElement("li");
+        li.textContent = error.code + ": " + error.message + " " + realizationRecovery(error.code);
+        list.appendChild(li);
+      });
+      region.appendChild(list);
+    }
+    if (payload.unassessed && payload.unassessed.length) {
+      var notes = document.createElement("ul");
+      payload.unassessed.forEach(function (note) {
+        var li = document.createElement("li");
+        li.className = "muted";
+        li.textContent = note;
+        notes.appendChild(li);
+      });
+      region.appendChild(notes);
+    }
+    var copy = $("realization-copy-check-errors");
+    if (copy) importCopyState(copy, errors);
+  }
+  function importCopyState(button, errors) {
+    button.hidden = !errors.length;
+    button.textContent = "Copy check details";
+    button.onclick = function () {
+      var text = JSON.stringify(errors, null, 2);
+      var select = function () { button.textContent = "Check details ready to copy"; };
+      try {
+        navigator.clipboard.writeText(text).then(function () {
+          button.textContent = "Check details copied";
+        }, select);
+      } catch (error) { select(); }
+    };
+  }
+  function renderApplyFailure(error) {
+    renderRealizationCheck({
+      ok: false,
+      errors: error.errors && error.errors.length ? error.errors : [{
+        code: error.code || "APPLY_REFUSED", message: error.message
+      }],
+      changed_sources: error.changed_sources || []
+    }, "Apply refused (" + (error.code || "APPLY_REFUSED") + "). The earlier check, if any, is not evidence that apply should have succeeded. Accepted fiction and canon are unchanged.");
+  }
+  function checkRealizationBeforeApply() {
+    if (!state.realizationReview || !remote.ready || remote.failed) return;
+    clearRealizationCheck();
+    var sha = state.realizationReview.request_sha256, canvasId = remote.canvasId;
+    if ($("realization-check-result")) {
+      $("realization-check-result").hidden = false;
+      $("realization-check-result").textContent = "Checking the stored revision against the current working state...";
+    }
+    if (remote.timer !== null) { clearTimeout(remote.timer); remote.timer = null; queueSave(); }
+    else if (hasUnsavedChanges()) queueSave();
+    Promise.resolve(remote.queue).then(function () {
+      if (remote.failed || remote.canvasId !== canvasId) throw new Error("Working canvas did not save safely.");
+      return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(canvasId) + "/realization/check", {
+        method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({request_sha256: sha})
+      }).then(apiJson);
+    }).then(function (payload) {
+      if (remote.canvasId === canvasId) renderRealizationCheck(payload);
+    }).catch(function (error) {
+      renderRealizationCheck({
+        ok: false, errors: error.errors && error.errors.length ? error.errors : [{
+          code: error.code || "CHECK_UNAVAILABLE", message: error.message
+        }]
+      }, "The check could not be completed. Nothing was changed; the review is still available.");
+    });
+  }
   function applyRealizationProjection(projection, openGraph) {
+    clearRealizationCheck();
     state.realization = projection.candidate;
     state.realizationStale = projection.status === "stale";
     state.realizationReview = projection.review || null;
@@ -1310,7 +1425,8 @@
       : projection.status === "awaiting_host_agent"
       ? "Awaiting the coding agent. No concrete story material has been accepted."
       : projection.status === "stale"
-      ? "This concrete proposal is stale: " + changedSourcesText(projection.changed_sources) + " changed since it was developed."
+      ? "This concrete proposal is stale: " + changedSourcesText(projection.changed_sources) +
+        " changed since it was developed. Prepare a new revision or ask your coding agent to redo the request; the review is retained."
       : projection.status === "ready"
       ? "Working concrete story proposal ready. Not accepted."
       : "Develop concrete characters, locations, plots or events from the architecture.";
@@ -1351,6 +1467,7 @@
     return payload;
   }
   function requestRealization(instruction) {
+    clearRealizationCheck();
     if (!remote.ready || remote.failed) { status("Save your working canvas before generating."); return; }
     if (!$("scene-panel").hidden) captureScene();
     if (remote.timer !== null) { clearTimeout(remote.timer); remote.timer = null; queueSave(); }
@@ -1383,6 +1500,7 @@
     });
   }
   function submitRealization() {
+    clearRealizationCheck();
     var payload;
     try { payload = JSON.parse($("realization-response").value); }
     catch (error) { $("realization-status").textContent = "Paste valid HostAgentResponse JSON."; return; }
@@ -1401,6 +1519,7 @@
     });
   }
   function applyRealizationReview() {
+    clearRealizationCheck();
     if (!state.realizationReview || !remote.ready || remote.failed) return;
     var sha = state.realizationReview.request_sha256, canvasId = remote.canvasId;
     if (!$("scene-panel").hidden) captureScene();
@@ -1414,8 +1533,10 @@
       }).then(apiJson);
     }).then(function (projection) {
       if (remote.canvasId === canvasId) applyRealizationProjection(projection, true);
+      status("Working Story Realization applied. Accepted fiction and canon are unchanged.");
     }).catch(function (error) {
-      $("realization-status").textContent = "Working revision blocked: " + error.message;
+      renderApplyFailure(error);
+      $("realization-status").textContent = "Apply refused (" + (error.code || "APPLY_REFUSED") + "): " + error.message;
     });
   }
   function copyCandidate() {
@@ -1442,6 +1563,7 @@
     state.selectedPhase = null;
     state.candidatePositions = {}; state.selectedCandidate = null;
     state.realization = null; state.realizationReview = null; state.realizationStale = false;
+    state.realizationCheck = null; clearRealizationCheck();
     state.realizationPositions = {}; state.selectedRealization = null; state.writingOrigin = null;
     $("realization-creative-goal").value = "";
     $("realization-clear-goal").checked = false;
@@ -4186,6 +4308,7 @@
     requestRealization(instruction);
   });
   $("realization-complete").addEventListener("click", submitRealization);
+  $("realization-check").addEventListener("click", checkRealizationBeforeApply);
   $("realization-apply").addEventListener("click", applyRealizationReview);
   $("realization-copy").addEventListener("click", copyRealization);
   $("realization-inspect").addEventListener("click", inspectRealizationPurpose);

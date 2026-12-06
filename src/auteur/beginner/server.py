@@ -77,8 +77,9 @@ from .studio_architecture_inquiry import (
 )
 from .studio_mentor import complete_mentor, prepare_mentor, project_mentor
 from .studio_realization import (
-    apply_realization_review, complete_realization, prepare_realization, project_realization,
-    realization_proposal_source,
+    RealizationApplyConflict, apply_realization_review,
+    check_realization_application, complete_realization, prepare_realization,
+    project_realization, realization_proposal_source,
 )
 from .studio_projection import project_studio_graph
 from .studio_impact import preview_studio_impact
@@ -496,6 +497,13 @@ class _RequestHandler(BaseHTTPRequestHandler):
             self._send_json(error.status, {"error": error.message})
         elif isinstance(error, ValidationError):
             self._send_json(400, {"error": f"malformed command envelope: {error}"})
+        elif isinstance(error, RealizationApplyConflict):
+            payload = {"error": str(error), "code": error.code}
+            if error.errors:
+                payload["errors"] = error.errors
+            if error.changed_sources:
+                payload["changed_sources"] = error.changed_sources
+            self._send_json(409, payload)
         elif isinstance(error, BeginnerConcurrencyError):
             self._send_json(409, {"error": str(error)})
         elif isinstance(error, BeginnerWorkspaceError):
@@ -813,7 +821,7 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 self._send_json(200, canvas.model_dump(mode="json"))
                 return
             if (len(parts) == 7 and parts[:4] == ["api", "beginner", "studio", "canvases"]
-                    and parts[5] == "realization" and parts[6] in {"prepare", "host-agent-response", "apply"}):
+                    and parts[5] == "realization" and parts[6] in {"prepare", "host-agent-response", "apply", "check"}):
                 payload = self._read_json()
                 store = CanvasStore(self.project_root, parts[4])
                 try:
@@ -827,6 +835,10 @@ class _RequestHandler(BaseHTTPRequestHandler):
                             creative_goal=payload.get("creative_goal"),
                         )
                         self._send_json(202, result)
+                    elif parts[6] == "check":
+                        self._send_json(200, check_realization_application(
+                            store, payload.get("request_sha256")
+                        ))
                     elif parts[6] == "apply":
                         self._send_json(200, apply_realization_review(
                             store, payload.get("request_sha256")
@@ -835,6 +847,16 @@ class _RequestHandler(BaseHTTPRequestHandler):
                         self._send_json(200, complete_realization(store, payload))
                 except FileNotFoundError as exc:
                     raise BeginnerRequestError(404, "working canvas not found") from exc
+                except RealizationApplyConflict as exc:
+                    # Apply re-reads and re-checks authoritatively; attach the
+                    # advisory check's structured detail for the same refusal.
+                    detail = check_realization_application(store, payload.get("request_sha256"))
+                    body = {"error": str(exc), "code": exc.code}
+                    if detail.get("errors"):
+                        body["errors"] = detail["errors"]
+                    if detail.get("changed_sources"):
+                        body["changed_sources"] = detail["changed_sources"]
+                    self._send_json(409, body)
                 return
             if (len(parts) == 7 and parts[:4] == ["api", "beginner", "studio", "canvases"]
                     and parts[5] == "mentor" and parts[6] in {"prepare", "host-agent-response"}):
