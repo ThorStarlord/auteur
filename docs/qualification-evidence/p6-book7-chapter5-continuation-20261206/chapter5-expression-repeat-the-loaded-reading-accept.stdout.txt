@@ -1,0 +1,45 @@
+{
+  "candidate_id": "repeat-the-loaded-reading:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "repeat-the-loaded-reading",
+    "revision": 1,
+    "content_hash": "sha256:9433129caa0ccb4a969149f443c052cb98727f3d3128efd1f1fb2285e6921b20",
+    "path": "chapters\\05\\scenes\\repeat-the-loaded-reading.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:23ffc25ce16cd90bf99e0c0ebcee8406b710f79920ee095a61285a6b98c7d8e9"
+  },
+  "expression_constraints": {
+    "pov": "Davin",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "Make the repeated pressure-phase difference legible without claiming its mechanical cause.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:1a3f9ea53d7bc6acdf37353866161ae8f4aa3e44b4710232d3bd88c34ad15ab5",
+  "generated_at": "2026-12-06T17:39:48.596545+00:00",
+  "accepted_at": "2026-12-06T17:40:57.414792+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

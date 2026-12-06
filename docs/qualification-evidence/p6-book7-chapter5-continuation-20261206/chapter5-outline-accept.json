@@ -1,0 +1,15 @@
+{
+  "source_head": "00e1213cfb07070f4dfc84ebfa6f18b66af7fe14",
+  "argv": [
+    "state",
+    "accept",
+    "chapters/05/outline.yaml",
+    "--type",
+    "chapter_outline"
+  ],
+  "returncode": 0,
+  "stdout_bytes": 0,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_bytes": 246,
+  "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+}

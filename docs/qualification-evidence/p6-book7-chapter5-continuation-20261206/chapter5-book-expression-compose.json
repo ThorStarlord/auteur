@@ -1,0 +1,23 @@
+{
+  "source_head": "00e1213cfb07070f4dfc84ebfa6f18b66af7fe14",
+  "argv": [
+    "expression",
+    "compose-book",
+    ".",
+    "--chapter",
+    "chapter_01",
+    "--chapter",
+    "chapter_02",
+    "--chapter",
+    "chapter_03",
+    "--chapter",
+    "chapter_04",
+    "--chapter",
+    "chapter_05"
+  ],
+  "returncode": 0,
+  "stdout_bytes": 25,
+  "stdout_sha256": "db4da1315b7d576b6ad326503fa6c8352e007bdd01f7c21588a814f46d707969",
+  "stderr_bytes": 246,
+  "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+}

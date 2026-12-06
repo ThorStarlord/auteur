@@ -1,6 +1,6 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-06 (M0/P1 closed; C9/P6 Books 3-7 exercised; Book 7 Chapters 1-4 accepted; workflow routes Chapter 5; M6 remains open)
+**Last reconciled:** 2026-12-06 (M0/P1 closed; C9/P6 Books 3-7 exercised; Book 7 Chapters 1-5 accepted; workflow routes Chapter 6; M6 remains open)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
 **Main reviewed for this reconciliation:** `005e8edc132a70408d1cb81759a9ca1e3c50072a` (PR #698 merge; current development baseline, not release qualification)
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
@@ -86,7 +86,9 @@ This advances C9/P6 with a substantive later-Book chain grounded in accepted his
 
 **Book proposal status projection repaired:** `auteur status --project` now reports the latest proposed Book Expression, current freshness, and manuscript candidate while keeping acceptance and assembly incomplete until Book-owner acceptance. It also preserves an older accepted Book as canonical when a newer proposal exists. The status/publication projection suite passed; the targeted workflow/status and read-only integrity slice passed 44 tests; Ruff and `git diff --check` passed. Actual source-bound status on Book 7 reports proposed revision 4, fresh candidate `book_v004.md`, `accepted: false`, and incomplete assembly. Windows pytest printed a shared temporary-pointer cleanup `PermissionError` after exit code 0. No full L3 or release qualification was run.
 
-**Next selected responsibility - continue Book 7 through Chapter 5:** use the accepted whole-story Structure and existing Chapter, Scene, Expression, and Book owners. Keep Book acceptance, completion, export, and Series import behind their respective lifecycle and evidence. Continue to the next warranted C1-C12 gap; do not treat the PR or this journey as mission completion.
+**P6/C9 - Book 7 continued through accepted Chapter 5:** The actual Cartographer prompt carried accepted summaries and arc advancement from Chapters 1-4. The Chapter 5 outline passed Cartographer validation and `state check` (0 errors, 9 warnings, 3 information findings); the outline, three Scene Realizations, three Scene Expressions, and Chapter Expression `chapter_05:expression_v001` were accepted through the existing owners. Host-agent prose records a repeatable 2 mm shift at the replaceable collar while the fixed datum remained stable; the cause and repair remain open. The Book owner composed fresh proposed `book_01:expression_v005` from Chapters 1-5. The updated status reports its freshness and candidate without claiming acceptance, and `auteur workflow next` routes to Chapter 6. The 31 changed or added project files are retained as an exact byte-verified delta from the Chapter 4 state in [P6 Book 7 Chapter 5 evidence](docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/journey.json). This disposable continuation does not establish C9/M5 or M6.
+
+**Next selected responsibility - continue Book 7 through Chapter 6:** use the accepted whole-story Structure and existing Chapter, Scene, Expression, and Book owners. Keep Book acceptance, completion, export, and Series import behind their respective lifecycle and evidence. Continue to the next warranted C1-C12 gap; do not treat the PR or this journey as mission completion.
 
 ## 2026-11-13 Working Book Architecture — targeted strategic reconciliation
 

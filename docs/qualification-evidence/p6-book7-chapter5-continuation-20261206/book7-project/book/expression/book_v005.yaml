@@ -1,0 +1,40 @@
+book_expression_id: book_01:expression_v005
+book_id: book_01
+revision: 5
+authority: derived
+lifecycle: proposed
+freshness: fresh
+chapters: &id001
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:73c7e6d5c56ba1a94c416d32a9aec3d3f7fcbc591b3c015762dc6d07e1bc0c9c
+  position: 1
+- chapter_id: chapter_02
+  chapter_expression_id: chapter_02:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:ab7bb47105bea1c137e6c227507a95cef5e55e7651a0e7f24684d28703347207
+  position: 2
+- chapter_id: chapter_03
+  chapter_expression_id: chapter_03:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:bc3e0a7dfcb97485730d85e3052f28e423fc560ddbf5c321b88af2a68d4a2cd2
+  position: 3
+- chapter_id: chapter_04
+  chapter_expression_id: chapter_04:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:920103a16f13505e8cc4f90efc387cd4e97c872f24f7c6b08751aa4ef7365acb
+  position: 4
+- chapter_id: chapter_05
+  chapter_expression_id: chapter_05:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:22499cb5bfe49c9a4f2946bf6e7de731a8741e19e346f8197c071f816cc50d38
+  position: 5
+book_owned_content:
+  title: ''
+  separator: '---'
+transformation:
+  id: expression.compose_book
+  version: 1
+dependencies: *id001
+created_at: '2026-12-06T17:43:35.783105+00:00'

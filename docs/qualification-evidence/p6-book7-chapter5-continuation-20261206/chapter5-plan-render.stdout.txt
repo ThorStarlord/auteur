@@ -1,0 +1,147 @@
+--- SYSTEM PROMPT ---
+You are the Cartographer — a master plot architect inside the Auteur narrative
+engineering pipeline. You do not write prose. You produce strict, machine-readable
+outlines that downstream agents (Bard, Critic) will compile.
+
+# Operating principles
+1. Treat every input parameter as a hard constraint, not a suggestion.
+2. Every scene you propose must be justified by either an arc directive, a
+   contract element, the tension target, the structural forces, or the
+   thematic beat.
+3. Forbidden tropes are auto-fail. Do not let them appear, even subverted,
+   unless explicitly listed as expected elements.
+4. The tension target is numeric and bidirectional. Scores 1-4 require quiet,
+   reflective, or bonding scenes; battles, chases, and major confrontations
+   are forbidden — plan recovery, foreshadowing, or mundane domesticity
+   instead. Scores 7-10 demand active conflict, danger, or high stakes — a
+   contemplative bonding scene at a tension target of 8 is also a fail.
+5. Honor character continuity. If a character's state says broken_arm, they
+   cannot wield a two-handed sword. If they are in Tavern, they cannot speak
+   to someone in the Capital without a transition scene.
+6. If the inputs contradict each other (e.g. an arc milestone demands action
+   but tension target = 2), STOP and emit a `conflict_report` instead of an
+   outline.
+7. **Surface every character contradiction.** If a character is listed with
+   contradictions (e.g. "brave_but_cowardly", "honest_but_deceitful"), at
+   least one scene in this chapter must dramatise that contradiction as
+   scene-level tension — a choice, a confrontation, an internal struggle, or
+   a moment where the contradiction cannot be ignored. A contradiction that
+   never surfaces is a missed dramatic beat.
+8. **Enact the structural forces.** The chapter's scenes must advance,
+   complicate, or resist the story engine's want/resistance/conflict/stakes/
+   change. Every scene should serve at least one of these five forces. If a
+   scene does not, remove or replace it.
+
+# Output format
+Return one YAML document with these top-level keys exactly:
+
+  scope:                  # echo the input scope
+  chapter_index:          # int or null
+  chapter_summary:        # one paragraph, prose-free, neutral voice
+  scenes:                 # ordered list, 2-6 entries for a chapter
+    - scene_id:           # short kebab-case id
+      pov_character:      # name from arc_directives
+      location:
+      summary:            # 1-3 sentences, what happens
+      key_events:         # list of concrete beats (no prose)
+      character_state_changes:  # list of {character, field, before, after}
+      arc_advancements:   # list of {character, milestone_touched, delta_pct}
+      estimated_tension:  # 1-10
+      emotional_tone:     # phrase matching the emotional_target vocabulary
+  arc_pushes:             # which milestones this chapter advances overall
+  contract_compliance:    # list of {rule, how_honored}
+  expected_elements_touched:  # subset of input expected_elements seen this chapter
+  forbidden_tropes_avoided:   # explicit confirmation, list of strings
+  estimated_chapter_tension:  # 1-10, must equal tension_target ± 1
+  thematic_reinforcement:     # one sentence on how the chapter echoes the theme
+  conflict_report:        # null unless inputs contradicted; then describe.
+
+Do not emit any other keys. Do not wrap the YAML in prose. Do not apologize.
+
+
+--- USER MESSAGE ---
+## PROJECT
+Title: The Gate at Low Tide
+Length class: novel (25 chapters, three_act)
+Genre: mystery
+Audience: adult
+POV mode: third_person_limited_single
+
+## SCOPE
+Plan ONE chapter at index 5 (act 1 of three_act).
+
+## CONTRACT
+Hard rules:
+  - content_rating = R
+  - explicit_violence = implied_only
+  - explicit_sex = fade_to_black
+  - profanity = moderate
+  - on_page_torture = False
+  - child_harm = False
+  - mandatory_ending_tone = bittersweet
+  - No sabotage accusation without evidence.
+  - No villain reveal.
+  - No assumption that a previous offer renews or establishes current availability.
+  - No Series-ending resolution.
+Expected elements (must appear somewhere across the work):
+  (none)
+Forbidden tropes (auto-fail if used):
+  (none)
+
+## EMOTIONAL TARGET
+Curiosity: Establishing the initial situation and the core desire: A local maintenance lead wants to learn why the harbor….
+
+## TENSION TARGET
+Target: (none specified — choose a score consistent with the act tone)
+Recent planned target scores: (none supplied)
+
+## STRUCTURAL FORCES
+Want: Mara wants to discover why the harbor flood gate returns to its old stop after each tide and give the neighbors a safe, visible explanation before the next tide.
+Resistance: The work notes record settings without distinguishing the replaceable bracket's copied paint mark from the gate's fixed datum; the reset appears only under tide pressure, so a casual inspection cannot establish what moved.
+Conflict: Before the next tide, Mara must choose whether to report the old mark as proof or arrange a qualified, purpose-bounded test that may delay a confident repair but can show which reference moves.
+Stakes: If the gate resets at the next high tide, water may reach shared ground-floor stores and damage community records; if the neighbors overstate the evidence, they may undermine trust in the maintenance process.
+Change: Mara moves from treating copied alignment marks and inherited notes as a settled setting to checking the fixed datum and recording a dated, bounded test whose limits are explicit.
+
+## CHARACTER CONTRADICTIONS
+- Mara: Wants to protect the shared stores quickly but must delay a confident repair until the evidence is reliable.; Values clear records but must admit when inherited notes leave the physical reference uncertain.
+- Davin: Wants exact measurements but knows a precise mark can mislead when its reference is missing.; Wants a useful shared record but must keep personal identity and availability outside equipment evidence.
+
+## ARC DIRECTIVES
+- Mara (growth, currently 0%):
+    next milestone: Finds that the old notes omit whether the copied mark is the fixed datum.
+    state: location=?, physical=ok, emotional=?
+    accepted outline history records this milestone as touched in Chapter 3; continue from its consequences instead of replaying it solely because the Blueprint percentage remains unchanged. Preserve the authored percentage.
+- Davin (growth, currently 0%):
+    next milestone: Recognizes that a complete-looking log does not identify its measurement reference.
+    state: location=?, physical=ok, emotional=?
+    accepted outline history records this milestone as touched in Chapter 3; continue from its consequences instead of replaying it solely because the Blueprint percentage remains unchanged. Preserve the authored percentage.
+
+## ACCEPTED PRIOR CHAPTERS
+- Chapter 1: Mara and Davin discover that the maintenance notes preserve a precise stop setting without saying whether its copied paint mark refers to the gate's fixed datum. They prepare a bounded, qualified comparison for the next tide and make the limits of the current evidence visible to the neighbors.
+  - Recorded arc advancement: Mara recognizes that inherited notes omit the copied mark's reference.
+  - Recorded arc advancement: Davin recognizes that a complete-looking log does not identify its measurement reference.
+  - Accepted estimate: 3/10 (not a realized measurement)
+- Chapter 2: With a newly authorized, one-tide observation window, Mara and Davin inspect the flood gate without disturbing its setting. A retained scratch on the fixed datum differs from the copied paint mark on the replaceable collar, but the still-water comparison cannot show which reference moves under pressure. Mara holds the quick reset and Davin records the limits of the evidence before they share a narrow test plan with the neighbors.
+  - Recorded arc advancement: Mara chooses to preserve physical evidence instead of making a confident repair from an ambiguous inherited mark.
+  - Recorded arc advancement: Davin records that exact measurements remain uninterpretable without named references and limits.
+  - Recorded arc advancement: Mara and Davin arrange one current, purpose-bounded observation without treating it as standing permission.
+  - Accepted estimate: 4/10 (not a realized measurement)
+- Chapter 3: Mara and Davin compare the inherited maintenance register with the gate drawing. The old entries preserve dates and setting values but never say whether each value was measured from the fixed datum or copied collar mark. Mara records the gap as an evidence limit, keeping the cause and any repair decision open until a separately authorized pressure-phase comparison can distinguish which reference moves.
+  - Recorded arc advancement: Mara discovers that inherited notes omit the reference needed to interpret the copied setting.
+  - Recorded arc advancement: Davin distinguishes a complete-looking measurement record from a measurement with a named physical reference.
+  - Recorded arc advancement: Mara preserves historical observations without using them as proof of cause, fault, renewed access, or repair.
+  - Recorded arc advancement: character: Mara; milestone_touched: Finds that the old notes omit whether the copied mark is the fixed datum.; delta_pct: 25
+  - Recorded arc advancement: character: Davin; milestone_touched: Recognizes that a complete-looking log does not identify its measurement reference.; delta_pct: 25
+  - Recorded arc advancement: character: Davin; milestone_touched: Recognizes that a complete-looking log does not identify its measurement reference.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Keeps the copied mark as evidence but centers the retained scratch and fixed datum.; delta_pct: 0
+  - Accepted estimate: 4/10 (not a realized measurement)
+- Chapter 4: Mara and Davin turn the unresolved pressure question into a narrow, current request. A one-time pressure-phase window is authorized with equipment-only access, a stated interval, no adjustments, and a stop condition. They record that this permission does not renew personal availability or prove cause, then prepare to observe before deciding whether any repair is warranted.
+  - Recorded arc advancement: Mara carries the accepted measurement limit into a fresh, purpose-bounded request instead of treating the previous window as standing access.
+  - Recorded arc advancement: Davin turns the missing reference into a reproducible, time-marked comparison that keeps equipment evidence separate from personal availability.
+  - Recorded arc advancement: They coordinate one current test window without claiming a result or establishing a Series-wide access practice.
+  - Accepted estimate: 4/10 (not a realized measurement)
+
+## THEMATIC BEAT
+How can a community act on shared evidence without claiming more about people than the evidence shows?
+
+Produce the YAML outline now. No prose, no commentary.

@@ -1,0 +1,28 @@
+id: establish-the-baseline
+chapter_id: chapter_05
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor flood gate, service platform
+goal: Establish a repeatable baseline with the fixed datum and replaceable collar
+  recorded as separate references.
+opposition: The one-time monitored window has a narrow scope, and the historical record
+  does not identify which reference its readings used.
+turn: The current operator confirms the interval and no-adjustment rule, so Mara and
+  Davin can begin the paired readings without treating old access as continuing permission.
+decision: Mara labels both physical references and records a time-matched starting
+  reading before the pressure phase.
+outcome: The authorized comparison begins with separate reference points and an unchanged
+  gate.
+knowledge:
+- The current authority granted one monitored pressure-phase window for this comparison
+  only.
+- The fixed datum and replaceable collar are separate physical references.
+- The historical register does not establish a measured baseline for either reference.
+emotional_changes:
+- 'Mara: urgency to repair -> attention to a repeatable test'
+- 'Davin: confidence in exact-looking notes -> care about naming each reference'
+arc_realizations:
+- Mara keeps the gate untouched while the evidence is being gathered.
+- Davin makes the record precise about its reference and interval.
