@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "analysis": "Two lenses fit the stated direction. The captured Fantasy Pack (fantasy@0.2.0) names capability_frontier, world_constraint, wonder, and the numerical_escalation warning; I consulted the specialist reference separately at sections 2 (Capability) and 3 (Mastery). It distinguishes capacity, repertoire, fluency, and judgment, and recommends making advancement legible through changed action. The specialist reference is not included automatically in the Studio packet. Neither source establishes reader preference or story quality.",
+  "recorded_observations": [],
+  "hypotheses": [
+    {
+      "id": "h1",
+      "title": "Situated sky-craft progression",
+      "description": "Keep Amaya's finite ferry objective as the generator. Let distinct sky conditions expose different limits: one current can be read, an overlap defeats the first interpretation, and later observation and judgment make a bounded crossing possible. This uses the Fantasy Pack's capability_frontier and world_constraint lenses with the specialist distinction between repertoire and judgment; the gained capability changes which action is feasible instead of merely increasing force. A local encounter or ordinary pleasure can remain worthwhile without becoming a clue. Iru's mapping goal remains independently worthwhile. Tradeoff: the progression may feel quieter than public victory, so each change needs a perceptible consequence.",
+      "divergence_axis": "causal_engine"
+    },
+    {
+      "id": "h2",
+      "title": "Public comparative trial (currently no fit)",
+      "description": "A voluntary trial could make technique visible, give Amaya peers to learn from, and make recognition or ranking a source of pleasure. The Fantasy Pack includes competitive_mastery and a tournament_function revision lens, so this is a legitimate available construction. In this Story Vision, however, neither public recognition nor a contest is desired; adding one would shift the governing question toward comparative standing and may turn Iru into a rival even though his goal is independent. The specialist reference does not require ranks for progression. Treat this route as no-fit unless the author changes the desired experience to include competitive recognition.",
+      "divergence_axis": "character_agency"
+    }
+  ],
+  "uncertainties": [
+    "The exact safety conditions for a three-current signal and the ferry crew's role remain unestablished; the working candidate leaves them open.",
+    "This is an agent-authored working comparison, not human usability evidence, audience evidence, or accepted story meaning."
+  ],
+  "authority": "noncanonical_inquiry",
+  "baseline_candidate_request_sha256": "e05faa6c4b7909fb7302ef3cb276b04a732b9cf034a7ca282a9f8f388793b98e",
+  "review_request_sha256": null,
+  "inquiry_target": "current",
+  "intent": {
+    "anchors": [
+      {
+        "authority": "working_noncanonical",
+        "field": "engine_design",
+        "fieldValue": {
+          "activation": "The ferry can travel at night only when the signaler reads the relevant moving currents and the crew can act on that signal.",
+          "continuation": "The Book closes with one route reopened; further destinations are possible but not required.",
+          "exhaustion_or_cost": "Repeating the same lesson with ever-larger currents would flatten mastery; the local route can complete the ambition.",
+          "purpose": "Make a desired local crossing generate situated demonstrations of growing perception and judgment.",
+          "role": "governing",
+          "state_change": "Amaya moves from reading one current to coordinating three; this changes which crossing she can guide."
+        },
+        "id": "sky_craft",
+        "kind": "node",
+        "recordedSupport": "{\"category\": \"engine\", \"engine_design\": {\"activation\": \"The ferry can travel at night only when the signaler reads the relevant moving currents and the crew can act on that signal.\", \"continuation\": \"The Book closes with one route reopened; further destinations are possible but not required.\", \"exhaustion_or_cost\": \"Repeating the same lesson with ever-larger currents would flatten mastery; the local route can complete the ambition.\", \"purpose\": \"Make a desired local crossing generate situated demonstrations of growing perception and judgment.\", \"role\": …",
+        "sourceRef": "nodes/1"
+      }
+    ],
+    "author_text": "Compare the stated craft-progression route with adding a public tournament or ranking to create visible success. Which conditions make each serve this finite Book, what does each gain and cost, and is the tournament a real fit for the stated desire or only a familiar genre option? Preserve Iru's independent goal, the local crossing, ordinary life around the route, and the unexplained wider sky. Offer a third route only if it changes the mechanism materially; do not select or canonize an alternative.",
+    "between": {
+      "relations": [],
+      "status": "not_applicable"
+    },
+    "canvas_id": "sky-signal",
+    "expected_candidate_request_sha256": "e05faa6c4b7909fb7302ef3cb276b04a732b9cf034a7ca282a9f8f388793b98e",
+    "operation": "explore",
+    "recorded_relations": [
+      {
+        "authority": "recorded",
+        "function": "enables",
+        "id": "craft_makes_crossing_possible",
+        "kind": "link",
+        "source": "sky_craft",
+        "sourceRef": "links/0",
+        "target": "ordinary_life"
+      },
+      {
+        "authority": "recorded",
+        "function": "supports",
+        "id": "craft_grounds_wonder",
+        "kind": "link",
+        "source": "sky_craft",
+        "sourceRef": "links/1",
+        "target": "wonder"
+      }
+    ],
+    "target": "current",
+    "version": 1
+  }
+}

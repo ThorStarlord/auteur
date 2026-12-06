@@ -103,12 +103,14 @@ def base_artifact() -> dict:
     }
 
 
-def make_store(tmp_path: Path, *, with_series: bool = True) -> CanvasStore:
+def make_store(
+    tmp_path: Path, *, with_series: bool = True,
+    vision: str = "A shared water commons; wonder and a long return.",
+) -> CanvasStore:
     store = CanvasStore(tmp_path, "book-canvas")
     store.create()
     store.apply("create-item", expected_revision=0, command_id="vision-created", payload={
-        "item": {"id": "story-vision", "kind": "note", "title": "Story Vision",
-                 "content": "A shared water commons; wonder and a long return."},
+        "item": {"id": "story-vision", "kind": "note", "title": "Story Vision", "content": vision},
         "position": {"x": 20, "y": 50}})
     store.apply("create-item", expected_revision=store.load().revision, command_id="book-two-source", payload={
         "item": {"id": "book-2-source", "kind": "note", "title": "Book 2 source",
@@ -481,11 +483,13 @@ def test_revision_lifecycle_leaves_series_canvas_intentions_and_accepted_state_u
 
 
 def test_fresh_process_recovers_the_applied_revision_and_its_identity(tmp_path):
-    store = make_store(tmp_path)
+    vision = "A shared water commons; wonder and a long return \U0001F9ED."
+    store = make_store(tmp_path, vision=vision)
     develop_book(store)
     sha_request = revise_engine(store)
     book_apply_review(store, 2, sha_request)
-    env = dict(os.environ, PYTHONPATH=str(SRC), PYTHONUTF8="1")
+    env = dict(os.environ, PYTHONPATH=str(SRC), PYTHONIOENCODING="cp1252")
+    env.pop("PYTHONUTF8", None)
     completed = subprocess.run(
         [sys.executable, "-m", "auteur.series.working_book_architecture", "--project", str(tmp_path),
          "--canvas", "book-canvas", "book-resume", "--book", "2"],
@@ -497,6 +501,7 @@ def test_fresh_process_recovers_the_applied_revision_and_its_identity(tmp_path):
     assert recovered["revision"]["applied_review"]["changed"] == ["eng-trust", "later-audit"]
     assert recovered["artifact"]["engines"][0]["text"].startswith("Reading rights are granted only")
     assert recovered["freshness"] == "ready"
+    assert recovered["packet"]["author_fixed_context"]["story_vision_excerpt"] == vision
 
 
 def test_working_application_never_promotes_an_element_to_authority(tmp_path):

@@ -1144,7 +1144,6 @@ def architecture_handoff(
         "show": f"{base} show",
         "resume": f"{base} resume",
         "guide": ARCHITECTURE_GUIDE,
-        "environment": "PYTHONUTF8=1",
     }
     revision = bool(request and request.settings.get("operation") == "revise")
     if status == "awaiting_host_agent":
@@ -1162,7 +1161,7 @@ def architecture_handoff(
             f"2. Write the complete candidate as ONE schema_version 2 JSON object, following the request's "
             f"instructions and {ARCHITECTURE_GUIDE}.\n"
             f"3. Submit it: {handoff['complete']}\n"
-            f"{outcome} Set PYTHONUTF8=1 first (PowerShell: $env:PYTHONUTF8 = '1')."
+            f"{outcome}"
         )
     if review and isinstance(review.get("request_sha256"), str):
         handoff["apply"] = f"{base} apply-review --request-sha256 {review['request_sha256']}"
@@ -2290,7 +2289,7 @@ def main(argv: list[str] | None = None) -> int:
         }
     elif args.action == "apply-review":
         outcome = _apply_review_cli(store, args.request_sha256)
-        print(json.dumps(outcome, indent=2, ensure_ascii=False))
+        print(json.dumps(outcome, indent=2, ensure_ascii=True))
         return 0 if outcome["application"]["result"] in {"applied", "already_applied"} else 1
     elif args.action == "keep-intention":
         directive = Path(args.directive_file).read_text(encoding="utf-8").strip()
@@ -2356,7 +2355,7 @@ def main(argv: list[str] | None = None) -> int:
         }
     else:
         result = project_architecture(store)
-    print(json.dumps(result, indent=2, ensure_ascii=False))
+    print(json.dumps(result, indent=2, ensure_ascii=True))
     return 0
 
 

@@ -1,0 +1,30 @@
+artifact_id: open-square
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:934ff1ca7594d421ab1446a6f2214beae2d4758b3bb3dbbe434157cf12126382
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_01
+  projected_hash: sha256:1b4552fc072d0972a10f2feb3167858246609417c17894e7949a43cda5ac54d0
+  full_content_hash: sha256:1ed3c64c318bb430c3a7459f587be9e9bdc228f66e0f6fce5c365932e37ec390
+  fields:
+  - chapters.chapter_01
+  revision: 2
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

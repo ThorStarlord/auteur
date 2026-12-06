@@ -9,6 +9,7 @@ from __future__ import annotations
 from datetime import datetime, timezone
 from enum import Enum
 from pathlib import Path
+from textwrap import shorten
 from typing import Self, TYPE_CHECKING
 import yaml
 from pydantic import BaseModel, Field, model_validator
@@ -460,24 +461,29 @@ def _generate_checkable_claims(text: str, claim_type: str) -> list[str]:
     text_lower = text.casefold().strip()
     if claim_type == "want":
         if text_lower.startswith("to "):
-            claims.append(f"protagonist achieves {text[3:]}")
+            claims.append(f"protagonist achieves {_bounded_excerpt(text[3:], 80)}")
         else:
-            claims.append(f"protagonist acts on desire: {text[:80]}")
+            claims.append(f"protagonist acts on desire: {_bounded_excerpt(text, 80)}")
     elif claim_type == "resistance":
         if " and " in text:
             parts = [p.strip() for p in text.split(" and ")]
             for p in parts[:2]:
-                claims.append(f"resistance from: {p[:60]}")
+                claims.append(f"resistance from: {_bounded_excerpt(p, 60)}")
         else:
-            claims.append(f"resistance manifests: {text[:80]}")
+            claims.append(f"resistance manifests: {_bounded_excerpt(text, 80)}")
     elif claim_type == "conflict":
-        claims.append(f"collision point emerges: {text[:80]}")
+        claims.append(f"collision point emerges: {_bounded_excerpt(text, 80)}")
     elif claim_type == "stakes":
         domain = "personal" if any(w in text_lower for w in ["life", "love", "soul", "family", "identity", "freedom"]) else "external"
-        claims.append(f"{domain} stakes are tested: {text[:80]}")
+        claims.append(f"{domain} stakes are tested: {_bounded_excerpt(text, 80)}")
     elif claim_type == "change":
-        claims.append(f"protagonist undergoes transformation: {text[:80]}")
+        claims.append(f"protagonist undergoes transformation: {_bounded_excerpt(text, 80)}")
     return claims
+
+
+def _bounded_excerpt(text: str, limit: int) -> str:
+    """Keep generated Blueprint context bounded without cutting off a word."""
+    return shorten(text, width=limit, placeholder="\u2026")
 
 
 def _populate_thread_claims(thread: StoryThread, genre_label: str) -> StoryThread:
@@ -868,17 +874,26 @@ def compile_to_blueprint(identity: StoryIdentity) -> StoryBlueprint:
             ActTone(
                 act_index=1,
                 label="Setup",
-                tone=f"{act_1_emotion.capitalize()}: Establishing the initial situation and the core desire: {identity.central_engine.want[:60]}.",
+                tone=(
+                    f"{act_1_emotion.capitalize()}: Establishing the initial situation and the core desire: "
+                    f"{_bounded_excerpt(identity.central_engine.want, 60)}."
+                ),
             ),
             ActTone(
                 act_index=2,
                 label="Confrontation",
-                tone=f"{act_2_emotion.capitalize()}: Rising conflict driven by the core resistance: {identity.central_engine.resistance[:60]}.",
+                tone=(
+                    f"{act_2_emotion.capitalize()}: Rising conflict driven by the core resistance: "
+                    f"{_bounded_excerpt(identity.central_engine.resistance, 60)}."
+                ),
             ),
             ActTone(
                 act_index=3,
                 label="Resolution",
-                tone=f"{act_3_emotion.capitalize()}: The final confrontation, high stakes, and the ultimate transformation: {identity.central_engine.change[:60]}.",
+                tone=(
+                    f"{act_3_emotion.capitalize()}: The final confrontation, high stakes, and the ultimate transformation: "
+                    f"{_bounded_excerpt(identity.central_engine.change, 60)}."
+                ),
             ),
         ],
     )
@@ -898,11 +913,15 @@ def compile_to_blueprint(identity: StoryIdentity) -> StoryBlueprint:
     theme_question = (
         identity.open_questions[0]
         if identity.open_questions
-        else f"What is the true cost of pursuing {identity.central_engine.want[:30]}?"
+        else f"What is the true cost of pursuing {_bounded_excerpt(identity.central_engine.want, 30)}?"
     )
     theme = ThematicCore(
         central_question=theme_question,
-        thesis=f"The pursuit of {identity.central_engine.want[:30]} leads to {identity.central_engine.conflict[:30]}, resulting in {identity.central_engine.change[:30]}.",
+        thesis=(
+            f"The pursuit of {_bounded_excerpt(identity.central_engine.want, 30)} leads to "
+            f"{_bounded_excerpt(identity.central_engine.conflict, 30)}, resulting in "
+            f"{_bounded_excerpt(identity.central_engine.change, 30)}."
+        ),
         motifs=motifs,
     )
 

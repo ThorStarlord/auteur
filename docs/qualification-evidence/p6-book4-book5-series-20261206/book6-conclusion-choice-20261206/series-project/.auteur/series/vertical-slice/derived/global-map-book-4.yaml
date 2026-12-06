@@ -1,0 +1,473 @@
+snapshot_id: global-map-book-4
+planning_book_number: 4
+source_revisions:
+- artifact_id: series-direction
+  revision: 1
+- artifact_id: book-1-direction
+  revision: 1
+- artifact_id: book-2-direction
+  revision: 1
+- artifact_id: book-3-direction
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+current_state_evidence:
+  resident volunteer offer.repair_interval:
+    key: resident volunteer offer.repair_interval
+    current_value: confirmed open
+    current_fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-offer-remains
+    superseded_fact_ids: []
+  Ren witness role.scope:
+    key: Ren witness role.scope
+    current_value: record checks when asked
+    current_fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-witness-bounded
+    superseded_fact_ids: []
+  shared-building rota.post_repair_renewal:
+    key: shared-building rota.post_repair_renewal
+    current_value: unresolved
+    current_fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-post-repair-renewal-open
+    superseded_fact_ids: []
+entries:
+- entry_id: fair_local_mystery
+  kind: commitment
+  summary: Every Book resolves its central local mystery through evidence available
+    in the story, without making consensual care a villainous act.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  disposition: active
+  currentness: historical
+  is_current_constraint: false
+  commitment_ids: []
+  fact_ref: null
+  subject: null
+  attribute: null
+  before: null
+  after: null
+  book_number: null
+- entry_id: permission_current_only
+  kind: commitment
+  summary: Access given for care remains bounded by the named person, purpose, and
+    interval; an end date does not renew itself.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  disposition: active
+  currentness: historical
+  is_current_constraint: false
+  commitment_ids: []
+  fact_ref: null
+  subject: null
+  attribute: null
+  before: null
+  after: null
+  book_number: null
+- entry_id: resident_controlled_practice
+  kind: commitment
+  summary: Shared practices preserve the affected resident's choice and keep private
+    details out of public display.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  disposition: active
+  currentness: historical
+  is_current_constraint: false
+  commitment_ids: []
+  fact_ref: null
+  subject: null
+  attribute: null
+  before: null
+  after: null
+  book_number: null
+- entry_id: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains
+  kind: fact
+  summary: resident volunteer offer.repair_interval is confirmed open.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-offer-remains
+  disposition: active
+  currentness: current
+  is_current_constraint: true
+  commitment_ids:
+  - fair_local_mystery
+  - permission_current_only
+  - resident_controlled_practice
+  fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-offer-remains
+  subject: resident volunteer offer
+  attribute: repair_interval
+  before: null
+  after: confirmed open
+  book_number: 3
+- entry_id: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded
+  kind: fact
+  summary: Ren witness role.scope is record checks when asked.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-witness-bounded
+  disposition: active
+  currentness: current
+  is_current_constraint: true
+  commitment_ids:
+  - fair_local_mystery
+  - permission_current_only
+  - resident_controlled_practice
+  fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-witness-bounded
+  subject: Ren witness role
+  attribute: scope
+  before: null
+  after: record checks when asked
+  book_number: 3
+- entry_id: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open
+  kind: fact
+  summary: shared-building rota.post_repair_renewal is unresolved.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-post-repair-renewal-open
+  disposition: active
+  currentness: current
+  is_current_constraint: true
+  commitment_ids:
+  - fair_local_mystery
+  - permission_current_only
+  - resident_controlled_practice
+  fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-post-repair-renewal-open
+  subject: shared-building rota
+  attribute: post_repair_renewal
+  before: null
+  after: unresolved
+  book_number: 3
+historical_fact_refs:
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+  fact_id: book3-offer-remains
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+  fact_id: book3-witness-bounded
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+  fact_id: book3-post-repair-renewal-open
+relations:
+- kind: pressure_group
+  relation_id: pressure-group-fair_local_mystery
+  origin: DETERMINISTIC_DERIVATION
+  target_commitment_or_pressure_ref:
+    artifact_id: series-direction
+    revision: 1
+    commitment_id: fair_local_mystery
+  members:
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-offer-remains
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-witness-bounded
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-post-repair-renewal-open
+    role: current_constraint
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-offer-remains
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-witness-bounded
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-post-repair-renewal-open
+  source_revision_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+  rule_version: archive-of-lies-v1
+  disposition: active
+- kind: pressure_group
+  relation_id: pressure-group-permission_current_only
+  origin: DETERMINISTIC_DERIVATION
+  target_commitment_or_pressure_ref:
+    artifact_id: series-direction
+    revision: 1
+    commitment_id: permission_current_only
+  members:
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-offer-remains
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-witness-bounded
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-post-repair-renewal-open
+    role: current_constraint
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-offer-remains
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-witness-bounded
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-post-repair-renewal-open
+  source_revision_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+  rule_version: archive-of-lies-v1
+  disposition: active
+- kind: pressure_group
+  relation_id: pressure-group-resident_controlled_practice
+  origin: DETERMINISTIC_DERIVATION
+  target_commitment_or_pressure_ref:
+    artifact_id: series-direction
+    revision: 1
+    commitment_id: resident_controlled_practice
+  members:
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-offer-remains
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-witness-bounded
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-post-repair-renewal-open
+    role: current_constraint
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-offer-remains
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-witness-bounded
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-post-repair-renewal-open
+  source_revision_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+  rule_version: archive-of-lies-v1
+  disposition: active
+pressure_groups:
+- kind: pressure_group
+  relation_id: pressure-group-fair_local_mystery
+  origin: DETERMINISTIC_DERIVATION
+  target_commitment_or_pressure_ref:
+    artifact_id: series-direction
+    revision: 1
+    commitment_id: fair_local_mystery
+  members:
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-offer-remains
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-witness-bounded
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-post-repair-renewal-open
+    role: current_constraint
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-offer-remains
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-witness-bounded
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-post-repair-renewal-open
+  source_revision_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+  rule_version: archive-of-lies-v1
+  disposition: active
+- kind: pressure_group
+  relation_id: pressure-group-permission_current_only
+  origin: DETERMINISTIC_DERIVATION
+  target_commitment_or_pressure_ref:
+    artifact_id: series-direction
+    revision: 1
+    commitment_id: permission_current_only
+  members:
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-offer-remains
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-witness-bounded
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-post-repair-renewal-open
+    role: current_constraint
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-offer-remains
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-witness-bounded
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-post-repair-renewal-open
+  source_revision_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+  rule_version: archive-of-lies-v1
+  disposition: active
+- kind: pressure_group
+  relation_id: pressure-group-resident_controlled_practice
+  origin: DETERMINISTIC_DERIVATION
+  target_commitment_or_pressure_ref:
+    artifact_id: series-direction
+    revision: 1
+    commitment_id: resident_controlled_practice
+  members:
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-offer-remains
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-witness-bounded
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+      revision: 1
+      fact_id: book3-post-repair-renewal-open
+    role: current_constraint
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-offer-remains
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-witness-bounded
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-post-repair-renewal-open
+  source_revision_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+  rule_version: archive-of-lies-v1
+  disposition: active
+currentness:
+  realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains: active
+  realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded: active
+  realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open: active
+derivation_version: global-map-v1
+source_fingerprint: 20cd3def61d829eac7a079e09d17ae810ae68ead4bd00f5f62e2d0ed30d45feb
+freshness: fresh
+semantic_impact: clear

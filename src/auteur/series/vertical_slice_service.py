@@ -4,6 +4,7 @@ from datetime import datetime, timezone
 import hashlib
 import json
 from pathlib import Path
+import re
 from typing import Iterable, Literal
 from uuid import uuid4
 
@@ -38,6 +39,8 @@ from auteur.series.vertical_slice_models import (
     CommitmentRef,
     GlobalMapEntry,
     GlobalMapSnapshot,
+    ImportedArtifactProvenance,
+    ImportedBookExpressionSourceReceipt,
     MapCurrentStateEvidence,
     PressureGroupMember,
     PressureGroupRelation,
@@ -257,13 +260,34 @@ class SeriesVerticalSliceService:
     def current_accepted_book_expression_ref(
         self, book_number: int
     ) -> AcceptedBookExpressionRef:
-        """Bind the current project Book Expression to an explicit Series number.
+        """Return the accepted Book source bound to an explicit Series number.
 
         BookAcceptanceStore has a project-local Book ID but no Series mapping.
-        The caller supplies that association through ``book_number``; this
-        method verifies the exact accepted pointer and immutable revision, not
-        the author's cross-project Series-to-Book mapping.
+        In-project data uses the caller's explicit ``book_number``; imported
+        data also carries its Series-owned receipt ID. Both paths verify the
+        accepted pointer and immutable revision rather than infer a mapping.
         """
+        if self.store.has_imported_book_expression_source_state(book_number):
+            imported = self.store.load_current_imported_book_expression_source(
+                book_number
+            )
+            if imported is None:
+                raise ValueError(
+                    "Imported Book Expression history has no current Series pointer"
+                )
+            imported_source = imported.source.model_copy(
+                update={"source_receipt_id": imported.receipt_id}
+            )
+            status = self._inspect_accepted_book_expression_source(
+                imported_source, realization_artifact_id=""
+            )
+            if status.currentness != "current":
+                raise ValueError(
+                    "The imported Book Expression pointer does not resolve to "
+                    "the current Series source"
+                )
+            return imported_source
+
         from auteur.expression.book_acceptance import BookAcceptanceStore
 
         acceptance_store = BookAcceptanceStore(self.store.project_root)
@@ -291,12 +315,341 @@ class SeriesVerticalSliceService:
             )
         return source
 
+    def import_accepted_book_expression_source(
+        self,
+        book_number: int,
+        *,
+        book_project: Path,
+        identity_candidate: Path,
+    ) -> ImportedBookExpressionSourceReceipt:
+        """Record a read-only reference to a separately accepted Book."""
+        from auteur.expression.book_acceptance import BookAcceptanceStore
+        from auteur.identity import StoryIdentity
+
+        series_root = self.store.project_root.resolve()
+        book_root = Path(book_project).expanduser().resolve()
+        if book_root == series_root:
+            raise ValueError(
+                "The Book project must be separate; use the current-project "
+                "Book Expression path for a Book in the Series project"
+            )
+        if not book_root.is_dir():
+            raise ValueError(f"Book project does not exist: {book_root}")
+
+        candidate_path = Path(identity_candidate).expanduser().resolve()
+        candidate_record_path = candidate_path.with_name(
+            candidate_path.name + ".source.json"
+        )
+        if not candidate_path.is_file() or not candidate_record_path.is_file():
+            raise ValueError(
+                "Identity candidate and its adjacent source record are required"
+            )
+        try:
+            candidate_bytes = candidate_path.read_bytes()
+            candidate_identity = StoryIdentity.from_yaml(candidate_path)
+            source_record = json.loads(
+                candidate_record_path.read_text(encoding="utf-8")
+            )
+        except (OSError, UnicodeError, ValueError, yaml.YAMLError) as error:
+            raise ValueError("Could not read the Identity candidate provenance") from error
+        if not isinstance(source_record, dict):
+            raise ValueError("Identity candidate source record must be an object")
+        candidate_hash = "sha256:" + hashlib.sha256(candidate_bytes).hexdigest()
+        if (
+            source_record.get("schema_version") != 1
+            or source_record.get("authority") != "candidate_noncanonical"
+            or source_record.get("candidate_path") != candidate_path.name
+            or source_record.get("candidate_sha256") != candidate_hash
+        ):
+            raise ValueError("Identity candidate does not match its source record")
+
+        accepted_series, series_metadata = self._accepted_series_source()
+        accepted_book, book_metadata = self._accepted_book_source(book_number)
+        book_direction_path = self.store.accepted_book_direction_path(book_number)
+        book_direction_status = self.store.artifact_store.status(
+            book_direction_path, "book_direction"
+        )
+        dependencies = book_metadata.dependencies
+        series_dependency = dependencies[0] if len(dependencies) == 1 else None
+        if (
+            book_direction_status.health != "valid"
+            or book_direction_status.freshness != "fresh"
+            or accepted_series is None
+            or accepted_book.direction.book_number != book_number
+            or series_dependency is None
+            or series_dependency.artifact_id != series_metadata.artifact_id
+            or series_dependency.revision != series_metadata.revision
+            or series_dependency.full_content_hash != series_metadata.content_hash
+            or candidate_identity != accepted_book.direction.identity
+        ):
+            raise ValueError(
+                f"Accepted Book {book_number} Direction is not current against "
+                "the accepted Series Direction"
+            )
+
+        candidate_source = source_record.get("source")
+        series_source = (
+            candidate_source.get("series_direction")
+            if isinstance(candidate_source, dict)
+            else None
+        )
+        if (
+            not isinstance(candidate_source, dict)
+            or candidate_source.get("artifact_id") != book_metadata.artifact_id
+            or candidate_source.get("artifact_type") != "book_direction"
+            or candidate_source.get("revision") != book_metadata.revision
+            or candidate_source.get("content_hash") != book_metadata.content_hash
+            or not isinstance(series_source, dict)
+            or series_source.get("artifact_id") != series_metadata.artifact_id
+            or series_source.get("revision") != series_metadata.revision
+            or series_source.get("content_hash") != series_metadata.content_hash
+        ):
+            raise ValueError(
+                "Identity candidate provenance does not match the current "
+                "accepted Book and Series Directions"
+            )
+
+        accepted_identity_path = book_root / "story_identity.yaml"
+        try:
+            accepted_identity_bytes = accepted_identity_path.read_bytes()
+            accepted_identity = StoryIdentity.from_yaml(accepted_identity_path)
+        except (OSError, UnicodeError, ValueError, yaml.YAMLError) as error:
+            raise ValueError(
+                "Book project has no readable accepted Story Identity"
+            ) from error
+        accepted_identity_hash = "sha256:" + hashlib.sha256(
+            accepted_identity_bytes
+        ).hexdigest()
+        if (
+            candidate_identity != accepted_identity
+            or accepted_identity_hash != candidate_hash
+        ):
+            raise ValueError(
+                "Book project's accepted Story Identity does not exactly match "
+                "the Identity candidate"
+            )
+
+        pointer_store = BookAcceptanceStore(book_root)
+        try:
+            pointer = pointer_store.load_accepted_book_pointer()
+            if not isinstance(pointer, dict):
+                raise ValueError("No reconciliation-accepted Book pointer exists")
+            book_id = pointer.get("book_id")
+            acceptance_id = pointer.get("acceptance_id")
+            revision_number = pointer.get("current_revision")
+            if (
+                not isinstance(book_id, str)
+                or re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", book_id) is None
+                or not isinstance(acceptance_id, str)
+                or re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", acceptance_id) is None
+                or not isinstance(revision_number, int)
+                or isinstance(revision_number, bool)
+                or revision_number < 1
+            ):
+                raise ValueError("Invalid accepted Book pointer identity")
+            revision = pointer_store.load_accepted_book_revision(
+                book_id, revision_number
+            )
+            acceptance = pointer_store.load_book_acceptance(acceptance_id)
+        except (OSError, UnicodeError, yaml.YAMLError, KeyError, TypeError) as error:
+            raise ValueError("The accepted Book Expression source is unavailable") from error
+
+        if not isinstance(revision, dict) or not isinstance(acceptance, dict):
+            raise ValueError(
+                "Book acceptance pointer, immutable revision, and acceptance "
+                "record do not agree"
+            )
+
+        expression_id = pointer.get("accepted_book_expression_id")
+        content_hash = pointer.get("content_hash")
+        pointer_id = pointer.get("pointer_id")
+        pointer_transition = acceptance.get("pointer_transition")
+        expected_target = pointer_store.accepted_book_revision_path(
+            book_id, revision_number
+        ).name
+        history = pointer.get("history")
+        current_history_entry = (
+            next(
+                (
+                    entry
+                    for entry in history
+                    if isinstance(entry, dict)
+                    and entry.get("revision") == revision_number
+                    and entry.get("accepted_book_expression_id") == expression_id
+                    and entry.get("acceptance_id") == acceptance_id
+                    and entry.get("content_hash") == content_hash
+                ),
+                None,
+            )
+            if isinstance(history, list)
+            else None
+        )
+        if (
+            pointer.get("target") != expected_target
+            or not isinstance(expression_id, str)
+            or not expression_id
+            or not isinstance(content_hash, str)
+            or len(content_hash) != 71
+            or not content_hash.startswith("sha256:")
+            or revision.get("book_expression_id") != expression_id
+            or revision.get("book_id") != book_id
+            or revision.get("revision") != revision_number
+            or revision.get("authority") != "accepted"
+            or revision.get("lifecycle") != "accepted"
+            or revision.get("role") != "book_expression"
+            or revision.get("canonical") is not True
+            or revision.get("content_hash") != content_hash
+            or acceptance.get("artifact_type") != "book_reconciliation_acceptance"
+            or acceptance.get("acceptance_id") != acceptance_id
+            or acceptance.get("authority") != "decision"
+            or acceptance.get("lifecycle") != "decided"
+            or acceptance.get("accepted_book_expression_id") != expression_id
+            or acceptance.get("accepted_book_revision") != revision_number
+            or not isinstance(pointer_id, str)
+            or not isinstance(pointer_transition, dict)
+            or pointer_transition.get("current_pointer_id") != pointer_id
+            or pointer_transition.get("current_pointer_target") != revision_number
+            or current_history_entry is None
+        ):
+            raise ValueError(
+                "Book acceptance pointer, immutable revision, and acceptance "
+                "record do not agree"
+            )
+
+        source = AcceptedBookExpressionRef(
+            book_number=book_number,
+            book_id=book_id,
+            revision=revision_number,
+            expression_id=expression_id,
+            acceptance_id=acceptance_id,
+            content_hash=content_hash,
+        )
+        book_direction_source = ImportedArtifactProvenance(
+            artifact_id=book_metadata.artifact_id,
+            artifact_type="book_direction",
+            revision=book_metadata.revision,
+            content_hash=book_metadata.content_hash,
+        )
+        series_direction_source = ImportedArtifactProvenance(
+            artifact_id=series_metadata.artifact_id,
+            artifact_type="series_direction",
+            revision=series_metadata.revision,
+            content_hash=series_metadata.content_hash,
+        )
+        receipt_payload = {
+            "source": source.model_dump(mode="json"),
+            "identity_candidate_filename": candidate_path.name,
+            "identity_candidate_sha256": candidate_hash,
+            "accepted_identity_sha256": accepted_identity_hash,
+            "book_direction_source": book_direction_source.model_dump(mode="json"),
+            "series_direction_source": series_direction_source.model_dump(mode="json"),
+        }
+        receipt_fingerprint = hashlib.sha256(
+            json.dumps(receipt_payload, sort_keys=True, separators=(",", ":")).encode(
+                "utf-8"
+            )
+        ).hexdigest()[:32]
+        receipt = ImportedBookExpressionSourceReceipt(
+            receipt_id=f"book-expression-source-{receipt_fingerprint}",
+            **receipt_payload,
+        )
+        self.store.save_imported_book_expression_source(receipt)
+        return receipt
+
+    def _imported_book_expression_direction_is_current(
+        self, receipt: ImportedBookExpressionSourceReceipt
+    ) -> bool:
+        book_number = receipt.source.book_number
+        book_metadata = self.load_book_direction_metadata(book_number)
+        series_metadata = self.load_series_direction_metadata()
+        if book_metadata is None or series_metadata is None:
+            return False
+        book_status = self.store.artifact_store.status(
+            self.store.accepted_book_direction_path(book_number),
+            "book_direction",
+        )
+        dependencies = book_metadata.dependencies
+        series_dependency = dependencies[0] if len(dependencies) == 1 else None
+        return (
+            book_status.health == "valid"
+            and book_status.freshness == "fresh"
+            and book_metadata.artifact_id
+            == receipt.book_direction_source.artifact_id
+            and book_metadata.revision == receipt.book_direction_source.revision
+            and book_metadata.content_hash
+            == receipt.book_direction_source.content_hash
+            and series_metadata.artifact_id
+            == receipt.series_direction_source.artifact_id
+            and series_metadata.revision == receipt.series_direction_source.revision
+            and series_metadata.content_hash
+            == receipt.series_direction_source.content_hash
+            and series_dependency is not None
+            and series_dependency.artifact_id == series_metadata.artifact_id
+            and series_dependency.revision == series_metadata.revision
+            and series_dependency.full_content_hash == series_metadata.content_hash
+        )
+
     def _inspect_accepted_book_expression_source(
         self,
         source: AcceptedBookExpressionRef,
         *,
         realization_artifact_id: str,
     ) -> AcceptedBookExpressionSourceStatus:
+        has_imported_state = self.store.has_imported_book_expression_source_state(
+            source.book_number
+        )
+        if has_imported_state and source.source_receipt_id is not None:
+            imported_receipts = (
+                self.store.load_imported_book_expression_source_receipts(
+                    source.book_number
+                )
+            )
+            source_without_receipt = source.model_copy(
+                update={"source_receipt_id": None}
+            )
+            if source.source_receipt_id is None or not any(
+                receipt.receipt_id == source.source_receipt_id
+                and receipt.source == source_without_receipt
+                for receipt in imported_receipts
+            ):
+                raise ValueError(
+                    "The Book Expression source does not match a Series-owned "
+                    "import receipt"
+                )
+            imported_current = self.store.load_current_imported_book_expression_source(
+                source.book_number
+            )
+            if imported_current is None:
+                currentness = "unavailable"
+            else:
+                currentness = (
+                    "current"
+                    if imported_current.receipt_id == source.source_receipt_id
+                    and imported_current.source == source_without_receipt
+                    and self._imported_book_expression_direction_is_current(
+                        imported_current
+                    )
+                    else "historical"
+                )
+            return AcceptedBookExpressionSourceStatus(
+                realization_artifact_id=realization_artifact_id,
+                source=source,
+                currentness=currentness,
+                current_expression_id=(
+                    None
+                    if imported_current is None
+                    else imported_current.source.expression_id
+                ),
+                current_revision=(
+                    None
+                    if imported_current is None
+                    else imported_current.source.revision
+                ),
+            )
+
+        if source.source_receipt_id is not None:
+            raise ValueError("The Series-owned Book Expression import receipt is missing")
+
         from auteur.expression.book_acceptance import BookAcceptanceStore
 
         acceptance_store = BookAcceptanceStore(self.store.project_root)
@@ -341,16 +694,38 @@ class SeriesVerticalSliceService:
         else:
             currentness = "historical"
 
+        current_expression_id = (
+            None if pointer is None else pointer.get("accepted_book_expression_id")
+        )
+        current_revision = (
+            None if pointer is None else pointer.get("current_revision")
+        )
+        if has_imported_state:
+            imported_current = self.store.load_current_imported_book_expression_source(
+                source.book_number
+            )
+            if imported_current is None:
+                currentness = "unavailable"
+                current_expression_id = None
+                current_revision = None
+            else:
+                currentness = (
+                    "current"
+                    if imported_current.source == source
+                    and self._imported_book_expression_direction_is_current(
+                        imported_current
+                    )
+                    else "historical"
+                )
+                current_expression_id = imported_current.source.expression_id
+                current_revision = imported_current.source.revision
+
         return AcceptedBookExpressionSourceStatus(
             realization_artifact_id=realization_artifact_id,
             source=source,
             currentness=currentness,
-            current_expression_id=(
-                None if pointer is None else pointer.get("accepted_book_expression_id")
-            ),
-            current_revision=(
-                None if pointer is None else pointer.get("current_revision")
-            ),
+            current_expression_id=current_expression_id,
+            current_revision=current_revision,
         )
 
     def _validate_current_book_expression_source(

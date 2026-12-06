@@ -1,0 +1,82 @@
+authority: derived
+lifecycle: evaluated
+role: reconciliation_comparison
+canonical: false
+comparison_id: book_comparison_366f7d0606a36d039f1b9010548af428
+source_recomposition_id: book_recomposition_book_publication_807ba20f5421dcb7
+source_recomposition_hash: sha256:c6792146c831f3d871e6d861e63462ea25e22e467ceadeaebe88b771ab21e9ee
+source_publication_id: book_publication_807ba20f5421dcb7
+external_manuscript:
+  path: C:\Users\Admin\AppData\Local\Temp\auteur-book4-after-repair-4a6i9d6z\book4-project\working\book-title-review.md
+  content_hash: sha256:861f894959a59b1610e27c17532c126d442b2f9be4108f9cae33744ef7892441
+  marker_contract_version: 1
+source_book_revision: 1
+source_book_hash: sha256:ff6270a8f4a6bf4d7412f4a282159dd832f0acd822a685967a8d26f2d36182ca
+chapter_sources:
+- chapter_id: chapter_01
+  accepted_expression_id: chapter_01:expression_v001
+  revision: 1
+  content_hash: sha256:b9be88ded5d0d0d51a665c658a8e754836fb9a481228551390067289cfdd79db
+book_owned_sources:
+- pointer_id: book_pointer_title_87aa5a1a62206b6c
+  accepted_revision_id: book_accepted_title_v001_91a9d2beacf1adab
+  owned_kind: title
+  content_hash: sha256:a2de214a2a9c35a6b61be7985e21227736155b9bf3461cafecb81a38382f0ad6
+summary:
+  exact_match: true
+  ready_for_review: true
+  ready_for_acceptance: true
+  ready_for_book_acceptance: true
+  residual_counts:
+    exact_match: 3
+    book_owned_residual: 0
+    chapter_owned_residual: 0
+    structural_residual: 0
+    marker_residual: 0
+    unresolved_residual: 0
+findings:
+- finding_id: finding_4b489c9d4a8e0be7c1a7cd31f1b4aa55
+  category: exact_match
+  external_span:
+    start_line: 1
+    end_line: 1
+  recomposed_span:
+    start_line: 1
+    end_line: 1
+  ownership_analysis:
+    marker: null
+    routing_target: title
+    confidence: certain
+  reason: title rendering identical
+  recommended_action: 'no action: recomposition and external manuscript agree'
+- finding_id: finding_6678abc6b72b0434ae428d9f89562c54
+  category: exact_match
+  external_span:
+    start_line: 0
+    end_line: 0
+  recomposed_span:
+    start_line: 0
+    end_line: 0
+  ownership_analysis:
+    marker: separator
+    routing_target: separator
+    confidence: certain
+  reason: separator identical
+  recommended_action: 'no action: recomposition and external manuscript agree'
+- finding_id: finding_d8b13a001ac8fb4c0b95a2a638458634
+  category: exact_match
+  external_span:
+    start_line: 3
+    end_line: 55
+  recomposed_span:
+    start_line: 3
+    end_line: 55
+  ownership_analysis:
+    marker: chapter_01
+    routing_target: chapter_01
+    confidence: certain
+  reason: Chapter chapter_01 prose identical
+  recommended_action: 'no action: recomposition and external manuscript agree'
+transformation:
+  id: expression.compare_book_recomposition
+  version: 1

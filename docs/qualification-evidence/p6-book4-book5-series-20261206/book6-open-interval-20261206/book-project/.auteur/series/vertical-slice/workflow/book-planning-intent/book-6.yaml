@@ -1,0 +1,17 @@
+book_number: 6
+intent: 'Develop Book 6 to close the current rota arc through a fair, evidence-based
+  local mystery: distinguish an uncovered open square from a separate later invitation
+  made by the resident. Use the interval-labeled count and its separately dated invitation,
+  the ended one-week offer and declined next interval, and the bounded date-check
+  role assigned to Ren; preserve anonymity, current-only permission, and no standing
+  duty.'
+relevance_refs:
+- artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+  revision: 1
+  fact_id: book5-window-labeled-count
+- artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+  revision: 1
+  fact_id: book5-anonymous-offer-window
+- artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+  revision: 1
+  fact_id: book5-ren-date-check-boundary

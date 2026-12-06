@@ -913,7 +913,7 @@ def main(argv: list[str] | None = None) -> int:
                 seen = book_element_evidence(store, args.book, args.element)
             except (ValueError, KeyError, OSError) as exc:
                 print(json.dumps({"result": "rejected", "error": f"Book {args.book}'s element cannot be read: {exc}"},
-                                 ensure_ascii=False, indent=2))
+                                 ensure_ascii=True, indent=2))
                 return 1
             intent["book_evidence"] = {"book_number": args.book, "element_id": args.element,
                                        "expected_book_request_sha256": seen["book_request_sha256"],
@@ -929,7 +929,7 @@ def main(argv: list[str] | None = None) -> int:
         result = complete_architecture_inquiry(store, response.model_dump())
     else:
         result = project_architecture_inquiry(store)
-    print(json.dumps(result, ensure_ascii=False, indent=2))
+    print(json.dumps(result, ensure_ascii=True, indent=2))
     return 0
 
 

@@ -1,0 +1,40 @@
+inspection_id: inspection_20261206055615655684
+artifact_type: book_edit_inspection
+authority: derived
+lifecycle: generated
+book_expression_id: book_01:expression_v001
+book_revision: 1
+book_content_hash: sha256:ff6270a8f4a6bf4d7412f4a282159dd832f0acd822a685967a8d26f2d36182ca
+external_manuscript:
+  path: C:\Users\Admin\AppData\Local\Temp\auteur-book4-after-repair-4a6i9d6z\book4-project\working\book-title-review.md
+  content_hash: sha256:861f894959a59b1610e27c17532c126d442b2f9be4108f9cae33744ef7892441
+marker_contract:
+  version: 1
+status: changed
+chapter_findings: []
+book_findings:
+- finding_id: book:title
+  owner: book_expression
+  target_id: book_01
+  classification: title_changed
+  source_revision: 1
+  source_hash: sha256:ff6270a8f4a6bf4d7412f4a282159dd832f0acd822a685967a8d26f2d36182ca
+  original_text: After the Repair
+  edited_text: The Open Square
+  recommended_proposal: book_title_change_proposal
+unresolved_findings: []
+provenance:
+  transformation:
+    id: expression.inspect_book_manuscript
+    version: 1
+  accepted_book: book_01:expression_v001
+  accepted_chapters:
+  - chapter_id: chapter_01
+    chapter_expression_id: chapter_01:expression_v001
+    accepted_revision: 1
+    content_hash: sha256:b9be88ded5d0d0d51a665c658a8e754836fb9a481228551390067289cfdd79db
+    position: 1
+  created_at: '2026-12-06T05:56:15.655768+00:00'
+freshness:
+  status: fresh
+  reasons: []

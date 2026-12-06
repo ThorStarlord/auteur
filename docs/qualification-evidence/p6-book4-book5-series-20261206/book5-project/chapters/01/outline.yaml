@@ -1,0 +1,57 @@
+﻿scope: chapter
+chapter_index: 1
+chapter_summary: The public rota's covered count appears to describe the next week, but Inez notices that the date strip has moved while the count marks have not.
+scenes:
+  - scene_id: count-without-window
+    pov_character: Inez Vale
+    location: building noticeboard
+    summary: Inez arrives before the next invitation day and finds two intervals counted as covered under a date strip for the coming week. The board gives the count no visible time window.
+    key_events:
+      - The count looks current, but its date strip points to the next interval.
+      - Nessa says she updated the strip after recording the prior week's count.
+      - Inez keeps the count visible while asking what period it describes.
+    character_state_changes: []
+    arc_advancements:
+      - character: Inez Vale
+        milestone_touched: Notices that the count lacks a time window before asking who offered help.
+        delta_pct: 20
+      - character: Nessa Flores
+        milestone_touched: Wants the board to look ready before the next invitation day.
+        delta_pct: 15
+    estimated_tension: 6
+    emotional_tone: Familiar routine turning uncertain
+  - scene_id: folded-strip
+    pov_character: Inez Vale
+    location: maintenance desk
+    summary: Inez and Nessa compare the date strip's folded edge with the count marks. Nessa remembers writing the total at the end of the prior week, then advancing the strip before the board was seen again.
+    key_events:
+      - The folded edge shows the strip was moved after the count was written.
+      - Nessa cannot say whether the count still describes the coming interval.
+      - Inez decides to verify dates and scope without seeking a resident's name.
+    character_state_changes: []
+    arc_advancements:
+      - character: Inez Vale
+        milestone_touched: Chooses to check the time boundary before asking for identity.
+        delta_pct: 15
+      - character: Nessa Flores
+        milestone_touched: Sees that the count and the strip may refer to different weeks.
+        delta_pct: 20
+    estimated_tension: 7
+    emotional_tone: Unease sharpening into a fair question
+arc_pushes:
+  - Inez shifts from reading a confident total as current to asking what interval it covers.
+  - Nessa sees that moving the strip can make a true count look like a new promise.
+contract_compliance:
+  - rule: The mystery is established through the mismatch between a count and its date window.
+    how_honored: The board shows two covered intervals under a strip that points ahead.
+  - rule: No resident identity or private reason is required to investigate the count.
+    how_honored: Inez limits the question to the period represented by the public marks.
+expected_elements_touched:
+  - The public count has no visible period label.
+  - The date strip advanced after the count was written.
+forbidden_tropes_avoided:
+  - A malicious actor secretly removes a volunteer.
+  - The mystery depends on identifying an anonymous resident.
+estimated_chapter_tension: 7
+thematic_reinforcement: A date strip can make a truthful count misleading when the count's interval is hidden.
+conflict_report: null

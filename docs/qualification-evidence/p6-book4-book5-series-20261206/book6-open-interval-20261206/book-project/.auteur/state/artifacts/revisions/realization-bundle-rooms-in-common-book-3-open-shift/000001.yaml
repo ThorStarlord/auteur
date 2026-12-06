@@ -1,0 +1,28 @@
+artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+artifact_type: accepted_realization_bundle
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:c4d71e111a448ca7a0fbee2142e81c766c9051783f444b489567e19d90b7527c
+dependencies:
+- artifact_id: book-3-direction
+  artifact_type: book_direction
+  path: .auteur\series\vertical-slice\accepted\book-3-direction.yaml
+  kind: semantic
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:7d836a952e9d4664b182db3f4d54b5d8cb319465e80de50057953aabb9eadf28
+  full_content_hash: sha256:7d836a952e9d4664b182db3f4d54b5d8cb319465e80de50057953aabb9eadf28
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-06T05:24:27.949843+00:00'
+accepted_by: author
+rationale: null

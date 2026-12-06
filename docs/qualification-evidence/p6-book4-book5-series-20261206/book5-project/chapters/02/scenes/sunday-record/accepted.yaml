@@ -1,0 +1,39 @@
+candidate_id: sunday-record:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: sunday-record
+  revision: 1
+  content_hash: sha256:995b2176de0ef53a327511e6d2cf0f61447c731ed3004354e6a7d43085e51753
+  path: chapters\02\scenes\sunday-record.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:3e57254e1e768fdd699b092cd4d979faf45e60fcef090e7da2e389e107aaaa93
+generated_at: '2026-12-06T06:23:16.822607+00:00'
+accepted_at: '2026-12-06T06:24:29.685581+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

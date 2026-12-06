@@ -1,0 +1,11 @@
+artifact_type: book_completion_transaction_manifest
+completion_id: book_completion_19d2ce26e2259cbcebc5711f0acbf77e
+source_acceptance_id: book_acceptance_641424f8ed1a61919085e5266afa3f31
+staged_artifacts:
+- completion_record.yaml
+targets:
+  completion_record: C:\Users\Admin\AppData\Local\Temp\auteur-m1-book-journey-rafesoxz\the-wrong-wind\book\expression\reconciliation\completions\book_completion_19d2ce26e2259cbcebc5711f0acbf77e.yaml
+  manifest: C:\Users\Admin\AppData\Local\Temp\auteur-m1-book-journey-rafesoxz\the-wrong-wind\book\expression\reconciliation\completions\manifests\book_completion_19d2ce26e2259cbcebc5711f0acbf77e.yaml
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

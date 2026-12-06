@@ -1,0 +1,47 @@
+artifact_id: chapter_02:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_02
+  revision: 2
+  content_hash: sha256:3341d2f61752a1da0e8befe2bd682e1eec99aebc9c37a80d6904d519f0243d4b
+source_scenes:
+- scene_id: sunday-record
+  expression_candidate_id: sunday-record:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:3e57254e1e768fdd699b092cd4d979faf45e60fcef090e7da2e389e107aaaa93
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:995b2176de0ef53a327511e6d2cf0f61447c731ed3004354e6a7d43085e51753
+  freshness: fresh
+  review_state: none
+- scene_id: private-check
+  expression_candidate_id: private-check:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:c48240a25d589b009233191a0b4b7ecfc09c933c918252548796ecaf88bd5043
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:68b9601d9a3f7924365ee0eafe54213be2b0b3e9e94c0fc5f151a8f6c618ccc1
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- sunday-record
+- private-check
+section_map:
+- section_id: sunday-record
+  kind: scene
+  expression_revision: 1
+- section_id: private-check
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:4ecd8102ba5f274e98cf5581010d7773a8a0f399ae5df036427ddc6f8382cc8a
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T06:25:32.028097+00:00'
+accepted_by: simulated-author

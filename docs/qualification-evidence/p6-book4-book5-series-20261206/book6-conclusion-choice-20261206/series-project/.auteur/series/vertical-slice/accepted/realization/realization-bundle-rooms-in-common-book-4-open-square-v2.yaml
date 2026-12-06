@@ -1,0 +1,38 @@
+artifact_id: realization-bundle-rooms-in-common-book-4-open-square-v2
+bundle_id: realization-bundle-rooms-in-common-book-4-open-square-v2
+candidate_id: rooms-in-common-book-4-open-square-v2
+book_number: 4
+transitions:
+- transition_id: book4-rota-copy-source
+  subject: post-repair rota
+  attribute: apparent assignments
+  before: null
+  after: marks copied from the temporary lift-repair rota; current offers are not
+    established by those marks
+  explanation: Inez matches the carbon marks, and Nessa confirms that she copied the
+    temporary rota after repairs ended without asking residents to renew.
+- transition_id: book4-resident-controlled-grid
+  subject: public rota
+  attribute: coverage visibility
+  before: null
+  after: covered intervals are counted while names and reasons remain private
+  explanation: Residents agree to an open-square grid; a current offer is recorded
+    separately without a name, and the public board shows coverage rather than who
+    owes help.
+- transition_id: book4-renewal-by-asking
+  subject: shared-building rota
+  attribute: post_repair_renewal
+  before: unresolved
+  after: each future interval requires a fresh ask; current offers do not renew themselves
+  explanation: The residents replace the copied schedule with invitations by interval.
+    One resident offers the coming Thursday and chooses again later; Ren checks date
+    sequences only when asked.
+resolved_commitment_ids: []
+source_book_expression:
+  book_number: 4
+  book_id: book_01
+  revision: 2
+  expression_id: book_01:accepted_v002
+  acceptance_id: book_acceptance_60300253085cc9312da2d3ceb171a8aa
+  content_hash: sha256:861f894959a59b1610e27c17532c126d442b2f9be4108f9cae33744ef7892441
+  source_receipt_id: book-expression-source-531861e1914b4c78dfaecb73fae300e3

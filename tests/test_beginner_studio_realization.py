@@ -2,6 +2,10 @@
 from __future__ import annotations
 
 import json
+import os
+import subprocess
+import sys
+from pathlib import Path
 
 import pytest
 from pydantic import ValidationError
@@ -15,14 +19,16 @@ from auteur.beginner.studio_realization import (
 )
 from auteur.host_agent import HostAgentRequest, build_host_agent_response
 
+SRC = Path(__file__).resolve().parents[1] / "src"
 
-def store_with_architecture(tmp_path):
+
+def store_with_architecture(tmp_path, vision="Heroic paladin progression fantasy."):
     store = CanvasStore(tmp_path, "realization-one")
     store.create()
     store.apply("create-item", expected_revision=0, command_id="vision-start",
                 payload={"item": {"id": "story-vision", "kind": "note",
                                   "title": "Story Vision",
-                                  "content": "Heroic paladin progression fantasy."},
+                                  "content": vision},
                          "position": {"x": 40, "y": 50}})
     pending = prepare_architecture(store)
     architecture = {
@@ -297,8 +303,10 @@ def test_pending_realization_projects_self_describing_agent_handoff(tmp_path, ca
     assert handoff["complete"] == f"{base} complete-file --candidate <realization.json>"
     assert "apply" not in handoff
     assert handoff["guide"] == "docs/agents/studio-architecture-bridge.md"
+    assert "environment" not in handoff
     message = handoff["message"]
     assert handoff["show"] in message and handoff["complete"] in message
+    assert "PYTHONUTF8" not in message
     assert "first realization becomes the current proposal" in message
     assert "never accepts prose" in message
     assert realization_main(["--project", str(tmp_path), "--canvas", "realization-one", "show"]) == 0
@@ -335,4 +343,26 @@ def test_ready_realization_has_read_commands_without_a_pending_action(tmp_path):
     first = prepare_realization(store, ["growth"])
     complete_realization(store, respond(first, candidate()))
     handoff = project_realization(store)["handoff"]
-    assert set(handoff) == {"show", "guide", "environment"}
+    assert set(handoff) == {"show", "guide"}
+
+
+def test_realization_cli_serializes_non_ascii_request_without_utf8_mode(tmp_path):
+    store = store_with_architecture(tmp_path, "A mystery guided by a moving star \U0001F9ED.")
+    prepare_realization(store)
+    env = os.environ.copy()
+    env["PYTHONPATH"] = str(SRC)
+    env["PYTHONIOENCODING"] = "cp1252"
+    env.pop("PYTHONUTF8", None)
+
+    result = subprocess.run(
+        [sys.executable, "-m", "auteur.beginner.studio_realization", "--project", str(tmp_path),
+         "--canvas", store.canvas_id, "show"],
+        capture_output=True,
+        env=env,
+    )
+
+    assert result.returncode == 0, result.stderr.decode("ascii", errors="backslashreplace")
+    assert all(byte < 128 for byte in result.stdout)
+    shown = json.loads(result.stdout.decode("ascii"))
+    assert shown["status"] == "awaiting_host_agent"
+    assert "\U0001F9ED" in shown["request"]["user"]

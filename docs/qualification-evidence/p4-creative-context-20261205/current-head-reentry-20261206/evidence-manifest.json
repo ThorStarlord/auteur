@@ -1,0 +1,67 @@
+{
+  "source_head": "9bb4b482302e0a077b4d21be313ccb41cf858bd6",
+  "source_import": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-book-expression-source-20261206\\src\\auteur\\__init__.py",
+  "disposable_project_source_tree": {
+    "sha256": "510ca9db1c1f1e5f3ab8244537bbd72bf361353b690c583ee1101918c10c3bfb",
+    "file_count": 10
+  },
+  "retained_file_count": 11,
+  "retained_bytes": 166627,
+  "files": [
+    {
+      "path": "project/.auteur/beginner/studio/canvases/sky-signal/.canvas.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "project/.auteur/beginner/studio/canvases/sky-signal/architecture/current.json",
+      "bytes": 8803,
+      "sha256": "4f022001255c6577a39e4e2cd66d8a5be3b1ba3e43ff7388debc1c49197d59aa"
+    },
+    {
+      "path": "project/.auteur/beginner/studio/canvases/sky-signal/architecture/inquiries/latest_request.json",
+      "bytes": 94,
+      "sha256": "805632346c89a9a1659b6c552f7e9efe31ee295706c577930792b4dd40bce915"
+    },
+    {
+      "path": "project/.auteur/beginner/studio/canvases/sky-signal/architecture/inquiries/requests/74a75b63090082d1994a602ac1fb96a086b16cedff22cbc49fe394f78ad5eac9/request.json",
+      "bytes": 54390,
+      "sha256": "41a9b702d710f7002b5073e83de785aefb10665d5a4457eaf82e2e62a528fc36"
+    },
+    {
+      "path": "project/.auteur/beginner/studio/canvases/sky-signal/architecture/inquiries/requests/74a75b63090082d1994a602ac1fb96a086b16cedff22cbc49fe394f78ad5eac9/response.json",
+      "bytes": 3023,
+      "sha256": "360dde62716aafd6e9b52dc74a1f22937e530778d1b5fcd0e5b3d4a2af6f292f"
+    },
+    {
+      "path": "project/.auteur/beginner/studio/canvases/sky-signal/architecture/inquiries/requests/74a75b63090082d1994a602ac1fb96a086b16cedff22cbc49fe394f78ad5eac9/result.json",
+      "bytes": 5842,
+      "sha256": "31a999d9598ec54ca688b478ffff1cb421ea112df9b7c106baf0d99839d61357"
+    },
+    {
+      "path": "project/.auteur/beginner/studio/canvases/sky-signal/architecture/latest_request.json",
+      "bytes": 94,
+      "sha256": "8ffbab2a53781c6a7d26038e6e7827b5c735e3aec70623a37ccce13a564427c4"
+    },
+    {
+      "path": "project/.auteur/beginner/studio/canvases/sky-signal/architecture/requests/e05faa6c4b7909fb7302ef3cb276b04a732b9cf034a7ca282a9f8f388793b98e/request.json",
+      "bytes": 85768,
+      "sha256": "d691d0ec565d6b1c720ecbe1f18339d55610761928bc31b8d05e9df507179358"
+    },
+    {
+      "path": "project/.auteur/beginner/studio/canvases/sky-signal/architecture/requests/e05faa6c4b7909fb7302ef3cb276b04a732b9cf034a7ca282a9f8f388793b98e/response.json",
+      "bytes": 4353,
+      "sha256": "19277558a1d93c7f3572e4c2a6f3d6a89068a9e16b6b84a7e2a5087b677757ba"
+    },
+    {
+      "path": "project/.auteur/beginner/studio/canvases/sky-signal/canvas.json",
+      "bytes": 1446,
+      "sha256": "1c918474eaa12881c2e94adeeef9e49eb465e4792cd5ea975edcac455109b6cd"
+    },
+    {
+      "path": "result.json",
+      "bytes": 2813,
+      "sha256": "8bb32ddc46f2a12bba2ae835f16080572adc00039001911bf85078df58dad111"
+    }
+  ]
+}

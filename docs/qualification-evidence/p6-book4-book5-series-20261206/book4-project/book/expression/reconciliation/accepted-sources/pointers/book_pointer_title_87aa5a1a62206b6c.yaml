@@ -1,0 +1,32 @@
+pointer_id: book_pointer_title_87aa5a1a62206b6c
+artifact_type: current_accepted_source_pointer
+authority: pointer
+lifecycle: current
+owned_kind: title
+element_id: book_01
+book_expression_id: book_01:expression_v001
+current_revision: 1
+current_accepted_source_id: book_accepted_title_v001_91a9d2beacf1adab
+active_decision_id: book_candidate_decision_5f0fe92653f7683e8af248012997ffa4
+decision_sequence: 1
+publication_id: book_publication_807ba20f5421dcb7
+source_book_revision: 1
+source_book_hash: sha256:ff6270a8f4a6bf4d7412f4a282159dd832f0acd822a685967a8d26f2d36182ca
+decided_at: '2026-12-06T05:57:27.803602+00:00'
+reason: Simulated author selects The Open Square because the empty square is the story
+  central image of honest, resident-controlled choice; accepted Book Direction and
+  Story Identity stay unchanged.
+transformation:
+  id: expression.point_accepted_book_source
+  version: 1
+updated_at: '2026-12-06T05:57:27.803602+00:00'
+history:
+- revision: 1
+  accepted_source_id: book_accepted_title_v001_91a9d2beacf1adab
+  decision_id: book_candidate_decision_5f0fe92653f7683e8af248012997ffa4
+  decision_sequence: 1
+  publication_id: book_publication_807ba20f5421dcb7
+  decided_at: '2026-12-06T05:57:27.803602+00:00'
+  reason: Simulated author selects The Open Square because the empty square is the
+    story central image of honest, resident-controlled choice; accepted Book Direction
+    and Story Identity stay unchanged.

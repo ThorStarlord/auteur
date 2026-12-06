@@ -1,0 +1,16 @@
+artifact_type: book_acceptance_transaction_manifest
+acceptance_id: book_acceptance_8dd9571d251fa02f8280435d93ee6234
+accepted_book_expression_id: book_01:accepted_v002
+accepted_book_revision: 2
+staged_artifacts:
+- book_revision.yaml
+- acceptance_record.yaml
+- pointer.yaml
+targets:
+  book_revision: C:\Users\Admin\AppData\Local\Temp\auteur-book6-studio-20261206-1b07cda69b1740c7b553be99418a6bb1\book\expression\book_book_01_v002_accepted.yaml
+  acceptance_record: C:\Users\Admin\AppData\Local\Temp\auteur-book6-studio-20261206-1b07cda69b1740c7b553be99418a6bb1\book\expression\reconciliation\acceptances\book_acceptance_8dd9571d251fa02f8280435d93ee6234.yaml
+  manifest: C:\Users\Admin\AppData\Local\Temp\auteur-book6-studio-20261206-1b07cda69b1740c7b553be99418a6bb1\book\expression\reconciliation\acceptances\manifests\book_acceptance_8dd9571d251fa02f8280435d93ee6234.yaml
+  pointer: C:\Users\Admin\AppData\Local\Temp\auteur-book6-studio-20261206-1b07cda69b1740c7b553be99418a6bb1\book\expression\accepted-book-pointer.yaml
+transformation:
+  id: expression.accept_recomposed_book
+  version: 1

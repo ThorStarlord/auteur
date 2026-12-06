@@ -1,0 +1,32 @@
+book_expression_id: book_01:expression_v001
+book_id: book_01
+revision: 1
+authority: derived
+lifecycle: accepted
+freshness: fresh
+chapters: &id001
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:e7fb2a295bfa299cfeb898c4b61d29c7e6de18d9a7bfaa2b438cdb23eace8700
+  position: 1
+- chapter_id: chapter_02
+  chapter_expression_id: chapter_02:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:4ecd8102ba5f274e98cf5581010d7773a8a0f399ae5df036427ddc6f8382cc8a
+  position: 2
+- chapter_id: chapter_03
+  chapter_expression_id: chapter_03:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:94a34f6aa36fff0160aed631d6972497b9cb7f7d79e4e4945c02e8b634227cc1
+  position: 3
+book_owned_content:
+  title: Before the Strip Turns
+  separator: '---'
+transformation:
+  id: expression.compose_book
+  version: 1
+dependencies: *id001
+created_at: '2026-12-06T06:25:53.900122+00:00'
+accepted_by: simulated-author
+accepted_at: '2026-12-06T06:26:50.697376+00:00'

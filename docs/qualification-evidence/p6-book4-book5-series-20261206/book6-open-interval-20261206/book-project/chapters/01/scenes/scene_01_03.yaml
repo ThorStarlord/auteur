@@ -1,0 +1,111 @@
+id: scene_01_03
+chapter_id: chapter_01
+status: ready
+narrative_position: 3
+story_time: as Nessa copies the clarified count
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_01_02
+pov_character_id: Inez Vale
+participants:
+- Inez Vale
+- Nessa Flores
+- Ren Ito
+- neighbor
+goal:
+  actor_id: Nessa Flores
+  objective: Make this page show which dated interval is covered, which is open, and
+    which invitation remains separate.
+  rationale: null
+opposition:
+  source_id: external
+  pressure: A clarifying mark could accidentally turn the later invitation into a
+    standing promise or establish a permanent Series practice.
+  rationale: null
+turn:
+  type: decision
+  event: Nessa places the earlier offer, open square, and later invitation on separate
+    dated lines.
+  impact: The record answers the current count without identifying the resident or
+    filling the gap.
+decision:
+  actor_id: Inez Vale
+  choice: Accept the dates as sufficient evidence and leave the resident identity
+    and reason private.
+  rationale: The current interval question can close without resolving the resident
+    open choice.
+outcome:
+  result: success
+  knowledge_added: []
+  knowledge_questioned: []
+  emotional_shifts:
+    Inez Vale: curiosity settles into recognition
+    Nessa Flores: provisional count becomes legible
+    Ren Ito: date check returns to a shared record
+  consequences:
+  - The current Book 6 interval question closes while the accepted Series direction
+    remains ongoing.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The prior one-week offer ended Sunday.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The next interval has no recorded coverage.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The later invitation has its own date and does not establish coverage.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: Any future interval requires a fresh dated offer.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: A posted date cannot establish consent or future availability.
+    how_known: inferred
+    degree: certain
+    source: inference
+  emotional:
+    recognition:
+      state: careful and unresolved
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The prior one-week offer ended Sunday.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The next interval has no recorded coverage.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The later invitation has its own date and does not establish coverage.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: Any future interval requires a fresh dated offer.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: A posted date cannot establish consent or future availability.
+    how_known: inferred
+    degree: certain
+    source: inference
+  emotional:
+    recognition:
+      state: accepting of the record limits
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The dated sequence is a local Book 6 realization, not an accepted Series-wide
+  record policy.
+tags:
+- resolution
+- privacy
+- recognition

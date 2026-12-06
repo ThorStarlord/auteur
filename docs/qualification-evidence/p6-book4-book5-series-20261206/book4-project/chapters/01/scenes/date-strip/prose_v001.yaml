@@ -1,0 +1,46 @@
+candidate_id: date-strip:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: rejected
+authority: candidate
+source_scene:
+  artifact_id: date-strip
+  revision: 1
+  content_hash: sha256:7499f0f56439464acd5188ce7292c0bd9b9c0acc63c57ac62dc02803ca73cd38
+  path: chapters\01\scenes\date-strip.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:3d26a338a6e0a201fb19e3c5e9f735db9d0412eaec749ab3ae60ea5bfd71b5f2
+generated_at: '2026-12-06T05:48:23.047074+00:00'
+accepted_at: null
+accepted_by: null
+accepted_revision: null
+validation_findings: []
+review_state: none
+metadata_revision: 2
+review_history:
+- state: rejected
+  by: simulated-author
+  reason: Replaced the UTF-8 BOM working file with clean text before review.
+  at: '2026-12-06T05:49:28.515237+00:00'
+realization_evidence: {}
+rejection:
+  by: simulated-author
+  reason: Replaced the UTF-8 BOM working file with clean text before review.
+  at: '2026-12-06T05:49:28.515237+00:00'
+reviewed_source: null

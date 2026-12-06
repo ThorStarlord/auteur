@@ -1,0 +1,39 @@
+candidate_id: count-without-window:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: count-without-window
+  revision: 1
+  content_hash: sha256:36d27e49feed1030d3259082ec0861337ef01592198cdbf27555512ec686a75b
+  path: chapters\01\scenes\count-without-window.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:6d73768cc5f5fe846eb33953e345a43994a59f564204bd26ff0454db6f67725a
+generated_at: '2026-12-06T06:23:12.464681+00:00'
+accepted_at: '2026-12-06T06:24:25.191021+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

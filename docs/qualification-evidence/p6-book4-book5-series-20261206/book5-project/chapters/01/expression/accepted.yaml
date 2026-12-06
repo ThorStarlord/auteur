@@ -1,0 +1,47 @@
+artifact_id: chapter_01:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_01
+  revision: 2
+  content_hash: sha256:94d58a53d668f5e8fba7f09a8f31148381404822ad1ec243cbab39570e57e30a
+source_scenes:
+- scene_id: count-without-window
+  expression_candidate_id: count-without-window:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:6d73768cc5f5fe846eb33953e345a43994a59f564204bd26ff0454db6f67725a
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:36d27e49feed1030d3259082ec0861337ef01592198cdbf27555512ec686a75b
+  freshness: fresh
+  review_state: none
+- scene_id: folded-strip
+  expression_candidate_id: folded-strip:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:08a82fe60a3fda15830dce496b38317ad86848d87f5f568419381ee11ef5da2a
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:e5976490b1ca18b1534b77cea47e693777bacfa88248550e336515bb604081de
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- count-without-window
+- folded-strip
+section_map:
+- section_id: count-without-window
+  kind: scene
+  expression_revision: 1
+- section_id: folded-strip
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:e7fb2a295bfa299cfeb898c4b61d29c7e6de18d9a7bfaa2b438cdb23eace8700
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T06:25:29.687380+00:00'
+accepted_by: simulated-author

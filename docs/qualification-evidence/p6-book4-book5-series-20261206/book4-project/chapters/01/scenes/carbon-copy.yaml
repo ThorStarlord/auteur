@@ -1,0 +1,16 @@
+﻿id: carbon-copy
+chapter_id: chapter_01
+participants: [inez, ren, nessa]
+pov_character_id: inez
+location: maintenance desk
+summary: Nessa explains that she copied the temporary repair rota forward to avoid leaving gaps. Ren confirms the copy dates within his chosen witness role, and Inez finds no fresh offers behind the carried entries.
+goal: Inez wants to establish who carried the rota forward and what the record actually proves.
+opposition: The copied list keeps coverage visible, while its marks make an old offer look like a current commitment.
+turn: Nessa admits she reused the temporary schedule; Ren verifies the dates but refuses to infer any neighbor's wishes.
+decision: Inez records the mistaken process without accusing Nessa or disclosing residents' names.
+outcome: The rota is fully assigned because of a copied schedule, not because residents renewed every interval.
+knowledge: []
+emotional_changes:
+  - Suspicion settles into concern for both coverage and consent.
+arc_realizations:
+  - Inez separates an entry's source from the permission it appears to represent.

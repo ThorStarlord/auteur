@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "realization-a6a15008f58e06c9e2405c7e:fee8973956eee2a2",
+  "candidate_id": "realization-a6a15008f58e06c9e2405c7e",
+  "request_sha256": "fee8973956eee2a2f0a067758f686aa2163c67b6bb445963386e8eb57292b3ee",
+  "text": "{\"schema_version\": 1, \"summary\": \"A copied repair row briefly looks like a renewed offer; a neighbor catches the interval before anyone treats it as debt.\", \"elements\": [{\"id\": \"copied-repair-row\", \"kind\": \"scene\", \"title\": \"The copied week\", \"description\": \"At the water ledger, Inez finds last week's repair hours repeated beneath this week's dates. Ren points to the lantern mark for a fresh offer. They correct the interval in public, while the worker whose hours were copied decides privately whether to volunteer again.\", \"architecture_refs\": [\"allocation_engine\", \"fresh_offer_theme\"]}], \"links\": [], \"architecture_feedback\": [], \"open_questions\": [\"Who was allowed to copy the old hours, and what record would keep the correction visible without naming the person who declines?\"]}",
+  "backend": "host-agent",
+  "runtime": "active-coding-agent",
+  "model": "current-session",
+  "completed_at": "2026-12-06T07:18:10.606619+00:00",
+  "elapsed_seconds": null
+}

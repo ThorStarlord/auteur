@@ -1,0 +1,39 @@
+source_plan_id: book_application_set_6afa25f1abc0dc63
+source_inspection_id: inspection_20261205171326875060
+source_book_expression: book_01:expression_v001
+book_expression_id: book_01:expression_v001:application_preview
+revision: 1
+content_hash: sha256:3fc9e0211a5ba993467d265693dc74c8984874d28326c6b08037c5da9b86ba0d
+candidate_sources:
+- candidate_id: book_candidate_c7e8037150490ba5030cc2560df2a3c1
+  candidate_type: book_title_rendering_candidate
+  target_id: book_01
+  authority: candidate
+  lifecycle: proposed
+accepted_chapter_sources:
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:957fe441ef0425472184f7c112c16af35b66866d598130fe09110b8c94db9593
+applied_proposals:
+- proposal_inspection_20261205171326875060_001
+authority: derived
+lifecycle: proposed
+role: application_preview
+canonical: false
+publication_id: book_publication_6afa25f1abc0dc63
+decision_aware: true
+pointer_based: true
+applied_decisions:
+- candidate_id: book_candidate_c7e8037150490ba5030cc2560df2a3c1
+  status: approved
+  pointer_current: true
+current_pointers:
+- owned_kind: title
+  element_id: book_01
+  current_revision: 1
+  current_accepted_source_id: book_accepted_title_v001_c12b78a4db2115a7
+  active_decision_id: book_candidate_decision_6e33795e0a87a4ec78d6d529e6409296
+freshness:
+  status: fresh
+  reasons: []

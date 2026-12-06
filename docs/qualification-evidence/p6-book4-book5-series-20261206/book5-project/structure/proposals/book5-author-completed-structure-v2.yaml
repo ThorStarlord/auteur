@@ -1,0 +1,210 @@
+proposal_id: book5_author_completed_structure_v2
+type: repair
+source_rule: author_selected_whole_story_construction
+source_domain: structure
+summary: Author-authored whole-story structure for Before the Strip Turns, preserving
+  its accepted Identity and connected Series history.
+options:
+- id: author_completed_structure
+  summary: Use the accepted time-window mystery, distinct character trajectories,
+    and privacy-preserving resolution.
+  tradeoffs: Keeps the accepted short-story scope and Series commitments; leaves the
+    generic Mystery runway advisory visible for author review.
+  data:
+    structure:
+      estimated_chapters: 1
+      estimated_word_count: 5000
+      max_pov_characters: 1
+      max_characters_total: 5
+      subplot_budget: 0
+    emotional_design:
+      overall_emotional_arc: Curiosity at a confident public count -> unease about
+        its missing dates -> patient investigation -> recognition that a bounded offer
+        needs a bounded display.
+    theme:
+      central_question: When a shared count hides its time window, how can neighbors
+        keep it useful without making private choices public?
+      thesis: Curiosity serves trust when it asks what a count covers before asking
+        who stands behind it.
+      motifs:
+      - date strip
+      - open square
+      - count mark
+    story_engine:
+      main_thread:
+        type: main_plot
+        want:
+          author_text: Inez wants to identify the interval described by the posted
+            coverage count before anyone relies on it.
+          checkable_claims:
+          - The public count has no visible period label.
+          - The date strip points to the next interval while the coverage marks remain
+            from the previous grid.
+        resistance:
+          author_text: The count was accurate when written, but the strip now points
+            ahead; the resident's one-week offer and reason remain private.
+          checkable_claims:
+          - A count can remain legible after its time boundary disappears.
+          - No public name is needed to compare the grid with its date strip.
+        conflict:
+          author_text: Inez and Nessa must determine whether the offer changed or
+            only the public time window disappeared, while Ren checks dates only when
+            asked.
+          checkable_claims:
+          - Ren can verify posted dates, not consent or future availability.
+          - Inez must solve the discrepancy without asking who offered help.
+        stakes:
+          author_text: If an old count looks current, a neighbor may wait for help
+            no one offered; demanding a name would make private care public.
+          checkable_claims:
+          - The public display can mislead even when no one acted maliciously.
+          - A private offer stays bounded to its chosen interval.
+        change:
+          author_text: Inez verifies the time window before seeking identity; Nessa
+            labels the count's interval and leaves it provisional until clear; Ren
+            states what a date check can and cannot establish.
+          checkable_claims:
+          - The next grid separates current coverage from the next invitation date.
+          - A later interval remains open until someone chooses it.
+        thematic_function: The date strip, count mark, and open square make curiosity
+          test what a public number covers before it asks who accepted help.
+      threads:
+      - name: Nessa learns to leave a count provisional
+        type: character_arc
+        want:
+          author_text: Nessa wants the board ready before the next invitation day
+            so neighbors can see help is available.
+        resistance:
+          author_text: An unqualified count looks reassuring, but the offer it reflects
+            ended with a previous week.
+        conflict:
+          author_text: Nessa must choose between a complete-looking page and a visible
+            interval label that may leave some squares open.
+        stakes:
+          author_text: Reusing the count may promise help beyond consent; showing
+            an open square risks making the practice look unreliable.
+        change:
+          author_text: Nessa posts the covered interval and next invitation date separately,
+            leaving the count provisional until it is current.
+        supports_main_by:
+        - complicates
+        - pressures_change
+        thematic_function: Nessa's move from visible completeness to a time-bounded
+          count lets the open square carry uncertainty without turning it into a failure.
+      - name: Ren defines the edge of a date check
+        type: relationship_arc
+        want:
+          author_text: Ren wants to help verify the rota only within the record checks
+            he accepts when asked.
+        resistance:
+          author_text: A correct date comparison could be mistaken for proof that
+            a resident renewed an offer.
+        conflict:
+          author_text: Ren checks the strip and the posted grid, then must distinguish
+            what the dates show from what only the resident can choose.
+        stakes:
+          author_text: If his check is treated as consent, his witness role becomes
+            a proxy role; if he says nothing, the visible evidence remains confused.
+        change:
+          author_text: Ren confirms the date boundary when asked and states that he
+            cannot verify a person's answer or a later week.
+        supports_main_by:
+        - reveals
+        - pressures_change
+        thematic_function: Ren separates the truth of a date strip from the truth
+          of an offer, showing how bounded witnessing can support trust.
+    characters:
+    - name: Inez Vale
+      role: protagonist
+      arc_type: growth
+      arc_start_percentage: 0
+      arc_end_percentage: 90
+      key_milestones:
+      - at_percentage: 25
+        description: Treats the confident count as a clue and notices it lacks a time
+          window.
+      - at_percentage: 55
+        description: Chooses to compare the strip and count before asking for any
+          resident's identity.
+      - at_percentage: 85
+        description: Helps publish a count with an explicit interval and leaves the
+          next one open.
+      identity:
+        archetype:
+          core: observer
+          shadow: hero
+        psychology:
+          fear: Reaching a confident answer by asking someone to expose private information.
+          desire: Shared information that can be trusted without making a neighbor
+            legible to everyone.
+          contradictions:
+          - Wants every discrepancy explained but refuses to use a name as a shortcut.
+        texture:
+          habits:
+          - Traces the edge of a date strip before touching the count marks.
+          behavioral_tells:
+          - Re-reads the interval label when she is tempted to ask who made an offer.
+    - name: Ren Ito
+      role: ally
+      arc_type: growth
+      arc_start_percentage: 0
+      arc_end_percentage: 80
+      key_milestones:
+      - at_percentage: 35
+        description: Agrees to check the posted dates when Inez asks.
+      - at_percentage: 70
+        description: Names the boundary between verifying a date and verifying consent.
+      identity:
+        archetype:
+          core: ally
+          shadow: observer
+        psychology:
+          fear: Being treated as a proxy for a choice he cannot make.
+          desire: To help in the narrow way he has chosen and be asked again before
+            any later check.
+          contradictions:
+          - Notices patterns quickly but will not turn observation into authority.
+        texture:
+          gestures:
+          - Taps the date strip, never the private offer slip.
+    - name: Nessa Flores
+      role: supporting
+      arc_type: growth
+      arc_start_percentage: 0
+      arc_end_percentage: 85
+      key_milestones:
+      - at_percentage: 30
+        description: Wants the board to look complete before neighbors see it.
+      - at_percentage: 60
+        description: Finds the count was written before the strip advanced.
+      - at_percentage: 85
+        description: Posts the interval and invitation date separately, accepting
+          a visible open square.
+      identity:
+        archetype:
+          core: everyman
+          shadow: guardian
+        psychology:
+          fear: Neighbors will see an unfinished board as a failure to help.
+          desire: A dependable invitation practice that does not assign anyone without
+            asking.
+          contradictions:
+          - Wants to prevent gaps but no longer wants reassurance built from an old
+            answer.
+        texture:
+          habits:
+          - Squares paper to the noticeboard before reading its date aloud.
+          behavioral_tells:
+          - Pauses over the count mark when the interval heading changes.
+selection:
+  selected_option_id: author_completed_structure
+  custom_data: {}
+decision:
+  selected_option_id: author_completed_structure
+  custom_data: {}
+  status: accepted
+  author: simulated-author
+  references:
+  - book-5-direction@1
+  - book-4-outcome@1
+  accepted_at: '2026-12-06T06:15:01.692046Z'

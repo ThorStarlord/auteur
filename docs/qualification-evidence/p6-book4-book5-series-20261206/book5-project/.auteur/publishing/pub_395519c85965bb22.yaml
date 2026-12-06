@@ -1,0 +1,24 @@
+snapshot_id: pub_395519c85965bb22
+artifact_type: book_publishing_snapshot
+authority: derived
+lifecycle: published
+source_book:
+  book_expression_id: book_01:expression_v001
+  revision: 1
+  content_hash: sha256:a704e5830aa840d33a6c5ab8139e78d2de49f92aed92a0429583753abb6faee9
+title: Before the Strip Turns
+author: Unknown Author
+chapters:
+- id: chapter_01
+  position: 1
+  title: Chapter 1
+- id: chapter_02
+  position: 2
+  title: Chapter 2
+- id: chapter_03
+  position: 3
+  title: Chapter 3
+reproducibility:
+  auteur_version: 1.0.0
+  markdown_it_version: '0'
+  python_implementation: cpython

@@ -1,0 +1,341 @@
+{
+  "status": "ready",
+  "changed_sources": [],
+  "downstream_changed": false,
+  "request": null,
+  "handoff": {
+    "show": "python -m auteur.beginner.studio_architecture --project \"C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book6-studio-20261206-1b07cda69b1740c7b553be99418a6bb1\" --canvas rooms-in-common-series show",
+    "resume": "python -m auteur.beginner.studio_architecture --project \"C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book6-studio-20261206-1b07cda69b1740c7b553be99418a6bb1\" --canvas rooms-in-common-series resume",
+    "guide": "docs/agents/studio-architecture-bridge.md"
+  },
+  "candidate": {
+    "schema_version": 2,
+    "summary": "Rooms in Common is a continuing Series of fair, bounded mysteries in one shared building. Each Book follows evidence about a local discrepancy and changes how neighbors make room for care. The recurring engine keeps access, offers, purpose and interval explicit while protecting residents' choices and private details. Book 6's supplied direction provisionally culminates the current offer-and-time-boundary arc; this is working Series architecture and does not change the accepted ongoing Series Direction.",
+    "nodes": [
+      {
+        "id": "local_mystery_engine",
+        "title": "Fair bounded local mystery",
+        "category": "engine",
+        "summary": "Main engine. Neighbors want to explain a discrepancy in a shared-building practice. Partial but fair evidence and privacy boundaries resist an easy answer. They must resolve the question from evidence available in the story without demanding private identities or reasons. The stakes are trustworthy care and resident choice; each answer changes a shared practice and leaves the Series open to another bounded mystery.",
+        "scope": "series",
+        "parent_id": null
+      },
+      {
+        "id": "mystery_genre",
+        "title": "Fair-play mystery",
+        "category": "genre",
+        "summary": "The Series Direction promises a fair, bounded mystery in every Book; its answer must be inferable from evidence presented in the story.",
+        "scope": "series",
+        "parent_id": null
+      },
+      {
+        "id": "offer_interval_thread",
+        "title": "Purpose and interval of care",
+        "category": "thread",
+        "summary": "Want: distinguish a current offer from an expired or future interval. Resistance: an accurate old count can look current after its date boundary passes, while identities and reasons remain private. Conflict: neighbors must determine what a shared record actually supports without assuming renewal or asking for disclosure. Stakes: someone may be left waiting, or pressured to reveal private information. Change: each local resolution improves how the building records the purpose and interval of shared care. The thematic function is to make consent specific, current and resident-controlled.",
+        "scope": "series",
+        "parent_id": null
+      },
+      {
+        "id": "resident_choice_theme",
+        "title": "Care with resident-controlled choice",
+        "category": "theme",
+        "summary": "Shared practices can make care dependable only when affected residents retain choice, private details stay private, and an end date does not renew itself.",
+        "scope": "series",
+        "parent_id": null
+      },
+      {
+        "id": "fair_time_clue",
+        "title": "Fair time-bound clue",
+        "category": "trope",
+        "summary": "A visible date, count or interval clue lets readers reconstruct whether an offer applied to the period under question.",
+        "scope": "series",
+        "parent_id": null
+      },
+      {
+        "id": "bounded_public_record",
+        "title": "Bounded public record",
+        "category": "trope",
+        "summary": "A shared record distinguishes what is currently covered from what remains open without exposing who offered help or why.",
+        "scope": "series",
+        "parent_id": null
+      },
+      {
+        "id": "curious_reader",
+        "title": "Curiosity moving toward recognition",
+        "category": "reader_experience",
+        "summary": "The reader follows evidence from curiosity through unease to recognition, then feels tenderness and earned trust as neighbors preserve both clarity and choice.",
+        "scope": "series",
+        "parent_id": null
+      }
+    ],
+    "links": [
+      {
+        "id": "engine_uses_mystery",
+        "source": "local_mystery_engine",
+        "target": "mystery_genre",
+        "function": "is structured as"
+      },
+      {
+        "id": "engine_tracks_intervals",
+        "source": "local_mystery_engine",
+        "target": "offer_interval_thread",
+        "function": "repeatedly tests"
+      },
+      {
+        "id": "thread_protects_choice",
+        "source": "offer_interval_thread",
+        "target": "resident_choice_theme",
+        "function": "makes concrete"
+      },
+      {
+        "id": "clue_supports_fairness",
+        "source": "fair_time_clue",
+        "target": "mystery_genre",
+        "function": "enables fair inference in"
+      },
+      {
+        "id": "record_preserves_privacy",
+        "source": "bounded_public_record",
+        "target": "resident_choice_theme",
+        "function": "supports"
+      },
+      {
+        "id": "engine_builds_curiosity",
+        "source": "local_mystery_engine",
+        "target": "curious_reader",
+        "function": "elicits and resolves"
+      }
+    ],
+    "phases": [
+      {
+        "id": "discrepancy",
+        "title": "A bounded discrepancy",
+        "order": 1,
+        "scope": "series",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "Curiosity: a record or shared practice invites a precise question.",
+        "aesthetic": "Keep the relevant object, date or count legible without exposing a resident.",
+        "narrative_function": "Each Book begins with a local discrepancy that can be answered fairly from available evidence.",
+        "transition": "A small mismatch makes the stated purpose or interval matter.",
+        "parallel_with": []
+      },
+      {
+        "id": "fair_inquiry",
+        "title": "Inquiry within privacy",
+        "order": 2,
+        "scope": "series",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "Unease without easy accusation; the reader tests plausible explanations alongside the neighbors.",
+        "aesthetic": "Make temporal and procedural clues concrete; let privacy remain a real boundary.",
+        "narrative_function": "Neighbors distinguish what the evidence establishes from what it cannot establish about identity, motive or future consent.",
+        "transition": "A fair clue resolves the local question without turning care into wrongdoing.",
+        "parallel_with": []
+      },
+      {
+        "id": "practice_changes",
+        "title": "A practice changes",
+        "order": 3,
+        "scope": "series",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "Recognition, followed by tenderness and earned trust.",
+        "aesthetic": "Use intimate social observation and a visible, proportionate correction.",
+        "narrative_function": "The answer changes how the shared building makes room for care while preserving the affected resident's choice and keeping private details out of public display.",
+        "transition": "The local mystery closes and its learning can inform later Books without becoming a standing promise.",
+        "parallel_with": []
+      },
+      {
+        "id": "current_arc_culmination",
+        "title": "Current offer arc reaches a boundary",
+        "order": 4,
+        "scope": "series",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "locally_dominant"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "Satisfying recognition without false certainty about a later invitation.",
+        "aesthetic": "Keep the ending clear about dates and choices, restrained about identity, and open to further local mysteries.",
+        "narrative_function": "The supplied Book 6 direction is a noncanonical working choice to resolve the current offer-and-time-boundary arc through a fair answer about dated offers and revisiting them. The later invitation remains open and unpromised. This culminates the current arc while the accepted Series Direction remains ongoing.",
+        "transition": null,
+        "parallel_with": []
+      }
+    ],
+    "open_questions": [
+      "Which shared practice best carries resident-controlled choice and privacy forward after the current offer arc is resolved?",
+      "How can a later invitation remain genuinely open without the Series treating it as a promise or obligation?"
+    ],
+    "open_question_ids": [
+      "q-shared-practice-after-resolution",
+      "q-later-invitation-remains-open"
+    ],
+    "opportunities": [],
+    "interpretations": [],
+    "emotion_targets": [
+      {
+        "id": "curiosity",
+        "emotion": "surprise",
+        "role": "primary",
+        "intended_effect": "Invite the reader to ask what the shared record actually says about the interval.",
+        "eliciting_condition": "A visible discrepancy can be explained by more than one fair account of dates or scope.",
+        "aesthetic_strategy": "Present the relevant clue plainly and let the reader compare it with the stated interval.",
+        "provenance": "author_declared"
+      },
+      {
+        "id": "unease",
+        "emotion": "fear",
+        "role": "supporting",
+        "intended_effect": "Make the consequences of mistaken assumptions felt without suggesting that consensual care is sinister.",
+        "eliciting_condition": "An outdated count could be mistaken for a current offer, while asking for a name would violate privacy.",
+        "aesthetic_strategy": "Keep the pressure practical and interpersonal; do not manufacture a villain or threat.",
+        "provenance": "author_declared"
+      },
+      {
+        "id": "recognition",
+        "emotion": "surprise",
+        "role": "supporting",
+        "intended_effect": "Give the reader the pleasure of seeing how the dates and stated boundaries explain the discrepancy.",
+        "eliciting_condition": "Earlier evidence connects to the precise interval and purpose of the offer.",
+        "aesthetic_strategy": "Make the resolution follow from clues already available and keep its scope bounded.",
+        "provenance": "author_declared"
+      }
+    ],
+    "complex_emotions": [
+      {
+        "id": "tender_recognition",
+        "title": "Tender recognition",
+        "basic_emotions": [
+          "surprise",
+          "joy"
+        ],
+        "context": "The reader understands the fair answer and sees neighbors respond with care without converting the resident's choice into a public claim."
+      },
+      {
+        "id": "earned_trust",
+        "title": "Earned trust",
+        "basic_emotions": [
+          "joy",
+          "fear"
+        ],
+        "context": "Confidence grows because neighbors respect the limits of what an offer says, even while the reader remains aware that future care is not guaranteed."
+      }
+    ],
+    "genre_contracts": [
+      {
+        "genre_node_id": "mystery_genre",
+        "role": "governing",
+        "emotion_target_ids": [
+          "curiosity",
+          "unease",
+          "recognition"
+        ],
+        "complex_emotion_ids": [
+          "tender_recognition",
+          "earned_trust"
+        ],
+        "trope_functions": [
+          "Fairly seeded time-bound evidence lets the reader reconstruct whether an offer covered the interval at issue.",
+          "A shared record makes current coverage and open intervals distinguishable without identifying the person who offered care."
+        ],
+        "trope_function_refs": [
+          {
+            "function_index": 0,
+            "trope_node_id": "fair_time_clue"
+          },
+          {
+            "function_index": 1,
+            "trope_node_id": "bounded_public_record"
+          }
+        ],
+        "narrative_engine": "A bounded discrepancy in a shared practice prompts a fair inquiry; evidence resolves the local question, and the answer changes the practice without making consensual care a villain.",
+        "structural_pattern": "Establish the discrepancy, expose competing but plausible readings, let a visible clue test them, reveal the interval or scope that explains the mismatch, then show a proportionate practice change.",
+        "aesthetic_strategies": [
+          "Make dates, counts and boundaries readable as clues.",
+          "Keep identities and reasons private when they are not needed to solve the question.",
+          "Allow social tenderness alongside intellectual satisfaction."
+        ],
+        "payoff_expectations": [
+          "Each Book resolves its central local mystery through evidence available to the reader.",
+          "The answer preserves resident choice and never implies that an expired offer renews itself.",
+          "A changed practice carries learning forward without closing the accepted ongoing Series."
+        ]
+      }
+    ],
+    "genre_interactions": []
+  },
+  "candidate_request_sha256": "02aa0c11fc9a04d56ba3f64c978b85c0fa34f2ab5f3e0dd36d056e12265e4a4f",
+  "review": null,
+  "governing_objective": null,
+  "premise_status": null,
+  "collaboration": null,
+  "opportunities": {
+    "authority": "noncanonical_opportunity",
+    "count": 0,
+    "items": [],
+    "comparison": {
+      "governing_purpose_authority": "author_expressed",
+      "alternative_count": 0,
+      "alternatives": [],
+      "requires_author_decision": [],
+      "provisional_primary": null,
+      "working_selection_is_not_acceptance": true,
+      "note": "Artistic potential and intention fidelity are separate claims. An alternative is not better because it is more developed, and the expressed direction is not superior because it came first. Any alternative that would replace the author's purpose requires an explicit author decision. A provisional primary direction is a working selection under delegated goal discovery, never accepted Story Identity."
+    },
+    "note": "Incidental creative possibilities the agent noticed while doing the requested work. They are not defects, not required author decisions, and not accepted narrative meaning. Ignoring them is a complete response."
+  },
+  "working_interpretations": {
+    "authority": "agent_interpretation",
+    "count": 0,
+    "items": [],
+    "requires_author_decision": [],
+    "note": "Consequential readings the agent is using while proposing this architecture. They are recommendations, not author-established commitments, and none becomes canon without the existing acceptance path."
+  },
+  "author_emotion_grounding": null,
+  "question_changes": {
+    "identity_introduced": false,
+    "questions": [
+      {
+        "id": "q-shared-practice-after-resolution",
+        "index": 0,
+        "text": "Which shared practice best carries resident-controlled choice and privacy forward after the current offer arc is resolved?",
+        "status": "unchanged",
+        "previous_index": 0,
+        "previous_text": "Which shared practice best carries resident-controlled choice and privacy forward after the current offer arc is resolved?"
+      },
+      {
+        "id": "q-later-invitation-remains-open",
+        "index": 1,
+        "text": "How can a later invitation remain genuinely open without the Series treating it as a promise or obligation?",
+        "status": "unchanged",
+        "previous_index": 1,
+        "previous_text": "How can a later invitation remain genuinely open without the Series treating it as a promise or obligation?"
+      }
+    ],
+    "removed": []
+  },
+  "application": {
+    "result": "applied",
+    "request_sha256": "02aa0c11fc9a04d56ba3f64c978b85c0fa34f2ab5f3e0dd36d056e12265e4a4f",
+    "authority": "working_only"
+  }
+}

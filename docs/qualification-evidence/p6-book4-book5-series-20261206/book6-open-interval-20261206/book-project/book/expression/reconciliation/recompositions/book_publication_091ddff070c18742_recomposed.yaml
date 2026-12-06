@@ -1,0 +1,40 @@
+recomposition_id: book_recomposition_book_publication_091ddff070c18742
+artifact_type: book_reconciliation_recomposition
+authority: derived
+lifecycle: proposed
+role: reconciliation_recomposition
+canonical: false
+book_expression_id: book_01:expression_v001:recomposition
+source_book_expression: book_01:expression_v001
+source_book_revision: 1
+content_hash: sha256:b20c57b65eee270056cf53cc095fb58f05108faff3fb894936bd0bcabe31c78b
+title_rendering: The Open Interval
+separator: '---'
+order:
+- chapter_01
+chapters:
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:b54621df85f889490f576d9b643c68e101df37102914d8329da529e77c3863ff
+insertions: []
+source_pointers:
+  chapters:
+  - chapter_id: chapter_01
+    pointer_id: chapter_01:expression_v001
+  book_owned:
+    separator_pointer_id: null
+    order_pointer_id: null
+    title_rendering_pointer_id: null
+    inserted_material_pointer_ids: []
+inspection_id: inspection_20261206105826605656
+publication_id: book_publication_091ddff070c18742
+recomposed_at: '2026-12-06T11:04:17.640720+00:00'
+provenance:
+  method: pointer_based_recomposition
+  transformation:
+    id: expression.recompose_book_from_accepted_sources
+    version: 1
+  book_revision_at_approval: []
+  validation_status: fresh
+  accepted_book_pointer_changed: false

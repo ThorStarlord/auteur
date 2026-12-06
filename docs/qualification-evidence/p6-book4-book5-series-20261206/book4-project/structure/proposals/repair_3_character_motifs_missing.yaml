@@ -1,0 +1,23 @@
+proposal_id: repair_3_character_motifs_missing
+type: repair
+source_rule: character.motifs.missing
+source_domain: structure
+summary: 'warning diagnostic character.motifs.missing in report context structural_forces:
+  Character ''Inez Vale'' (protagonist) has no motif profile. Motifs anchor character
+  behavior in reader memory. Evidence: character.name = Inez Vale; character.motifs
+  is empty'
+options:
+- id: preserve_intent_1
+  summary: Add at least 2-3 recurring motifs for 'Inez Vale'.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: challenge_intent_1
+  summary: Omit if the character's behavior is intentionally transparent.
+  tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint
+    before the author edits the proposal data.
+  data: {}
+selection:
+  selected_option_id: ''
+  custom_data: {}
+decision: null

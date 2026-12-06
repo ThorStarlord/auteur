@@ -1,0 +1,18 @@
+snapshot_id: pub_ceebead2c18ad051
+artifact_type: book_publishing_snapshot
+authority: derived
+lifecycle: published
+source_book:
+  book_expression_id: book_01:accepted_v002
+  revision: 2
+  content_hash: sha256:861f894959a59b1610e27c17532c126d442b2f9be4108f9cae33744ef7892441
+title: The Open Square
+author: Unknown Author
+chapters:
+- id: chapter_01
+  position: 1
+  title: Chapter 1
+reproducibility:
+  auteur_version: 1.0.0
+  markdown_it_version: '0'
+  python_implementation: cpython

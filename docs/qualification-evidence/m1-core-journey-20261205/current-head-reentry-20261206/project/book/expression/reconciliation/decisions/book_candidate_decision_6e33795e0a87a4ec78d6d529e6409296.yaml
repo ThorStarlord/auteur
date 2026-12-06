@@ -1,0 +1,37 @@
+decision_id: book_candidate_decision_6e33795e0a87a4ec78d6d529e6409296
+artifact_type: book_candidate_decision
+authority: decision
+lifecycle: decided
+candidate_id: book_candidate_c7e8037150490ba5030cc2560df2a3c1
+book_expression_id: book_01:expression_v001
+candidate_type: book_title_rendering_candidate
+publication_id: book_publication_6afa25f1abc0dc63
+source_plan_id: book_application_set_6afa25f1abc0dc63
+decision:
+  status: approved
+  reason: The revised title names the visible mark that drives the story.
+  decided_by: author
+  decided_at: '2026-12-05T17:13:26.999214+00:00'
+decision_sequence: 1
+supersedes: null
+source_candidate_id: book_candidate_c7e8037150490ba5030cc2560df2a3c1
+source_candidate_revision: 1
+source_candidate_hash: sha256:451b856d27d646893a0eae839462d44d39bb5f5db6cef51488fef72ae07cb1a1
+source_book_revision: 1
+source_book_hash: sha256:e5b5312ae8f99b4df7ba13e6c80338832d0a6ed2dcb76cda1e7a1b2d34f91539
+transformation:
+  id: expression.decide_book_candidate
+  version: 1
+created_at: '2026-12-05T17:13:26.999214+00:00'
+decided_at: '2026-12-05T17:13:26.999214+00:00'
+freshness:
+  status: fresh
+  reasons: []
+accepted_source_id: book_accepted_title_v001_c12b78a4db2115a7
+accepted_source_path: C:\Users\Admin\AppData\Local\Temp\auteur-m1-book-journey-rafesoxz\the-wrong-wind\book\expression\reconciliation\accepted-sources\book_accepted_title_v001_c12b78a4db2115a7.yaml
+pointer_moved: true
+pointer:
+  owned_kind: title
+  element_id: book_01
+  current_revision: 1
+  current_accepted_source_id: book_accepted_title_v001_c12b78a4db2115a7

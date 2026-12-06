@@ -615,11 +615,13 @@ def dispatch(args: argparse.Namespace) -> int:
         if prop.decision is not None:
             result = apply_impact_proposal(prop, bp,
                 output_dir=str(args.output or src.parent) if not args.in_place else None,
-                original_path=str(src) if args.in_place else None)
+                original_path=str(src) if args.in_place else None,
+                in_place=args.in_place)
         else:
             result = handle_structure_apply(prop, bp,
                 output_dir=str(args.output or src.parent) if not args.in_place else None,
-                original_path=str(src) if args.in_place else None)
+                original_path=str(src) if args.in_place else None,
+                in_place=args.in_place)
         if not result.is_success:
             _err(result.error)
             return result.exit_code

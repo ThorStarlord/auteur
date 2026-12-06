@@ -1,0 +1,16 @@
+﻿id: private-check
+chapter_id: chapter_02
+participants: [inez]
+pov_character_id: inez
+location: common room doorway
+summary: Inez privately asks whether the one-week offer included the coming interval; the resident says it ended last week and keeps their name and reason private.
+goal: Inez wants to check whether the earlier offer still covers the next interval.
+opposition: A public inquiry would expose the resident, while silence on the board cannot count as a new answer.
+turn: The resident confirms the offer ended with the previous week.
+decision: Inez accepts the answer without recording a name or explanation.
+outcome: The mismatch is resolved as a date-window error, not a changed or hidden offer.
+knowledge: []
+emotional_changes:
+  - Investigation settles into recognition without accusation.
+arc_realizations:
+  - The relevant answer can stay private while its interval is clear.

@@ -1,0 +1,16 @@
+﻿id: date-strip
+chapter_id: chapter_01
+participants: [inez]
+pov_character_id: inez
+location: building noticeboard
+summary: Inez finds the post-repair rota fully assigned and recognizes the faded date strip and carbon marks from the temporary lift-repair schedule.
+goal: Inez wants to know whether the names on the future rota reflect fresh offers.
+opposition: The schedule looks current and the building still needs help, but its entries show no source or renewal date.
+turn: The carbon marks line up with the temporary repair sheet, not a new round of replies.
+decision: Inez keeps the sheet intact and traces its source before asking residents about their choices.
+outcome: The full rota becomes a question to investigate rather than proof that neighbors recommitted.
+knowledge: []
+emotional_changes:
+  - Familiar routine gives way to unease.
+arc_realizations:
+  - A completed-looking schedule can carry an untested assumption.

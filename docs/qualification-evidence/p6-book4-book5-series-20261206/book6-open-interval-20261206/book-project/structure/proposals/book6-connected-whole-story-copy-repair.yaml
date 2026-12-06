@@ -1,0 +1,41 @@
+proposal_id: book6-connected-whole-story-copy-repair-20261206
+type: generation
+source_rule: accepted_book_direction:book-direction-a4580e0530a14b88b0a283d54e86247c
+source_domain: structure
+summary: Restore apostrophes in the selected Book 6 whole-story claims without changing
+  their meaning.
+options:
+- id: restore-apostrophes-in-book6-claims
+  summary: Correct four possessive contractions in the thesis, thematic function,
+    and character claims.
+  tradeoffs: This is a copy correction only; the selected Book 6 direction and Structure
+    remain unchanged.
+  data:
+    theme:
+      thesis: Curiosity becomes recognition when a dated record separates what is
+        covered from what remains the resident's choice.
+    story_engine:
+      main_thread:
+        want:
+          checkable_claims:
+          - Inez investigates why an uncovered interval and a later invitation are
+            being read as the same promise, without seeking the offerer's identity.
+        change:
+          checkable_claims:
+          - Inez accepts the record's limits as sufficient evidence.
+          - Nessa separates covered intervals, open squares, and later invitations.
+          - Ren's bounded date check motivates shared verification without recurring
+            personal duty.
+        thematic_function: Curiosity earns recognition when the dated record distinguishes
+          current coverage, an open square, and a later invitation while leaving the
+          resident's choice private.
+selection:
+  selected_option_id: restore-apostrophes-in-book6-claims
+  custom_data: {}
+decision:
+  selected_option_id: restore-apostrophes-in-book6-claims
+  custom_data: {}
+  status: accepted
+  author: Delegated simulated author
+  references: []
+  accepted_at: '2026-12-06T09:25:40.273489Z'

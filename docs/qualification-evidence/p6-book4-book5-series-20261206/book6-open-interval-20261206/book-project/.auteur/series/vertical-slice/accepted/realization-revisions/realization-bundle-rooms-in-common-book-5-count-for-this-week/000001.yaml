@@ -1,0 +1,38 @@
+artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+bundle_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+candidate_id: rooms-in-common-book-5-count-for-this-week
+book_number: 5
+transitions:
+- transition_id: book5-window-labeled-count
+  subject: public rota
+  attribute: coverage visibility
+  before: covered intervals are counted while names and reasons remain private
+  after: each count names its interval and the next invitation date is separate; names
+    and reasons remain private
+  explanation: Inez and Nessa find the total was accurate for the prior week, then
+    change the public page to identify its time window without listing the resident.
+- transition_id: book5-anonymous-offer-window
+  subject: anonymous resident offer
+  attribute: interval choice
+  before: null
+  after: one-week offer ended Sunday; the resident declined the next interval and
+    left a later invitation open
+  explanation: The resident privately confirms the offer's end date, declines the
+    current interval, and asks only to be invited again later.
+- transition_id: book5-ren-date-check-boundary
+  subject: Ren witness role
+  attribute: verification limit
+  before: null
+  after: when asked, Ren can confirm posted dates but cannot establish consent or
+    future availability
+  explanation: Ren checks the posting sequence at Inez's request and explicitly limits
+    what his record check proves.
+resolved_commitment_ids: []
+source_book_expression:
+  book_number: 5
+  book_id: book_01
+  revision: 2
+  expression_id: book_01:accepted_v002
+  acceptance_id: book_acceptance_6e6bc0c68704c178205a694db879224b
+  content_hash: sha256:b951670c61ef4533bb768d1489774c7b602a272928189ab202fb586275ba9f8a
+  source_receipt_id: book-expression-source-26c9dd05e669f7161d6cde0bd9de1173

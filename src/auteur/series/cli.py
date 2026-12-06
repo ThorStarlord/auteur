@@ -109,6 +109,15 @@ def register_series_subcommands(sub) -> None:
     p.add_argument("--output", type=Path, required=True)
 
     p = commands.add_parser(
+        "import-book-expression-source",
+        help="Import a reference to a separately accepted Book Expression.",
+    )
+    p.add_argument("project", type=Path)
+    p.add_argument("--book", type=int, required=True)
+    p.add_argument("--book-project", type=Path, required=True)
+    p.add_argument("--identity-candidate", type=Path, required=True)
+
+    p = commands.add_parser(
         "impact", help="Show accepted-artifact impact and reconciliation review order."
     )
     p.add_argument("project", type=Path)
@@ -572,6 +581,27 @@ def handle_series_command(args) -> int:
             print(f"Identity candidate written: {candidate_path}")
             print(f"Source record written: {source_record_path}")
             print("The candidate is noncanonical; accept it through the Identity owner.")
+            return 0
+        except Exception as exc:
+            print(f"Error: {exc}")
+            return 1
+
+    if args.series_command == "import-book-expression-source":
+        try:
+            receipt = SeriesVerticalSliceService(
+                args.project
+            ).import_accepted_book_expression_source(
+                args.book,
+                book_project=args.book_project,
+                identity_candidate=args.identity_candidate,
+            )
+            print(
+                f"Imported accepted Book {receipt.source.book_number} "
+                "Expression reference into the Series project."
+            )
+            print(f"Source: {receipt.source.expression_id}")
+            print(f"Receipt ID: {receipt.receipt_id}")
+            print("This records a Book reference; it does not accept a Series outcome.")
             return 0
         except Exception as exc:
             print(f"Error: {exc}")

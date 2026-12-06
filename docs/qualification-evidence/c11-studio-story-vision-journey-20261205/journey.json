@@ -125,5 +125,171 @@
       "sha256": "8ec5975cfdd5ec2b80941e022f4ed1b156dce044b235f81fd722e1635f7823a6",
       "bytes": 1707
     }
+  },
+  "realization_check_apply_20261206": {
+    "evidence_type": "bounded_product_use_not_qualification",
+    "recorded_at": "2026-12-06",
+    "source_identity": {
+      "git_head": "9bb4b482302e0a077b4d21be313ccb41cf858bd6",
+      "branch": "codex/c9-book-expression-source-20261206",
+      "repository_root": "H:/GithubRepositories/auteur/.worktrees/c9-book-expression-source-20261206",
+      "git_common_dir": "H:/GithubRepositories/auteur/.git",
+      "python": "3.14.3",
+      "package_import": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-book-expression-source-20261206\\src\\auteur\\__init__.py",
+      "source_execution": "PYTHONPATH=<exact-worktree>/src"
+    },
+    "disposable_canvas": {
+      "project_artifact": "realization-check-apply-20261206/project/.auteur/beginner/studio/canvases/realization-check-apply/",
+      "canvas_id": "realization-check-apply",
+      "revision_after_apply": 3,
+      "story_vision": "In a canal settlement, distributing water and recording unpaid repair time changes who thinks they owe whom. A lantern marks each newly offered interval. \ud83e\udded",
+      "accepted_story_identity": null,
+      "blueprint": null
+    },
+    "studio_journey": [
+      {
+        "step": "served Studio whole-story preparation",
+        "request_sha256": "fee8973956eee2a2f0a067758f686aa2163c67b6bb445963386e8eb57292b3ee",
+        "operation": "develop",
+        "focus_ids": [],
+        "observation": "Studio prepared a source-bound whole-story Realization request from the working Architecture and Story Vision."
+      },
+      {
+        "step": "agent response through Studio manual fallback",
+        "owner_status": "ready",
+        "observation": "The active coding agent returned one working scene candidate through the served page HostAgentResponse control; existing Realization owner validation stored it without accepting story prose."
+      },
+      {
+        "step": "Studio Check result",
+        "owner_status": "ready",
+        "visible_status": "Working concrete story proposal ready. Not accepted.",
+        "observation": "The first candidate remained visibly noncanonical."
+      },
+      {
+        "step": "source-bound revision and Check result",
+        "request_sha256": "3868a3bfbd86cf198f3e3aa3bcba28fefb7e9d3eede5132e4503c03e1d2c7e69",
+        "operation": "revise",
+        "owner_status": "review_ready",
+        "visible_review_diff": "elements changed: copied-repair-row",
+        "observation": "The revision request included the exact prior candidate, Architecture request hash, Story Vision and natural-language change instruction; the page displayed the owner-generated diff before application."
+      },
+      {
+        "step": "Studio Apply",
+        "owner_status": "ready",
+        "candidate_id": "copied-repair-row",
+        "observation": "The owner applied the reviewed working Realization revision; the review panel closed and the updated description became the current candidate."
+      }
+    ],
+    "windows_cli_resume": {
+      "python": "3.14.3",
+      "pythonioencoding": "cp1252",
+      "pythonutf8_set": false,
+      "pending_request_show_exit_code": 0,
+      "pending_request_stdout_ascii_json": true,
+      "story_vision_u1f9ed_preserved_as_json_escape": true,
+      "fresh_process_after_apply_exit_code": 0,
+      "fresh_process_status": "ready",
+      "fresh_process_candidate_matches_applied_revision": true
+    },
+    "authority_and_claim_limits": {
+      "realization": "working, noncanonical proposal only",
+      "story_identity_or_blueprint_written": false,
+      "existing_creative_projects_modified": false,
+      "human_usability_or_preference_evidence": false,
+      "claim_ceiling": "One exact-source agent-run served Studio Realization develop, revise, Check, Apply and fresh-process recovery journey. This advances C11/P3 product-use evidence but does not establish C11/M2, M6, human UX, independent creative effectiveness, or release qualification."
+    },
+    "focused_validation": {
+      "pytest_suites": [
+        "tests/test_beginner_studio_realization.py",
+        "tests/test_working_book_revision.py",
+        "tests/test_beginner_studio_architecture_apply_cli.py",
+        "tests/test_beginner_studio_architecture_inquiry.py",
+        "tests/test_beginner_studio_architecture.py",
+        "tests/test_beginner_studio_architecture_to_realization_browser.py"
+      ],
+      "pytest_exit_code": 0,
+      "pytest_result": "114 passed in 55.98s",
+      "ruff_changed_files": "All checks passed for src/auteur/beginner/studio_realization.py, tests/test_beginner_studio_realization.py, and tests/test_working_book_revision.py."
+    },
+    "retained_store": {
+      "path": "docs/qualification-evidence/c11-studio-story-vision-journey-20261205/realization-check-apply-20261206/project/.auteur/beginner/studio/canvases/realization-check-apply",
+      "file_count": 13,
+      "bytes": 73145,
+      "tree_sha256": "1147136de2ea823dc092a2618928909a2313c3fcabcd709528b9b5b32a7c2024",
+      "files": [
+        {
+          "path": ".canvas.lock",
+          "bytes": 1,
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        {
+          "path": "architecture/current.json",
+          "bytes": 3394,
+          "sha256": "1010f29d48a544da9e86758fddb2eed249cd4b268987e2a412419ed25e6b1b72"
+        },
+        {
+          "path": "architecture/latest_request.json",
+          "bytes": 94,
+          "sha256": "ab72e7fa7713118a92b47ee21997eb12cc66609e6a7f500dbfeea422b56e56fa"
+        },
+        {
+          "path": "architecture/requests/a41e87fd391427480dd1d22c36f39dfc47f224acc7acc5d6d61608ca3b83e23a/request.json",
+          "bytes": 49377,
+          "sha256": "155a3d91fe949ba54058e906a8fc941158985e64dfd3899662f66ee5af163f43"
+        },
+        {
+          "path": "architecture/requests/a41e87fd391427480dd1d22c36f39dfc47f224acc7acc5d6d61608ca3b83e23a/response.json",
+          "bytes": 1267,
+          "sha256": "83ed718ac1b3586272dc64293e619a247fa07eafa3b2b3d5cfc9c2616ed929cb"
+        },
+        {
+          "path": "canvas.json",
+          "bytes": 855,
+          "sha256": "23f9a20c97bfa781bdd60a55a9463773a3e87686dcd15526c1332822cbec289a"
+        },
+        {
+          "path": "realization/current.json",
+          "bytes": 1248,
+          "sha256": "b0b94d336a7fe1ef249fe17e6c5e564a1ceec8300c7e82ec36c313dc01bfa36f"
+        },
+        {
+          "path": "realization/latest_request.json",
+          "bytes": 94,
+          "sha256": "11d45f633c0435aaf1ef1da70aaf8c6f6e4664bb246f437abffb8488c192e46c"
+        },
+        {
+          "path": "realization/requests/3868a3bfbd86cf198f3e3aa3bcba28fefb7e9d3eede5132e4503c03e1d2c7e69/request.json",
+          "bytes": 6737,
+          "sha256": "11bb250173d658fb8b1e3d30bcc75748b2d2f578025136e6e4568fb233e78b3d"
+        },
+        {
+          "path": "realization/requests/3868a3bfbd86cf198f3e3aa3bcba28fefb7e9d3eede5132e4503c03e1d2c7e69/response.json",
+          "bytes": 1342,
+          "sha256": "ed4a028ca32c964ce801d81ba9c25a627325d6d962f548e21b60009ad72682c4"
+        },
+        {
+          "path": "realization/requests/3868a3bfbd86cf198f3e3aa3bcba28fefb7e9d3eede5132e4503c03e1d2c7e69/review.json",
+          "bytes": 1712,
+          "sha256": "71e80230bf05bba9e6d2ee99f54ec3faea666b394f6af12580b14f0825c743b4"
+        },
+        {
+          "path": "realization/requests/fee8973956eee2a2f0a067758f686aa2163c67b6bb445963386e8eb57292b3ee/request.json",
+          "bytes": 5731,
+          "sha256": "834fd77d6832e2011ca3a5a7960097e9d455d2c83eedf2a48f9fdabe95e5432a"
+        },
+        {
+          "path": "realization/requests/fee8973956eee2a2f0a067758f686aa2163c67b6bb445963386e8eb57292b3ee/response.json",
+          "bytes": 1293,
+          "sha256": "8fb26f14779466d5b9aed3aba603c66abd44e04bafc92fe5fe80636e42f017a1"
+        }
+      ]
+    },
+    "route_sequence": [
+      "POST /api/beginner/studio/canvases/{canvas_id}/realization/prepare",
+      "POST /api/beginner/studio/canvases/{canvas_id}/realization/host-agent-response",
+      "GET /api/beginner/studio/canvases/{canvas_id}/realization",
+      "POST /api/beginner/studio/canvases/{canvas_id}/realization/apply",
+      "fresh process: python -m auteur.beginner.studio_realization ... show"
+    ]
   }
 }

@@ -1,0 +1,224 @@
+{
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "identity.propagation.role_rule.ambiguous_subject",
+      "message": "Multiple declared transformation subjects; no single unambiguous correspondence exists (BLOCKED, no mutation).",
+      "evidence": [
+        "source: characters[1].undergoes_central_change",
+        "value: Ren Ito"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Resolve the contradiction in the StoryIdentity (author-decision required)."
+        ],
+        "challenge_intent": [
+          "Declare the missing structured commitment so propagation can proceed deterministically."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "identity.propagation.role_rule.ambiguous_subject",
+      "message": "Multiple declared transformation subjects; no single unambiguous correspondence exists (BLOCKED, no mutation).",
+      "evidence": [
+        "source: characters[2].undergoes_central_change",
+        "value: Nessa Flores"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Resolve the contradiction in the StoryIdentity (author-decision required)."
+        ],
+        "challenge_intent": [
+          "Declare the missing structured commitment so propagation can proceed deterministically."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.identity.missing",
+      "message": "Character 'Inez Vale' has no character identity defined.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "character.identity is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Define a CharacterIdentity for 'Inez Vale' with archetype and psychology layers."
+        ],
+        "challenge_intent": [
+          "Skip identity for minor characters with no significant dramatic function."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.identity.missing",
+      "message": "Character 'Ren Ito' has no character identity defined.",
+      "evidence": [
+        "character.name = Ren Ito",
+        "character.identity is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Define a CharacterIdentity for 'Ren Ito' with archetype and psychology layers."
+        ],
+        "challenge_intent": [
+          "Skip identity for minor characters with no significant dramatic function."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.identity.missing",
+      "message": "Character 'Nessa Flores' has no character identity defined.",
+      "evidence": [
+        "character.name = Nessa Flores",
+        "character.identity is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Define a CharacterIdentity for 'Nessa Flores' with archetype and psychology layers."
+        ],
+        "challenge_intent": [
+          "Skip identity for minor characters with no significant dramatic function."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "characters.no_antagonist",
+      "message": "No antagonist character declared.",
+      "evidence": [
+        "No character with role=antagonist in characters list."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add an antagonist character to personify the central resistance."
+        ],
+        "challenge_intent": [
+          "Keep antagonist-free if conflict is entirely internal or environmental."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "character.arc.too_steep",
+      "message": "Character 'Inez Vale' arc covers 100% over 1 chapters (~100% per chapter). The arc may feel rushed.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "arc_start_percentage = 0",
+        "arc_end_percentage = 100",
+        "estimated_chapters = 1"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Increase chapter count or adjust arc percentages for more gradual progression.",
+          "Add intermediate milestones to ensure the arc does not skip stages."
+        ],
+        "challenge_intent": [
+          "Keep steep arc if the transformation is meant to be abrupt or crisis-driven."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "character.arc.too_steep",
+      "message": "Character 'Ren Ito' arc covers 100% over 1 chapters (~100% per chapter). The arc may feel rushed.",
+      "evidence": [
+        "character.name = Ren Ito",
+        "arc_start_percentage = 0",
+        "arc_end_percentage = 100",
+        "estimated_chapters = 1"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Increase chapter count or adjust arc percentages for more gradual progression.",
+          "Add intermediate milestones to ensure the arc does not skip stages."
+        ],
+        "challenge_intent": [
+          "Keep steep arc if the transformation is meant to be abrupt or crisis-driven."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "character.arc.too_steep",
+      "message": "Character 'Nessa Flores' arc covers 100% over 1 chapters (~100% per chapter). The arc may feel rushed.",
+      "evidence": [
+        "character.name = Nessa Flores",
+        "arc_start_percentage = 0",
+        "arc_end_percentage = 100",
+        "estimated_chapters = 1"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Increase chapter count or adjust arc percentages for more gradual progression.",
+          "Add intermediate milestones to ensure the arc does not skip stages."
+        ],
+        "challenge_intent": [
+          "Keep steep arc if the transformation is meant to be abrupt or crisis-driven."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "genre.setup_contract.insufficient_runway",
+      "message": "The 'Mystery' genre contract requires a 'medium' emotional runway, but the story container length is 'short_story'.",
+      "evidence": [
+        "genre = Mystery",
+        "emotional_runway = medium",
+        "length_class = short_story"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Increase story container length to a longer format (e.g., novel or novella) to give the emotional runway sufficient scene budget.",
+          "Use compressed setup strategies to deliver the required emotional foundation in fewer scenes."
+        ],
+        "challenge_intent": [
+          "Proceed with the short container but ensure maximum efficiency in establishing relationship/world baselines."
+        ]
+      },
+      "genre_recommendation_flow": {
+        "selected_genre": "mystery",
+        "load_bearing_expectation": "emotional_runway_before_betrayal",
+        "user_override": "remove_long_build_up",
+        "auteur_diagnosis": "genre_contract_risk",
+        "consequence": "Audience may not emotionally invest in the bond, weakening betrayal impact.",
+        "options": {
+          "preserve_genre": {
+            "recommendation": "Use compressed emotional runway instead of deleting setup."
+          },
+          "subvert_genre": {
+            "recommendation": "Make the suddenness itself the product: shock, destabilization, brutality."
+          },
+          "reclassify": {
+            "recommendation": "Treat this as betrayal vignette / dark transgression rather than full netorare."
+          },
+          "override_anyway": {
+            "recommendation": "Proceed, but mark genre confidence lower."
+          }
+        }
+      }
+    }
+  ]
+}

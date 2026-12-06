@@ -1,0 +1,16 @@
+﻿id: folded-strip
+chapter_id: chapter_01
+participants: [inez, nessa]
+pov_character_id: inez
+location: maintenance desk
+summary: Inez notices the strip's folded edge and Nessa recalls advancing it after recording the count, giving Inez a physical sequence to verify.
+goal: Inez wants to establish whether the date strip moved before or after the count marks were written.
+opposition: The board has no posted update time and Nessa remembers the order only approximately.
+turn: The fold shows a fresh crease beneath the count card, suggesting the strip changed after the total was written.
+decision: Inez keeps the old marks intact and asks Ren for a bounded date check.
+outcome: The mismatch has a testable timeline without identifying an offer's owner.
+knowledge: []
+emotional_changes:
+  - Unease sharpens into a fair, answerable question.
+arc_realizations:
+  - Evidence about time does not require evidence about identity.

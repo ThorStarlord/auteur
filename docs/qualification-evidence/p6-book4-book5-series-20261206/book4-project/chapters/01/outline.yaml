@@ -1,0 +1,105 @@
+﻿scope: chapter
+chapter_index: 1
+chapter_summary: After lift repairs end, Inez discovers the volunteer rota is fully copied from the temporary repair schedule although no one has renewed those offers. She traces the carbon copy to Nessa, verifies the dates with Ren only within his chosen witness role, and helps residents replace assumed renewals with fresh, bounded choices.
+scenes:
+  - scene_id: date-strip
+    pov_character: Inez Vale
+    location: building noticeboard
+    summary: Inez sees the post-repair rota marked fully covered, then notices that its carbon marks and date strip match the temporary lift-repair schedule. She records the mismatch between a schedule that looks current and offers that have not been renewed.
+    key_events:
+      - The lift repair has ended, but every future interval on the rota appears assigned.
+      - A faded date strip and carbon transfer match the temporary repair rota.
+      - Inez decides to trace the source before asking anyone whether they still volunteer.
+    character_state_changes: []
+    arc_advancements:
+      - character: Inez Vale
+        milestone_touched: Treats a filled schedule as a claim that needs evidence, not as proof of consent.
+        delta_pct: 20
+    estimated_tension: 6
+    emotional_tone: Familiar routine turning uncertain
+  - scene_id: carbon-copy
+    pov_character: Inez Vale
+    location: maintenance desk
+    summary: Nessa admits she copied the temporary rota forward because she feared the building would lose coverage after the repair. Ren checks the dated witness record he has agreed to review; it confirms the copy but contains no fresh offers, and he declines to infer what any neighbor wants.
+    key_events:
+      - Nessa recognizes the carbon edge and explains that she copied the repair schedule forward.
+      - Ren confirms the date and sequence of the copies within his chosen record-check role.
+      - No record shows residents renewing their names or intervals for the future.
+      - Inez understands that the mystery is how the rota became full, not who caused harm.
+    character_state_changes: []
+    arc_advancements:
+      - character: Inez Vale
+        milestone_touched: Separates the source of an entry from the consent it appears to represent.
+        delta_pct: 25
+      - character: Ren Ito
+        milestone_touched: Checks what the record can prove and leaves neighbors' choices to them.
+        delta_pct: 15
+    estimated_tension: 8
+    emotional_tone: Suspicion settling into concern
+  - scene_id: open-square
+    pov_character: Inez Vale
+    location: common room
+    summary: Inez shows Nessa how the copied marks make future coverage look settled. Nessa explains the pressure to keep help available, and the residents choose a public rota that shows open intervals without names or reasons while they make fresh offers for the next week.
+    key_events:
+      - Inez demonstrates that the carbon marks come from the temporary rota rather than new replies.
+      - Nessa recognizes that keeping coverage visible did not give her authority to renew anyone's offer.
+      - Residents choose an open-square schedule that separates coverage from public identity.
+      - One resident renews only the next week's interval and keeps the choice of future weeks open.
+    character_state_changes: []
+    arc_advancements:
+      - character: Inez Vale
+        milestone_touched: Offers a workable schedule without publishing a neighbor's reason or treating silence as consent.
+        delta_pct: 30
+      - character: Nessa Flores
+        milestone_touched: Replaces copied certainty with a process for asking again.
+        delta_pct: 20
+    estimated_tension: 8
+    emotional_tone: Unease giving way to practical relief
+  - scene_id: fresh-marks
+    pov_character: Inez Vale
+    location: building noticeboard
+    summary: Inez replaces the carried-forward names with fresh marks for the intervals residents actually chose and leaves the unclaimed squares visible. When Nessa asks about next week, Inez sets a new invitation date instead of extending the current offers; Ren agrees to check the dates when invited.
+    key_events:
+      - The public rota now distinguishes confirmed coverage from intervals still open.
+      - A resident's one-week offer is recorded for that week only.
+      - Ren chooses to check future dates when asked, without becoming the default witness.
+      - Inez leaves a dated space for the next invitation rather than copying the rota forward.
+    character_state_changes: []
+    arc_advancements:
+      - character: Inez Vale
+        milestone_touched: Lets an open interval remain open rather than disguising it as a promise.
+        delta_pct: 25
+      - character: Ren Ito
+        milestone_touched: Keeps his record-checking role specific and chosen.
+        delta_pct: 10
+    estimated_tension: 6
+    emotional_tone: Quiet relief with a deliberate open ending
+arc_pushes:
+  - Inez moves from reading a complete rota as evidence of renewed commitment to asking what each mark can actually prove.
+  - Nessa turns a well-meant copied schedule into a process for inviting fresh choices.
+  - Ren preserves a useful but bounded witness role that remains conditional on being asked.
+contract_compliance:
+  - rule: The copied schedule is identified through dated physical evidence before anyone explains it.
+    how_honored: The matching carbon marks and date strip lead Inez to Nessa's source copy.
+  - rule: No neighbor's identity or private reason is required to make coverage visible.
+    how_honored: Residents choose an open-square rota that records intervals and coverage without names or explanations.
+  - rule: Ren checks records only within the role he chose and does not speak for another resident.
+    how_honored: He confirms dates and leaves every offer to its owner.
+  - rule: An offer made for one week does not automatically renew for later weeks.
+    how_honored: Inez records the chosen week and schedules a later invitation rather than copying the mark forward.
+  - rule: Nessa's mistake remains a repairable workflow assumption, not villainous intent.
+    how_honored: She explains the pressure that led her to copy the rota and helps residents replace it.
+expected_elements_touched:
+  - A fully assigned post-repair rota has no fresh offers behind its entries.
+  - The carbon copy and date strip reveal how the old schedule was carried forward.
+  - Ren checks only the record details within his chosen witness role.
+  - Residents choose fresh intervals without exposing their names or reasons.
+  - The schedule shows open intervals and makes no promise of automatic renewal.
+forbidden_tropes_avoided:
+  - A malicious caretaker who secretly removes or assigns volunteers.
+  - A public reveal of private reasons or resident identities.
+  - Treating silence or a past offer as consent to future work.
+  - Ren speaking for a neighbor or becoming the building's default witness.
+estimated_chapter_tension: 8
+thematic_reinforcement: The old carbon marks explain why the rota looks full, but only each neighbor's fresh choice can fill a future interval.
+conflict_report: null

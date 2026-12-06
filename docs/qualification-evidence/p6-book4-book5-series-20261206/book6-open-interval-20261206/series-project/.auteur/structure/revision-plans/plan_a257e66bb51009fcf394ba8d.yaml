@@ -1,0 +1,459 @@
+plan_id: plan_a257e66bb51009fcf394ba8d
+project: auteur-book6-studio-20261206-1b07cda69b1740c7b553be99418a6bb1
+source_ids:
+- book6-connected-whole-story-structure-20261206
+target_ids:
+- blueprint
+target_hashes:
+  blueprint: sha256:914e82b73bd291f352e68c6e7b67c34cbaad828c7bd55202649b067e554360ab
+diagnostic_ref: null
+proposal_path: C:\Users\Admin\AppData\Local\Temp\auteur-book6-studio-20261206-1b07cda69b1740c7b553be99418a6bb1\structure\proposals\book6-connected-whole-story-structure.yaml
+operations:
+- operation_id: op_0
+  target_id: characters
+  target_type: blueprint_field
+  operation_type: replace
+  before_expectation: {}
+  requested_change:
+    characters:
+    - name: Inez Vale
+      role: protagonist
+      arc_type: growth
+      arc_start_percentage: 0
+      arc_end_percentage: 100
+      current_arc_percentage: 0
+      key_milestones:
+      - at_percentage: 25
+        description: Follows the dated interval evidence before seeking a person.
+      - at_percentage: 50
+        description: Recognizes the open square is not the separate later invitation.
+      - at_percentage: 75
+        description: Accepts that the record can settle coverage without identifying
+          the resident.
+      - at_percentage: 100
+        description: Leaves the later invitation as a choice rather than a promise.
+      current_state:
+        location: null
+        physical: null
+        emotional: null
+        inventory: []
+        relationships: []
+        secrets_known: []
+      identity: null
+      categorization: null
+    - name: Ren Ito
+      role: ally
+      arc_type: growth
+      arc_start_percentage: 0
+      arc_end_percentage: 100
+      current_arc_percentage: 0
+      key_milestones:
+      - at_percentage: 25
+        description: Confirms a posted date only when asked.
+      - at_percentage: 50
+        description: Shows what a date check establishes and what it cannot prove.
+      - at_percentage: 75
+        description: Sees his bounded check as a reason for shared evidence, not repeated
+          personal duty.
+      - at_percentage: 100
+        description: Lets the public record carry interval verification without speaking
+          for the resident.
+      current_state:
+        location: null
+        physical: null
+        emotional: null
+        inventory: []
+        relationships: []
+        secrets_known: []
+      identity: null
+      categorization: null
+    - name: Nessa Flores
+      role: supporting
+      arc_type: growth
+      arc_start_percentage: 0
+      arc_end_percentage: 100
+      current_arc_percentage: 0
+      key_milestones:
+      - at_percentage: 25
+        description: Keeps the total provisional while the current interval is unclear.
+      - at_percentage: 50
+        description: Finds the count and invitation are being read as one state.
+      - at_percentage: 75
+        description: Separates covered intervals, open squares, and later invitations.
+      - at_percentage: 100
+        description: Makes the public record legible without exposing names or reasons.
+      current_state:
+        location: null
+        physical: null
+        emotional: null
+        inventory: []
+        relationships: []
+        secrets_known: []
+      identity: null
+      categorization: null
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 0
+- operation_id: op_1
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.central_question
+    value: What fair clue lets neighbors and readers distinguish an uncovered open
+      square from an open later invitation?
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 1
+- operation_id: op_2
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.thesis
+    value: Curiosity becomes recognition when a dated record separates what is covered
+      from what remains the resident?s choice.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 2
+- operation_id: op_3
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.motifs
+    value:
+    - open square
+    - dated interval
+    - invitation
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 3
+- operation_id: op_4
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.type
+    value: main_plot
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 4
+- operation_id: op_5
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.want.author_text
+    value: Inez wants to understand why the revised rota's open square and the later
+      open invitation can be read as the same promise even though they describe different
+      states.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 5
+- operation_id: op_6
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.want.checkable_claims
+    value:
+    - Inez investigates why an uncovered interval and a later invitation are being
+      read as the same promise, without seeking the offerer?s identity.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 6
+- operation_id: op_7
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.want.consequence_scale
+    value: null
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 7
+- operation_id: op_8
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.want.escalation_ceiling
+    value: null
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 8
+- operation_id: op_9
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.resistance.author_text
+    value: Accepted Book 5 history says the anonymous one-week offer ended Sunday,
+      the resident declined the next interval, and a later invitation remains open.
+      The board must remain fair evidence without revealing identity or allowing an
+      old count to renew itself.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 9
+- operation_id: op_10
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.resistance.checkable_claims
+    value:
+    - The Book 5 offer ended Sunday and the next interval was declined.
+    - The later invitation has its own date and does not establish coverage or consent.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 10
+- operation_id: op_11
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.resistance.consequence_scale
+    value: null
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 11
+- operation_id: op_12
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.resistance.escalation_ceiling
+    value: null
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 12
+- operation_id: op_13
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.conflict.author_text
+    value: Inez traces what the date and status marks establish without seeking the
+      resident's identity; Nessa needs a public display that is both legible and privacy-preserving;
+      Ren can verify dates only when asked, so the resolution must not make him a
+      standing checker.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 13
+- operation_id: op_14
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.conflict.checkable_claims
+    value:
+    - Inez follows date and status evidence; Nessa needs legible public labels; Ren
+      verifies dates only when asked.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 14
+- operation_id: op_15
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.conflict.consequence_scale
+    value: null
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 15
+- operation_id: op_16
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.conflict.escalation_ceiling
+    value: null
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 16
+- operation_id: op_17
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.stakes.author_text
+    value: Confusing an open square with future coverage could leave a neighbor waiting
+      for help that was never offered; exposing the offerer or treating the invitation
+      as a promise would violate resident choice.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 17
+- operation_id: op_18
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.stakes.checkable_claims
+    value:
+    - A neighbor may wait for help never offered.
+    - Naming the resident or inferring a reason would violate resident choice.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 18
+- operation_id: op_19
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.stakes.consequence_scale
+    value: null
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 19
+- operation_id: op_20
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.stakes.escalation_ceiling
+    value: null
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 20
+- operation_id: op_21
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.change.author_text
+    value: Inez shifts from verifying a time window before seeking an identity to
+      treating the record's limits as sufficient evidence; Nessa moves from leaving
+      an uncertain total provisional to separating uncovered intervals from open invitations;
+      Ren's bounded date-check request becomes a reason to make verification a shared
+      record practice, not a recurring personal duty.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 21
+- operation_id: op_22
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.change.checkable_claims
+    value:
+    - Inez accepts the record?s limits as sufficient evidence.
+    - Nessa separates covered intervals, open squares, and later invitations.
+    - Ren?s bounded date check motivates shared verification without recurring personal
+      duty.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 22
+- operation_id: op_23
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.change.consequence_scale
+    value: null
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 23
+- operation_id: op_24
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.change.escalation_ceiling
+    value: null
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 24
+- operation_id: op_25
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.thematic_function
+    value: Curiosity earns recognition when the dated record distinguishes current
+      coverage, an open square, and a later invitation while leaving the resident?s
+      choice private.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 25
+- operation_id: op_26
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.threads
+    value: []
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 26
+scope:
+  target_artifact_ids:
+  - blueprint
+  allowed_fields: []
+  allowed_operations: []
+  protected_artifact_ids: []
+state: applied
+preconditions:
+- target_id: blueprint
+  expected_hash: sha256:914e82b73bd291f352e68c6e7b67c34cbaad828c7bd55202649b067e554360ab
+  actual_hash: sha256:914e82b73bd291f352e68c6e7b67c34cbaad828c7bd55202649b067e554360ab
+  met: true
+  message: ''
+supersedes: null
+superseded_by: null
+created_at: '2026-12-06T09:12:58.541898+00:00'
+updated_at: '2026-12-06T09:13:20.409420+00:00'

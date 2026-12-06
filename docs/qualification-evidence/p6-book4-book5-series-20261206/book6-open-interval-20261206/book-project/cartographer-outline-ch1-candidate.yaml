@@ -1,0 +1,158 @@
+scope: chapter
+chapter_index: 1
+chapter_summary: Inez and Nessa trace a confusing rota entry through its dated sequence;
+  one requested date check confirms the record's limits, and Nessa separates the uncovered
+  interval from a distinct later invitation without exposing the resident.
+scenes:
+- scene_id: scene_01_01
+  pov_character: Inez Vale
+  location: Shared-building rota board
+  summary: While Nessa prepares the next count, a neighbor reads the open square and
+    the separately dated later invitation as one promise. Inez feels the pull to ask
+    who wrote the invitation, but keeps her attention on what the public record can
+    establish.
+  key_events:
+  - Nessa leaves the count provisional because the next interval has no recorded offer.
+  - A neighbor asks whether the later invitation covers the open square.
+  - Inez notices that the offer ended Sunday and that the invitation is listed separately.
+  - The weekly page must be clarified before anyone relies on it.
+  character_state_changes:
+  - character: Inez Vale
+    field: evidence focus
+    before: Looks for the person who could explain the invitation.
+    after: Follows the dated entries before considering any personal explanation.
+  - character: Nessa Flores
+    field: public count
+    before: Leaves the count provisional while the interval is unclear.
+    after: Holds the count open until the dates and statuses are separated.
+  arc_advancements:
+  - character: Inez Vale
+    milestone_touched: Follows the dated interval evidence before seeking a person.
+    delta_pct: 25
+  - character: Nessa Flores
+    milestone_touched: Keeps the total provisional while the current interval is unclear.
+    delta_pct: 25
+  estimated_tension: 8
+  emotional_tone: Curiosity turning to unease
+- scene_id: scene_01_02
+  pov_character: Inez Vale
+  location: Rota table beside the notice board
+  summary: 'Inez compares the dated entries: the prior offer ended Sunday, the next
+    interval is uncovered, and the later invitation has its own date. She asks Ren
+    to confirm only the posted end date; he confirms the date but cannot speak for
+    consent or future availability.'
+  key_events:
+  - Inez compares the offer end date, the open square, and the later invitation as
+    separate entries.
+  - A neighbor is ready to count the later invitation as coverage for the open interval.
+  - Inez asks Ren once to confirm the date printed on the prior offer.
+  - Ren confirms the posted date and draws a clear boundary around what it does not
+    establish.
+  - Nessa recognizes that the count and invitation have been read as one state.
+  character_state_changes:
+  - character: Inez Vale
+    field: interpretation
+    before: Treats the invitation as a clue that may require a person to explain it.
+    after: Recognizes the dates distinguish coverage from a later possibility.
+  - character: Ren Ito
+    field: verification role
+    before: Has been asked for one bounded date check.
+    after: Confirms only the posted date and leaves consent and future availability
+      with the resident.
+  - character: Nessa Flores
+    field: record reading
+    before: Sees an ambiguous count and invitation on the same page.
+    after: Sees that the dated sequence separates two different states.
+  arc_advancements:
+  - character: Inez Vale
+    milestone_touched: Recognizes the open square is not the separate later invitation.
+    delta_pct: 50
+  - character: Ren Ito
+    milestone_touched: Confirms a posted date only when asked.
+    delta_pct: 25
+  - character: Nessa Flores
+    milestone_touched: Finds the count and invitation are being read as one state.
+    delta_pct: 50
+  estimated_tension: 9
+  emotional_tone: Ambiguity under time pressure
+- scene_id: scene_01_03
+  pov_character: Inez Vale
+  location: Shared-building rota board
+  summary: Nessa records the covered interval through Sunday, leaves the next interval
+    visibly open, and places the later invitation under its own date. The dated sequence
+    carries the distinction without a new standing promise or a legend that claims
+    to settle the Series practice.
+  key_events:
+  - Nessa records only coverage established by the prior dated offer.
+  - The next interval remains uncovered; no mark turns the later invitation into coverage.
+  - The later invitation stays separately dated and open to the resident's choice.
+  - Inez accepts the public record as sufficient and does not seek the resident's
+    identity or reason.
+  - Ren leaves date verification to the shared record rather than taking on a recurring
+    duty.
+  - The current Book 6 interval question closes while the accepted Series remains
+    ongoing.
+  character_state_changes:
+  - character: Inez Vale
+    field: choice under uncertainty
+    before: Wants to resolve the ambiguity by finding who wrote the invitation.
+    after: Accepts the record's limits as sufficient evidence and leaves the resident
+      unnamed.
+  - character: Nessa Flores
+    field: public record
+    before: Keeps a provisional total while the interval is ambiguous.
+    after: Separates covered intervals, open squares, and later invitations by date.
+  - character: Ren Ito
+    field: shared verification
+    before: His bounded date check risks becoming a personal expectation.
+    after: The record carries the interval distinction without a standing verifier.
+  arc_advancements:
+  - character: Inez Vale
+    milestone_touched: Leaves the later invitation as a choice rather than a promise.
+    delta_pct: 100
+  - character: Nessa Flores
+    milestone_touched: Makes the public record legible without exposing names or reasons.
+    delta_pct: 100
+  - character: Ren Ito
+    milestone_touched: Lets the public record carry interval verification without
+      speaking for the resident.
+    delta_pct: 100
+  estimated_tension: 9
+  emotional_tone: Recognition with restraint
+arc_pushes:
+- Inez follows dated evidence and lets the record answer the interval question without
+  seeking identity.
+- Nessa moves from a provisional total to a legible separation of covered, open, and
+  invited intervals.
+- Ren confirms one posted date when asked; the shared record carries the distinction
+  afterward.
+contract_compliance:
+- rule: A future interval requires a fresh dated offer; the earlier offer ended Sunday.
+  how_honored: Only the earlier dated interval is counted as covered; the next interval
+    remains open.
+- rule: Keep the resident unnamed and do not infer or demand a reason.
+  how_honored: The story resolves from dates and public status; no one seeks identity
+    or motive.
+- rule: A later invitation is separate and is not coverage, a standing promise, or
+    future availability.
+  how_honored: It remains under its own later date and does not fill the open square.
+- rule: Ren may confirm posted dates only when asked, not serve as a standing verifier.
+  how_honored: Inez makes one narrow request; the final record makes another personal
+    check unnecessary.
+- rule: Do not repeat the prior Book 5 date-strip advance or invent sabotage or a
+    culprit.
+  how_honored: The confusion comes from how distinct entries are read together; the
+    story uses no alteration, culprit, or repeated clue.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- secret deletion
+- sabotage
+- culprit reveal
+- resident identity or motive disclosure
+- later invitation treated as coverage
+- Ren as standing verifier
+- repeated Book 5 date-strip advance
+estimated_chapter_tension: 9
+thematic_reinforcement: Curiosity earns recognition when the dated record separates
+  coverage from invitation while leaving the resident's choice private.
+conflict_report: null

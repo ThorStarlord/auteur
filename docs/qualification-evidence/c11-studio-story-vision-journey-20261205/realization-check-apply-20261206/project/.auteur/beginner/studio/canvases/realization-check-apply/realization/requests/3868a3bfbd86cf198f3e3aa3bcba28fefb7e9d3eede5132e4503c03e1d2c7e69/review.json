@@ -1,0 +1,48 @@
+{
+  "request_sha256": "3868a3bfbd86cf198f3e3aa3bcba28fefb7e9d3eede5132e4503c03e1d2c7e69",
+  "prior_request_sha256": "fee8973956eee2a2f0a067758f686aa2163c67b6bb445963386e8eb57292b3ee",
+  "source_sha256": "a9afcc7ee89b9d5a09e229e4c32a22ffdd4ccdfc37a4ff76379cb7206f7b58f5",
+  "candidate": {
+    "schema_version": 1,
+    "summary": "A copied repair row briefly looks like a renewed offer; a neighbor catches the interval before anyone treats it as debt.",
+    "elements": [
+      {
+        "id": "copied-repair-row",
+        "kind": "scene",
+        "title": "The copied week",
+        "description": "At the water ledger, Inez finds last week's repair hours copied under this week's dates. Ren checks the lantern mark and refuses to count those hours as an offer. The council must reopen the schedule because its repair capacity is lower than promised; the worker remains unnamed, and no future interval is presumed.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "allocation_engine",
+          "fresh_offer_theme"
+        ],
+        "anchor_refs": []
+      }
+    ],
+    "links": [],
+    "architecture_feedback": [],
+    "open_questions": [
+      "Who was allowed to copy the old hours, and what record would keep the correction visible without naming the person who declines?"
+    ]
+  },
+  "changes": {
+    "elements": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "copied-repair-row"
+      ]
+    },
+    "links": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "architecture_feedback": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "summary_changed": false
+  }
+}

@@ -1,0 +1,58 @@
+recomposition_id: book_recomposition_book_publication_559f4898d50be98c
+artifact_type: book_reconciliation_recomposition
+authority: derived
+lifecycle: proposed
+role: reconciliation_recomposition
+canonical: false
+book_expression_id: book_01:expression_v001:recomposition
+source_book_expression: book_01:expression_v001
+source_book_revision: 1
+content_hash: sha256:20bb2b125576422701be7218c1ad754987c8cd6a521b56ff1f84d9de743a2012
+title_rendering: A Count for This Week
+separator: '---'
+order:
+- chapter_01
+- chapter_02
+- chapter_03
+chapters:
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:e7fb2a295bfa299cfeb898c4b61d29c7e6de18d9a7bfaa2b438cdb23eace8700
+- chapter_id: chapter_02
+  chapter_expression_id: chapter_02:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:4ecd8102ba5f274e98cf5581010d7773a8a0f399ae5df036427ddc6f8382cc8a
+- chapter_id: chapter_03
+  chapter_expression_id: chapter_03:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:94a34f6aa36fff0160aed631d6972497b9cb7f7d79e4e4945c02e8b634227cc1
+insertions: []
+source_pointers:
+  chapters:
+  - chapter_id: chapter_01
+    pointer_id: chapter_01:expression_v001
+  - chapter_id: chapter_02
+    pointer_id: chapter_02:expression_v001
+  - chapter_id: chapter_03
+    pointer_id: chapter_03:expression_v001
+  book_owned:
+    separator_pointer_id: null
+    order_pointer_id: null
+    title_rendering_pointer_id: book_pointer_title_87aa5a1a62206b6c
+    inserted_material_pointer_ids: []
+inspection_id: inspection_20261206062710320418
+publication_id: book_publication_559f4898d50be98c
+recomposed_at: '2026-12-06T06:28:20.869434+00:00'
+provenance:
+  method: pointer_based_recomposition
+  transformation:
+    id: expression.recompose_book_from_accepted_sources
+    version: 1
+  book_revision_at_approval:
+  - owned_kind: title
+    target_id: book_01
+    book_revision_at_approval: 1
+    book_hash_at_approval: sha256:a704e5830aa840d33a6c5ab8139e78d2de49f92aed92a0429583753abb6faee9
+  validation_status: fresh
+  accepted_book_pointer_changed: false

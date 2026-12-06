@@ -1,0 +1,50 @@
+inspection_id: inspection_20261206062710320418
+artifact_type: book_edit_inspection
+authority: derived
+lifecycle: generated
+book_expression_id: book_01:expression_v001
+book_revision: 1
+book_content_hash: sha256:a704e5830aa840d33a6c5ab8139e78d2de49f92aed92a0429583753abb6faee9
+external_manuscript:
+  path: working\book5-title-review.md
+  content_hash: sha256:b951670c61ef4533bb768d1489774c7b602a272928189ab202fb586275ba9f8a
+marker_contract:
+  version: 1
+status: changed
+chapter_findings: []
+book_findings:
+- finding_id: book:title
+  owner: book_expression
+  target_id: book_01
+  classification: title_changed
+  source_revision: 1
+  source_hash: sha256:a704e5830aa840d33a6c5ab8139e78d2de49f92aed92a0429583753abb6faee9
+  original_text: Before the Strip Turns
+  edited_text: A Count for This Week
+  recommended_proposal: book_title_change_proposal
+unresolved_findings: []
+provenance:
+  transformation:
+    id: expression.inspect_book_manuscript
+    version: 1
+  accepted_book: book_01:expression_v001
+  accepted_chapters:
+  - chapter_id: chapter_01
+    chapter_expression_id: chapter_01:expression_v001
+    accepted_revision: 1
+    content_hash: sha256:e7fb2a295bfa299cfeb898c4b61d29c7e6de18d9a7bfaa2b438cdb23eace8700
+    position: 1
+  - chapter_id: chapter_02
+    chapter_expression_id: chapter_02:expression_v001
+    accepted_revision: 1
+    content_hash: sha256:4ecd8102ba5f274e98cf5581010d7773a8a0f399ae5df036427ddc6f8382cc8a
+    position: 2
+  - chapter_id: chapter_03
+    chapter_expression_id: chapter_03:expression_v001
+    accepted_revision: 1
+    content_hash: sha256:94a34f6aa36fff0160aed631d6972497b9cb7f7d79e4e4945c02e8b634227cc1
+    position: 3
+  created_at: '2026-12-06T06:27:10.320512+00:00'
+freshness:
+  status: fresh
+  reasons: []

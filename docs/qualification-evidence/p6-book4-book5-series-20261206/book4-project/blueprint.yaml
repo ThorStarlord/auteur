@@ -1,0 +1,480 @@
+identity:
+  title: After the Repair
+  author_intent: The post-repair rota appears fully assigned because a caretaker copied
+    the temporary lift-repair schedule, not because neighbors volunteered again. Inez
+    traces the copy and the residents choose how each future interval is offered;
+    Ren decides which record checks he will take when asked.
+  target_experience:
+    primary: curiosity
+    progression: unease -> investigation -> recognition
+    secondary:
+    - tenderness
+    avoid:
+    - easy accusation
+    primary_emotional_promise: curiosity
+    secondary_palette:
+    - tenderness
+    avoided_experiences:
+    - easy accusation
+    emotional_trajectory: null
+    genre_emotion_stack: null
+    pov_experience_contracts: null
+  length_class: short_story
+  genre: mystery
+  subgenre: null
+  subgenres: []
+  mode: intimate
+  medium: short_story
+  medium_contract:
+    medium: short_story
+    format: short_form
+    release_model: complete_release
+    interaction_model: passive_reader
+    unit_of_delivery: story
+    representation_units:
+    - compressed prose
+    - scenes
+    - turns
+    modulation_biases:
+    - compression
+    - single dominant movement
+    medium_failure_modes:
+    - too many threads for the available runway
+  target_audience: adult
+  pov_type: third_person_limited_single
+  genre_contract_snapshot:
+    genre_id: mystery
+    display_name: Mystery
+    core_truth: The truth exists, can be discovered through logic, and has a cost.
+    audience_product: Intellectual satisfaction, epistemic certainty, revelation.
+    primary_excitement_beats:
+    - the crime or puzzle presented
+    - red herring or false lead
+    - key clue discovered
+    - the detective endangered or high stakes
+    - the final revelation or confrontation
+    required_tropes:
+    - clue logic
+    - clever deduction
+    - suspect pool
+    optional_tropes:
+    - noir detective
+    - locked room puzzle
+    - unreliable witness
+    forbidden_mismatches:
+    - no logical explanation
+    - unsolvable puzzle
+    - the real mystery is forgiving oneself
+    - random culprit introduced at the last minute without clues
+    common_failure_modes:
+    - The detective spends more time in therapy than investigating clues
+    - The puzzle is resolved by a magic coincidence rather than deduction
+    psychology_budget:
+      level: functional
+      reason: Mystery runs on clue logic, deduction, and final revelation. The detective
+        needs motivation clarity and sharp texture, but too much therapeutic wound
+        weakens the puzzle.
+      motivation_clarity: required
+      psychological_depth: optional
+      character_texture: encouraged
+    scope_profile:
+      natural_lengths:
+      - short_story
+      - novella
+      - novel
+      minimum_viable_length: short_story
+      default_length: novel
+      narrative_runway: medium
+      recommended_complexity: standard
+      mechanical_load: medium
+      worldbuilding_load: low
+      cast_load: medium
+      compression_strategies:
+      - Use a compact suspect pool.
+      - Limit clue logic to one central chain.
+      - Avoid parallel timelines unless length expands.
+      expansion_strategies:
+      - Add suspects, red herrings, procedural detail, or institutional coverup only
+        with more runway.
+      scope_failure_modes:
+      - Too many suspects for the chosen length.
+      - Layered clue logic has no room for fair setup and payoff.
+    setup_contract:
+      emotional_runway: medium
+      relationship_establishment: optional
+      baseline_world_establishment: required
+      minimum_setup_beats:
+      - Establish the detective's context or state of the world
+      - Introduce the victim or situation before the crime is discovered (or right
+        at the crime scene)
+      - Establish the legitimacy of the investigation
+      forbidden_shortcuts:
+      - Stating the crime's significance without showing why the community/victim
+        mattered
+      compression_strategies:
+      - Begin immediately at the crime scene and backfill the victim's ordinary bond
+        via physical clues
+    default_engine_biases:
+    - Deductive logic and plot progression are primary; interiority serves clue logic
+    recommended_subversions:
+    - The detective solves the mystery perfectly but the social/legal outcome is compromised
+  genre_overrides: {}
+structure:
+  estimated_chapters: 1
+  estimated_word_count: 5000
+  act_structure: three_act
+  max_pov_characters: 1
+  max_characters_total: 5
+  subplot_budget: 0
+  scope_contract:
+    recommended_complexity: focused
+    narrative_runway: short
+    mechanical_load: medium
+    setting_footprint: null
+    timeframe: null
+    worldbuilding_load: low
+    cast_load: low
+    trope_load: null
+    scope_notes:
+    - One compact clue chain and one resident-facing decision keep the accepted short-story
+      scope.
+    - Setup is compressed into the opening repair-board scene; no separate relationship
+      subplot is added.
+    scope_warnings: []
+story_engine:
+  main_thread:
+    type: main_plot
+    want:
+      author_text: Inez wants to learn why every interval on the post-repair rota
+        appears assigned when no neighbor has made a fresh offer.
+      checkable_claims:
+      - The post-repair schedule carries no fresh opt-in record for its assigned intervals.
+      consequence_scale: communal
+      escalation_ceiling: null
+    resistance:
+      author_text: Nessa copied the temporary lift-repair schedule, whose carbon marks
+        look like current confirmations; the building still needs visible coverage,
+        while residents control their names and reasons.
+      checkable_claims:
+      - The copied carbon marks match the temporary sheet rather than separate resident
+        replies.
+      - An open square can show an interval needing an offer without naming anyone.
+      consequence_scale: communal
+      escalation_ceiling: null
+    conflict:
+      author_text: Inez's curiosity pushes her to identify who renewed each shift,
+        but the evidence can show only that the temporary schedule was copied; Ren
+        may check the date only within the witness role he chooses.
+      checkable_claims:
+      - Inez withholds residents' names and reasons while tracing the copy.
+      - Ren states whether he accepts this record check.
+      consequence_scale: relational
+      escalation_ceiling: null
+    stakes:
+      author_text: If old marks stand as renewed consent, neighbors are assigned without
+        choice; if Inez erases all coverage, a genuine open interval may be missed;
+        exposing names or reasons would violate the trust carried from Book 3.
+      checkable_claims:
+      - The investigation distinguishes recorded coverage from a renewed offer.
+      - The final rota leaves private reasons undisclosed.
+      consequence_scale: relational
+      escalation_ceiling: null
+    change:
+      author_text: Inez moves from treating a complete rota as proof of reliable help
+        to showing open intervals separately from freely renewed offers; she uses
+        the date strip and the honest open square, leaves names blank unless volunteered,
+        and asks residents how to offer each future interval. Ren chooses only the
+        record check he accepts; Nessa corrects the copied form without being cast
+        as a saboteur.
+      checkable_claims:
+      - The ending shows an opt-in renewal practice and at least one interval left
+        open for a fresh offer.
+      - No unasked name or private reason is published.
+      consequence_scale: communal
+      escalation_ceiling: null
+    thematic_function: 'The mystery tests the thesis in action: carbon marks can explain
+      an old schedule, but they cannot volunteer a neighbor for the future; curiosity
+      reaches recognition when the record admits what it cannot prove.'
+  threads: []
+contract:
+  content_rating: R
+  explicit_violence: implied_only
+  explicit_sex: fade_to_black
+  profanity: moderate
+  on_page_torture: false
+  child_harm: false
+  mandatory_ending_tone: bittersweet
+  expected_elements: []
+  forbidden_tropes: []
+  rejected_outcomes: []
+  profile_emotional_targets: {}
+  custom_rules:
+  - A villainous sabotage mystery or a last-minute culprit.
+  - A repeat of Book 2's altered-date question or Book 1's returned-key question.
+  - A public board that exposes private names or reasons.
+  - Automatic renewal of old volunteer offers.
+emotional_design:
+  overall_emotional_arc: Curiosity about an implausibly complete rota tightens into
+    suspicion, then settles into recognition when the copy explains the marks and
+    residents choose what continues.
+  per_act_tones:
+  - act_index: 1
+    label: The complete-looking rota
+    tone: quiet curiosity with a small unease at the repeated carbon marks.
+  - act_index: 2
+    label: Tracing the copy
+    tone: measured doubt as Inez compares the date strip and temporary sheet without
+      naming residents.
+  - act_index: 3
+    label: A choice renewed
+    tone: tender recognition when the residents choose each future offer and Ren chooses
+      his witness task.
+characters:
+- name: Inez Vale
+  role: protagonist
+  arc_type: growth
+  arc_start_percentage: 0
+  arc_end_percentage: 100
+  current_arc_percentage: 0
+  key_milestones:
+  - at_percentage: 25
+    description: Notices that every future interval carries the same copied mark,
+      not separate confirmations.
+  - at_percentage: 65
+    description: Withholds names and asks Nessa about the date strip instead of accusing
+      a resident.
+  - at_percentage: 100
+    description: Separates open intervals from renewed offers; public names appear
+      only when volunteered.
+  current_state:
+    location: null
+    physical: null
+    emotional: null
+    inventory: []
+    relationships: []
+    secrets_known: []
+  identity:
+    narrative_role: null
+    archetype: null
+    psychology:
+      wound: null
+      fear: An open interval will hide someone being left without needed assistance.
+      desire: Make help legible and dependable.
+      contradictions:
+      - Wants a complete public record while honoring the resident's control over
+        disclosure.
+      - Trusts verification but must admit where a record stops proving intent.
+      vulnerability_family: null
+      defense_mechanisms: []
+      validation_dependency: []
+      intimacy: null
+    texture:
+      voice:
+        cadence: measured, with questions that narrow toward a date or mark
+        vocabulary: plain maintenance and record language
+      habits:
+      - Copies times into a pocket notebook before drawing conclusions.
+      aesthetic: []
+      gestures:
+      - Leaves space beside a blank line rather than filling it in.
+      rituals: []
+      social_habits: []
+      behavioral_tells: []
+      social_aura: []
+    ideology:
+      worldview: A record should make a commitment usable without claiming what it
+        cannot prove.
+      solution: Separate visible availability from the identity or reason behind an
+        offer.
+      philosophy_tags: []
+    essence: null
+    motifs: null
+    arc:
+      positive_change:
+        from_: completion as care
+        to: accurate records that leave renewal to the person
+    relationship_mesh: null
+    moral_alignment: null
+    personality_traits: []
+    trope_tags: []
+    custom_tags: []
+  categorization: null
+- name: Ren Ito
+  role: ally
+  arc_type: growth
+  arc_start_percentage: 0
+  arc_end_percentage: 100
+  current_arc_percentage: 0
+  key_milestones:
+  - at_percentage: 55
+    description: Waits until Inez asks whether he will inspect the copy date.
+  - at_percentage: 100
+    description: Accepts the limited date check and states that he will not speak
+      for any resident.
+  current_state:
+    location: null
+    physical: null
+    emotional: null
+    inventory: []
+    relationships: []
+    secrets_known: []
+  identity:
+    narrative_role: null
+    archetype: null
+    psychology:
+      wound: null
+      fear: That a useful witness role will become an assumption that he represents
+        everyone.
+      desire: Choose when and how he verifies a record.
+      contradictions:
+      - Offers exact help readily but resists being treated as a standing authority.
+      vulnerability_family: null
+      defense_mechanisms: []
+      validation_dependency: []
+      intimacy: null
+    texture:
+      voice:
+        cadence: brief, exact answers after a pause
+        vocabulary: timestamps and observable differences
+      habits:
+      - Closes the witness view when the requested check is complete.
+      aesthetic: []
+      gestures: []
+      rituals: []
+      social_habits:
+      - Waits for the affected resident to answer for herself.
+      behavioral_tells: []
+      social_aura: []
+    ideology:
+      worldview: A witness can establish what a record shows without owning another
+        person's meaning.
+      solution: Accept a defined check when asked and stop at its boundary.
+      philosophy_tags: []
+    essence: null
+    motifs: null
+    arc:
+      positive_change:
+        from_: help offered by habit
+        to: help accepted within a chosen boundary
+    relationship_mesh: null
+    moral_alignment: null
+    personality_traits: []
+    trope_tags: []
+    custom_tags: []
+  categorization: null
+- name: Nessa Flores
+  role: supporting
+  arc_type: growth
+  arc_start_percentage: 0
+  arc_end_percentage: 100
+  current_arc_percentage: 0
+  key_milestones:
+  - at_percentage: 60
+    description: Acknowledges that she copied the temporary repair rota because she
+      expected the same volunteers to continue.
+  - at_percentage: 100
+    description: Helps replace the copied schedule with a clear opt-in for each future
+      interval.
+  current_state:
+    location: null
+    physical: null
+    emotional: null
+    inventory: []
+    relationships: []
+    secrets_known: []
+  identity:
+    narrative_role: null
+    archetype: null
+    psychology:
+      wound: null
+      fear: A gap on the rota will leave a neighbor without practical help.
+      desire: Keep the building's support coordinated after the repair.
+      contradictions:
+      - Believes she is preventing gaps, but treats completed boxes as consent she
+        never requested.
+      vulnerability_family: null
+      defense_mechanisms: []
+      validation_dependency: []
+      intimacy: null
+    texture:
+      voice:
+        cadence: practical and quick when describing procedures
+        vocabulary: forms, copies, intervals, and repair dates
+      habits:
+      - Keeps the temporary rota and its duplicate in the same maintenance folder.
+      aesthetic: []
+      gestures: []
+      rituals: []
+      social_habits: []
+      behavioral_tells:
+      - Straightens the date strip when she realizes the copied schedule is still
+        posted.
+      social_aura: []
+    ideology:
+      worldview: A visible schedule should make work continue smoothly.
+      solution: Use an explicit renewal step so a complete form reflects actual offers.
+      philosophy_tags: []
+    essence: null
+    motifs: null
+    arc:
+      positive_change:
+        from_: continuity by copying
+        to: continuity by asking again
+    relationship_mesh: null
+    moral_alignment: null
+    personality_traits: []
+    trope_tags: []
+    custom_tags: []
+  categorization: null
+tension_waveform:
+  target_curve:
+  - chapter_index: 1
+    score: 9
+    label: opening_climax
+  realized_scores: []
+theme:
+  central_question: Who may renew a promise made for an emergency once the emergency
+    has ended?
+  thesis: An old offer can explain an old schedule; it cannot volunteer a neighbor
+    for the future.
+  motifs:
+  - carbon marks
+  - open square
+  - date strip
+profile_derivation: null
+identity_propagation:
+  outcomes:
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[0]
+    value: A villainous sabotage mystery or a last-minute culprit.
+    source: not_this[0]
+    reason: null
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[1]
+    value: A repeat of Book 2's altered-date question or Book 1's returned-key question.
+    source: not_this[1]
+    reason: null
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[2]
+    value: A public board that exposes private names or reasons.
+    source: not_this[2]
+    reason: null
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[3]
+    value: Automatic renewal of old volunteer offers.
+    source: not_this[3]
+    reason: null
+  - rule: identity.naming.protagonist
+    classification: DIRECT_DETERMINISTIC
+    destination: characters[0].name
+    value: Inez Vale
+    source: characters[0].name
+    reason: null
+structural_referents: []
+cartographer_model: null
+bard_model: null
+critic_model: null

@@ -1,0 +1,50 @@
+proposal_id: book-6-next-decision-6acdb5115e1a42a888d8d8cd7c11d7bd
+book_number: 6
+question: Should Book 6 consolidate and conclude the current Rooms in Common arc,
+  or begin a distinct local mystery and keep the Series open?
+recommended_option_id: close-current-arc
+options:
+- option_id: close-current-arc
+  label: Consolidate and conclude the current arc in Book 6
+  summary: Close the current rota mystery by making any future coverage depend on
+    a fresh, dated offer; keep the resident unnamed and leave later invitations unpromised.
+    Treat Book 6 as the final installment of this arc.
+  tradeoff: This gives the privacy-preserving practice a deliberate culmination but
+    leaves no further local mysteries in this Series plan.
+  incompatible_with_state_refs: []
+  incompatibility_reason: null
+- option_id: open-new-mystery
+  label: Continue with a distinct local mystery
+  summary: Carry the time-window and fresh-offer rules forward as working knowledge,
+    then develop a new fair mystery in the shared building without precommitting to
+    a final Book.
+  tradeoff: This preserves expansion but leaves the current later invitation and the
+    Series arc open.
+  incompatible_with_state_refs: []
+  incompatibility_reason: null
+rationale: Book 5 records that each public count names its interval and the later
+  invitation is dated separately; the anonymous one-week offer ended and the next
+  interval was declined; Ren can confirm posted dates when asked but cannot establish
+  consent or future availability. Closing the local rota mystery can resolve the open-square
+  versus later-invitation distinction while keeping the resident unnamed and requiring
+  a fresh dated offer for any future coverage.
+accepted_input_refs:
+- artifact_id: series-direction
+  revision: 1
+- artifact_id: book-1-direction
+  revision: 1
+- artifact_id: book-2-direction
+  revision: 1
+- artifact_id: book-3-direction
+  revision: 1
+- artifact_id: book-4-direction
+  revision: 2
+- artifact_id: book-5-direction
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-4-open-square-v2
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+  revision: 1
+status: resolved

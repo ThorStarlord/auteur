@@ -182,7 +182,7 @@ def register_expression_subcommands(sub):
     p.add_argument("--json", action="store_true")
     p = expression_sub.add_parser("plan-book-reconciliation", help="Create a plan for applying reviewed Book changes.")
     p.add_argument("inspection_id")
-    p.add_argument("--proposal", action="append", dest="proposals", default=[], required=True, help="Book proposal ID (repeatable).")
+    p.add_argument("--proposal", action="append", dest="proposals", default=[], help="Book proposal ID (repeatable; omit only for a fresh, unchanged inspection).")
     p.add_argument("--project", type=Path, required=True)
     p.add_argument("--json", action="store_true")
     p.add_argument("--verbose", action="store_true")

@@ -657,6 +657,42 @@ def test_scenario_07_missing_chapter_reconciliation_blocks(tmp_path: Path) -> No
     # but the basic gate check is covered
 
 
+def test_unchanged_marked_book_can_be_accepted_and_completed(tmp_path: Path) -> None:
+    project, book_id = _make_book(tmp_path)
+    store = BookReconciliationStore(project)
+    original = _book_md(project).read_bytes()
+    inspection = store.inspect(_book_md(project), book_id)
+    assert inspection["status"] == "no_changes"
+    routing = store.route(inspection["inspection_id"])
+    assert routing["book_proposals"] == []
+
+    plan = store.plan(inspection["inspection_id"], [])
+    assert plan["readiness"]["status"] == "ready"
+    publication = store.publish(plan["plan_id"])
+    assert publication["published_candidates"] == []
+    assert publication["acceptance_status"] == "none"
+
+    ok, recomposed = store.recompose_book_from_accepted_sources(publication["publication_id"])
+    assert ok
+    ok, comparison = store.compare_book_recomposition(
+        recomposed["recomposition_id"], _book_md(project)
+    )
+    assert ok
+    assert comparison["summary"]["ready_for_acceptance"] is True
+    assert comparison["summary"]["exact_match"] is True
+
+    ok, accepted = store.accept_recomposed_book(
+        comparison["comparison_id"], reason="The marked manuscript is unchanged."
+    )
+    assert ok
+    acceptance_id = accepted["acceptance_record"]["acceptance_id"]
+    ok, completion = store.complete_book_reconciliation(acceptance_id)
+
+    assert ok
+    assert completion["completion_record"]["accepted_book"]["revision"] == 2
+    assert _book_md(project).read_bytes() == original
+
+
 def test_scenario_08_incomplete_chapter_blocks(tmp_path: Path) -> None:
     project, book_id = _make_book(tmp_path)
     store = BookReconciliationStore(project)

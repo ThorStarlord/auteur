@@ -14,9 +14,11 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import pytest
 import yaml
 
 from auteur.cli import main
+from auteur.structure.proposal_models import StructureProposal
 
 
 # ---------------------------------------------------------------------------
@@ -149,6 +151,54 @@ def test_end_to_end_propose_repairs_output_dir_is_same_dir_by_default(
     target_path = Path(apply_output["target_path"])
     assert target_path.parent == blueprint_path.parent
     assert target_path != blueprint_path
+
+
+@pytest.mark.parametrize("recorded_decision", [False, True])
+def test_structure_apply_in_place_targets_source_for_selected_and_accepted_proposals(
+    tmp_path: Path, monkeypatch, capsys, recorded_decision: bool
+) -> None:
+    """Both apply paths must pass the in-place choice through to the writer."""
+    project = tmp_path / "project"
+    project.mkdir()
+    blueprint_path = project / "blueprint.yaml"
+    blueprint_path.write_text(_MINIMAL_BLUEPRINT_YAML, encoding="utf-8")
+
+    proposal = StructureProposal.model_validate({
+        "proposal_id": "in_place_dispatch",
+        "type": "repair",
+        "source_domain": "structure",
+        "summary": "Clarify the story thesis.",
+        "options": [{
+            "id": "preserve_intent",
+            "summary": "Keep the author's intended thesis.",
+            "tradeoffs": "Retains the current direction.",
+            "data": {"theme": {"thesis": "A borrowed schedule cannot renew an offer."}},
+        }],
+        "selection": {"selected_option_id": "preserve_intent", "custom_data": {}},
+    })
+    if recorded_decision:
+        proposal.accept("preserve_intent", author="Simulated author")
+    proposal_path = project / "proposal.yaml"
+    proposal_path.write_text(
+        yaml.safe_dump(proposal.model_dump(mode="json"), sort_keys=False),
+        encoding="utf-8",
+    )
+
+    cwd = tmp_path / "cli-cwd"
+    cwd.mkdir()
+    monkeypatch.chdir(cwd)
+
+    assert main([
+        "structure", "apply", str(proposal_path), str(blueprint_path), "--in-place",
+    ]) == 0
+    payload = json.loads(capsys.readouterr().out)
+
+    assert payload["target_path"] == str(blueprint_path)
+    if not recorded_decision:
+        assert payload["in_place"] is True
+    applied = yaml.safe_load(blueprint_path.read_text(encoding="utf-8"))
+    assert applied["theme"]["thesis"] == "A borrowed schedule cannot renew an offer."
+    assert not list(cwd.glob("*_applied_*.yaml"))
 
 
 def test_end_to_end_propose_repairs_report_written_to_diagnostics_dir(

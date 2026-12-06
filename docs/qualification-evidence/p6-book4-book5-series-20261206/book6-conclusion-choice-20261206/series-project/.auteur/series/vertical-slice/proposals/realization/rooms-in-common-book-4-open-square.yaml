@@ -1,0 +1,42 @@
+candidate_id: rooms-in-common-book-4-open-square
+book_number: 4
+summary: The accepted Book traces the apparent post-repair coverage to Nessa copying
+  the temporary schedule; residents choose only current intervals, the public grid
+  shows coverage without names or reasons, and Ren checks dates only when asked. Future
+  weeks require fresh invitations.
+transitions:
+- transition_id: book4-rota-copy-source
+  subject: post-repair rota
+  attribute: apparent assignments
+  before: every interval appears covered by a complete schedule
+  after: marks copied from the temporary lift-repair rota; current offers are not
+    established by those marks
+  explanation: Inez matches the carbon marks, and Nessa confirms that she copied the
+    temporary rota after repairs ended without asking residents to renew.
+- transition_id: book4-resident-controlled-grid
+  subject: public rota
+  attribute: coverage visibility
+  before: names and inherited assignments appear on the public page
+  after: covered intervals are counted while names and reasons remain private
+  explanation: Residents agree to an open-square grid; a current offer is recorded
+    separately without a name, and the public board shows coverage rather than who
+    owes help.
+- transition_id: book4-renewal-by-asking
+  subject: future volunteer offers
+  attribute: renewal practice
+  before: repair-period offers are carried forward without a fresh answer
+  after: ask again before each future interval; old offers do not renew themselves
+  explanation: Nessa adds an invitation day, residents choose week by week, and Ren
+    checks the date sequence only when Inez asks.
+source_refs:
+- artifact_id: book-4-direction
+  revision: 2
+resolved_commitment_ids: []
+source_book_expression:
+  book_number: 4
+  book_id: book_01
+  revision: 2
+  expression_id: book_01:accepted_v002
+  acceptance_id: book_acceptance_60300253085cc9312da2d3ceb171a8aa
+  content_hash: sha256:861f894959a59b1610e27c17532c126d442b2f9be4108f9cae33744ef7892441
+  source_receipt_id: book-expression-source-531861e1914b4c78dfaecb73fae300e3

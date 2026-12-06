@@ -1,0 +1,11 @@
+id: chapter_01
+chapter_id: chapter_01
+chapter_index: 1
+title: The Wrong Wind
+summary: Before a winter ferry launch, harbor keeper Lysa traces an altered wind mark
+  to its source, tests the route against public evidence, and replaces private certainty
+  with a shared safety decision.
+scenes:
+- scene_01_01
+- scene_01_02
+- scene_01_03

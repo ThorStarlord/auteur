@@ -1,0 +1,104 @@
+{
+  "evidence_type": "bounded_product_use_and_focused_defect_repair_not_qualification",
+  "recorded_at": "2026-12-06",
+  "execution_source": {
+    "git_head": "d1e49483293219b6a5dcea0cdc6dfc999646cde6",
+    "branch": "codex/c9-book-expression-source-20261206",
+    "repository_root": "H:/GithubRepositories/auteur/.worktrees/c9-book-expression-source-20261206",
+    "git_common_dir": "H:/GithubRepositories/auteur/.git",
+    "python": "3.14.3",
+    "package_import": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-book-expression-source-20261206\\src\\auteur\\__init__.py",
+    "source_execution": "PYTHONPATH=<exact-worktree>/src",
+    "changed_source_and_test_sha256": {
+      "src/auteur/identity.py": "20723ac4c0a5e32fe5429ce916b11870975516958f84950e4c42bb5b36a97a51",
+      "src/auteur/expression/book_reconciliation.py": "ff5cb45ae07ecc722c01464c18b15cf2abe37fc8c72044f9688c1700f4e21358",
+      "src/auteur/expression/cli.py": "4b4f39119bcf6fdb8da2a429c297e04aad7eb7ed2b856f51dbbceaebef93f75a",
+      "tests/test_identity_compile_dynamic.py": "03ac27196f9f8a40de3dfd92c14fe99f3a81f42108a93285f19b80f210cb830f",
+      "tests/test_book_reconciliation_application.py": "092a752d7c0d5c595c7c1df4f69e4e4f3f8a751e7ef55d854ab2e3d58524c9a2",
+      "tests/test_book_reconciliation_completion.py": "fca953c4ec359cbc08619c67b460d0c05e93d68bcf9bc016d8d9f479ddcd00ce"
+    },
+    "git_worktree_was_dirty_during_focused_test_run": true
+  },
+  "disposable_projects": {
+    "book_project": "book6-open-interval-20261206/book-project/",
+    "series_project": "book6-open-interval-20261206/series-project/",
+    "book_project_retained_files": 227,
+    "book_project_retained_bytes": 3508968,
+    "series_project_retained_files": 150,
+    "series_project_retained_bytes": 2628455,
+    "manifest": "book6-open-interval-20261206/retained-manifest.json"
+  },
+  "book6": {
+    "title": "The Open Interval",
+    "identity_and_structure": "accepted through existing Identity and Structure owners; Structure diagnosis returned 0 errors and 10 advisory warnings",
+    "realization": "one Chapter, three Scenes, 4,185 words; Scene and Chapter Expressions accepted through existing owners",
+    "book_expression_id": "book_01:accepted_v002",
+    "book_revision": 2,
+    "acceptance_id": "book_acceptance_8dd9571d251fa02f8280435d93ee6234",
+    "content_sha256": "032ca6688b103ffc427b3553d8bdcd77bc1508d4f8b830169daf5c8ed8a6f46e",
+    "no_change_reconciliation": {
+      "inspection_id": "inspection_20261206105826605656",
+      "routing": "routed with 0 proposals",
+      "publication_id": "book_publication_091ddff070c18742",
+      "recomposition_id": "book_recomposition_book_publication_091ddff070c18742",
+      "comparison_id": "book_comparison_87ce57bf9299e9f968235321de0a03e2",
+      "exact_match": true,
+      "residual_counts": {
+        "exact_match": 3,
+        "book_owned_residual": 0,
+        "chapter_owned_residual": 0,
+        "structural_residual": 0,
+        "marker_residual": 0,
+        "unresolved_residual": 0
+      },
+      "completion_id": "book_completion_a3396af69a00728b9b363e8877daecd0",
+      "source_manuscript_unchanged": true
+    }
+  },
+  "series_handoff": {
+    "book_project_and_series_project_are_separate_directories": true,
+    "book_expression_source_receipt_id": "book-expression-source-281384bb2ed0214a84daaf5b2d21f9cc",
+    "imported_expression": "book_01:accepted_v002",
+    "imported_acceptance_id": "book_acceptance_8dd9571d251fa02f8280435d93ee6234",
+    "imported_content_sha256": "032ca6688b103ffc427b3553d8bdcd77bc1508d4f8b830169daf5c8ed8a6f46e",
+    "source_project_immutability": {
+      "file_count": 227,
+      "source_project_tree_sha256": "9ae617e14d60ebabe56fb42ca8f5cfe9ac8a7e64226182b1cb4e09f266f67dae",
+      "unchanged": true,
+      "manifest": "book6-open-interval-20261206/source-immutability.json"
+    },
+    "accepted_book6_direction": true,
+    "accepted_outcome_candidate": "rooms-in-common-book-6-open-interval-v3",
+    "accepted_realization_bundle": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+    "accepted_consequences": [
+      "The public copy separates the ended one-week offer, uncovered interval, and later invitation; its count covers only the offered interval.",
+      "Ren confirms one posted date when asked; no standing verification role is established.",
+      "Dates suffice to distinguish the covered interval; the resident's name and reason are not needed."
+    ],
+    "resolved_series_commitments": [],
+    "canonical_state_version": 4,
+    "canonical_state_conflicts": [],
+    "fresh_process_resume": "auteur series journey accepted-facts <series> --book 7 showed Book 6 accepted facts and the exact Book Expression source receipt",
+    "series_direction_remains": "ongoing; no Series ending or author-declared full-Series plan was accepted"
+  },
+  "product_defects_repaired": {
+    "identity_projection": "compile_to_blueprint now shortens long excerpts at whole-word boundaries with an ellipsis instead of cutting raw strings mid-word; regression covers a cut inside 'invitation'.",
+    "book_reconciliation": "a zero-candidate plan is allowed only for a fresh no_changes inspection without findings, a matching empty routed manifest, and a current accepted Book/Chapter source; final publication revalidates those conditions. Changed/failed inspections and stale sources remain not_ready/stale.",
+    "ownership": "both repairs remain within the existing Identity projection and Book reconciliation owners; accepted story meaning is not rewritten"
+  },
+  "focused_validation": {
+    "command": "python -m pytest -q -o addopts='' tests/test_identity_compile_dynamic.py tests/test_structure_revision_plan_fail_closed.py tests/test_revision_application_fail_closed.py tests/test_status_publication_projection.py tests/test_expression_book.py tests/test_book_reconciliation_application.py tests/test_book_reconciliation_completion.py",
+    "exit_code": 0,
+    "result": "159 passed, 1 warning in 158.25s",
+    "warning": "Existing Pydantic warning: StructuredConstraint field 'schema' shadows an attribute in BaseModel.",
+    "after_exit": "Windows pytest emitted PermissionError while cleaning pytest-current in its atexit callback after exit code 0.",
+    "ruff": "All checks passed for the three changed source files and three focused regression-test files.",
+    "git_diff_check": "Passed; Git emitted line-ending normalization warnings for evidence JSON files."
+  },
+  "observed_limitations": [
+    "A clean exported Book6 Markdown file is markerless and the inspection owner reports it needs markers restored or an explicit mapping; the unchanged reconciliation used the internal marked manuscript.",
+    "The Book6 completed Book is a one-Chapter example; the separate accepted two-Chapter Spare Key journey remains the relevant bounded multi-Chapter evidence.",
+    "No full L3 suite, human usability qualification, M5/C9 or M6 completion, or release qualification is claimed."
+  ],
+  "claim_ceiling": "A disposable Book 6 was completed through existing Book owners, its exact accepted Expression was imported into a separate Series project, and a conflict-free outcome was accepted and recovered in a fresh process. This advances bounded P5/P6 and C7/C8/C9 evidence but does not establish M4/M5/M6 or release qualification."
+}

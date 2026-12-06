@@ -59,7 +59,11 @@
       "step": "chapter_structure_and_scene_realization",
       "owner": "Project.write_outline and ArtifactStore.accept",
       "result": "one Chapter outline and three typed Scene Realizations explicitly accepted",
-      "scene_ids": ["scene_01_01", "scene_01_02", "scene_01_03"],
+      "scene_ids": [
+        "scene_01_01",
+        "scene_01_02",
+        "scene_01_03"
+      ],
       "temporal_validation": "passed",
       "knowledge_validation": "passed after carrying established facts into the resolution scene"
     },
@@ -124,8 +128,10 @@
     },
     "impact_findings": 4,
     "false_removed_scene_findings": 0,
-    "workflow_action": "Inspect 4 open decision(s) — no simulation scenarios",
-    "workflow_alerts": ["4 decisions have lifecycle gaps"]
+    "workflow_action": "Inspect 4 open decision(s) \u2014 no simulation scenarios",
+    "workflow_alerts": [
+      "4 decisions have lifecycle gaps"
+    ]
   },
   "focused_tests": {
     "python": "3.14.0",
@@ -149,5 +155,70 @@
     "The post-completion workflow suggestion still reports four lifecycle decisions without simulation scenarios; no synthetic simulation or acceptance records were created.",
     "This does not establish the complete V1.0 support envelope, M1 completion, M6 completeness, installed-wheel qualification, full regression qualification, release readiness, or human author experience."
   ],
-  "next_selected_responsibility": "Repair the deterministic Beginner Story Discovery fallback so generated directions preserve the supplied premise and offer meaningfully distinct causal choices; do not accept a generic direction as Story Identity."
+  "next_selected_responsibility": "Repair the deterministic Beginner Story Discovery fallback so generated directions preserve the supplied premise and offer meaningfully distinct causal choices; do not accept a generic direction as Story Identity.",
+  "current_head_reentry_20261206": {
+    "source_head": "9bb4b482302e0a077b4d21be313ccb41cf858bd6",
+    "source_import": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-book-expression-source-20261206\\src\\auteur\\__init__.py",
+    "python": "3.14.3 (64-bit)",
+    "node": "v24.14.1",
+    "source_execution": "PYTHONPATH=src",
+    "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-m1-book-journey-rafesoxz/the-wrong-wind",
+    "source_project_tree_before_and_after": {
+      "file_count": 56,
+      "sha256": "196ff107dbe7b4ee4da07eeada8e4fb136ad8c8217fdcb16df0b9aa5103935f1",
+      "unchanged": true
+    },
+    "disposable_copy_tree_before": {
+      "file_count": 56,
+      "sha256": "196ff107dbe7b4ee4da07eeada8e4fb136ad8c8217fdcb16df0b9aa5103935f1"
+    },
+    "retained_snapshot": "docs/qualification-evidence/m1-core-journey-20261205/current-head-reentry-20261206/",
+    "current_source_commands": [
+      "python -m auteur.cli status --project <copy> --json",
+      "python -m auteur.cli workflow next <copy> --json",
+      "python -m auteur.cli publish --project <copy> --format html,epub --output-dir <copy>/exports-current-head"
+    ],
+    "status_and_workflow": {
+      "status_exit_code": 0,
+      "workflow_next_exit_code": 0,
+      "status_book": "accepted (rev 2)",
+      "status_reconciliation": "completed",
+      "status_publication": "published",
+      "workflow_action": "Inspect 4 open decision(s) ? no simulation scenarios",
+      "workflow_alert": "4 decisions have lifecycle gaps",
+      "interpretation": "Current source resumes the accepted Book and returns a read-only next action. The four unsimulated lifecycle decisions remain visible; no synthetic scenario or acceptance was created."
+    },
+    "current_head_local_export": {
+      "exit_code": 0,
+      "html_sha256": "0a8e946e85868c0049d92d7c272a77153ed1d4e0453c82f3cfd30681f92c1ab7",
+      "epub_sha256": "4cefbc71fb66f8468fbea4a122b8f1b2d14e3a1d8a7662c36638e37113177195",
+      "matches_prior_accepted_export_bytes": true
+    },
+    "focused_validation": [
+      {
+        "command": "P2/M1 expression, impact, lifecycle, workflow and acceptance focused slice plus P4 owner suites and Series context boundary tests",
+        "result": "158 passed in 82.26s"
+      },
+      {
+        "command": "python -m pytest tests/test_status_publication_projection.py tests/test_beginner_studio_architecture.py --basetemp=<unique temp>",
+        "result": "46 passed in 16.32s"
+      },
+      {
+        "command": "python -m pytest tests/test_beginner_discovery.py tests/test_beginner_workspace_server.py --basetemp=<unique temp>",
+        "result": "21 passed in 12.30s"
+      }
+    ],
+    "claim_ceiling": "Current-head fresh-process status/workflow re-entry and deterministic HTML/EPUB export were confirmed from a copy of the already accepted disposable Book. The full Story Vision-to-Book journey was not replayed here. This is not complete M1 support-envelope qualification, installed-wheel qualification, M6, human usability, full L3, or release qualification.",
+    "c2_source_crosswalk": {
+      "original_c2_code_commit": "7cb2d4dadb9142512453d8a390f1c57eb4bec3c3",
+      "current_head": "9bb4b482302e0a077b4d21be313ccb41cf858bd6",
+      "unchanged_since_c2_commit": [
+        "src/auteur/beginner/discovery.py",
+        "tests/test_beginner_discovery.py",
+        "tests/test_beginner_workspace_server.py"
+      ],
+      "focused_current_head_result": "21 passed in 12.30s",
+      "retained_product_use": "The Lysa/wind-chart default Beginner HTTP/acceptance journey remains in the operational STATUS record; the cited Discovery owner and route are unchanged on the current baseline."
+    }
+  }
 }

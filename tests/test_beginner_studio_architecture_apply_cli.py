@@ -122,6 +122,27 @@ def test_cli_applies_completed_revision_and_resume_recovers_it_in_a_fresh_proces
     assert resumed["pending_review"] is None
 
 
+def test_resume_cli_emits_json_for_non_ascii_story_text_without_utf8_mode(tmp_path):
+    vision = "A coastal mystery marked by a moving star \U0001F9ED."
+    working_store(tmp_path, vision)
+    env = os.environ.copy()
+    env["PYTHONPATH"] = str(SRC)
+    env["PYTHONIOENCODING"] = "cp1252"
+    env.pop("PYTHONUTF8", None)
+
+    result = subprocess.run(
+        [sys.executable, "-m", "auteur.beginner.studio_architecture", "--project", str(tmp_path),
+         "--canvas", CANVAS, "resume"],
+        capture_output=True,
+        env=env,
+    )
+
+    assert result.returncode == 0, result.stderr.decode("ascii", errors="backslashreplace")
+    assert all(byte < 128 for byte in result.stdout)
+    resumed = json.loads(result.stdout.decode("ascii"))
+    assert resumed["story_vision"] == vision
+
+
 def test_apply_is_idempotent_and_does_not_advance_the_canvas(tmp_path, capsys):
     working_store(tmp_path)
     baseline(capsys, tmp_path)

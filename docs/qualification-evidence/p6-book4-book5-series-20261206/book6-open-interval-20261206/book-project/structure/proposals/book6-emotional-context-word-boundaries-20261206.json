@@ -1,0 +1,39 @@
+proposal_id: book6-emotional-context-word-boundaries-20261206
+type: repair
+source_rule: identity.emotional_context.word_boundary
+source_domain: emotional_design
+summary: Keep bounded Identity-derived emotional context readable when a long source
+  phrase is shortened for Blueprint acts.
+options:
+- id: word_complete_excerpts
+  summary: Preserve the existing 60-character excerpt bound while ending each shortened
+    act description at a complete word and marking omission with an ellipsis.
+  tradeoffs: The excerpts remain bounded and no longer end midword; some omitted nuance
+    is still available in the full accepted Story Identity and Story Engine.
+  data:
+    emotional_design:
+      overall_emotional_arc: A intimate arc focusing on curiosity.
+      per_act_tones:
+      - act_index: 1
+        label: Setup
+        tone: 'Curiosity: Establishing the initial situation and the core desire:
+          Inez wants to understand why the revised rota''s open square….'
+      - act_index: 2
+        label: Confrontation
+        tone: 'Ambiguity: Rising conflict driven by the core resistance: Accepted
+          Book 5 history says the anonymous one-week offer….'
+      - act_index: 3
+        label: Resolution
+        tone: 'Recognition: The final confrontation, high stakes, and the ultimate
+          transformation: Inez shifts from verifying a time window before seeking
+          an….'
+selection:
+  selected_option_id: word_complete_excerpts
+  custom_data: {}
+decision:
+  selected_option_id: word_complete_excerpts
+  custom_data: {}
+  status: accepted
+  author: Delegated simulated author
+  references: []
+  accepted_at: '2026-12-06T10:16:07.506098Z'

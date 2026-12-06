@@ -1,0 +1,203 @@
+{
+  "source_head": "9bb4b482302e0a077b4d21be313ccb41cf858bd6",
+  "source_import": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-book-expression-source-20261206\\src\\auteur\\__init__.py",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "node": "v24.14.1",
+  "source_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-m1-book-journey-rafesoxz\\the-wrong-wind",
+  "source_tree_before": {
+    "sha256": "196ff107dbe7b4ee4da07eeada8e4fb136ad8c8217fdcb16df0b9aa5103935f1",
+    "file_count": 56
+  },
+  "disposable_copy": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-m1-reentry-20261206-ppx5_91h\\the-wrong-wind",
+  "copy_tree_before": {
+    "sha256": "196ff107dbe7b4ee4da07eeada8e4fb136ad8c8217fdcb16df0b9aa5103935f1",
+    "file_count": 56
+  },
+  "status": {
+    "exit_code": 0,
+    "stdout_sha256": "24adee87605c161e8572e029b8eff220607d3d5526314b9d6e120ff52a1cbd98",
+    "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-book-expression-source-20261206\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n",
+    "parsed": {
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-m1-reentry-20261206-ppx5_91h\\the-wrong-wind",
+      "gathered_at": "2026-12-06T07:58:07.585597+00:00",
+      "identity": {
+        "status": "present",
+        "genre": "mystery",
+        "mode": "other",
+        "medium": "short_story",
+        "title": "The Wrong Wind"
+      },
+      "blueprint": {
+        "status": "present",
+        "chapters": 0,
+        "planned_chapters": 1
+      },
+      "structure_diagnostics": {
+        "errors": 0,
+        "warnings": 0,
+        "total": 0
+      },
+      "scenes": {
+        "total": 3,
+        "accepted": 3
+      },
+      "stages": {
+        "identity": {
+          "complete": true,
+          "detail": "The Wrong Wind"
+        },
+        "structure": {
+          "complete": true,
+          "detail": "0 errors, 0 warnings"
+        },
+        "realization": {
+          "complete": true,
+          "detail": "3 of 3 scenes accepted"
+        },
+        "drafting": {
+          "complete": true,
+          "detail": "1 chapters with content"
+        },
+        "reasoning": {
+          "complete": false,
+          "detail": "not started"
+        },
+        "reconciliation": {
+          "complete": true,
+          "detail": "completed"
+        },
+        "acceptance": {
+          "complete": true,
+          "detail": "1 acceptances"
+        },
+        "assembly": {
+          "complete": true,
+          "detail": "accepted (rev 2)"
+        },
+        "publishing": {
+          "complete": true,
+          "detail": "published (html, epub)"
+        }
+      },
+      "current_stage": "reasoning",
+      "chapters": [
+        {
+          "chapter_id": "01",
+          "expression": "accepted (rev 1)",
+          "reconciliation": "not_started",
+          "scenes": 3
+        }
+      ],
+      "book": {
+        "expression": "accepted (rev 2)",
+        "manuscript": "exists (book_book_01_v002_accepted.yaml)",
+        "acceptances": 1,
+        "completions": 1,
+        "latest_acceptance": "2026-12-05T17:13:27.404384+00:00",
+        "latest_completion": "2026-12-05T17:13:27.506740+00:00",
+        "accepted": true,
+        "accepted_at": "2026-12-05T17:13:27.404239+00:00",
+        "publication": {
+          "status": "published",
+          "formats": [
+            "html",
+            "epub"
+          ],
+          "created_at": "2026-12-05T17:13:28.884692+00:00"
+        }
+      },
+      "series": null,
+      "reconciliation": {
+        "status": "completed",
+        "inspection": "inspection_202612051",
+        "publication": null,
+        "acceptance": "book_acceptance_641424f8ed1a6191",
+        "completion": "book_completion_19d2ce26e2259cbc",
+        "routing": "routing_inspection_2",
+        "plan": "book_application_set"
+      },
+      "lifecycle": {},
+      "commitment": {},
+      "stale": [],
+      "blocks": [],
+      "suggested_command": null
+    }
+  },
+  "workflow_next": {
+    "exit_code": 0,
+    "stdout_sha256": "5bba4dafb6334976581868ceb43e2d524eef3e02f79be1bc1475c4cc50ffe74c",
+    "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-book-expression-source-20261206\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n",
+    "parsed": {
+      "action": "WorkflowAction(label='Inspect 4 open decision(s) \u2014 no simulation scenarios', command='auteur lifecycle summary --project .', authority=<AuthorityLevel.READ_ONLY: 'read_only'>, description=\"4 decision(s) have no simulation scenarios. Use 'auteur lifecycle status' to see details.\", auto_executable=False)",
+      "executed": false,
+      "alerts": [
+        "4 decision(s) have lifecycle gaps"
+      ],
+      "action_details": {
+        "label": "Inspect 4 open decision(s) \u2014 no simulation scenarios",
+        "command": "auteur lifecycle summary --project .",
+        "authority": "read_only",
+        "description": "4 decision(s) have no simulation scenarios. Use 'auteur lifecycle status' to see details.",
+        "auto_executable": false
+      }
+    }
+  },
+  "publish": {
+    "exit_code": 0,
+    "stdout": "Published A Mark in the Wind (snapshot pub_16eea387bf3514f9)\n  [html] C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-m1-reentry-20261206-ppx5_91h\\the-wrong-wind\\exports-current-head\\book.html\n  [epub] C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-m1-reentry-20261206-ppx5_91h\\the-wrong-wind\\exports-current-head\\book.epub\n",
+    "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-book-expression-source-20261206\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n",
+    "outputs": [
+      {
+        "path": "exports-current-head/book.epub",
+        "bytes": 8404,
+        "sha256": "4cefbc71fb66f8468fbea4a122b8f1b2d14e3a1d8a7662c36638e37113177195"
+      },
+      {
+        "path": "exports-current-head/book.html",
+        "bytes": 6586,
+        "sha256": "0a8e946e85868c0049d92d7c272a77153ed1d4e0453c82f3cfd30681f92c1ab7"
+      }
+    ]
+  },
+  "comparison_to_prior_expected": {
+    "html_sha256": "0a8e946e85868c0049d92d7c272a77153ed1d4e0453c82f3cfd30681f92c1ab7",
+    "epub_sha256": "4cefbc71fb66f8468fbea4a122b8f1b2d14e3a1d8a7662c36638e37113177195"
+  },
+  "source_tree_after": {
+    "sha256": "196ff107dbe7b4ee4da07eeada8e4fb136ad8c8217fdcb16df0b9aa5103935f1",
+    "file_count": 56
+  },
+  "disposable_copy_tree_after": {
+    "sha256": "2f57015cc41d26e662e8b7fb1e6a312bbd5ae79fac3bca1242ab8a7dd6d00baa",
+    "file_count": 59
+  },
+  "focused_validation_current_head": {
+    "source_head": "9bb4b482302e0a077b4d21be313ccb41cf858bd6",
+    "command": "python -m pytest tests/impact/test_workflow_integration.py tests/test_workflow_engine.py tests/test_workflow_cli.py tests/test_lifecycle_workflow.py tests/test_expression_pilot.py tests/test_expression_composition.py tests/test_expression_book.py tests/test_book_acceptance_smoke.py tests/test_beginner_studio_integrated_creative_architecture.py tests/test_beginner_studio_genre_pack_integration.py tests/test_beginner_studio_architecture_inquiry.py tests/test_series_working_book_architecture.py::test_book_prepare_requires_current_persisted_series_context_without_refreshing_it tests/test_series_working_book_architecture.py::test_book_prepare_captures_explicit_series_planning_choice",
+    "result": "158 passed in 82.26s",
+    "additional_tests_pending": [],
+    "runs": [
+      {
+        "command": "P2/M1 expression, impact, lifecycle, workflow and acceptance focused slice plus P4 owner suites and Series context boundary tests",
+        "result": "158 passed in 82.26s"
+      },
+      {
+        "command": "python -m pytest tests/test_status_publication_projection.py tests/test_beginner_studio_architecture.py --basetemp=<unique temp>",
+        "result": "46 passed in 16.32s"
+      },
+      {
+        "command": "python -m pytest tests/test_beginner_discovery.py tests/test_beginner_workspace_server.py --basetemp=<unique temp>",
+        "result": "21 passed in 12.30s"
+      },
+      {
+        "command": "python -m pytest tests/test_chapter_generation.py --basetemp=<unique temp>",
+        "result": "37 passed in 20.32s"
+      }
+    ]
+  },
+  "chapter_generation_current_head": {
+    "command": "python -m pytest tests/test_chapter_generation.py --basetemp=<unique temp>",
+    "result": "37 passed in 20.32s",
+    "cross_chapter_scene_guard": "Current code rejects an accepted Scene whose chapter_id does not match the target Chapter; the focused regression is included."
+  }
+}

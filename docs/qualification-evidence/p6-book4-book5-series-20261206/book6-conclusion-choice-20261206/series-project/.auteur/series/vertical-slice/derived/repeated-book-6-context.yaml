@@ -1,0 +1,226 @@
+book_number: 6
+generated_from:
+- artifact_id: series-direction
+  revision: 1
+- artifact_id: book-1-direction
+  revision: 1
+- artifact_id: book-2-direction
+  revision: 1
+- artifact_id: book-3-direction
+  revision: 1
+- artifact_id: book-4-direction
+  revision: 2
+- artifact_id: book-5-direction
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-4-open-square-v2
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+  revision: 1
+groups: []
+entries:
+- entry_id: fair_local_mystery
+  kind: commitment
+  summary: Every Book resolves its central local mystery through evidence available
+    in the story, without making consensual care a villainous act.
+  why_matters_now: Accepted Series commitment fair_local_mystery is carried by accepted
+    Book 1, Book 2, Book 3, Book 4, Book 5 direction history, so it remains a constraint
+    on Book 6 planning.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  - artifact_id: book-4-direction
+    revision: 2
+  - artifact_id: book-5-direction
+    revision: 1
+  disposition: active
+  group_id: null
+  is_current_constraint: false
+- entry_id: permission_current_only
+  kind: commitment
+  summary: Access given for care remains bounded by the named person, purpose, and
+    interval; an end date does not renew itself.
+  why_matters_now: Accepted Series commitment permission_current_only is carried by
+    accepted Book 1, Book 2, Book 3, Book 4, Book 5 direction history, so it remains
+    a constraint on Book 6 planning.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  - artifact_id: book-4-direction
+    revision: 2
+  - artifact_id: book-5-direction
+    revision: 1
+  disposition: active
+  group_id: null
+  is_current_constraint: false
+- entry_id: resident_controlled_practice
+  kind: commitment
+  summary: Shared practices preserve the affected resident's choice and keep private
+    details out of public display.
+  why_matters_now: Accepted Series commitment resident_controlled_practice is carried
+    by accepted Book 1, Book 2, Book 3, Book 4, Book 5 direction history, so it remains
+    a constraint on Book 6 planning.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  - artifact_id: book-4-direction
+    revision: 2
+  - artifact_id: book-5-direction
+    revision: 1
+  disposition: active
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window
+  kind: fact
+  summary: anonymous resident offer.interval choice is one-week offer ended Sunday;
+    the resident declined the next interval and left a later invitation open.
+  why_matters_now: Book 6 planning explicitly references accepted fact book5-anonymous-offer-window;
+    its current anonymous resident offer.interval choice state is one-week offer ended
+    Sunday; the resident declined the next interval and left a later invitation open,
+    so this current fact constrains Book 6.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+    revision: 1
+    fact_id: book5-anonymous-offer-window
+  disposition: active
+  group_id: null
+  is_current_constraint: true
+history_entries:
+- entry_id: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains
+  kind: fact
+  summary: resident volunteer offer.repair_interval is confirmed open.
+  why_matters_now: Accepted fact book3-offer-remains sets current resident volunteer
+    offer.repair_interval to confirmed open, but Book 6 planning does not reference
+    it, so it remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-offer-remains
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded
+  kind: fact
+  summary: Ren witness role.scope is record checks when asked.
+  why_matters_now: Accepted fact book3-witness-bounded sets current Ren witness role.scope
+    to record checks when asked, but Book 6 planning does not reference it, so it
+    remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-witness-bounded
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open
+  kind: fact
+  summary: shared-building rota.post_repair_renewal is unresolved.
+  why_matters_now: Accepted fact book3-post-repair-renewal-open is superseded for
+    Book 6 by current fact book4-renewal-by-asking, which sets shared-building rota.post_repair_renewal
+    to each future interval requires a fresh ask; current offers do not renew themselves.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-post-repair-renewal-open
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source
+  kind: fact
+  summary: post-repair rota.apparent assignments is marks copied from the temporary
+    lift-repair rota; current offers are not established by those marks.
+  why_matters_now: Accepted fact book4-rota-copy-source sets current post-repair rota.apparent
+    assignments to marks copied from the temporary lift-repair rota; current offers
+    are not established by those marks, but Book 6 planning does not reference it,
+    so it remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-4-open-square-v2
+    revision: 1
+    fact_id: book4-rota-copy-source
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid
+  kind: fact
+  summary: public rota.coverage visibility is covered intervals are counted while
+    names and reasons remain private.
+  why_matters_now: Accepted fact book4-resident-controlled-grid is superseded for
+    Book 6 by current fact book5-window-labeled-count, which sets public rota.coverage
+    visibility to each count names its interval and the next invitation date is separate;
+    names and reasons remain private.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-4-open-square-v2
+    revision: 1
+    fact_id: book4-resident-controlled-grid
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking
+  kind: fact
+  summary: shared-building rota.post_repair_renewal is each future interval requires
+    a fresh ask; current offers do not renew themselves.
+  why_matters_now: Accepted fact book4-renewal-by-asking sets current shared-building
+    rota.post_repair_renewal to each future interval requires a fresh ask; current
+    offers do not renew themselves, but Book 6 planning does not reference it, so
+    it remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-4-open-square-v2
+    revision: 1
+    fact_id: book4-renewal-by-asking
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count
+  kind: fact
+  summary: public rota.coverage visibility is each count names its interval and the
+    next invitation date is separate; names and reasons remain private.
+  why_matters_now: Accepted fact book5-window-labeled-count sets current public rota.coverage
+    visibility to each count names its interval and the next invitation date is separate;
+    names and reasons remain private, but Book 6 planning does not reference it, so
+    it remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+    revision: 1
+    fact_id: book5-window-labeled-count
+  disposition: irrelevant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary
+  kind: fact
+  summary: Ren witness role.verification limit is when asked, Ren can confirm posted
+    dates but cannot establish consent or future availability.
+  why_matters_now: Accepted fact book5-ren-date-check-boundary sets current Ren witness
+    role.verification limit to when asked, Ren can confirm posted dates but cannot
+    establish consent or future availability, but Book 6 planning does not reference
+    it, so it remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+    revision: 1
+    fact_id: book5-ren-date-check-boundary
+  disposition: irrelevant
+  group_id: null
+  is_current_constraint: true
+trigger_refs:
+- artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+  revision: 1
+  fact_id: book5-anonymous-offer-window
+derivation_version: repeated-map-focus-v2-r1
