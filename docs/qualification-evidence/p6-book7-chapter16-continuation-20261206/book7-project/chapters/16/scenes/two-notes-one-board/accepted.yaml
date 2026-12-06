@@ -1,0 +1,39 @@
+candidate_id: two-notes-one-board:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: two-notes-one-board
+  revision: 1
+  content_hash: sha256:665bef596bec8cc2b2202d117d1a993efffa3f6d0fd04e62945bf5396f1fc492
+  path: chapters\16\scenes\two-notes-one-board.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:5e34e60a251e350a55f8dda3df6e03c165c57ecfe98142f814a777c49b5f910c
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Two groups can share their records without claiming a shared finding.
+  content_boundaries: []
+content_hash: sha256:78d7b29f8736f3ad0e7791787000325775a81f76ce225535fa31b7fa4cf623e4
+generated_at: '2026-12-06T20:23:41.989899+00:00'
+accepted_at: '2026-12-06T20:24:16.217059+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

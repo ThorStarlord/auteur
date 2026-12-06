@@ -1,0 +1,78 @@
+{
+  "artifact_id": "chapter_16:expression_v001",
+  "artifact_type": "expression_chapter",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "derived",
+  "review_state": "none",
+  "source_chapter": {
+    "artifact_id": "chapter_16",
+    "revision": 1,
+    "content_hash": "sha256:b2ea9d8a71b027da92dabb9f260e814cc3c90a2c3089d09a832984338b3d3267"
+  },
+  "source_scenes": [
+    {
+      "scene_id": "two-notes-one-board",
+      "expression_candidate_id": "two-notes-one-board:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:78d7b29f8736f3ad0e7791787000325775a81f76ce225535fa31b7fa4cf623e4",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:665bef596bec8cc2b2202d117d1a993efffa3f6d0fd04e62945bf5396f1fc492",
+      "freshness": "fresh",
+      "review_state": "none"
+    },
+    {
+      "scene_id": "separate-measurements",
+      "expression_candidate_id": "separate-measurements:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:2e9dd397e90b2f380a640f94b3b699b0c2af51ca52cee52a11cf907dd29af846",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:40558817832c16e817d7deb1ebcf03a7469c1fa713231f1415a1e34c6a8b7983",
+      "freshness": "fresh",
+      "review_state": "none"
+    },
+    {
+      "scene_id": "display-without-merging",
+      "expression_candidate_id": "display-without-merging:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:6af9e19ee3da962bb96825cef95326cbe2728d3e3b377e42e998a708653b09a2",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:b555f10bf6d3f794b40a1c95372959f6effbc45f870018c8e18a7eb70e7b1904",
+      "freshness": "fresh",
+      "review_state": "none"
+    }
+  ],
+  "transitions": [],
+  "transition_source_hash": null,
+  "source_order": [
+    "two-notes-one-board",
+    "separate-measurements",
+    "display-without-merging"
+  ],
+  "section_map": [
+    {
+      "section_id": "two-notes-one-board",
+      "kind": "scene",
+      "expression_revision": 1
+    },
+    {
+      "section_id": "separate-measurements",
+      "kind": "scene",
+      "expression_revision": 1
+    },
+    {
+      "section_id": "display-without-merging",
+      "kind": "scene",
+      "expression_revision": 1
+    }
+  ],
+  "content_hash": "sha256:00df7dacf323f324de836cc17ab813249a3b75abb4fa2128a7f3ce6fb773aa8a",
+  "transformation": {
+    "id": "expression.compose_chapter",
+    "version": 1,
+    "executor": "deterministic"
+  },
+  "validation_findings": [],
+  "accepted_at": "2026-12-06T20:24:55.544827+00:00",
+  "accepted_by": "delegated-simulated-author"
+}

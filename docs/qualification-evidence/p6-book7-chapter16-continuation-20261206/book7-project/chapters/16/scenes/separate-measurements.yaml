@@ -1,0 +1,23 @@
+id: separate-measurements
+chapter_id: chapter_16
+participants:
+- mara
+- davin
+pov_character_id: davin
+location: Neighborhood meeting table, reviewing the proposed heading
+goal: Keep each gate's result tied to its own source, reference, and interval.
+opposition: A single reassuring heading could make the records appear comparable.
+turn: The proposed heading says that both gates held, though one record is a public-path tide observation and the other a paired ebb reading.
+decision: Davin asks them to display the records under separate headings; Mara agrees not to promise safety for the sake of a simple summary.
+outcome: Both groups can share the notes without treating them as one finding.
+knowledge:
+- The local public-path tide observation and the other group's paired ebb readings are not comparable tests.
+- Each record has a different source, physical reference, and interval.
+- Neither result establishes future performance or longer-term safety.
+- The neighboring group's member agrees that its note remains attributed to its own observation.
+emotional_changes:
+- Davin: wary that an adjacent display will become a cross-gate conclusion -> willing to display separate records when each keeps its own source and limits
+- Mara: hopeful that one shared heading would reassure residents -> ready to make the difference between the records visible even if the answer remains incomplete
+arc_realizations:
+- Davin keeps equipment evidence separate from personal identity and availability.
+- Mara keeps one gate's observation from becoming a cross-gate guarantee.

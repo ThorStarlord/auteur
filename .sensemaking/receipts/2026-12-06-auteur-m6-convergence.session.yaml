@@ -3,7 +3,7 @@ schema_version: 1
 session_ref: 2026-12-06-auteur-m6-convergence
 state: in_progress
 created_at: "2026-12-06T13:14:15Z"
-updated_at: "2026-12-06T20:16:40Z"
+updated_at: "2026-12-06T20:26:57Z"
 target_repository: ThorStarlord/auteur
 source_identity:
   start_ref: 005e8edc132a70408d1cb81759a9ca1e3c50072a
@@ -28,8 +28,8 @@ responsibilities:
     responsibility: Continue disposable Series Book 7 construction through native Chapter and Book owners
     capability: existing Auteur product owners and mission-selected responsibility
     status: in_progress
-    reason: Chapters 1-15 are accepted in the disposable Book 7 project. The 15-Chapter Book expression is fresh but remains proposed against a 25-Chapter plan; workflow routes to Chapter 16.
-    artifact_refs: [STATUS.md, docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-delta.json]
+    reason: Chapters 1-16 are accepted in the disposable Book 7 project. The 16-Chapter Book expression is fresh but remains proposed against a 25-Chapter plan; workflow routes to Chapter 17.
+    artifact_refs: [STATUS.md, docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/project-delta.json]
     validation:
       - command: auteur cartographer validate chapters/03/outline.yaml --blueprint blueprint.yaml
         result: PASS; valid outline
@@ -172,6 +172,25 @@ responsibilities:
         result: PASS; fresh proposed Book Expression includes accepted Chapters 1-12
       - command: auteur workflow next . --json
         result: PASS; action is Continue with Chapter 13
+  - id: R-17
+    responsibility: Build and retain Book 7 Chapter 16 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The two gate groups share separately owned records without merging their evidence or assigning Mara and Davin as reviewers; the Book owner composed fresh proposed book_01:expression_v016 from sixteen accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur plan render blueprint.yaml 16 --project .
+        result: PASS; read-only render included accepted Chapters 1-15 and left the 446-file disposable project unchanged
+      - command: auteur cartographer validate chapters/16/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 16 outline
+      - command: auteur state check . --outline chapters/16/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_16:expression_v001 --project .
+        result: PASS; fresh and valid; accepted through the Chapter Expression owner
+      - command: auteur expression inspect-book book_01:expression_v016 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-16 with no stale sources
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 17
   - id: R-16
     responsibility: Build and retain Book 7 Chapter 15 through the existing narrative and literary owners
     capability: native product use
@@ -401,11 +420,11 @@ findings:
 open_questions: []
 stop:
   disposition: IN_PROGRESS
-  reason: The mission remains in progress; Book 7 has only 15 of 25 planned Chapters accepted and C1-C12/M6 have not been jointly reconciled.
+  reason: The mission remains in progress; Book 7 has only 16 of 25 planned Chapters accepted and C1-C12/M6 have not been jointly reconciled.
 next:
-  warranted_responsibility: Continue Book 7 through Chapter 16 using the accepted whole-story Blueprint and current Chapter, Scene, Expression, and Book owners, then select the next warranted C1-C12 gap.
+  warranted_responsibility: Continue Book 7 through Chapter 17 using the accepted whole-story Blueprint and current Chapter, Scene, Expression, and Book owners, then select the next warranted C1-C12 gap.
   blocked_on: []
 persistence: pending
-claim_ceiling: One disposable Book 7 project has fifteen accepted Chapters and a fresh proposed Book expression; workflow routes to Chapter 16. This does not establish C1-C12 jointly, C9/M5, M6, full application operation, human usability, or release qualification.
+claim_ceiling: One disposable Book 7 project has sixteen accepted Chapters and a fresh proposed Book expression; workflow routes to Chapter 17. This does not establish C1-C12 jointly, C9/M5, M6, full application operation, human usability, or release qualification.
 action_authorized_by_receipt: false
 immutable: false

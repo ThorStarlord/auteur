@@ -1,0 +1,189 @@
+{
+  "artifact_id": "p6-book7-chapter16-project-delta",
+  "algorithm": "sha256",
+  "predecessor_snapshot": "Chapter 3 full project plus Chapter 4 through Chapter 15 project deltas",
+  "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+  "previous_deltas": [
+    "docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-delta.json"
+  ],
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_file_count": 472,
+  "reconstructed_predecessor_file_count": 446,
+  "changed_or_added_count": 27,
+  "deleted_since_predecessor": [],
+  "captured_files": [
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_16.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "12b08408bca49f9f65a31a844bac19aed4815a545d479fff23f1a84284030530"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/display-without-merging.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "b822faa43cf7e99d4a21ab60cb3f126afb5e61e73f782a820c992e7054ec5271"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_16/000001.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "12b08408bca49f9f65a31a844bac19aed4815a545d479fff23f1a84284030530"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/display-without-merging/000001.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "b822faa43cf7e99d4a21ab60cb3f126afb5e61e73f782a820c992e7054ec5271"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/separate-measurements/000001.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "441fd3a39b101991ed2b4073e4c28fb8a107f64dfefd7a856c2b2addc8d0d374"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/two-notes-one-board/000001.yaml",
+      "change": "added",
+      "bytes": 1254,
+      "sha256": "793c77cd6354493e05c15af461c8bf5a80fb750e0a146d524eb8f25462cce9be"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/separate-measurements.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "441fd3a39b101991ed2b4073e4c28fb8a107f64dfefd7a856c2b2addc8d0d374"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/two-notes-one-board.yaml",
+      "change": "added",
+      "bytes": 1254,
+      "sha256": "793c77cd6354493e05c15af461c8bf5a80fb750e0a146d524eb8f25462cce9be"
+    },
+    {
+      "path": "book7-project/book/expression/book_v016.md",
+      "change": "added",
+      "bytes": 83116,
+      "sha256": "c6d3438955d1083922ebed48ea937fc04ef72362e17f5b647451af7bc776a047"
+    },
+    {
+      "path": "book7-project/book/expression/book_v016.yaml",
+      "change": "added",
+      "bytes": 3659,
+      "sha256": "c38ed4b16b324e6583b0e08ec13d43bf14ea47944469e3df6e208fa3ba7f98b2"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "change": "changed",
+      "bytes": 253,
+      "sha256": "b41dd1a4d2c48d3062c412f8262bdfee866233e5021556c4768a657e3ea058e0"
+    },
+    {
+      "path": "book7-project/chapters/16/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 2175,
+      "sha256": "f91bac0af4cacd3e5cf2b4abf78608ba1ef9a3fb0c009fe820fb4127b4070a1d"
+    },
+    {
+      "path": "book7-project/chapters/16/expression/chapter_v001.md",
+      "change": "added",
+      "bytes": 3343,
+      "sha256": "895d74dd793c66a7c5deefad6b6785500fe9c15746f9c7690d3e4a09d36f0be4"
+    },
+    {
+      "path": "book7-project/chapters/16/expression/chapter_v001.yaml",
+      "change": "added",
+      "bytes": 2175,
+      "sha256": "f91bac0af4cacd3e5cf2b4abf78608ba1ef9a3fb0c009fe820fb4127b4070a1d"
+    },
+    {
+      "path": "book7-project/chapters/16/outline.yaml",
+      "change": "added",
+      "bytes": 6322,
+      "sha256": "d283b3527d7b36fb6a870779b9e0ab452838dd3f64eddcfef5ac4054c933208a"
+    },
+    {
+      "path": "book7-project/chapters/16/scenes/display-without-merging.yaml",
+      "change": "added",
+      "bytes": 1356,
+      "sha256": "1a5173c73c25c33c902c2f497a52e88f662ee70b68aaf135c54fd492992f2e57"
+    },
+    {
+      "path": "book7-project/chapters/16/scenes/display-without-merging/accepted.yaml",
+      "change": "added",
+      "bytes": 1268,
+      "sha256": "6f5c8912cb9e79b3048c33804ed6c09d15452ec937f814a17c5187a3fb60f4f5"
+    },
+    {
+      "path": "book7-project/chapters/16/scenes/display-without-merging/prose_v001.md",
+      "change": "added",
+      "bytes": 905,
+      "sha256": "fe6fa70359f467335cd5595ccd6f6a89b7dcd4c3035d0ef4d4f06103ed47501d"
+    },
+    {
+      "path": "book7-project/chapters/16/scenes/display-without-merging/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1268,
+      "sha256": "6f5c8912cb9e79b3048c33804ed6c09d15452ec937f814a17c5187a3fb60f4f5"
+    },
+    {
+      "path": "book7-project/chapters/16/scenes/separate-measurements.yaml",
+      "change": "added",
+      "bytes": 1591,
+      "sha256": "daed901439ac49521124b973e6927297ae0927b6b5f9ea3c1a5c995946629dad"
+    },
+    {
+      "path": "book7-project/chapters/16/scenes/separate-measurements/accepted.yaml",
+      "change": "added",
+      "bytes": 1274,
+      "sha256": "f76dfd4a5faf93fab41a3dea602ba4b60a2ff41e49c13721482f9d01598cac4f"
+    },
+    {
+      "path": "book7-project/chapters/16/scenes/separate-measurements/prose_v001.md",
+      "change": "added",
+      "bytes": 1044,
+      "sha256": "d31e20736649dd565824621cd211baaf1304bfc37118c208fd37344eb44a917a"
+    },
+    {
+      "path": "book7-project/chapters/16/scenes/separate-measurements/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1274,
+      "sha256": "f76dfd4a5faf93fab41a3dea602ba4b60a2ff41e49c13721482f9d01598cac4f"
+    },
+    {
+      "path": "book7-project/chapters/16/scenes/two-notes-one-board.yaml",
+      "change": "added",
+      "bytes": 1222,
+      "sha256": "342f44fb2a52dd856d2b31bae0dbd1563c257675dc508b92e1a48ee2906e6523"
+    },
+    {
+      "path": "book7-project/chapters/16/scenes/two-notes-one-board/accepted.yaml",
+      "change": "added",
+      "bytes": 1248,
+      "sha256": "18e96886aedc3a8538fdc42ed287e18e3128723e90a16dff89cafb0804bc5d06"
+    },
+    {
+      "path": "book7-project/chapters/16/scenes/two-notes-one-board/prose_v001.md",
+      "change": "added",
+      "bytes": 1018,
+      "sha256": "df738214c11ed812f0409f3eeec22d5d663d7932716d761d8a5b17b94c51e576"
+    },
+    {
+      "path": "book7-project/chapters/16/scenes/two-notes-one-board/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1248,
+      "sha256": "18e96886aedc3a8538fdc42ed287e18e3128723e90a16dff89cafb0804bc5d06"
+    }
+  ]
+}
