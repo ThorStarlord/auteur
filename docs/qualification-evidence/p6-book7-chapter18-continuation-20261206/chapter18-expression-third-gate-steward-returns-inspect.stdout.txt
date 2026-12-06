@@ -1,0 +1,63 @@
+Scene draft third-gate-steward-returns:prose_v001 (third-gate-steward-returns)
+Status: draft; freshness: fresh; review: none
+Recommended actions: accept the candidate; reject the candidate
+{
+  "metadata": {
+    "candidate_id": "third-gate-steward-returns:prose_v001",
+    "artifact_type": "expression_scene_prose",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "candidate",
+    "source_scene": {
+      "artifact_id": "third-gate-steward-returns",
+      "revision": 1,
+      "content_hash": "sha256:acb9fb007717a34ac0bb07d0f19e538dd47c35e21e2b56e991d8be706386eca7",
+      "path": "chapters\\18\\scenes\\third-gate-steward-returns.yaml"
+    },
+    "transformation": {
+      "id": "realization.generate_expression",
+      "category": "generation",
+      "family": "knowledge_creation",
+      "version": 1
+    },
+    "executor": {
+      "kind": "host-agent",
+      "provider": null,
+      "model": null,
+      "configuration_hash": "sha256:4799cea9b8a6997fd2f9355c67b7cb36c7f7dda92ba85209006b9c99964ae1ba"
+    },
+    "expression_constraints": {
+      "pov": "Davin",
+      "tense": "past",
+      "narrative_distance": "close",
+      "voice_id": null,
+      "target_effect": "The third group's steward makes the limits of its old note public without supplying a cause or current safety finding.",
+      "content_boundaries": []
+    },
+    "content_hash": "sha256:691a539227fbedc1b712a7c2ae3d6c81d524c727cc02f835aceb53c841580bbb",
+    "generated_at": "2026-12-06T20:56:56.059001+00:00",
+    "accepted_at": null,
+    "accepted_by": null,
+    "accepted_revision": null,
+    "validation_findings": [],
+    "review_state": "none",
+    "metadata_revision": 1,
+    "review_history": [],
+    "realization_evidence": {},
+    "rejection": null,
+    "reviewed_source": null
+  },
+  "status": {
+    "candidate_id": "third-gate-steward-returns:prose_v001",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "draft",
+    "review_state": "none",
+    "review_required": false,
+    "findings": [],
+    "recommended_actions": [
+      "accept the candidate",
+      "reject the candidate"
+    ]
+  }
+}

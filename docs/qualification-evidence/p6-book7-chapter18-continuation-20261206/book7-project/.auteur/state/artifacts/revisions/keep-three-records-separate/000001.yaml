@@ -1,0 +1,43 @@
+artifact_id: keep-three-records-separate
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:dfb453a12c5793dc3de28c4360e2650dd4baeb48e7878defcf1378160fae5c37
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_18
+  projected_hash: sha256:c177159ea2959f2a94bf08831b145dfce30e69d3150ee83f10b2dd36173e050d
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_18
+  revision: null
+- artifact_id: chapter_18
+  artifact_type: chapter_outline
+  path: chapters\18\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:d830f662f88a56648170dfcf06d5355dca7bd62c8ce966535825820042c55665
+  full_content_hash: sha256:d830f662f88a56648170dfcf06d5355dca7bd62c8ce966535825820042c55665
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

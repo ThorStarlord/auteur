@@ -1,0 +1,19 @@
+id: third-gate-steward-returns
+chapter_id: chapter_18
+participants:
+- davin
+pov_character_id: davin
+location: Community notice board, beside the three separate gate headings
+goal: Help make the third group's note useful without filling in what it does not say.
+opposition: The retained note gives a conclusion but no reference, interval, or earlier reading.
+turn: The visitor returns with their equipment steward, who confirms those details were not retained.
+decision: Davin lets the steward authorize an annotation about the record's limits without proposing a new observation.
+outcome: The third group can state what its historical note cannot establish.
+knowledge:
+- The third gate group's original note says its mechanism returned to rest.
+- The retained record contains no named physical reference, observation interval, or earlier reading.
+- The steward's current authority covers an annotation, not a new observation or a safety finding.
+emotional_changes:
+- Davin: cautious that familiar wording might again be mistaken for a shared mechanism -> relieved that an evidence limit can be named without supplying a cause
+arc_realizations:
+- Davin records the limit of another gate's evidence without diagnosing its mechanism.

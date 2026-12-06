@@ -1,0 +1,59 @@
+artifact_id: chapter_18:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_18
+  revision: 1
+  content_hash: sha256:d830f662f88a56648170dfcf06d5355dca7bd62c8ce966535825820042c55665
+source_scenes:
+- scene_id: third-gate-steward-returns
+  expression_candidate_id: third-gate-steward-returns:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:691a539227fbedc1b712a7c2ae3d6c81d524c727cc02f835aceb53c841580bbb
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:acb9fb007717a34ac0bb07d0f19e538dd47c35e21e2b56e991d8be706386eca7
+  freshness: fresh
+  review_state: none
+- scene_id: a-note-about-the-note
+  expression_candidate_id: a-note-about-the-note:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:5758b4c0d1c9f6bad97ac4fbff6dc3a671a67abb76345f77703ae44afade1a85
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:1301e8b54a7a34d410c5c827ea9554d8e9718c20f414b5615b2cdfe76b937740
+  freshness: fresh
+  review_state: none
+- scene_id: keep-three-records-separate
+  expression_candidate_id: keep-three-records-separate:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:472f84a50a48b81fe9db090c4cc1524d47805c639245d272a44e8e622c55c423
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:dfb453a12c5793dc3de28c4360e2650dd4baeb48e7878defcf1378160fae5c37
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- third-gate-steward-returns
+- a-note-about-the-note
+- keep-three-records-separate
+section_map:
+- section_id: third-gate-steward-returns
+  kind: scene
+  expression_revision: 1
+- section_id: a-note-about-the-note
+  kind: scene
+  expression_revision: 1
+- section_id: keep-three-records-separate
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:29df033025a17ce8d335b5145e7bf8e19ca236f2eb3cc1fa8aa1707f5105f668
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T20:59:13.396466+00:00'
+accepted_by: delegated-simulated-author

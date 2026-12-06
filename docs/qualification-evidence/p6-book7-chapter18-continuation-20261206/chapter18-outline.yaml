@@ -1,0 +1,119 @@
+scope: chapter
+chapter_index: 18
+chapter_summary: >-
+  The visitor from the third gate group returns with its equipment steward after
+  checking what remains of the old note. The record does not preserve a
+  reference, interval, or earlier reading, and the steward authorizes one
+  annotation to make that limit public without making a current safety finding.
+  When residents try to turn the annotation into a shared status or method,
+  Mara and Davin keep the third group's note separate and its next action with
+  the people who can authorize it.
+scenes:
+  - scene_id: third-gate-steward-returns
+    pov_character: Davin
+    location: Community notice board, beside the three separate gate headings
+    summary: >-
+      The visitor returns with their equipment steward and the original note.
+      Their group checked its own records but found no retained reference,
+      interval, or earlier reading. The steward authorizes a short annotation
+      stating what the record does not preserve, while leaving the gate's
+      current condition unassessed.
+    key_events:
+      - The visitor brings the original returned to rest note back to the board with their equipment steward.
+      - The steward confirms that the group's retained record contains no named reference, observation interval, or earlier reading.
+      - The steward authorizes an annotation about the record's missing details, not a new observation or a safety finding.
+      - Davin sees that the omission itself can be recorded without inventing what the observation showed.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: cautious that familiar wording might again be mistaken for a shared mechanism
+        after: relieved that an evidence limit can be named without supplying a cause
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Keeps another gate's missing reference separate from the local mechanical explanation.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: tentative and attentive
+  - scene_id: a-note-about-the-note
+    pov_character: Mara
+    location: Community table, as residents discuss the new annotation
+    summary: >-
+      A resident wants to label the third gate unsafe, while another asks whether
+      the questions from the board can become a shared form. The steward says
+      the old note cannot establish the gate's present condition and has only
+      authorized this bounded correction. Mara helps make the wording exact
+      without turning the correction into a procedure for every gate.
+    key_events:
+      - A resident proposes the label unverified and asks whether that means the third gate is unsafe.
+      - The steward distinguishes missing record details from any assessment of the gate's current condition.
+      - The visitor asks whether the reference and interval questions can be shared as a common form.
+      - The steward confirms authority only for this note's annotation, with no new inspection or cross-gate practice.
+      - Mara helps the visitor state the record's limits while leaving any future method to the groups who would use it.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: eager to help turn the questions into something useful for every group
+        after: willing to make this group's note clearer without deciding what other groups should adopt
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Makes a record more legible without making a bounded correction into a shared policy.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Keeps evidence quality distinct from a claim about another gate's safety.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: firm and measured
+  - scene_id: keep-three-records-separate
+    pov_character: Davin
+    location: Public notice board, after the annotation is written
+    summary: >-
+      The steward writes that the original note preserves no reference,
+      interval, or earlier reading and makes no finding about the present gate.
+      A resident still asks whether the missing evidence means the mechanism is
+      dangerous. The visitor leaves that question with their own group, and the
+      three records remain separately attributed without a common status or
+      promise of review.
+    key_events:
+      - The steward approves and posts the annotation under the third gate group's own heading.
+      - The annotation states what the historical note does not preserve and makes no present-condition finding.
+      - A resident asks whether the record gap means the gate is unsafe; the steward says the note cannot answer that question.
+      - Davin keeps the three gates' records and references distinct on the board.
+      - No one schedules a review or assigns Mara and Davin a future role.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: relieved that an evidence limit can be named without supplying a cause
+        after: more settled that a public record can show its own boundary even when neighbors want a verdict
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Shares the limits of a record without turning missing detail into a diagnosis or commitment.
+        delta_pct: 0
+      - character: Mara
+        milestone_touched: Keeps a useful correction distinct from a transferable procedure.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: restrained and unresolved
+arc_pushes:
+  - The third gate group's own authority makes the limit in its historical note visible.
+  - Neighbors distinguish missing evidence from a present safety verdict.
+  - Public visibility grows without a common status, cross-gate method, or assumed personal availability.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The annotation describes what the record omits and assigns no intent or cause.
+  - rule: No villain reveal.
+    how_honored: The steward's review clarifies the record boundary without introducing a culprit.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: Mara and Davin accept no continuing reviewer or attendance role.
+  - rule: No Series-ending resolution.
+    how_honored: The third gate's present condition and any future observation remain open with its own authority.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or availability
+  - Series-ending resolution
+estimated_chapter_tension: 5
+thematic_reinforcement: >-
+  A community can share the limits of a record without turning missing details
+  into a verdict about the people or equipment it cannot assess.
+conflict_report: null
