@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 import yaml
@@ -27,6 +28,34 @@ def test_missing_blueprint_suggestion_uses_supported_init_syntax(tmp_path: Path)
 
     assert suggestion is not None
     assert "auteur init <project_path> --from blueprint.yaml" in suggestion
+
+
+def test_status_counts_current_structure_diagnostic_reports(tmp_path: Path) -> None:
+    project = tmp_path / "project"
+    report = project / "structure" / "diagnostics" / "structure_report.json"
+    report.parent.mkdir(parents=True)
+    report.write_text(
+        json.dumps(
+            {
+                "diagnostics": [
+                    {"severity": "error"},
+                    {"severity": "warning"},
+                    {"severity": "warning"},
+                    {"severity": "info"},
+                ]
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    status = gather_status(project)
+
+    assert status["structure_diagnostics"] == {
+        "errors": 1,
+        "warnings": 2,
+        "total": 4,
+    }
+    assert status["stages"]["structure"]["detail"] == "1 errors, 2 warnings"
 
 
 def test_status_reports_a_current_local_publication(tmp_path: Path) -> None:

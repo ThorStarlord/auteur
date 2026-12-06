@@ -460,9 +460,22 @@ def gather_status(project_root: Path) -> dict[str, Any]:
     if diag_files:
         d = _read_json(diag_files[-1])
         if d:
-            errors = sum(1 for i in d.get("items", []) if i.get("severity") == "error")
-            warnings = sum(1 for i in d.get("items", []) if i.get("severity") == "warning")
-            latest_diag = {"errors": errors, "warnings": warnings, "total": len(d.get("items", []))}
+            items = d.get("diagnostics") or d.get("items", [])
+            if not isinstance(items, list):
+                items = []
+            errors = sum(
+                1 for item in items
+                if isinstance(item, dict) and item.get("severity") == "error"
+            )
+            warnings = sum(
+                1 for item in items
+                if isinstance(item, dict) and item.get("severity") == "warning"
+            )
+            latest_diag = {
+                "errors": errors,
+                "warnings": warnings,
+                "total": len(items),
+            }
 
     # Chapters
     chapters = []
