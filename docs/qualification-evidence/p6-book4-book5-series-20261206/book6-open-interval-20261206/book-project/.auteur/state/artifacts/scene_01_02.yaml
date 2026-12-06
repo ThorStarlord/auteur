@@ -1,0 +1,44 @@
+artifact_id: scene_01_02
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:1cf0059b465d7c2323203e63d532fade7920790d2cdd4904ea2e5be25326e7f0
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_01
+  projected_hash: sha256:1b4552fc072d0972a10f2feb3167858246609417c17894e7949a43cda5ac54d0
+  full_content_hash: sha256:18bea2fb5ef6f7282ad39c6934c81d93ff1c6da64be638d32268ebb46ba20857
+  fields:
+  - chapters.chapter_01
+  revision: null
+- artifact_id: scene_01_01
+  artifact_type: scene_realization
+  path: chapters\01\scenes\scene_01_01.yaml
+  kind: state_order
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:0ca7c0168004d9698bae2eab75142e72ebf23b211593409fe0e13a06f1447e51
+  full_content_hash: sha256:0ca7c0168004d9698bae2eab75142e72ebf23b211593409fe0e13a06f1447e51
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-06T10:45:53.016725+00:00'
+accepted_by: Delegated simulated author
+rationale: Accept this disposable Book 6 Scene Realization under the bounded dated-evidence
+  direction; no resident identity, reason, or Series-wide practice is added.

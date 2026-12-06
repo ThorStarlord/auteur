@@ -1,0 +1,9 @@
+book_number: 6
+intent: Treat Book 6 as a potential concluding story for the shared-building rota
+  arc. Resolve the remaining public-process question only through dated, fresh offers;
+  do not renew, identify, or explain the anonymous resident?s declined offer, and
+  do not make Ren responsible for future checks.
+relevance_refs:
+- artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+  revision: 1
+  fact_id: book5-anonymous-offer-window

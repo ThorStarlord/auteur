@@ -1,0 +1,59 @@
+artifact_id: chapter_01:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_01
+  revision: 1
+  content_hash: sha256:920ce6b9b9369845d2bdbb2ae1f55bc70dca081db8bb1e09529559149f60b0f8
+source_scenes:
+- scene_id: scene_01_01
+  expression_candidate_id: scene_01_01:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:cf40fe87d1f9ed17265afd9a4b2908edb459cce9fc35c4e16888ee4e5408b9dd
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:0ca7c0168004d9698bae2eab75142e72ebf23b211593409fe0e13a06f1447e51
+  freshness: fresh
+  review_state: none
+- scene_id: scene_01_02
+  expression_candidate_id: scene_01_02:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:18a37132a2a083be5fba9f7d76bb2d492ba05bf878b8d910228e185fd3f1e2b8
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:1cf0059b465d7c2323203e63d532fade7920790d2cdd4904ea2e5be25326e7f0
+  freshness: fresh
+  review_state: none
+- scene_id: scene_01_03
+  expression_candidate_id: scene_01_03:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:0d99bc20c15c0bd8199e3069987c4cdaa7a2284a288b96f76ba2b482fb2359ba
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:bee9b38c33b1ccd5cd7c4bb9cea4ef29d9e1cbf15f59c77696a78c90f469cb5e
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- scene_01_01
+- scene_01_02
+- scene_01_03
+section_map:
+- section_id: scene_01_01
+  kind: scene
+  expression_revision: 1
+- section_id: scene_01_02
+  kind: scene
+  expression_revision: 1
+- section_id: scene_01_03
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:b54621df85f889490f576d9b643c68e101df37102914d8329da529e77c3863ff
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T10:47:00.048903+00:00'
+accepted_by: Delegated simulated author

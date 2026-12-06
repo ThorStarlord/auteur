@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "studio-e8be564240bcdd30e44cc151:a41e87fd39142748",
+  "candidate_id": "studio-e8be564240bcdd30e44cc151",
+  "request_sha256": "a41e87fd391427480dd1d22c36f39dfc47f224acc7acc5d6d61608ca3b83e23a",
+  "text": "{\"schema_version\": 2, \"summary\": \"Water allocation and repair records turn shared constraints into disputed obligations.\", \"nodes\": [{\"id\": \"allocation_engine\", \"title\": \"Water allocation process\", \"category\": \"engine\", \"summary\": \"Neighbors negotiate a recurring distribution schedule and the repairs that keep it reliable.\"}, {\"id\": \"fresh_offer_theme\", \"title\": \"Fresh offers versus inherited debts\", \"category\": \"theme\", \"summary\": \"A copied record can preserve evidence without silently renewing a person's commitment.\"}], \"links\": [{\"id\": \"schedule-records-obligations\", \"source\": \"allocation_engine\", \"target\": \"fresh_offer_theme\", \"function\": \"A new schedule exposes whether the ledger records a fresh choice or merely repeats an old claim.\"}]}",
+  "backend": "host-agent",
+  "runtime": "active-coding-agent",
+  "model": "current-session",
+  "completed_at": "2026-12-06T07:18:08.571376+00:00",
+  "elapsed_seconds": null
+}

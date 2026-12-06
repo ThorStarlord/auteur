@@ -1,0 +1,171 @@
+proposal_id: book6-connected-whole-story-structure-20261206
+type: generation
+source_rule: accepted_book_direction:book-direction-a4580e0530a14b88b0a283d54e86247c
+source_domain: structure
+summary: Represent Book 6?s accepted distinct character trajectories in whole-story
+  Structure, preserve its evidence-based no-culprit mystery, and replace the compiler?s
+  template thesis.
+options:
+- id: dated-record-with-three-growth-arcs
+  summary: Build the current arc around the dated difference between an uncovered
+    open square and a separate later invitation; carry Inez, Nessa, and Ren as distinct
+    growth arcs.
+  tradeoffs: This leaves exact scene placement and the Series shared-practice questions
+    open. The conflict rests in ambiguous public evidence rather than a culprit or
+    antagonist person.
+  data:
+    characters:
+    - name: Inez Vale
+      role: protagonist
+      arc_type: growth
+      arc_start_percentage: 0
+      arc_end_percentage: 100
+      current_arc_percentage: 0
+      key_milestones:
+      - at_percentage: 25
+        description: Follows the dated interval evidence before seeking a person.
+      - at_percentage: 50
+        description: Recognizes the open square is not the separate later invitation.
+      - at_percentage: 75
+        description: Accepts that the record can settle coverage without identifying
+          the resident.
+      - at_percentage: 100
+        description: Leaves the later invitation as a choice rather than a promise.
+      current_state:
+        location: null
+        physical: null
+        emotional: null
+        inventory: []
+        relationships: []
+        secrets_known: []
+      identity: null
+      categorization: null
+    - name: Ren Ito
+      role: ally
+      arc_type: growth
+      arc_start_percentage: 0
+      arc_end_percentage: 100
+      current_arc_percentage: 0
+      key_milestones:
+      - at_percentage: 25
+        description: Confirms a posted date only when asked.
+      - at_percentage: 50
+        description: Shows what a date check establishes and what it cannot prove.
+      - at_percentage: 75
+        description: Sees his bounded check as a reason for shared evidence, not repeated
+          personal duty.
+      - at_percentage: 100
+        description: Lets the public record carry interval verification without speaking
+          for the resident.
+      current_state:
+        location: null
+        physical: null
+        emotional: null
+        inventory: []
+        relationships: []
+        secrets_known: []
+      identity: null
+      categorization: null
+    - name: Nessa Flores
+      role: supporting
+      arc_type: growth
+      arc_start_percentage: 0
+      arc_end_percentage: 100
+      current_arc_percentage: 0
+      key_milestones:
+      - at_percentage: 25
+        description: Keeps the total provisional while the current interval is unclear.
+      - at_percentage: 50
+        description: Finds the count and invitation are being read as one state.
+      - at_percentage: 75
+        description: Separates covered intervals, open squares, and later invitations.
+      - at_percentage: 100
+        description: Makes the public record legible without exposing names or reasons.
+      current_state:
+        location: null
+        physical: null
+        emotional: null
+        inventory: []
+        relationships: []
+        secrets_known: []
+      identity: null
+      categorization: null
+    theme:
+      central_question: What fair clue lets neighbors and readers distinguish an uncovered
+        open square from an open later invitation?
+      thesis: Curiosity becomes recognition when a dated record separates what is
+        covered from what remains the resident?s choice.
+      motifs:
+      - open square
+      - dated interval
+      - invitation
+    story_engine:
+      main_thread:
+        type: main_plot
+        want:
+          author_text: Inez wants to understand why the revised rota's open square
+            and the later open invitation can be read as the same promise even though
+            they describe different states.
+          checkable_claims:
+          - Inez investigates why an uncovered interval and a later invitation are
+            being read as the same promise, without seeking the offerer?s identity.
+          consequence_scale: null
+          escalation_ceiling: null
+        resistance:
+          author_text: Accepted Book 5 history says the anonymous one-week offer ended
+            Sunday, the resident declined the next interval, and a later invitation
+            remains open. The board must remain fair evidence without revealing identity
+            or allowing an old count to renew itself.
+          checkable_claims:
+          - The Book 5 offer ended Sunday and the next interval was declined.
+          - The later invitation has its own date and does not establish coverage
+            or consent.
+          consequence_scale: null
+          escalation_ceiling: null
+        conflict:
+          author_text: Inez traces what the date and status marks establish without
+            seeking the resident's identity; Nessa needs a public display that is
+            both legible and privacy-preserving; Ren can verify dates only when asked,
+            so the resolution must not make him a standing checker.
+          checkable_claims:
+          - Inez follows date and status evidence; Nessa needs legible public labels;
+            Ren verifies dates only when asked.
+          consequence_scale: null
+          escalation_ceiling: null
+        stakes:
+          author_text: Confusing an open square with future coverage could leave a
+            neighbor waiting for help that was never offered; exposing the offerer
+            or treating the invitation as a promise would violate resident choice.
+          checkable_claims:
+          - A neighbor may wait for help never offered.
+          - Naming the resident or inferring a reason would violate resident choice.
+          consequence_scale: null
+          escalation_ceiling: null
+        change:
+          author_text: Inez shifts from verifying a time window before seeking an
+            identity to treating the record's limits as sufficient evidence; Nessa
+            moves from leaving an uncertain total provisional to separating uncovered
+            intervals from open invitations; Ren's bounded date-check request becomes
+            a reason to make verification a shared record practice, not a recurring
+            personal duty.
+          checkable_claims:
+          - Inez accepts the record?s limits as sufficient evidence.
+          - Nessa separates covered intervals, open squares, and later invitations.
+          - Ren?s bounded date check motivates shared verification without recurring
+            personal duty.
+          consequence_scale: null
+          escalation_ceiling: null
+        thematic_function: Curiosity earns recognition when the dated record distinguishes
+          current coverage, an open square, and a later invitation while leaving the
+          resident?s choice private.
+      threads: []
+selection:
+  selected_option_id: dated-record-with-three-growth-arcs
+  custom_data: {}
+decision:
+  selected_option_id: dated-record-with-three-growth-arcs
+  custom_data: {}
+  status: accepted
+  author: Delegated simulated author
+  references: []
+  accepted_at: '2026-12-06T09:12:52.394546Z'

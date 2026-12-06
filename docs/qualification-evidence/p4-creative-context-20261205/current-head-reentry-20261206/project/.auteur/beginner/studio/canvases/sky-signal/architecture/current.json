@@ -1,0 +1,196 @@
+{
+  "request_sha256": "e05faa6c4b7909fb7302ef3cb276b04a732b9cf034a7ca282a9f8f388793b98e",
+  "source_sha256": "14dd3d47cd3dfcf71ac37e97ad795ba85bf5978ba7d0773025ca0e5e6e10b7d6",
+  "candidate": {
+    "schema_version": 2,
+    "summary": "A finite craft-progression fantasy in which learning to read a living sky makes one local night crossing possible; the sky remains larger than the explanation.",
+    "nodes": [
+      {
+        "id": "wonder",
+        "title": "Intelligible wonder",
+        "category": "reader_experience",
+        "summary": "The sky is sensuously surprising, but repeated observations let the reader recognize the difference between one current, overlapping currents and a usable signal.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "sky_craft",
+        "title": "Read and coordinate the currents",
+        "category": "engine",
+        "summary": "Amaya wants one safe night crossing. A changing sky first defeats her one-current reading; observation and practice expand her repertoire and judgment until a three-current signal is possible under established conditions.",
+        "scope": "whole_story",
+        "parent_id": null,
+        "genre_contributions": [
+          {
+            "pack_id": "fantasy",
+            "section": "narrative_engines",
+            "item_id": "capability_frontier",
+            "role": "adapt",
+            "application": "Let a change in repertoire and judgment open the specific action of guiding this crossing; the earned local completion is enough.",
+            "tradeoff": "Keep the world larger than the protagonist's new reach and do not require a new frontier after the crossing."
+          },
+          {
+            "pack_id": "fantasy",
+            "section": "failure_modes",
+            "item_id": "numerical_escalation",
+            "role": "decline",
+            "application": "Decline magnitude-only advancement; each new reading changes what Amaya can distinguish or choose.",
+            "tradeoff": "A quiet craft breakthrough may provide less spectacle than simply increasing power."
+          }
+        ],
+        "engine_design": {
+          "role": "governing",
+          "purpose": "Make a desired local crossing generate situated demonstrations of growing perception and judgment.",
+          "activation": "The ferry can travel at night only when the signaler reads the relevant moving currents and the crew can act on that signal.",
+          "state_change": "Amaya moves from reading one current to coordinating three; this changes which crossing she can guide.",
+          "continuation": "The Book closes with one route reopened; further destinations are possible but not required.",
+          "exhaustion_or_cost": "Repeating the same lesson with ever-larger currents would flatten mastery; the local route can complete the ambition."
+        }
+      },
+      {
+        "id": "ordinary_life",
+        "title": "Life around the route",
+        "category": "thread",
+        "summary": "The ferry route matters as part of a place people inhabit, while ordinary pleasures and local relationships retain value beyond transport utility.",
+        "scope": "whole_story",
+        "parent_id": null
+      }
+    ],
+    "links": [
+      {
+        "id": "craft_makes_crossing_possible",
+        "source": "sky_craft",
+        "target": "ordinary_life",
+        "function": "enables"
+      },
+      {
+        "id": "craft_grounds_wonder",
+        "source": "sky_craft",
+        "target": "wonder",
+        "function": "supports"
+      }
+    ],
+    "phases": [
+      {
+        "id": "one_current",
+        "title": "A first readable current",
+        "order": 1,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "fantasy",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": null,
+        "aesthetic": null,
+        "narrative_function": "Make the sky condition tangible through a local task; Amaya can read one current but not yet guide the night route.",
+        "transition": null,
+        "parallel_with": []
+      },
+      {
+        "id": "overlap",
+        "title": "The misleading overlap",
+        "order": 2,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "fantasy",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": null,
+        "aesthetic": null,
+        "narrative_function": "A failed attempt distinguishes two plausible readings of the currents; progress comes from learning what changes the action, not from adding raw force.",
+        "transition": null,
+        "parallel_with": []
+      },
+      {
+        "id": "three_currents",
+        "title": "A bounded crossing",
+        "order": 3,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "fantasy",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": null,
+        "aesthetic": null,
+        "narrative_function": "Under previously established conditions, Amaya coordinates three currents and guides one safe passage; the local goal completes while the larger sky remains unexplained.",
+        "transition": null,
+        "parallel_with": []
+      }
+    ],
+    "open_questions": [
+      "Which established conditions make the three-current signal safe for the ferry crew?"
+    ],
+    "opportunities": [],
+    "interpretations": [],
+    "emotion_targets": [],
+    "complex_emotions": [],
+    "genre_contracts": [],
+    "genre_interactions": []
+  },
+  "governing_objective": {
+    "authority": "author_expressed",
+    "story_vision": "A finite fantasy Book about a harbor signaler on a chain of floating atolls. Amaya wants to reopen one night ferry route to a neighboring settlement before the seasonal winds close. She begins able to read one moving sky-current; by observing, practicing and learning judgment, she can eventually distinguish and coordinate three overlapping currents well enough to guide one safe crossing. The reader should enjoy the luminous living sky and the satisfaction of growing craft, while the crossing matters to people who use it. A fellow signaler, Iru, wants to map the currents for an observatory apprenticeship; that goal belongs to him even if Amaya succeeds. End the local undertaking without explaining why the atolls move. No tournament, prophecy, battle, villain or public ranking is required. Keep the stakes humane and the route's safety grounded in conditions the story establishes.\nGenre packs: fantasy@0.2.0",
+    "instruction": null,
+    "note": "The author's expressed creative objective for this working proposal. It is not accepted Story Identity, and the candidate summary is an interpretation of it rather than the objective itself."
+  },
+  "premise_status": {
+    "authority": "working_architecture_not_canon",
+    "author_expressed": {
+      "source": "story_vision_and_author_named_emotion_targets",
+      "emotion_targets": [],
+      "note": "A source-origin claim only: the author's own text names this emotion. It is not acceptance of the agent's elaboration."
+    },
+    "accepted": {
+      "source": null,
+      "commitments": {}
+    },
+    "provisional_agent_interpretation": {
+      "summary": true,
+      "nodes": [
+        "ordinary_life",
+        "sky_craft",
+        "wonder"
+      ],
+      "links": [
+        "craft_grounds_wonder",
+        "craft_makes_crossing_possible"
+      ],
+      "note": "Every node, link and the summary are noncanonical working material proposed by the agent."
+    },
+    "unresolved": {
+      "open_questions": [
+        "Which established conditions make the three-current signal safe for the ferry crew?"
+      ]
+    }
+  },
+  "working_interpretations": {
+    "authority": "agent_interpretation",
+    "count": 0,
+    "items": [],
+    "requires_author_decision": [],
+    "note": "Consequential readings the agent is using while proposing this architecture. They are recommendations, not author-established commitments, and none becomes canon without the existing acceptance path."
+  },
+  "author_emotion_grounding": [],
+  "question_changes": {
+    "identity_introduced": false,
+    "questions": [
+      {
+        "id": null,
+        "index": 0,
+        "text": "Which established conditions make the three-current signal safe for the ferry crew?",
+        "status": "no_identity"
+      }
+    ],
+    "removed": []
+  },
+  "design_guidance_sha256": "a11898f1cb65870ef07588c9869605fe099fcb2ad673a38b3135935b9faf495b"
+}

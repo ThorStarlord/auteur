@@ -1,0 +1,91 @@
+id: scene_01_01
+chapter_id: chapter_01
+status: ready
+narrative_position: 1
+story_time: while the next-interval count is being prepared
+temporal_relation: null
+pov_character_id: Inez Vale
+participants:
+- Inez Vale
+- Nessa Flores
+- neighbor
+goal:
+  actor_id: Inez Vale
+  objective: Determine what the open square and later invitation establish using the
+    public record.
+  rationale: null
+opposition:
+  source_id: external
+  pressure: The shared word open and adjacent entries invite the neighbor to read
+    a possibility as coverage.
+  rationale: null
+turn:
+  type: discovery
+  event: Inez notices the prior offer end date, the next open interval, and the separate
+    later invitation date.
+  impact: The question can be followed through public evidence without finding the
+    resident.
+decision:
+  actor_id: Inez Vale
+  choice: Follow the dates and keep the count provisional instead of seeking the invitation
+    writer.
+  rationale: The record can answer the coverage question without exposing identity
+    or reason.
+outcome:
+  result: partial
+  knowledge_added:
+  - The next interval has no recorded coverage.
+  - The later invitation has its own date and does not establish coverage.
+  knowledge_questioned: []
+  emotional_shifts:
+    Inez Vale: curiosity turns toward careful attention
+    Nessa Flores: uncertain count held provisionally
+  consequences:
+  - The count waits for one narrow date check.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The prior one-week offer ended Sunday.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: Any future interval requires a fresh dated offer.
+    how_known: external_source
+    degree: certain
+    source: document
+  emotional:
+    curiosity:
+      state: curious
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The prior one-week offer ended Sunday.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The next interval has no recorded coverage.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The later invitation has its own date and does not establish coverage.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: Any future interval requires a fresh dated offer.
+    how_known: external_source
+    degree: certain
+    source: document
+  emotional:
+    curiosity:
+      state: attentive to the dates
+      intensity: high
+      rationale: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The resident remains unnamed and absent; no reason or future availability is
+  inferred.
+tags:
+- setup
+- bounded-evidence

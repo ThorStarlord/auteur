@@ -1,0 +1,11 @@
+Series Map: Book 6
+
+Current constraints
+- Every Book resolves its central local mystery through evidence available in the story, without making consensual care a villainous act.
+  Why it matters now: Accepted Series commitment fair_local_mystery is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5 direction history, so it remains a constraint on Book 6 planning.
+- Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.
+  Why it matters now: Accepted Series commitment permission_current_only is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5 direction history, so it remains a constraint on Book 6 planning.
+- Shared practices preserve the affected resident's choice and keep private details out of public display.
+  Why it matters now: Accepted Series commitment resident_controlled_practice is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5 direction history, so it remains a constraint on Book 6 planning.
+- anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.
+  Why it matters now: Book 6 planning explicitly references accepted fact book5-anonymous-offer-window; its current anonymous resident offer.interval choice state is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open, so this current fact constrains Book 6.

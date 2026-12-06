@@ -1,0 +1,21 @@
+question: Should Book 6 consolidate and conclude the current Rooms in Common arc,
+  or begin a distinct local mystery and keep the Series open?
+recommended_option_id: close-current-arc
+options:
+- option_id: close-current-arc
+  label: Consolidate and conclude the current arc in Book 6
+  summary: Close the current rota mystery by making any future coverage depend on
+    a fresh, dated offer; keep the resident unnamed and leave later invitations unpromised.
+    Treat Book 6 as the final installment of this arc.
+  tradeoff: This gives the privacy-preserving practice a deliberate culmination but
+    leaves no further local mysteries in this Series plan.
+- option_id: open-new-mystery
+  label: Continue with a distinct local mystery
+  summary: Carry the time-window and fresh-offer rules forward as working knowledge,
+    then develop a new fair mystery in the shared building without precommitting to
+    a final Book.
+  tradeoff: This preserves expansion but leaves the current later invitation and the
+    Series arc open.
+rationale: Book 5 accepted that a one-week offer ended, the next interval was declined,
+  and a later invitation remained open. A conclusion can preserve that boundary while
+  resolving how the shared building records and revisits offers.

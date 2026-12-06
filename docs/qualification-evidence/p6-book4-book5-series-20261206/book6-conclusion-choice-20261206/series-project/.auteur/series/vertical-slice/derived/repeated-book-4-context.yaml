@@ -1,0 +1,122 @@
+book_number: 4
+generated_from:
+- artifact_id: series-direction
+  revision: 1
+- artifact_id: book-1-direction
+  revision: 1
+- artifact_id: book-2-direction
+  revision: 1
+- artifact_id: book-3-direction
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+groups: []
+entries:
+- entry_id: fair_local_mystery
+  kind: commitment
+  summary: Every Book resolves its central local mystery through evidence available
+    in the story, without making consensual care a villainous act.
+  why_matters_now: Accepted Series commitment fair_local_mystery is carried by accepted
+    Book 1, Book 2, Book 3 direction history, so it remains a constraint on Book 4
+    planning.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  disposition: active
+  group_id: null
+  is_current_constraint: false
+- entry_id: permission_current_only
+  kind: commitment
+  summary: Access given for care remains bounded by the named person, purpose, and
+    interval; an end date does not renew itself.
+  why_matters_now: Accepted Series commitment permission_current_only is carried by
+    accepted Book 1, Book 2, Book 3 direction history, so it remains a constraint
+    on Book 4 planning.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  disposition: active
+  group_id: null
+  is_current_constraint: false
+- entry_id: resident_controlled_practice
+  kind: commitment
+  summary: Shared practices preserve the affected resident's choice and keep private
+    details out of public display.
+  why_matters_now: Accepted Series commitment resident_controlled_practice is carried
+    by accepted Book 1, Book 2, Book 3 direction history, so it remains a constraint
+    on Book 4 planning.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  disposition: active
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains
+  kind: fact
+  summary: resident volunteer offer.repair_interval is confirmed open.
+  why_matters_now: Book 4 planning explicitly references accepted fact book3-offer-remains;
+    its current resident volunteer offer.repair_interval state is confirmed open,
+    so this current fact constrains Book 4.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-offer-remains
+  disposition: active
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded
+  kind: fact
+  summary: Ren witness role.scope is record checks when asked.
+  why_matters_now: Book 4 planning explicitly references accepted fact book3-witness-bounded;
+    its current Ren witness role.scope state is record checks when asked, so this
+    current fact constrains Book 4.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-witness-bounded
+  disposition: active
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open
+  kind: fact
+  summary: shared-building rota.post_repair_renewal is unresolved.
+  why_matters_now: Book 4 planning explicitly references accepted fact book3-post-repair-renewal-open;
+    its current shared-building rota.post_repair_renewal state is unresolved, so this
+    current fact constrains Book 4.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-post-repair-renewal-open
+  disposition: active
+  group_id: null
+  is_current_constraint: true
+history_entries: []
+trigger_refs:
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+  fact_id: book3-offer-remains
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+  fact_id: book3-witness-bounded
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+  fact_id: book3-post-repair-renewal-open
+derivation_version: repeated-map-focus-v2-r1

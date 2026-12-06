@@ -1,0 +1,55 @@
+{
+  "source_head": "9bb4b482302e0a077b4d21be313ccb41cf858bd6",
+  "source_import": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-book-expression-source-20261206\\src\\auteur\\__init__.py",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "pythonutf8": null,
+  "pythonioencoding": "cp1252",
+  "previous_p4_source_head": "7fed4160b74181da39c69e136705f09e4717fd32",
+  "existing_p4_request_sha256": "e05faa6c4b7909fb7302ef3cb276b04a732b9cf034a7ca282a9f8f388793b98e",
+  "previous_source_current_candidate": "A finite craft-progression fantasy in which learning to read a living sky makes one local night crossing possible; the sky remains larger than the explanation.",
+  "source_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-c3-creative-context-clean-yx6z2mxx",
+  "source_tree_before": {
+    "sha256": "510ca9db1c1f1e5f3ab8244537bbd72bf361353b690c583ee1101918c10c3bfb",
+    "file_count": 10
+  },
+  "disposable_copy": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-p4-reentry-20261206-cm5kihtj\\sky-signal-project",
+  "copy_tree_before": {
+    "sha256": "510ca9db1c1f1e5f3ab8244537bbd72bf361353b690c583ee1101918c10c3bfb",
+    "file_count": 10
+  },
+  "architecture_resume": {
+    "exit_code": 0,
+    "stdout_sha256": "ebd344e6c66e240858d9e0891a30c312c856c8cf8e7991086fa917c5d688da97",
+    "stderr": "",
+    "status": null,
+    "handoff": null,
+    "candidate_request_sha256": "e05faa6c4b7909fb7302ef3cb276b04a732b9cf034a7ca282a9f8f388793b98e",
+    "candidate_summary": "A finite craft-progression fantasy in which learning to read a living sky makes one local night crossing possible; the sky remains larger than the explanation.",
+    "kind": "studio_architecture_resume",
+    "authority": "working_noncanonical",
+    "architecture_status": "ready"
+  },
+  "inquiry_show": {
+    "exit_code": 0,
+    "stdout_sha256": "30202658d69b2292b04842411e154f222969f07eedbfc1ce1d87b61b8e26de6a",
+    "stderr": "",
+    "status": "ready",
+    "result_authority": "noncanonical_inquiry",
+    "baseline_candidate_request_sha256": "e05faa6c4b7909fb7302ef3cb276b04a732b9cf034a7ca282a9f8f388793b98e",
+    "hypothesis_count": 2
+  },
+  "source_tree_after": {
+    "sha256": "510ca9db1c1f1e5f3ab8244537bbd72bf361353b690c583ee1101918c10c3bfb",
+    "file_count": 10
+  },
+  "disposable_copy_tree_after": {
+    "sha256": "510ca9db1c1f1e5f3ab8244537bbd72bf361353b690c583ee1101918c10c3bfb",
+    "file_count": 10
+  },
+  "pack_fingerprint_from_existing_composition_request": {
+    "pack_id": "fantasy",
+    "version": "0.2.0",
+    "content_hash": "f75264294cd4b4e428000179f02e4d2b77257fe417b3f8b182bb224887a94c14",
+    "source_composition_request_sha256": "e05faa6c4b7909fb7302ef3cb276b04a732b9cf034a7ca282a9f8f388793b98e"
+  }
+}

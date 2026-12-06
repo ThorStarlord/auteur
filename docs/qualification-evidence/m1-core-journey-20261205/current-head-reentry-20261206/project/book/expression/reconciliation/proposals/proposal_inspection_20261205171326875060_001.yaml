@@ -1,0 +1,29 @@
+proposal_id: proposal_inspection_20261205171326875060_001
+artifact_type: book_expression_proposal
+authority: derived
+lifecycle: proposed
+book_expression_id: book_01:expression_v001
+source_book_revision: 1
+source_book_hash: sha256:e5b5312ae8f99b4df7ba13e6c80338832d0a6ed2dcb76cda1e7a1b2d34f91539
+source_inspection_id: inspection_20261205171326875060
+proposal_type: book_title_change_proposal
+target: book_01
+expected_revision: 1
+expected_hash: sha256:e5b5312ae8f99b4df7ba13e6c80338832d0a6ed2dcb76cda1e7a1b2d34f91539
+original: The Wrong Wind
+proposed: A Mark in the Wind
+evidence:
+  finding_id: book:title
+  owner: book_expression
+  target_id: book_01
+  classification: title_changed
+  source_revision: 1
+  source_hash: sha256:e5b5312ae8f99b4df7ba13e6c80338832d0a6ed2dcb76cda1e7a1b2d34f91539
+  original_text: The Wrong Wind
+  edited_text: A Mark in the Wind
+  recommended_proposal: book_title_change_proposal
+transformation:
+  id: expression.propose_book_change
+  version: 1
+created_at: '2026-12-05T17:13:26.897300+00:00'
+freshness: fresh

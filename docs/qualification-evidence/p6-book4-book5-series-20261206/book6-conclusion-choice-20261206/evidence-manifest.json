@@ -1,0 +1,380 @@
+{
+    "captured_at_utc":  "2026-12-06T07:48:23.3801176Z",
+    "source_import":  "H:\\GithubRepositories\\auteur\\.worktrees\\c9-book-expression-source-20261206\\src\\auteur\\__init__.py",
+    "source_head":  "9bb4b482302e0a077b4d21be313ccb41cf858bd6",
+    "accepted_series_source_file_count":  13,
+    "accepted_series_files_unchanged":  true,
+    "accepted_series_direction":  "ongoing",
+    "series_identity_file_present":  false,
+    "selected_choice":  "close-current-arc",
+    "proposal_id":  "book-6-next-decision-08b94dcd120842f5913230ae4d4213cf",
+    "fresh_process_map_still_reopens":  true,
+    "artifact_tree_bytes":  235442,
+    "files":  [
+                  {
+                      "path":  "book6-conclusion-seed.yaml",
+                      "sha256":  "2015eec628b9c9aba07924c20e7106e84823474a3951a7f2540e82f5f1a46315",
+                      "bytes":  1288
+                  },
+                  {
+                      "path":  "result.json",
+                      "sha256":  "c75f3bb379ea3a5bdad2c796bc2496f224da02c3062e4387ceb20bb4de4e4f48",
+                      "bytes":  13137
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/accepted/book-1-direction.yaml",
+                      "sha256":  "158e6c3d30b0cd0e072836a7e9660454a615abc94b51f76778c28c8fb914d00d",
+                      "bytes":  6138
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/accepted/book-2-direction.yaml",
+                      "sha256":  "23eacaa036df028cba4fb5b66fe759ac3ee7433b2bac0ef305dc15afbbf0fd94",
+                      "bytes":  6115
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/accepted/book-3-direction.yaml",
+                      "sha256":  "832963ed3ddedd394014a177d2d82cd544562bcc5ae6a59ccd3df58963cd5a2b",
+                      "bytes":  7802
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/accepted/book-4-direction.yaml",
+                      "sha256":  "7a2d14d28e4a221011bfa6a1e9aef26e77483a2986615e3281186c52cf4b9d7b",
+                      "bytes":  7241
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/accepted/book-5-direction.yaml",
+                      "sha256":  "fd064adb5a14a04ff3d0fa0602cb9e9bdd5069707b62b0eae36d5addf5b65039",
+                      "bytes":  7387
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/accepted/realization/realization-bundle-rooms-in-common-book-3-open-shift.yaml",
+                      "sha256":  "6341bfaf14dcd11d8e8c744b2b7d62a7e6ea3999ba74643abccdad0322ad4e14",
+                      "bytes":  1376
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/accepted/realization/realization-bundle-rooms-in-common-book-4-open-square-v2.yaml",
+                      "sha256":  "824fadd6dcc7bf17c929e611438daf907a7e2e23829bc05c8e6a6efb1ed0b286",
+                      "bytes":  1816
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/accepted/realization/realization-bundle-rooms-in-common-book-5-count-for-this-week.yaml",
+                      "sha256":  "0d486064b796b3d9cabd3b452ba76a91c48396b4b6da1ae70f2993943d029841",
+                      "bytes":  1843
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/accepted/realization-revisions/realization-bundle-rooms-in-common-book-3-open-shift/000001.yaml",
+                      "sha256":  "6341bfaf14dcd11d8e8c744b2b7d62a7e6ea3999ba74643abccdad0322ad4e14",
+                      "bytes":  1376
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/accepted/realization-revisions/realization-bundle-rooms-in-common-book-4-open-square/000001.yaml",
+                      "sha256":  "8223e09096ea347e27e419371cb5611db796068de4e23c37a0d8669594e0802b",
+                      "bytes":  1884
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/accepted/realization-revisions/realization-bundle-rooms-in-common-book-4-open-square-v2/000001.yaml",
+                      "sha256":  "824fadd6dcc7bf17c929e611438daf907a7e2e23829bc05c8e6a6efb1ed0b286",
+                      "bytes":  1816
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/accepted/realization-revisions/realization-bundle-rooms-in-common-book-5-count-for-this-week/000001.yaml",
+                      "sha256":  "0d486064b796b3d9cabd3b452ba76a91c48396b4b6da1ae70f2993943d029841",
+                      "bytes":  1843
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/accepted/series-direction.yaml",
+                      "sha256":  "fcd338e2d130dcdef24ca07cdd58c699dfa057611c42c722d607fb0154e63b9f",
+                      "bytes":  1222
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/derived/canonical-state.yaml",
+                      "sha256":  "e160dc1abec01cd6d8ba0085ca5f5b0b20b4084ad2ff7bd27e666cd436967493",
+                      "bytes":  1071
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/derived/global-map-book-4.yaml",
+                      "sha256":  "f532cb56b9d36b051e4bc00304df5730d4eaff320bca0cbc48604fac1aa71eb8",
+                      "bytes":  15753
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/derived/global-map-book-5.yaml",
+                      "sha256":  "dab01064fb9040d71d6da34de3b71b28ce57f90e6acd64dd83210a60e337332a",
+                      "bytes":  28029
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/derived/repeated-book-4-context.yaml",
+                      "sha256":  "53aefa41744f23d01e61b1820f1b04a846ab78f443956906d2f854387ffafc5d",
+                      "bytes":  4654
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/derived/repeated-book-5-context.yaml",
+                      "sha256":  "f6676ebdd15e2e55d6f806ae0ccc19a8bc6051811c7da0cea7ae547e4a3324fe",
+                      "bytes":  7467
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/derived/repeated-book-6-context.yaml",
+                      "sha256":  "4573ea4c83cd379225f6eb025cbfe10832cc79791ed161cd9fb0dcd93e2039de",
+                      "bytes":  9893
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/proposals/book-direction/book-1/book-direction-8bcf0628403a43f4a5b1c9f29d36e46f.yaml",
+                      "sha256":  "2702dc32457993a5735d573394eb90a2fdfda778d6c593fb722775ef2c9b9530",
+                      "bytes":  6182
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/proposals/book-direction/book-2/book-direction-d56bf84b79c14e5b90e3a7f77fdcd75c.yaml",
+                      "sha256":  "10a563c08f3296c8d49ff79b055b9bb9681455dc307f6a7ef8ca767bb9bbed81",
+                      "bytes":  6159
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/proposals/book-direction/book-3/book-direction-d4dcba7490bf41c49858c7131345de2d.yaml",
+                      "sha256":  "f0e2341ff2dbfe204ed742a1f48a54d4a9557970c32ffa1ec19f8c8967d048c8",
+                      "bytes":  7846
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/proposals/book-direction/book-4/book-direction-0b3fb2c9916441d789b8350659406f88.yaml",
+                      "sha256":  "fbd6d81baa68e5ccbe8ac5a9bd1aad8f1070167a79ad1bf17727ec786e09dc24",
+                      "bytes":  7283
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/proposals/book-direction/book-4/book-direction-e39655e94a254b9aaf31222e96e7b1be.yaml",
+                      "sha256":  "c2c7fcec6c214f66d9921adf1b8261c57353d61c3ed3259c8fca8a93dd485eb9",
+                      "bytes":  7285
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/proposals/book-direction/book-5/book-direction-38d0f1b6f2fe405e81fdd3495437179a.yaml",
+                      "sha256":  "f3dce58f946cd9fb03a6b9784df7b1c5bb36cc5f6bff64223fcaa261e727a2ca",
+                      "bytes":  7431
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/proposals/next-decision/book-6-next-decision-08b94dcd120842f5913230ae4d4213cf.yaml",
+                      "sha256":  "bdbf3776d14e94914f656dc4975f374d959b89e3493c11e386125dc27fbab210",
+                      "bytes":  2101
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/proposals/realization/rooms-in-common-book-3-open-shift.yaml",
+                      "sha256":  "98b29bf8cf4a755242e28f14dbaf6551ea0229c943720739bef8d45bb54fd95c",
+                      "bytes":  1525
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/proposals/realization/rooms-in-common-book-4-open-square.yaml",
+                      "sha256":  "fb90878dd67000f00520e66016f00f325541b9388ba36081631e5a94ef0658b2",
+                      "bytes":  2107
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/proposals/realization/rooms-in-common-book-4-open-square-v2.yaml",
+                      "sha256":  "d24e1729b743046d338280236db9004384e844405ffe7cd3552c002eb9ec118a",
+                      "bytes":  2033
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/proposals/realization/rooms-in-common-book-5-count-for-this-week.yaml",
+                      "sha256":  "76b74be57cb16e96ba5cf0f55a7348dc4d05a53c26c49ddb096494df1c6ff92b",
+                      "bytes":  2053
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/proposals/series-direction/series-direction-511f167820824965bc22c0c62ca1e79d.yaml",
+                      "sha256":  "f3e90fa3a0f03af10c1b6283ab4570dd3bc017b9f181c607a29962ffe69b365d",
+                      "bytes":  1221
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/references/book-expressions/book-3/current.yaml",
+                      "sha256":  "51de1403e4198939d190adc29bcf873887ee7e8b63826261babf41f833d5c8ae",
+                      "bytes":  104
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/references/book-expressions/book-3/receipts/book-expression-source-818b81268c970894a312b8135448c4db.yaml",
+                      "sha256":  "82ed42e8f71d295ee21e164da512e8ff92d76917581c398a317f4b4d7d38329f",
+                      "bytes":  1041
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/references/book-expressions/book-4/current.yaml",
+                      "sha256":  "2fe97f4a5efdc086db8be3c7afc79f529af2c32b8f8e5c770a33f996c62c0ee1",
+                      "bytes":  104
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/references/book-expressions/book-4/receipts/book-expression-source-531861e1914b4c78dfaecb73fae300e3.yaml",
+                      "sha256":  "34169ca7343f8e0ad2dd6daae74210cbce2a09504118c419058ce4b3e6e287d2",
+                      "bytes":  1049
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/references/book-expressions/book-5/current.yaml",
+                      "sha256":  "57d5325f34fda51c981fa0bce22b157b2e17fa6efbdee29b80ceb9477fa312c6",
+                      "bytes":  104
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/references/book-expressions/book-5/receipts/book-expression-source-26c9dd05e669f7161d6cde0bd9de1173.yaml",
+                      "sha256":  "d00166720abfbea69d9354c513b1558a46894b519bf6c0f2f8cd85919bc1f5e9",
+                      "bytes":  1041
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/workflow/book-4-planning.yaml",
+                      "sha256":  "5eb467ca19405bf2884d060b51636c18a1ba2c8f006796d6bde46b01211833e6",
+                      "bytes":  79
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/workflow/book-5-planning.yaml",
+                      "sha256":  "0cf870fb32f3ade88171f36df7a42722c136fe4fa00ad4e4ddebb2bee80f7995",
+                      "bytes":  79
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/workflow/book-6-planning.yaml",
+                      "sha256":  "9279b102639883fa1dec0a605d73fdccdc409dec541a86b5280daa32890957d5",
+                      "bytes":  79
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/workflow/book-planning-intent/book-4.yaml",
+                      "sha256":  "64422c2a720c1bb3bd87562020b79d714d5e791012486b4dee6cdffdc785d50a",
+                      "bytes":  722
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/workflow/book-planning-intent/book-5.yaml",
+                      "sha256":  "b8555b36ce4a1f8d6fe1bcc59e35930707064e794d15c55596eecb725aaa7a53",
+                      "bytes":  907
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/workflow/book-planning-intent/book-6.yaml",
+                      "sha256":  "231df55872de7a127a4f63e9e2754974414d0b2d8e0d0bb24e129daf3a4bd76d",
+                      "bytes":  471
+                  },
+                  {
+                      "path":  "series-project/.auteur/series/vertical-slice/workflow/decision-actions/book-6-next-decision-08b94dcd120842f5913230ae4d4213cf.yaml",
+                      "sha256":  "fa1e5b18cadb86470ebb7bc606cc72c313d4ef565dd3241fd924db78323d8be2",
+                      "bytes":  187
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/book-1-direction.yaml",
+                      "sha256":  "735198acb251885a403f9c6d601b8d084259631d13dcea43d6067b4b43fa8bfa",
+                      "bytes":  864
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/book-2-direction.yaml",
+                      "sha256":  "156ed65c7ab80cc0530b86873c014e72f53230ecb7efc906dc7b06d09d61e968",
+                      "bytes":  864
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/book-3-direction.yaml",
+                      "sha256":  "e73f00ca8d14a8b9b2be0b46a679af091379f5158a47556ff781ef88c707edeb",
+                      "bytes":  864
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/book-4-direction.yaml",
+                      "sha256":  "a1b4d8f04d6b5280ab11f63b538fea42763dda259598ac0932e4cfccc3e20053",
+                      "bytes":  864
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/book-5-direction.yaml",
+                      "sha256":  "82ad0a984e7e4d42ccb20ff4bb506ab53dd912218875a35c2cab63b2ac91ea5c",
+                      "bytes":  864
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/realization-bundle-rooms-in-common-book-3-open-shift.yaml",
+                      "sha256":  "5a082704b33a02ad7e93378910770eb3828f1e3840c1391ef6b3f2c1de4200d6",
+                      "bytes":  911
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/realization-bundle-rooms-in-common-book-4-open-square-v2.yaml",
+                      "sha256":  "917e53e8c67715ca29f2cd9344fbc956a8c2250e1660db7bf613ba6e3ffe7cc2",
+                      "bytes":  1464
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/realization-bundle-rooms-in-common-book-5-count-for-this-week.yaml",
+                      "sha256":  "01fbc726cacbc5dc79702e038bb3994b33b2deee227505af59f2fa3d20409c22",
+                      "bytes":  1477
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/revisions/book-1-direction/000001.yaml",
+                      "sha256":  "735198acb251885a403f9c6d601b8d084259631d13dcea43d6067b4b43fa8bfa",
+                      "bytes":  864
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/revisions/book-2-direction/000001.yaml",
+                      "sha256":  "156ed65c7ab80cc0530b86873c014e72f53230ecb7efc906dc7b06d09d61e968",
+                      "bytes":  864
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/revisions/book-3-direction/000001.yaml",
+                      "sha256":  "e73f00ca8d14a8b9b2be0b46a679af091379f5158a47556ff781ef88c707edeb",
+                      "bytes":  864
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/revisions/book-4-direction/000001.yaml",
+                      "sha256":  "a04f7005a03cf1d6a040c1e5ee5cf8514c78e2787f5688766f5dc2cb3b1eed89",
+                      "bytes":  864
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/revisions/book-4-direction/000002.yaml",
+                      "sha256":  "a1b4d8f04d6b5280ab11f63b538fea42763dda259598ac0932e4cfccc3e20053",
+                      "bytes":  864
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/revisions/book-5-direction/000001.yaml",
+                      "sha256":  "82ad0a984e7e4d42ccb20ff4bb506ab53dd912218875a35c2cab63b2ac91ea5c",
+                      "bytes":  864
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/revisions/realization-bundle-rooms-in-common-book-3-open-shift/000001.yaml",
+                      "sha256":  "5a082704b33a02ad7e93378910770eb3828f1e3840c1391ef6b3f2c1de4200d6",
+                      "bytes":  911
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/revisions/realization-bundle-rooms-in-common-book-4-open-square-v2/000001.yaml",
+                      "sha256":  "917e53e8c67715ca29f2cd9344fbc956a8c2250e1660db7bf613ba6e3ffe7cc2",
+                      "bytes":  1464
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/revisions/realization-bundle-rooms-in-common-book-5-count-for-this-week/000001.yaml",
+                      "sha256":  "01fbc726cacbc5dc79702e038bb3994b33b2deee227505af59f2fa3d20409c22",
+                      "bytes":  1477
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/revisions/series-direction/000001.yaml",
+                      "sha256":  "081a48821d4b1945d5a0dddf14e65b205f37873a13caf90ef02a7ee1abb970c9",
+                      "bytes":  418
+                  },
+                  {
+                      "path":  "series-project/.auteur/state/artifacts/series-direction.yaml",
+                      "sha256":  "081a48821d4b1945d5a0dddf14e65b205f37873a13caf90ef02a7ee1abb970c9",
+                      "bytes":  418
+                  },
+                  {
+                      "path":  "series-project/identity-candidates/book-3.yaml",
+                      "sha256":  "f938241fe8d50a774824c3c8ef6bf22f0597f01859d0372cb47acc4b0116b2be",
+                      "bytes":  6877
+                  },
+                  {
+                      "path":  "series-project/identity-candidates/book-3.yaml.source.json",
+                      "sha256":  "348d16feacf49d8a3d0e8b00debab6dcd794cebe6794afcceeffa0f639f54bcb",
+                      "bytes":  765
+                  },
+                  {
+                      "path":  "series-project/identity-candidates/book-4.yaml",
+                      "sha256":  "adbf9e0bf1b96c0ffe7d8b161f8130b4566aa9792d3e94cf34cb7db78bc0bccb",
+                      "bytes":  6320
+                  },
+                  {
+                      "path":  "series-project/identity-candidates/book-4.yaml.source.json",
+                      "sha256":  "063d62814c4f552272656463b6b43ac3523be525203d6372a35c356946006f16",
+                      "bytes":  765
+                  },
+                  {
+                      "path":  "series-project/identity-candidates/book-4-revised.yaml",
+                      "sha256":  "6aeec97c54e3e1cbb553d9acd7f95d1255fd89be9a0abe562540ddc093b3f4cf",
+                      "bytes":  6322
+                  },
+                  {
+                      "path":  "series-project/identity-candidates/book-4-revised.yaml.source.json",
+                      "sha256":  "de1c665df5d0023be0d48929d6a4951f32d0faf1c700c19b8236ef21a0274656",
+                      "bytes":  773
+                  },
+                  {
+                      "path":  "series-project/identity-candidates/book-5.yaml",
+                      "sha256":  "6be1ec1568f5df446799423e2fdb4f03840cd1ea152f87a7a1c75d500e279008",
+                      "bytes":  6467
+                  },
+                  {
+                      "path":  "series-project/identity-candidates/book-5.yaml.source.json",
+                      "sha256":  "4478adc5f45e619c0dce782278f0dce5c74e706d43d9e1054257ca98bf64c51c",
+                      "bytes":  765
+                  }
+              ]
+}

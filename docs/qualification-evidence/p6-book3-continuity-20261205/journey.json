@@ -27,7 +27,7 @@
     "identity_handoff_command": "series identity-candidate <series-project> --book 3 --output <candidate.yaml>",
     "native_handoff_snapshot": "book3-native-project/"
   },
-  "product_boundary": "A clean native Book 3 journey now reaches a source-bound accepted Identity, compiled Blueprint, applied whole-work Structure revision, validated five-scene Chapter outline, and one externally authored scene candidate visible on a fresh Realization status call. The candidate is noncanonical and unaccepted; no Chapter or Book prose has been accepted, so C9/M5 and M6 remain open.",
+  "product_boundary": "The bounded native evidence now includes accepted compact Books 3, 4, 5 and 6, with Book 6 imported from its exact Book acceptance into a separate Series project and used for an accepted, fresh-process-recoverable Book 6 outcome. Books 1 and 2 in the later Series replay are reconstructed from retained summaries; connected-Series support remains bounded and C9/M5/M6 are open.",
   "command_results": {
     "series-review": {
       "exit_code": 0,
@@ -54,7 +54,7 @@
     "tests/test_status_publication_projection.py": "1c97dd8dd91f415e037f9b24e4619e2086b8318c301cb948be1af2c670f6eca8"
   },
   "relevant_source_tree_sha256": "fd4c06f4868322e356338f6ce785ec378225ce37e8f844be0758143371c22745",
-  "claim_ceiling": "P1 native execution is closed on the named integration boundary. The retained P5/P6 evidence now includes a separately accepted Book 3 manuscript and exact Book reconciliation, but Book 3 is not yet bound back to Series continuity. This is bounded disposable-project use, not C9/M5, M1/M4, C11, M6, or release qualification; no full L3 suite or human usability evidence is claimed.",
+  "claim_ceiling": "P1 native execution is closed for the named boundary. P5/P6 evidence now contains separately accepted Books 3-6 and exact source-bound Series outcomes, including a completed Book 6 and a fresh-process Book 6 facts read. This is bounded disposable-project use, not M4/M5/C9/M6 or release qualification; Books 1 and 2 in the replay were reconstructed from summaries, no Series ending was adopted, no full L3 suite or human usability evidence is claimed.",
   "repository_head_at_execution": "27f24c02931a599c7910dda1f554072aff3af845",
   "branch_at_execution": "codex/c11-studio-story-vision-journey-20261205",
   "book3_working_architecture": {
@@ -990,25 +990,70 @@
       "cli_modules": [
         "src/auteur/beginner/studio_architecture.py",
         "src/auteur/beginner/studio_architecture_inquiry.py",
-        "src/auteur/series/working_book_architecture.py"
+        "src/auteur/series/working_book_architecture.py",
+        "src/auteur/beginner/studio_realization.py"
       ],
-      "change": "The three documented bridge CLIs serialize console JSON with ensure_ascii=True. Architecture handoff no longer requires PYTHONUTF8, and the bridge commands in docs/agents/studio-architecture-bridge.md no longer set it. Internal request serialization and fingerprints are unchanged."
+      "change": "All four console JSON paths use ensure_ascii=True while preserving parsed narrative values. Architecture and Realization handoffs no longer tell coding agents to set PYTHONUTF8=1; the documented Architecture bridge commands also omit that workaround. Internal request serialization and fingerprints are unchanged."
     },
-    "after_fix": "Fresh process with PYTHONUTF8 unset exited 0; stdout decoded as ASCII and parsed as JSON; the Story Vision including U+1F9ED round-tripped exactly.",
-    "regression_test": "tests/test_beginner_studio_architecture_apply_cli.py::test_resume_cli_emits_json_for_non_ascii_story_text_without_utf8_mode",
+    "after_fix": "Fresh Windows Python 3.14.3 processes with PYTHONUTF8 unset and PYTHONIOENCODING=cp1252 exited 0; stdout decoded as ASCII JSON, and a Story Vision containing U+1F9ED round-tripped exactly for pending Realization and applied Working Book state.",
     "focused_validation": {
-      "command": "python -m pytest tests/test_beginner_studio_architecture_apply_cli.py tests/test_beginner_studio_architecture.py tests/test_beginner_studio_architecture_inquiry.py tests/test_series_working_book_architecture.py -q",
+      "command": "python -m pytest tests/test_beginner_studio_realization.py tests/test_working_book_revision.py tests/test_beginner_studio_architecture_apply_cli.py tests/test_beginner_studio_architecture_inquiry.py tests/test_beginner_studio_architecture.py tests/test_beginner_studio_architecture_to_realization_browser.py --basetemp=<unique temp directory>",
       "exit_code": 0,
-      "result": "All collected tests passed. Windows pytest emitted an atexit PermissionError while removing its default pytest-current temp pointer after the green run; no test failed.",
-      "ruff": "Ruff passed for the changed CLI/test files. studio_architecture_inquiry.py has 12 pre-existing E701/E702 formatting findings outside this diff; rerunning with those two rules ignored passed.",
-      "diff_check": "git diff --check passed.",
+      "result": "114 passed in 55.98s on the exact worktree source import.",
+      "ruff": "Ruff passed for the three files in the final Realization CLI/test change; the prior Inquiry E701/E702 findings are pre-existing and outside that diff.",
+      "diff_check": "git diff --check passed before evidence/status edits; rerun after documentation update.",
       "not_run": [
         "full L3 regression",
-        "served browser journey",
         "human usability study",
         "release qualification"
       ]
     },
-    "claim_ceiling": "The observed Windows cp1252 serialization failure is repaired for the Architecture, Inquiry and Working Book bridge JSON output paths. This is focused CLI compatibility evidence; it does not establish C11/M2, C12/M6, human usability, or release qualification."
+    "claim_ceiling": "The observed Windows cp1252 console-serialization failure is repaired for the Architecture, Inquiry, Working Book, and Realization JSON output paths. Focused CLI and owner integration tests pass. This does not establish C11/M2, C12/M6, human usability, or release qualification.",
+    "regression_tests": [
+      "tests/test_beginner_studio_architecture_apply_cli.py::test_resume_cli_emits_json_for_non_ascii_story_text_without_utf8_mode",
+      "tests/test_beginner_studio_realization.py::test_realization_cli_serializes_non_ascii_request_without_utf8_mode",
+      "tests/test_working_book_revision.py::test_fresh_process_recovers_the_applied_revision_and_its_identity"
+    ]
+  },
+  "book6_conclusion_choice_20261206": {
+    "source_head": "9bb4b482302e0a077b4d21be313ccb41cf858bd6",
+    "source_import": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-book-expression-source-20261206\\src\\auteur\\__init__.py",
+    "disposable_project_snapshot": "docs/qualification-evidence/p6-book4-book5-series-20261206/book6-conclusion-choice-20261206/series-project/",
+    "seed": "docs/qualification-evidence/p6-book4-book5-series-20261206/book6-conclusion-choice-20261206/book6-conclusion-seed.yaml",
+    "full_result": "docs/qualification-evidence/p6-book4-book5-series-20261206/book6-conclusion-choice-20261206/result.json",
+    "evidence_manifest": "docs/qualification-evidence/p6-book4-book5-series-20261206/book6-conclusion-choice-20261206/evidence-manifest.json",
+    "proposal_id": "book-6-next-decision-08b94dcd120842f5913230ae4d4213cf",
+    "question": "Should Book 6 consolidate and conclude the current Rooms in Common arc, or begin a distinct local mystery and keep the Series open?",
+    "selected_choice": "close-current-arc",
+    "accepted_inputs": [
+      "series-direction revision 1",
+      "book-1-direction revision 1",
+      "book-2-direction revision 1",
+      "book-3-direction revision 1",
+      "book-4-direction revision 2",
+      "book-5-direction revision 1",
+      "realization-bundle-rooms-in-common-book-3-open-shift revision 1",
+      "realization-bundle-rooms-in-common-book-4-open-square-v2 revision 1",
+      "realization-bundle-rooms-in-common-book-5-count-for-this-week revision 1"
+    ],
+    "key_accepted_book_5_fact": "An anonymous resident?s one-week offer ended Sunday, the resident declined the next interval, and a later invitation remains open.",
+    "fresh_process_recovery": "A new SeriesVerticalSliceService instance recovered selected_option_id close-current-arc; a fresh Series Map reopened the intent and current accepted source facts.",
+    "preservation": "All 13 accepted Series files retained their original hashes; no accepted records changed.",
+    "authority_boundary": "The choice is a noncanonical Book 6 planning choice. The accepted Series Direction remains ongoing, and no series_identity.yaml or adopted Series ending was written.",
+    "claim_ceiling": "This exercises bounded conclusion planning from accepted history and fresh-process recovery. It does not complete Book 6, adopt a Series ending, close C9/M5, or establish M6, human usability, full L3, or release qualification."
+  },
+  "book6_open_interval_20261206": {
+    "journey_record": "docs/qualification-evidence/p6-book4-book5-series-20261206/book6-open-interval-20261206/journey.json",
+    "book_project_snapshot": "docs/qualification-evidence/p6-book4-book5-series-20261206/book6-open-interval-20261206/book-project/",
+    "series_project_snapshot": "docs/qualification-evidence/p6-book4-book5-series-20261206/book6-open-interval-20261206/series-project/",
+    "book_expression_id": "book_01:accepted_v002",
+    "book_acceptance_id": "book_acceptance_8dd9571d251fa02f8280435d93ee6234",
+    "book_completion_id": "book_completion_a3396af69a00728b9b363e8877daecd0",
+    "series_source_receipt_id": "book-expression-source-281384bb2ed0214a84daaf5b2d21f9cc",
+    "accepted_series_bundle_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+    "source_immutability_manifest": "docs/qualification-evidence/p6-book4-book5-series-20261206/book6-open-interval-20261206/source-immutability.json",
+    "source_project_files_unchanged": 227,
+    "focused_validation": "159 passed, 1 existing Pydantic warning; pytest exit 0; Windows temp cleanup PermissionError after exit.",
+    "claim_ceiling": "Bounded Book 6 completion and accepted Series outcome, not M5/C9/M6, human usability or release qualification."
   }
 }

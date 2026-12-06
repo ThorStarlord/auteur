@@ -1,0 +1,76 @@
+{
+  "source_import": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-book-expression-source-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-c9-conclusion-20261206-f52xu2v6\\series-project",
+  "planning_intent_exit": 0,
+  "planning_intent_stdout": "Entered planning intent for Book 6.",
+  "book6_map_stdout": "Series Map: Book 6\n\nCurrent constraints\n- Every Book resolves its central local mystery through evidence available in the story, without making consensual care a villainous act.\n  Why it matters now: Accepted Series commitment fair_local_mystery is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5 direction history, so it remains a constraint on Book 6 planning.\n  Entry ID: fair_local_mystery\n  Disposition: active\n  Source references:\n    - series-direction (revision 1)\n    - book-1-direction (revision 1)\n    - book-2-direction (revision 1)\n    - book-3-direction (revision 1)\n    - book-4-direction (revision 2)\n    - book-5-direction (revision 1)\n- Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.\n  Why it matters now: Accepted Series commitment permission_current_only is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5 direction history, so it remains a constraint on Book 6 planning.\n  Entry ID: permission_current_only\n  Disposition: active\n  Source references:\n    - series-direction (revision 1)\n    - book-1-direction (revision 1)\n    - book-2-direction (revision 1)\n    - book-3-direction (revision 1)\n    - book-4-direction (revision 2)\n    - book-5-direction (revision 1)\n- Shared practices preserve the affected resident's choice and keep private details out of public display.\n  Why it matters now: Accepted Series commitment resident_controlled_practice is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5 direction history, so it remains a constraint on Book 6 planning.\n  Entry ID: resident_controlled_practice\n  Disposition: active\n  Source references:\n    - series-direction (revision 1)\n    - book-1-direction (revision 1)\n    - book-2-direction (revision 1)\n    - book-3-direction (revision 1)\n    - book-4-direction (revision 2)\n    - book-5-direction (revision 1)\n- anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.\n  Why it matters now: Book 6 planning explicitly references accepted fact book5-anonymous-offer-window; its current anonymous resident offer.interval choice state is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open, so this current fact constrains Book 6.\n  Entry ID: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window\n  Disposition: active\n  Source references:\n    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-anonymous-offer-window)\n\nHistorical continuity\n- resident volunteer offer.repair_interval is confirmed open.\n  Why it matters now: Accepted fact book3-offer-remains sets current resident volunteer offer.repair_interval to confirmed open, but Book 6 planning does not reference it, so it remains derived support only.\n  Entry ID: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains\n  Disposition: dormant\n  Source references:\n    - realization-bundle-rooms-in-common-book-3-open-shift (revision 1, fact book3-offer-remains)\n- Ren witness role.scope is record checks when asked.\n  Why it matters now: Accepted fact book3-witness-bounded sets current Ren witness role.scope to record checks when asked, but Book 6 planning does not reference it, so it remains derived support only.\n  Entry ID: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded\n  Disposition: dormant\n  Source references:\n    - realization-bundle-rooms-in-common-book-3-open-shift (revision 1, fact book3-witness-bounded)\n- shared-building rota.post_repair_renewal is unresolved.\n  Why it matters now: Accepted fact book3-post-repair-renewal-open is superseded for Book 6 by current fact book4-renewal-by-asking, which sets shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves.\n  Entry ID: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open\n  Disposition: superseded\n  Source references:\n    - realization-bundle-rooms-in-common-book-3-open-shift (revision 1, fact book3-post-repair-renewal-open)\n- post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.\n  Why it matters now: Accepted fact book4-rota-copy-source sets current post-repair rota.apparent assignments to marks copied from the temporary lift-repair rota; current offers are not established by those marks, but Book 6 planning does not reference it, so it remains derived support only.\n  Entry ID: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source\n  Disposition: dormant\n  Source references:\n    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-rota-copy-source)\n- public rota.coverage visibility is covered intervals are counted while names and reasons remain private.\n  Why it matters now: Accepted fact book4-resident-controlled-grid is superseded for Book 6 by current fact book5-window-labeled-count, which sets public rota.coverage visibility to each count names its interval and the next invitation date is separate; names and reasons remain private.\n  Entry ID: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid\n  Disposition: superseded\n  Source references:\n    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-resident-controlled-grid)\n- shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.\n  Why it matters now: Accepted fact book4-renewal-by-asking sets current shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves, but Book 6 planning does not reference it, so it remains derived support only.\n  Entry ID: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking\n  Disposition: dormant\n  Source references:\n    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-renewal-by-asking)\n- public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.\n  Why it matters now: Accepted fact book5-window-labeled-count sets current public rota.coverage visibility to each count names its interval and the next invitation date is separate; names and reasons remain private, but Book 6 planning does not reference it, so it remains derived support only.\n  Entry ID: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count\n  Disposition: irrelevant\n  Source references:\n    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-window-labeled-count)\n- Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.\n  Why it matters now: Accepted fact book5-ren-date-check-boundary sets current Ren witness role.verification limit to when asked, Ren can confirm posted dates but cannot establish consent or future availability, but Book 6 planning does not reference it, so it remains derived support only.\n  Entry ID: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary\n  Disposition: irrelevant\n  Source references:\n    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-ren-date-check-boundary)\n",
+  "focus_stdout": "Series Focus: Book 6\n\nDecision\nShould Book 6 consolidate and conclude the current Rooms in Common arc, or begin a distinct local mystery and keep the Series open?\n\nRecommendation\nConsolidate and conclude the current arc in Book 6: Close the current rota mystery by making any future coverage depend on a fresh, dated offer; keep the resident unnamed and leave later invitations unpromised. Treat Book 6 as the final installment of this arc.\n\nWhy this is preferred\nBook 5 accepted that a one-week offer ended, the next interval was declined, and a later invitation remained open. A conclusion can preserve that boundary while resolving how the shared building records and revisits offers.\n\nPrincipal tradeoff\nThis gives the privacy-preserving practice a deliberate culmination but leaves no further local mysteries in this Series plan.\n\nThis is a planning choice, not Book 6 canon.\nIt is not part of accepted Book 6 yet.\nChoosing an option records what you want to explore next. You can change or develop it before accepting a Book 6 direction.\n\nYour choices\n- Choose recommended: Consolidate and conclude the current arc in Book 6\n- Choose another option:\n  - Continue with a distinct local mystery: Carry the time-window and fresh-offer rules forward as working knowledge, then develop a new fair mystery in the shared building without precommitting to a final Book.\n    Tradeoff: This preserves expansion but leaves the current later invitation and the Series arc open.\n- Defer\n\nProposal ID: book-6-next-decision-08b94dcd120842f5913230ae4d4213cf\nAccepted input sources\n- series-direction (revision 1)\n- book-1-direction (revision 1)\n- book-2-direction (revision 1)\n- book-3-direction (revision 1)\n- book-4-direction (revision 2)\n- book-5-direction (revision 1)\n- realization-bundle-rooms-in-common-book-3-open-shift (revision 1)\n- realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1)\n- realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1)\nOption IDs\n- Consolidate and conclude the current arc in Book 6: close-current-arc\n- Continue with a distinct local mystery: open-new-mystery\n",
+  "proposal_id": "book-6-next-decision-08b94dcd120842f5913230ae4d4213cf",
+  "decision_stdout": "Recorded decision action: choose_recommended",
+  "fresh_process_selected_choice": {
+    "authority": "noncanonical_series_planning_choice",
+    "proposal_id": "book-6-next-decision-08b94dcd120842f5913230ae4d4213cf",
+    "book_number": 6,
+    "question": "Should Book 6 consolidate and conclude the current Rooms in Common arc, or begin a distinct local mystery and keep the Series open?",
+    "action": {
+      "proposal_id": "book-6-next-decision-08b94dcd120842f5913230ae4d4213cf",
+      "action": "choose_recommended",
+      "selected_option_id": "close-current-arc",
+      "recorded_at": "2026-12-06T07:42:18.134814Z"
+    },
+    "selected_option": {
+      "option_id": "close-current-arc",
+      "label": "Consolidate and conclude the current arc in Book 6",
+      "summary": "Close the current rota mystery by making any future coverage depend on a fresh, dated offer; keep the resident unnamed and leave later invitations unpromised. Treat Book 6 as the final installment of this arc.",
+      "tradeoff": "This gives the privacy-preserving practice a deliberate culmination but leaves no further local mysteries in this Series plan.",
+      "incompatible_with_state_refs": [],
+      "incompatibility_reason": null
+    },
+    "rationale": "Book 5 accepted that a one-week offer ended, the next interval was declined, and a later invitation remained open. A conclusion can preserve that boundary while resolving how the shared building records and revisits offers.",
+    "accepted_input_refs": [
+      {
+        "artifact_id": "series-direction",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-1-direction",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-2-direction",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-3-direction",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-4-direction",
+        "revision": 2
+      },
+      {
+        "artifact_id": "book-5-direction",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+        "revision": 1
+      }
+    ]
+  },
+  "fresh_process_map_still_reopens": true,
+  "accepted_series_files_unchanged": true,
+  "accepted_source_file_count": 13,
+  "accepted_series_direction": "ongoing",
+  "series_identity_file_present": false,
+  "seed_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-c9-conclusion-20261206-f52xu2v6\\series-conclusion-seed.yaml",
+  "artifact_tree_bytes": 221017
+}

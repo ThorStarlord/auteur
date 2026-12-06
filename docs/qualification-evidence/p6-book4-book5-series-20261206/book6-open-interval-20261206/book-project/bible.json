@@ -1,0 +1,25 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "Inez and Nessa trace a confusing rota entry through its dated sequence; one requested date check confirms the record's limits, and Nessa separates the uncovered interval from a distinct later invitation without exposing the resident.",
+      "deltas": {
+        "manually_accepted": true
+      }
+    },
+    {
+      "chapter_index": 1,
+      "summary": "Inez and Nessa trace a confusing rota entry through its dated sequence; one requested date check confirms the record's limits, and Nessa separates the uncovered interval from a distinct later invitation without exposing the resident.",
+      "deltas": {
+        "manually_accepted": true
+      }
+    }
+  ],
+  "realized_tension": [
+    9
+  ]
+}

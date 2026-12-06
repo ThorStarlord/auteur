@@ -1,0 +1,23 @@
+state_version: 4
+values:
+  resident volunteer offer.repair_interval: confirmed open
+  Ren witness role.scope: record checks when asked
+  shared-building rota.post_repair_renewal: each future interval requires a fresh
+    ask; current offers do not renew themselves
+  post-repair rota.apparent assignments: marks copied from the temporary lift-repair
+    rota; current offers are not established by those marks
+  public rota.coverage visibility: this copy shows the ended offer, the uncovered
+    interval, and the separate later invitation; its total counts only the offered
+    interval
+  anonymous resident offer.interval choice: one-week offer ended Sunday; the resident
+    declined the next interval and left a later invitation open
+  Ren witness role.verification limit: Ren confirms one posted date when asked; no
+    further check is needed, and any later change needs its own evidence
+  public count.necessary evidence: the dates establish which interval was covered;
+    the resident's name and reason are not needed
+applied_bundle_ids:
+- realization-bundle-rooms-in-common-book-3-open-shift
+- realization-bundle-rooms-in-common-book-4-open-square-v2
+- realization-bundle-rooms-in-common-book-5-count-for-this-week
+- realization-bundle-rooms-in-common-book-6-open-interval-v3
+conflicts: []

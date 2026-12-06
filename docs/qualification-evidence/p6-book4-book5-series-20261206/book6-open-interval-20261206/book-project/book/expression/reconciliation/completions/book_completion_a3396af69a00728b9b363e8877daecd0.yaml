@@ -1,0 +1,39 @@
+artifact_type: book_reconciliation_completion
+completion_id: book_completion_a3396af69a00728b9b363e8877daecd0
+authority: derived
+lifecycle: completed
+canonical: false
+source_inspection_id: inspection_20261206105826605656
+source_plan_id: book_application_set_091ddff070c18742
+source_publication_id: book_publication_091ddff070c18742
+source_recomposition_id: book_recomposition_book_publication_091ddff070c18742
+source_comparison_id: book_comparison_87ce57bf9299e9f968235321de0a03e2
+source_acceptance_id: book_acceptance_8dd9571d251fa02f8280435d93ee6234
+accepted_book:
+  expression_id: book_01:accepted_v002
+  revision: 2
+  content_hash: sha256:032ca6688b103ffc427b3553d8bdcd77bc1508d4f8b830169daf5c8ed8a6f46e
+  pointer_id: accepted_book_pointer_7f4a51a2f53cf27c
+chapter_reconciliations:
+- chapter_id: chapter_01
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+book_owned_resolutions: []
+external_manuscript:
+  path: C:\Users\Admin\AppData\Local\Temp\auteur-book6-studio-20261206-1b07cda69b1740c7b553be99418a6bb1\book\expression\book_v001.md
+  content_hash: sha256:032ca6688b103ffc427b3553d8bdcd77bc1508d4f8b830169daf5c8ed8a6f46e
+verification:
+  exact_match: true
+  residual_counts:
+    exact_match: 3
+    book_owned_residual: 0
+    chapter_owned_residual: 0
+    structural_residual: 0
+    marker_residual: 0
+    unresolved_residual: 0
+completed_at: '2026-12-06T11:04:50.767884+00:00'
+reason: The unchanged marked manuscript exactly matches the recomposed accepted Chapter
+  and Book sources.
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1
