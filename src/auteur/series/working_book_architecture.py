@@ -3410,9 +3410,9 @@ def main(argv: list[str] | None = None) -> int:
         else:
             result = book_resume(store, args.book)
     except (ValueError, BeginnerConcurrencyError) as exc:
-        print(json.dumps({"result": "rejected", "error": str(exc)}, indent=2, ensure_ascii=False))
+        print(json.dumps({"result": "rejected", "error": str(exc)}, indent=2, ensure_ascii=True))
         return 1
-    print(json.dumps(result, indent=2, ensure_ascii=False))
+    print(json.dumps(result, indent=2, ensure_ascii=True))
     return 0
 
 

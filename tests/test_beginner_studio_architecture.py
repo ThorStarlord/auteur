@@ -923,7 +923,8 @@ def test_pending_architecture_projects_self_describing_agent_handoff(tmp_path, c
     assert handoff["complete"] == f"{base} complete-file --candidate <architecture.json>"
     assert "apply" not in handoff
     assert handoff["guide"] == "docs/agents/studio-architecture-bridge.md"
-    assert handoff["environment"] == "PYTHONUTF8=1"
+    assert "environment" not in handoff
+    assert "PYTHONUTF8" not in handoff["message"]
     message = handoff["message"]
     assert handoff["show"] in message and handoff["complete"] in message
     assert "first architecture becomes the working architecture" in message
@@ -962,5 +963,5 @@ def test_ready_architecture_has_read_commands_without_a_pending_action(tmp_path)
     store = working_store(tmp_path)
     complete_architecture(store, response(prepare_architecture(store), candidate()))
     handoff = project_architecture(store)["handoff"]
-    assert set(handoff) == {"show", "resume", "guide", "environment"}
+    assert set(handoff) == {"show", "resume", "guide"}
     assert "message" not in handoff

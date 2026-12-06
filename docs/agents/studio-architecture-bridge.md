@@ -4,7 +4,7 @@ This page is for coding agents that continue a Narrative Architecture through th
 
 Run every command with the repository's `src` on the path:
 
-    PYTHONPATH=<repo>/src PYTHONUTF8=1 python -m auteur.beginner.studio_architecture --project <project> --canvas <canvas> <action> [options]
+    PYTHONPATH=<repo>/src python -m auteur.beginner.studio_architecture --project <project> --canvas <canvas> <action> [options]
 
 ## The lifecycle
 
@@ -94,7 +94,7 @@ These restrictions keep an architecture-only proposal to mechanisms, so that inv
 
 An inquiry asks about the working Architecture without changing it. The author prepares one in the Studio's coding-agent panel, or you prepare one yourself:
 
-    PYTHONPATH=<repo>/src PYTHONUTF8=1 python -m auteur.beginner.studio_architecture_inquiry --project <project> --canvas <canvas> <action>
+    PYTHONPATH=<repo>/src python -m auteur.beginner.studio_architecture_inquiry --project <project> --canvas <canvas> <action>
 
 - `show` prints the pending inquiry: its request while it waits for an answer, or its validated result.
 - `prepare --op explore|explain|challenge|compare|connect_to_ask --anchor node:<id> [--anchor ...] --text-file <question.txt>` prepares an inquiry. Add `--book <n> --element <id>` to bring one working Book element as evidence (see below).
@@ -199,7 +199,7 @@ Expression source are imported again.
 
 A Working Book Architecture holds one Book's detailed function. It references the canvas's working Series architecture and never writes it, accepted Identity, or accepted Book Direction. Its records live under `architecture/books/<n>/` in the canvas. This section covers develop and resume. Reviewed revision, withdrawal and apply follow the separate section below.
 
-    PYTHONPATH=<repo>/src PYTHONUTF8=1 python -m auteur.series.working_book_architecture --project <project> --canvas <canvas> <action> --book <n> [--candidate FILE]
+    PYTHONPATH=<repo>/src python -m auteur.series.working_book_architecture --project <project> --canvas <canvas> <action> --book <n> [--candidate FILE]
 
 1. **Prepare.** `book-prepare --book <n>` opens a develop request. It needs a current Series working architecture and at least one working item in group `book-<n>` (the Book's source). The request carries the full text of that source, the Story Vision, the creative intentions, and the Series architecture with its open questions indexed and hashed.
 2. **Complete.** `book-complete-file --book <n> --candidate <file.json>` validates one schema-v1 JSON object against the pending request and stores it. Every reference must resolve against the Series revision the request was built on. An open-question reference carries the question's index and the SHA-256 of its text. The command never accepts anything.
@@ -232,7 +232,7 @@ Named agents need a `name_source` that is a visible source item or a Series node
 
 A revision changes a named set of a Book's working elements. It never replaces the working Book directly. Every change is reviewed, and applying a review is a separate explicit step. Only the Book's own records under `architecture/books/<n>/` change.
 
-    PYTHONPATH=<repo>/src PYTHONUTF8=1 python -m auteur.series.working_book_architecture --project <project> --canvas <canvas> <action> --book <n> ...
+    PYTHONPATH=<repo>/src python -m auteur.series.working_book_architecture --project <project> --canvas <canvas> <action> --book <n> ...
 
 1. **Prepare.** `book-prepare --book <n> --instruction "<text>" --target <element-id> [--target ...]` opens a revision request. Name the elements to change, or pass `--holistic` to permit changes anywhere. The request carries the full text of the targets and of the elements that reference them (explicit book references and typed edges), a manifest of every other element by id and content hash, the full source, the Story Vision and intentions, the assumptions and alternatives, and the Series nodes the scope references. `book-prepare` without `--instruction` still develops only a Book that does not exist yet.
 2. **Submit.** `book-complete-file --book <n> --candidate <file.json>` takes the complete revised Book object, not a patch. It validates the object against the Series revision and the baseline the request used, and it stores a reviewed proposal. It never changes the working Book.
