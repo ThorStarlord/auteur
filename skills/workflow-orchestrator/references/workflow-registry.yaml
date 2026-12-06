@@ -108,7 +108,7 @@ workflows:
         input_source: repository_state
         output_artifact: repository_sensemaking_brief
       - id: 3
-        skill: prompt-handoff
+        skill: handoff
         step_type: local_execution
         gate: review_handoff_prompt
         input_artifact: repository_sensemaking_brief
@@ -140,7 +140,7 @@ workflows:
         input_artifact: repository_sensemaking_brief
         output_artifact: docs_contract_reconciliation_report
       - id: 3
-        skill: prompt-handoff
+        skill: handoff
         step_type: local_execution
         gate: review_next_prompt
         input_artifact: docs_contract_reconciliation_report
@@ -166,7 +166,7 @@ workflows:
         input_source: repository_state
         output_artifact: repository_sensemaking_brief
       - id: 2
-        skill: prompt-handoff
+        skill: handoff
         step_type: local_execution
         gate: review_sprint_prompt
         input_artifact: repository_sensemaking_brief

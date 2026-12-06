@@ -52,6 +52,9 @@ def validate_repo():
         "skills/prompt-handoff/SKILL.md",
         "skills/prompt-handoff/agents/openai.yaml",
         "skills/prompt-handoff/references/prompt-handoff-template.md",
+        "skills/handoff/SKILL.md",
+        "skills/handoff/agents/openai.yaml",
+        "skills/handoff/references/prompt-handoff-template.md",
         "skills/setup-sensemaking-skills/SKILL.md",
         "skills/setup-sensemaking-skills/agents/openai.yaml",
         "skills/setup-sensemaking-skills/references/agent-block-template.md",
@@ -80,6 +83,7 @@ def validate_repo():
         "skills/problem-framer/agents/openai.yaml",
         "skills/unknowns-mapper/agents/openai.yaml",
         "skills/prompt-handoff/agents/openai.yaml",
+        "skills/handoff/agents/openai.yaml",
         "skills/setup-sensemaking-skills/agents/openai.yaml",
         "skills/sensemaking-docs-reconciler/agents/openai.yaml"
     ]
@@ -273,6 +277,7 @@ def validate_repo():
         "skills/problem-framer/SKILL.md",
         "skills/unknowns-mapper/SKILL.md",
         "skills/prompt-handoff/SKILL.md",
+        "skills/handoff/SKILL.md",
         "skills/setup-sensemaking-skills/SKILL.md",
         "skills/sensemaking-docs-reconciler/SKILL.md",
         "skills/usage-researcher/SKILL.md"
@@ -310,6 +315,11 @@ def validate_repo():
         "skills/prompt-handoff/references/prompt-handoff-template.md": [
             "Target Skill", "Context to Preserve", "Task", "Constraints",
             "Inputs", "Expected Output", "Stop Condition", "Ready-to-copy prompt"
+        ],
+        "skills/handoff/references/prompt-handoff-template.md": [
+            "Target Skill", "Context to Preserve", "Task", "Constraints",
+            "Inputs", "Expected Output", "Stop Condition", "Ready-to-copy prompt",
+            "Machine-readable handoff"
         ],
         "skills/skill-maintainer/references/improvement-plan-template.md": [
             "Diagnosis", "Evidence", "Proposed Edits", "Impact Assessment", "Verification Plan"

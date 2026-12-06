@@ -1,5 +1,11 @@
 # Auteur × Sensemaking — vendoring contract completeness (2026-12-06)
 
+> Follow-up: the handoff identity adoption and registry/artifact changes are
+> recorded separately in
+> [selective modernization — handoff](2026-12-06-selective-modernization-handoff.md).
+> This note remains the evidence for the contract-completeness package at
+> `87e5ef76`.
+
 ## Decision
 
 Complete the existing curated-vendoring contract so it is complete at file

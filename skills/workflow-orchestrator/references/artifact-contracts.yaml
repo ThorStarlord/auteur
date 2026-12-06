@@ -452,7 +452,6 @@ artifacts:
 
   - id: prompt_handoff
     produced_by: 
-      - prompt-handoff
       - handoff
     consumed_by:
       - external_agent
