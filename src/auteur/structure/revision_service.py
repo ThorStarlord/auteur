@@ -186,11 +186,11 @@ class _RevisionPlanner:
                                 raw_ops.extend(ops)
                             elif isinstance(value, list):
                                 raw_ops.append({
-                                    "operation_id": f"op_{len(raw_ops)}",
-                                    "target_id": key,
-                                    "target_type": "blueprint_field",
+                                    "operation_id": f"op_{proposal_id}_{key}_replace",
+                                    "target_id": "blueprint",
+                                    "target_type": "blueprint",
                                     "operation_type": "replace",
-                                    "requested_change": {key: value},
+                                    "requested_change": {"data": {key: value}},
                                     "order": len(raw_ops),
                                 })
 
@@ -650,8 +650,12 @@ class RevisionService:
         application = self._executor.execute(plan, confirmed=True)
 
         # Update plan state based on result
-        all_success = all(r.success for r in application.target_results)
-        if all_success:
+        all_success = bool(application.target_results) and all(
+            result.success for result in application.target_results
+        )
+        if application.state == "failed":
+            plan.state = RevisionPlanState.FAILED
+        elif application.state == "applied" and all_success:
             plan.state = RevisionPlanState.APPLIED
         else:
             plan.state = RevisionPlanState.PARTIALLY_APPLIED
@@ -661,7 +665,7 @@ class RevisionService:
         _save_yaml(_serialise(application), self._application_path(application.application_id))
         self._record_event(
             plan_id,
-            "applied",
+            "failed" if plan.state == RevisionPlanState.FAILED else "applied",
             {
                 "application_id": application.application_id,
                 "state": plan.state.value,
