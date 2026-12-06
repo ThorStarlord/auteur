@@ -8,10 +8,12 @@ from __future__ import annotations
 import argparse
 import json
 import re
+from dataclasses import dataclass
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, ValidationError, model_validator
 
 from auteur.host_agent import (
     _atomic_json_write, HostAgentRequest, build_host_agent_request,
@@ -695,6 +697,78 @@ def _check_failure(
     }
 
 
+class RealizationApplyConflict(BeginnerConcurrencyError):
+    """A state conflict that prevents applying a stored realization review."""
+
+    def __init__(
+        self,
+        code: str,
+        message: str,
+        *,
+        errors: list[dict] | None = None,
+        changed_sources: list[str] | None = None,
+    ) -> None:
+        super().__init__(message)
+        self.code = code
+        self.errors = errors or []
+        self.changed_sources = changed_sources or []
+
+
+class _SourceStateError(ValueError):
+    """The realized source snapshot cannot be rebuilt from the current state."""
+
+
+@dataclass(frozen=True)
+class _CandidateEvaluation:
+    proposal: RealizationCandidate | ContextualRealizationCandidate
+    submitted: dict
+    original_source: dict
+    source: dict
+    current: dict | None
+    instruction: str
+    previous: dict | None
+    changed: list[str]
+    reference_errors: list[dict[str, str]]
+
+
+def _evaluate_response(
+    store: CanvasStore, request: HostAgentRequest, response
+) -> _CandidateEvaluation:
+    """Shared candidate evaluation used by submit, bridge check and review check.
+
+    It raises the model's own ``ValidationError`` for schema/reference shape, and
+    ``_SourceStateError`` when the current source snapshot cannot be rebuilt.
+    It never writes.
+    """
+    submitted = json.loads(request.user)
+    original_source = submitted["source"]
+    model = ContextualRealizationCandidate if "creative_context" in original_source else RealizationCandidate
+    proposal = model.model_validate_json(response.text)
+    current = _current(store)
+    instruction = submitted.get("revision_instruction", "")
+    previous = current["candidate"] if instruction.strip() and current else None
+    try:
+        source = _source_snapshot(
+            store, original_source["focus_ids"], previous,
+            source_format=_source_format(original_source),
+            anchors=original_source.get("creative_anchors"),
+            creative_context=original_source.get("creative_context"),
+        )
+    except (ValueError, KeyError, OSError) as exc:
+        raise _SourceStateError(str(exc)) from exc
+    changed = (_dependencies_changed(store, request.settings, original_source, previous)
+               if request.settings.get("freshness_format") == 3
+               else ["working_story"] if _digest(source) != request.settings["source_sha256"] else [])
+    errors = _reference_errors(
+        proposal, original_source if "creative_context" in original_source else source
+    )
+    return _CandidateEvaluation(
+        proposal=proposal, submitted=submitted, original_source=original_source,
+        source=source, current=current, instruction=instruction, previous=previous,
+        changed=changed, reference_errors=errors,
+    )
+
+
 def check_realization_candidate(store: CanvasStore, candidate_text: str) -> dict:
     """Validate a candidate exactly as submit would, without writing anything."""
     pointer = _read(_root(store) / "latest_request.json")
@@ -712,44 +786,24 @@ def check_realization_candidate(store: CanvasStore, candidate_text: str) -> dict
         response = validate_host_agent_response(request, response.model_dump())
     except ValueError as exc:
         return _check_failure("RESPONSE_INVALID", str(exc), sha)
-    submitted = json.loads(request.user)
-    original_source = submitted["source"]
-    model = ContextualRealizationCandidate if "creative_context" in original_source else RealizationCandidate
     try:
-        proposal = model.model_validate_json(response.text)
-    except ValueError as exc:
+        evaluation = _evaluate_response(store, request, response)
+    except ValidationError as exc:
         return _check_failure("CANDIDATE_SCHEMA_INVALID", str(exc), sha)
-
-    current = _current(store)
-    instruction = submitted.get("revision_instruction", "")
-    previous = current["candidate"] if instruction.strip() and current else None
-    try:
-        source = _source_snapshot(
-            store, original_source["focus_ids"], previous,
-            source_format=_source_format(original_source),
-            anchors=original_source.get("creative_anchors"),
-            creative_context=original_source.get("creative_context"),
-        )
-    except (ValueError, KeyError, OSError) as exc:
+    except _SourceStateError as exc:
         return _check_failure("SOURCE_UNAVAILABLE", str(exc), sha)
-    changed = (_dependencies_changed(store, request.settings, original_source, previous)
-               if request.settings.get("freshness_format") == 3
-               else ["working_story"] if _digest(source) != request.settings["source_sha256"] else [])
-    if changed:
+    if evaluation.changed:
         return {
             "ok": False,
             "request_sha256": sha,
             "errors": [{
                 "code": "SOURCE_STALE",
-                "message": "a source this realization depends on changed (" + ", ".join(changed) + ")",
+                "message": "a source this realization depends on changed (" + ", ".join(evaluation.changed) + ")",
             }],
-            "changed_sources": changed,
+            "changed_sources": evaluation.changed,
         }
-    errors = _reference_errors(
-        proposal, original_source if "creative_context" in original_source else source
-    )
-    if errors:
-        return {"ok": False, "request_sha256": sha, "errors": errors}
+    if evaluation.reference_errors:
+        return {"ok": False, "request_sha256": sha, "errors": evaluation.reference_errors}
     return {"ok": True, "request_sha256": sha, "errors": []}
 
 
@@ -762,46 +816,40 @@ def complete_realization(store: CanvasStore, payload: dict) -> dict:
         base = _root(store) / "requests" / sha
         request = load_host_agent_request(base / "request.json")
         response = validate_host_agent_response(request, payload)
-        submitted = json.loads(request.user)
-        original_source = submitted["source"]
-        model = ContextualRealizationCandidate if "creative_context" in original_source else RealizationCandidate
-        proposal = model.model_validate_json(response.text)
         previous_response = _read(base / "response.json")
         if previous_response:
             if previous_response != response.model_dump():
                 raise BeginnerConcurrencyError("realization request already completed differently")
             return project_realization(store)
-        current = _current(store)
-        instruction = submitted["revision_instruction"]
-        previous = current["candidate"] if instruction.strip() and current else None
-        source = _source_snapshot(
-            store, original_source["focus_ids"], previous,
-            source_format=_source_format(original_source),
-            anchors=original_source.get("creative_anchors"),
-            creative_context=original_source.get("creative_context"),
-        )
-        changed = (_dependencies_changed(store, request.settings, original_source, previous)
-                   if request.settings.get("freshness_format") == 3
-                   else ["working_story"] if _digest(source) != request.settings["source_sha256"] else [])
-        if changed:
+        try:
+            evaluation = _evaluate_response(store, request, response)
+        except _SourceStateError as exc:
+            raise ValueError(str(exc)) from exc
+        if evaluation.changed:
             write_host_agent_response(base / "stale_response.json", response)
             raise BeginnerConcurrencyError(
                 "Story Vision or architecture changed; stale realization retained"
-                if changed == ["working_story"] else
-                "a source this realization depends on changed (" + ", ".join(changed) + "); stale realization retained"
+                if evaluation.changed == ["working_story"] else
+                "a source this realization depends on changed ("
+                + ", ".join(evaluation.changed) + "); stale realization retained"
             )
-        _assert_refs(proposal, original_source if "creative_context" in original_source else source)
+        _assert_refs(
+            evaluation.proposal,
+            evaluation.original_source if "creative_context" in evaluation.original_source
+            else evaluation.source,
+        )
         write_host_agent_response(base / "response.json", response)
-        candidate = proposal.model_dump(mode="json")
-        if instruction.strip():
+        candidate = evaluation.proposal.model_dump(mode="json")
+        if evaluation.instruction.strip():
             _atomic_json_write(base / "review.json", {
-                "request_sha256": sha, "prior_request_sha256": current["request_sha256"],
+                "request_sha256": sha, "prior_request_sha256": evaluation.current["request_sha256"],
                 "source_sha256": request.settings["source_sha256"],
-                "candidate": candidate, "changes": _diff(current["candidate"], candidate),
-                **({"creative_context": original_source["creative_context"]}
-                   if "creative_context" in original_source else {}),
-                **({"creative_goal": submitted.get("creative_goal")}
-                   if "creative_goal" in submitted or _recorded_goal(store, current) is not None else {}),
+                "candidate": candidate, "changes": _diff(evaluation.current["candidate"], candidate),
+                **({"creative_context": evaluation.original_source["creative_context"]}
+                   if "creative_context" in evaluation.original_source else {}),
+                **({"creative_goal": evaluation.submitted.get("creative_goal")}
+                   if "creative_goal" in evaluation.submitted
+                   or _recorded_goal(store, evaluation.current) is not None else {}),
             })
         else:
             _atomic_json_write(_root(store) / "current.json", {
@@ -811,32 +859,279 @@ def complete_realization(store: CanvasStore, payload: dict) -> dict:
     return project_realization(store)
 
 
+_CHECK_ADVISORY = (
+    "The check established only that the stored revision still satisfies the same "
+    "checks against the current working state at {checked_at}. Applying re-validates "
+    "authoritatively and can still refuse."
+)
+_CHECK_REFUSAL_ADVISORY = (
+    "The check refused the stored revision ({status}) at {checked_at}; it established "
+    "no application guarantee. Applying re-validates authoritatively and can still refuse."
+)
+_CHECK_UNASSESSED = [
+    "Concurrent working-state changes after this check are not covered; apply re-reads "
+    "the stored review and re-checks under its own lock.",
+    "Apply also rereads the exact stored review bytes; a passing check is not proof "
+    "that application will succeed.",
+]
+
+
+def _application_state_token(
+    current: dict | None, review: dict | None, checked_source_sha256: str | None = None
+) -> str:
+    payload = {
+        "current_request_sha256": current.get("request_sha256") if current else None,
+        "current_source_sha256": current.get("source_sha256") if current else None,
+        "checked_source_sha256": checked_source_sha256,
+        "review_source_sha256": review.get("source_sha256") if review else None,
+    }
+    if current and isinstance(current.get("candidate"), dict):
+        payload["current_candidate_sha256"] = _digest(current["candidate"])
+    if review and isinstance(review.get("candidate"), dict):
+        payload["review_candidate_sha256"] = _digest(review["candidate"])
+    return _digest(payload)
+
+
+def _application_result(
+    request_sha256: str, current: dict | None, review: dict | None
+) -> dict:
+    checked_at = datetime.now(timezone.utc).isoformat()
+    return {
+        "ok": False,
+        "request_sha256": request_sha256,
+        "status": "",
+        "checked_at": checked_at,
+        "errors": [],
+        "advisory": _CHECK_ADVISORY.format(checked_at=checked_at),
+        "unassessed": list(_CHECK_UNASSESSED),
+        "state": {
+            "current_request_sha256": current.get("request_sha256") if current else None,
+            "current_source_sha256": current.get("source_sha256") if current else None,
+            "current_candidate_sha256": (
+                _digest(current["candidate"])
+                if current and isinstance(current.get("candidate"), dict) else None
+            ),
+            "checked_source_sha256": None,
+            "review_prior_request_sha256": review.get("prior_request_sha256") if review else None,
+            "review_source_sha256": review.get("source_sha256") if review else None,
+            "state_token": _application_state_token(current, review),
+        },
+    }
+
+
+def _refuse(
+    result: dict,
+    status: str,
+    code: str,
+    message: str,
+    hint: str,
+    *,
+    changed_sources: list[str] | None = None,
+) -> dict:
+    result["status"] = status
+    result["advisory"] = _CHECK_REFUSAL_ADVISORY.format(
+        status=status, checked_at=result["checked_at"]
+    )
+    result["errors"] = [{"code": code, "message": message, "hint": hint}]
+    if changed_sources:
+        result["changed_sources"] = changed_sources
+    return result
+
+
+def check_realization_application(store: CanvasStore, request_sha256: str) -> dict:
+    """Advisory check of a stored review against the current working state.
+
+    It reuses the conditions ``apply_realization_review`` enforces, never writes,
+    and is not an application authority. ``apply_realization_review`` remains the
+    gate and re-reads the stored bytes under its lock.
+    """
+    if not isinstance(request_sha256, str) or not re.fullmatch(r"[a-f0-9]{64}", request_sha256):
+        raise ValueError("valid realization request SHA is required")
+    store.load()
+    pointer = _read(_root(store) / "latest_request.json")
+    current = _current(store)
+    result = _application_result(request_sha256, current, None)
+    if not pointer or pointer.get("request_sha256") != request_sha256:
+        return _refuse(
+            result, "superseded", "SUPERSEDED",
+            "a newer realization request superseded this review",
+            "Refresh or reload the working canvas to see the current review.",
+        )
+
+    review = _read(_root(store) / "requests" / request_sha256 / "review.json")
+    result = _application_result(request_sha256, current, review)
+    if not review:
+        if current and current.get("request_sha256") == request_sha256:
+            result["ok"] = True
+            result["status"] = "already_applied"
+            return result
+        return _refuse(
+            result, "no_review", "NO_REVIEW",
+            "no completed realization revision to apply",
+            "Submit the first realization through the coding agent before applying.",
+        )
+
+    if not current or current.get("request_sha256") != review.get("prior_request_sha256"):
+        return _refuse(
+            result, "baseline_changed", "BASELINE_CHANGED",
+            "realization baseline changed; review again",
+            "Prepare the revision again against the current working realization.",
+        )
+
+    request = load_host_agent_request(_root(store) / "requests" / request_sha256 / "request.json")
+    source = json.loads(request.user)["source"]
+    live_source_sha256 = None
+    try:
+        live_source = _source_snapshot(
+            store, source["focus_ids"], current["candidate"],
+            source_format=_source_format(source),
+            anchors=source.get("creative_anchors"),
+            creative_context=source.get("creative_context"),
+        )
+        live_source_sha256 = _digest(live_source)
+        result["state"]["checked_source_sha256"] = live_source_sha256
+        result["state"]["state_token"] = _application_state_token(
+            current, review, live_source_sha256
+        )
+    except (ValueError, KeyError, OSError):
+        pass
+    try:
+        if request.settings.get("freshness_format") == 3:
+            changed = _dependencies_changed(store, request.settings, source, current["candidate"])
+        else:
+            latest = _source_snapshot(
+                store, source["focus_ids"], current["candidate"],
+                source_format=_source_format(source),
+                anchors=source.get("creative_anchors"),
+            )
+            changed = ["working_story"] if _digest(latest) != request.settings["source_sha256"] else []
+    except (ValueError, KeyError, OSError):
+        changed = ["source_unavailable"]
+    if changed:
+        return _refuse(
+            result, "source_stale", "SOURCE_STALE",
+            "architecture or working source changed; review again",
+            "Prepare a new revision or ask the coding agent to redo the request.",
+            changed_sources=changed,
+        )
+
+    model = ContextualRealizationCandidate if "creative_context" in source else RealizationCandidate
+    try:
+        proposal = model.model_validate(review["candidate"])
+    except (ValidationError, ValueError, TypeError) as exc:
+        return _refuse(
+            result, "candidate_invalid", "CANDIDATE_INVALID",
+            "the stored proposal violates the contract: " + str(exc),
+            "Give these errors to the coding agent and resubmit the revision.",
+        )
+    errors = _reference_errors(proposal, source)
+    if errors:
+        refused = _refuse(
+            result, "candidate_invalid", "CANDIDATE_INVALID",
+            "the stored proposal violates the contract",
+            "Give these errors to the coding agent and resubmit the revision.",
+        )
+        refused["errors"].extend(errors)
+        return refused
+    result["ok"] = True
+    result["status"] = "ready"
+    return result
+
+
+def _apply_conflict(
+    code: str,
+    message: str,
+    hint: str,
+    *,
+    errors: list[dict] | None = None,
+    changed_sources: list[str] | None = None,
+) -> RealizationApplyConflict:
+    entry = {"code": code, "message": message, "hint": hint}
+    return RealizationApplyConflict(
+        code, message, errors=errors or [entry], changed_sources=changed_sources
+    )
+
+
 def apply_realization_review(store: CanvasStore, request_sha256: str) -> dict:
     if not isinstance(request_sha256, str) or not re.fullmatch(r"[a-f0-9]{64}", request_sha256):
         raise ValueError("valid realization request SHA is required")
     with _FilesystemLock(store._path(".canvas.lock")):
         pointer = _read(_root(store) / "latest_request.json")
         if not pointer or pointer["request_sha256"] != request_sha256:
-            raise BeginnerConcurrencyError("a newer realization request superseded this review")
+            raise _apply_conflict(
+                "REALIZATION_SUPERSEDED",
+                "a newer realization request superseded this review",
+                "Refresh or reload the working canvas to see the current review.",
+            )
         review = _read(_root(store) / "requests" / request_sha256 / "review.json")
         if not review:
             current = _current(store)
             if current and current["request_sha256"] == request_sha256:
                 return project_realization(store)
-            raise ValueError("no completed realization revision to apply")
+            raise _apply_conflict(
+                "REALIZATION_NO_REVIEW",
+                "no completed realization revision to apply",
+                "Submit the first realization through the coding agent before applying.",
+            )
         current = _current(store)
         if not current or current["request_sha256"] != review["prior_request_sha256"]:
-            raise BeginnerConcurrencyError("realization baseline changed; review again")
+            raise _apply_conflict(
+                "REALIZATION_BASELINE_CHANGED",
+                "realization baseline changed; review again",
+                "Prepare the revision again against the current working realization.",
+            )
         request = load_host_agent_request(_root(store) / "requests" / request_sha256 / "request.json")
         source = json.loads(request.user)["source"]
-        if (_dependencies_changed(store, request.settings, source, current["candidate"])
-                if request.settings.get("freshness_format") == 3
-                else _digest(_source_snapshot(
-                    store, source["focus_ids"], current["candidate"],
-                    source_format=_source_format(source),
-                    anchors=source.get("creative_anchors"),
-                )) != request.settings["source_sha256"]):
-            raise BeginnerConcurrencyError("architecture or working source changed; review again")
+        try:
+            changed = (_dependencies_changed(store, request.settings, source, current["candidate"])
+                       if request.settings.get("freshness_format") == 3
+                       else ["working_story"] if _digest(_source_snapshot(
+                           store, source["focus_ids"], current["candidate"],
+                           source_format=_source_format(source),
+                           anchors=source.get("creative_anchors"),
+                       )) != request.settings["source_sha256"] else [])
+        except (ValueError, KeyError, OSError):
+            changed = ["source_unavailable"]
+        if changed:
+            raise _apply_conflict(
+                "REALIZATION_SOURCE_STALE",
+                "architecture or working source changed; review again",
+                "Prepare a new revision or ask the coding agent to redo the request.",
+                changed_sources=changed,
+            )
+        try:
+            response = build_host_agent_response(request, json.dumps(review["candidate"]))
+            evaluation = _evaluate_response(store, request, response)
+        except ValidationError as exc:
+            raise _apply_conflict(
+                "REALIZATION_CANDIDATE_INVALID",
+                "the stored proposal violates the contract: " + str(exc),
+                "Give these errors to the coding agent and resubmit the revision.",
+            ) from exc
+        except _SourceStateError as exc:
+            raise _apply_conflict(
+                "REALIZATION_SOURCE_STALE",
+                "architecture or working source changed; review again",
+                "Prepare a new revision or ask the coding agent to redo the request.",
+                changed_sources=["source_unavailable"],
+            ) from exc
+        except ValueError as exc:
+            raise _apply_conflict(
+                "REALIZATION_CANDIDATE_INVALID",
+                "the stored proposal violates the contract: " + str(exc),
+                "Give these errors to the coding agent and resubmit the revision.",
+            ) from exc
+        if evaluation.reference_errors:
+            raise _apply_conflict(
+                "REALIZATION_CANDIDATE_INVALID",
+                "the stored proposal violates the contract",
+                "Give these errors to the coding agent and resubmit the revision.",
+                errors=[{
+                    "code": "REALIZATION_CANDIDATE_INVALID",
+                    "message": "the stored proposal violates the contract",
+                    "hint": "Give these errors to the coding agent and resubmit the revision.",
+                }, *evaluation.reference_errors],
+            )
         _atomic_json_write(_root(store) / "current.json", {
             "request_sha256": request_sha256, "source_sha256": review["source_sha256"],
             "candidate": review["candidate"],
