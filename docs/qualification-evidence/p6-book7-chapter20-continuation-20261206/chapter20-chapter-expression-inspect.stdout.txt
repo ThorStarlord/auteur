@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "artifact_id": "chapter_20:expression_v001",
+    "artifact_type": "expression_chapter",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "derived",
+    "review_state": "none",
+    "source_chapter": {
+      "artifact_id": "chapter_20",
+      "revision": 1,
+      "content_hash": "sha256:bd447ddcca598f1050d5e2133fea2f670323296ff591fcb2caff4d60f260c73d"
+    },
+    "source_scenes": [
+      {
+        "scene_id": "a-card-moved-as-current",
+        "expression_candidate_id": "a-card-moved-as-current:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:23168b7721159429db8d08b3775b5e9a26126555467cfd3cf02749ffd8a749fd",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:82b8d2dcddae5ef780dfda1cca7e0327fc1d69722d9844c295fd3fade1e814ae",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "two-dates-and-one-gap",
+        "expression_candidate_id": "two-dates-and-one-gap:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:e5020cd9e3d4e953bd3607f36eb1ecae9729405f81dda8feef07261721285bf9",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:ebb80a0e1e08836fa437c0118b818626d4af8d07268c83bb45dca2a7180dd54c",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "label-the-present-display",
+        "expression_candidate_id": "label-the-present-display:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:8d313d676cd6d8c60c5a03bf04e87e1200dc39219018691c32da7ee5c96e8ca2",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:bea42a410bb251bd6084f29a336b64d382cfaef8491f6cc66b039d375301e9db",
+        "freshness": "fresh",
+        "review_state": "none"
+      }
+    ],
+    "transitions": [],
+    "transition_source_hash": null,
+    "source_order": [
+      "a-card-moved-as-current",
+      "two-dates-and-one-gap",
+      "label-the-present-display"
+    ],
+    "section_map": [
+      {
+        "section_id": "a-card-moved-as-current",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "two-dates-and-one-gap",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "label-the-present-display",
+        "kind": "scene",
+        "expression_revision": 1
+      }
+    ],
+    "content_hash": "sha256:919c524e4dc92cb5b7eb70f88eda0948b03fd9f60811f70a37e2cbe1925a9f6a",
+    "transformation": {
+      "id": "expression.compose_chapter",
+      "version": 1,
+      "executor": "deterministic"
+    },
+    "validation_findings": [],
+    "accepted_at": null,
+    "accepted_by": null
+  },
+  "status": {
+    "artifact_id": "chapter_20:expression_v001",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "draft",
+    "stale_reasons": [],
+    "health": "valid"
+  }
+}

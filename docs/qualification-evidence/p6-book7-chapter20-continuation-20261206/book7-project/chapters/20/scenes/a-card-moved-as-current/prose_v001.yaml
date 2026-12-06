@@ -1,0 +1,40 @@
+candidate_id: a-card-moved-as-current:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: a-card-moved-as-current
+  revision: 1
+  content_hash: sha256:82b8d2dcddae5ef780dfda1cca7e0327fc1d69722d9844c295fd3fade1e814ae
+  path: chapters\20\scenes\a-card-moved-as-current.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:ee9a145e47cd7b6fad26b198c78f001943ffec04dc7208650e31a25dd289dd48
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: The residents distinguish a one-tide observation from the coming
+    tide.
+  content_boundaries: []
+content_hash: sha256:23168b7721159429db8d08b3775b5e9a26126555467cfd3cf02749ffd8a749fd
+generated_at: '2026-12-06T21:17:38.166805+00:00'
+accepted_at: '2026-12-06T21:18:16.839640+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

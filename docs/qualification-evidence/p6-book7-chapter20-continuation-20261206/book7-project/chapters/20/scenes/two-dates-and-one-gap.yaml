@@ -1,0 +1,23 @@
+id: two-dates-and-one-gap
+chapter_id: chapter_20
+participants:
+- davin
+- mara
+pov_character_id: davin
+location: Community table, with the three groups' note owners
+goal: Make the date of each record distinct from the time period of its observation.
+opposition: One shared date field could make an annotation look like the observation it describes.
+turn: The third group's steward says today's annotation date is known but the old observation date was not retained.
+decision: Davin separates the date a record was written from any observation interval it preserves.
+outcome: Each group can state only the date information its own record supports.
+knowledge:
+- The third group's annotation has a current date but its historical observation date remains unknown.
+- The neighboring group's paired readings cover one short interval and have no earlier baseline.
+- The local note describes one public-path tide and not the coming tide.
+- A shared date heading should not equate record creation with observation time.
+emotional_changes:
+- Davin: satisfied that common prompts had exposed differences among the records -> attentive to how one date can falsely make a record look current
+- Mara: concerned that an undated display can turn an old observation into a current claim -> willing to label the difference without claiming an outcome
+arc_realizations:
+- Davin separates the date a record was made from the time an observation occurred.
+- Mara helps readers see the interval without implying future performance.

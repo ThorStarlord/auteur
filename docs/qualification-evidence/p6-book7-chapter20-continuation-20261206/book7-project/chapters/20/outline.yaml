@@ -1,0 +1,117 @@
+scope: chapter
+chapter_index: 20
+chapter_summary: >-
+  The shared display stays on the public board after the meeting, and a resident
+  moves Mara and Davin's one-tide note beneath a heading for current conditions.
+  The groups realize the common frame does not distinguish when a record was
+  written from when its observation occurred, especially for the third group's
+  old note. Each group updates its own card to separate record dates from
+  observation periods without creating a current safety status or a future
+  maintenance duty.
+scenes:
+  - scene_id: a-card-moved-as-current
+    pov_character: Mara
+    location: Community notice board, the morning after the display meeting
+    summary: >-
+      Mara finds her one-tide card moved beneath a handwritten current
+      conditions heading. A resident placed it there to help neighbors decide
+      what to move before the next high water, but the card says nothing about
+      that tide. Mara corrects the assumption without blaming the reader.
+    key_events:
+      - The shared display remains on the public board after the meeting.
+      - A resident moves Mara and Davin's one-tide card beneath a current conditions heading.
+      - Mara explains that one observed tide is not an observation of the coming tide.
+      - The resident says the display gave no date that clarified when the note or observation belonged.
+      - Mara sees that the shared frame needs to separate a record's date from its observation interval.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: relieved that a shared frame had made separate records easier to read
+        after: concerned that an undated display can turn an old observation into a current claim
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Keeps bounded evidence from being treated as a current promise.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: concerned and practical
+  - scene_id: two-dates-and-one-gap
+    pov_character: Davin
+    location: Community table, with the three groups' note owners
+    summary: >-
+      Davin proposes adding a date to every card, but the third group's steward
+      points out that today's annotation date does not reveal when its old
+      observation was made. The groups revise the frame to name a record or
+      annotation date separately from any retained observation interval.
+    key_events:
+      - Davin proposes a date field for the shared display.
+      - The third group's steward says the annotation date is known but the old observation date was not retained.
+      - The neighboring group distinguishes its short paired interval from any later tide or earlier baseline.
+      - Mara's card keeps the one-tide observation separate from its written date.
+      - Each group agrees to fill only the date information its own record can support.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: satisfied that common prompts had exposed differences among the records
+        after: attentive to how one date can falsely make a record look current
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Separates the date a record was made from the time an observation occurred.
+        delta_pct: 0
+      - character: Mara
+        milestone_touched: Helps readers see the interval without implying future performance.
+        delta_pct: 0
+    estimated_tension: 6
+    emotional_tone: exact and unsettled
+  - scene_id: label-the-present-display
+    pov_character: Mara
+    location: Public notice board, after the cards are revised
+    summary: >-
+      Each group approves the dates and intervals on its own card. The third
+      group states that its annotation is current but its source observation
+      date was not retained. Residents can now see which entries are historical
+      and which details are missing, while the cards still make no present
+      safety finding and assign no future reviewer.
+    key_events:
+      - Each group reviews and approves the date fields on its own card.
+      - The third group's card distinguishes the annotation date from its unknown historical observation date.
+      - The shared display states that the cards record bounded observations and do not establish a current cross-gate status.
+      - No automatic expiry, review schedule, or maintenance assignment is added.
+      - Future use of the shared frame remains undecided.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: concerned that an undated display can turn an old observation into a current claim
+        after: reassured that readers can see the time limits without being given a false safety verdict
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Makes the timing and limits of shared records visible without promising a later result.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Keeps a public record distinct from current access, review, or availability.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: clearer but provisional
+arc_pushes:
+  - A reader's mistaken placement reveals that display context can imply currentness without new evidence.
+  - The shared frame separates when a record was made from when an observation occurred.
+  - Each group approves its own dates while future review and use remain open.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The resident's misreading is treated as a display ambiguity, not intent or misconduct.
+  - rule: No villain reveal.
+    how_honored: The conflict is resolved through clearer context rather than suspicion.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: No future reviewer, watch, or display maintenance role is assigned.
+  - rule: No Series-ending resolution.
+    how_honored: The gates' future conditions and each group's next actions remain open.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or availability
+  - Series-ending resolution
+estimated_chapter_tension: 5
+thematic_reinforcement: >-
+  Shared information stays honest when the date of a record does not pretend to
+  be the date or duration of the evidence inside it.
+conflict_report: null
