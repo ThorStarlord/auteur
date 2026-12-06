@@ -280,3 +280,59 @@ def test_local_http_realization_handoff_and_review(tmp_path):
         server.stop()
         thread.join(timeout=2)
         assert not thread.is_alive()
+
+
+def _realization_handoff_base(tmp_path):
+    return f'python -m auteur.beginner.studio_realization --project "{tmp_path.resolve()}" --canvas realization-one'
+
+
+def test_pending_realization_projects_self_describing_agent_handoff(tmp_path, capsys):
+    from auteur.beginner.studio_realization import main as realization_main
+
+    store = store_with_architecture(tmp_path)
+    prepared = prepare_realization(store, ["growth"])
+    handoff = prepared["handoff"]
+    base = _realization_handoff_base(tmp_path)
+    assert handoff["show"] == f"{base} show"
+    assert handoff["complete"] == f"{base} complete-file --candidate <realization.json>"
+    assert "apply" not in handoff
+    assert handoff["guide"] == "docs/agents/studio-architecture-bridge.md"
+    message = handoff["message"]
+    assert handoff["show"] in message and handoff["complete"] in message
+    assert "first realization becomes the current proposal" in message
+    assert "never accepts prose" in message
+    assert realization_main(["--project", str(tmp_path), "--canvas", "realization-one", "show"]) == 0
+    capsys.readouterr()
+
+
+def test_realization_revision_handoff_leaves_application_to_the_author(tmp_path):
+    store = store_with_architecture(tmp_path)
+    first = prepare_realization(store, ["growth"])
+    complete_realization(store, respond(first, candidate()))
+    revising = prepare_realization(store, ["growth"], "Make the settlement quieter.")
+    reviewed = complete_realization(store, respond(revising, candidate()))
+    assert reviewed["status"] == "review_ready"
+    handoff = project_realization(store)["handoff"]
+    base = _realization_handoff_base(tmp_path)
+    assert handoff["show"] == f"{base} show"
+    assert "complete" not in handoff and "apply" not in handoff
+    assert "ready for the author to review" in handoff["message"]
+    assert "applies it in Studio" in handoff["message"]
+    assert "never accepts prose" in handoff["message"]
+
+
+def test_pending_realization_revision_says_the_author_applies_it(tmp_path):
+    store = store_with_architecture(tmp_path)
+    first = prepare_realization(store, ["growth"])
+    complete_realization(store, respond(first, candidate()))
+    revising = prepare_realization(store, ["growth"], "Make the settlement quieter.")
+    assert "the author applies it in Studio" in revising["handoff"]["message"]
+    assert "complete" in revising["handoff"]
+
+
+def test_ready_realization_has_read_commands_without_a_pending_action(tmp_path):
+    store = store_with_architecture(tmp_path)
+    first = prepare_realization(store, ["growth"])
+    complete_realization(store, respond(first, candidate()))
+    handoff = project_realization(store)["handoff"]
+    assert set(handoff) == {"show", "guide", "environment"}
