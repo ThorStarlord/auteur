@@ -325,6 +325,42 @@ def test_plan_empty_selection_not_ready(tmp_path: Path) -> None:
     assert plan["planned_outputs"] == []
 
 
+def test_plan_empty_selection_ready_for_unchanged_inspection(tmp_path: Path) -> None:
+    project, book_id = _make_book(tmp_path)
+    store = BookReconciliationStore(project)
+    inspection = store.inspect(_book_md(project), book_id)
+    assert inspection["status"] == "no_changes"
+    routing = store.route(inspection["inspection_id"])
+    assert routing["status"] == "routed"
+    assert routing["book_proposals"] == []
+
+    plan = store.plan(inspection["inspection_id"], [])
+
+    assert plan["readiness"]["status"] == "ready"
+    assert plan["selected_proposals"] == []
+    assert plan["planned_outputs"] == []
+
+
+def test_cli_plan_unchanged_inspection_without_proposal_flag(tmp_path: Path, capsys) -> None:
+    import json
+    from auteur.cli import main
+
+    project, book_id = _make_book(tmp_path)
+    store = BookReconciliationStore(project)
+    inspection = store.inspect(_book_md(project), book_id)
+    store.route(inspection["inspection_id"])
+
+    rc = main([
+        "expression", "plan-book-reconciliation", inspection["inspection_id"],
+        "--project", str(project), "--json",
+    ])
+
+    assert rc == 0
+    result = json.loads(capsys.readouterr().out)
+    assert result["readiness"]["status"] == "ready"
+    assert result["selected_proposals"] == []
+
+
 def test_plan_candidate_ids_are_deterministic(tmp_path: Path) -> None:
     project, book_id = _make_book(tmp_path)
     store = BookReconciliationStore(project)

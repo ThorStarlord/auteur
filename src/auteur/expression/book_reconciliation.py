@@ -683,8 +683,47 @@ class BookReconciliationStore:
 
         reasons: list[str] = []
         if not proposal_ids:
-            status = "not_ready"
-            reasons.append("no proposals selected")
+            if report.get("status") != "no_changes":
+                status = "not_ready"
+                reasons.append("no proposals selected")
+            else:
+                routing_path = self._routing_path(inspection_id)
+                routing = (
+                    yaml.safe_load(routing_path.read_text(encoding="utf-8")) or {}
+                    if routing_path.exists()
+                    else {}
+                )
+                findings_present = any(
+                    report.get(name)
+                    for name in ("chapter_findings", "book_findings", "unresolved_findings")
+                )
+                if (
+                    report.get("freshness", {}).get("status") != "fresh"
+                    or findings_present
+                    or routing.get("status") != "routed"
+                    or routing.get("source_inspection_id") != inspection_id
+                    or routing.get("book_proposals")
+                    or routing.get("unresolved")
+                ):
+                    status = "not_ready"
+                    reasons.append("unchanged inspection must be fresh and routed without findings")
+                else:
+                    book = BookExpressionStore(self.project)
+                    try:
+                        inspected = book.inspect(book_id)
+                        current_hash = _hash(self._book_source_text(book, inspected["metadata"]))
+                    except FileNotFoundError:
+                        inspected = {"freshness": "stale", "metadata": {}}
+                        current_hash = None
+                    if (
+                        inspected["freshness"] != "fresh"
+                        or inspected["metadata"].get("revision") != source_book_revision
+                        or current_hash != source_book_hash
+                    ):
+                        status = "stale"
+                        reasons.append("accepted Book or Chapter source changed since inspection")
+                    else:
+                        status = "ready"
         elif conflicts:
             status = "conflicted"
             reasons.extend(sorted({item["conflict_code"] for item in conflicts}))
@@ -985,6 +1024,24 @@ class BookReconciliationStore:
                 add("INSPECTION_TRANSFORMATION_CHANGED")
             if report.get("marker_contract", {}).get("version") != 1:
                 add("MARKER_CONTRACT_CHANGED")
+            if not plan.get("selected_proposals"):
+                routing_path = self._routing_path(inspection_id)
+                routing = (
+                    yaml.safe_load(routing_path.read_text(encoding="utf-8")) or {}
+                    if routing_path.exists()
+                    else {}
+                )
+                if (
+                    report.get("status") != "no_changes"
+                    or report.get("chapter_findings")
+                    or report.get("book_findings")
+                    or report.get("unresolved_findings")
+                    or routing.get("status") != "routed"
+                    or routing.get("source_inspection_id") != inspection_id
+                    or routing.get("book_proposals")
+                    or routing.get("unresolved")
+                ):
+                    add("INSPECTION_NOT_UNCHANGED")
 
         book = BookExpressionStore(self.project)
         metadata: dict[str, Any] = {}
