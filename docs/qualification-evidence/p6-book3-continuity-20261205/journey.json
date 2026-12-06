@@ -1055,5 +1055,38 @@
     "source_project_files_unchanged": 227,
     "focused_validation": "159 passed, 1 existing Pydantic warning; pytest exit 0; Windows temp cleanup PermissionError after exit.",
     "claim_ceiling": "Bounded Book 6 completion and accepted Series outcome, not M5/C9/M6, human usability or release qualification."
+  },
+  "identity_excerpt_boundary_repair_20261206": {
+    "status": "REPAIRED / FOCUSED INTEGRATION SLICE PASSED",
+    "source_head": "b198e6ed783e6edad1a030b4300e43631157e900",
+    "boundary": "Identity compilation from accepted Story Identity to generated whole-story Blueprint projections.",
+    "finding": "The first excerpt repair bounded emotional tones and the fallback theme question but left generated checkable claims and fallback thematic thesis on raw character slices. The `to ` claim branch also removed its prefix without bounding the remaining text.",
+    "repair": "All generated checkable-claim excerpts, including the `to ` branch, and each fallback thematic-thesis excerpt now pass through `_bounded_excerpt`; author-supplied Story Identity text remains unchanged.",
+    "regression_test": "tests/test_identity_compile_dynamic.py::test_compile_generated_identity_excerpts_are_bounded_at_complete_words",
+    "focused_validation": {
+      "test_files": [
+        "tests/test_beginner_studio_architecture.py",
+        "tests/test_beginner_studio_architecture_apply_cli.py",
+        "tests/test_beginner_studio_architecture_inquiry.py",
+        "tests/test_beginner_studio_architecture_to_realization_browser.py",
+        "tests/test_beginner_studio_realization.py",
+        "tests/test_working_book_revision.py",
+        "tests/test_book_reconciliation_application.py",
+        "tests/test_book_reconciliation_completion.py",
+        "tests/test_expression_book.py",
+        "tests/test_identity_compile_dynamic.py",
+        "tests/test_series_book_expression_import.py",
+        "tests/test_series_vertical_slice_cli.py",
+        "tests/test_status_publication_projection.py",
+        "tests/test_structure_proposal_review_cli.py",
+        "tests/test_structure_revision_plan_fail_closed.py",
+        "tests/test_structure_workflow_fixture.py"
+      ],
+      "result": "300 passed, 1 existing Pydantic warning in 273.77s; explicit pytest exit code 0 with an isolated basetemp.",
+      "ruff": "Passed on changed Python files with only E701/E702 ignored; those 12 findings were verified as unchanged on main.",
+      "diff_check": "git diff --check passed.",
+      "independent_review": "Independent Spec review found no remaining Identity excerpt truncation or scope violation; independent Standards review found no concrete standards violation."
+    },
+    "claim_ceiling": "Identity-generated excerpts now use word-boundary shortening for the reviewed projections. This focused integration evidence does not establish full L3, M4/M5/M6, human usability, or release qualification."
   }
 }
