@@ -1,0 +1,22 @@
+run_type: publishing_run
+snapshot_id: pub_387d1dd30e5a7347
+source_book:
+  book_expression_id: book_01:accepted_v026
+  revision: 26
+  content_hash: sha256:14ce2cc970a765930e5ccebed7efdd4a174e59754ef0866a623f49d713ebdcaa
+title: The Gate at Low Tide
+author: Unknown Author
+formats:
+- html
+- epub
+renderers:
+- format: html
+  version: 1
+  output_path: C:\Users\Admin\AppData\Local\Temp\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\book7-project\exports\reconciled-v026\book.html
+  output_hash: sha256:faebef8dd46287a6df2853bf6d463ca253c864fbe82a1dd8a4cca3f358734a5d
+- format: epub
+  version: 1
+  output_path: C:\Users\Admin\AppData\Local\Temp\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\book7-project\exports\reconciled-v026\book.epub
+  output_hash: sha256:e0e23c649f4ec7260a5e340a3730778c893c99b8056b18298c9a18e247918262
+  chapter_count: 25
+created_at: '2026-12-06T23:06:53.518567+00:00'

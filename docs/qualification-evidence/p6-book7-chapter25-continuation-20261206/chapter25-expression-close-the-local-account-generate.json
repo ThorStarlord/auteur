@@ -1,0 +1,38 @@
+{
+  "name": "chapter25-expression-close-the-local-account-generate",
+  "captured_at": "2026-12-06T22:45:12.863371+00:00",
+  "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "argv": [
+    "expression",
+    "generate",
+    "chapters/25/scenes/close-the-local-account.yaml",
+    "--text-file",
+    "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter25-continuation-20261206\\scene-prose-inputs\\close-the-local-account.md",
+    "--pov",
+    "Mara",
+    "--tense",
+    "past",
+    "--narrative-distance",
+    "close",
+    "--target-effect",
+    "End on earned local relief without promising future performance or availability.",
+    "--executor-kind",
+    "host-agent"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "chapter25-expression-close-the-local-account-generate.stdout.txt",
+    "bytes": 36,
+    "sha256": "aeff5bcceaf482c586198ae0ac47de3fe4b70e8f630ac254a129a6f7e7328bb0"
+  },
+  "stderr": {
+    "path": "chapter25-expression-close-the-local-account-generate.stderr.txt",
+    "bytes": 246,
+    "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+  }
+}

@@ -1,0 +1,1341 @@
+{
+  "artifact_id": "p6-book7-chapter25-continuation",
+  "responsibility": "Complete disposable Book 7 Chapter 25 through the existing narrative and literary owners, reconcile and complete the Book, exercise supported local export, and repair the observed stale workflow projection.",
+  "captured_at": "2026-12-06T23:28:06.885090+00:00",
+  "source": {
+    "repository": "ThorStarlord/auteur",
+    "remote": "https://github.com/ThorStarlord/auteur.git",
+    "branch": "codex/series-book7-20261206",
+    "captured_branch_head": "a5394a37c54d0270ab68949e4e3588d0e0de210e",
+    "code_source_commit": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+    "workflow_projection_fix_commit": "a5394a37c54d0270ab68949e4e3588d0e0de210e",
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pull_request": "https://github.com/ThorStarlord/auteur/pull/703",
+    "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Python314\\python.exe",
+    "execution": "python -m auteur.cli with PYTHONPATH set to this worktree src; focused tests on same source tree"
+  },
+  "project": {
+    "path": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+    "disposable": true,
+    "title": "The Gate at Low Tide",
+    "relation_to_series": "This Book7-labelled project is independent of the separate accepted Books 3-6 Series project; no Series import or C9 claim is made from this project.",
+    "planned_chapters": 25,
+    "accepted_chapters": 25,
+    "accepted_scenes": {
+      "total": 71,
+      "accepted": 71
+    },
+    "accepted_chapter_expressions": 25,
+    "project_file_count_after_lifecycle": 728,
+    "project_tree_inventory": "project-tree-after-lifecycle.json",
+    "project_delta": "project-delta.json"
+  },
+  "chapter25": {
+    "outline": "chapter25-outline.yaml",
+    "outline_revision": 3,
+    "outline_validation": "PASS; accepted outline validated by Cartographer",
+    "accepted_scenes": [
+      "leave-the-source-blank",
+      "let-the-legend-work",
+      "close-the-local-account"
+    ],
+    "accepted_chapter_expression": "chapter_25:expression_v001",
+    "construction_decision": "The neighbors can read the locally filed mechanical evidence and its limits without naming who copied the old mark. The protagonists let the local answer stand without claiming a future guarantee, new test, duty, or Series conclusion."
+  },
+  "book_lifecycle": {
+    "proposal": "book_01:expression_v025",
+    "accepted_previous_source": "book_01:expression_v025",
+    "accepted_expression": "book_01:accepted_v026",
+    "accepted_revision": 26,
+    "acceptance_id": "book_acceptance_0873b0b03371eeab3ddf8361fdc6d78c",
+    "accepted_chapter_source_count": 25,
+    "reconciliation_comparison_id": "book_comparison_5c5dcab1de035ada7d9ba7a8f69e8ec6",
+    "recomposition_id": "book_recomposition_book_publication_f52d5f7b12ad607e",
+    "comparison": "Exact match across 27 segments; zero Book, Chapter, structural, marker, or unresolved residuals.",
+    "source_manuscript_sha256": "14ce2cc970a765930e5ccebed7efdd4a174e59754ef0866a623f49d713ebdcaa",
+    "recomposition_sha256": "5b864e3dc37587c12f95d03335c41c4c3947d40411ef23a51f545bcd06e2eaba",
+    "editorial_change": "No manuscript change was needed. The explicit Book-owner reconciliation accepted an exact recomposition; this journey does not supply a substantive editorial revision.",
+    "completion_id": "book_completion_52c494b4fa7146ca064603989ca0f401",
+    "completion_lifecycle": "completed",
+    "completion_inspection": "All 25 Chapter reconciliations were already complete; no delegated changes were proposed.",
+    "local_publication": {
+      "snapshot_id": "pub_387d1dd30e5a7347",
+      "accepted_book": "book_01:accepted_v026",
+      "formats": [
+        "html",
+        "epub"
+      ],
+      "html": {
+        "path": "exports/reconciled-v026/book.html",
+        "bytes": 128269,
+        "sha256": "a21968af591886369e5073ff492aa8bbabdb586d7034256aebba5362bfb1b98f"
+      },
+      "epub": {
+        "path": "exports/reconciled-v026/book.epub",
+        "bytes": 140423,
+        "sha256": "e0e23c649f4ec7260a5e340a3730778c893c99b8056b18298c9a18e247918262"
+      },
+      "epub_integrity": {
+        "zip_test": "PASS",
+        "first_entry": "mimetype",
+        "entry_count": 30,
+        "chapter_documents": 25,
+        "chapter_document_pattern": "OEBPS/chapter_*.xhtml"
+      }
+    }
+  },
+  "verification": {
+    "state_check": {
+      "result": "PASS",
+      "summary": [
+        "0 errors",
+        "10 warnings",
+        "3 information findings"
+      ],
+      "command_metadata": "chapter25-final-state-check-retry.json"
+    },
+    "workflow_projection_before_fix": "After Book completion/publication the source-bound command still recommended Complete assembly with placeholder ACCEPTANCE_ID.",
+    "workflow_projection_after_fix": {
+      "command_metadata": "chapter25-final-workflow-next-committed.json",
+      "result": "All stages complete",
+      "returncode": 0
+    },
+    "focused_tests": {
+      "command": "PYTHONPATH=<worktree>/src python -m pytest tests/test_workflow_rules.py tests/test_workflow_engine.py -q",
+      "result": "PASS; exit 0"
+    },
+    "ruff": "PASS for src/auteur/workflow/rules.py and tests/test_workflow_rules.py",
+    "diff_check": "PASS"
+  },
+  "observed_recoveries": [
+    {
+      "command": "chapter25-book-inspection-route.json",
+      "cause": "capture wrapper was mistakenly given an extra auteur token",
+      "recovery": "chapter25-book-inspection-route-retry.json",
+      "classification": "invocation error; route owner succeeded on retry"
+    },
+    {
+      "command": "chapter25-final-state-check.json",
+      "cause": "used unsupported flags",
+      "recovery": "chapter25-final-state-check-retry.json",
+      "classification": "invocation error; supported state check succeeded"
+    },
+    {
+      "command": "chapter25-final-workflow-next.json",
+      "cause": "used unsupported flags",
+      "recovery": "chapter25-final-workflow-next-retry.json",
+      "classification": "invocation error; source-bound command succeeded"
+    },
+    {
+      "command": "chapter25-book-export-accepted-v026.json",
+      "cause": "expression export-book loads working Book Expressions, not the accepted Book pointer",
+      "recovery": "chapter25-book-publish-html-epub.json",
+      "classification": "interface mismatch diagnosed by source path; supported local publish command exported accepted Book"
+    }
+  ],
+  "cli_calls": [
+    {
+      "name": "chapter25-book-acceptance-inspect",
+      "captured_at": "2026-12-06T23:04:14.953252+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "inspect-book-acceptance",
+        "book_acceptance_0873b0b03371eeab3ddf8361fdc6d78c",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-acceptance-inspect.stdout.txt",
+        "bytes": 4137,
+        "sha256": "e697efc4e88c17ca37b60c5e57dcb15a5a305af096e4bc724297a3ae2aae348c"
+      },
+      "stderr": {
+        "path": "chapter25-book-acceptance-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-completion-inspect",
+      "captured_at": "2026-12-06T23:05:01.213321+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "inspect-book-reconciliation-completion",
+        "book_completion_52c494b4fa7146ca064603989ca0f401",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-completion-inspect.stdout.txt",
+        "bytes": 5676,
+        "sha256": "afdfe37a4def72d231ee404b6d2b92892b1f9a3f92c6550b712b08555f3dfc7c"
+      },
+      "stderr": {
+        "path": "chapter25-book-completion-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-export-accepted-v026",
+      "captured_at": "2026-12-06T23:05:01.347517+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "export-book",
+        "book_01:accepted_v026",
+        "--project",
+        ".",
+        "--output",
+        "exports/the-gate-at-low-tide-accepted-v026.md"
+      ],
+      "returncode": 1,
+      "stdout": {
+        "path": "chapter25-book-export-accepted-v026.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter25-book-export-accepted-v026.stderr.txt",
+        "bytes": 1918,
+        "sha256": "dea4ff40115017c169af65e1aae6bf43c3e5bc935e3f9f408031af03c0647f2b"
+      }
+    },
+    {
+      "name": "chapter25-book-export-local",
+      "captured_at": "2026-12-06T22:52:08.813688+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "export-book",
+        "book_01:expression_v025",
+        "--project",
+        ".",
+        "--output",
+        "exports/the-gate-at-low-tide-final.md"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-export-local.stdout.txt",
+        "bytes": 39,
+        "sha256": "6b3b1b7189818eba7ffc01991a9f936d93a14e6b833e3853836a15aca6107acd"
+      },
+      "stderr": {
+        "path": "chapter25-book-export-local.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-expression-accept",
+      "captured_at": "2026-12-06T22:51:42.041279+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "accept-book",
+        "book_01:expression_v025",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-expression-accept.stdout.txt",
+        "bytes": 13676,
+        "sha256": "01c29b7f04cd7b38639b1662a513cfb0755e25ff6d866a52a9675eb1a763537b"
+      },
+      "stderr": {
+        "path": "chapter25-book-expression-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-expression-compose",
+      "captured_at": "2026-12-06T22:47:46.544647+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "compose-book",
+        ".",
+        "--chapter",
+        "chapter_01",
+        "--chapter",
+        "chapter_02",
+        "--chapter",
+        "chapter_03",
+        "--chapter",
+        "chapter_04",
+        "--chapter",
+        "chapter_05",
+        "--chapter",
+        "chapter_06",
+        "--chapter",
+        "chapter_07",
+        "--chapter",
+        "chapter_08",
+        "--chapter",
+        "chapter_09",
+        "--chapter",
+        "chapter_10",
+        "--chapter",
+        "chapter_11",
+        "--chapter",
+        "chapter_12",
+        "--chapter",
+        "chapter_13",
+        "--chapter",
+        "chapter_14",
+        "--chapter",
+        "chapter_15",
+        "--chapter",
+        "chapter_16",
+        "--chapter",
+        "chapter_17",
+        "--chapter",
+        "chapter_18",
+        "--chapter",
+        "chapter_19",
+        "--chapter",
+        "chapter_20",
+        "--chapter",
+        "chapter_21",
+        "--chapter",
+        "chapter_22",
+        "--chapter",
+        "chapter_23",
+        "--chapter",
+        "chapter_24",
+        "--chapter",
+        "chapter_25"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-expression-compose.stdout.txt",
+        "bytes": 25,
+        "sha256": "0911929fe3667c341fa0e0550d6ecae862865e0afdcdd8ee1e38b944f95e1818"
+      },
+      "stderr": {
+        "path": "chapter25-book-expression-compose.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-expression-inspect-after-accept",
+      "captured_at": "2026-12-06T22:51:52.243464+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "inspect-book",
+        "book_01:expression_v025",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-expression-inspect-after-accept.stdout.txt",
+        "bytes": 14522,
+        "sha256": "4b1863ed19490f9368533b0dd037213099a8b4c3ac37715cf9389b2a10756e1b"
+      },
+      "stderr": {
+        "path": "chapter25-book-expression-inspect-after-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-expression-inspect",
+      "captured_at": "2026-12-06T22:48:01.369723+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "inspect-book",
+        "book_01:expression_v025",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-expression-inspect.stdout.txt",
+        "bytes": 14416,
+        "sha256": "23d9a2d9ab0d31c5850ed9e0680cf681f4e6751ab3b7c5f5d1e99b31adb0bf8d"
+      },
+      "stderr": {
+        "path": "chapter25-book-expression-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-inspection-route-retry",
+      "captured_at": "2026-12-06T22:54:28.023545+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "route-book-inspection",
+        "inspection_20261206225226758774",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-inspection-route-retry.stdout.txt",
+        "bytes": 436,
+        "sha256": "9dbe21f8fb27620f92c824c4c078d722d926f8f7a160edc7a64bfc7cba4dc7ad"
+      },
+      "stderr": {
+        "path": "chapter25-book-inspection-route-retry.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-inspection-route",
+      "captured_at": "2026-12-06T22:54:12.387618+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "auteur",
+        "expression",
+        "route-book-inspection",
+        "inspection_20261206225226758774",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 2,
+      "stdout": {
+        "path": "chapter25-book-inspection-route.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter25-book-inspection-route.stderr.txt",
+        "bytes": 1158,
+        "sha256": "3f0cb4a06ba061d133e4f66691a66073f9b1c875068f715c201cc6227cd62551"
+      }
+    },
+    {
+      "name": "chapter25-book-manuscript-inspect",
+      "captured_at": "2026-12-06T22:52:26.856582+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "inspect-book-manuscript",
+        "book/expression/book_v025.md",
+        "--against",
+        "book_01:expression_v025",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-manuscript-inspect.stdout.txt",
+        "bytes": 7917,
+        "sha256": "4c55b82155fc4061891d8e85f0c5f7c7251930672f0a257dc0ed155f1b8d23a7"
+      },
+      "stderr": {
+        "path": "chapter25-book-manuscript-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-publish-html-epub",
+      "captured_at": "2026-12-06T23:06:53.615736+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "publish",
+        "--project",
+        ".",
+        "--format",
+        "html,epub",
+        "--output-dir",
+        "exports/reconciled-v026"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-publish-html-epub.stdout.txt",
+        "bytes": 354,
+        "sha256": "1cd5a5fddfc6b139b3a193f32bf6c217acd9c2c83f52a1d2ef13fd7ede04e1a8"
+      },
+      "stderr": {
+        "path": "chapter25-book-publish-html-epub.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-recompose-accepted",
+      "captured_at": "2026-12-06T22:57:24.401712+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "recompose-book-from-accepted",
+        "book_publication_f52d5f7b12ad607e",
+        "--require-book-revision",
+        "25",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-recompose-accepted.stdout.txt",
+        "bytes": 10509,
+        "sha256": "32384f61bed85c404921b25c9e460c4cd96eda1390a1f1dd1116808fdaf77b40"
+      },
+      "stderr": {
+        "path": "chapter25-book-recompose-accepted.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-recomposed-accept",
+      "captured_at": "2026-12-06T23:03:44.729135+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "accept-recomposed-book",
+        "book_comparison_5c5dcab1de035ada7d9ba7a8f69e8ec6",
+        "--reason",
+        "Accepted the exact-match recomposition after comparison against the marked Chapter 25 Book manuscript.",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-recomposed-accept.stdout.txt",
+        "bytes": 138418,
+        "sha256": "47cccfb7f8b34928fb29f4acdec97d0e853409248a86f9d6ccc579770bfca7df"
+      },
+      "stderr": {
+        "path": "chapter25-book-recomposed-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-recomposition-compare",
+      "captured_at": "2026-12-06T22:59:57.881933+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "compare-book-recomposition",
+        "book_recomposition_book_publication_f52d5f7b12ad607e",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-recomposition-compare.stdout.txt",
+        "bytes": 22861,
+        "sha256": "3c36f25f08e1e1feca46a14a66433df103e4077360fd2fd010624530a3cb3f0f"
+      },
+      "stderr": {
+        "path": "chapter25-book-recomposition-compare.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-reconciliation-complete",
+      "captured_at": "2026-12-06T23:04:25.557563+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "complete-book-reconciliation",
+        "book_acceptance_0873b0b03371eeab3ddf8361fdc6d78c",
+        "--reason",
+        "Completed reconciliation after exact-match Book acceptance; no external edits remained.",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-reconciliation-complete.stdout.txt",
+        "bytes": 6039,
+        "sha256": "9d9eccc0e20f0bce76e41eb15c0509ce84c6141879eebee1a982ad9ba5d72245"
+      },
+      "stderr": {
+        "path": "chapter25-book-reconciliation-complete.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-reconciliation-plan",
+      "captured_at": "2026-12-06T22:54:43.396225+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "plan-book-reconciliation",
+        "inspection_20261206225226758774",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-reconciliation-plan.stdout.txt",
+        "bytes": 835,
+        "sha256": "7b8c487af67110a96e7fcd3bb9699d46d1d8163a7d8734d8eaa96a387b3a1c9b"
+      },
+      "stderr": {
+        "path": "chapter25-book-reconciliation-plan.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-book-reconciliation-publish-noop",
+      "captured_at": "2026-12-06T22:55:00.125334+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "publish-book-reconciliation",
+        "book_application_set_f52d5f7b12ad607e",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-book-reconciliation-publish-noop.stdout.txt",
+        "bytes": 1219,
+        "sha256": "d84e8aace7bf9d074fdbb8a70a3e9b4f957b8e90fd14e84d2cc6d611b663e226"
+      },
+      "stderr": {
+        "path": "chapter25-book-reconciliation-publish-noop.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-chapter-expression-accept",
+      "captured_at": "2026-12-06T22:47:14.752094+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "accept-chapter",
+        "chapter_25:expression_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-chapter-expression-accept.stdout.txt",
+        "bytes": 2729,
+        "sha256": "f010ae0c79999a83a27797d25e44f824731f0e603aff099da62e999b945defcd"
+      },
+      "stderr": {
+        "path": "chapter25-chapter-expression-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-chapter-expression-compose",
+      "captured_at": "2026-12-06T22:46:42.166240+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "compose-chapter",
+        "chapter_25",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-chapter-expression-compose.stdout.txt",
+        "bytes": 28,
+        "sha256": "b4833aa8749e0d2ebd102dbae0a56ca40829142928e99e2e3184fe9ee1b87b5f"
+      },
+      "stderr": {
+        "path": "chapter25-chapter-expression-compose.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-chapter-expression-inspect-after-accept",
+      "captured_at": "2026-12-06T22:47:28.555317+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "inspect-chapter",
+        "chapter_25:expression_v001",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-chapter-expression-inspect-after-accept.stdout.txt",
+        "bytes": 3109,
+        "sha256": "6fbb4cff3604b17cca0c7a429884f0c3ebaff225dba0f7becfa2accea8a80b67"
+      },
+      "stderr": {
+        "path": "chapter25-chapter-expression-inspect-after-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-chapter-expression-inspect",
+      "captured_at": "2026-12-06T22:46:55.551864+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "inspect-chapter",
+        "chapter_25:expression_v001",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-chapter-expression-inspect.stdout.txt",
+        "bytes": 3049,
+        "sha256": "55885515d188220629eecab78af14aba72c827b718927e56da11f650d1175788"
+      },
+      "stderr": {
+        "path": "chapter25-chapter-expression-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-expression-close-the-local-account-accept",
+      "captured_at": "2026-12-06T22:46:25.941926+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "accept",
+        "close-the-local-account:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-expression-close-the-local-account-accept.stdout.txt",
+        "bytes": 1536,
+        "sha256": "d243776a28908fe080e70c3b6e3d58cc6b0bbc5826548b35a76ac909cbff72d1"
+      },
+      "stderr": {
+        "path": "chapter25-expression-close-the-local-account-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-expression-close-the-local-account-generate",
+      "captured_at": "2026-12-06T22:45:12.863371+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/25/scenes/close-the-local-account.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter25-continuation-20261206\\scene-prose-inputs\\close-the-local-account.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "End on earned local relief without promising future performance or availability.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-expression-close-the-local-account-generate.stdout.txt",
+        "bytes": 36,
+        "sha256": "aeff5bcceaf482c586198ae0ac47de3fe4b70e8f630ac254a129a6f7e7328bb0"
+      },
+      "stderr": {
+        "path": "chapter25-expression-close-the-local-account-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-expression-leave-the-source-blank-accept",
+      "captured_at": "2026-12-06T22:46:17.245372+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "accept",
+        "leave-the-source-blank:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-expression-leave-the-source-blank-accept.stdout.txt",
+        "bytes": 1543,
+        "sha256": "3128e9e5309f9bdb9bc7a4a7fab39db1a54ef3cbf5058901cf42b38b734a90a4"
+      },
+      "stderr": {
+        "path": "chapter25-expression-leave-the-source-blank-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-expression-leave-the-source-blank-generate-retry",
+      "captured_at": "2026-12-06T22:45:41.512373+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/25/scenes/leave-the-source-blank.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter25-continuation-20261206\\scene-prose-inputs\\leave-the-source-blank.md",
+        "--pov",
+        "Davin",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Keep the mechanical answer complete while the copied mark's human source remains unknown.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-expression-leave-the-source-blank-generate-retry.stdout.txt",
+        "bytes": 35,
+        "sha256": "0fbcd3bcba10b5d8562c796a3eac539d0b8c54dc4afae7dc66633acf34bb89ea"
+      },
+      "stderr": {
+        "path": "chapter25-expression-leave-the-source-blank-generate-retry.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-expression-let-the-legend-work-accept",
+      "captured_at": "2026-12-06T22:46:21.561975+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "accept",
+        "let-the-legend-work:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-expression-let-the-legend-work-accept.stdout.txt",
+        "bytes": 1534,
+        "sha256": "916f9b62ff63cb6ac86ae19c3920ba670d56376ccdf0ce11791a780524c67306"
+      },
+      "stderr": {
+        "path": "chapter25-expression-let-the-legend-work-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-expression-let-the-legend-work-generate",
+      "captured_at": "2026-12-06T22:45:08.267411+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/25/scenes/let-the-legend-work.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter25-continuation-20261206\\scene-prose-inputs\\let-the-legend-work.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Let a neighbor carry the local result and its limits without turning it into an all-clear.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-expression-let-the-legend-work-generate.stdout.txt",
+        "bytes": 32,
+        "sha256": "2a877f663e6a5e04779bec032bd6c48949b08ded44ee975b4508157b4954ea60"
+      },
+      "stderr": {
+        "path": "chapter25-expression-let-the-legend-work-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-expression-scene1-inspect",
+      "captured_at": "2026-12-06T22:46:00.934361+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "inspect",
+        "leave-the-source-blank:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-expression-scene1-inspect.stdout.txt",
+        "bytes": 2117,
+        "sha256": "94c37235fd9a0bc4ab3fd864c5a6c8f17ca9224cb264c382043347853958fa56"
+      },
+      "stderr": {
+        "path": "chapter25-expression-scene1-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-expression-scene2-inspect",
+      "captured_at": "2026-12-06T22:46:01.024737+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "inspect",
+        "let-the-legend-work:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-expression-scene2-inspect.stdout.txt",
+        "bytes": 2099,
+        "sha256": "2e677d8152359d55681c003a2a3ea9febc0185b9d1c812a252c0c6954a297cb1"
+      },
+      "stderr": {
+        "path": "chapter25-expression-scene2-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-expression-scene3-inspect",
+      "captured_at": "2026-12-06T22:46:00.958762+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "expression",
+        "inspect",
+        "close-the-local-account:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-expression-scene3-inspect.stdout.txt",
+        "bytes": 2113,
+        "sha256": "787c3cb58f9eb28218988fc6d724a3d0d355ee3e4218aba862e416217d6ccc62"
+      },
+      "stderr": {
+        "path": "chapter25-expression-scene3-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-final-state-check-retry",
+      "captured_at": "2026-12-06T23:08:52.292765+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "state",
+        "check",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-final-state-check-retry.stdout.txt",
+        "bytes": 3834,
+        "sha256": "529d1086ce427c72cde22439b75b85ea2f7badfb742122e7a8d9beecf6ba40e0"
+      },
+      "stderr": {
+        "path": "chapter25-final-state-check-retry.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-final-state-check",
+      "captured_at": "2026-12-06T23:07:35.166495+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "state",
+        "check",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 2,
+      "stdout": {
+        "path": "chapter25-final-state-check.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter25-final-state-check.stderr.txt",
+        "bytes": 721,
+        "sha256": "3390e5ea4d9b04619ac5f95d799ef782f15e1aff772b68945610efbb4da63df8"
+      }
+    },
+    {
+      "name": "chapter25-final-status",
+      "captured_at": "2026-12-06T23:07:38.992197+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "status",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-final-status.stdout.txt",
+        "bytes": 6763,
+        "sha256": "d46af724d19f3306dd91aa6150746f9f63ff36b0d032099e8986ff9cca2a1f55"
+      },
+      "stderr": {
+        "path": "chapter25-final-status.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-final-workflow-next-after-fix",
+      "captured_at": "2026-12-06T23:18:20.452160+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "workflow",
+        "next",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-final-workflow-next-after-fix.stdout.txt",
+        "bytes": 443,
+        "sha256": "8bf8bdc971b7fceaf57a1ccdaf17c4cc20750ad96e7e9d5d4415c21ef55a27ed"
+      },
+      "stderr": {
+        "path": "chapter25-final-workflow-next-after-fix.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-final-workflow-next-committed",
+      "captured_at": "2026-12-06T23:24:52.304585+00:00",
+      "source_head": "a5394a37c54d0270ab68949e4e3588d0e0de210e",
+      "argv": [
+        "workflow",
+        "next",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-final-workflow-next-committed.stdout.txt",
+        "bytes": 443,
+        "sha256": "8bf8bdc971b7fceaf57a1ccdaf17c4cc20750ad96e7e9d5d4415c21ef55a27ed"
+      },
+      "stderr": {
+        "path": "chapter25-final-workflow-next-committed.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-final-workflow-next-retry",
+      "captured_at": "2026-12-06T23:08:58.116119+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "workflow",
+        "next",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-final-workflow-next-retry.stdout.txt",
+        "bytes": 611,
+        "sha256": "21c2135c2f443fdf265d8f694ff7be63b372ab8984261f03965a73b26d1b9c85"
+      },
+      "stderr": {
+        "path": "chapter25-final-workflow-next-retry.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-final-workflow-next",
+      "captured_at": "2026-12-06T23:07:35.110459+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "workflow",
+        "next",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 2,
+      "stdout": {
+        "path": "chapter25-final-workflow-next.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter25-final-workflow-next.stderr.txt",
+        "bytes": 714,
+        "sha256": "aed0a1cdb97f6b551640b56cd48527634646d1ff77332cc52164d00fed8ae227"
+      }
+    },
+    {
+      "name": "chapter25-outline-accept",
+      "captured_at": "2026-12-06T22:43:07.265916+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/25/outline.yaml",
+        "--type",
+        "chapter_outline"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-outline-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter25-outline-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-outline-validation",
+      "captured_at": "2026-12-06T22:42:50.987984+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "cartographer",
+        "validate",
+        "chapters/25/outline.yaml",
+        "--blueprint",
+        "blueprint.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-outline-validation.stdout.txt",
+        "bytes": 53,
+        "sha256": "ebca115d9512a94326291c882d0a7eacc303433177c7654e7707520808e8ff3d"
+      },
+      "stderr": {
+        "path": "chapter25-outline-validation.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-plan-render",
+      "captured_at": "2026-12-06T22:38:31.364361+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "plan",
+        "render",
+        "blueprint.yaml",
+        "25",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-plan-render.stdout.txt",
+        "bytes": 44047,
+        "sha256": "a77c0226de087e4a6f4cac7df742e11f5ef44c6c699a8fef2c2cd9a03904f579"
+      },
+      "stderr": {
+        "path": "chapter25-plan-render.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-scene-close-the-local-account-accept",
+      "captured_at": "2026-12-06T22:44:18.121357+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/25/scenes/close-the-local-account.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-scene-close-the-local-account-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter25-scene-close-the-local-account-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-scene-leave-the-source-blank-accept",
+      "captured_at": "2026-12-06T22:44:11.679347+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/25/scenes/leave-the-source-blank.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-scene-leave-the-source-blank-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter25-scene-leave-the-source-blank-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-scene-let-the-legend-work-accept",
+      "captured_at": "2026-12-06T22:44:15.503058+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/25/scenes/let-the-legend-work.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-scene-let-the-legend-work-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter25-scene-let-the-legend-work-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-state-check-after-scenes",
+      "captured_at": "2026-12-06T22:44:01.709340+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "state",
+        "check",
+        ".",
+        "--outline",
+        "chapters/25/outline.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-state-check-after-scenes.stdout.txt",
+        "bytes": 3628,
+        "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+      },
+      "stderr": {
+        "path": "chapter25-state-check-after-scenes.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-state-check-before-acceptance",
+      "captured_at": "2026-12-06T22:42:59.553951+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "state",
+        "check",
+        ".",
+        "--outline",
+        "chapters/25/outline.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-state-check-before-acceptance.stdout.txt",
+        "bytes": 3628,
+        "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+      },
+      "stderr": {
+        "path": "chapter25-state-check-before-acceptance.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter25-workflow-next",
+      "captured_at": "2026-12-06T22:48:17.965466+00:00",
+      "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+      "argv": [
+        "workflow",
+        "next",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter25-workflow-next.stdout.txt",
+        "bytes": 619,
+        "sha256": "e6dd68be816723ff2dfd35daccea63b13876ee77345d38a78aeb8f4b1fca4935"
+      },
+      "stderr": {
+        "path": "chapter25-workflow-next.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ],
+  "evidence_manifest": "evidence-manifest.json",
+  "claim_ceiling": [
+    "One disposable, agent-authored 25-Chapter Book reached current Book acceptance, reconciliation completion and local HTML/EPUB publication through existing owners.",
+    "The Book reconciliation was exact-match/no-op, so this path does not demonstrate a meaningful editorial change; other retained journeys provide that evidence.",
+    "This standalone Book is not connected to the Series Books 3-6 and does not establish C9/M5.",
+    "No human usability, independent creative effectiveness, full L3 regression, installed artifact, release qualification, or M6 claim is made."
+  ],
+  "next_responsibility": "Use current accepted Series Book 6 history to develop a distinct subsequent Book through the existing Series and Book owners in a disposable Series project. Preserve accepted history provenance, make a bounded author-selected continuation choice, and verify cross-Book relevance and fresh-process continuity; do not treat this standalone Book 7 as Series Book 7."
+}

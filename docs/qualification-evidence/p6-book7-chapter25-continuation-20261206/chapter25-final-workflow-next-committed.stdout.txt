@@ -1,0 +1,12 @@
+{
+  "action": "WorkflowAction(label='All stages complete', command='', authority=<AuthorityLevel.READ_ONLY: 'read_only'>, description='All workflow stages are complete.', auto_executable=False)",
+  "executed": false,
+  "alerts": [],
+  "action_details": {
+    "label": "All stages complete",
+    "command": "",
+    "authority": "read_only",
+    "description": "All workflow stages are complete.",
+    "auto_executable": false
+  }
+}

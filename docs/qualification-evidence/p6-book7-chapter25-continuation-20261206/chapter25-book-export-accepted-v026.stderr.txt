@@ -1,0 +1,24 @@
+H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\universe\constraints.py:27: UserWarning: Field name "schema" in "StructuredConstraint" shadows an attribute in parent "BaseModel"
+  class StructuredConstraint(BaseModel):
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\cli.py", line 222, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\cli.py", line 179, in main
+    return dispatch(args)
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\cli_dispatch.py", line 1301, in dispatch
+    return dispatch_expression(args)
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\expression\cli.py", line 620, in dispatch_expression
+    print(serialize_export_book(book_store, args.book_expression, args.output))
+          ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\expression\serializers.py", line 55, in serialize_export_book
+    store.export(book_expression, output)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\expression\book.py", line 190, in export
+    text = self._path(self._load(expression_id)["revision"], "md").read_text(encoding="utf-8")
+                      ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\expression\book.py", line 53, in _load
+    raise FileNotFoundError(f"Book Manuscript not found: {expression_id}")
+FileNotFoundError: Book Manuscript not found: book_01:accepted_v026

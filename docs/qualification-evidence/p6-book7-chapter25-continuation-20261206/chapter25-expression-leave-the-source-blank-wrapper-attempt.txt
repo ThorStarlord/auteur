@@ -1,0 +1,6 @@
+The first PowerShell wrapper attempt did not start Auteur. The single-quoted --target-effect value contained the apostrophe in "mark's" and PowerShell stopped with:
+
+ParserError: The string is missing the terminator: '.
+FullyQualifiedErrorId: TerminatorExpectedAtEndOfString
+
+Recovery: reran the same expression-generation request with the target effect stored in a PowerShell double-quoted variable. The actual Auteur CLI returned 0; its captured invocation is chapter25-expression-leave-the-source-blank-generate-retry.json.

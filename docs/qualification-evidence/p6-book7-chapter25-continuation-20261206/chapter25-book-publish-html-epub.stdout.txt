@@ -1,0 +1,3 @@
+Published The Gate at Low Tide (snapshot pub_387d1dd30e5a7347)
+  [html] C:\Users\Admin\AppData\Local\Temp\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\book7-project\exports\reconciled-v026\book.html
+  [epub] C:\Users\Admin\AppData\Local\Temp\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\book7-project\exports\reconciled-v026\book.epub

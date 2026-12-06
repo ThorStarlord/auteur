@@ -1,0 +1,61 @@
++--- Story State Report ---------------------------------------+
+| Project:                                                  |
++-------------------------------------------------------+
+
+Core conflict (9 findings)
+  WARNING: No antagonist character declared.
+    Evidence:
+      - No character with role=antagonist in characters list.
+  WARNING: Character 'Mara' (protagonist) has no motif profile. Motifs anchor character behavior in reader memory.
+    Evidence:
+      - character.name = Mara
+      - character.motifs is empty
+  WARNING: Character 'Davin' (deuteragonist) has no motif profile. Motifs anchor character behavior in reader memory.
+    Evidence:
+      - character.name = Davin
+      - character.motifs is empty
+  WARNING: Character 'Mara' (protagonist) has no vulnerability family defined.
+    Evidence:
+      - character.name = Mara
+      - psychology.vulnerability_family is absent
+  WARNING: Character 'Davin' (deuteragonist) has no vulnerability family defined.
+    Evidence:
+      - character.name = Davin
+      - psychology.vulnerability_family is absent
+  WARNING: Character 'Mara' has a psychology layer but no defense mechanisms defined.
+    Evidence:
+      - character.name = Mara
+      - psychology.defense_mechanisms is empty
+  WARNING: Character 'Davin' has a psychology layer but no defense mechanisms defined.
+    Evidence:
+      - character.name = Davin
+      - psychology.defense_mechanisms is empty
+  WARNING: Character 'Mara' (protagonist) has no intimacy requirements defined.
+    Evidence:
+      - character.name = Mara
+      - psychology.intimacy is absent
+  WARNING: Character 'Davin' (deuteragonist) has no intimacy requirements defined.
+    Evidence:
+      - character.name = Davin
+      - psychology.intimacy is absent
+
+Scene outline (1 finding)
+  WARNING: Layer 7 (Scene Representation) validation was skipped because no outline was provided. Run with --outline <path> to validate scene carrier state against the Bible.
+
+Theme (3 findings)
+  INFO: Some motifs (tide line, dated test record) do not appear in the story engine or character data.
+    Evidence:
+      - theme.motifs = ['copied paint mark', 'fixed datum', 'alignment scratch', 'tide line', 'dated test record']
+      - missing_from_narrative = ['tide line', 'dated test record']
+  INFO: The emotional act tones do not reference the central thematic question. The dramatic arc may feel disconnected from the thematic inquiry.
+    Evidence:
+      - theme.central_question = How can a community act on shared evidence without claiming more about people than the evidence shows?
+      - per_act_tones = ['Setup: Curiosity: Establishing the initial situation and the core desire: A local maintenance lead wants to learn why the harbor….', 'Confrontation: Concern: Rising conflict driven by the core resistance: The old paint marks were copied to a replaceable bracket,….', 'Resolution: Earned relief: The final confrontation, high stakes, and the ultimate transformation: The lead replaces copied marks with a fixed-datum check and….']
+  INFO: The primary target experience ('curiosity') is not echoed in the theme thesis or the main thread conflict. The emotional promise may feel disconnected from the thematic argument.
+    Evidence:
+      - target_experience.primary = curiosity
+      - theme.thesis = Trust grows when a record names its physical reference and limits, while each person's permission remains current and purpose-bound.
+      - main_thread.conflict = Before the next tide, Mara must choose whether to report the old mark as proof or arrange a qualified, purpose-bounded test that may delay a confident repair but can show which reference moves.
+
+13 findings total (0 error(s), 10 warning(s)).
+State report written to structure\diagnostics\state_report.json

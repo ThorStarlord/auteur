@@ -1,0 +1,152 @@
+{
+  "artifact_type": "book_reconciliation_acceptance",
+  "acceptance_id": "book_acceptance_0873b0b03371eeab3ddf8361fdc6d78c",
+  "authority": "decision",
+  "lifecycle": "decided",
+  "source_comparison_id": "book_comparison_5c5dcab1de035ada7d9ba7a8f69e8ec6",
+  "source_recomposition_id": "book_recomposition_book_publication_f52d5f7b12ad607e",
+  "accepted_book_expression_id": "book_01:accepted_v026",
+  "accepted_book_revision": 26,
+  "previous_book_expression_id": "book_01:expression_v025",
+  "previous_book_revision": 25,
+  "accepted_chapter_sources": [
+    {
+      "chapter_id": "chapter_01",
+      "pointer_id": "chapter_01:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_02",
+      "pointer_id": "chapter_02:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_03",
+      "pointer_id": "chapter_03:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_04",
+      "pointer_id": "chapter_04:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_05",
+      "pointer_id": "chapter_05:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_06",
+      "pointer_id": "chapter_06:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_07",
+      "pointer_id": "chapter_07:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_08",
+      "pointer_id": "chapter_08:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_09",
+      "pointer_id": "chapter_09:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_10",
+      "pointer_id": "chapter_10:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_11",
+      "pointer_id": "chapter_11:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_12",
+      "pointer_id": "chapter_12:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_13",
+      "pointer_id": "chapter_13:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_14",
+      "pointer_id": "chapter_14:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_15",
+      "pointer_id": "chapter_15:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_16",
+      "pointer_id": "chapter_16:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_17",
+      "pointer_id": "chapter_17:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_18",
+      "pointer_id": "chapter_18:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_19",
+      "pointer_id": "chapter_19:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_20",
+      "pointer_id": "chapter_20:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_21",
+      "pointer_id": "chapter_21:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_22",
+      "pointer_id": "chapter_22:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_23",
+      "pointer_id": "chapter_23:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_24",
+      "pointer_id": "chapter_24:expression_v001",
+      "revision": 1
+    },
+    {
+      "chapter_id": "chapter_25",
+      "pointer_id": "chapter_25:expression_v001",
+      "revision": 1
+    }
+  ],
+  "accepted_book_owned_sources": [],
+  "reason": "Accepted the exact-match recomposition after comparison against the marked Chapter 25 Book manuscript.",
+  "accepted_at": "2026-12-06T23:03:44.385055+00:00",
+  "pointer_transition": {
+    "previous_pointer_id": null,
+    "current_pointer_id": "accepted_book_pointer_0a3e91718a7c675f",
+    "previous_pointer_target": 25,
+    "current_pointer_target": 26
+  },
+  "transformation": {
+    "id": "expression.accept_recomposed_book",
+    "version": 1
+  }
+}

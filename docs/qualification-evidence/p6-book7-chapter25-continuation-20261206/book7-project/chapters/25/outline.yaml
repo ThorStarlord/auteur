@@ -1,0 +1,119 @@
+scope: chapter
+chapter_index: 25
+chapter_summary: >-
+  After the local gate group files its bounded evidence chain, Davin and Mara
+  face the one question the record cannot answer: who copied the old mark.
+  They keep that absence distinct from the solved mechanical cause. A neighbor
+  reads the card and its limits without needing the earlier meetings, and the
+  protagonists leave the local explanation to stand without turning relief
+  into a guarantee or a continuing duty.
+scenes:
+  - scene_id: leave-the-source-blank
+    pov_character: Davin
+    location: Local gate group's maintenance table
+    summary: >-
+      Davin reads the group's accepted record beside the original note. The
+      mechanical chain is traceable, but nothing retained identifies who
+      copied the mark. When a neighbor asks whether that makes the account
+      unfinished, Davin distinguishes the solved equipment question from the
+      unrecorded human source and leaves the accepted file unchanged.
+    key_events:
+      - Davin follows the copied mark, fixed datum, retained scratch, bounded comparison, correction, and two observed intervals through the filed record.
+      - The neighbor asks whether the absent mark author leaves the account incomplete.
+      - Davin says the record supports the mechanical explanation but does not preserve an author's name or motive.
+      - Davin does not add an attribution, alter the group's accepted record, or create another review task.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: relieved that the local file can stand on its own without naming a future reviewer
+        after: settled that an unanswered source does not undo the mechanical finding
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Keeps a public record distinct from personal identity and availability.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: thoughtful and bittersweet
+  - scene_id: let-the-legend-work
+    pov_character: Mara
+    location: Public board beside the separately owned gate cards
+    summary: >-
+      The neighbor who missed the meetings reads the local card again, then
+      explains to another passerby that its two dates describe observed
+      intervals rather than the next tide. Mara hears the distinction carried
+      accurately without stepping in to promise more or taking on a standing
+      explanatory role.
+    key_events:
+      - The neighbor traces the local card from record date to observation intervals, reference, and limits.
+      - The neighbor tells another passerby that the two observations are not a future guarantee.
+      - Mara lets the explanation stand without speaking for the other groups' cards.
+      - The display remains a view of separate records rather than a shared safety status.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: encouraged that the record explains the local finding without her reconstructing the meetings
+        after: quietly relieved that the bounded answer can be understood without her presence
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Keeps a useful correction distinct from a transferable procedure.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: neighborly and reflective
+  - scene_id: close-the-local-account
+    pov_character: Mara
+    location: Public path beside the gate at low tide
+    summary: >-
+      Mara and Davin leave the board after the neighbor's reading. They name
+      what their work has settled—the collar returned toward a copied mark
+      because that mark was mistaken for the fixed datum—and what it has not:
+      the mark's author and intent. With the group's record filed and no new
+      observation or authorization at hand, they let the local account rest
+      without promising a return.
+    key_events:
+      - Mara states the mechanical explanation in terms of the copied bracket mark and fixed datum.
+      - Davin confirms the two recorded tide intervals remain the limit of their performance evidence.
+      - They leave the mark's author and intent unknown rather than supply a culprit.
+      - They make no new test, repair, cross-gate procedure, or future commitment.
+      - They walk away with earned local relief while the next tide and other gates remain outside this Book's answer.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: at peace with a solved mechanical question and an unknown personal source
+        after: relieved to leave a truthful answer complete within its limits
+      - character: Davin
+        field: emotional
+        before: satisfied that the evidence chain is readable and the unknown source remains explicit
+        after: ready to let the local account stand without a promise about what comes next
+    arc_advancements:
+      - character: Mara
+        milestone_touched: States what the dated test establishes and what it cannot establish about people.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Offers an auditable equipment note whose reference, interval, and limits are explicit.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: earned relief with a bittersweet remainder
+arc_pushes:
+  - The Book's mechanical mystery closes with an explanation supported by the copied mark, fixed datum, retained scratch, and bounded observations.
+  - The copied mark's human author and intent remain unknown because the retained evidence does not identify them.
+  - A reader can understand the local card's result and limits without reconstructing prior meetings.
+  - Local relief closes this Book's answer without guaranteeing future performance or resolving the Series.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The mechanical cause is named while the copied mark's author and motive remain unknown.
+  - rule: No villain reveal.
+    how_honored: The coda closes on an auditable equipment explanation rather than a culprit.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: Mara and Davin make no new request, test, or future commitment.
+  - rule: No Series-ending resolution.
+    how_honored: The local mystery is answered within its evidence while future tides, other gates, and later choices remain open.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or availability
+  - Series-ending resolution
+estimated_chapter_tension: 5
+thematic_reinforcement: >-
+  Shared evidence can support a useful local answer while leaving both human
+  authorship and future responsibility where the record leaves them.
+conflict_report: null
