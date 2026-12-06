@@ -81,7 +81,7 @@ def main() -> None:
         target.write_bytes(payload)
         entries.append({"path": f"book7-project/{relative}", "change": "changed" if relative in predecessor else "added", "bytes": len(payload), "sha256": hashlib.sha256(payload).hexdigest()})
     delta = {
-        "artifact_id": "p6-book7-chapter17-project-delta",
+        "artifact_id": "p6-book7-chapter20-project-delta",
         "algorithm": "sha256",
         "predecessor_snapshot": "Chapter 3 full project plus Chapter 4 through Chapter 16 project deltas",
         "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",

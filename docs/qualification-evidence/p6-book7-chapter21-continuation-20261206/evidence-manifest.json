@@ -1,0 +1,627 @@
+{
+  "artifact_id": "p6-book7-chapter21-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/.auteur/state/artifacts/act-on-the-limit.yaml",
+      "bytes": 1251,
+      "sha256": "bf3bc70913bc4d769873d42a64c76e68afac4b4ba21523c1031b8970ce7c54c8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_21.yaml",
+      "bytes": 1879,
+      "sha256": "cea880f38a83b817792990c397f82e2cea635edd3e86b26e8f37428f6092c411"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/.auteur/state/artifacts/keep-the-gates-separate.yaml",
+      "bytes": 1258,
+      "sha256": "5c3d7749bfd45b20efd7271648bac03dc7c81d619aec768dc63385ed94b234c9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/.auteur/state/artifacts/question-before-the-tide.yaml",
+      "bytes": 1259,
+      "sha256": "40de0a51c288f5a6c6d4c260a6ce31258fe7b25a1cd8375049439d72f00ee461"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/act-on-the-limit/000001.yaml",
+      "bytes": 1251,
+      "sha256": "bf3bc70913bc4d769873d42a64c76e68afac4b4ba21523c1031b8970ce7c54c8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_21/000001.yaml",
+      "bytes": 1879,
+      "sha256": "cea880f38a83b817792990c397f82e2cea635edd3e86b26e8f37428f6092c411"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/keep-the-gates-separate/000001.yaml",
+      "bytes": 1258,
+      "sha256": "5c3d7749bfd45b20efd7271648bac03dc7c81d619aec768dc63385ed94b234c9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/question-before-the-tide/000001.yaml",
+      "bytes": 1259,
+      "sha256": "40de0a51c288f5a6c6d4c260a6ce31258fe7b25a1cd8375049439d72f00ee461"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/book/expression/book_v021.md",
+      "bytes": 105518,
+      "sha256": "d780c28bbe9915e94c75c83a9bd0c0a754464b9e60bb94593cada3367674271b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/book/expression/book_v021.yaml",
+      "bytes": 4699,
+      "sha256": "3814ef314efe247039df6743bac7dca5621762b6c2eb1362425c004f1b29ca66"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 323,
+      "sha256": "00498b976b3956f8d1f5b610921303289e3070bac350c7f40c058058e913c25f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/expression/accepted.yaml",
+      "bytes": 2175,
+      "sha256": "005183ec82a89a6723010c465ec1b6862d48b3ad6636172921575d37525b29e5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/expression/chapter_v001.md",
+      "bytes": 3624,
+      "sha256": "78a9235bdc3a5cee0b8b47ee8412f55f2c20a5625c15b45585b872c2f752c75d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/expression/chapter_v001.yaml",
+      "bytes": 2175,
+      "sha256": "005183ec82a89a6723010c465ec1b6862d48b3ad6636172921575d37525b29e5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/outline.yaml",
+      "bytes": 7760,
+      "sha256": "0703f84e0834417ef7db2c946f63fbc3bf7c8f029be2e5b6fc0b0d02b69fffbe"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/scenes/act-on-the-limit.yaml",
+      "bytes": 1719,
+      "sha256": "338ce2e81a801d9c8baec041084ee275388fcc202eb4091f79fb3978227d1c3c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/scenes/act-on-the-limit/accepted.yaml",
+      "bytes": 1255,
+      "sha256": "85ce315108e844cded4b5906dc14c1170697627ea41a4eb417a3361cde774aed"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/scenes/act-on-the-limit/prose_v001.md",
+      "bytes": 1005,
+      "sha256": "3f2f1fd9a4c3b9902618f4a5d162c24a0d3f6f4974b4c6db721ce6490a9b2846"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/scenes/act-on-the-limit/prose_v001.yaml",
+      "bytes": 1255,
+      "sha256": "85ce315108e844cded4b5906dc14c1170697627ea41a4eb417a3361cde774aed"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/scenes/keep-the-gates-separate.yaml",
+      "bytes": 1725,
+      "sha256": "1f12884f48178cce20ec8be97e25e177a3322d6d3c6fd2004c7d418efc0be8b9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/scenes/keep-the-gates-separate/accepted.yaml",
+      "bytes": 1274,
+      "sha256": "167b9534408336bf5dc64e291e4fdf0248321de9a67d9c4051ad372d2690de9d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/scenes/keep-the-gates-separate/prose_v001.md",
+      "bytes": 1135,
+      "sha256": "0adaf86109134fd2ebe6989cbe8cc9fd35f4ff0f54c85add81cad4b406c369a6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/scenes/keep-the-gates-separate/prose_v001.yaml",
+      "bytes": 1274,
+      "sha256": "167b9534408336bf5dc64e291e4fdf0248321de9a67d9c4051ad372d2690de9d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/scenes/question-before-the-tide.yaml",
+      "bytes": 1308,
+      "sha256": "52c222e5f071a25ca53960c63d1875e60c33507bab463903fb33d46629d1e624"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/scenes/question-before-the-tide/accepted.yaml",
+      "bytes": 1268,
+      "sha256": "92b6cc734647a6ed567a2f8bae9ad0f66643943b7d36673c627755c6d7d38c96"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/scenes/question-before-the-tide/prose_v001.md",
+      "bytes": 1114,
+      "sha256": "4c91383ce3a2fdb55e2e23a7c0c893f42bfbb3ba56b9991dfe50411af2af2026"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/book7-project/chapters/21/scenes/question-before-the-tide/prose_v001.yaml",
+      "bytes": 1268,
+      "sha256": "92b6cc734647a6ed567a2f8bae9ad0f66643943b7d36673c627755c6d7d38c96"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/build_manifest.py",
+      "bytes": 1577,
+      "sha256": "bb3316a66fada2154161b0feb51d48874b1eb4e98fb0e6aac62309e30c84e8cf"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/capture_cli.py",
+      "bytes": 2565,
+      "sha256": "6feb8de8448170c928422c1daaffa16c942feaf05f5723037f13acc0e0113ed5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/capture_project_delta.py",
+      "bytes": 5673,
+      "sha256": "edbe8b293b96fdd391230b0609dab50b4d22081d9d11f5205b0db832b46eece7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/capture_project_tree.py",
+      "bytes": 893,
+      "sha256": "7b9f361d2babf6638f13d8c6cb538580e147aa87e14e6cc199886ad4b0d2a8f8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-book-expression-compose.json",
+      "bytes": 1881,
+      "sha256": "6d17960a887b33c8e47cf755e9839ab543090ef607b262e0805a3b5251f64293"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "705b30c37a1bc1f94e817f2cd54fe2f022ba32cbced0a9682f66aa87decf4fb5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-book-expression-inspect.json",
+      "bytes": 1172,
+      "sha256": "2e118ed02d051d76b002efeed98c185497638394c5c32c796513ed93b82b3c9b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-book-expression-inspect.stdout.txt",
+      "bytes": 12200,
+      "sha256": "cd7ce9ebae5bad1bee6a15a0a9848fafff3c995f424570be62535b89fd06a52e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-chapter-expression-accept.json",
+      "bytes": 1215,
+      "sha256": "5ec186010e8950b0bfb27124d5a9fb3accb5bd7cb64bba02da9b6b331416ebef"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-chapter-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-chapter-expression-accept.stdout.txt",
+      "bytes": 2725,
+      "sha256": "b0ad88f8ba566efebcfbee631c1e444e87f94504a57e63866d0d86f2cbd8e2f4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-chapter-expression-compose.json",
+      "bytes": 1153,
+      "sha256": "2bb3b3c872812a326b6792ef98910da7a5de757ca700e7af06a2d1bf59a9ea39"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "195b23c7f66eb3ae0c6bab75b15c957e8f848b01dc40980988ec03faa8f46d71"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-chapter-expression-inspect-after-accept.json",
+      "bytes": 1225,
+      "sha256": "ac94f44e231cb4b8b78f9ceabcd12ce5b0f63ee265853163770a97ceb033c117"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-chapter-expression-inspect-after-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-chapter-expression-inspect-after-accept.stdout.txt",
+      "bytes": 3105,
+      "sha256": "e5d84c88e416d1962e7a47c029a6a22ce01e6d667b3f6b2e18e21287904c16c5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-chapter-expression-inspect.json",
+      "bytes": 1186,
+      "sha256": "857be8de20f443723b8e6469709c17dbcedebce670858302c85e081db97f49c6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-chapter-expression-inspect.stdout.txt",
+      "bytes": 3045,
+      "sha256": "74d4c37293b49304377aac0ed20ff2c8722827ed49f656cb1bc7a06583fb259e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-act-on-the-limit-accept.json",
+      "bytes": 1235,
+      "sha256": "c43b5b451cd1ad6d1de991d997ef8b93b031d57ea230e325fdc81f215f61f434"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-act-on-the-limit-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-act-on-the-limit-accept.stdout.txt",
+      "bytes": 1515,
+      "sha256": "e0d96925d121626cfa2dfee0613e2f8a0258dd8ba4b26d1dea27cfac6d0ff220"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-act-on-the-limit-generate.json",
+      "bytes": 1640,
+      "sha256": "5c119d88b6e9cc4693cbaba5e994690b9e05914142f1ab8dfe9bc81dce947890"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-act-on-the-limit-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-act-on-the-limit-generate.stdout.txt",
+      "bytes": 29,
+      "sha256": "93e38b192b5d50f830955b09883422212d1a1a0ea4ec9d5c52a6f87050787d60"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-act-on-the-limit-inspect.json",
+      "bytes": 1191,
+      "sha256": "0480b8b74ec94affc41d289bed9a726cc527ba03df5667084f97a0c9c6236b5a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-act-on-the-limit-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-act-on-the-limit-inspect.stdout.txt",
+      "bytes": 2071,
+      "sha256": "b041fffbc31adb5bd321b737e66cd9d3366ff79a70bdb293b3734e9027a83b2b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-keep-the-gates-separate-accept.json",
+      "bytes": 1263,
+      "sha256": "99dfe2e144bb7acea501733966bc94761714992b2eba9482165258c5df4cbe9d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-keep-the-gates-separate-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-keep-the-gates-separate-accept.stdout.txt",
+      "bytes": 1534,
+      "sha256": "b6c27a33a9e0aab64b7f71fc5b50dd0194b1ce67fbac55a59b89b5cad96c34ce"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-keep-the-gates-separate-generate-retry.json",
+      "bytes": 1691,
+      "sha256": "97014753ea555cd55acc59b15f70f645699174aa70a82b869f1b3329c5ab78af"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-keep-the-gates-separate-generate-retry.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-keep-the-gates-separate-generate-retry.stdout.txt",
+      "bytes": 36,
+      "sha256": "1306272e46837159428e77d3d2564dba5778a1a1e91413cea18b1e8db24dd659"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-keep-the-gates-separate-generate.json",
+      "bytes": 1677,
+      "sha256": "4cf51e20c233994e3474b683b2df8b1e3f6494d52dc7b36855556b33536be37d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-keep-the-gates-separate-generate.stderr.txt",
+      "bytes": 750,
+      "sha256": "ffcf1f3be190912181f76ab702665ef407e57bcf4dd4a776f3d02c5c0634330a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-keep-the-gates-separate-generate.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-keep-the-gates-separate-inspect.json",
+      "bytes": 1219,
+      "sha256": "8ae5050d39f8fee74006d006c1e9859734633c41862e72cf41588dfa1d02df97"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-keep-the-gates-separate-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-keep-the-gates-separate-inspect.stdout.txt",
+      "bytes": 2111,
+      "sha256": "2992cf4c9904605c873ab4f9e11dd0c7c191daec5c1b24b6a1309682d7dda556"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-question-before-the-tide-accept.json",
+      "bytes": 1267,
+      "sha256": "5e54fda0eb8d1733d7f09d126e79c317cbfd1a6ff91b15f2438a5e3a364b46a1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-question-before-the-tide-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-question-before-the-tide-accept.stdout.txt",
+      "bytes": 1533,
+      "sha256": "f4f0345840427ed940fc90a7e5ff9bd6e07f0a3a413f7d99f7f892b4cb470c34"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-question-before-the-tide-generate.json",
+      "bytes": 1674,
+      "sha256": "87fc4a9f62a27d73019083c1d9d5ceafd4104ba5177f91ef8d1a23d205b7daca"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-question-before-the-tide-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-question-before-the-tide-generate.stdout.txt",
+      "bytes": 37,
+      "sha256": "bc5bc7a8746db2e6e7364d37353309bd264f446d3a378e6e948e26be25f4f4de"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-question-before-the-tide-inspect.json",
+      "bytes": 1223,
+      "sha256": "bf4913f89eb9647a8cd62cc1148381b730aa3aa01db50e7be94167d0de507ff1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-question-before-the-tide-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-expression-question-before-the-tide-inspect.stdout.txt",
+      "bytes": 2113,
+      "sha256": "5f489de3d72552d434b2c610e0f0d4234f8f8e7d84092e042da9b170e86ac9e0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-outline-accept.json",
+      "bytes": 1127,
+      "sha256": "65292a9a4c2e800799e12ea36c004409e34a82185dbcd6edf8c237049a01bae1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-outline-validation.json",
+      "bytes": 1153,
+      "sha256": "858861e5d9df8ac4bca94cd604a91bbfdfd788487a8d96f7c44026bc0f1662b1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "e8518202e9eae58706dd4d2aad80b98e593099169f192841a57bbfac0b4bf703"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-outline.yaml",
+      "bytes": 7760,
+      "sha256": "0703f84e0834417ef7db2c946f63fbc3bf7c8f029be2e5b6fc0b0d02b69fffbe"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-plan-render.json",
+      "bytes": 1111,
+      "sha256": "7532c93eb89dc27b655136b8d38a8c0c011128b0cba3c93560c3d8408dacbd36"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-plan-render.stdout.txt",
+      "bytes": 36221,
+      "sha256": "a64e70b11e4de5c1de45711503b72fa4ee20383bd3d7ffb22368ec82028ff0ff"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-scene-act-on-the-limit-accept.json",
+      "bytes": 1190,
+      "sha256": "ba81f7a987724f8556c547357b276744f706cb1c6c30da73fbd5160b7b515c32"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-scene-act-on-the-limit-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-scene-act-on-the-limit-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-scene-keep-the-gates-separate-accept.json",
+      "bytes": 1218,
+      "sha256": "b1d77c705c95f11587576e82d9056e82f3dba0203838559ff5333feef6c80c43"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-scene-keep-the-gates-separate-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-scene-keep-the-gates-separate-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-scene-question-before-the-tide-accept.json",
+      "bytes": 1222,
+      "sha256": "251d86f860c12d9c50d01d09777a656df76722bd981c7660246f653c68a144f1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-scene-question-before-the-tide-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-scene-question-before-the-tide-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-state-check-after-scenes.json",
+      "bytes": 1148,
+      "sha256": "930cae0e38aa64431e75b6000a32805a5d4b13f789570c4f26ff4e9cb21e506a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-state-check-after-scenes.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-state-check-after-scenes.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-state-check-before-acceptance.json",
+      "bytes": 1163,
+      "sha256": "4e890e5931825bf3cde707c5fd6207dbd8224ee33518bcfa25f127bf237ce52e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-state-check-before-acceptance.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-state-check-before-acceptance.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-state-check-final.json",
+      "bytes": 1127,
+      "sha256": "af3b9f1fc5b2bbc0a385691b6fe7d36a309b2d9862873fb07d77e413eb394895"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-state-check-final.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-state-check-final.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-status.json",
+      "bytes": 1063,
+      "sha256": "f73caa031e0f22606968c76cf68f14dea8099094d1c435545413e2f9ed1a210e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-status.stdout.txt",
+      "bytes": 5836,
+      "sha256": "5b211c82ace4d44c9eb158ea12717b29dfe51f964ef52f300385fb6312d3eda7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-workflow-next.json",
+      "bytes": 1080,
+      "sha256": "d6b6c81a644ee8713efd3ea0124a93ca11901fbb61a6e202904b4eef57d2694d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/chapter21-workflow-next.stdout.txt",
+      "bytes": 781,
+      "sha256": "f2d3469dce0662fc58937e267cf9bd976221bcf2cab41f5eee46bf1dd9df26d0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/journey.json",
+      "bytes": 50644,
+      "sha256": "312e95637b65a5803a75dccd8504d2b96c3651a49f15afdb6dd50be486a6db1e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/project-delta.json",
+      "bytes": 8401,
+      "sha256": "fa5c6659aa983ed2e348b896b2e073eb834ba929ac3c6e90d2c1a45a7dc21b6b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/project-tree-after-construction.json",
+      "bytes": 108419,
+      "sha256": "f0660b1a3c2e8190cdead6da5c8e0cc3686344d26103c1d1bd3d3fb720ffde95"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/project-tree-after-render.json",
+      "bytes": 103768,
+      "sha256": "04564a8de23e02e9ec7e2f4be1ce68f4c86aa6c565e8be699ea6f3a039875804"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/project-tree-before-render.json",
+      "bytes": 103768,
+      "sha256": "04564a8de23e02e9ec7e2f4be1ce68f4c86aa6c565e8be699ea6f3a039875804"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/scene-prose-inputs/act-on-the-limit.md",
+      "bytes": 1005,
+      "sha256": "3f2f1fd9a4c3b9902618f4a5d162c24a0d3f6f4974b4c6db721ce6490a9b2846"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/scene-prose-inputs/act-on-the-limit.realization.yaml",
+      "bytes": 1719,
+      "sha256": "338ce2e81a801d9c8baec041084ee275388fcc202eb4091f79fb3978227d1c3c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/scene-prose-inputs/keep-the-gates-separate.md",
+      "bytes": 1135,
+      "sha256": "0adaf86109134fd2ebe6989cbe8cc9fd35f4ff0f54c85add81cad4b406c369a6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/scene-prose-inputs/keep-the-gates-separate.realization.yaml",
+      "bytes": 1725,
+      "sha256": "1f12884f48178cce20ec8be97e25e177a3322d6d3c6fd2004c7d418efc0be8b9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/scene-prose-inputs/question-before-the-tide.md",
+      "bytes": 1114,
+      "sha256": "4c91383ce3a2fdb55e2e23a7c0c893f42bfbb3ba56b9991dfe50411af2af2026"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/scene-prose-inputs/question-before-the-tide.realization.yaml",
+      "bytes": 1308,
+      "sha256": "52c222e5f071a25ca53960c63d1875e60c33507bab463903fb33d46629d1e624"
+    }
+  ]
+}

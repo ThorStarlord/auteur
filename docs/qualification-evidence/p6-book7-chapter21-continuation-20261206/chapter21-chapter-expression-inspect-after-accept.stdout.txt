@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "artifact_id": "chapter_21:expression_v001",
+    "artifact_type": "expression_chapter",
+    "revision": 1,
+    "lifecycle": "accepted",
+    "authority": "derived",
+    "review_state": "none",
+    "source_chapter": {
+      "artifact_id": "chapter_21",
+      "revision": 1,
+      "content_hash": "sha256:274b66d1cab2484f87cf022f8f59a459977fc96565aa0cccda025ba77c51eab8"
+    },
+    "source_scenes": [
+      {
+        "scene_id": "question-before-the-tide",
+        "expression_candidate_id": "question-before-the-tide:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:6f318a2f600e1613f18d76d5a47bdf6ca938e952855c05b0aac19defca4f2c51",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:98071a13597664f2fa980def267befddc4c3d53779913b23995eff65d6997740",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "keep-the-gates-separate",
+        "expression_candidate_id": "keep-the-gates-separate:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:de6ecd5d2021ef130e8aae346a883012d96f6d787171d9da32aa457104f16d32",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:08c55437911d342f1c8e0b28da647cd80013c20393ab8d0c0ed0ac95c5090ad5",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "act-on-the-limit",
+        "expression_candidate_id": "act-on-the-limit:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:d1031a7881e9144c4284418d335b2d9c63c2edea935afd7e4d20a7fba6e8dcc5",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:8884935750ea5094494c209df245c8e0ea9fb2a16cd033bf5278ffdc5d513615",
+        "freshness": "fresh",
+        "review_state": "none"
+      }
+    ],
+    "transitions": [],
+    "transition_source_hash": null,
+    "source_order": [
+      "question-before-the-tide",
+      "keep-the-gates-separate",
+      "act-on-the-limit"
+    ],
+    "section_map": [
+      {
+        "section_id": "question-before-the-tide",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "keep-the-gates-separate",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "act-on-the-limit",
+        "kind": "scene",
+        "expression_revision": 1
+      }
+    ],
+    "content_hash": "sha256:585655e377b8343ad1fda9439b9efeead696ef2e2183d850f0c511dc80f2a634",
+    "transformation": {
+      "id": "expression.compose_chapter",
+      "version": 1,
+      "executor": "deterministic"
+    },
+    "validation_findings": [],
+    "accepted_at": "2026-12-06T21:40:23.602299+00:00",
+    "accepted_by": "delegated-simulated-author"
+  },
+  "status": {
+    "artifact_id": "chapter_21:expression_v001",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "accepted",
+    "stale_reasons": [],
+    "health": "valid"
+  }
+}
