@@ -1,0 +1,39 @@
+candidate_id: blank-row:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: blank-row
+  revision: 1
+  content_hash: sha256:5ab8956687160a1c7a5d1ac670543b94218ab8e68741b4b0f902703cf75e700b
+  path: chapters\01\scenes\blank-row.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:cb31ab11599b119a4e12612e6e55aaa3d1fea352573715b10c2c0939029ecb42
+generated_at: '2026-12-06T03:11:07.536115+00:00'
+accepted_at: '2026-12-06T03:11:09.229899+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

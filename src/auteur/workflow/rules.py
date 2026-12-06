@@ -416,7 +416,7 @@ def recommend_actions(
         elif cs == WorkflowStage.REALIZATION:
             actions.append(WorkflowAction(
                 label="Compile chapter outlines",
-                command="auteur cartographer compile --blueprint blueprint.yaml --project .",
+                command="auteur cartographer compile blueprint.yaml --output cartographer_outline.yaml",
                 authority=AuthorityLevel.DERIVED_ARTIFACT,
                 description="Generate chapter outlines from the blueprint (requires LLM).",
             ))

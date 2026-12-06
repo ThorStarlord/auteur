@@ -1,0 +1,25 @@
+id: permission-logic
+chapter_id: chapter_01
+participants:
+- inez
+- ren
+pov_character_id: inez
+location: residents' landing
+summary: Inez tests the remaining explanation against the rota's permissions, where
+  administrators can edit coverage totals, while each volunteer controls whether her
+  own name appears publicly. The edit timing and unchanged coverage make a privacy
+  choice more likely than a lost shift, but Inez still seeks confirmation from the
+  resident herself.
+goal: Inez wants to test whether an administrator could have removed the name while
+  preserving the coverage count.
+opposition: The rota grants different permissions for editing totals and displaying
+  a resident’s own name.
+turn: The permission notice assigns name visibility to the volunteer.
+decision: Inez treats a self-chosen visibility change as a possibility and seeks the
+  resident’s own confirmation.
+outcome: The record narrows the mystery without supplying a motive.
+knowledge: []
+emotional_changes:
+- Focused suspicion without accusation
+arc_realizations:
+- Tests a clue against the record's actual permissions.

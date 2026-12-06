@@ -69,3 +69,35 @@ def test_apply_creates_new_blueprint_file_by_default(tmp_path):
     assert Path(path + ".meta.yaml").exists()
     meta = yaml.safe_load(Path(path + ".meta.yaml").read_text(encoding="utf-8"))
     assert meta["applied_from_proposal"] == "002"
+
+
+def test_apply_deep_merges_author_custom_data_over_selected_option(tmp_path):
+    sample_path = Path(__file__).parent.parent / "examples" / "sample_blueprint.yaml"
+    blueprint = StoryBlueprint.from_yaml(str(sample_path))
+    proposal = StructureProposal.model_validate({
+        "proposal_id": "003",
+        "type": "repair",
+        "summary": "Clarify the story's thematic argument.",
+        "options": [{
+            "id": "preserve_intent",
+            "summary": "Retain the intended direction.",
+            "tradeoffs": "Leaves the author responsible for the exact statement.",
+            "data": {"theme": {"motifs": ["clues"]}},
+        }],
+        "selection": {
+            "selected_option_id": "preserve_intent",
+            "custom_data": {
+                "theme": {
+                    "thesis": "A neighborhood can keep help available without making each neighbor's reasons public."
+                }
+            },
+        },
+    })
+
+    revised, path = apply_proposal_to_blueprint(proposal, blueprint, output_dir=str(tmp_path))
+
+    assert revised.theme.thesis == (
+        "A neighborhood can keep help available without making each neighbor's reasons public."
+    )
+    assert revised.theme.motifs == ["clues"]
+    assert Path(path).exists()

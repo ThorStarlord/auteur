@@ -101,6 +101,14 @@ def register_series_subcommands(sub) -> None:
             )
 
     p = commands.add_parser(
+        "identity-candidate",
+        help="Prepare a noncanonical Book Identity candidate from its accepted Direction.",
+    )
+    p.add_argument("project", type=Path)
+    p.add_argument("--book", type=int, required=True)
+    p.add_argument("--output", type=Path, required=True)
+
+    p = commands.add_parser(
         "impact", help="Show accepted-artifact impact and reconciliation review order."
     )
     p.add_argument("project", type=Path)
@@ -550,6 +558,20 @@ def handle_series_command(args) -> int:
             import json
 
             print(json.dumps(result, indent=2, ensure_ascii=False))
+            return 0
+        except Exception as exc:
+            print(f"Error: {exc}")
+            return 1
+
+    if args.series_command == "identity-candidate":
+        try:
+            candidate_path, source_record_path = (
+                SeriesProductizationService(args.project)
+                .prepare_book_identity_candidate(args.book, args.output)
+            )
+            print(f"Identity candidate written: {candidate_path}")
+            print(f"Source record written: {source_record_path}")
+            print("The candidate is noncanonical; accept it through the Identity owner.")
             return 0
         except Exception as exc:
             print(f"Error: {exc}")

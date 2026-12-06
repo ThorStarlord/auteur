@@ -1,0 +1,25 @@
+id: coverage-without-name
+chapter_id: chapter_01
+participants:
+- inez
+- ren
+pov_character_id: inez
+location: building noticeboard
+summary: Inez updates the public rota to show that the repair interval is covered
+  while leaving its owner unnamed. Ren offers to verify future changes only when invited,
+  and Inez accepts the narrower, more mutual form of their collaboration.
+goal: Inez wants the public rota to remain useful without publishing the volunteer’s
+  identity.
+opposition: The building expects a clear schedule, while each resident controls whether
+  her name is displayed.
+turn: The interval can be shown as covered without naming its owner.
+decision: Inez updates the schedule and leaves future continuation undecided; Ren
+  defines when he will witness edits.
+outcome: The repair remains covered, privacy remains with the resident, and future
+  help stays opt-in.
+knowledge: []
+emotional_changes:
+- Tenderness with an open question
+arc_realizations:
+- Keeps the schedule useful without turning it into public authority over a neighbor.
+- Makes future witness work conditional on his own choice.

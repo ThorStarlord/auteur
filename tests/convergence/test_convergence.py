@@ -227,8 +227,10 @@ class TestTargetResolution:
     def test_target_id_is_stable(self):
         t1 = resolve_target(Path("/p"), chapter_index=1)
         t2 = resolve_target(Path("/p"), chapter_index=1)
-        # target_id is random UUID so different instances differ
-        assert t1.target_id != t2.target_id
+        assert t1.target_id == t2.target_id
+
+        other_scope = resolve_target(Path("/p"), chapter_index=1, scene_id="scene_01_01")
+        assert t1.target_id != other_scope.target_id
 
 
 # =============================================================================

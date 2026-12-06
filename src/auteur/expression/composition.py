@@ -114,7 +114,12 @@ class ChapterExpressionStore:
             raise ValueError("Chapter Structure has no Scene order")
         result = []
         for value in values:
-            result.append(str(value.get("id") if isinstance(value, dict) else value))
+            scene_id = (
+                value.get("id") or value.get("scene_id")
+                if isinstance(value, dict)
+                else value
+            )
+            result.append(str(scene_id) if scene_id is not None else "")
         if any(not value for value in result) or len(set(result)) != len(result):
             raise ValueError("Chapter Structure contains invalid or duplicate Scene IDs")
         return result

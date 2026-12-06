@@ -1,0 +1,54 @@
+plan_id: plan_98ac56a7861e130806c23b83
+project: book_03
+source_ids:
+- repair_9_theme_thesis_looks_auto_generated
+target_ids:
+- blueprint
+target_hashes:
+  blueprint: sha256:3282a16d8dd75872ad158679f23383bb2e1319c18f70f7b0b06ea2b0314a4536
+diagnostic_ref: null
+proposal_path: C:\Users\Admin\AppData\Local\Temp\auteur-p6-book3-identity-20261205-h_av3vf0\book_03\structure\proposals\repair_9_theme_thesis_looks_auto_generated.yaml
+operations:
+- operation_id: op_0
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.thesis
+    value: A neighborhood can keep help available without making each neighbor's reasons
+      public.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 0
+- operation_id: op_1
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.thematic_function
+    value: Inez's search tests whether the rota can keep neighbors helping without
+      turning a public record into a claim on someone's name.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 1
+scope:
+  target_artifact_ids:
+  - blueprint
+  allowed_fields: []
+  allowed_operations: []
+  protected_artifact_ids: []
+state: applied
+preconditions:
+- target_id: blueprint
+  expected_hash: sha256:3282a16d8dd75872ad158679f23383bb2e1319c18f70f7b0b06ea2b0314a4536
+  actual_hash: sha256:3282a16d8dd75872ad158679f23383bb2e1319c18f70f7b0b06ea2b0314a4536
+  met: true
+  message: ''
+supersedes: null
+superseded_by: null
+created_at: '2026-12-06T02:30:04.817151+00:00'
+updated_at: '2026-12-06T02:30:09.847319+00:00'

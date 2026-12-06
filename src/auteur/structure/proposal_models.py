@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from copy import deepcopy
 from enum import Enum
 from typing import Any
 from datetime import datetime, timezone
@@ -97,5 +98,28 @@ class StructureProposal(BaseModel):
             references=references or [],
             accepted_at=datetime.now(timezone.utc),
         )
+
+    def selected_option_data(self) -> dict[str, Any]:
+        """Return the selected patch with author-authored overrides applied."""
+        selected = next(
+            (option for option in self.options if option.id == self.selection.selected_option_id),
+            None,
+        )
+        if selected is None:
+            return {}
+
+        data = deepcopy(selected.data)
+        _deep_merge(data, self.selection.custom_data)
+        return data
+
+
+def _deep_merge(base: dict[str, Any], overrides: dict[str, Any]) -> dict[str, Any]:
+    """Merge nested author overrides into a selected proposal patch."""
+    for key, value in overrides.items():
+        if isinstance(value, dict) and isinstance(base.get(key), dict):
+            _deep_merge(base[key], value)
+        else:
+            base[key] = deepcopy(value)
+    return base
 
 

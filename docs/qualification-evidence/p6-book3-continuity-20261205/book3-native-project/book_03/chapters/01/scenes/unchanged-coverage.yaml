@@ -1,0 +1,21 @@
+id: unchanged-coverage
+chapter_id: chapter_01
+participants:
+- inez
+- ren
+pov_character_id: inez
+location: repair desk
+summary: Inez and Ren compare the public change record with the opt-in coverage count.
+  Ren confirms that the entry was hidden while the interval remains covered, then
+  limits his role to checking the record rather than speaking for its owner.
+goal: Inez and Ren want to determine what the revision record actually changed.
+opposition: A second copy confirms the earlier name but does not disclose the volunteer’s
+  private intent.
+turn: The record marks a visibility change and keeps the interval covered.
+decision: Ren verifies the edit without offering a theory about its owner.
+outcome: The record distinguishes a hidden name from a canceled shift.
+knowledge: []
+emotional_changes:
+- Investigative urgency
+arc_realizations:
+- Names the boundary of his witness role.

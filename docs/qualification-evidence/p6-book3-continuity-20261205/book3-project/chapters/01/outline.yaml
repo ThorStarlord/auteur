@@ -1,0 +1,113 @@
+﻿scope: chapter
+chapter_index: 1
+chapter_summary: Inez traces a missing volunteer name through the public rota's revision history, tests whether the offer was withdrawn, and learns that the schedule can preserve coverage without publishing the resident's identity or reason.
+scenes:
+  - scene_id: blank-row
+    pov_character: Inez Vale
+    location: building noticeboard
+    summary: Before the lift repair begins, Inez finds a confirmed volunteer interval missing from the public rota. The volunteer count and repair schedule still agree, so she records the change without accusing anyone of withdrawing.
+    key_events:
+      - The public rota has an open name field for a previously confirmed interval.
+      - The displayed coverage count has not fallen.
+      - Inez notes the version timestamp and asks Ren to check only the witness view he has agreed to use.
+    character_state_changes: []
+    arc_advancements:
+      - character: Inez Vale
+        milestone_touched: Distinguishes a missing public name from a withdrawn offer.
+        delta_pct: 15
+    estimated_tension: 7
+    emotional_tone: Unease and curiosity
+  - scene_id: unchanged-coverage
+    pov_character: Inez Vale
+    location: repair desk
+    summary: Inez and Ren compare the public change record with the opt-in coverage count. Ren confirms that the entry was hidden while the interval remains covered, then limits his role to checking the record rather than speaking for its owner.
+    key_events:
+      - A second public copy confirms the interval was listed before the edit.
+      - The revision record marks a visibility change, not a cancellation.
+      - Ren declines to infer the resident's reason or answer on her behalf.
+    character_state_changes: []
+    arc_advancements:
+      - character: Ren Ito
+        milestone_touched: Names the boundary of his witness role.
+        delta_pct: 20
+    estimated_tension: 8
+    emotional_tone: Investigative urgency
+  - scene_id: permission-logic
+    pov_character: Inez Vale
+    location: residents' landing
+    summary: Inez tests the remaining explanation against the rota's permissions, where administrators can edit coverage totals, while each volunteer controls whether her own name appears publicly. The edit timing and unchanged coverage make a privacy choice more likely than a lost shift, but Inez still seeks confirmation from the resident herself.
+    key_events:
+      - The permission notice distinguishes public display from the resident's offer.
+      - Inez rules out an administrator removing a volunteer while leaving the count unchanged.
+      - The clues point toward a self-chosen visibility change before the resident explains it.
+    character_state_changes: []
+    arc_advancements:
+      - character: Inez Vale
+        milestone_touched: Tests a clue against the record's actual permissions.
+        delta_pct: 25
+    estimated_tension: 9
+    emotional_tone: Focused suspicion without accusation
+  - scene_id: private-confirmation
+    pov_character: Inez Vale
+    location: quiet side of the repair desk
+    summary: Inez asks the volunteer privately whether the interval is still offered, without asking for a reason or repeating the name in public. The resident confirms the shift and keeps control of whether any explanation is shared.
+    key_events:
+      - Inez asks a narrow question about the offer, not the resident's private reason.
+      - The resident confirms that the shift remains available while her name stays off the public rota.
+      - The mystery is resolved by the earlier visibility record and the resident's own confirmation.
+    character_state_changes: []
+    arc_advancements:
+      - character: Inez Vale
+        milestone_touched: Separates useful confirmation from entitlement to a reason.
+        delta_pct: 35
+      - character: Ren Ito
+        milestone_touched: Waits for the resident's own answer instead of supplying one.
+        delta_pct: 25
+    estimated_tension: 8
+    emotional_tone: Recognition and restraint
+  - scene_id: coverage-without-name
+    pov_character: Inez Vale
+    location: building noticeboard
+    summary: Inez updates the public rota to show that the repair interval is covered while leaving its owner unnamed. Ren offers to verify future changes only when invited, and Inez accepts the narrower, more mutual form of their collaboration.
+    key_events:
+      - The public rota shows a covered interval without exposing the volunteer's identity or reason.
+      - Inez leaves the post-repair continuation of the opt-in rota undecided.
+      - Ren chooses a bounded witness role rather than becoming the building's default proxy.
+    character_state_changes: []
+    arc_advancements:
+      - character: Inez Vale
+        milestone_touched: Keeps the schedule useful without turning it into public authority over a neighbor.
+        delta_pct: 25
+      - character: Ren Ito
+        milestone_touched: Makes future witness work conditional on his own choice.
+        delta_pct: 25
+    estimated_tension: 6
+    emotional_tone: Tenderness with an open question
+arc_pushes:
+  - Inez's investigation shifts from assuming a missing row means a missing offer to checking what the record actually proves.
+  - Ren changes from an available fact-checker to a witness who defines the limits of his role.
+contract_compliance:
+  - rule: Clues identifying the rota change appear before the explanation.
+    how_honored: The unchanged coverage count, visibility-only revision record, and self-service permission boundary precede the resident's private confirmation.
+  - rule: A resident controls whether her offer is named publicly and supplies any private reason herself.
+    how_honored: Inez asks only whether the shift remains offered and leaves the public rota unnamed.
+  - rule: Ren verifies records only within a role he chooses and does not speak for a neighbor.
+    how_honored: He checks the witness view, states his boundary, and waits for the resident's own answer.
+  - rule: The puzzle concerns the volunteer schedule rather than another key or expiration-date mystery.
+    how_honored: The clues and resolution stay on the volunteer rota and lift-repair coverage.
+  - rule: The reveal is a practical privacy choice, not a villainous act of care.
+    how_honored: The visibility change preserves a self-chosen offer while protecting the resident's public identity.
+expected_elements_touched:
+  - A confirmed volunteer interval disappears from public view.
+  - Clues separate hiding a name from withdrawing an offer.
+  - The resident confirms her own choice privately.
+  - Inez and Ren renegotiate the scope of their collaboration.
+forbidden_tropes_avoided:
+  - A last-minute culprit without earlier clues.
+  - A public board that exposes private needs to coordinate help.
+  - A character speaking for a neighbor who has not authorized it.
+  - An automatic volunteer assignment.
+estimated_chapter_tension: 9
+thematic_reinforcement: A useful schedule can make help available without making every neighbor's reasons public.
+conflict_report: null
+

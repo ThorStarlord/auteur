@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 import uuid
+import hashlib
+import json
 from datetime import datetime, timezone
 from enum import Enum
 from typing import Any
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 
 class CandidateStatus(str, Enum):
@@ -77,8 +79,26 @@ class RevisionTarget(BaseModel):
     affected_artifact: str = ""
     impact_finding_id: str = ""
     current_accepted_artifact: str = ""
-    target_id: str = Field(default_factory=lambda: uuid.uuid4().hex[:12])
+    target_id: str = ""
     resolved_at: str = Field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
+
+    @model_validator(mode="after")
+    def assign_stable_target_id(self) -> "RevisionTarget":
+        if not self.target_id:
+            identity = {
+                "project": self.project,
+                "scope": self.scope.value,
+                "chapter_index": self.chapter_index,
+                "scene_id": self.scene_id,
+                "beat_ids": self.beat_ids,
+                "source_artifact": self.source_artifact,
+                "affected_artifact": self.affected_artifact,
+                "impact_finding_id": self.impact_finding_id,
+                "current_accepted_artifact": self.current_accepted_artifact,
+            }
+            serialized = json.dumps(identity, sort_keys=True, separators=(",", ":"))
+            self.target_id = hashlib.sha256(serialized.encode("utf-8")).hexdigest()[:12]
+        return self
 
 
 class SourceObligation(BaseModel):

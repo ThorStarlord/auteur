@@ -144,14 +144,14 @@ def apply_revision(
     # 3. Apply operations in declaration order
     store = ArtifactStore(project_path)
     target_results: list[RevisionTargetResult] = []
-    applied_target_ids: set[str] = set()
+    applied_operation_ids: set[str] = set()
     all_succeeded = True
 
     for op in sorted(operations, key=lambda o: o.order):
-        result = _apply_operation(op, project_path, store, applied_target_ids)
+        result = _apply_operation(op, project_path, store, applied_operation_ids)
         target_results.append(result)
         if result.success:
-            applied_target_ids.add(op.target_id)
+            applied_operation_ids.add(op.operation_id)
         else:
             all_succeeded = False
 
@@ -292,11 +292,11 @@ def _apply_operation(
     op: RevisionOperation,
     project_root: Path,
     store: ArtifactStore,
-    applied_target_ids: set[str],
+    applied_operation_ids: set[str],
 ) -> RevisionTargetResult:
     """Dispatch *op* to its handler and return the result.
 
-    If ``op.target_id`` is already in *applied_target_ids* the operation is
+    If ``op.operation_id`` is already in *applied_operation_ids* the operation is
     silently skipped (idempotent retry within a single call).
     """
     target_path = _resolve_target_path(op.target_id, project_root)
@@ -311,7 +311,7 @@ def _apply_operation(
             before_data = {}
 
     # Skip already-applied targets for idempotent retry
-    if op.target_id in applied_target_ids:
+    if op.operation_id in applied_operation_ids:
         return RevisionTargetResult(
             target_id=op.target_id,
             target_type=op.target_type,

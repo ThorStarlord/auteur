@@ -1,0 +1,23 @@
+id: blank-row
+chapter_id: chapter_01
+participants:
+- inez
+- ren
+pov_character_id: inez
+location: building noticeboard
+summary: Before the lift repair begins, Inez finds a confirmed volunteer interval
+  missing from the public rota. The volunteer count and repair schedule still agree,
+  so she records the change without accusing anyone of withdrawing.
+goal: Inez wants to learn whether the blank public row means the volunteer interval
+  is uncovered.
+opposition: The public rota shows names and coverage, but not every edit or its cause.
+turn: The coverage count still includes the interval.
+decision: Inez records the revision time and asks Ren to inspect only his agreed witness
+  view.
+outcome: The shift appears missing by name while the public coverage count remains
+  unchanged.
+knowledge: []
+emotional_changes:
+- Unease and curiosity
+arc_realizations:
+- Distinguishes a missing public name from a withdrawn offer.

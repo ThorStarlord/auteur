@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 import pytest
@@ -114,7 +115,7 @@ class TestScenario:
         assert proposal.target_id == target.target_id
         assert not proposal.canonical
 
-    def test_scenario_external_candidate_registration(self, scenario_project):
+    def test_scenario_external_candidate_registration(self, scenario_project, capsys):
         """6. External human-authored candidate registration."""
         args = _make_args(
             project=scenario_project,
@@ -124,6 +125,7 @@ class TestScenario:
             realization_command="revise",
         )
         handle_realization_revise(args)
+        capsys.readouterr()
 
         external_content = scenario_project / "external_revision.yaml"
         external_content.write_text(yaml.safe_dump({
@@ -135,22 +137,28 @@ class TestScenario:
             chapter=3,
             scene="scene_03_04",
             file=external_content,
-            json=False,
+            json=True,
             realization_command="register-candidate",
         )
         rc = handle_realization_register_candidate(args2)
         assert rc == 0
+        candidate = json.loads(capsys.readouterr().out)
 
         # Candidate should be inspectable via status
         args3 = _make_args(
             project=scenario_project,
             chapter=3,
             scene="scene_03_04",
-            json=False,
+            json=True,
             realization_command="status",
         )
         rc = handle_realization_status(args3)
         assert rc == 0
+        status = json.loads(capsys.readouterr().out)
+        assert status["target"]["target_id"] == candidate["target_id"]
+        assert [item["candidate_id"] for item in status["candidates"]] == [
+            candidate["candidate_id"]
+        ]
 
     def test_scenario_preserved_opening_beats(self, scenario_project):
         """3. Existing accepted scene with preserved opening beats."""

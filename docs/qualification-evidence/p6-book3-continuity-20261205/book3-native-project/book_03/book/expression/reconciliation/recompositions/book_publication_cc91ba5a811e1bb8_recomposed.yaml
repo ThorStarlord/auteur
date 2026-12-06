@@ -1,0 +1,40 @@
+recomposition_id: book_recomposition_book_publication_cc91ba5a811e1bb8
+artifact_type: book_reconciliation_recomposition
+authority: derived
+lifecycle: proposed
+role: reconciliation_recomposition
+canonical: false
+book_expression_id: book_01:expression_v001:recomposition
+source_book_expression: book_01:expression_v001
+source_book_revision: 1
+content_hash: sha256:7650a8c2d7b2586f82ee8e260638e4b51d2a693a855899c87dc046425c98c0dd
+title_rendering: The Open Shift
+separator: '---'
+order:
+- chapter_01
+chapters:
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:208a939c2ec8173d78767c4eec9cea2e4e7722ecba2d662b5927a8a226b03216
+insertions: []
+source_pointers:
+  chapters:
+  - chapter_id: chapter_01
+    pointer_id: chapter_01:expression_v001
+  book_owned:
+    separator_pointer_id: null
+    order_pointer_id: null
+    title_rendering_pointer_id: null
+    inserted_material_pointer_ids: []
+inspection_id: inspection_20261206032113790359
+publication_id: book_publication_cc91ba5a811e1bb8
+recomposed_at: '2026-12-06T03:22:06.555052+00:00'
+provenance:
+  method: pointer_based_recomposition
+  transformation:
+    id: expression.recompose_book_from_accepted_sources
+    version: 1
+  book_revision_at_approval: []
+  validation_status: fresh
+  accepted_book_pointer_changed: false

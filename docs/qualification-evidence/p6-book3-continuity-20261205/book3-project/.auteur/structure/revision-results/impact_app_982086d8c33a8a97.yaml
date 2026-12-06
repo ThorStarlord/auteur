@@ -1,0 +1,9 @@
+changed_artifact_ids:
+- blueprint
+- blueprint
+directly_affected:
+- blueprint
+- blueprint
+transitively_affected: []
+invalidated_assumptions: []
+predicted_vs_observed: {}

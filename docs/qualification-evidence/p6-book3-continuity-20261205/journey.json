@@ -18,9 +18,16 @@
       "resident-chooses-fresh-interval",
       "inez-ren-check-date-together"
     ],
-    "fresh_context_resume": "The fresh CLI process restored the planning intent, accepted facts, active Series commitments, and resolved bounded next-decision record."
+    "fresh_context_resume": "The fresh CLI process restored the planning intent, accepted facts, active Series commitments, and resolved bounded next-decision record.",
+    "direction_source_item_id": "series-book-direction-3-eb993e55a54d",
+    "direction_content_hash": "sha256:eb993e55a54d28e3df2484e76a169428d1b430893d218a2b979785bffbe10843",
+    "separate_project": "book3-project/",
+    "accepted_identity_title": "The Open Shift",
+    "accepted_identity_sha256": "sha256:f938241fe8d50a774824c3c8ef6bf22f0597f01859d0372cb47acc4b0116b2be",
+    "identity_handoff_command": "series identity-candidate <series-project> --book 3 --output <candidate.yaml>",
+    "native_handoff_snapshot": "book3-native-project/"
   },
-  "product_boundary": "There is no current CLI route from the accepted sparse Book Direction to a normal Book project Identity/Blueprint/Structure. The direction and continuity review are source-qualified; Book 3 literary realization is not established.",
+  "product_boundary": "A clean native Book 3 journey now reaches a source-bound accepted Identity, compiled Blueprint, applied whole-work Structure revision, validated five-scene Chapter outline, and one externally authored scene candidate visible on a fresh Realization status call. The candidate is noncanonical and unaccepted; no Chapter or Book prose has been accepted, so C9/M5 and M6 remain open.",
   "command_results": {
     "series-review": {
       "exit_code": 0,
@@ -47,7 +54,7 @@
     "tests/test_status_publication_projection.py": "1c97dd8dd91f415e037f9b24e4619e2086b8318c301cb948be1af2c670f6eca8"
   },
   "relevant_source_tree_sha256": "fd4c06f4868322e356338f6ce785ec378225ce37e8f844be0758143371c22745",
-  "claim_ceiling": "This advances C9/P6/M5 through a current accepted Book 3 direction and a real fresh-context continuity review. It does not establish a normal Book 3 project, structure, prose, or completed C9/M5.",
+  "claim_ceiling": "P1 native execution is closed on the named integration boundary. The retained P5/P6 evidence now includes a separately accepted Book 3 manuscript and exact Book reconciliation, but Book 3 is not yet bound back to Series continuity. This is bounded disposable-project use, not C9/M5, M1/M4, C11, M6, or release qualification; no full L3 suite or human usability evidence is claimed.",
   "repository_head_at_execution": "27f24c02931a599c7910dda1f554072aff3af845",
   "branch_at_execution": "codex/c11-studio-story-vision-journey-20261205",
   "book3_working_architecture": {
@@ -405,5 +412,294 @@
       "cross-book-decision/book3-explicit-choice-application.json"
     ],
     "claim_ceiling": "The owner-reviewed candidate reproduced the current working architecture unchanged; this increment records the explicit source-bound choice in its Working Book lineage and snapshot without adding narrative content or accepting canon. The real CLI and existing owner chain are exercised; this does not establish a Book 3 Identity, Structure, realized prose, accepted Expression, C9/M5 or M6."
+  },
+  "book3_project_construction": {
+    "source_disposable_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p6-book3-identity-20261205-h_av3vf0\\book_03",
+    "retained_project_snapshot": "book3-project/",
+    "source_direction": {
+      "source_item_id": "series-book-direction-3-eb993e55a54d",
+      "artifact_id": "book-3-direction",
+      "revision": 1,
+      "content_hash": "sha256:eb993e55a54d28e3df2484e76a169428d1b430893d218a2b979785bffbe10843"
+    },
+    "identity_owner_path": [
+      "series owner loaded accepted Book 3 Direction",
+      "auteur identity validate candidate: exit 0",
+      "auteur identity compile candidate --output blueprint.yaml: exit 0",
+      "auteur init book_03 --from blueprint.yaml: exit 0",
+      "auteur identity accept-candidate candidate --output story_identity.yaml --keep-candidates: exit 0",
+      "accepted Identity validation: exit 0"
+    ],
+    "identity": {
+      "title": "The Open Shift",
+      "accepted_file": "book3-project/story_identity.yaml",
+      "sha256": "sha256:f938241fe8d50a774824c3c8ef6bf22f0597f01859d0372cb47acc4b0116b2be",
+      "authority": "accepted Story Identity in the separate disposable Book 3 project"
+    },
+    "structure": {
+      "initial_diagnosis": {
+        "errors": 0,
+        "warnings": 8,
+        "info": 1,
+        "finding": "the generated thesis was visibly truncated and automatic"
+      },
+      "author_decision": "Selected preserve_intent_1 in the existing proposal owner and supplied an explicit thesis plus main-thread thematic function through selection.custom_data. The selection remained noncanonical until revision application.",
+      "successful_plan_id": "plan_98ac56a7861e130806c23b83",
+      "application_id": "app_982086d8c33a8a97",
+      "application_state": "applied",
+      "operations_applied": 2,
+      "final_diagnosis": {
+        "errors": 0,
+        "warnings": 6,
+        "info": 1,
+        "warning_rules": [
+          "character.identity.missing (Inez)",
+          "character.identity.missing (Ren)",
+          "characters.no_antagonist",
+          "character.arc.too_steep",
+          "genre.setup_contract.insufficient_runway",
+          "theme.motifs_unrepresented"
+        ],
+        "info_rules": [
+          "theme.target_experience_disconnected"
+        ]
+      },
+      "diagnostic_report": "book3-project/structure/diagnostics/structure_report.json"
+    },
+    "outline": {
+      "file": "book3-project/chapters/01/outline.yaml",
+      "scene_count": 5,
+      "validator": "auteur cartographer validate chapters/01/outline.yaml --blueprint blueprint.yaml",
+      "exit_code": 0
+    },
+    "realization_candidate": {
+      "file": "book3-project/working/scene_private_confirmation.md",
+      "candidate_id": "ext_43ca29530196",
+      "target_id": "00ba62a3d97b",
+      "content_text_sha256": "sha256:b7fbe53f9d06c2fb6d7eb45cb09805297f96340157f7862f97a7a8b5f036cea3",
+      "registration": "external author candidate through actual Realization owner",
+      "fresh_status_visible_candidates": 1,
+      "canonical": false,
+      "accepted": false,
+      "provider_called": false
+    },
+    "retained_failure_provenance": "The first two-operation application skipped the second operation on the same target while reporting success. The corrected plan and application above apply both operations; the earlier application artifact remains in the snapshot as historical evidence. The first registered scene candidate used a per-resolution target ID and was not visible on resume; the stable-scope candidate is visible in fresh status.",
+    "native_handoff_gap": "Project construction used a Python intermediary because Auteur has no CLI path from the accepted sparse Book Direction to a Book-scoped Identity candidate. This is the next selected responsibility."
+  },
+  "book3_native_handoff": {
+    "entrypoint": "python -m auteur.cli",
+    "repository_head_before_commit": "5b4e7d5c12376a5bab605573c40512012c70e4a1",
+    "working_tree_source_changes_present": true,
+    "source_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p6-book3-crossbook-decision-20261205",
+    "fresh_disposable_workspace": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p6-book3-native-handoff-20261205-run2",
+    "retained_workspace_snapshot": "book3-native-project/",
+    "candidate_command": {
+      "command": "series identity-candidate <series-project> --book 3 --output <candidate.yaml>",
+      "exit_code": 0,
+      "candidate_sha256": "sha256:f938241fe8d50a774824c3c8ef6bf22f0597f01859d0372cb47acc4b0116b2be",
+      "source_record_sha256": "sha256:0e450183c92eb964f15223b21781974bb71790011534723d5b294f857b0f42bf",
+      "candidate_authority": "candidate_noncanonical"
+    },
+    "source_binding": {
+      "book_direction_artifact_id": "book-3-direction",
+      "book_direction_revision": 1,
+      "book_direction_content_hash": "sha256:eb993e55a54d28e3df2484e76a169428d1b430893d218a2b979785bffbe10843",
+      "series_direction_artifact_id": "series-direction",
+      "series_direction_revision": 1,
+      "series_direction_content_hash": "sha256:ab941c3f5b94d3ffb9438a36b29ce2c93725f3af8e2ff58b2b20ae22219c51f9"
+    },
+    "existing_owner_path": [
+      {
+        "command": "identity validate <candidate.yaml>",
+        "exit_code": 0
+      },
+      {
+        "command": "identity compile <candidate.yaml> --output blueprint.yaml",
+        "exit_code": 0
+      },
+      {
+        "command": "init <book-project> --from blueprint.yaml",
+        "exit_code": 0
+      },
+      {
+        "command": "identity accept-candidate <candidate.yaml> --output story_identity.yaml --keep-candidates",
+        "exit_code": 0
+      },
+      {
+        "command": "identity validate <book-project>/story_identity.yaml",
+        "exit_code": 0
+      }
+    ],
+    "accepted_identity_sha256": "sha256:f938241fe8d50a774824c3c8ef6bf22f0597f01859d0372cb47acc4b0116b2be",
+    "source_book_direction_and_series_files_mutated": false,
+    "fresh_project_identity_acceptance": true,
+    "remaining_gap": "The native CLI candidate-to-Identity path is exercised. The later native continuation now reaches accepted Book and completed reconciliation; the remaining gap is to bind that exact accepted Book 3 pointer into Series continuity."
+  },
+  "book3_native_continuation": {
+    "project_snapshot": "book3-native-project/book_03/",
+    "workflow_next": {
+      "exit_code": 0,
+      "recommended_action": "Compile chapter outlines",
+      "recommended_command": "auteur cartographer compile blueprint.yaml --output cartographer_outline.yaml",
+      "requires_provider": true,
+      "provider_called": false,
+      "used_existing_validated_author_outline": true
+    },
+    "structure": {
+      "diagnosis_before": {
+        "errors": 0,
+        "warnings": 8,
+        "info": 1
+      },
+      "author_choice": "Selected preserve_intent_1 and supplied the already retained explicit Book 3 theme thesis and thematic function through selection.custom_data. The proposal remained noncanonical until application.",
+      "plan_id": "plan_c180fcaf2a6bc67146d0c1d7",
+      "application_id": "app_279245f48737d9af",
+      "application_state": "applied",
+      "operations_applied": 2,
+      "final_diagnosis": {
+        "errors": 0,
+        "warnings": 6,
+        "info": 1
+      },
+      "blueprint_sha256": "sha256:8d5ade1122bda79b6647e88b1c88600a82fa755bc75fdb1c703a76b824cad335"
+    },
+    "outline": {
+      "path": "chapters/01/outline.yaml",
+      "scene_count": 5,
+      "sha256": "sha256:c7ef5caa73944deb8e22d02e1568ed8780475c5fce187edf82cf4462808833a",
+      "validation": "auteur cartographer validate chapters/01/outline.yaml --blueprint blueprint.yaml",
+      "exit_code": 0,
+      "origin": "Reused the already authored and validated same-Direction Book 3 outline; no provider was called."
+    },
+    "realization": {
+      "initial_candidates": 0,
+      "candidate_id": "ext_1a9e4810ba81",
+      "target_id": "0438a6b7e835",
+      "target_id_same_on_fresh_status": true,
+      "fresh_status_visible_candidate_count": 1,
+      "candidate_sha256": "sha256:b7fbe53f9d06c2fb6d7eb45cb09805297f96340157f7862f97a7a8b5f036cea3",
+      "canonical": false,
+      "accepted": false
+    },
+    "story_mutations": {
+      "accepted_series_direction_changed": false,
+      "accepted_book_direction_changed": false,
+      "accepted_identity_changed_during_continuation": false,
+      "accepted_scene_prose": true,
+      "accepted_chapter_expression": true,
+      "accepted_book_expression": true
+    },
+    "scene_expressions": {
+      "accepted_by": "simulated-author through the existing Expression accept owner",
+      "provider_called": false,
+      "scenes": [
+        {
+          "scene_id": "blank-row",
+          "expression_id": "blank-row:prose_v001",
+          "content_hash": "sha256:cb31ab11599b119a4e12612e6e55aaa3d1fea352573715b10c2c0939029ecb42"
+        },
+        {
+          "scene_id": "unchanged-coverage",
+          "expression_id": "unchanged-coverage:prose_v001",
+          "content_hash": "sha256:e66cdc34209cd32c90f904d47f7bbf3d128a624a31ef55da7983250911a4c2f3"
+        },
+        {
+          "scene_id": "permission-logic",
+          "expression_id": "permission-logic:prose_v001",
+          "content_hash": "sha256:2e2b464bb36f56a87bc04b3e400c14c5096e3ee3c18254ab375c77faf8bef7b2"
+        },
+        {
+          "scene_id": "private-confirmation",
+          "expression_id": "private-confirmation:prose_v001",
+          "content_hash": "sha256:5669c0bde3065e11a1ff36090f7629eda1f3529197d036b1b41123bb6bcdf0df"
+        },
+        {
+          "scene_id": "coverage-without-name",
+          "expression_id": "coverage-without-name:prose_v001",
+          "content_hash": "sha256:152f87acb95eb2a89d8cfb958ddc12fa3ea34f54214697266760b714f23831d6"
+        }
+      ]
+    },
+    "chapter_expression": {
+      "expression_id": "chapter_01:expression_v001",
+      "accepted": true,
+      "accepted_by": "simulated-author through the existing Chapter Expression owner",
+      "source_scene_count": 5,
+      "content_hash": "sha256:208a939c2ec8173d78767c4eec9cea2e4e7722ecba2d662b5927a8a226b03216",
+      "inspection": "fresh, valid, no findings"
+    },
+    "book_expression": {
+      "composed_expression_id": "book_01:expression_v001",
+      "manifest_acceptance": {
+        "accepted": true,
+        "accepted_by": "simulated-author through expression accept-book",
+        "manifest_sha256": "sha256:f3706babe2c16e6018f765d0901aa0df86f1283978cfc2e47c380c8381e38ce0"
+      },
+      "reconciliation_acceptance": {
+        "accepted_expression_id": "book_01:accepted_v002",
+        "revision": 2,
+        "acceptance_id": "book_acceptance_548b67285bb15121c7d2e42ee805ce8f",
+        "content_hash": "sha256:22e3614c9d96b29398bd6e9ccd544067b57842deceef0b80e709034768c82667",
+        "pointer_sha256": "sha256:7f4b80f4467cebdf9e035138dbf6a98f40138ddb756ea16a023279c9943713df",
+        "completion_id": "book_completion_ff89f5a21bccfddc6b140e27e4b3a190",
+        "completion_record_sha256": "sha256:15a1697e6b191ff436cbc8ccaba315c047deefbbeaea86e77540a800efba1385",
+        "comparison_id": "book_comparison_45e5c00f13656e70c824c2afcb33248d",
+        "comparison_exact_match": true,
+        "residual_counts": {
+          "exact_match": 3,
+          "book_owned_residual": 0,
+          "chapter_owned_residual": 0,
+          "structural_residual": 0,
+          "marker_residual": 0,
+          "unresolved_residual": 0
+        },
+        "book_owned_candidate": "The Open Shift title-shortening proposal was rejected through the existing candidate-decision owner; the accepted title stayed The Open Shift.",
+        "candidate_decision_id": "book_candidate_decision_142ba68baf2964e846c095b204f2b0cb"
+      },
+      "local_export": {
+        "path": "book3-native-project/book_03/exports/the-open-shift.md",
+        "sha256": "sha256:4b1fb24b9f1a894235237ab8897e4392550e751485653ffee483d9d2fc96b770"
+      }
+    },
+    "fresh_process_resume": {
+      "command": "auteur workflow next <project> --json",
+      "exit_code": 0,
+      "recommended_action": "Inspect 6 open decision(s) - no simulation scenarios",
+      "lifecycle_summary": {
+        "total_decisions": 6,
+        "open": 6,
+        "with_gaps": 6
+      },
+      "fabricated_decisions": false
+    },
+    "remaining_gap": "The accepted Book 3 pointer is in the separate Book project. The Series owner current-book source helper reads BookAcceptanceStore only from its own project root, so no Book 3 Series outcome has yet bound this accepted pointer and its facts. Do not label the parent project Book 2 pointer as Book 3.",
+    "claim_ceiling": "The disposable Book 3 journey reached accepted Identity, applied Structure, validated outline, five accepted Scene prose expressions, an accepted Chapter, accepted and exported Book manuscript, and exact accepted Book reconciliation with completed editorial workflow. This does not establish Book 3 as a Series outcome, cross-Book influence, C9/M5, M1/M4 qualification, human usability, independent creative effectiveness, or M6. Six open lifecycle decisions remain unsimulated."
+  },
+  "validation": {
+    "focused_test_groups": [
+      {
+        "scope": "Series/expression/workflow and Structure/convergence regressions",
+        "result": "Both focused groups exited 0 on the current source state."
+      },
+      {
+        "scope": "authoring UI, Book orientation, Chapter generation, post-draft, author context, status and Studio browser tests",
+        "result": "One unchanged Story Discovery message assertion failed; the other tests in the group passed."
+      },
+      {
+        "scope": "Series and Working Book construction",
+        "result": "Focused group exited 0."
+      }
+    ],
+    "known_baseline_failure": {
+      "test": "tests/test_beginner_studio_book_discovery.py::test_an_architecture_change_makes_the_inquiry_stale",
+      "candidate_result": "Fails because the test expects \"inquiry baseline or design context changed\" while the implementation reports \"inquiry baseline, intentions or design context changed; retained stale response\".",
+      "baseline_result": "Same failure reproduced on clean origin/main 52a90e6ccb6a72b77f4338d49a82d148241f2212.",
+      "classification": "KNOWN BASELINE FAILURE; this candidate does not modify the owning module or test."
+    },
+    "ruff": "All checks passed on changed Python source and tests; exit 0.",
+    "node_syntax": "node --check src/auteur/beginner/browser/studio_atelier.js passed; exit 0.",
+    "git_diff_check": "Passed; exit 0.",
+    "full_suite": "Not run; no L3 trigger was selected.",
+    "release_qualification": "Not run; no frozen release candidate was selected."
   }
 }

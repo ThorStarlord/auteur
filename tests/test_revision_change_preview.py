@@ -103,6 +103,46 @@ def test_revision_preview_reports_bounded_dependency_impact_without_writes(
     assert _snapshot(project) == before
 
 
+def test_revision_plan_includes_author_custom_data(tmp_path: Path, capsys):
+    project, proposal_path = _project(tmp_path)
+    patch_path = project / "author-patch.yaml"
+    thesis = "A neighborhood can keep help available without making each neighbor's reasons public."
+    patch_path.write_text(f"theme:\n  thesis: {thesis}\n", encoding="utf-8")
+
+    assert main([
+        "structure", "proposal", "select", str(proposal_path.relative_to(project)),
+        "--option", "expand", "--custom-data", str(patch_path.relative_to(project)),
+        "--project", str(project), "--json",
+    ]) == 0
+    capsys.readouterr()
+    assert main([
+        "structure", "revision", "plan", "--proposal", str(proposal_path.relative_to(project)),
+        "--project", str(project), "--json",
+    ]) == 0
+    payload = json.loads(capsys.readouterr().out)
+
+    replacement = next(
+        operation
+        for operation in payload["operations"]
+        if operation["target_id"] == "blueprint"
+    )
+    assert replacement["requested_change"]["data"]["theme"]["thesis"] == thesis
+
+    from auteur.structure.revision_planner import create_revision_plan
+
+    direct_plan = create_revision_plan(
+        proposal_path,
+        project / "blueprint.yaml",
+        project,
+    )
+    direct_theme_change = next(
+        operation
+        for operation in direct_plan.operations
+        if operation.target_type == "theme"
+    )
+    assert direct_theme_change.requested_change["thesis"] == thesis
+
+
 def test_stale_revision_plan_remains_previewable_but_not_actionable(tmp_path: Path, capsys):
     project, proposal_path = _project(tmp_path)
     plan_id = _plan_and_validate(project, proposal_path, capsys)

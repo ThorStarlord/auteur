@@ -140,6 +140,28 @@ If the Book or the element changes before you answer, your answer is refused and
 
 If the author then develops one of your alternatives into an Architecture revision (`selected_creative_alternative`), the revision request carries the same Book evidence. `status_at_revision` says whether it is still the Book's current record (`current`) or historical (`changed`, `unreadable`). An applied Architecture revision never changes the Book. A Book that cites a changed concept becomes out of date, and the Atelier's cross-Book impact view reports it.
 
+## Accepted Book Direction to Identity candidate
+
+An accepted Series Book Direction can seed a separate Book project without
+copying or replacing the Series project Identity:
+
+    auteur series identity-candidate <series-project> --book <n> --output <candidate.yaml>
+
+The command requires the Book Direction to be current against the accepted
+Series Direction. It writes a noncanonical `StoryIdentity` candidate and a
+neighboring `<candidate.yaml>.source.json` record with the exact Book and
+Series artifact revisions and hashes. It does not create a project, compile a
+Blueprint, or accept Identity. Continue through the existing owners:
+
+    auteur identity validate <candidate.yaml>
+    auteur identity compile <candidate.yaml> --output <blueprint.yaml>
+    auteur init <book-project> --from <blueprint.yaml>
+    auteur identity accept-candidate <candidate.yaml> --output <book-project>/story_identity.yaml
+
+If the accepted Book Direction is stale, review it against the current Series
+Direction before preparing a candidate. The command refuses to overwrite an
+existing candidate or source record.
+
 ## Working Book architecture (develop and resume)
 
 A Working Book Architecture holds one Book's detailed function. It references the canvas's working Series architecture and never writes it, accepted Identity, or accepted Book Direction. Its records live under `architecture/books/<n>/` in the canvas. This section covers develop and resume. Reviewed revision, withdrawal and apply follow the separate section below.

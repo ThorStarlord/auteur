@@ -31,6 +31,7 @@ from auteur.structure.revision_models import (
     _stable_event_id,
     _stable_plan_id,
 )
+from auteur.structure.proposal_models import StructureProposal
 from auteur.structure.revision_application import apply_revision
 
 logger = logging.getLogger(__name__)
@@ -164,7 +165,11 @@ class _RevisionPlanner:
             if selected_id:
                 for opt in options:
                     if isinstance(opt, dict) and opt.get("id") == selected_id:
-                        opt_data = opt.get("data", {})
+                        opt_data = (
+                            StructureProposal.model_validate(data).selected_option_data()
+                            if is_structure_proposal
+                            else opt.get("data", {})
+                        )
                         if is_tutor_proposal:
                             raw_ops.append({
                                 "operation_id": f"op_{proposal_id}_blueprint_replace",

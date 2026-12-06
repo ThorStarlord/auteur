@@ -122,7 +122,7 @@ def _build_operations_from_proposal(
     if selected is None:
         return []
 
-    patch_data = selected.data or {}
+    patch_data = proposal.selected_option_data()
     operations: list[RevisionOperation] = []
 
     # Top-level StoryBlueprint fields that warrant a whole-field REPLACE
