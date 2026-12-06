@@ -1,0 +1,50 @@
+H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\universe\constraints.py:27: UserWarning: Field name "schema" in "StructuredConstraint" shadows an attribute in parent "BaseModel"
+  class StructuredConstraint(BaseModel):
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\cli.py", line 222, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\cli.py", line 179, in main
+    return dispatch(args)
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\cli_dispatch.py", line 1395, in dispatch
+    if store.accept(artifact, artifact_type) is None:
+       ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\provenance\store.py", line 384, in accept
+    content_hash=self.content_hash(path),
+                 ~~~~~~~~~~~~~~~~~^^^^^^
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\provenance\store.py", line 234, in content_hash
+    return canonical_content_hash(Path(path), fields)
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\provenance\store.py", line 138, in canonical_content_hash
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\yaml\__init__.py", line 125, in safe_load
+    return load(stream, SafeLoader)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\yaml\__init__.py", line 81, in load
+    return loader.get_single_data()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\yaml\constructor.py", line 49, in get_single_data
+    node = self.get_single_node()
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\yaml\composer.py", line 36, in get_single_node
+    document = self.compose_document()
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\yaml\composer.py", line 55, in compose_document
+    node = self.compose_node(None, None)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\yaml\composer.py", line 84, in compose_node
+    node = self.compose_mapping_node(anchor)
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\yaml\composer.py", line 127, in compose_mapping_node
+    while not self.check_event(MappingEndEvent):
+              ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\yaml\parser.py", line 98, in check_event
+    self.current_event = self.state()
+                         ~~~~~~~~~~^^
+  File "C:\Users\Admin\AppData\Roaming\Python\Python314\site-packages\yaml\parser.py", line 438, in parse_block_mapping_key
+    raise ParserError("while parsing a block mapping", self.marks[-1],
+            "expected <block end>, but found %r" % token.id, token.start_mark)
+yaml.parser.ParserError: while parsing a block mapping
+  in "<unicode string>", line 1, column 1:
+    \ufeffid: read-the-unnamed-reference
+     ^
+expected <block end>, but found '<scalar>'
+  in "<unicode string>", line 18, column 111:
+     ...  on asking what the other group's record can establish'
+                                         ^

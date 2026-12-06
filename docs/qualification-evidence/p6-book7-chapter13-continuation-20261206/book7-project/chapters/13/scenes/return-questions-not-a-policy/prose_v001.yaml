@@ -1,0 +1,40 @@
+candidate_id: return-questions-not-a-policy:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: return-questions-not-a-policy
+  revision: 1
+  content_hash: sha256:8ea3c11dcc2cf6c2c102a7730be47d265a5cc0e30cede5e7001853350aefe8ed
+  path: chapters\13\scenes\return-questions-not-a-policy.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:629329ba20ca27b2d119dc96f9c8d68fedc37e1c85636d48942eaa2e9986323e
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: The bounded review ends with useful questions and no shared procedure
+    or future commitment.
+  content_boundaries: []
+content_hash: sha256:dfd4304362b35e7b270d3e2485123269b39481b93bdb4a8ece840b8903373cd3
+generated_at: '2026-12-06T19:37:58.249572+00:00'
+accepted_at: '2026-12-06T19:38:44.013817+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

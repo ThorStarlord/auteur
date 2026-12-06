@@ -1,0 +1,109 @@
+﻿scope: chapter
+chapter_index: 13
+chapter_summary: >-
+  After the dispute over a shared watch, a neighboring gate group makes one
+  current request for Mara and Davin to review a short maintenance note. They
+  accept a bounded discussion at the community table, where the phrase "returned
+  to mark" proves as ambiguous without a named physical reference as the local
+  note once was. They give the group questions to answer about its own equipment
+  and interval, without inferring the same fault or establishing a shared policy.
+scenes:
+  - scene_id: accept-one-record-review
+    pov_character: Mara
+    location: Shared ground-floor stores, notice table
+    summary: >-
+      A neighbor brings a current request from another gate group for one review
+      of a written maintenance note at the next community meeting. Mara agrees to
+      discuss the wording at the table, while making clear that the request grants
+      no equipment access and schedules no later help.
+    key_events:
+      - The neighboring group asks for one review of a short note, not a gate visit.
+      - Mara accepts the bounded discussion and leaves future availability open.
+      - Davin confirms that the one-gate tide observation does not authorize a cross-gate comparison.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: concerned that no shared watch was agreed
+        after: cautiously willing to answer one current question without promising a wider service
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Responds to one current request without turning it into recurring help.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: cautiously engaged
+  - scene_id: read-the-unnamed-reference
+    pov_character: Davin
+    location: Community table, during the one-time note review
+    summary: >-
+      The group shares a short note saying that a gate "returned to mark" but does
+      not say which physical reference the mark belongs to. Davin identifies the
+      missing information, and Mara asks the group what it has actually observed;
+      neither character treats the wording as evidence of the same mechanism or cause.
+    key_events:
+      - The note uses the phrase "returned to mark" without identifying its reference or interval.
+      - Davin points out the missing physical reference without diagnosing the other gate.
+      - Mara asks the group to separate observed position from interpretation.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: wary that the local result may be treated as a universal form
+        after: focused on asking what the other group's note can actually establish
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Uses the local evidence lesson as a question, not a diagnosis of another gate.
+        delta_pct: 0
+      - character: Mara
+        milestone_touched: Keeps a second record's ambiguous wording separate from the local mechanical finding.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: curious and careful
+  - scene_id: return-questions-not-a-policy
+    pov_character: Mara
+    location: Community table, end of the one-time review
+    summary: >-
+      Mara and Davin return the note with questions about its reference, observation
+      interval, and limits. The group leaves to check its own record and authorities;
+      the review ends without a shared form, equipment visit, or promise of another
+      meeting.
+    key_events:
+      - Mara writes questions for the other group to answer about its own record.
+      - Davin states that a later discussion would need its own current request.
+      - The other gate's mechanism, any access decision, and a shared policy remain open.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: tempted to make the local method a quick answer for another group
+        after: willing to leave the other gate's finding to its own evidence and current authority
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Offers a bounded inquiry without transferring a local conclusion.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Leaves the record's limits explicit and future attendance undecided.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: thoughtful and unresolved
+arc_pushes:
+  - A neighboring gate group's current request gives the cross-gate question a bounded local instance.
+  - Davin identifies the absent physical reference without diagnosing another gate.
+  - Mara and Davin return questions rather than a shared procedure or standing commitment.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The wording is treated as an incomplete observation; no intent or cause is assigned.
+  - rule: No villain reveal.
+    how_honored: The other group's note is reviewed as evidence, not as a clue to a culprit.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: The characters accept only one current table review; any later help needs a new request.
+  - rule: No Series-ending resolution.
+    how_honored: The other gate's finding and any shared practice remain unresolved.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or availability
+  - Series-ending resolution
+estimated_chapter_tension: 5
+thematic_reinforcement: >-
+  The lesson from one gate can guide a question elsewhere, but only local evidence
+  can answer it and each later act still needs current scope.
+conflict_report: null

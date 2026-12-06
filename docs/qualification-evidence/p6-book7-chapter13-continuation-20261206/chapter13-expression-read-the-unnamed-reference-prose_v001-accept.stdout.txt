@@ -1,0 +1,45 @@
+{
+  "candidate_id": "read-the-unnamed-reference:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "read-the-unnamed-reference",
+    "revision": 1,
+    "content_hash": "sha256:bfa9dedb9d71e71afaf11d197f54653dabd2273cf1b728f36d0b61a49a9e1c51",
+    "path": "chapters\\13\\scenes\\read-the-unnamed-reference.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:20d716bfc85038b548131e2c2fa2029351bfd0e72b78592237fce098dfcdd843"
+  },
+  "expression_constraints": {
+    "pov": "Davin",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "An ambiguous mark receives questions about reference and interval, not an invented diagnosis.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:b63569d5e2ee3fc538590c0612ee53babc4c5738748b92e3b973879c8737e97a",
+  "generated_at": "2026-12-06T19:37:55.633949+00:00",
+  "accepted_at": "2026-12-06T19:38:40.008584+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

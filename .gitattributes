@@ -26,3 +26,5 @@
 /docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/** -text whitespace=cr-at-eol
 /docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/** -text whitespace=cr-at-eol
 /docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/** -text whitespace=cr-at-eol
+/docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/** -text whitespace=cr-at-eol
+/docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/chapter13-scene-*-accept.stderr.txt -text whitespace=-blank-at-eol,cr-at-eol
