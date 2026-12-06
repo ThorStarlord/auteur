@@ -1,0 +1,63 @@
+Scene draft realign-to-the-fixed-datum:prose_v001 (realign-to-the-fixed-datum)
+Status: draft; freshness: fresh; review: none
+Recommended actions: accept the candidate; reject the candidate
+{
+  "metadata": {
+    "candidate_id": "realign-to-the-fixed-datum:prose_v001",
+    "artifact_type": "expression_scene_prose",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "candidate",
+    "source_scene": {
+      "artifact_id": "realign-to-the-fixed-datum",
+      "revision": 1,
+      "content_hash": "sha256:bd169980022134741fdbf6976ec6e2a8b6b0d98651427d3daee1b170c46a4863",
+      "path": "chapters\\09\\scenes\\realign-to-the-fixed-datum.yaml"
+    },
+    "transformation": {
+      "id": "realization.generate_expression",
+      "category": "generation",
+      "family": "knowledge_creation",
+      "version": 1
+    },
+    "executor": {
+      "kind": "host-agent",
+      "provider": null,
+      "model": null,
+      "configuration_hash": "sha256:dff5f201878dfa56c7487bd87b88b538f256d4d8bfaace84b5091ba298728d80"
+    },
+    "expression_constraints": {
+      "pov": "Davin",
+      "tense": "past",
+      "narrative_distance": "close",
+      "voice_id": null,
+      "target_effect": "Show the collar aligned to the fixed datum and preserve the distinction between adjustment and pressure-tested performance.",
+      "content_boundaries": []
+    },
+    "content_hash": "sha256:3dacb59aa9ca519af7a396672691b3ba867580f9a7923441c8cc0aa834a85e3e",
+    "generated_at": "2026-12-06T18:31:00.437988+00:00",
+    "accepted_at": null,
+    "accepted_by": null,
+    "accepted_revision": null,
+    "validation_findings": [],
+    "review_state": "none",
+    "metadata_revision": 1,
+    "review_history": [],
+    "realization_evidence": {},
+    "rejection": null,
+    "reviewed_source": null
+  },
+  "status": {
+    "candidate_id": "realign-to-the-fixed-datum:prose_v001",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "draft",
+    "review_state": "none",
+    "review_required": false,
+    "findings": [],
+    "recommended_actions": [
+      "accept the candidate",
+      "reject the candidate"
+    ]
+  }
+}

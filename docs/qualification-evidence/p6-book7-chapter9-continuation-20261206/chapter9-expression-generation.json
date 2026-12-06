@@ -1,0 +1,106 @@
+{
+  "source_head": "be552e69fc70e61ef42de361ac3aeb6031247631",
+  "executor_kind": "host-agent",
+  "provider_called": false,
+  "generations": [
+    {
+      "scene_id": "begin-the-correction-window",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/09/scenes/begin-the-correction-window.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter9-continuation-20261206\\scene-prose-inputs\\begin-the-correction-window.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Begin the single authorized collar realignment without widening access or touching other equipment.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/begin-the-correction-window.md",
+      "word_count": 205,
+      "stdout": {
+        "path": "chapter9-expression-begin-the-correction-window-generate.stdout.txt",
+        "bytes": 40,
+        "sha256": "7135a4a8bd0a8480da7c8cac984b134d7317165183fdcc34b93ac31d077bebe6"
+      },
+      "stderr": {
+        "path": "chapter9-expression-begin-the-correction-window-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "realign-to-the-fixed-datum",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/09/scenes/realign-to-the-fixed-datum.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter9-continuation-20261206\\scene-prose-inputs\\realign-to-the-fixed-datum.md",
+        "--pov",
+        "Davin",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Show the collar aligned to the fixed datum and preserve the distinction between adjustment and pressure-tested performance.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/realign-to-the-fixed-datum.md",
+      "word_count": 213,
+      "stdout": {
+        "path": "chapter9-expression-realign-to-the-fixed-datum-generate.stdout.txt",
+        "bytes": 39,
+        "sha256": "dc836954f7b2ef26b1aa2817eac0ef3d223e669a75d55413171ad405201e794a"
+      },
+      "stderr": {
+        "path": "chapter9-expression-realign-to-the-fixed-datum-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "close-without-testing",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/09/scenes/close-without-testing.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter9-continuation-20261206\\scene-prose-inputs\\close-without-testing.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Close the adjustment visit and state what was corrected without claiming an unobserved next-tide result.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/close-without-testing.md",
+      "word_count": 213,
+      "stdout": {
+        "path": "chapter9-expression-close-without-testing-generate.stdout.txt",
+        "bytes": 34,
+        "sha256": "4e873b9e15c35e39d87064da3b0a8857a001b0c814d9a07c8bf898d62207feba"
+      },
+      "stderr": {
+        "path": "chapter9-expression-close-without-testing-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

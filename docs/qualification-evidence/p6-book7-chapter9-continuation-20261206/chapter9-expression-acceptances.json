@@ -1,0 +1,74 @@
+{
+  "source_head": "be552e69fc70e61ef42de361ac3aeb6031247631",
+  "acceptances": [
+    {
+      "scene_id": "begin-the-correction-window",
+      "argv": [
+        "expression",
+        "accept",
+        "begin-the-correction-window:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter9-expression-begin-the-correction-window-accept.stdout.txt",
+        "bytes": 1567,
+        "sha256": "3f6f79e36997f5bfde8839e97cbc40c80b4ab402604a79218d32722323fc24fa"
+      },
+      "stderr": {
+        "path": "chapter9-expression-begin-the-correction-window-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "realign-to-the-fixed-datum",
+      "argv": [
+        "expression",
+        "accept",
+        "realign-to-the-fixed-datum:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter9-expression-realign-to-the-fixed-datum-accept.stdout.txt",
+        "bytes": 1589,
+        "sha256": "8a918e14a737b206c6c617405322e080e181edeb0fcedbe86307a2263fae79b3"
+      },
+      "stderr": {
+        "path": "chapter9-expression-realign-to-the-fixed-datum-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "close-without-testing",
+      "argv": [
+        "expression",
+        "accept",
+        "close-without-testing:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter9-expression-close-without-testing-accept.stdout.txt",
+        "bytes": 1554,
+        "sha256": "7773e2fea383ff684c6aabece08c8d1bab74d36fce16239094fa7ae525579d6a"
+      },
+      "stderr": {
+        "path": "chapter9-expression-close-without-testing-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

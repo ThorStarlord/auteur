@@ -1,0 +1,462 @@
+{
+  "artifact_id": "p6-book7-chapter9-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "be552e69fc70e61ef42de361ac3aeb6031247631",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/.auteur/state/artifacts/begin-the-correction-window.yaml",
+      "bytes": 1262,
+      "sha256": "25defc77795ada9a614616305d2315553498c8d1b7e6c9401ba59d96839a01c2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_09.yaml",
+      "bytes": 1879,
+      "sha256": "b56e8c02e860d54792fcd206120ead54455937d5ba6e46dd78fab18d0eb527d7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/.auteur/state/artifacts/close-without-testing.yaml",
+      "bytes": 1256,
+      "sha256": "539ebe1466c1f20c8360899aefc7492826d2be37346694a831bb8af060655026"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/.auteur/state/artifacts/realign-to-the-fixed-datum.yaml",
+      "bytes": 1261,
+      "sha256": "1b73e0fc51bd9098c0a45c078cdb38539613a829bf92ce33a812431619be8f44"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/begin-the-correction-window/000001.yaml",
+      "bytes": 1262,
+      "sha256": "25defc77795ada9a614616305d2315553498c8d1b7e6c9401ba59d96839a01c2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_09/000001.yaml",
+      "bytes": 1879,
+      "sha256": "b56e8c02e860d54792fcd206120ead54455937d5ba6e46dd78fab18d0eb527d7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/close-without-testing/000001.yaml",
+      "bytes": 1256,
+      "sha256": "539ebe1466c1f20c8360899aefc7492826d2be37346694a831bb8af060655026"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/realign-to-the-fixed-datum/000001.yaml",
+      "bytes": 1261,
+      "sha256": "1b73e0fc51bd9098c0a45c078cdb38539613a829bf92ce33a812431619be8f44"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/book/expression/book_v009.md",
+      "bytes": 61023,
+      "sha256": "0e46698dbefd470f532bd8d574233ef1e274d9d9ed48f6ecedafc6cc91974a56"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/book/expression/book_v009.yaml",
+      "bytes": 2202,
+      "sha256": "a2767e82348c49f17dc97a73f73fed41cc021e57e05ef0ffda8f624ff25e8551"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 155,
+      "sha256": "b40fd4a79b3f9ea87afe275a751a35dd3a24e049715fc66d29dc402dec8049c9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/expression/accepted.yaml",
+      "bytes": 2219,
+      "sha256": "df6eeade2ae71d873d8db51328734edb67b650091f36f1ba997362356385a7d8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/expression/chapter_v001.md",
+      "bytes": 4146,
+      "sha256": "1bf5d51cebbcf3f6d46bc5a122bef0bc5e14ae4135d61044fec22e8f809f032b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/expression/chapter_v001.yaml",
+      "bytes": 2219,
+      "sha256": "df6eeade2ae71d873d8db51328734edb67b650091f36f1ba997362356385a7d8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/outline.yaml",
+      "bytes": 5673,
+      "sha256": "688a2c69bee78404fcefc77f87d934a81d31b4a09f9fe11371fb964df20151c7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/scenes/begin-the-correction-window/accepted.yaml",
+      "bytes": 1307,
+      "sha256": "78aa62940d61ac79b67b519675684c17238697ebbb3bf00b316fa7b8b29944a6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/scenes/begin-the-correction-window/prose_v001.md",
+      "bytes": 1238,
+      "sha256": "8e5d46d55656dfb91f7d8693164ed4452454c4eb823bcfe977a078b9b98236a0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/scenes/begin-the-correction-window/prose_v001.yaml",
+      "bytes": 1307,
+      "sha256": "78aa62940d61ac79b67b519675684c17238697ebbb3bf00b316fa7b8b29944a6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/scenes/begin-the-correction-window.yaml",
+      "bytes": 1182,
+      "sha256": "148e0eb7ee13df9713635ed225c9bea53ce87ab1019d9c81e3424e365bac9f40"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/scenes/close-without-testing/accepted.yaml",
+      "bytes": 1294,
+      "sha256": "de129e174701d7a5c86a221360e0ad991fa4812550dd8675604f7e68f75d8603"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/scenes/close-without-testing/prose_v001.md",
+      "bytes": 1232,
+      "sha256": "066944022ed54483ce830b2c1fbc13db6a4be20ebb53b6ce194815844849691d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/scenes/close-without-testing/prose_v001.yaml",
+      "bytes": 1294,
+      "sha256": "de129e174701d7a5c86a221360e0ad991fa4812550dd8675604f7e68f75d8603"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/scenes/close-without-testing.yaml",
+      "bytes": 1282,
+      "sha256": "5f77bc5855d192d23a89016eab08f6e285160900e1a57f828c8412656ee6bff4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/scenes/realign-to-the-fixed-datum/accepted.yaml",
+      "bytes": 1329,
+      "sha256": "f26d31aeae5e15d2f769e39a4c249d186046554073523f106dcce52794c631e9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/scenes/realign-to-the-fixed-datum/prose_v001.md",
+      "bytes": 1278,
+      "sha256": "9efa6d2f5f9e1410bf45ca9b4e11ac858d173d52acb6e94149480e65b69f833e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/scenes/realign-to-the-fixed-datum/prose_v001.yaml",
+      "bytes": 1329,
+      "sha256": "f26d31aeae5e15d2f769e39a4c249d186046554073523f106dcce52794c631e9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/chapters/09/scenes/realign-to-the-fixed-datum.yaml",
+      "bytes": 1259,
+      "sha256": "4c200cc166b9f207bc356e92c0ee3d37adca76e8c0108b94a58f83c1450c0451"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/working/host-agent/chapter-09/begin-the-correction-window.txt",
+      "bytes": 1238,
+      "sha256": "8e5d46d55656dfb91f7d8693164ed4452454c4eb823bcfe977a078b9b98236a0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/working/host-agent/chapter-09/close-without-testing.txt",
+      "bytes": 1232,
+      "sha256": "066944022ed54483ce830b2c1fbc13db6a4be20ebb53b6ce194815844849691d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project/working/host-agent/chapter-09/realign-to-the-fixed-datum.txt",
+      "bytes": 1278,
+      "sha256": "9efa6d2f5f9e1410bf45ca9b4e11ac858d173d52acb6e94149480e65b69f833e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "2b6b2eddac3c27b04908da14a4eaaf908235dfe35d9cd798b9a8ca490675a8b9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-book-expression-inspect.stdout.txt",
+      "bytes": 5551,
+      "sha256": "895dccca8a97c04c9b991453e764f870b84bbd9ad8437d0ef5316acd10e7d1d4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-book-status-workflow.json",
+      "bytes": 6741,
+      "sha256": "b80da402536a239a442393b639ca8424f01316ee5c4171497517e00e54576fd8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-chapter-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-chapter-expression-accept.stdout.txt",
+      "bytes": 2769,
+      "sha256": "0451224d07a8a75b61d5335a48869bbf0a1c19530a17d0ea1c9ab03822a97e1b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "392ab66a32183a066963f6c74e277b7072676c40105aa2d25fd4cae2196b7e63"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-chapter-expression-inspect.stdout.txt",
+      "bytes": 3089,
+      "sha256": "f3c03d2d8d43999e2ba9d4b42dfe2ad2e71a2e1e9a8544c60c42aacebefd2b76"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-acceptances.json",
+      "bytes": 2308,
+      "sha256": "495c78ec91f7b553f434855db4952c13c8caecc9a297c5b08c4beabd74029898"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-begin-the-correction-window-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-begin-the-correction-window-accept.stdout.txt",
+      "bytes": 1567,
+      "sha256": "3f6f79e36997f5bfde8839e97cbc40c80b4ab402604a79218d32722323fc24fa"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-begin-the-correction-window-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-begin-the-correction-window-generate.stdout.txt",
+      "bytes": 40,
+      "sha256": "7135a4a8bd0a8480da7c8cac984b134d7317165183fdcc34b93ac31d077bebe6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-begin-the-correction-window-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-begin-the-correction-window-inspect.stdout.txt",
+      "bytes": 2156,
+      "sha256": "0750d2f4d64553f5aeb891eac040d3e2e70bccb165f4f4861da90015588509b9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-close-without-testing-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-close-without-testing-accept.stdout.txt",
+      "bytes": 1554,
+      "sha256": "7773e2fea383ff684c6aabece08c8d1bab74d36fce16239094fa7ae525579d6a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-close-without-testing-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-close-without-testing-generate.stdout.txt",
+      "bytes": 34,
+      "sha256": "4e873b9e15c35e39d87064da3b0a8857a001b0c814d9a07c8bf898d62207feba"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-close-without-testing-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-close-without-testing-inspect.stdout.txt",
+      "bytes": 2125,
+      "sha256": "746157fbd687c213bd9b0110343df002b5253ef552562f48d25dd0f6259f4e1c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-generation.json",
+      "bytes": 4079,
+      "sha256": "59a2bdeb0f391d388b145ffaefb7d99e49b734dfebe5286f2a3e9ba7a375436a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-inspections.json",
+      "bytes": 2551,
+      "sha256": "9d56ecc62abd13bbfb73e17af71ba816542b879be741fa29b8223464992a6bf2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-realign-to-the-fixed-datum-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-realign-to-the-fixed-datum-accept.stdout.txt",
+      "bytes": 1589,
+      "sha256": "8a918e14a737b206c6c617405322e080e181edeb0fcedbe86307a2263fae79b3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-realign-to-the-fixed-datum-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-realign-to-the-fixed-datum-generate.stdout.txt",
+      "bytes": 39,
+      "sha256": "dc836954f7b2ef26b1aa2817eac0ef3d223e669a75d55413171ad405201e794a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-realign-to-the-fixed-datum-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-expression-realign-to-the-fixed-datum-inspect.stdout.txt",
+      "bytes": 2175,
+      "sha256": "bfb99994f82d4f9fe389a40a16bc85fb007221e7df2cda323ccd340df3b2d977"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-outline-acceptance.json",
+      "bytes": 1264,
+      "sha256": "bfd2c1010684de4eca20226de07ce64985da857599a964a5e41fa0e9dece021c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "a5a2117253125fbd0f7f5d4b0e2d11387593298cc00bb422fba4f61563153ea0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-plan-render.json",
+      "bytes": 955,
+      "sha256": "b7c6292137bd720649d71b6baedfd8cfbf3fc2080dd02ffb6b927b087de1973c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-plan-render.stdout.txt",
+      "bytes": 16378,
+      "sha256": "ede08f65c2d1be2b77c5832c53fcab6c6b44018cf043b5a9de055cbf816248bd"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-postaccept-state-check.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-postaccept-state-check.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-preacceptance-checks.json",
+      "bytes": 1432,
+      "sha256": "b55a5747ecf22c59200c3864edae8f25f5c7973a7e706c61d4d45a4165d96956"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-scene-acceptances.json",
+      "bytes": 2164,
+      "sha256": "3284ab888330b9626c443c18ecfbf18720ac37f7b76e67edc1c629e9725f429a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-scene-begin-the-correction-window-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-scene-begin-the-correction-window-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-scene-close-without-testing-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-scene-close-without-testing-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-scene-realign-to-the-fixed-datum-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-scene-realign-to-the-fixed-datum-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-state-check.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-state-check.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-status.stdout.txt",
+      "bytes": 3804,
+      "sha256": "7a1b059be4d509baa869e2e63eb7de94be692bc160e140b1040d25b2c2e48242"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/chapter9-workflow-next.stdout.txt",
+      "bytes": 781,
+      "sha256": "d5a5d7bb4f1a61533b7791c1af3d69b524fc0c61a2d5ab700e0396508b1a392c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/journey.json",
+      "bytes": 12008,
+      "sha256": "25c8eeb348556b7699b468c21d7fb456e874f10a1e93bd8168cfc66b2e69134c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json",
+      "bytes": 8080,
+      "sha256": "35d99be4ae5c4c8bf00df4a8f6626cb2018b537a2abac633bf62ae4f4a65b838"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/scene-prose-inputs/begin-the-correction-window.md",
+      "bytes": 1238,
+      "sha256": "8e5d46d55656dfb91f7d8693164ed4452454c4eb823bcfe977a078b9b98236a0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/scene-prose-inputs/close-without-testing.md",
+      "bytes": 1232,
+      "sha256": "066944022ed54483ce830b2c1fbc13db6a4be20ebb53b6ce194815844849691d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/scene-prose-inputs/realign-to-the-fixed-datum.md",
+      "bytes": 1278,
+      "sha256": "9efa6d2f5f9e1410bf45ca9b4e11ac858d173d52acb6e94149480e65b69f833e"
+    }
+  ]
+}

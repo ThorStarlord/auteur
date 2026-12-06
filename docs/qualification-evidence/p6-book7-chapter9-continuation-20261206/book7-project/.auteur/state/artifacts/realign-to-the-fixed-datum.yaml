@@ -1,0 +1,43 @@
+artifact_id: realign-to-the-fixed-datum
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:bd169980022134741fdbf6976ec6e2a8b6b0d98651427d3daee1b170c46a4863
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_09
+  projected_hash: sha256:f0f0f35ca37db9d825ef55c1062147afef231f57b7da39cdf07d1788119784f5
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_09
+  revision: null
+- artifact_id: chapter_09
+  artifact_type: chapter_outline
+  path: chapters\09\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:146c146779da4a5b8f0a52742a8a1b9ceb8fb55707838ccd62456820a3efb09a
+  full_content_hash: sha256:146c146779da4a5b8f0a52742a8a1b9ceb8fb55707838ccd62456820a3efb09a
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

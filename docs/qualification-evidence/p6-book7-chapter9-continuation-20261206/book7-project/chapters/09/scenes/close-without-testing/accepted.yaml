@@ -1,0 +1,40 @@
+candidate_id: close-without-testing:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: close-without-testing
+  revision: 1
+  content_hash: sha256:2eee72d54b6e5d50ad96035420f866c404abc3e0e89a87bbdc590854c7a157a6
+  path: chapters\09\scenes\close-without-testing.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:1d471454e883695fcc093323f6892d59e894c2c7b48b6d79a66e16f172a7f2b9
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Close the adjustment visit and state what was corrected without claiming
+    an unobserved next-tide result.
+  content_boundaries: []
+content_hash: sha256:a74d5b5fcebec7ad189fcd81dbca69ff8c30d9340d1364171b4c4b2b998ed8c0
+generated_at: '2026-12-06T18:31:02.793616+00:00'
+accepted_at: '2026-12-06T18:31:34.234033+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

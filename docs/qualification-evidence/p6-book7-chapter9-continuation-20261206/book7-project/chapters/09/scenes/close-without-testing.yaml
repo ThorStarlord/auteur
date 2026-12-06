@@ -1,0 +1,22 @@
+id: close-without-testing
+chapter_id: chapter_09
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor flood gate, north service platform
+goal: Close the authorized visit with an accurate account of what changed and what remains untested.
+opposition: The neighbors need a useful answer before the next tide, but the grant does not authorize operation or load testing.
+turn: The inspector records the collar's new position and closes the one-visit window.
+decision: Mara shares the completed realignment as a correction, not as proof that the gate will hold under pressure.
+outcome: The fixed-datum setting is recorded; next-tide performance and any further access remain open.
+knowledge:
+- The inspector completed one collar realignment under the new grant.
+- No gate operation or pressure test occurred.
+- The repair's performance under tide pressure remains unverified.
+- Future visits require a separate current authorization.
+emotional_changes:
+- 'Mara: eager to offer the neighbors a finished repair -> willing to share a completed adjustment with its remaining uncertainty visible'
+arc_realizations:
+- Mara states what was corrected without claiming unobserved performance.
+- Davin closes the record at the end of the authorized interval.

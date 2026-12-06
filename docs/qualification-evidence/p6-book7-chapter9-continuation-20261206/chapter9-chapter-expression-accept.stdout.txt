@@ -1,0 +1,78 @@
+{
+  "artifact_id": "chapter_09:expression_v001",
+  "artifact_type": "expression_chapter",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "derived",
+  "review_state": "none",
+  "source_chapter": {
+    "artifact_id": "chapter_09",
+    "revision": 1,
+    "content_hash": "sha256:146c146779da4a5b8f0a52742a8a1b9ceb8fb55707838ccd62456820a3efb09a"
+  },
+  "source_scenes": [
+    {
+      "scene_id": "begin-the-correction-window",
+      "expression_candidate_id": "begin-the-correction-window:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:91dcdbe063edb60246dbf04c4a92ebd7c57c9d3cdd521acd079db5065d5b6a63",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:af6faca1cca529033862b9ece82e656c368a9ef2ccd5f16b622c4bdb7ba79862",
+      "freshness": "fresh",
+      "review_state": "none"
+    },
+    {
+      "scene_id": "realign-to-the-fixed-datum",
+      "expression_candidate_id": "realign-to-the-fixed-datum:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:3dacb59aa9ca519af7a396672691b3ba867580f9a7923441c8cc0aa834a85e3e",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:bd169980022134741fdbf6976ec6e2a8b6b0d98651427d3daee1b170c46a4863",
+      "freshness": "fresh",
+      "review_state": "none"
+    },
+    {
+      "scene_id": "close-without-testing",
+      "expression_candidate_id": "close-without-testing:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:a74d5b5fcebec7ad189fcd81dbca69ff8c30d9340d1364171b4c4b2b998ed8c0",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:2eee72d54b6e5d50ad96035420f866c404abc3e0e89a87bbdc590854c7a157a6",
+      "freshness": "fresh",
+      "review_state": "none"
+    }
+  ],
+  "transitions": [],
+  "transition_source_hash": null,
+  "source_order": [
+    "begin-the-correction-window",
+    "realign-to-the-fixed-datum",
+    "close-without-testing"
+  ],
+  "section_map": [
+    {
+      "section_id": "begin-the-correction-window",
+      "kind": "scene",
+      "expression_revision": 1
+    },
+    {
+      "section_id": "realign-to-the-fixed-datum",
+      "kind": "scene",
+      "expression_revision": 1
+    },
+    {
+      "section_id": "close-without-testing",
+      "kind": "scene",
+      "expression_revision": 1
+    }
+  ],
+  "content_hash": "sha256:644fc78a5c2a15a3aabdea88a5b70e85378203854f59c673dffc23f70e6a5de8",
+  "transformation": {
+    "id": "expression.compose_chapter",
+    "version": 1,
+    "executor": "deterministic"
+  },
+  "validation_findings": [],
+  "accepted_at": "2026-12-06T18:32:07.494209+00:00",
+  "accepted_by": "delegated-simulated-author"
+}
