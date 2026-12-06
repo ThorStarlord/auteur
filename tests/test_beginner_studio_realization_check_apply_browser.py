@@ -144,12 +144,16 @@ def test_late_check_response_is_ignored_after_a_save(tmp_path, browser):
         _open_review(page, server)
 
         def delayed_check(route):
+            # Evaluate the check while the working state is still ready, hold the
+            # already-computed response, let the browser save change the state, then
+            # deliver the now-late success response.
+            held = route.fetch()
             time.sleep(1.5)
-            route.continue_()
+            route.fulfill(response=held)
 
         page.route("**/realization/check", delayed_check)
         # The browser executes this timer while Playwright is blocked in the route
-        # handler, so the save completes before the delayed check response lands.
+        # handler, so the save completes before the held check response is fulfilled.
         page.evaluate(
             """() => setTimeout(() => {
                 const text = document.querySelector('#vision-text');
@@ -162,7 +166,7 @@ def test_late_check_response_is_ignored_after_a_save(tmp_path, browser):
             "document.querySelector('#status').textContent.includes('saved locally')"
         )
         page.wait_for_timeout(2200)
-        assert "still satisfied" not in page.locator("#realization-check-result").inner_text()
+        assert page.locator("#realization-check-result").inner_text() == ""
 
         page.unroute("**/realization/check")
         with page.expect_response(

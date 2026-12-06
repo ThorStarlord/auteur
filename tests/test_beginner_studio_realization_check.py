@@ -106,6 +106,8 @@ def test_check_ready_is_advisory_and_writes_nothing(tmp_path):
     assert result["errors"] == []
     assert result["checked_at"]
     assert len(result["state"]["state_token"]) == 64
+    assert result["state"]["current_source_sha256"]
+    assert result["state"]["current_candidate_sha256"]
     assert "Applying re-validates authoritatively" in result["advisory"]
     assert result["unassessed"]
     lowered = (result["advisory"] + " " + " ".join(result["unassessed"])).lower()
@@ -125,9 +127,10 @@ def test_check_no_review_superseded_and_baseline_changed(tmp_path):
     first = prepare_realization(fresh, ["growth"])
     complete_realization(fresh, _respond(first, _candidate()))
     pending = prepare_realization(fresh, ["growth"], "Revise before completion.")
-    assert _codes(check_realization_application(
-        fresh, pending["request"]["request_sha256"]
-    )) == ["NO_REVIEW"]
+    no_review = check_realization_application(fresh, pending["request"]["request_sha256"])
+    assert _codes(no_review) == ["NO_REVIEW"]
+    assert "refused" in no_review["advisory"].lower()
+    assert "still satisfies" not in no_review["advisory"].lower()
 
     applied_store, applied = _ready(tmp_path / "applied")
     apply_realization_review(applied_store, applied["review"]["request_sha256"])
@@ -138,6 +141,9 @@ def test_check_no_review_superseded_and_baseline_changed(tmp_path):
 
 def test_check_source_stale_names_changed_sources(tmp_path):
     store, review = _ready(tmp_path)
+    sha = review["review"]["request_sha256"]
+    ready = check_realization_application(store, sha)
+    assert ready["ok"] is True
     vision = next(item for item in store.load().items if item.id == "story-vision")
     store.apply(
         "update-item", expected_revision=store.load().revision,
@@ -145,10 +151,14 @@ def test_check_source_stale_names_changed_sources(tmp_path):
             update={"content": vision.content + " Revised."}
         ).model_dump(mode="json")},
     )
-    result = check_realization_application(store, review["review"]["request_sha256"])
+    result = check_realization_application(store, sha)
     assert result["ok"] is False and result["status"] == "source_stale"
     assert _codes(result) == ["SOURCE_STALE"]
     assert result["changed_sources"]
+    assert "still satisfies" not in result["advisory"].lower()
+    assert "refused" in result["advisory"].lower()
+    assert "no application guarantee" in result["advisory"].lower()
+    assert result["state"]["state_token"] != ready["state"]["state_token"]
     assert "redo the request" in result["errors"][0]["hint"].lower()
 
 

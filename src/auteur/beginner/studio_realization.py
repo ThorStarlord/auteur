@@ -864,6 +864,10 @@ _CHECK_ADVISORY = (
     "checks against the current working state at {checked_at}. Applying re-validates "
     "authoritatively and can still refuse."
 )
+_CHECK_REFUSAL_ADVISORY = (
+    "The check refused the stored revision ({status}) at {checked_at}; it established "
+    "no application guarantee. Applying re-validates authoritatively and can still refuse."
+)
 _CHECK_UNASSESSED = [
     "Concurrent working-state changes after this check are not covered; apply re-reads "
     "the stored review and re-checks under its own lock.",
@@ -872,13 +876,19 @@ _CHECK_UNASSESSED = [
 ]
 
 
-def _application_state_token(current: dict | None, review: dict | None) -> str:
+def _application_state_token(
+    current: dict | None, review: dict | None, checked_source_sha256: str | None = None
+) -> str:
     payload = {
         "current_request_sha256": current.get("request_sha256") if current else None,
+        "current_source_sha256": current.get("source_sha256") if current else None,
+        "checked_source_sha256": checked_source_sha256,
         "review_source_sha256": review.get("source_sha256") if review else None,
     }
+    if current and isinstance(current.get("candidate"), dict):
+        payload["current_candidate_sha256"] = _digest(current["candidate"])
     if review and isinstance(review.get("candidate"), dict):
-        payload["candidate_sha256"] = _digest(review["candidate"])
+        payload["review_candidate_sha256"] = _digest(review["candidate"])
     return _digest(payload)
 
 
@@ -896,11 +906,36 @@ def _application_result(
         "unassessed": list(_CHECK_UNASSESSED),
         "state": {
             "current_request_sha256": current.get("request_sha256") if current else None,
+            "current_source_sha256": current.get("source_sha256") if current else None,
+            "current_candidate_sha256": (
+                _digest(current["candidate"])
+                if current and isinstance(current.get("candidate"), dict) else None
+            ),
+            "checked_source_sha256": None,
             "review_prior_request_sha256": review.get("prior_request_sha256") if review else None,
             "review_source_sha256": review.get("source_sha256") if review else None,
             "state_token": _application_state_token(current, review),
         },
     }
+
+
+def _refuse(
+    result: dict,
+    status: str,
+    code: str,
+    message: str,
+    hint: str,
+    *,
+    changed_sources: list[str] | None = None,
+) -> dict:
+    result["status"] = status
+    result["advisory"] = _CHECK_REFUSAL_ADVISORY.format(
+        status=status, checked_at=result["checked_at"]
+    )
+    result["errors"] = [{"code": code, "message": message, "hint": hint}]
+    if changed_sources:
+        result["changed_sources"] = changed_sources
+    return result
 
 
 def check_realization_application(store: CanvasStore, request_sha256: str) -> dict:
@@ -917,13 +952,11 @@ def check_realization_application(store: CanvasStore, request_sha256: str) -> di
     current = _current(store)
     result = _application_result(request_sha256, current, None)
     if not pointer or pointer.get("request_sha256") != request_sha256:
-        result["status"] = "superseded"
-        result["errors"] = [{
-            "code": "SUPERSEDED",
-            "message": "a newer realization request superseded this review",
-            "hint": "Refresh or reload the working canvas to see the current review.",
-        }]
-        return result
+        return _refuse(
+            result, "superseded", "SUPERSEDED",
+            "a newer realization request superseded this review",
+            "Refresh or reload the working canvas to see the current review.",
+        )
 
     review = _read(_root(store) / "requests" / request_sha256 / "review.json")
     result = _application_result(request_sha256, current, review)
@@ -932,25 +965,36 @@ def check_realization_application(store: CanvasStore, request_sha256: str) -> di
             result["ok"] = True
             result["status"] = "already_applied"
             return result
-        result["status"] = "no_review"
-        result["errors"] = [{
-            "code": "NO_REVIEW",
-            "message": "no completed realization revision to apply",
-            "hint": "Submit the first realization through the coding agent before applying.",
-        }]
-        return result
+        return _refuse(
+            result, "no_review", "NO_REVIEW",
+            "no completed realization revision to apply",
+            "Submit the first realization through the coding agent before applying.",
+        )
 
     if not current or current.get("request_sha256") != review.get("prior_request_sha256"):
-        result["status"] = "baseline_changed"
-        result["errors"] = [{
-            "code": "BASELINE_CHANGED",
-            "message": "realization baseline changed; review again",
-            "hint": "Prepare the revision again against the current working realization.",
-        }]
-        return result
+        return _refuse(
+            result, "baseline_changed", "BASELINE_CHANGED",
+            "realization baseline changed; review again",
+            "Prepare the revision again against the current working realization.",
+        )
 
     request = load_host_agent_request(_root(store) / "requests" / request_sha256 / "request.json")
     source = json.loads(request.user)["source"]
+    live_source_sha256 = None
+    try:
+        live_source = _source_snapshot(
+            store, source["focus_ids"], current["candidate"],
+            source_format=_source_format(source),
+            anchors=source.get("creative_anchors"),
+            creative_context=source.get("creative_context"),
+        )
+        live_source_sha256 = _digest(live_source)
+        result["state"]["checked_source_sha256"] = live_source_sha256
+        result["state"]["state_token"] = _application_state_token(
+            current, review, live_source_sha256
+        )
+    except (ValueError, KeyError, OSError):
+        pass
     try:
         if request.settings.get("freshness_format") == 3:
             changed = _dependencies_changed(store, request.settings, source, current["candidate"])
@@ -964,35 +1008,31 @@ def check_realization_application(store: CanvasStore, request_sha256: str) -> di
     except (ValueError, KeyError, OSError):
         changed = ["source_unavailable"]
     if changed:
-        result["status"] = "source_stale"
-        result["errors"] = [{
-            "code": "SOURCE_STALE",
-            "message": "architecture or working source changed; review again",
-            "hint": "Prepare a new revision or ask the coding agent to redo the request.",
-        }]
-        result["changed_sources"] = changed
-        return result
+        return _refuse(
+            result, "source_stale", "SOURCE_STALE",
+            "architecture or working source changed; review again",
+            "Prepare a new revision or ask the coding agent to redo the request.",
+            changed_sources=changed,
+        )
 
     model = ContextualRealizationCandidate if "creative_context" in source else RealizationCandidate
     try:
         proposal = model.model_validate(review["candidate"])
     except (ValidationError, ValueError, TypeError) as exc:
-        result["status"] = "candidate_invalid"
-        result["errors"] = [{
-            "code": "CANDIDATE_INVALID",
-            "message": "the stored proposal violates the contract: " + str(exc),
-            "hint": "Give these errors to the coding agent and resubmit the revision.",
-        }]
-        return result
+        return _refuse(
+            result, "candidate_invalid", "CANDIDATE_INVALID",
+            "the stored proposal violates the contract: " + str(exc),
+            "Give these errors to the coding agent and resubmit the revision.",
+        )
     errors = _reference_errors(proposal, source)
     if errors:
-        result["status"] = "candidate_invalid"
-        result["errors"] = [{
-            "code": "CANDIDATE_INVALID",
-            "message": "the stored proposal violates the contract",
-            "hint": "Give these errors to the coding agent and resubmit the revision.",
-        }, *errors]
-        return result
+        refused = _refuse(
+            result, "candidate_invalid", "CANDIDATE_INVALID",
+            "the stored proposal violates the contract",
+            "Give these errors to the coding agent and resubmit the revision.",
+        )
+        refused["errors"].extend(errors)
+        return refused
     result["ok"] = True
     result["status"] = "ready"
     return result
