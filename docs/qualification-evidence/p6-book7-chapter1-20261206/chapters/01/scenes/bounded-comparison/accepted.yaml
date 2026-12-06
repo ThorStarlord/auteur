@@ -1,0 +1,39 @@
+candidate_id: bounded-comparison:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: bounded-comparison
+  revision: 1
+  content_hash: sha256:98440e1eb9036ed5b3946edb37a62fb293fa4cee71c45a7dc964de39f6e65989
+  path: chapters\01\scenes\bounded-comparison.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex host agent
+  model: GPT-6
+  configuration_hash: sha256:48792c23bea90fb98f4a6091f7f441587379570a1484bbc1a49a795f995ccb64
+expression_constraints:
+  pov: close third person
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:ba82999955edabeb14a2328429c07302b8e24399d1efdcf5c2ab321c6e395e7c
+generated_at: '2026-12-06T14:57:09.924998+00:00'
+accepted_at: '2026-12-06T14:57:45.961122+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

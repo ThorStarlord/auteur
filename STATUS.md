@@ -1,14 +1,14 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-06 (M0/P1 closed; C9/P6 Books 3-6 exercised; C11 Studio Realization Check/Apply and Series journeys; Book reconciliation no-change path repaired; M6 remains open)
+**Last reconciled:** 2026-12-06 (M0/P1 closed; C9/P6 Books 3-7 exercised; Book 7 Chapters 1-2 accepted; workflow now routes planned Chapter continuation; M6 remains open)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `0e0cf1148d7e0a0c815a61185154c8a86ab4eee2` (PR #697 merge; current development baseline, not release qualification)
+**Main reviewed for this reconciliation:** `005e8edc132a70408d1cb81759a9ca1e3c50072a` (PR #698 merge; current development baseline, not release qualification)
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
 Short operational handoff only; history belongs in Git, PRs, issues, qualification, and evidence records. Read [MISSION.md](MISSION.md), [docs/narrative-architecture.md](docs/narrative-architecture.md), and [docs/product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
 
-## 2026-12-05 Product convergence — operational checkpoint
+## 2026-12-06 Product convergence — operational checkpoint
 
 The owner endorsed the integrated narrative atelier as the intended development destination, with the bounded [1.0 Support Scope](docs/1.0-scope.md) as an intermediate milestone. The [Integrated Product Construction and Convergence Roadmap](docs/product/auteur-product-convergence-roadmap.md) maps the existing Mission/PRD to twelve bounded functional completion obligations, cumulative product states and a coordinated execution program. It is a development planning contract, not a change to the Mission, 1.0 release promise, architecture, existing acceptance owners or current qualification status.
 
@@ -74,7 +74,15 @@ This advances C9/P6 with a substantive later-Book chain grounded in accepted his
 
 **C11/P3 - Realization Check, Apply, and resume exercised:** on a disposable Studio project, an agent-produced whole-story Realization candidate went through the served HostAgentResponse fallback, Check, a source-bound natural-language revision with a visible review diff, Apply, and a fresh cp1252 process. The owner restored the updated candidate as `ready`; no Story Identity or Blueprint was written. The full request hashes, applied content, CLI behavior, project snapshot and test slice are retained in [C11 Studio journey evidence](docs/qualification-evidence/c11-studio-story-vision-journey-20261205/journey.json). This is one coding-agent-run path and does not establish human usability or C11/M2 completion.
 
-**Next selected responsibility - complete the current #698 integration, then advance P7:** finish exact-head validation of the retargeted main-based PR #698, preserve the Book 6 evidence and claim limits, and integrate when live requirements permit. Then reconcile C1-C12 against that one current development baseline and select the smallest remaining essential product journey; M6, human usability, and release qualification remain separate claims.
+**M0/P1 - native execution integrated:** PR #698 merged as `005e8edc132a70408d1cb81759a9ca1e3c50072a`. Issue #673 is closed. Its source-identified Python/Node/served-browser evidence is recorded above; this closes the named native-execution responsibility, not full application qualification.
+
+**P6/C9 - Book 7 continued through the Chapter and Book owners; milestone remains open:** On a disposable copy, the accepted whole-story Blueprint's 25-Chapter plan routed from Chapter 1 to Chapter 2 after the workflow-stage detector fix. Chapter 2's outline passed `cartographer validate`, then the outline and three Scene Realizations were accepted through the existing state owner. Three fresh Scene prose candidates were accepted through the Expression owner, followed by accepted Chapter Expression `chapter_02:expression_v001`. The Book owner recomposed the two accepted Chapters as `book_01:expression_v002`; it is fresh and proposed. The actual workflow now routes to Chapter 3. No Book acceptance, completion, export, or Series import occurred. Exact snapshots, hashes, CLI outputs, provenance and limits are in [P6 Book 7 continuation evidence](docs/qualification-evidence/p6-book7-chapter2-continuation-20261206/journey.json). This is one agent-authored continuation, not C9/M5 or M6 qualification.
+
+**Book continuation defects repaired on the current candidate:** workflow previously treated any accepted Chapter as a complete Book-writing stage and recommended reconciliation with a placeholder manuscript. For projects with a planned Chapter count, it now routes to the first unaccepted Chapter and defers reconciliation warnings until all planned Chapters have accepted Expressions. `state check` also no longer crashes when its report is printed to a CP1252 console. A disposable Book 7 `state check` returned 0 errors, 9 warnings, and 3 information findings. The focused changed-boundary matrix passed 334 tests; one failure known on exact base `005e8edc132a70408d1cb81759a9ca1e3c50072a` was excluded after its baseline reproduction. Ruff passed on 14 changed Python files with the existing E701/E702 exclusions; `git diff --check` passed. Windows pytest emitted a temp-pointer cleanup PermissionError after its exit code 0. No full L3 or release qualification was run.
+
+**Current code candidate:** `2697905cfbedb42f067b2864fca9d979977391ab` on `codex/series-book7-20261206`, based on `005e8edc132a70408d1cb81759a9ca1e3c50072a`. C1-C12 have not been jointly reconciled on this candidate; M6, human usability, full L3 regression, and release qualification remain open.
+
+**Next selected responsibility - continue Book 7 through Chapter 3:** use the accepted Direction and current Chapter 3 planning handoff, then carry the Chapter through the existing outline, Scene, Expression and Book owners. Preserve Book-level acceptance and Series import for the appropriate author decision and current sources. After this candidate is integrated, continue the next essential C1-C12 gap; do not treat the work package or PR as mission completion.
 
 ## 2026-11-13 Working Book Architecture — targeted strategic reconciliation
 

@@ -1,0 +1,56 @@
+artifact_id: limits-on-the-notice
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:0cdf79e8634e27e424ff6217bc405f50c5bed96e382d40b759a02d8131556632
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_02
+  projected_hash: sha256:5f728795d3d280251f6fb8936f478b09aa6bc15231b223c153caca736338b687
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_02
+  revision: null
+- artifact_id: chapter_02
+  artifact_type: chapter_outline
+  path: chapters\02\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:4f77d51b61e6f403984146f863602ef1a5eb77c5eb5ac8e89e5003b9d3861681
+  full_content_hash: sha256:4f77d51b61e6f403984146f863602ef1a5eb77c5eb5ac8e89e5003b9d3861681
+  fields: []
+  revision: 1
+- artifact_id: preserve-the-setting
+  artifact_type: scene_realization
+  path: chapters\02\scenes\preserve-the-setting.yaml
+  kind: state_order
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:739286bf3425442dbe45cd2618d1a2cf68572c2d3a032c1450694939bf16d141
+  full_content_hash: sha256:739286bf3425442dbe45cd2618d1a2cf68572c2d3a032c1450694939bf16d141
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

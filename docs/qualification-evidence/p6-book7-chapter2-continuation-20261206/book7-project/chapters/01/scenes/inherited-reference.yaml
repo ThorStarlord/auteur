@@ -1,0 +1,24 @@
+id: inherited-reference
+chapter_id: chapter_01
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor maintenance office
+goal: Determine whether the copied maintenance mark identifies the gate?s fixed datum.
+opposition: The notes preserve a setting but do not identify the copied mark?s reference;
+  the bracket can move relative to the fixed datum.
+turn: Davin distinguishes the recorded setting from the mark used to reach it, leaving
+  the actual reference unestablished.
+decision: Mara leaves the repair decision open and records that the current reference
+  is uncertain.
+outcome: The setting remains evidence of prior use, while its reference, the mechanical
+  cause, and responsibility remain unproved.
+knowledge:
+- The maintenance note records a stop setting and a copied paint mark.
+- The note does not identify whether the mark refers to the gate?s fixed datum.
+- The replaceable bracket is not itself the fixed datum.
+emotional_changes:
+- initial confidence in the note -> cautious uncertainty
+arc_realizations:
+- Mara keeps the repair decision open until the reference can be checked.

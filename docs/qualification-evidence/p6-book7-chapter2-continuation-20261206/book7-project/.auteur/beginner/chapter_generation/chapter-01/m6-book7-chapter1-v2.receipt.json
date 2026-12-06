@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "command_id": "m6-book7-chapter1-v2",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-m6-book7-chapter1-v2",
+  "source_fingerprint": "55ae2807a44900795686683f2f034b2de7bfb9bf50905770614df3ff23eac8ad",
+  "request_id": "chapter-01-m6-book7-chapter1-v2:c69fe82b154cedaa",
+  "request_sha256": "c69fe82b154cedaaf0177bbf89dfa302efe70811795d155e55959eaa68a1963f",
+  "draft_version": 1,
+  "candidate_sha256": "b5d5c4b943f581dc534ab53aade44ea28ea42747938b7e72fcf17d8d69ea5883",
+  "response_sha256": "7fb4e746361aa5f19dc71f26b63fe59b4133da396bb239f18b2634957ec65cb9",
+  "response_file": "m6-book7-chapter1-v2.response.json",
+  "provider": "host-agent/Codex host agent/GPT-6",
+  "elapsed_seconds": null
+}

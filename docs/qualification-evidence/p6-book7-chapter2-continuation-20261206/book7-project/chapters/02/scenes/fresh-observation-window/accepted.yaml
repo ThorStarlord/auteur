@@ -1,0 +1,40 @@
+candidate_id: fresh-observation-window:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: fresh-observation-window
+  revision: 1
+  content_hash: sha256:0aaae2dc6790f7ffb8c9ce8e6cd4e3a06dc29191a4b9164fd548ed3d6c7d19ef
+  path: chapters\02\scenes\fresh-observation-window.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:6b01a44424816cf17ceb8db3ae18ed3f6d5709d4105a7d7740fae2e7d234b881
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Make the current one-tide boundary tangible while separating the
+    fixed datum from the copied mark.
+  content_boundaries: []
+content_hash: sha256:bf2786b2a725ea5e124358448bd7cc275ac1bb7210f1ddf210e086bc0de22c0a
+generated_at: '2026-12-06T15:38:23.755744+00:00'
+accepted_at: '2026-12-06T15:39:02.415031+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

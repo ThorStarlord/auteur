@@ -1,0 +1,23 @@
+id: preserve-the-setting
+chapter_id: chapter_02
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Flood-gate inspection platform
+temporal_relation:
+  follows_scene: fresh-observation-window
+goal: Preserve a usable baseline long enough to observe what the rising tide changes.
+opposition: The shared stores remain exposed, while an immediate reset to the familiar value could erase the relationship the test must measure.
+turn: Davin shows Mara that the low-water readings cannot distinguish a fixed setting from a collar that walks only under load.
+decision: Mara postpones the quick reset and records the cost of waiting without presenting the uncertainty as proof of a failed mechanism.
+outcome: The gate enters the tide interval unchanged, and the record states exactly what the baseline cannot show.
+knowledge:
+- The two marks are separately measured from the fixed datum.
+- No movement has yet been observed under tide pressure.
+- Resetting before the comparison would destroy evidence of the current relation between the collar and the datum.
+emotional_changes:
+- urgency -> deliberate concern
+arc_realizations:
+- Mara lets an uncertain record constrain the repair decision even as the tide approaches.
+- Davin treats an exact reading as incomplete until its reference and conditions are named.

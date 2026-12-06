@@ -1,0 +1,266 @@
+{
+  "artifact_id": "p6-book7-chapter1-predecessor-manifest",
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-01/m6-book7-chapter1-v2.receipt.json",
+      "bytes": 741,
+      "sha256": "334d2e483b8ddf834f5347140b3cd38315a9a751815101ca0d8bd8facada2127"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-01/m6-book7-chapter1-v2.request.json",
+      "bytes": 6461,
+      "sha256": "471cf82b410468a243d2c18e3c1416c270d4b3dfeae58644dec21520d2a82bfd"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-01/m6-book7-chapter1-v2.response.json",
+      "bytes": 19273,
+      "sha256": "50bfe6940c319abf1e15b89af9af23c002c103038802d7ef47331368bcc78967"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-01/m6-book7-chapter1.receipt.json",
+      "bytes": 401,
+      "sha256": "c7b76d306f8c86c5255e44dab7c2b8bf672663a33aef4837ba04a4b1a0d8d290"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-01/m6-book7-chapter1.request.json",
+      "bytes": 6488,
+      "sha256": "f9c7b31ea27b5057e1351c4b552b61c71d9db8a0a4d0ded7ccceb2706a90e565"
+    },
+    {
+      "path": ".auteur/book7-clean-chapter.md",
+      "bytes": 18799,
+      "sha256": "8eda651ad42f641fb2c2a688c886f1da74a3587dcffc8353371688ad0d2b6d7e"
+    },
+    {
+      "path": ".auteur/state/artifacts/bounded-comparison.yaml",
+      "bytes": 1694,
+      "sha256": "62b1dc59a72b52fd614ffbda147e9617c6f5797a8809f092e21e91fc10eca71e"
+    },
+    {
+      "path": ".auteur/state/artifacts/chapter_01.yaml",
+      "bytes": 1879,
+      "sha256": "d5cc7771065130cbeb94bff551f3df3630d779d6a40e2aeac0bc2c9b2d1a3c7d"
+    },
+    {
+      "path": ".auteur/state/artifacts/inherited-reference.yaml",
+      "bytes": 1254,
+      "sha256": "96deb9286057118ac44af1b0e8852789adc0d356e1d7f501ddf507e43c1a1709"
+    },
+    {
+      "path": ".auteur/state/artifacts/revisions/bounded-comparison/000001.yaml",
+      "bytes": 1694,
+      "sha256": "62b1dc59a72b52fd614ffbda147e9617c6f5797a8809f092e21e91fc10eca71e"
+    },
+    {
+      "path": ".auteur/state/artifacts/revisions/chapter_01/000001.yaml",
+      "bytes": 1879,
+      "sha256": "d5cc7771065130cbeb94bff551f3df3630d779d6a40e2aeac0bc2c9b2d1a3c7d"
+    },
+    {
+      "path": ".auteur/state/artifacts/revisions/inherited-reference/000001.yaml",
+      "bytes": 1254,
+      "sha256": "96deb9286057118ac44af1b0e8852789adc0d356e1d7f501ddf507e43c1a1709"
+    },
+    {
+      "path": "bible.json",
+      "bytes": 1088,
+      "sha256": "f0f4b98ed5664e19d10101b72f39e346765c31a175421adbe4e913a701882a4b"
+    },
+    {
+      "path": "blueprint.yaml",
+      "bytes": 22427,
+      "sha256": "7608cf7ec55a1c13dfeb62a07fcc406676d7429f09ff3cc47d2ba1f9c320ec29"
+    },
+    {
+      "path": "book7-project/.auteur/beginner/chapter_generation/chapter-01/m6-book7-chapter1-v2.receipt.json",
+      "bytes": 741,
+      "sha256": "334d2e483b8ddf834f5347140b3cd38315a9a751815101ca0d8bd8facada2127"
+    },
+    {
+      "path": "book7-project/.auteur/beginner/chapter_generation/chapter-01/m6-book7-chapter1-v2.request.json",
+      "bytes": 6461,
+      "sha256": "471cf82b410468a243d2c18e3c1416c270d4b3dfeae58644dec21520d2a82bfd"
+    },
+    {
+      "path": "book7-project/.auteur/beginner/chapter_generation/chapter-01/m6-book7-chapter1-v2.response.json",
+      "bytes": 19273,
+      "sha256": "50bfe6940c319abf1e15b89af9af23c002c103038802d7ef47331368bcc78967"
+    },
+    {
+      "path": "book7-project/bible.json",
+      "bytes": 1088,
+      "sha256": "f0f4b98ed5664e19d10101b72f39e346765c31a175421adbe4e913a701882a4b"
+    },
+    {
+      "path": "book7-project/blueprint.yaml",
+      "bytes": 22427,
+      "sha256": "7608cf7ec55a1c13dfeb62a07fcc406676d7429f09ff3cc47d2ba1f9c320ec29"
+    },
+    {
+      "path": "book7-project/book/expression/book_v001.md",
+      "bytes": 18929,
+      "sha256": "84582ca70ac44802092194e4e7ecf20bc8d3483a93c47e3865efab43eaeffbf0"
+    },
+    {
+      "path": "book7-project/book/expression/book_v001.yaml",
+      "bytes": 564,
+      "sha256": "ff9f229ecd1ba0460043f543d8c9d61dbfec16a9d6ab142533d39dd8bbabca68"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "bytes": 43,
+      "sha256": "3e0a958259bd02c5a4ee4034313618f75edc5414e5dde097968160f164635f26"
+    },
+    {
+      "path": "book7-project/chapters/01/draft_v1.md",
+      "bytes": 18612,
+      "sha256": "b5d5c4b943f581dc534ab53aade44ea28ea42747938b7e72fcf17d8d69ea5883"
+    },
+    {
+      "path": "book7-project/chapters/01/draft_v1.meta.json",
+      "bytes": 667,
+      "sha256": "7b450f8eaedc6b4b0226609af4907446403a053006f4f750e57fb350b183b61c"
+    },
+    {
+      "path": "book7-project/chapters/01/final.md",
+      "bytes": 18612,
+      "sha256": "b5d5c4b943f581dc534ab53aade44ea28ea42747938b7e72fcf17d8d69ea5883"
+    },
+    {
+      "path": "book7-project/chapters/01/outline.yaml",
+      "bytes": 3075,
+      "sha256": "39eeab5227a30add1918ef812ec1927cb752dc8644f8bc40666894e3360a8083"
+    },
+    {
+      "path": "book7-project/story_identity.yaml",
+      "bytes": 6707,
+      "sha256": "36492b92c63c17731cb0a4718321c369773c86bdb48fc5d6c89ed74785274772"
+    },
+    {
+      "path": "book7-project/structure/proposals/book7-character-content-identity-v1.json",
+      "bytes": 15363,
+      "sha256": "7f486b958be5356ce6f222891d119f00c9247242c3e79e7f8ee50f05af4f91ed"
+    },
+    {
+      "path": "book7-project/structure/proposals/book7-whole-story-refinement-v2.json",
+      "bytes": 14287,
+      "sha256": "84bf224b4773394f121149b76da3fc098370710372fe81d10310eaa75a9917ff"
+    },
+    {
+      "path": "book7-structure-diagnostics.json",
+      "bytes": 9697,
+      "sha256": "b39f95c3572db832644be5d725de478d58840908b0f149f49a66d3eea4fe91de"
+    },
+    {
+      "path": "chapters/01/draft_v1.md",
+      "bytes": 18612,
+      "sha256": "b5d5c4b943f581dc534ab53aade44ea28ea42747938b7e72fcf17d8d69ea5883"
+    },
+    {
+      "path": "chapters/01/draft_v1.meta.json",
+      "bytes": 667,
+      "sha256": "7b450f8eaedc6b4b0226609af4907446403a053006f4f750e57fb350b183b61c"
+    },
+    {
+      "path": "chapters/01/expression/accepted.yaml",
+      "bytes": 1658,
+      "sha256": "8c3d853b909c9206993f7a29646a292f94ac586e4cdd17f8bf8f1cda529f7e97"
+    },
+    {
+      "path": "chapters/01/expression/chapter_v001.md",
+      "bytes": 19033,
+      "sha256": "cedd0c8577834aa67d4243ad0eb17628c06b0d48ad6e18484039a9dddb828fb9"
+    },
+    {
+      "path": "chapters/01/expression/chapter_v001.yaml",
+      "bytes": 1658,
+      "sha256": "8c3d853b909c9206993f7a29646a292f94ac586e4cdd17f8bf8f1cda529f7e97"
+    },
+    {
+      "path": "chapters/01/final.md",
+      "bytes": 18612,
+      "sha256": "b5d5c4b943f581dc534ab53aade44ea28ea42747938b7e72fcf17d8d69ea5883"
+    },
+    {
+      "path": "chapters/01/outline.yaml",
+      "bytes": 3075,
+      "sha256": "39eeab5227a30add1918ef812ec1927cb752dc8644f8bc40666894e3360a8083"
+    },
+    {
+      "path": "chapters/01/scenes/bounded-comparison/accepted.yaml",
+      "bytes": 1206,
+      "sha256": "5003795858125a3436211d87c00c2c7aa580863c4391e248ccad3819f5b2018f"
+    },
+    {
+      "path": "chapters/01/scenes/bounded-comparison/prose_v001.md",
+      "bytes": 10971,
+      "sha256": "a390f866bd9383b56556e412469882714fd6f26c5c42230e6651167e6fda19b8"
+    },
+    {
+      "path": "chapters/01/scenes/bounded-comparison/prose_v001.yaml",
+      "bytes": 1206,
+      "sha256": "5003795858125a3436211d87c00c2c7aa580863c4391e248ccad3819f5b2018f"
+    },
+    {
+      "path": "chapters/01/scenes/bounded-comparison.yaml",
+      "bytes": 1326,
+      "sha256": "db9f67ec080fa420855f821108b1732f2df6cab671db567afb573dc12da429ed"
+    },
+    {
+      "path": "chapters/01/scenes/inherited-reference/accepted.yaml",
+      "bytes": 1209,
+      "sha256": "e863a66a426146a7127ce7edf36a02ce163d75d2cd73ba848c2dff6f97f06f72"
+    },
+    {
+      "path": "chapters/01/scenes/inherited-reference/prose_v001.md",
+      "bytes": 7826,
+      "sha256": "33a7eeced72e92841c33377334bca4deebff0d6c2783f32fcba093d189e4f067"
+    },
+    {
+      "path": "chapters/01/scenes/inherited-reference/prose_v001.yaml",
+      "bytes": 1209,
+      "sha256": "e863a66a426146a7127ce7edf36a02ce163d75d2cd73ba848c2dff6f97f06f72"
+    },
+    {
+      "path": "chapters/01/scenes/inherited-reference.yaml",
+      "bytes": 1135,
+      "sha256": "fd793b92cc79cb21b6682db204d569bb7c2773be439dae086e40168d8082d1a8"
+    },
+    {
+      "path": "series-planning/book7-direction-input.json",
+      "bytes": 3104,
+      "sha256": "cad13e7105690ab27d8f7cb288fad4fb7ecd579c8d4974272ac00a60a1714175"
+    },
+    {
+      "path": "series-planning/book7-series-architecture-response.json",
+      "bytes": 19080,
+      "sha256": "e74fc31a556940e5dbe33ec48f29c0a478bb9565eb22fbf10189ec4715f601db"
+    },
+    {
+      "path": "series-planning/book7-working-architecture.json",
+      "bytes": 21261,
+      "sha256": "7fe28fb1852829cac742c421e48c853fa759cfe45448f1828bb1c55660d86486"
+    },
+    {
+      "path": "story_identity.yaml",
+      "bytes": 6707,
+      "sha256": "36492b92c63c17731cb0a4718321c369773c86bdb48fc5d6c89ed74785274772"
+    },
+    {
+      "path": "structure/proposals/book7-character-content-identity-v1.json",
+      "bytes": 15363,
+      "sha256": "7f486b958be5356ce6f222891d119f00c9247242c3e79e7f8ee50f05af4f91ed"
+    },
+    {
+      "path": "structure/proposals/book7-whole-story-refinement-v2.json",
+      "bytes": 14287,
+      "sha256": "84bf224b4773394f121149b76da3fc098370710372fe81d10310eaa75a9917ff"
+    },
+    {
+      "path": "structure/proposals/book7-whole-story.json",
+      "bytes": 13538,
+      "sha256": "6463be937b81faa3c932d7c9435f21108cbf6d5958b7d7259dce3a2d20854bba"
+    }
+  ]
+}

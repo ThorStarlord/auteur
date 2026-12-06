@@ -1,0 +1,26 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "Mara and Davin discover that the maintenance notes preserve a precise stop setting without saying whether its copied paint mark refers to the gate's fixed datum. They prepare a bounded, qualified comparison for the next tide and make the limits of the current evidence visible to the neighbors.",
+      "deltas": {
+        "manually_accepted": true
+      }
+    },
+    {
+      "chapter_index": 1,
+      "summary": "Mara and Davin discover that the maintenance notes preserve a precise stop setting without saying whether its copied paint mark refers to the gate's fixed datum. They prepare a bounded, qualified comparison for the next tide and make the limits of the current evidence visible to the neighbors.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:b5d5c4b943f581dc534ab53aade44ea28ea42747938b7e72fcf17d8d69ea5883"
+    }
+  ],
+  "realized_tension": [
+    3
+  ]
+}

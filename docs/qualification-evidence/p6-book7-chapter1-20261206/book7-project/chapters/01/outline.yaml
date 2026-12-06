@@ -1,0 +1,55 @@
+scope: chapter
+chapter_index: 1
+chapter_summary: >-
+  Mara and Davin discover that the maintenance notes preserve a precise stop setting
+  without saying whether its copied paint mark refers to the gate's fixed datum.
+  They prepare a bounded, qualified comparison for the next tide and make the limits
+  of the current evidence visible to the neighbors.
+scenes:
+  - scene_id: inherited-reference
+    pov_character: Mara
+    location: Harbor maintenance office
+    summary: >-
+      Mara reads the inherited work note as a possible route to a quick repair, while
+      Davin checks the drawing and recognizes that an exact copied mark still lacks
+      an identified reference. Mara chooses to leave the repair decision open until
+      the reference can be checked.
+    key_events:
+      - Mara finds the stop setting and copied paint mark in the notes.
+      - Davin confirms that the note does not identify the fixed datum as the mark's reference.
+      - Mara records that the cause remains unknown and declines to present the mark as proof.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 3
+    emotional_tone: curious and careful
+  - scene_id: bounded-comparison
+    pov_character: Mara
+    location: Harbor maintenance office, records table
+    summary: >-
+      Davin drafts an equipment observation record that names the measurement reference,
+      date, method, and limits instead of relying on a complete-looking number alone.
+      Mara proposes a qualified comparison before the next tide, contingent on safe access,
+      and makes clear that neither a repair nor the test result is settled yet.
+    key_events:
+      - Davin separates equipment observations from personal identity or availability claims.
+      - Mara asks for a dated comparison of the copied mark with the fixed datum under a bounded, qualified test.
+      - They prepare a plain-language note that says what is known, what remains unknown, and what the test could establish.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 3
+    emotional_tone: collaborative and measured
+arc_pushes:
+  - Mara recognizes that inherited notes omit the copied mark's reference.
+  - Davin recognizes that a complete-looking log does not identify its measurement reference.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The discrepancy is treated as an unresolved reference problem, with no claim about intent.
+  - rule: No villain reveal or Series-ending resolution.
+    how_honored: The chapter leaves both the cause and the wider Series question open.
+  - rule: Do not assume current access or a previous offer's availability.
+    how_honored: The comparison is conditional on safe access and a qualified operator; no offer or availability is treated as current.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 3
+thematic_reinforcement: A shared measurement can guide a community only when its reference and limits are recorded alongside it.
+conflict_report: null

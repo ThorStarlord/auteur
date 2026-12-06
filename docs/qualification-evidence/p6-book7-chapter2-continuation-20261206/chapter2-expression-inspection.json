@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "artifact_id": "chapter_02:expression_v001",
+    "artifact_type": "expression_chapter",
+    "revision": 1,
+    "lifecycle": "accepted",
+    "authority": "derived",
+    "review_state": "none",
+    "source_chapter": {
+      "artifact_id": "chapter_02",
+      "revision": 1,
+      "content_hash": "sha256:4f77d51b61e6f403984146f863602ef1a5eb77c5eb5ac8e89e5003b9d3861681"
+    },
+    "source_scenes": [
+      {
+        "scene_id": "fresh-observation-window",
+        "expression_candidate_id": "fresh-observation-window:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:bf2786b2a725ea5e124358448bd7cc275ac1bb7210f1ddf210e086bc0de22c0a",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:0aaae2dc6790f7ffb8c9ce8e6cd4e3a06dc29191a4b9164fd548ed3d6c7d19ef",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "preserve-the-setting",
+        "expression_candidate_id": "preserve-the-setting:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:10e89543f71c6edcba502b59cd0c10e3a0f181ba413b97faf1f5f2207e05d611",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:739286bf3425442dbe45cd2618d1a2cf68572c2d3a032c1450694939bf16d141",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "limits-on-the-notice",
+        "expression_candidate_id": "limits-on-the-notice:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:7e723d8f3fa153253c875cab4eabbb5a6f24d735b0ce5aa1aa3c659086bee01a",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:0cdf79e8634e27e424ff6217bc405f50c5bed96e382d40b759a02d8131556632",
+        "freshness": "fresh",
+        "review_state": "none"
+      }
+    ],
+    "transitions": [],
+    "transition_source_hash": null,
+    "source_order": [
+      "fresh-observation-window",
+      "preserve-the-setting",
+      "limits-on-the-notice"
+    ],
+    "section_map": [
+      {
+        "section_id": "fresh-observation-window",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "preserve-the-setting",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "limits-on-the-notice",
+        "kind": "scene",
+        "expression_revision": 1
+      }
+    ],
+    "content_hash": "sha256:ab7bb47105bea1c137e6c227507a95cef5e55e7651a0e7f24684d28703347207",
+    "transformation": {
+      "id": "expression.compose_chapter",
+      "version": 1,
+      "executor": "deterministic"
+    },
+    "validation_findings": [],
+    "accepted_at": "2026-12-06T15:39:31.104101+00:00",
+    "accepted_by": "delegated-simulated-author"
+  },
+  "status": {
+    "artifact_id": "chapter_02:expression_v001",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "accepted",
+    "stale_reasons": [],
+    "health": "valid"
+  }
+}

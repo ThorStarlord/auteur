@@ -1,0 +1,28 @@
+id: bounded-comparison
+chapter_id: chapter_01
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor maintenance office, records table
+temporal_relation:
+  follows_scene: inherited-reference
+goal: Prepare a clear record for a bounded comparison of the copied mark with the
+  fixed datum before the next tide.
+opposition: A safe test, qualified operator, access, and authorization are not established;
+  no comparison result exists yet.
+turn: Mara and Davin separate reference, method, reading, and limits, and distinguish
+  equipment observations from claims about people.
+decision: Mara proposes a one-tide comparison conditional on safe access and authorization,
+  leaving repair unassigned.
+outcome: The proposed record preserves what is known and unknown; neither the test
+  result nor the repair is settled.
+knowledge:
+- No comparison has yet been performed.
+- Any comparison depends on safe access, a qualified operator, and authorization.
+- A previous offer does not establish present availability.
+- The record must identify the fixed datum separately from the replaceable bracket.
+emotional_changes:
+- cautious uncertainty -> measured curiosity and collaboration
+arc_realizations:
+- Mara and Davin prepare a test boundary without claiming a result or assigning availability.

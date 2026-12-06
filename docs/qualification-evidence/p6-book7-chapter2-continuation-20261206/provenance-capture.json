@@ -1,0 +1,26 @@
+[
+  {
+    "file": "chapter2-outline-provenance.json",
+    "command": "auteur state status chapters/02/outline.yaml",
+    "returncode": 0,
+    "stdout_sha256": "c6587a0d66c90d4aff87c1ce4f830e077cae4e50cf98958c16f08611df660b6c"
+  },
+  {
+    "file": "scene-fresh-observation-window-provenance.json",
+    "command": "auteur state status chapters/02/scenes/fresh-observation-window.yaml",
+    "returncode": 0,
+    "stdout_sha256": "2d75bf59a0fc7cc72339774aea4ee9568481eda4ada799d38f34b3f4e47ee31d"
+  },
+  {
+    "file": "scene-preserve-the-setting-provenance.json",
+    "command": "auteur state status chapters/02/scenes/preserve-the-setting.yaml",
+    "returncode": 0,
+    "stdout_sha256": "ac19626f0eff992dab577b9fdf2b86c1e3f93e92ab59382bfb6740128727e36e"
+  },
+  {
+    "file": "scene-limits-on-the-notice-provenance.json",
+    "command": "auteur state status chapters/02/scenes/limits-on-the-notice.yaml",
+    "returncode": 0,
+    "stdout_sha256": "8448f4c66278c113f32f80bad0d6cdfcaf685423975175c3fe5645a57e0fab05"
+  }
+]

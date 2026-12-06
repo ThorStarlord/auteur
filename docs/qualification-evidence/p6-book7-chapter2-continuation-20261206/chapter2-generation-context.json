@@ -1,0 +1,31 @@
+{
+  "chapter_index": 2,
+  "draft_handoff_ready": true,
+  "evidence_index": {
+    "accepted_chapter_refs": [
+      "chapters/01/final.md"
+    ],
+    "accepted_expression_refs": [
+      "chapters/01/final.md"
+    ],
+    "omitted_accepted_expression_refs": [],
+    "accepted_event_refs": [
+      "bible.json#/events/0",
+      "bible.json#/events/1"
+    ],
+    "structure_refs": [
+      "story_identity.yaml",
+      "blueprint.yaml"
+    ],
+    "omitted_accepted_event_refs": []
+  },
+  "selection": {
+    "mode": "bounded_recency_plus_current_plan_overlap",
+    "recent_chapter_window": 2,
+    "accepted_events_considered": 2,
+    "accepted_events_selected": 2,
+    "accepted_events_omitted": 0,
+    "accepted_expression_chapters_selected": 1,
+    "accepted_expression_chapter_limit": 4
+  }
+}

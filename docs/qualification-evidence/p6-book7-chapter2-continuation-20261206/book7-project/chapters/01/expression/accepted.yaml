@@ -1,0 +1,47 @@
+artifact_id: chapter_01:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_01
+  revision: 1
+  content_hash: sha256:5c538be05249229bda384906bc17b2ad0f1e21b353a591da5e85815e276d5a3d
+source_scenes:
+- scene_id: inherited-reference
+  expression_candidate_id: inherited-reference:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:133f71ad80a6d1d709f2297fd1ba73d3d68aced8fa0e9b266ffb82608c758f48
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:89a27c751cb1e81779996100206f518a67e47e96209141cbb712cfe147c40225
+  freshness: fresh
+  review_state: none
+- scene_id: bounded-comparison
+  expression_candidate_id: bounded-comparison:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:ba82999955edabeb14a2328429c07302b8e24399d1efdcf5c2ab321c6e395e7c
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:98440e1eb9036ed5b3946edb37a62fb293fa4cee71c45a7dc964de39f6e65989
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- inherited-reference
+- bounded-comparison
+section_map:
+- section_id: inherited-reference
+  kind: scene
+  expression_revision: 1
+- section_id: bounded-comparison
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:73c7e6d5c56ba1a94c416d32a9aec3d3f7fcbc591b3c015762dc6d07e1bc0c9c
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T14:58:13.094421+00:00'
+accepted_by: delegated-simulated-author

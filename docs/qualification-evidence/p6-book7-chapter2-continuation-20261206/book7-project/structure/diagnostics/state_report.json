@@ -1,0 +1,234 @@
+{
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "characters.no_antagonist",
+      "message": "No antagonist character declared.",
+      "evidence": [
+        "No character with role=antagonist in characters list."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add an antagonist character to personify the central resistance."
+        ],
+        "challenge_intent": [
+          "Keep antagonist-free if conflict is entirely internal or environmental."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.motifs.missing",
+      "message": "Character 'Mara' (protagonist) has no motif profile. Motifs anchor character behavior in reader memory.",
+      "evidence": [
+        "character.name = Mara",
+        "character.motifs is empty"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add at least 2-3 recurring motifs for 'Mara'."
+        ],
+        "challenge_intent": [
+          "Omit if the character's behavior is intentionally transparent."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.motifs.missing",
+      "message": "Character 'Davin' (deuteragonist) has no motif profile. Motifs anchor character behavior in reader memory.",
+      "evidence": [
+        "character.name = Davin",
+        "character.motifs is empty"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add at least 2-3 recurring motifs for 'Davin'."
+        ],
+        "challenge_intent": [
+          "Omit if the character's behavior is intentionally transparent."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.psychology.vulnerability_missing",
+      "message": "Character 'Mara' (protagonist) has no vulnerability family defined.",
+      "evidence": [
+        "character.name = Mara",
+        "psychology.vulnerability_family is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Assign a VulnerabilityFamily to 'Mara' (e.g. 'status_control', 'abandonment')."
+        ],
+        "challenge_intent": [
+          "Omit if the character's emotional drivers are intentionally ambiguous."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.psychology.vulnerability_missing",
+      "message": "Character 'Davin' (deuteragonist) has no vulnerability family defined.",
+      "evidence": [
+        "character.name = Davin",
+        "psychology.vulnerability_family is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Assign a VulnerabilityFamily to 'Davin' (e.g. 'status_control', 'abandonment')."
+        ],
+        "challenge_intent": [
+          "Omit if the character's emotional drivers are intentionally ambiguous."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.psychology.defense_missing",
+      "message": "Character 'Mara' has a psychology layer but no defense mechanisms defined.",
+      "evidence": [
+        "character.name = Mara",
+        "psychology.defense_mechanisms is empty"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add defense mechanisms for 'Mara' (e.g. 'compartmentalization', 'transactional_containment')."
+        ],
+        "challenge_intent": [
+          "Omit if the character does not employ patterned stress responses."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.psychology.defense_missing",
+      "message": "Character 'Davin' has a psychology layer but no defense mechanisms defined.",
+      "evidence": [
+        "character.name = Davin",
+        "psychology.defense_mechanisms is empty"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add defense mechanisms for 'Davin' (e.g. 'compartmentalization', 'transactional_containment')."
+        ],
+        "challenge_intent": [
+          "Omit if the character does not employ patterned stress responses."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.psychology.intimacy_missing",
+      "message": "Character 'Mara' (protagonist) has no intimacy requirements defined.",
+      "evidence": [
+        "character.name = Mara",
+        "psychology.intimacy is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add intimacy requirements for 'Mara' with access pattern, safety prerequisites, and trust triggers/blocks."
+        ],
+        "challenge_intent": [
+          "Omit if the character's emotional access patterns are not central to the story."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.psychology.intimacy_missing",
+      "message": "Character 'Davin' (deuteragonist) has no intimacy requirements defined.",
+      "evidence": [
+        "character.name = Davin",
+        "psychology.intimacy is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add intimacy requirements for 'Davin' with access pattern, safety prerequisites, and trust triggers/blocks."
+        ],
+        "challenge_intent": [
+          "Omit if the character's emotional access patterns are not central to the story."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "info",
+      "layer": "theme",
+      "rule": "theme.motifs_partially_unrepresented",
+      "message": "Some motifs (tide line, dated test record) do not appear in the story engine or character data.",
+      "evidence": [
+        "theme.motifs = ['copied paint mark', 'fixed datum', 'alignment scratch', 'tide line', 'dated test record']",
+        "missing_from_narrative = ['tide line', 'dated test record']"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Incorporate 'tide line, dated test record' into a thread thematic_function or character milestone."
+        ],
+        "challenge_intent": [
+          "Keep absent motifs as tonal references if they do not need explicit narrative expression."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "info",
+      "layer": "theme",
+      "rule": "theme.central_question_disconnected",
+      "message": "The emotional act tones do not reference the central thematic question. The dramatic arc may feel disconnected from the thematic inquiry.",
+      "evidence": [
+        "theme.central_question = How can a community act on shared evidence without claiming more about people than the evidence shows?",
+        "per_act_tones = ['Setup: Curiosity: Establishing the initial situation and the core desire: A local maintenance lead wants to learn why the harbor\u2026.', 'Confrontation: Concern: Rising conflict driven by the core resistance: The old paint marks were copied to a replaceable bracket,\u2026.', 'Resolution: Earned relief: The final confrontation, high stakes, and the ultimate transformation: The lead replaces copied marks with a fixed-datum check and\u2026.']"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Integrate a reference to the central question into one or more act tone descriptions.",
+          "Ensure each act's emotional work serves the thematic question."
+        ],
+        "challenge_intent": [
+          "Keep act tones independent if the thematic question operates at a meta level above act emotion."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "info",
+      "layer": "theme",
+      "rule": "theme.target_experience_disconnected",
+      "message": "The primary target experience ('curiosity') is not echoed in the theme thesis or the main thread conflict. The emotional promise may feel disconnected from the thematic argument.",
+      "evidence": [
+        "target_experience.primary = curiosity",
+        "theme.thesis = Trust grows when a record names its physical reference and limits, while each person's permission remains current and purpose-bound.",
+        "main_thread.conflict = Before the next tide, Mara must choose whether to report the old mark as proof or arrange a qualified, purpose-bounded test that may delay a confident repair but can show which reference moves."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Reference the target experience emotion in the theme thesis or main conflict.",
+          "Align the central question to interrogate the promised experience."
+        ],
+        "challenge_intent": [
+          "Keep disconnected if the thesis operates as a philosophical counterpoint to the emotional promise."
+        ]
+      },
+      "genre_recommendation_flow": null
+    }
+  ]
+}
