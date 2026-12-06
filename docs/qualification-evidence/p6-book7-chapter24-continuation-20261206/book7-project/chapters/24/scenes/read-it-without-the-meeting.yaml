@@ -1,0 +1,22 @@
+id: read-it-without-the-meeting
+chapter_id: chapter_24
+participants:
+- mara
+pov_character_id: mara
+location: Public board, after the current display is posted
+goal: Help a neighbor understand the local card without making it an all-clear.
+opposition: The neighbor missed the meetings and reads the two tide observations as a promise
+  about future conditions.
+turn: The neighbor asks whether the gate is safe now because the local card lists two dates.
+decision: Mara explains the local fixed-datum result and the limits of its intervals.
+outcome: The neighbor can read the local conclusion without mistaking it for a future or cross-gate
+  status.
+knowledge:
+- The local collar remained aligned during two observed natural tide intervals.
+- The card names the fixed datum, dates, and limits.
+- The result does not guarantee later conditions or describe another gate.
+emotional_changes:
+- 'Mara: quietly satisfied that the shared view preserved separate choices -> encouraged that
+  the record explains the local finding without her reconstructing the meetings.'
+arc_realizations:
+- Mara keeps a useful correction distinct from a transferable procedure.

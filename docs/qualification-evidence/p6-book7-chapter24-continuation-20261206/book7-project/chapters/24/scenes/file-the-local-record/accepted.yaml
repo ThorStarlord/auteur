@@ -1,0 +1,40 @@
+candidate_id: file-the-local-record:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: file-the-local-record
+  revision: 1
+  content_hash: sha256:29b87fd3c6bf5e47b290bc151eee18387aec0e2abcd40ee6e4781630344fa20e
+  path: chapters\24\scenes\file-the-local-record.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:189c77a9f4fe6ecdb927f652cae2c6fce71dc877442294ebb670dc774036559b
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Resolve the local record practice with group approval and no future
+    duty.
+  content_boundaries: []
+content_hash: sha256:56feff27976dbfeed73bd172d37667a73abfff4e4915019a1493436883c5a03d
+generated_at: '2026-12-06T22:20:20.681820+00:00'
+accepted_at: '2026-12-06T22:21:02.223829+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "artifact_id": "chapter_24:expression_v001",
+    "artifact_type": "expression_chapter",
+    "revision": 1,
+    "lifecycle": "accepted",
+    "authority": "derived",
+    "review_state": "none",
+    "source_chapter": {
+      "artifact_id": "chapter_24",
+      "revision": 3,
+      "content_hash": "sha256:5ff2eb72152b39ad9f9af84e1b4914bc841ef4d609fef34cc8b13272e567f579"
+    },
+    "source_scenes": [
+      {
+        "scene_id": "read-it-without-the-meeting",
+        "expression_candidate_id": "read-it-without-the-meeting:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:d4a7d3e394b20222cbfd52cd7efbe71ec601acae8c99cc34e8cebaf914681e31",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:f5e83024e8b4ee77b97aa98752b1ba51ef8cd8a8e2e4613ad8a8b31dd85f1023",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "assemble-the-evidence-chain",
+        "expression_candidate_id": "assemble-the-evidence-chain:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:db9ed89867b07085bc46c2843f81d806feb1a38c5a8d43b87a5d34af5e9f0e88",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:becb48d0ffc65f09689fd908507cd46bc3ae7906b35bb050e648d438c41d00da",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "file-the-local-record",
+        "expression_candidate_id": "file-the-local-record:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:56feff27976dbfeed73bd172d37667a73abfff4e4915019a1493436883c5a03d",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:29b87fd3c6bf5e47b290bc151eee18387aec0e2abcd40ee6e4781630344fa20e",
+        "freshness": "fresh",
+        "review_state": "none"
+      }
+    ],
+    "transitions": [],
+    "transition_source_hash": null,
+    "source_order": [
+      "read-it-without-the-meeting",
+      "assemble-the-evidence-chain",
+      "file-the-local-record"
+    ],
+    "section_map": [
+      {
+        "section_id": "read-it-without-the-meeting",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "assemble-the-evidence-chain",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "file-the-local-record",
+        "kind": "scene",
+        "expression_revision": 1
+      }
+    ],
+    "content_hash": "sha256:830e1e6bb67e31949a12e945000c7a4c4344ca55e24c9814b4a2f4a0268186b0",
+    "transformation": {
+      "id": "expression.compose_chapter",
+      "version": 1,
+      "executor": "deterministic"
+    },
+    "validation_findings": [],
+    "accepted_at": "2026-12-06T22:22:10.435499+00:00",
+    "accepted_by": "delegated-simulated-author"
+  },
+  "status": {
+    "artifact_id": "chapter_24:expression_v001",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "accepted",
+    "stale_reasons": [],
+    "health": "valid"
+  }
+}

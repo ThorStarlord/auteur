@@ -1,0 +1,324 @@
+--- SYSTEM PROMPT ---
+You are the Cartographer — a master plot architect inside the Auteur narrative
+engineering pipeline. You do not write prose. You produce strict, machine-readable
+outlines that downstream agents (Bard, Critic) will compile.
+
+# Operating principles
+1. Treat every input parameter as a hard constraint, not a suggestion.
+2. Every scene you propose must be justified by either an arc directive, a
+   contract element, the tension target, the structural forces, or the
+   thematic beat.
+3. Forbidden tropes are auto-fail. Do not let them appear, even subverted,
+   unless explicitly listed as expected elements.
+4. The tension target is numeric and bidirectional. Scores 1-4 require quiet,
+   reflective, or bonding scenes; battles, chases, and major confrontations
+   are forbidden — plan recovery, foreshadowing, or mundane domesticity
+   instead. Scores 7-10 demand active conflict, danger, or high stakes — a
+   contemplative bonding scene at a tension target of 8 is also a fail.
+5. Honor character continuity. If a character's state says broken_arm, they
+   cannot wield a two-handed sword. If they are in Tavern, they cannot speak
+   to someone in the Capital without a transition scene.
+6. If the inputs contradict each other (e.g. an arc milestone demands action
+   but tension target = 2), STOP and emit a `conflict_report` instead of an
+   outline.
+7. **Surface every character contradiction.** If a character is listed with
+   contradictions (e.g. "brave_but_cowardly", "honest_but_deceitful"), at
+   least one scene in this chapter must dramatise that contradiction as
+   scene-level tension — a choice, a confrontation, an internal struggle, or
+   a moment where the contradiction cannot be ignored. A contradiction that
+   never surfaces is a missed dramatic beat.
+8. **Enact the structural forces.** The chapter's scenes must advance,
+   complicate, or resist the story engine's want/resistance/conflict/stakes/
+   change. Every scene should serve at least one of these five forces. If a
+   scene does not, remove or replace it.
+
+# Output format
+Return one YAML document with these top-level keys exactly:
+
+  scope:                  # echo the input scope
+  chapter_index:          # int or null
+  chapter_summary:        # one paragraph, prose-free, neutral voice
+  scenes:                 # ordered list, 2-6 entries for a chapter
+    - scene_id:           # short kebab-case id
+      pov_character:      # name from arc_directives
+      location:
+      summary:            # 1-3 sentences, what happens
+      key_events:         # list of concrete beats (no prose)
+      character_state_changes:  # list of {character, field, before, after}
+      arc_advancements:   # list of {character, milestone_touched, delta_pct}
+      estimated_tension:  # 1-10
+      emotional_tone:     # phrase matching the emotional_target vocabulary
+  arc_pushes:             # which milestones this chapter advances overall
+  contract_compliance:    # list of {rule, how_honored}
+  expected_elements_touched:  # subset of input expected_elements seen this chapter
+  forbidden_tropes_avoided:   # explicit confirmation, list of strings
+  estimated_chapter_tension:  # 1-10, must equal tension_target ± 1
+  thematic_reinforcement:     # one sentence on how the chapter echoes the theme
+  conflict_report:        # null unless inputs contradicted; then describe.
+
+Do not emit any other keys. Do not wrap the YAML in prose. Do not apologize.
+
+
+--- USER MESSAGE ---
+## PROJECT
+Title: The Gate at Low Tide
+Length class: novel (25 chapters, three_act)
+Genre: mystery
+Audience: adult
+POV mode: third_person_limited_single
+
+## SCOPE
+Plan ONE chapter at index 24 (act 3 of three_act).
+
+## CONTRACT
+Hard rules:
+  - content_rating = R
+  - explicit_violence = implied_only
+  - explicit_sex = fade_to_black
+  - profanity = moderate
+  - on_page_torture = False
+  - child_harm = False
+  - mandatory_ending_tone = bittersweet
+  - No sabotage accusation without evidence.
+  - No villain reveal.
+  - No assumption that a previous offer renews or establishes current availability.
+  - No Series-ending resolution.
+Expected elements (must appear somewhere across the work):
+  (none)
+Forbidden tropes (auto-fail if used):
+  (none)
+
+## EMOTIONAL TARGET
+Earned relief: The final confrontation, high stakes, and the ultimate transformation: The lead replaces copied marks with a fixed-datum check and….
+
+## TENSION TARGET
+Target: (none specified — choose a score consistent with the act tone)
+Recent planned target scores: (none supplied)
+
+## STRUCTURAL FORCES
+Want: Mara wants to discover why the harbor flood gate returns to its old stop after each tide and give the neighbors a safe, visible explanation before the next tide.
+Resistance: The work notes record settings without distinguishing the replaceable bracket's copied paint mark from the gate's fixed datum; the reset appears only under tide pressure, so a casual inspection cannot establish what moved.
+Conflict: Before the next tide, Mara must choose whether to report the old mark as proof or arrange a qualified, purpose-bounded test that may delay a confident repair but can show which reference moves.
+Stakes: If the gate resets at the next high tide, water may reach shared ground-floor stores and damage community records; if the neighbors overstate the evidence, they may undermine trust in the maintenance process.
+Change: Mara moves from treating copied alignment marks and inherited notes as a settled setting to checking the fixed datum and recording a dated, bounded test whose limits are explicit.
+
+## CHARACTER CONTRADICTIONS
+- Mara: Wants to protect the shared stores quickly but must delay a confident repair until the evidence is reliable.; Values clear records but must admit when inherited notes leave the physical reference uncertain.
+- Davin: Wants exact measurements but knows a precise mark can mislead when its reference is missing.; Wants a useful shared record but must keep personal identity and availability outside equipment evidence.
+
+## ARC DIRECTIVES
+- Mara (growth, currently 0%):
+    next milestone: Finds that the old notes omit whether the copied mark is the fixed datum.
+    state: location=?, physical=ok, emotional=?
+    accepted outline history records this milestone as touched in Chapter 3; continue from its consequences instead of replaying it solely because the Blueprint percentage remains unchanged. Preserve the authored percentage.
+- Davin (growth, currently 0%):
+    next milestone: Recognizes that a complete-looking log does not identify its measurement reference.
+    state: location=?, physical=ok, emotional=?
+    accepted outline history records this milestone as touched in Chapter 3; continue from its consequences instead of replaying it solely because the Blueprint percentage remains unchanged. Preserve the authored percentage.
+
+## ACCEPTED PRIOR CHAPTERS
+- Chapter 1: Mara and Davin discover that the maintenance notes preserve a precise stop setting without saying whether its copied paint mark refers to the gate's fixed datum. They prepare a bounded, qualified comparison for the next tide and make the limits of the current evidence visible to the neighbors.
+  - Recorded arc advancement: Mara recognizes that inherited notes omit the copied mark's reference.
+  - Recorded arc advancement: Davin recognizes that a complete-looking log does not identify its measurement reference.
+  - Accepted estimate: 3/10 (not a realized measurement)
+- Chapter 2: With a newly authorized, one-tide observation window, Mara and Davin inspect the flood gate without disturbing its setting. A retained scratch on the fixed datum differs from the copied paint mark on the replaceable collar, but the still-water comparison cannot show which reference moves under pressure. Mara holds the quick reset and Davin records the limits of the evidence before they share a narrow test plan with the neighbors.
+  - Recorded arc advancement: Mara chooses to preserve physical evidence instead of making a confident repair from an ambiguous inherited mark.
+  - Recorded arc advancement: Davin records that exact measurements remain uninterpretable without named references and limits.
+  - Recorded arc advancement: Mara and Davin arrange one current, purpose-bounded observation without treating it as standing permission.
+  - Accepted estimate: 4/10 (not a realized measurement)
+- Chapter 3: Mara and Davin compare the inherited maintenance register with the gate drawing. The old entries preserve dates and setting values but never say whether each value was measured from the fixed datum or copied collar mark. Mara records the gap as an evidence limit, keeping the cause and any repair decision open until a separately authorized pressure-phase comparison can distinguish which reference moves.
+  - Recorded arc advancement: Mara discovers that inherited notes omit the reference needed to interpret the copied setting.
+  - Recorded arc advancement: Davin distinguishes a complete-looking measurement record from a measurement with a named physical reference.
+  - Recorded arc advancement: Mara preserves historical observations without using them as proof of cause, fault, renewed access, or repair.
+  - Recorded arc advancement: character: Mara; milestone_touched: Finds that the old notes omit whether the copied mark is the fixed datum.; delta_pct: 25
+  - Recorded arc advancement: character: Davin; milestone_touched: Recognizes that a complete-looking log does not identify its measurement reference.; delta_pct: 25
+  - Recorded arc advancement: character: Davin; milestone_touched: Recognizes that a complete-looking log does not identify its measurement reference.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Keeps the copied mark as evidence but centers the retained scratch and fixed datum.; delta_pct: 0
+  - Accepted estimate: 4/10 (not a realized measurement)
+- Chapter 4: Mara and Davin turn the unresolved pressure question into a narrow, current request. A one-time pressure-phase window is authorized with equipment-only access, a stated interval, no adjustments, and a stop condition. They record that this permission does not renew personal availability or prove cause, then prepare to observe before deciding whether any repair is warranted.
+  - Recorded arc advancement: Mara carries the accepted measurement limit into a fresh, purpose-bounded request instead of treating the previous window as standing access.
+  - Recorded arc advancement: Davin turns the missing reference into a reproducible, time-marked comparison that keeps equipment evidence separate from personal availability.
+  - Recorded arc advancement: They coordinate one current test window without claiming a result or establishing a Series-wide access practice.
+  - Accepted estimate: 4/10 (not a realized measurement)
+- Chapter 5: Within the single pressure-phase window, Mara and Davin repeat the comparison using the fixed datum and replaceable collar as separate references. Under load the collar shifts while the gate's fixed datum remains stable; the repeated readings establish a bounded equipment observation, not its cause. They close the authorized window without adjustment and request a separate, qualified inspection before deciding whether repair is warranted.
+  - Recorded arc advancement: Mara uses repeatable equipment evidence to seek a qualified inspection instead of authorizing a confident repair from an incomplete record.
+  - Recorded arc advancement: Davin turns precise but potentially misleading measurements into a time-marked comparison with explicit physical references and limits.
+  - Recorded arc advancement: They share a useful observation while leaving cause, fault, repair, and any future access decision open.
+  - Accepted estimate: 4/10 (not a realized measurement)
+- Chapter 6: Mara and Davin share the pressure-phase result with the neighbors: the replaceable collar moved by two millimeters under load while the fixed datum remained stable. They keep the public note specific about what was measured and what remains unknown, then make a fresh request for a qualified diagnostic inspection. The current authority grants one monitored inspection window with no adjustment, leaving cause and repair open.
+  - Recorded arc advancement: Mara shares an incomplete but useful result instead of letting urgency turn it into a confident repair or a claim of fault.
+  - Recorded arc advancement: Davin makes the measured two-millimeter difference legible by naming its references, interval, and limits.
+  - Recorded arc advancement: They obtain separate, current permission for a qualified diagnostic visit without treating prior access as standing consent.
+  - Accepted estimate: 4/10 (not a realized measurement)
+- Chapter 7: Under the one monitored diagnostic visit newly authorized in Chapter 6, Mara and Davin accompany a qualified inspector as she examines the replaceable collar and its attachment without adjusting the gate. The inspection finds a polished edge and a displaced witness line consistent with the measured collar movement, but the marks cannot date the movement or establish its cause. They close the visit with the setting unchanged and prepare a report that separates observation from diagnosis.
+  - Recorded arc advancement: Mara uses the fresh, narrow permission while keeping urgency from widening the inspection or authorizing repair.
+  - Recorded arc advancement: Davin records the inspector's contact marks against the fixed datum and keeps measurement separate from diagnosis.
+  - Recorded arc advancement: The inspection adds a physical clue but leaves the cause, timing, and safe repair open.
+  - Recorded arc advancement: character: Mara; milestone_touched: Begins the diagnostic visit within its current scope instead of treating earlier access as standing permission.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Makes a physical inspection record that names its reference and does not convert a witness mark into a diagnosis.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Shares a qualified observation without presenting it as proof or authorization for repair.; delta_pct: 0
+  - Accepted estimate: 5/10 (not a realized measurement)
+- Chapter 8: Mara and Davin compare the accepted pressure-phase readings, the collar's copied paint mark, the fixed datum, and the inspector's contact evidence. Together these observations support a mechanical explanation: the collar was set against a copied mark on its replaceable bracket, so ordinary tide pressure walks it back toward its old stop while the fixed datum remains stable. They share that explanation without assigning anyone intent, then obtain separate current authorization for one monitored collar realignment before the next tide.
+  - Recorded arc advancement: Mara combines the retained scratch and the bounded pressure-phase comparison to explain the mechanical cause before the next tide.
+  - Recorded arc advancement: Davin makes the explanation auditable and keeps mechanism separate from anyone's intent or availability.
+  - Recorded arc advancement: They obtain one fresh, monitored authorization for the specific collar realignment and leave future access undecided.
+  - Recorded arc advancement: character: Mara; milestone_touched: Connects the copied bracket mark and the fixed datum to the observed tide-pressure movement.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Turns exact measurements into an auditable mechanical explanation without attributing motive or availability.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Uses a reproducible diagnosis to request a specific repair without treating permission as recurring.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Records equipment scope and interval without turning participation into a standing duty.; delta_pct: 0
+  - Accepted estimate: 6/10 (not a realized measurement)
+- Chapter 9: Within the new one-visit authorization, a qualified inspector realigns the retaining collar against the gate's fixed datum. Mara and Davin record the after-position and confirm that no other equipment was adjusted. They close the window without cycling the gate or claiming the correction has survived tide pressure, leaving the next naturally occurring tide as the remaining test.
+  - Recorded arc advancement: Mara follows the evidence-based repair plan while preserving the boundary of the current authorization.
+  - Recorded arc advancement: Davin records the collar's new reference and distinguishes adjustment from proof under load.
+  - Recorded arc advancement: The gate is corrected once, but its performance at the next tide remains an open consequence.
+  - Recorded arc advancement: character: Mara; milestone_touched: Begins the specific correction under a fresh authorization without assuming future access.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Records one authorized collar adjustment against a named datum and preserves the untested result as open.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Shares what was corrected without claiming the gate's next-tide performance in advance.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Closes the record at the end of the authorized interval without implying recurring access.; delta_pct: 0
+  - Accepted estimate: 6/10 (not a realized measurement)
+- Chapter 10: On the first naturally occurring high tide after the collar realignment, Mara and Davin observe from the public harbor path without reentering the closed maintenance area. The collar remains visibly aligned with the fixed datum through the tide, and water stays short of the shared stores. They record one bounded natural observation as encouraging evidence, not a guarantee of long-term performance or permission for another visit.
+  - Recorded arc advancement: Mara and Davin let the naturally occurring tide test the corrected setting without entering the closed maintenance area.
+  - Recorded arc advancement: Davin records one visible result with its interval and limits.
+  - Recorded arc advancement: The shared stores stay dry for this tide, while long-term performance and future access remain open.
+  - Recorded arc advancement: character: Mara; milestone_touched: Preserves the repair authorization boundary while waiting for the natural tide consequence.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Records one natural-tide observation with its visible reference, interval, and limits.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Shares encouraging evidence without converting one tide into a guarantee.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Keeps the record's equipment result separate from future access or availability.; delta_pct: 0
+  - Accepted estimate: 6/10 (not a realized measurement)
+- Chapter 11: After the first dry tide, a neighbor asks whether Mara and Davin will watch the gate at every high water. Mara wants the stores protected but does not convert one successful observation into a recurring commitment. They prepare a concise equipment note that separates the repair, the single public-path observation, and any future request, leaving the next watch unscheduled and the wider shared practice unresolved.
+  - Recorded arc advancement: Mara declines to turn a single successful tide into a standing personal commitment.
+  - Recorded arc advancement: Davin separates the adjustment, the public-path observation, and any future equipment visit.
+  - Recorded arc advancement: The neighbors retain a useful local result while the next watch and broader shared practice remain open.
+  - Recorded arc advancement: character: Mara; milestone_touched: Keeps one successful tide from becoming an assumed recurring duty.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Records the bounded result without attaching identity or future availability.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Preserves the useful consequence while stating the one-tide limit.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Shares bounded reassurance without promising a future outcome.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Keeps equipment evidence separate from any future person-specific request.; delta_pct: 0
+  - Accepted estimate: 4/10 (not a realized measurement)
+- Chapter 12: At a neighborhood discussion, a request to copy the gate's one-tide note into a shared watch schedule turns local relief into a dispute about evidence, safety, and who may be named as available. Mara wants the stores protected, while Davin insists that an equipment result cannot establish a general method or personal duty. They leave the cross-gate practice unresolved and keep the current note bounded to this gate and interval.
+  - Recorded arc advancement: The one-tide result prompts a concrete proposal to share the record practice across gates.
+  - Recorded arc advancement: Mara and Davin surface the conflict between practical safety information and personal availability.
+  - Recorded arc advancement: The group keeps the result local and leaves cross-gate practice and the next watch unresolved.
+  - Recorded arc advancement: character: Mara; milestone_touched: Keeps a one-gate observation from becoming a cross-gate guarantee.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Separates a useful equipment record from a voluntary attendance choice.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Holds the safety need open without assigning other residents' availability.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Preserves the local result while leaving the wider shared practice open.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Keeps equipment evidence apart from names and future availability.; delta_pct: 0
+  - Accepted estimate: 7/10 (not a realized measurement)
+- Chapter 13: After the dispute over a shared watch, a neighboring gate group makes one current request for Mara and Davin to review a short maintenance note. They accept a bounded discussion at the community table, where the phrase "returned to mark" proves as ambiguous without a named physical reference as the local note once was. They give the group questions to answer about its own equipment and interval, without inferring the same fault or establishing a shared policy.
+  - Recorded arc advancement: A neighboring gate group's current request gives the cross-gate question a bounded local instance.
+  - Recorded arc advancement: Davin identifies the absent physical reference without diagnosing another gate.
+  - Recorded arc advancement: Mara and Davin return questions rather than a shared procedure or standing commitment.
+  - Recorded arc advancement: character: Mara; milestone_touched: Responds to one current request without turning it into recurring help.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Uses the local evidence lesson as a question, not a diagnosis of another gate.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Keeps a second record's ambiguous wording separate from the local mechanical finding.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Offers a bounded inquiry without transferring a local conclusion.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Leaves the record's limits explicit and future attendance undecided.; delta_pct: 0
+  - Accepted estimate: 5/10 (not a realized measurement)
+- Chapter 14: After the first bounded review, a neighboring gate group makes a separate current request to discuss its revised maintenance note. The note now names its own fixed reference and one authorized observation interval, but preserves only a single position with no earlier baseline. Mara and Davin distinguish that useful observation from proof of movement or cause, return one remaining question, and leave any next measurement to the group's own current authority.
+  - Recorded arc advancement: A separate current request lets the neighboring group show what changed after the first review.
+  - Recorded arc advancement: Naming a reference and interval makes one position legible while leaving movement and cause unproven.
+  - Recorded arc advancement: The neighboring group identifies its own next authority question without creating a cross-gate service or policy.
+  - Recorded arc advancement: character: Mara; milestone_touched: Responds to one current request without turning it into recurring help.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Uses the local evidence lesson as a question, not a diagnosis of another gate.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Keeps a second record's ambiguous wording separate from the local mechanical finding.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Offers a bounded inquiry without transferring a local conclusion.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Leaves the record's limits explicit and future attendance undecided.; delta_pct: 0
+  - Accepted estimate: 5/10 (not a realized measurement)
+- Chapter 15: The neighboring gate group reports a newly authorized paired observation made against its own fixed housing edge. The collar held the same measured position across that short ebb interval, but the group still has no earlier baseline and cannot infer historical movement or longer-term safety. When a resident wants the note to say the gate held and to name Mara and Davin as reviewers, they keep the result specific and let the group own its record and any next authorization.
+  - Recorded arc advancement: The neighboring group uses its own current authority to produce a paired observation.
+  - Recorded arc advancement: Equal readings add evidence about one interval without supplying a historical baseline or safety guarantee.
+  - Recorded arc advancement: Mara and Davin refuse to let their names or local finding stand in for another group's observation.
+  - Recorded arc advancement: character: Davin; milestone_touched: Uses the local evidence lesson as a question, not a diagnosis of another gate.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Shares bounded reassurance without promising a future outcome.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Keeps equipment evidence separate from personal identity and availability.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Leaves the record's limits explicit and future attendance undecided.; delta_pct: 0
+  - Accepted estimate: 5/10 (not a realized measurement)
+- Chapter 16: At a neighborhood meeting, residents propose placing the neighboring group's new paired reading beside Mara and Davin's one-tide note and reducing both to a reassuring shared summary. Mara wants the separate evidence to help people understand one another, while Davin points out that the gates, references, and intervals are not interchangeable. With each group's consent, they place the two scoped records side by side without merging the findings, naming Mara and Davin as reviewers, or establishing a shared watch.
+  - Recorded arc advancement: The two gate groups allow separate bounded records to be seen in one public place.
+  - Recorded arc advancement: Mara and Davin resist turning distinct readings into a shared safety claim.
+  - Recorded arc advancement: The community gains shared visibility without a shared procedure or personal watch commitment.
+  - Recorded arc advancement: character: Mara; milestone_touched: Shares bounded reassurance without promising a future outcome.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Keeps equipment evidence separate from personal identity and availability.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Keeps one gate's observation from becoming a cross-gate guarantee.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Offers a bounded inquiry without transferring a local conclusion.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Leaves the record's limits explicit and future attendance undecided.; delta_pct: 0
+  - Accepted estimate: 5/10 (not a realized measurement)
+- Chapter 17: After seeing the two separate records on the public board, a visitor from a third gate group asks whether they can use a shared method to interpret a note that says its mechanism returned to rest. Before Mara or Davin can answer, the neighboring group's member asks what the note actually measured, against which reference, and over what interval. The visitor sees that their own record lacks those details and decides to take the questions to their equipment steward, without requesting a diagnosis or creating a shared practice.
+  - Recorded arc advancement: The public display lets another group carry an evidence question back to its own equipment and authority.
+  - Recorded arc advancement: The same phrase does not make three gates share a mechanism or diagnosis.
+  - Recorded arc advancement: Mara and Davin allow a useful question to travel without making their participation or answer travel with it.
+  - Recorded arc advancement: character: Mara; milestone_touched: Responds to one current request without turning it into recurring help.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Uses the local evidence lesson as a question, not a diagnosis of another gate.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Keeps another group's ambiguous wording separate from the local mechanical finding.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Offers a bounded inquiry without transferring a local conclusion.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Leaves the record's limits explicit and future attendance undecided.; delta_pct: 0
+  - Accepted estimate: 5/10 (not a realized measurement)
+- Chapter 18: The visitor from the third gate group returns with its equipment steward after checking what remains of the old note. The record does not preserve a reference, interval, or earlier reading, and the steward authorizes one annotation to make that limit public without making a current safety finding. When residents try to turn the annotation into a shared status or method, Mara and Davin keep the third group's note separate and its next action with the people who can authorize it.
+  - Recorded arc advancement: The third gate group's own authority makes the limit in its historical note visible.
+  - Recorded arc advancement: Neighbors distinguish missing evidence from a present safety verdict.
+  - Recorded arc advancement: Public visibility grows without a common status, cross-gate method, or assumed personal availability.
+  - Recorded arc advancement: character: Davin; milestone_touched: Keeps another gate's missing reference separate from the local mechanical explanation.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Makes a record more legible without making a bounded correction into a shared policy.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Keeps evidence quality distinct from a claim about another gate's safety.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Shares the limits of a record without turning missing detail into a diagnosis or commitment.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Keeps a useful correction distinct from a transferable procedure.; delta_pct: 0
+  - Accepted estimate: 5/10 (not a realized measurement)
+- Chapter 19: The three gate groups review what the public board now shows. When residents ask for one shared safe-or-unsafe status, Mara and Davin help the groups see that their notes have different sources, intervals, and gaps. The groups choose a common display frame for this meeting, fill their own cards, and authorize them separately without merging findings or promising future review.
+  - Recorded arc advancement: The groups turn the public board into a shared view of separately owned notes.
+  - Recorded arc advancement: Common display prompts reveal rather than conceal differences in source, interval, and comparison.
+  - Recorded arc advancement: The groups choose the present display without establishing a permanent form, status, or review role.
+  - Recorded arc advancement: character: Mara; milestone_touched: Keeps public orientation from turning one gate's evidence into a cross-gate guarantee.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Separates the shape of a public record from the evidence and authority inside it.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Makes a useful shared display possible without making it a shared maintenance procedure.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Supports a common view of separate records without assigning a common conclusion or future duty.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Keeps equipment evidence separate from personal identity and availability.; delta_pct: 0
+  - Accepted estimate: 5/10 (not a realized measurement)
+- Chapter 20: The shared display stays on the public board after the meeting, and a resident moves Mara and Davin's one-tide note beneath a heading for current conditions. The groups realize the common frame does not distinguish when a record was written from when its observation occurred, especially for the third group's old note. Each group updates its own card to separate record dates from observation periods without creating a current safety status or a future maintenance duty.
+  - Recorded arc advancement: A reader's mistaken placement reveals that display context can imply currentness without new evidence.
+  - Recorded arc advancement: The shared frame separates when a record was made from when an observation occurred.
+  - Recorded arc advancement: Each group approves its own dates while future review and use remain open.
+  - Recorded arc advancement: character: Mara; milestone_touched: Keeps bounded evidence from being treated as a current promise.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Separates the date a record was made from the time an observation occurred.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Helps readers see the interval without implying future performance.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Makes the timing and limits of shared records visible without promising a later result.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Keeps a public record distinct from current access, review, or availability.; delta_pct: 0
+  - Accepted estimate: 5/10 (not a realized measurement)
+- Chapter 21: Before the next high tide, a neighbor asks whether the newly dated public card says the third gate is currently safe. Mara distinguishes an annotation date from an observation interval, and Davin keeps their gate's bounded result separate from the third group's historical note. The third group's steward chooses to label what its record cannot establish; nearby residents move their own stored papers as a precaution. The display informs separate local choices without assigning a shared status or a future watch.
+  - Recorded arc advancement: The dated annotation clarifies the record but does not create a current observation or future performance claim.
+  - Recorded arc advancement: Mara's fixed-datum result stays local to its named gate, reference, and one-tide interval.
+  - Recorded arc advancement: The third group's steward controls how its own historical record is described and what happens next.
+  - Recorded arc advancement: Residents take a proportionate precaution without converting it into a safety verdict or a standing watch.
+  - Recorded arc advancement: character: Mara; milestone_touched: States what the dated test establishes and what it cannot establish about people.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Offers an auditable equipment note whose reference, interval, and limits are explicit.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: States what the dated test establishes and what it cannot establish about people.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: States what the dated test establishes and what it cannot establish about people.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Offers an auditable equipment note whose reference, interval, and limits are explicit.; delta_pct: 0
+  - Accepted estimate: 7/10 (not a realized measurement)
+- Chapter 22: At the next high tide, residents want one public answer for all three gates and ask who copied the old collar mark. Mara refuses to turn the third group's undated observation or the local mechanical explanation into a cross-gate status or a claim about a person's intent. From the public path, she and Davin use the fixed datum to observe their repaired gate through the tide. Its collar stays aligned and the water remains short of the stores for this interval. Davin records the result with its date and limits, leaving the copied mark's author and the other gates' conditions unknown.
+  - Recorded arc advancement: The repaired local gate stays aligned through a second natural tide observation measured against the fixed datum.
+  - Recorded arc advancement: The date and interval make the latest result auditable without claiming future performance.
+  - Recorded arc advancement: Mara refuses to turn a mechanical explanation into a claim about the copied mark's author or intent.
+  - Recorded arc advancement: A useful local result does not become a safety status for other gates or a standing assignment.
+  - Recorded arc advancement: character: Mara; milestone_touched: States what the dated test establishes and what it cannot establish about people.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Offers an auditable equipment note whose reference, interval, and limits are explicit.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: States what the dated test establishes and what it cannot establish about people.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: States what the dated test establishes and what it cannot establish about people.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Offers an auditable equipment note whose reference, interval, and limits are explicit.; delta_pct: 0
+  - Accepted estimate: 9/10 (not a realized measurement)
+- Chapter 23: After the second natural tide observation, residents feel relief but ask whether the local gate can now be called safe for future tides. Mara keeps the result bounded to the two intervals they observed. Davin proposes a small legend that identifies a card's record date, observation interval, reference, and limits. Each group decides whether and how its own card appears; the third group retains its historical note with the missing interval visible. The board helps readers distinguish records without becoming a shared status, permanent procedure, or assigned maintenance duty.
+  - Recorded arc advancement: Two successful local observations bring relief without guaranteeing future performance.
+  - Recorded arc advancement: A small legend makes source, interval, reference, and limits visible without merging findings.
+  - Recorded arc advancement: Each group controls whether and how its own record appears in the current display.
+  - Recorded arc advancement: The display creates no shared safety status, automatic expiry, future review, or maintenance duty.
+  - Recorded arc advancement: character: Mara; milestone_touched: States what the dated test establishes and what it cannot establish about people.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Separates the shape of a public record from the evidence and authority inside it.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Keeps a useful correction distinct from a transferable procedure.; delta_pct: 0
+  - Recorded arc advancement: character: Mara; milestone_touched: Keeps a useful correction distinct from a transferable procedure.; delta_pct: 0
+  - Recorded arc advancement: character: Davin; milestone_touched: Keeps a public record distinct from personal identity and availability.; delta_pct: 0
+  - Accepted estimate: 5/10 (not a realized measurement)
+
+## THEMATIC BEAT
+How can a community act on shared evidence without claiming more about people than the evidence shows?
+
+Produce the YAML outline now. No prose, no commentary.

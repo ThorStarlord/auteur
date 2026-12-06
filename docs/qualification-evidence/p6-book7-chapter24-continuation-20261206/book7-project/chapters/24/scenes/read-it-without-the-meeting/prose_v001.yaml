@@ -1,0 +1,40 @@
+candidate_id: read-it-without-the-meeting:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: read-it-without-the-meeting
+  revision: 1
+  content_hash: sha256:f5e83024e8b4ee77b97aa98752b1ba51ef8cd8a8e2e4613ad8a8b31dd85f1023
+  path: chapters\24\scenes\read-it-without-the-meeting.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:2e4d2c3a99f1ba5a99fcd4e7199575b043bb832f115086decb4b713ed7bd6449
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Make the local record readable without turning two observed intervals
+    into an all-clear.
+  content_boundaries: []
+content_hash: sha256:d4a7d3e394b20222cbfd52cd7efbe71ec601acae8c99cc34e8cebaf914681e31
+generated_at: '2026-12-06T22:19:59.067651+00:00'
+accepted_at: '2026-12-06T22:20:53.689435+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

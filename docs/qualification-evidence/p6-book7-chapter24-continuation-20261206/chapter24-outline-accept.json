@@ -1,0 +1,28 @@
+{
+  "name": "chapter24-outline-accept",
+  "captured_at": "2026-12-06T22:13:36.131382+00:00",
+  "source_head": "3e94880735902898ae014b3af9638b43588d3893",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "argv": [
+    "state",
+    "accept",
+    "chapters/24/outline.yaml",
+    "--type",
+    "chapter_outline"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "chapter24-outline-accept.stdout.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "chapter24-outline-accept.stderr.txt",
+    "bytes": 246,
+    "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+  }
+}

@@ -1,0 +1,27 @@
+id: assemble-the-evidence-chain
+chapter_id: chapter_24
+participants:
+- mara
+- davin
+pov_character_id: davin
+location: Local gate group maintenance table
+goal: Make the local mechanical explanation traceable in the gate group file.
+opposition: The original mark has an unknown author, and the record must keep physical evidence
+  separate from personal attribution.
+turn: The neighbor asks who copied the old mark.
+decision: Davin records the evidence chain, dates, references, intervals, and limits, and leaves
+  the mark author unknown.
+outcome: The local record preserves how the mechanical conclusion follows without inventing a
+  person or a future reviewer.
+knowledge:
+- The original note used a copied paint mark on a replaceable bracket.
+- A retained scratch, fixed datum, bounded comparison, and correction support the mechanical explanation.
+- Two natural tide observations record the collar aligned to the fixed datum and dry stores for
+  those intervals.
+- The record does not identify the mark author or establish a future result.
+emotional_changes:
+- 'Davin: at ease with a record whose use did not depend on a hidden reviewer -> satisfied that
+  the evidence chain is readable and the unknown source remains explicit.'
+arc_realizations:
+- Davin offers an auditable equipment note whose reference, interval, and limits are explicit.
+- Mara states what the dated test establishes and what it cannot establish about people.
