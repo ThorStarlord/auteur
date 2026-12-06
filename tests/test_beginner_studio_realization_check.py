@@ -152,22 +152,28 @@ def test_check_source_stale_names_changed_sources(tmp_path):
     assert "redo the request" in result["errors"][0]["hint"].lower()
 
 
-def test_check_candidate_invalid_does_not_gate_authoritative_apply(tmp_path):
+def test_check_candidate_invalid_and_apply_refuses_tampered_review(tmp_path):
     store, review = _ready(tmp_path)
     sha = review["review"]["request_sha256"]
     path = _root(store) / "requests" / sha / "review.json"
     stored = json.loads(path.read_text(encoding="utf-8"))
     stored["candidate"]["elements"][0]["architecture_refs"] = ["missing"]
     path.write_text(json.dumps(stored), encoding="utf-8")
+    before = _snapshot(tmp_path)
 
     result = check_realization_application(store, sha)
     assert result["ok"] is False and result["status"] == "candidate_invalid"
     assert "CANDIDATE_INVALID" in _codes(result)
     assert any(code == "ARCHITECTURE_REF_UNKNOWN" for code in _codes(result))
 
-    # The check is advisory; apply remains the authority and re-reads stored bytes.
-    applied = apply_realization_review(store, sha)
-    assert applied["status"] == "ready"
+    # Apply is authoritative for the stored bytes too and validates before any write.
+    with pytest.raises(RealizationApplyConflict) as refused:
+        apply_realization_review(store, sha)
+    assert refused.value.code == "REALIZATION_CANDIDATE_INVALID"
+    apply_codes = [error["code"] for error in refused.value.errors]
+    assert "REALIZATION_CANDIDATE_INVALID" in apply_codes
+    assert "ARCHITECTURE_REF_UNKNOWN" in apply_codes
+    assert _snapshot(tmp_path) == before
 
 
 def test_checked_state_drift_then_apply_is_refused_by_apply_code(tmp_path):
@@ -186,6 +192,7 @@ def test_checked_state_drift_then_apply_is_refused_by_apply_code(tmp_path):
     with pytest.raises(RealizationApplyConflict) as refused:
         apply_realization_review(store, sha)
     assert refused.value.code == "REALIZATION_SOURCE_STALE"
+    assert refused.value.errors[0]["code"] == "REALIZATION_SOURCE_STALE"
     assert refused.value.changed_sources
     # The earlier check remains a record of the earlier state, never an apply guarantee.
     assert checked["state"]["state_token"]
@@ -233,11 +240,35 @@ def test_http_check_and_apply_conflict_include_apply_code_and_errors(tmp_path):
         assert status == 409
         assert refused["code"] == "REALIZATION_SOURCE_STALE"
         assert refused["errors"] and refused["changed_sources"]
+        assert refused["errors"][0]["code"] == "REALIZATION_SOURCE_STALE"
 
         status, _ = _call(server, "realization-one", "/check", {"request_sha256": "bad"})
         assert status == 400
         status, _ = _call(server, "missing-canvas", "/check", {"request_sha256": sha})
         assert status == 404
+    finally:
+        server.stop()
+        thread.join(timeout=2)
+        assert not thread.is_alive()
+
+
+def test_http_apply_refuses_tampered_review_with_authoritative_errors(tmp_path):
+    store, review = _ready(tmp_path)
+    sha = review["review"]["request_sha256"]
+    path = _root(store) / "requests" / sha / "review.json"
+    stored = json.loads(path.read_text(encoding="utf-8"))
+    stored["candidate"]["elements"][0]["architecture_refs"] = ["missing"]
+    path.write_text(json.dumps(stored), encoding="utf-8")
+    before = _snapshot(tmp_path)
+    server, thread = _server(tmp_path)
+    try:
+        status, refused = _call(server, "realization-one", "/apply", {"request_sha256": sha})
+        assert status == 409
+        assert refused["code"] == "REALIZATION_CANDIDATE_INVALID"
+        codes = [error["code"] for error in refused["errors"]]
+        assert "REALIZATION_CANDIDATE_INVALID" in codes
+        assert "ARCHITECTURE_REF_UNKNOWN" in codes
+        assert _snapshot(tmp_path) == before
     finally:
         server.stop()
         thread.join(timeout=2)

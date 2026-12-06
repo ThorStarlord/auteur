@@ -847,16 +847,6 @@ class _RequestHandler(BaseHTTPRequestHandler):
                         self._send_json(200, complete_realization(store, payload))
                 except FileNotFoundError as exc:
                     raise BeginnerRequestError(404, "working canvas not found") from exc
-                except RealizationApplyConflict as exc:
-                    # Apply re-reads and re-checks authoritatively; attach the
-                    # advisory check's structured detail for the same refusal.
-                    detail = check_realization_application(store, payload.get("request_sha256"))
-                    body = {"error": str(exc), "code": exc.code}
-                    if detail.get("errors"):
-                        body["errors"] = detail["errors"]
-                    if detail.get("changed_sources"):
-                        body["changed_sources"] = detail["changed_sources"]
-                    self._send_json(409, body)
                 return
             if (len(parts) == 7 and parts[:4] == ["api", "beginner", "studio", "canvases"]
                     and parts[5] == "mentor" and parts[6] in {"prepare", "host-agent-response"}):

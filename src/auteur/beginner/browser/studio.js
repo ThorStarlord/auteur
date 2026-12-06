@@ -205,6 +205,7 @@
   state.realizationStale = false;
   state.realizationReview = null; state.realizationPositions = {}; state.selectedRealization = null;
   state.realizationCheck = null;
+  state.realizationCheckEpoch = 0;
   function showRecoveryAction() {
     $("restore-deleted").hidden = !remote.ready || remote.failed || !Object.keys(state.deleted).length;
   }
@@ -1277,8 +1278,9 @@
   }
   function clearRealizationCheck() {
     state.realizationCheck = null;
+    state.realizationCheckEpoch += 1;
     var region = $("realization-check-result");
-    if (region) { region.replaceChildren(); region.hidden = true; }
+    if (region) region.replaceChildren();
     var copy = $("realization-copy-check-errors");
     if (copy) { copy.hidden = true; copy.textContent = "Copy check details"; }
   }
@@ -1296,12 +1298,13 @@
     var region = $("realization-check-result");
     if (!region) return;
     region.replaceChildren();
-    region.hidden = false;
     var lead = document.createElement("p");
     lead.textContent = heading || (payload.ok
       ? "The stored revision still satisfied the same checks against the current working state at " +
         (payload.checked_at || "the checked time") + ". This check is advisory; applying re-validates authoritatively and can still refuse."
-      : "The check did not establish that this revision can be applied. Nothing was changed.");
+      : "The check refused the stored revision (" + (payload.status || "not applicable") + ") at " +
+        (payload.checked_at || "the checked time") + ". It did not establish that apply would succeed. " +
+        "Applying re-validates authoritatively and can still refuse.");
     region.appendChild(lead);
     if (payload.changed_sources && payload.changed_sources.length) {
       var changed = document.createElement("p");
@@ -1337,7 +1340,7 @@
     button.textContent = "Copy check details";
     button.onclick = function () {
       var text = JSON.stringify(errors, null, 2);
-      var select = function () { button.textContent = "Check details ready to copy"; };
+      var select = function () { button.textContent = "Copy failed; select the listed errors and copy them manually"; };
       try {
         navigator.clipboard.writeText(text).then(function () {
           button.textContent = "Check details copied";
@@ -1357,9 +1360,9 @@
   function checkRealizationBeforeApply() {
     if (!state.realizationReview || !remote.ready || remote.failed) return;
     clearRealizationCheck();
+    var epoch = ++state.realizationCheckEpoch;
     var sha = state.realizationReview.request_sha256, canvasId = remote.canvasId;
     if ($("realization-check-result")) {
-      $("realization-check-result").hidden = false;
       $("realization-check-result").textContent = "Checking the stored revision against the current working state...";
     }
     if (remote.timer !== null) { clearTimeout(remote.timer); remote.timer = null; queueSave(); }
@@ -1371,8 +1374,10 @@
         body: JSON.stringify({request_sha256: sha})
       }).then(apiJson);
     }).then(function (payload) {
-      if (remote.canvasId === canvasId) renderRealizationCheck(payload);
+      if (remote.canvasId !== canvasId || state.realizationCheckEpoch !== epoch) return;
+      renderRealizationCheck(payload);
     }).catch(function (error) {
+      if (remote.canvasId !== canvasId || state.realizationCheckEpoch !== epoch) return;
       renderRealizationCheck({
         ok: false, errors: error.errors && error.errors.length ? error.errors : [{
           code: error.code || "CHECK_UNAVAILABLE", message: error.message
@@ -1536,7 +1541,7 @@
       status("Working Story Realization applied. Accepted fiction and canon are unchanged.");
     }).catch(function (error) {
       renderApplyFailure(error);
-      $("realization-status").textContent = "Apply refused (" + (error.code || "APPLY_REFUSED") + "): " + error.message;
+      $("realization-status").textContent = "Apply refused (" + (error.code || "APPLY_REFUSED") + ").";
     });
   }
   function copyCandidate() {

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import os
+import time
 
 import pytest
 from playwright.sync_api import sync_playwright
@@ -118,14 +119,64 @@ def test_review_check_is_advisory_apply_is_authoritative_and_persists(tmp_path, 
 
         page.reload()
         page.locator("#workspace-realization").click()
+        page.locator("#realization-refresh").click()
+        page.wait_for_function(
+            "document.querySelector('#realization-status').textContent.includes('Working concrete story proposal ready')"
+        )
         page.locator("#realization-review").wait_for(state="hidden")
-        assert page.locator("#realization-check-result").is_hidden()
-        assert "Working concrete story proposal ready" in page.locator(
-            "#realization-status"
-        ).inner_text()
+        assert page.locator("#realization-check-result").inner_text() == ""
         # The applied revision is the working proposal, rendered as a realization
         # node rather than a pending candidate.
         assert page.locator('#nodes .node.realization[data-item-id="assembly"]').count() >= 1
+    finally:
+        page.close()
+        server.stop()
+        thread.join(timeout=2)
+        assert not thread.is_alive()
+
+
+def test_late_check_response_is_ignored_after_a_save(tmp_path, browser):
+    _store(tmp_path)
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    try:
+        _open_review(page, server)
+
+        def delayed_check(route):
+            time.sleep(1.5)
+            route.continue_()
+
+        page.route("**/realization/check", delayed_check)
+        # The browser executes this timer while Playwright is blocked in the route
+        # handler, so the save completes before the delayed check response lands.
+        page.evaluate(
+            """() => setTimeout(() => {
+                const text = document.querySelector('#vision-text');
+                text.value = text.value + ' A saved change.';
+                document.querySelector('#vision-save').click();
+            }, 300)"""
+        )
+        page.locator("#realization-check").click()
+        page.wait_for_function(
+            "document.querySelector('#status').textContent.includes('saved locally')"
+        )
+        page.wait_for_timeout(2200)
+        assert "still satisfied" not in page.locator("#realization-check-result").inner_text()
+
+        page.unroute("**/realization/check")
+        with page.expect_response(
+            lambda response: response.request.method == "POST"
+            and response.url.endswith("/realization/check")
+        ) as checked:
+            page.locator("#realization-check").click()
+        assert checked.value.json()["status"] == "source_stale"
+        page.wait_for_function(
+            "document.querySelector('#realization-check-result').textContent.includes('SOURCE_STALE')"
+        )
+        assert "did not establish that apply would succeed" in page.locator(
+            "#realization-check-result"
+        ).inner_text()
     finally:
         page.close()
         server.stop()

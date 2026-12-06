@@ -998,30 +998,47 @@ def check_realization_application(store: CanvasStore, request_sha256: str) -> di
     return result
 
 
+def _apply_conflict(
+    code: str,
+    message: str,
+    hint: str,
+    *,
+    errors: list[dict] | None = None,
+    changed_sources: list[str] | None = None,
+) -> RealizationApplyConflict:
+    entry = {"code": code, "message": message, "hint": hint}
+    return RealizationApplyConflict(
+        code, message, errors=errors or [entry], changed_sources=changed_sources
+    )
+
+
 def apply_realization_review(store: CanvasStore, request_sha256: str) -> dict:
     if not isinstance(request_sha256, str) or not re.fullmatch(r"[a-f0-9]{64}", request_sha256):
         raise ValueError("valid realization request SHA is required")
     with _FilesystemLock(store._path(".canvas.lock")):
         pointer = _read(_root(store) / "latest_request.json")
         if not pointer or pointer["request_sha256"] != request_sha256:
-            raise RealizationApplyConflict(
+            raise _apply_conflict(
                 "REALIZATION_SUPERSEDED",
                 "a newer realization request superseded this review",
+                "Refresh or reload the working canvas to see the current review.",
             )
         review = _read(_root(store) / "requests" / request_sha256 / "review.json")
         if not review:
             current = _current(store)
             if current and current["request_sha256"] == request_sha256:
                 return project_realization(store)
-            raise RealizationApplyConflict(
+            raise _apply_conflict(
                 "REALIZATION_NO_REVIEW",
                 "no completed realization revision to apply",
+                "Submit the first realization through the coding agent before applying.",
             )
         current = _current(store)
         if not current or current["request_sha256"] != review["prior_request_sha256"]:
-            raise RealizationApplyConflict(
+            raise _apply_conflict(
                 "REALIZATION_BASELINE_CHANGED",
                 "realization baseline changed; review again",
+                "Prepare the revision again against the current working realization.",
             )
         request = load_host_agent_request(_root(store) / "requests" / request_sha256 / "request.json")
         source = json.loads(request.user)["source"]
@@ -1036,10 +1053,44 @@ def apply_realization_review(store: CanvasStore, request_sha256: str) -> dict:
         except (ValueError, KeyError, OSError):
             changed = ["source_unavailable"]
         if changed:
-            raise RealizationApplyConflict(
+            raise _apply_conflict(
                 "REALIZATION_SOURCE_STALE",
                 "architecture or working source changed; review again",
+                "Prepare a new revision or ask the coding agent to redo the request.",
                 changed_sources=changed,
+            )
+        try:
+            response = build_host_agent_response(request, json.dumps(review["candidate"]))
+            evaluation = _evaluate_response(store, request, response)
+        except ValidationError as exc:
+            raise _apply_conflict(
+                "REALIZATION_CANDIDATE_INVALID",
+                "the stored proposal violates the contract: " + str(exc),
+                "Give these errors to the coding agent and resubmit the revision.",
+            ) from exc
+        except _SourceStateError as exc:
+            raise _apply_conflict(
+                "REALIZATION_SOURCE_STALE",
+                "architecture or working source changed; review again",
+                "Prepare a new revision or ask the coding agent to redo the request.",
+                changed_sources=["source_unavailable"],
+            ) from exc
+        except ValueError as exc:
+            raise _apply_conflict(
+                "REALIZATION_CANDIDATE_INVALID",
+                "the stored proposal violates the contract: " + str(exc),
+                "Give these errors to the coding agent and resubmit the revision.",
+            ) from exc
+        if evaluation.reference_errors:
+            raise _apply_conflict(
+                "REALIZATION_CANDIDATE_INVALID",
+                "the stored proposal violates the contract",
+                "Give these errors to the coding agent and resubmit the revision.",
+                errors=[{
+                    "code": "REALIZATION_CANDIDATE_INVALID",
+                    "message": "the stored proposal violates the contract",
+                    "hint": "Give these errors to the coding agent and resubmit the revision.",
+                }, *evaluation.reference_errors],
             )
         _atomic_json_write(_root(store) / "current.json", {
             "request_sha256": request_sha256, "source_sha256": review["source_sha256"],

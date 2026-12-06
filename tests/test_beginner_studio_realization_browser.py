@@ -76,6 +76,7 @@ def test_realization_review_check_is_advisory_and_state_bound():
     ):
         assert f'id="{name}"' in html
     assert 'id="realization-check-result" role="status" aria-live="polite"' in html
+    assert 'id="realization-check-result" role="status" aria-live="polite" hidden' not in html
     assert "Checking is advisory" in html
     assert "Applying re-validates authoritatively and can still refuse" in html
     for function in (
@@ -86,6 +87,9 @@ def test_realization_review_check_is_advisory_and_state_bound():
         assert function in js
     assert '"/realization/check"' in js
     assert "clearRealizationCheck()" in js
+    assert "realizationCheckEpoch" in js
+    assert "state.realizationCheckEpoch !== epoch" in js
+    assert "select the listed errors and copy them manually" in js
     assert "not evidence that apply should have succeeded" in js
     assert "Applied fiction and canon are unchanged" not in js
     assert "Accepted fiction and canon are unchanged" in js
