@@ -1,0 +1,22 @@
+id: test-the-explanation-against-the-record
+chapter_id: chapter_08
+participants:
+- davin
+- mara
+pov_character_id: davin
+location: Shared ground-floor store, maintenance table
+goal: Check whether the combined measurements support a mechanical explanation of the gate's return.
+opposition: The notes preserve settings but omit their reference, and an exact record can still overstate what it proves about a person.
+turn: The pressure-phase comparison, retained scratch, copied bracket mark, and inspector's contact observations align in one sequence.
+decision: Davin writes the mechanism as an evidence-based explanation while leaving the original setter's identity and reason outside the record.
+outcome: The evidence supports that the collar was set against the copied bracket mark and ordinary tide pressure walks it back toward the old stop; it does not identify who made the setting or why.
+knowledge:
+- The collar's copied mark is not the gate's fixed datum.
+- The controlled one-tide comparison showed the collar move under load while the fixed datum stayed stable.
+- The inspection's polished crescent and displaced witness line support contact or movement at the collar.
+- Together the accepted records support the mechanical cause without establishing personal intent.
+emotional_changes:
+- 'Davin: uneasy that a clear explanation could invite a claim about a resident -> confident that the mechanism can be useful while personal motive stays outside the record'
+arc_realizations:
+- Davin makes the equipment reference and tide interval auditable.
+- Mara's calibrated record supports a decisive physical explanation without blame.

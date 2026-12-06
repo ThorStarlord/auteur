@@ -1,0 +1,106 @@
+{
+  "source_head": "7b669eb1f8e5df0025096d5819bebf567c2411ac",
+  "executor_kind": "host-agent",
+  "provider_called": false,
+  "generations": [
+    {
+      "scene_id": "align-the-references",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/08/scenes/align-the-references.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter8-continuation-20261206\\scene-prose-inputs\\align-the-references.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Connect the old copied bracket mark, fixed datum, one-tide reading, and inspection clue into an evidence-based explanation.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/align-the-references.md",
+      "word_count": 238,
+      "stdout": {
+        "path": "chapter8-expression-align-the-references-generate.stdout.txt",
+        "bytes": 33,
+        "sha256": "93fe2eee6458cf599db6956bf64a460b3b864eb80f10e4885d2eba5d54eb44dc"
+      },
+      "stderr": {
+        "path": "chapter8-expression-align-the-references-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "test-the-explanation-against-the-record",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/08/scenes/test-the-explanation-against-the-record.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter8-continuation-20261206\\scene-prose-inputs\\test-the-explanation-against-the-record.md",
+        "--pov",
+        "Davin",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Make the mechanical deduction auditable while keeping any person?s intent outside the evidence.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/test-the-explanation-against-the-record.md",
+      "word_count": 231,
+      "stdout": {
+        "path": "chapter8-expression-test-the-explanation-against-the-record-generate.stdout.txt",
+        "bytes": 52,
+        "sha256": "ff0aa2e91764af112b98735f560d174283f10483bd6f50ef4396d54b707bce65"
+      },
+      "stderr": {
+        "path": "chapter8-expression-test-the-explanation-against-the-record-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "request-a-correction-window",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/08/scenes/request-a-correction-window.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter8-continuation-20261206\\scene-prose-inputs\\request-a-correction-window.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Obtain one fresh, monitored collar-realignment authorization without implying future access.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/request-a-correction-window.md",
+      "word_count": 225,
+      "stdout": {
+        "path": "chapter8-expression-request-a-correction-window-generate.stdout.txt",
+        "bytes": 40,
+        "sha256": "71205ee3f531e840f3ef77ac27ad3284499fcf9e62285af5aea60b5e98d4532c"
+      },
+      "stderr": {
+        "path": "chapter8-expression-request-a-correction-window-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

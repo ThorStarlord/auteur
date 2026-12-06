@@ -1,0 +1,68 @@
+{
+  "source_head": "7b669eb1f8e5df0025096d5819bebf567c2411ac",
+  "acceptances": [
+    {
+      "scene_id": "align-the-references",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/08/scenes/align-the-references.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter8-scene-align-the-references-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter8-scene-align-the-references-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "test-the-explanation-against-the-record",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/08/scenes/test-the-explanation-against-the-record.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter8-scene-test-the-explanation-against-the-record-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter8-scene-test-the-explanation-against-the-record-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "request-a-correction-window",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/08/scenes/request-a-correction-window.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter8-scene-request-a-correction-window-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter8-scene-request-a-correction-window-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

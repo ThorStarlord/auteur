@@ -1,0 +1,40 @@
+candidate_id: test-the-explanation-against-the-record:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: test-the-explanation-against-the-record
+  revision: 1
+  content_hash: sha256:2af9b2b5d33dc7f185b0bee19b66d432b6f99c99b90d6a8ce673d1d7b972c4db
+  path: chapters\08\scenes\test-the-explanation-against-the-record.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:98e72fce502120bae4827aa731164dfa556c1ef8bb7398d4e636664050e89523
+expression_constraints:
+  pov: Davin
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Make the mechanical deduction auditable while keeping any person?s
+    intent outside the evidence.
+  content_boundaries: []
+content_hash: sha256:e5abae8642d9d5ef3bc158940a89ab5bacad3189cbe44d737d7a6bb1df6c9213
+generated_at: '2026-12-06T18:23:10.345656+00:00'
+accepted_at: '2026-12-06T18:24:07.364521+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

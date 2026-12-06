@@ -1,0 +1,22 @@
+id: align-the-references
+chapter_id: chapter_08
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Shared ground-floor store, notice table
+goal: Explain how the collar and gate references relate using the accepted evidence.
+opposition: The old record looks precise, but it copied a mark on the replaceable bracket without naming the fixed datum.
+turn: The dated pressure-phase comparison and inspector's contact report show the collar moving while the fixed datum stays stable.
+decision: Mara lays the four records side by side and asks Davin to name what each one measures.
+outcome: The physical references become distinguishable, and the marks can be read as parts of one mechanical sequence rather than competing settings.
+knowledge:
+- The copied paint mark is on the replaceable collar, not the gate frame's fixed datum.
+- The retained alignment scratch remains on the fixed datum.
+- Under pressure the collar moved while the fixed datum remained stable.
+- The inspection found a polished edge and displaced witness line consistent with collar movement.
+emotional_changes:
+- 'Mara: cautious about naming a cause from an incomplete inspection -> ready to explain the mechanical cause supported by the combined record'
+arc_realizations:
+- Mara uses the fixed datum rather than the copied collar mark to understand the old setting.
+- Davin identifies what each dated measurement and inspection mark refers to.
