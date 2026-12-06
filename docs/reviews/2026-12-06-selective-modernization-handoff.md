@@ -47,9 +47,11 @@ path-recompute failure mode. The deviation is machine-recorded in
 
 - Retained: `prompt-handoff` (legacy alias), `triage`, `tdd`,
   `data-access-layer-auditor` (no capability change in this slice).
-- Deferred: `workflow-orchestrator` → `workflow-planner`. The replacement is
-  vendored and live references remain; migrating them changes the gate's
-  hardcoded paths and is not part of this bounded slice.
+- Deferred: `workflow-orchestrator` → `workflow-planner`. Auteur keeps the
+  vendored `workflow-orchestrator`; upstream's `workflow-planner` remains an
+  excluded path, not a vendored replacement. Live references remain, and
+  migrating them changes the gate's hardcoded paths, so it is not part of this
+  bounded slice.
 - Deferred: repo-sensemaker/probe-engine modernization, post-pin
   `change-impact-analysis`, and `validate-artifact --json`.
 
@@ -69,10 +71,16 @@ path-recompute failure mode. The deviation is machine-recorded in
 ## Validation
 
 ```text
-python scripts/verify_vendored_contract.py
-python -m pytest tests/test_vendored_contract.py tests/test_skill_registry_discoverability.py tests/test_check_script.py -q
-python scripts/check.py --skip-pytest --ruff-paths scripts/validate-repo.py scripts/verify_vendored_contract.py tests/test_vendored_contract.py tests/test_skill_registry_discoverability.py
+python scripts/verify_vendored_contract.py                      # OK, exit 0
+python -m pytest tests/test_vendored_contract.py tests/test_skill_registry_discoverability.py tests/test_check_script.py -q   # 45 passed
+python scripts/check.py --skip-pytest --ruff-paths tests/test_vendored_contract.py tests/test_skill_registry_discoverability.py   # exit 0
 ```
+
+`scripts/` is outside the Ruff selection in `.github/workflows/validation.yml`
+(CI collects `src/*.py` and `tests/*.py` only). Pointing Ruff at the modified
+`scripts/validate-repo.py` reports 23 inherited `W293` findings that are
+identical on untouched `origin/main`; they are not introduced here and are not
+mass-remediated in this slice.
 
 The verifier remains offline; it validates declared shape, presence, digests and
 dispositions, not upstream equivalence.

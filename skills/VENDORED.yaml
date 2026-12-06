@@ -255,6 +255,13 @@ excluded:
   - scripts/repo_probes.py
   - scripts/validate-probe-report.py
   - scripts/brief_skeleton.py
+  # Upstream's run-ledger/create-artifact/validate-and-record runtime. The
+  # adopted handoff skill omits its Execution Protocol because these scripts
+  # would create a second artifact-path owner beside Auteur's orchestration
+  # runtime; their presence here is drift.
+  - scripts/run-ledger.py
+  - scripts/create-artifact.py
+  - scripts/validate-and-record.py
 
 known_characteristics:
   - "The vendored validate-repo.py reports exactly six non-critical warnings: recursive workflow-orchestrator steps in fast-path-workflow and full-fog-workflow; and four unregistered-artifact warnings in ui-implementation-workflow (ui_flows and screen_specs produced and consumed). These are characteristics of the retained compatibility surface and the gate treats them as warnings (non-blocking)."
