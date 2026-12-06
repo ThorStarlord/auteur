@@ -1,0 +1,68 @@
+{
+  "source_head": "473f5f3a559b73c2bee615a71f0598af4d4ccb85",
+  "acceptances": [
+    {
+      "scene_id": "share-the-reading",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/06/scenes/share-the-reading.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter6-scene-share-the-reading-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter6-scene-share-the-reading-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "write-what-the-test-says",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/06/scenes/write-what-the-test-says.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter6-scene-write-what-the-test-says-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter6-scene-write-what-the-test-says-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "request-a-diagnostic-visit",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/06/scenes/request-a-diagnostic-visit.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter6-scene-request-a-diagnostic-visit-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter6-scene-request-a-diagnostic-visit-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

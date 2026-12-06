@@ -1,0 +1,27 @@
+id: share-the-reading
+chapter_id: chapter_06
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Shared ground-floor store, notice table
+goal: Give neighbors a useful account of the pressure-phase observation.
+opposition: The two-millimeter collar shift is concrete, but it does not explain why
+  the gate returns to its old stop or identify a safe repair.
+turn: A neighbor asks whether the reading proves the gate itself stayed fixed; Mara
+  must separate the stable datum from the moving collar.
+decision: Mara shares the paired measurements and says what the one-time test did
+  not establish.
+outcome: The neighbors receive the result without a claim of fault, cause, or repair.
+knowledge:
+- The replaceable collar shifted two millimeters under pressure.
+- The fixed datum remained stable during the repeated reading.
+- The comparison did not identify the mechanical cause or determine a repair.
+emotional_changes:
+- 'Mara: desire to give neighbors a complete answer -> willingness to report a bounded
+  result'
+- 'Davin: concern that an incomplete result will be dismissed -> confidence that named
+  limits make it useful'
+arc_realizations:
+- Mara lets the evidence constrain what she promises.
+- Davin helps preserve the measurement difference without turning it into an accusation.

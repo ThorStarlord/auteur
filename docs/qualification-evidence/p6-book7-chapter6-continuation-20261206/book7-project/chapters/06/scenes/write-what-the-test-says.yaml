@@ -1,0 +1,28 @@
+id: write-what-the-test-says
+chapter_id: chapter_06
+participants:
+- mara
+- davin
+pov_character_id: davin
+location: Shared ground-floor store, notice table
+goal: Write a public note that neighbors can use without treating the measurement
+  as a diagnosis.
+opposition: The first plain-language description blurs movement of the replaceable
+  collar with movement of the gate and invites a conclusion the test did not support.
+turn: Mara catches the wording before it is copied to the notice board; the two measured
+  references need separate names.
+decision: 'Davin writes a two-part note: what the test measured and what remains unknown.'
+outcome: The record says the collar moved two millimeters under load, the fixed datum
+  held, and a qualified inspection is being requested.
+knowledge:
+- The fixed datum and replaceable collar must remain distinct in the public account.
+- No adjustment was made during the pressure-phase window.
+- The inspection request has not yet been authorized.
+emotional_changes:
+- 'Davin: exact columns feel complete -> exact measurements require explicit limits'
+- 'Mara: fear that caution will sound evasive -> recognition that a narrow statement
+  can still be useful'
+arc_realizations:
+- Davin carries the physical references and the measurement limit into the shared
+  record.
+- Mara avoids a confident diagnosis when the result supports only a next question.
