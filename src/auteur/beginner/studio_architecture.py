@@ -1128,6 +1128,53 @@ def _current_candidate_is_stale(store: CanvasStore, current: dict | None) -> boo
     return bool(current) and _current_candidate_freshness(store, current) == "stale"
 
 
+ARCHITECTURE_GUIDE = "docs/agents/studio-architecture-bridge.md"
+
+
+def architecture_handoff(
+    store: CanvasStore, *, status: str, request: HostAgentRequest | None, review: dict | None,
+) -> dict:
+    """The owner's own bridge commands for this canvas, and the message the author can give a coding agent.
+
+    It names commands and runs nothing. A first architecture becomes the working architecture when its candidate is
+    submitted; a revision is only stored as a review, which the author reads before anything is applied.
+    """
+    base = f'python -m auteur.beginner.studio_architecture --project "{store.project_root}" --canvas {store.canvas_id}'
+    handoff: dict[str, str] = {
+        "show": f"{base} show",
+        "resume": f"{base} resume",
+        "guide": ARCHITECTURE_GUIDE,
+        "environment": "PYTHONUTF8=1",
+    }
+    revision = bool(request and request.settings.get("operation") == "revise")
+    if status == "awaiting_host_agent":
+        handoff["complete"] = f"{base} complete-file --candidate <architecture.json>"
+        outcome = (
+            "A revision is stored as a review for the author to read; it does not change the working architecture "
+            "until the author applies it."
+            if revision else
+            "The first architecture becomes the working architecture when submitted. It is an agent proposal, "
+            "not accepted story meaning."
+        )
+        handoff["message"] = (
+            f'Please fulfil the pending Narrative Architecture request for the Auteur canvas "{store.canvas_id}".\n'
+            f"1. Read the request: {handoff['show']}\n"
+            f"2. Write the complete candidate as ONE schema_version 2 JSON object, following the request's "
+            f"instructions and {ARCHITECTURE_GUIDE}.\n"
+            f"3. Submit it: {handoff['complete']}\n"
+            f"{outcome} Set PYTHONUTF8=1 first (PowerShell: $env:PYTHONUTF8 = '1')."
+        )
+    if review and isinstance(review.get("request_sha256"), str):
+        handoff["apply"] = f"{base} apply-review --request-sha256 {review['request_sha256']}"
+        handoff["message"] = (
+            f'A revision for the Auteur canvas "{store.canvas_id}" is ready for the author to review.\n'
+            f"1. Read the review: {handoff['show']}\n"
+            f"2. Apply it only when the author asks you to: {handoff['apply']}\n"
+            "Applying changes the working architecture only; accepted story meaning is never changed."
+        )
+    return handoff
+
+
 def project_architecture(store: CanvasStore) -> dict:
     store.load()
     pointer = _read(_root(store) / "latest_request.json")
@@ -1165,6 +1212,9 @@ def project_architecture(store: CanvasStore) -> dict:
         "changed_sources": freshness.get("changed_sources", []),
         "downstream_changed": freshness.get("downstream_changed", False),
         "request": req.model_dump() if pending and not review else None,
+        "handoff": architecture_handoff(
+            store, status=status, request=req if pending else None, review=review,
+        ),
         "candidate": current["candidate"] if current else None,
         "candidate_request_sha256": current["request_sha256"] if current else None,
         "review": _review_with_book_evidence(store, review),

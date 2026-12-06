@@ -907,3 +907,60 @@ def test_design_context_fingerprint_tracks_guidance_not_system_prompt(tmp_path, 
     principles[2] = (source, principle + " Keep the organization supported by evidence.")
     monkeypatch.setattr(studio_architecture, "_DESIGN_PRINCIPLES", tuple(principles))
     assert project_architecture(store)["status"] == "guidance_changed"
+
+
+def _handoff_base(tmp_path):
+    return f'python -m auteur.beginner.studio_architecture --project "{tmp_path.resolve()}" --canvas story-one'
+
+
+def test_pending_architecture_projects_self_describing_agent_handoff(tmp_path, capsys):
+    store = working_store(tmp_path)
+    prepare_architecture(store)
+    handoff = project_architecture(store)["handoff"]
+    base = _handoff_base(tmp_path)
+    assert handoff["show"] == f"{base} show"
+    assert handoff["resume"] == f"{base} resume"
+    assert handoff["complete"] == f"{base} complete-file --candidate <architecture.json>"
+    assert "apply" not in handoff
+    assert handoff["guide"] == "docs/agents/studio-architecture-bridge.md"
+    assert handoff["environment"] == "PYTHONUTF8=1"
+    message = handoff["message"]
+    assert handoff["show"] in message and handoff["complete"] in message
+    assert "first architecture becomes the working architecture" in message
+    assert "not accepted story meaning" in message
+    # The advertised read-only commands are the owner's real commands.
+    assert main(["--project", str(tmp_path), "--canvas", "story-one", "show"]) == 0
+    assert main(["--project", str(tmp_path), "--canvas", "story-one", "resume"]) == 0
+    capsys.readouterr()
+
+
+def test_revision_handoff_offers_apply_only_after_review(tmp_path):
+    store = working_store(tmp_path)
+    complete_architecture(store, response(prepare_architecture(store), candidate()))
+    prepare_architecture(store, "More dread.")
+    reviewed = complete_architecture(store, response(project_architecture(store), candidate()))
+    review_sha = reviewed["review"]["request_sha256"]
+    handoff = project_architecture(store)["handoff"]
+    base = _handoff_base(tmp_path)
+    assert handoff["apply"] == f"{base} apply-review --request-sha256 {review_sha}"
+    assert "complete" not in handoff
+    assert "ready for the author to review" in handoff["message"]
+    assert "Apply it only when the author asks you to" in handoff["message"]
+    assert handoff["apply"] in handoff["message"]
+
+
+def test_revision_request_handoff_states_review_before_application(tmp_path):
+    store = working_store(tmp_path)
+    complete_architecture(store, response(prepare_architecture(store), candidate()))
+    prepare_architecture(store, "More dread.")
+    message = project_architecture(store)["handoff"]["message"]
+    assert "stored as a review" in message
+    assert "does not change the working architecture" in message
+
+
+def test_ready_architecture_has_read_commands_without_a_pending_action(tmp_path):
+    store = working_store(tmp_path)
+    complete_architecture(store, response(prepare_architecture(store), candidate()))
+    handoff = project_architecture(store)["handoff"]
+    assert set(handoff) == {"show", "resume", "guide", "environment"}
+    assert "message" not in handoff
