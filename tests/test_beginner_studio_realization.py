@@ -14,9 +14,11 @@ from auteur.beginner.persistence import BeginnerConcurrencyError
 from auteur.beginner.studio_store import CanvasStore
 from auteur.beginner.studio_architecture import prepare_architecture, complete_architecture
 from auteur.beginner.studio_realization import (
-    _source_snapshot, apply_realization_review, complete_realization,
+    _reference_errors, _source_snapshot, apply_realization_review,
+    check_realization_candidate, complete_realization,
     prepare_realization, project_realization,
 )
+from auteur.beginner.studio_realization import ContextualRealizationCandidate
 from auteur.host_agent import HostAgentRequest, build_host_agent_response
 
 SRC = Path(__file__).resolve().parents[1] / "src"
@@ -346,6 +348,7 @@ def test_ready_realization_has_read_commands_without_a_pending_action(tmp_path):
     assert set(handoff) == {"show", "guide"}
 
 
+
 def test_realization_cli_serializes_non_ascii_request_without_utf8_mode(tmp_path):
     store = store_with_architecture(tmp_path, "A mystery guided by a moving star \U0001F9ED.")
     prepare_realization(store)
@@ -366,3 +369,155 @@ def test_realization_cli_serializes_non_ascii_request_without_utf8_mode(tmp_path
     shown = json.loads(result.stdout.decode("ascii"))
     assert shown["status"] == "awaiting_host_agent"
     assert "\U0001F9ED" in shown["request"]["user"]
+
+def _tree_snapshot(root):
+    return {
+        path.relative_to(root).as_posix(): path.read_bytes()
+        for path in root.rglob("*")
+        if path.is_file()
+    }
+
+
+def _codes(result):
+    return [error["code"] for error in result["errors"]]
+
+
+def test_check_file_accepts_a_valid_candidate_without_writing(tmp_path):
+    store = store_with_architecture(tmp_path)
+    prepare_realization(store, ["growth"])
+    before = _tree_snapshot(tmp_path)
+    result = check_realization_candidate(store, json.dumps(candidate()))
+    assert result["ok"] is True and result["errors"] == []
+    assert _tree_snapshot(tmp_path) == before
+
+
+def test_check_file_reports_schema_and_response_failures(tmp_path):
+    store = store_with_architecture(tmp_path)
+    prepare_realization(store, ["growth"])
+    before = _tree_snapshot(tmp_path)
+    assert _codes(check_realization_candidate(store, "")) == ["RESPONSE_INVALID"]
+    assert _codes(check_realization_candidate(store, "{")) == [
+        "CANDIDATE_SCHEMA_INVALID"
+    ]
+    assert _tree_snapshot(tmp_path) == before
+
+
+def test_check_file_reports_reference_and_coverage_failures(tmp_path):
+    store = store_with_architecture(tmp_path)
+    prepare_realization(store, ["growth"])
+
+    unknown = candidate()
+    unknown["elements"][0]["architecture_refs"] = ["missing"]
+    assert "ARCHITECTURE_REF_UNKNOWN" in _codes(
+        check_realization_candidate(store, json.dumps(unknown))
+    )
+
+    uncovered = candidate()
+    for element in uncovered["elements"]:
+        element["architecture_refs"] = ["generosity"]
+    assert _codes(check_realization_candidate(store, json.dumps(uncovered))) == [
+        "FOCUS_NOT_COVERED"
+    ]
+
+    anchor = candidate()
+    anchor["elements"][0]["anchor_refs"] = ["emotion_target:dread"]
+    assert "ANCHOR_REF_UNSUPPLIED" in _codes(
+        check_realization_candidate(store, json.dumps(anchor))
+    )
+
+    feedback = candidate()
+    feedback["architecture_feedback"][0]["architecture_node_id"] = "ghost"
+    assert "FEEDBACK_REF_UNKNOWN" in _codes(
+        check_realization_candidate(store, json.dumps(feedback))
+    )
+
+
+def test_check_file_reports_stale_source_and_no_pending_request(tmp_path):
+    store = store_with_architecture(tmp_path)
+    prepare_realization(store, ["growth"])
+    vision = next(item for item in store.load().items if item.id == "story-vision")
+    store.apply(
+        "update-item", expected_revision=store.load().revision,
+        command_id="change-vision-for-check",
+        payload={"item": vision.model_copy(
+            update={"content": vision.content + " Revised."}
+        ).model_dump(mode="json")},
+    )
+    result = check_realization_candidate(store, json.dumps(candidate()))
+    assert _codes(result) == ["SOURCE_STALE"]
+    assert result["changed_sources"]
+
+    empty = CanvasStore(tmp_path / "no-request", "no-request")
+    empty.create()
+    assert _codes(check_realization_candidate(empty, json.dumps(candidate()))) == [
+        "NO_PENDING_REQUEST"
+    ]
+
+
+def test_check_file_reports_source_unavailable_without_writing(tmp_path, monkeypatch):
+    store = store_with_architecture(tmp_path)
+    prepare_realization(store, ["growth"])
+    before = _tree_snapshot(tmp_path)
+    from auteur.beginner import studio_realization
+
+    def unavailable(*_args, **_kwargs):
+        raise ValueError("architecture is gone")
+
+    monkeypatch.setattr(studio_realization, "_source_snapshot", unavailable)
+    result = check_realization_candidate(store, json.dumps(candidate()))
+    assert _codes(result) == ["SOURCE_UNAVAILABLE"]
+    assert _tree_snapshot(tmp_path) == before
+
+
+def test_reference_errors_cover_contextual_and_comparative_checks():
+    source = {
+        "architecture": {"nodes": [{"id": "n"}]},
+        "focus_ids": [],
+        "creative_anchors": [],
+        "creative_context": {"sources": [
+            {"ref": "ctx:a", "kind": "inquiry_alternative"},
+            {"ref": "ctx:b", "kind": "inquiry_alternative"},
+        ]},
+    }
+    proposal = ContextualRealizationCandidate.model_validate({
+        "schema_version": 2,
+        "summary": "Two alternatives.",
+        "elements": [
+            {"id": "one", "kind": "scene", "title": "One",
+             "description": "First branch.", "architecture_refs": ["n"],
+             "context_refs": ["ctx:a", "ctx:b"]},
+        ],
+    })
+    codes = [error["code"] for error in _reference_errors(proposal, source)]
+    assert "COMPARATIVE_SCENE_CONFLICT" in codes
+
+    unsupplied = proposal.model_copy(deep=True)
+    unsupplied.elements[0].context_refs = ["ctx:a", "ctx:z"]
+    codes = [error["code"] for error in _reference_errors(unsupplied, source)]
+    assert "CONTEXT_REF_UNSUPPLIED" in codes
+
+    missing = proposal.model_copy(deep=True)
+    missing.elements[0].context_refs = ["ctx:a"]
+    codes = [error["code"] for error in _reference_errors(missing, source)]
+    assert "COMPARATIVE_SCENE_MISSING" in codes
+
+    uncovered = proposal.model_copy(deep=True)
+    uncovered.elements[0].context_refs = ["ctx:a"]
+    source_one = {**source, "creative_context": {"sources": [
+        {"ref": "ctx:a", "kind": "inquiry_alternative"},
+        {"ref": "ctx:b", "kind": "inquiry_alternative"},
+    ]}}
+    codes = [error["code"] for error in _reference_errors(uncovered, source_one)]
+    assert "COMPARATIVE_SCENE_MISSING" in codes
+
+
+def test_check_handoff_names_check_then_complete(tmp_path):
+    store = store_with_architecture(tmp_path)
+    prepared = prepare_realization(store, ["growth"])
+    handoff = prepared["handoff"]
+    assert handoff["check"].endswith("check-file --candidate <realization.json>")
+    assert handoff["complete"].endswith("complete-file --candidate <realization.json>")
+    assert "Check it, and fix every reported error" in handoff["message"]
+    assert "Submit only when the check exits 0" in handoff["message"]
+    assert "Stop after submitting" in handoff["message"]
+
