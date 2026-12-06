@@ -121,6 +121,36 @@ def test_compile_novel_romance():
     assert blueprint.tension_waveform.target_curve[3].chapter_index == 25
 
 
+def test_compile_emotional_context_truncates_at_a_complete_word():
+    identity = StoryIdentity(
+        title="The Open Interval",
+        core_answer="A public open square leaves its interval uncovered; a later invitation does not provide coverage.",
+        target_experience=TargetExperience(
+            primary="curiosity",
+            progression="curiosity -> ambiguity -> recognition",
+            avoid=[],
+        ),
+        story_type=StoryType(
+            medium=StoryMedium.SHORT_STORY,
+            mode=StoryMode.INTIMATE,
+            genre=Genre.MYSTERY,
+            subgenres=[],
+            target_audience=TargetAudience.ADULT,
+        ),
+        central_engine=HighLevelCentralEngine(
+            want="Inez wants to understand why an open square and a later invitation are read as one promise despite separate dates.",
+            resistance="The prior offer ended and the resident declined the next interval.",
+            conflict="Inez follows dated evidence without asking for the resident's identity.",
+            stakes="A neighbor may wait for help never offered.",
+            change="Inez accepts the record's limits as sufficient evidence.",
+        ),
+    )
+
+    blueprint = compile_to_blueprint(identity)
+
+    assert "an open square and a later\u2026." in blueprint.emotional_design.per_act_tones[0].tone
+
+
 def test_compile_explicit_length_override():
     identity = StoryIdentity(
         title="Short Epic",

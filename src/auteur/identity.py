@@ -9,6 +9,7 @@ from __future__ import annotations
 from datetime import datetime, timezone
 from enum import Enum
 from pathlib import Path
+from textwrap import shorten
 from typing import Self, TYPE_CHECKING
 import yaml
 from pydantic import BaseModel, Field, model_validator
@@ -480,6 +481,11 @@ def _generate_checkable_claims(text: str, claim_type: str) -> list[str]:
     return claims
 
 
+def _bounded_excerpt(text: str, limit: int) -> str:
+    """Keep generated Blueprint context bounded without cutting off a word."""
+    return shorten(text, width=limit, placeholder="\u2026")
+
+
 def _populate_thread_claims(thread: StoryThread, genre_label: str) -> StoryThread:
     """Populate empty checkable_claims on a StoryThread from its author_text fields."""
     for field_name in ("want", "resistance", "conflict", "stakes", "change"):
@@ -868,17 +874,26 @@ def compile_to_blueprint(identity: StoryIdentity) -> StoryBlueprint:
             ActTone(
                 act_index=1,
                 label="Setup",
-                tone=f"{act_1_emotion.capitalize()}: Establishing the initial situation and the core desire: {identity.central_engine.want[:60]}.",
+                tone=(
+                    f"{act_1_emotion.capitalize()}: Establishing the initial situation and the core desire: "
+                    f"{_bounded_excerpt(identity.central_engine.want, 60)}."
+                ),
             ),
             ActTone(
                 act_index=2,
                 label="Confrontation",
-                tone=f"{act_2_emotion.capitalize()}: Rising conflict driven by the core resistance: {identity.central_engine.resistance[:60]}.",
+                tone=(
+                    f"{act_2_emotion.capitalize()}: Rising conflict driven by the core resistance: "
+                    f"{_bounded_excerpt(identity.central_engine.resistance, 60)}."
+                ),
             ),
             ActTone(
                 act_index=3,
                 label="Resolution",
-                tone=f"{act_3_emotion.capitalize()}: The final confrontation, high stakes, and the ultimate transformation: {identity.central_engine.change[:60]}.",
+                tone=(
+                    f"{act_3_emotion.capitalize()}: The final confrontation, high stakes, and the ultimate transformation: "
+                    f"{_bounded_excerpt(identity.central_engine.change, 60)}."
+                ),
             ),
         ],
     )
@@ -898,7 +913,7 @@ def compile_to_blueprint(identity: StoryIdentity) -> StoryBlueprint:
     theme_question = (
         identity.open_questions[0]
         if identity.open_questions
-        else f"What is the true cost of pursuing {identity.central_engine.want[:30]}?"
+        else f"What is the true cost of pursuing {_bounded_excerpt(identity.central_engine.want, 30)}?"
     )
     theme = ThematicCore(
         central_question=theme_question,
