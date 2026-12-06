@@ -1,0 +1,40 @@
+candidate_id: a-status-at-the-waterline:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: a-status-at-the-waterline
+  revision: 1
+  content_hash: sha256:f9b9f4b546898f5733b39c9f77cf0c840a21928289be03d46b851293cac2b4dc
+  path: chapters\22\scenes\a-status-at-the-waterline.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:ad76ff3577522368ed572db950df16d5cc78b09a374df421ed3fa4cc4cd40b4f
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Hold the line between a known mechanism and unknown people or other
+    gates.
+  content_boundaries: []
+content_hash: sha256:e3dff0e724a1c848a83ec4abd487e24fdd9aac17feaae3e52628a9e9aa2e711d
+generated_at: '2026-12-06T21:53:24.519075+00:00'
+accepted_at: '2026-12-06T21:54:42.200354+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

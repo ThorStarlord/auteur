@@ -1,0 +1,40 @@
+candidate_id: hold-to-the-fixed-datum:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: hold-to-the-fixed-datum
+  revision: 1
+  content_hash: sha256:acfe24a61487bbfcec4952e4eb8e52c137ca2395399a917071bec29dc4bba42a
+  path: chapters\22\scenes\hold-to-the-fixed-datum.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:26315db9b3ab8a1175a3374defcad464115638b2b5f9d622d19fd9f6daa30bb8
+expression_constraints:
+  pov: Davin
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Observe the repaired collar against the fixed datum through this
+    natural tide.
+  content_boundaries: []
+content_hash: sha256:1c6680f2a2d39f803d857efaf55e634dca18c93ad4f53971365c57ad948216ea
+generated_at: '2026-12-06T21:53:28.577211+00:00'
+accepted_at: '2026-12-06T21:54:47.068549+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

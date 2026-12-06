@@ -1,0 +1,29 @@
+{
+  "name": "chapter22-expression-write-the-second-interval-inspect",
+  "captured_at": "2026-12-06T21:53:50.900008+00:00",
+  "source_head": "26b43e81c7e33959f1f442582ce726e37d24655f",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "argv": [
+    "expression",
+    "inspect",
+    "write-the-second-interval:prose_v001",
+    "--project",
+    ".",
+    "--json"
+  ],
+  "returncode": 2,
+  "stdout": {
+    "path": "chapter22-expression-write-the-second-interval-inspect.stdout.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "chapter22-expression-write-the-second-interval-inspect.stderr.txt",
+    "bytes": 711,
+    "sha256": "740592201a320dbfdf0a3a845aaba84773e06d890fae5f7fc72f60a4418b13cb"
+  }
+}

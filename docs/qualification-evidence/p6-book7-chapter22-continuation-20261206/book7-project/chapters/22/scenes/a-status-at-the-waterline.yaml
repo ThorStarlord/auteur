@@ -1,0 +1,24 @@
+id: a-status-at-the-waterline
+chapter_id: chapter_22
+participants:
+- mara
+pov_character_id: mara
+location: Public path beside the shared stores, as the high tide rises
+goal: Give the neighbors an honest answer while the high tide approaches the stores.
+opposition: Residents want one checked status for three gates, and the copied mark does not identify
+  who set it.
+turn: A neighbor asks for an all-gate status and another asks whether the old mark names its author.
+decision: Mara distinguishes the known mechanism at their gate from any claim about a person or
+  another gate.
+outcome: The residents agree to observe the local repaired gate without treating it as evidence
+  about the others.
+knowledge:
+- The local collar was corrected against the fixed datum.
+- The copied mark is on a replaceable bracket.
+- The third group has no retained measurement reference or observation interval.
+- No evidence identifies who copied the old mark or why.
+emotional_changes:
+- 'Mara: relieved that residents could choose a precaution from visible record limits -> tense
+  under pressure to give a broader answer than the evidence supports.'
+arc_realizations:
+- Mara states what the dated test establishes and what it cannot establish about people.

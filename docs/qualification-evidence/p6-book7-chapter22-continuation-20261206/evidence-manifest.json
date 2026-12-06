@@ -1,0 +1,657 @@
+{
+  "artifact_id": "p6-book7-chapter22-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "26b43e81c7e33959f1f442582ce726e37d24655f",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/.auteur/state/artifacts/a-status-at-the-waterline.yaml",
+      "bytes": 1260,
+      "sha256": "84eb232db5a526fc8029add0be13b30fe3f43e5cacd931fdb06a62a7c49a4ee0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_22.yaml",
+      "bytes": 1879,
+      "sha256": "b4d69a62631b99ed49378713052cf280c14c1726bc7a5d67a8d97ab12891c5d2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/.auteur/state/artifacts/hold-to-the-fixed-datum.yaml",
+      "bytes": 1258,
+      "sha256": "3c09df1f3f7f1c1503f85d5f237eb5f5e4e46191201e0203948011901d748bad"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/a-status-at-the-waterline/000001.yaml",
+      "bytes": 1260,
+      "sha256": "84eb232db5a526fc8029add0be13b30fe3f43e5cacd931fdb06a62a7c49a4ee0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_22/000001.yaml",
+      "bytes": 1879,
+      "sha256": "b4d69a62631b99ed49378713052cf280c14c1726bc7a5d67a8d97ab12891c5d2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/hold-to-the-fixed-datum/000001.yaml",
+      "bytes": 1258,
+      "sha256": "3c09df1f3f7f1c1503f85d5f237eb5f5e4e46191201e0203948011901d748bad"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/write-the-second-interval/000001.yaml",
+      "bytes": 1260,
+      "sha256": "5933f703adbdf66c782e901242dabc7c71efb5b6c1a37d53bcd940b83889a345"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/.auteur/state/artifacts/write-the-second-interval.yaml",
+      "bytes": 1260,
+      "sha256": "5933f703adbdf66c782e901242dabc7c71efb5b6c1a37d53bcd940b83889a345"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/book/expression/book_v022.md",
+      "bytes": 108943,
+      "sha256": "a2effa64364cdd3a643a9f74fdd923db717953a339b910428c577f855e88a909"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/book/expression/book_v022.yaml",
+      "bytes": 4907,
+      "sha256": "7b1f9ef33a57ecad53325eca91fe22ae2eb3ff265fbc2f86f40b4bb6862193fe"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 337,
+      "sha256": "35bce0fcedac3c815e433fc206e751c04313fef977b687b7c2771959adcb2294"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/expression/accepted.yaml",
+      "bytes": 2215,
+      "sha256": "503822bad7a9c3bcf8fe9fe6cd1d4a1dfa16a3b42c3da54997e8f956f32e0e6d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/expression/chapter_v001.md",
+      "bytes": 3587,
+      "sha256": "ed899e043083cdf19e9affff11e4b974cf0094b290d8806fa5499c39e910c435"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/expression/chapter_v001.yaml",
+      "bytes": 2215,
+      "sha256": "503822bad7a9c3bcf8fe9fe6cd1d4a1dfa16a3b42c3da54997e8f956f32e0e6d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/outline.yaml",
+      "bytes": 7731,
+      "sha256": "ac0ce08976c66e5fb2df49177ca000c510e8aa57b889044e69ad08243e8f49c6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/scenes/a-status-at-the-waterline.yaml",
+      "bytes": 1267,
+      "sha256": "016f80b9ebcb98e37d032951aae3d809a9d6bcc4ebae5d229c904eab3ae12e09"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/scenes/a-status-at-the-waterline/accepted.yaml",
+      "bytes": 1276,
+      "sha256": "c05a8cc6be00906d664bc525ae1569540aa8d5510a11ae5bf7195655ccd595c6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/scenes/a-status-at-the-waterline/prose_v001.md",
+      "bytes": 1147,
+      "sha256": "0411b2ef5ccc8dceaf90a374b8927c60dbd99f1921f45fd69a6babfd096ec545"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/scenes/a-status-at-the-waterline/prose_v001.yaml",
+      "bytes": 1276,
+      "sha256": "c05a8cc6be00906d664bc525ae1569540aa8d5510a11ae5bf7195655ccd595c6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/scenes/hold-to-the-fixed-datum.yaml",
+      "bytes": 1398,
+      "sha256": "96d06977c6644efae384b18a8dde13a21b6998f12b5aa929a3f94c4ae77dc1e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/scenes/hold-to-the-fixed-datum/accepted.yaml",
+      "bytes": 1275,
+      "sha256": "462dbb1fe7d542a74e31f09e198f15e849d3997f3ca2979d507a02d54936f6f8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/scenes/hold-to-the-fixed-datum/prose_v001.md",
+      "bytes": 1027,
+      "sha256": "55efd7a8bc215dc06c898532059e16b52ebfa0eb9956fe4e42d605f25b737ce9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/scenes/hold-to-the-fixed-datum/prose_v001.yaml",
+      "bytes": 1275,
+      "sha256": "462dbb1fe7d542a74e31f09e198f15e849d3997f3ca2979d507a02d54936f6f8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/scenes/write-the-second-interval.yaml",
+      "bytes": 1614,
+      "sha256": "2f9fef979ccd30a3bdfffdf670a50b75970251500d2738053074b177f0f7080d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/scenes/write-the-second-interval/accepted.yaml",
+      "bytes": 1270,
+      "sha256": "53ce1692cc1a0c1765c994460df3ce45b2d71f3112307fcc6a9db605579dab72"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/scenes/write-the-second-interval/prose_v001.md",
+      "bytes": 1023,
+      "sha256": "17762584a58701d54f460b5b9402d792d9aa4bc5b7bd12092f365625861a516e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/book7-project/chapters/22/scenes/write-the-second-interval/prose_v001.yaml",
+      "bytes": 1270,
+      "sha256": "53ce1692cc1a0c1765c994460df3ce45b2d71f3112307fcc6a9db605579dab72"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/build_manifest.py",
+      "bytes": 1577,
+      "sha256": "92f8c472615e578acccdea89268f29eb14251f0f82f7326339938441800db0c8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/capture_cli.py",
+      "bytes": 2565,
+      "sha256": "6d27e690ca35da1d5d8ab4ada1686ee4fffa94afd7a9d1c375c2b457c9c5645f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/capture_project_delta.py",
+      "bytes": 5732,
+      "sha256": "6d78c3da084dea79ef0ae212d95977a46d09fdb909cc1a988caacf7aa5e2a30a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/capture_project_tree.py",
+      "bytes": 893,
+      "sha256": "7b9f361d2babf6638f13d8c6cb538580e147aa87e14e6cc199886ad4b0d2a8f8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-book-expression-compose.json",
+      "bytes": 1918,
+      "sha256": "b550dc238fc153803bbd9afe5e7959183f5b467c5d840f453c6051e87abe5c50"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "f07a078710b3cce4ca46fb5abc5f9c70f15dd7d27fc9ae7291b55eb6dca1c4a2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-book-expression-inspect.json",
+      "bytes": 1172,
+      "sha256": "351f5ca18f8c4d2f321d7d1a18e716534ba53905fd3dc32df3a71dbf945a11ed"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-book-expression-inspect.stdout.txt",
+      "bytes": 12754,
+      "sha256": "5e53ada98a7ebc2aeffe354ff064c88abadd15d47d79655c1115c53cbcf79cb8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-chapter-expression-accept.json",
+      "bytes": 1215,
+      "sha256": "190074b08868c02f4b6d3352dc96394b17aa61ba084bd9f784a5a5f723250027"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-chapter-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-chapter-expression-accept.stdout.txt",
+      "bytes": 2765,
+      "sha256": "5c2683b3aef1c0bb9b29f28ed7bdfd11a5ac57418c7c3aa78c390930a2d10326"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-chapter-expression-compose.json",
+      "bytes": 1153,
+      "sha256": "d4e3f96220a47847f9f76633bda5968e5a708e9985e3cdb992f8c6c98a20d227"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "59d67e230f6c81fcb9818404cc14962376f1bb42ac702f29dadc9e316fe91ad1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-chapter-expression-inspect-after-accept.json",
+      "bytes": 1225,
+      "sha256": "154acae35649b61ffecdde92107219d6e1045dd0210cd7bc651849f1648ebbb4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-chapter-expression-inspect-after-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-chapter-expression-inspect-after-accept.stdout.txt",
+      "bytes": 3145,
+      "sha256": "352d73175b9cd05f1e0d0238dfe99e0999df9a8e3a210bba5c3a3f75a6353d39"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-chapter-expression-inspect.json",
+      "bytes": 1186,
+      "sha256": "9bf36005441545d1886c61de8a170806f806c4963afa76fce5f7a558a2c82f24"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-chapter-expression-inspect.stdout.txt",
+      "bytes": 3085,
+      "sha256": "1b0c740bb41a8ac6a00007440d5b84d1695acfde480b34e4db84350527c1014d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-a-status-at-the-waterline-accept.json",
+      "bytes": 1271,
+      "sha256": "20def80ae4b6128e47d70a0b9c24adee59fa790cc890ce6959a06070688b8565"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-a-status-at-the-waterline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-a-status-at-the-waterline-accept.stdout.txt",
+      "bytes": 1536,
+      "sha256": "66b2cad4d02832fce5afb228e996cddf2d254826fccd5d9573bf23b5df259c63"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-a-status-at-the-waterline-generate.json",
+      "bytes": 1679,
+      "sha256": "d14b782d8855094bb35fb415df3995344c48979d8ba33ded314d0247cb48d12a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-a-status-at-the-waterline-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-a-status-at-the-waterline-generate.stdout.txt",
+      "bytes": 38,
+      "sha256": "2f52705cdbc1a89357f1c817da71ee0762fa2c1f0c52d8d159612bbbd6528c76"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-a-status-at-the-waterline-inspect-retry.json",
+      "bytes": 1245,
+      "sha256": "01aeb681e3c9ee5b3f02b567bf18bcb5d59af88db2e09dfa27802a927110aede"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-a-status-at-the-waterline-inspect-retry.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-a-status-at-the-waterline-inspect-retry.stdout.txt",
+      "bytes": 2119,
+      "sha256": "c493db98751061c3f06fce9805d3406b52f14b4517ad216837c27405dc3daeb1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-a-status-at-the-waterline-inspect.json",
+      "bytes": 1239,
+      "sha256": "ec146d1ffcd88af096dbc6ac64bfa759a3199f1a908b389f330eb7251296a357"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-a-status-at-the-waterline-inspect.stderr.txt",
+      "bytes": 711,
+      "sha256": "740592201a320dbfdf0a3a845aaba84773e06d890fae5f7fc72f60a4418b13cb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-a-status-at-the-waterline-inspect.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-hold-to-the-fixed-datum-accept.json",
+      "bytes": 1263,
+      "sha256": "e8954d5e608622870b36619ff2328c0d1e11da0797ebb66cea7a795dd3234dc1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-hold-to-the-fixed-datum-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-hold-to-the-fixed-datum-accept.stdout.txt",
+      "bytes": 1535,
+      "sha256": "fb26fd47305c7ec5441263aec5381d6c1426caf68d1fc7a44ac391e80265e67c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-hold-to-the-fixed-datum-generate.json",
+      "bytes": 1674,
+      "sha256": "8a5a1762dbc6465d99041702b224821b61123bd4117ea92e5044fecb856eff57"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-hold-to-the-fixed-datum-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-hold-to-the-fixed-datum-generate.stdout.txt",
+      "bytes": 36,
+      "sha256": "6d2a3d332ab4134a1f59610287ff7e0e862c92d0d5743049f7e6294dadbb2a8f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-hold-to-the-fixed-datum-inspect-retry.json",
+      "bytes": 1237,
+      "sha256": "bff1810f90c93d21bbaeea6af869136bf0b115bc77fd098f63d01fc5d0c71b07"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-hold-to-the-fixed-datum-inspect-retry.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-hold-to-the-fixed-datum-inspect-retry.stdout.txt",
+      "bytes": 2112,
+      "sha256": "db5a320007accd2614a49e01c63bbeef8084183ff411cb77b094059bbf16af0e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-hold-to-the-fixed-datum-inspect.json",
+      "bytes": 1231,
+      "sha256": "615babd8fe11376b8c3bf507efce51a1e2f37ed879eca4bb0e74a3442db5a936"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-hold-to-the-fixed-datum-inspect.stderr.txt",
+      "bytes": 711,
+      "sha256": "740592201a320dbfdf0a3a845aaba84773e06d890fae5f7fc72f60a4418b13cb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-hold-to-the-fixed-datum-inspect.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-write-the-second-interval-accept.json",
+      "bytes": 1271,
+      "sha256": "0df59a69e4f7bd26062217224ed32d4ac52d025a82e81ff79a90f94e8f2339ed"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-write-the-second-interval-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-write-the-second-interval-accept.stdout.txt",
+      "bytes": 1535,
+      "sha256": "e8f4834cdf3652ed1263f739fddae738ed0965d1cb15822b60cac9973ab21d6a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-write-the-second-interval-generate.json",
+      "bytes": 1678,
+      "sha256": "878bd498fbebc95c82e486f202994f76805ea8c31d34211bc2f7d6316a59e3f0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-write-the-second-interval-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-write-the-second-interval-generate.stdout.txt",
+      "bytes": 38,
+      "sha256": "8addd7161bd753b3fc092b03fdcd0c2dfb695002a37e320f299bc3d524818b83"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-write-the-second-interval-inspect-retry.json",
+      "bytes": 1245,
+      "sha256": "43955e82d089a0896985a273fecc726bca8d2a3b7d90e5cd08b0e23a3d4084a5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-write-the-second-interval-inspect-retry.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-write-the-second-interval-inspect-retry.stdout.txt",
+      "bytes": 2118,
+      "sha256": "999bffde73a50c03e225ddaeed044948fdc9f6a048e44ed724966bc3f1db1978"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-write-the-second-interval-inspect.json",
+      "bytes": 1239,
+      "sha256": "0e2001e04099686b34c229f3e947d6768189009ef84eff6eabdbd00da938babb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-write-the-second-interval-inspect.stderr.txt",
+      "bytes": 711,
+      "sha256": "740592201a320dbfdf0a3a845aaba84773e06d890fae5f7fc72f60a4418b13cb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-expression-write-the-second-interval-inspect.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-outline-accept.json",
+      "bytes": 1127,
+      "sha256": "8c467ca6e7ab691fb07e6654c12ae746786e405747609cb4ad72e859cefbdbfa"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-outline-validation.json",
+      "bytes": 1153,
+      "sha256": "0014f72f7873e33ad9bc0d1a4b24f41584c9be9a7087bab338b6fee72b721927"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "d9d83c20ec6d541718ea4e2a3989f21c6a9007a9a382d327acb9910eecf00626"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-outline.yaml",
+      "bytes": 7731,
+      "sha256": "ac0ce08976c66e5fb2df49177ca000c510e8aa57b889044e69ad08243e8f49c6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-plan-render.json",
+      "bytes": 1111,
+      "sha256": "659f91549465e5799c401259ca8c21dce3428cabe89be1742b8b2384c450b494"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-plan-render.stdout.txt",
+      "bytes": 38137,
+      "sha256": "25d2c43e7e022349cf5b584e88d0334d031e72446c19e88f86feb9d9e6eda201"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-scene-a-status-at-the-waterline-accept.json",
+      "bytes": 1226,
+      "sha256": "4a23be89a896b4d3751be57fb2e9c0962d414513d086674bdea93729b11044ab"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-scene-a-status-at-the-waterline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-scene-a-status-at-the-waterline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-scene-hold-to-the-fixed-datum-accept.json",
+      "bytes": 1218,
+      "sha256": "b621c2b836f0fd3ef49ca90fa97f62c35de960bb386bb197803818fb1ea4ed6a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-scene-hold-to-the-fixed-datum-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-scene-hold-to-the-fixed-datum-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-scene-write-the-second-interval-accept.json",
+      "bytes": 1226,
+      "sha256": "e35129aa9c4c949ca5297aabd18e478baff46f0fc164b340662d2366fec2a21b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-scene-write-the-second-interval-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-scene-write-the-second-interval-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-state-check-after-scenes.json",
+      "bytes": 1148,
+      "sha256": "e9ba5af6a92445bab9dac1d4a7a95460b5a38eaed4fa7eaf9580a6810afba934"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-state-check-after-scenes.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-state-check-after-scenes.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-state-check-before-acceptance.json",
+      "bytes": 1163,
+      "sha256": "f883d0c989eaa4ba022a6d80f21d99ab35994f85322448e57cf310e7b7c66655"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-state-check-before-acceptance.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-state-check-before-acceptance.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-state-check-final.json",
+      "bytes": 1127,
+      "sha256": "be78062c37d77186c778ea9fa1a034e3b3d2e4a6c2c7aaf6e4f558b4f84e19a3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-state-check-final.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-state-check-final.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-status.json",
+      "bytes": 1063,
+      "sha256": "d7e78726cb60611651ea6175c0df3523697d2537b0b79c523a119fd5232f1387"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-status.stdout.txt",
+      "bytes": 6005,
+      "sha256": "fcc30acaa03e86ad7ce23f28274bc2a618b6087090338ad3968e348b5fa2fe47"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-workflow-next.json",
+      "bytes": 1080,
+      "sha256": "e6b4a99d37ab566c26c39f11296cfd1ad41560ddf40c9d652b4509c479d4ddfd"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/chapter22-workflow-next.stdout.txt",
+      "bytes": 781,
+      "sha256": "5415a105a27548a447a659c04323fecf339f7755280f7f233d37f0c455ba60d2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/journey.json",
+      "bytes": 53472,
+      "sha256": "cd510b5c1fb807ee1e52f330bed74569375c9dd128a71ef188bf6c268642b18d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/project-delta.json",
+      "bytes": 8557,
+      "sha256": "3c7cffd5d838f0d282db843a15569dce445820a740ac58f07ffa3f5de6c67718"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/project-tree-after-construction.json",
+      "bytes": 113130,
+      "sha256": "c1873571c512af6e84f1e3ec99c02bd6ac5267bbd9d51b2160d9275d1acae7a1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/project-tree-after-render.json",
+      "bytes": 108419,
+      "sha256": "f0660b1a3c2e8190cdead6da5c8e0cc3686344d26103c1d1bd3d3fb720ffde95"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/project-tree-before-render.json",
+      "bytes": 108419,
+      "sha256": "f0660b1a3c2e8190cdead6da5c8e0cc3686344d26103c1d1bd3d3fb720ffde95"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/scene-prose-inputs/a-status-at-the-waterline.md",
+      "bytes": 1147,
+      "sha256": "0411b2ef5ccc8dceaf90a374b8927c60dbd99f1921f45fd69a6babfd096ec545"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/scene-prose-inputs/a-status-at-the-waterline.realization.yaml",
+      "bytes": 1267,
+      "sha256": "016f80b9ebcb98e37d032951aae3d809a9d6bcc4ebae5d229c904eab3ae12e09"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/scene-prose-inputs/hold-to-the-fixed-datum.md",
+      "bytes": 1027,
+      "sha256": "55efd7a8bc215dc06c898532059e16b52ebfa0eb9956fe4e42d605f25b737ce9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/scene-prose-inputs/hold-to-the-fixed-datum.realization.yaml",
+      "bytes": 1398,
+      "sha256": "96d06977c6644efae384b18a8dde13a21b6998f12b5aa929a3f94c4ae77dc1e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/scene-prose-inputs/write-the-second-interval.md",
+      "bytes": 1023,
+      "sha256": "17762584a58701d54f460b5b9402d792d9aa4bc5b7bd12092f365625861a516e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/scene-prose-inputs/write-the-second-interval.realization.yaml",
+      "bytes": 1614,
+      "sha256": "2f9fef979ccd30a3bdfffdf670a50b75970251500d2738053074b177f0f7080d"
+    }
+  ]
+}
