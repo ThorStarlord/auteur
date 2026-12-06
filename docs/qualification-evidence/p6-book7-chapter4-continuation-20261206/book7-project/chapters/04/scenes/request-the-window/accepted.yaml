@@ -1,0 +1,40 @@
+candidate_id: request-the-window:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: request-the-window
+  revision: 1
+  content_hash: sha256:d92c66bbc3ad3974215faacba8b621c6fc65130a85147d237d2318617f7a8200
+  path: chapters\04\scenes\request-the-window.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:c40ea45b9152dd7570eb7891377e7e6e6240df3db9f533ec69732f9fecc549c8
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Make the fresh authorization request feel consequential while keeping
+    permission distinct from personal availability.
+  content_boundaries: []
+content_hash: sha256:7dd81fc0b7b913a2cbc5611bd390891c30424ce680f33fa9e49153f5236a4184
+generated_at: '2026-12-06T17:08:48.000583+00:00'
+accepted_at: '2026-12-06T17:09:32.480602+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

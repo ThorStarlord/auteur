@@ -1,0 +1,43 @@
+artifact_id: record-the-boundary
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:fa5a6bcb80550eedd0127912e850b45a463165c61f6b949aa76ce5c8b09c4877
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_04
+  projected_hash: sha256:a13dd9c0291b9af532cd93d05bdf9019d5a1076171734fcfa1052934d704e825
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_04
+  revision: null
+- artifact_id: chapter_04
+  artifact_type: chapter_outline
+  path: chapters\04\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:7f321cc15b777685faa4db408ea95d02f1778c1a7c070af868b82c3731a66fa6
+  full_content_hash: sha256:7f321cc15b777685faa4db408ea95d02f1778c1a7c070af868b82c3731a66fa6
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

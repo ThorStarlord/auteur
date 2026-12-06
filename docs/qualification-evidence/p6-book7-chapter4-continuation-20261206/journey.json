@@ -1,0 +1,347 @@
+{
+  "responsibility": "Continue the disposable Book 7 through Chapter 4 using the accepted whole-story Blueprint and existing Chapter, Scene, Expression, and Book owners.",
+  "source": {
+    "repository": "ThorStarlord/auteur",
+    "code_commit": "aa0f0ed8c7f30bfad826b694e62b271e1b45229a",
+    "chapter_authoring_commit": "52f6600aa41968aec41f363a0f3fe328b57aaf83",
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pull_request": "https://github.com/ThorStarlord/auteur/pull/703"
+  },
+  "project": {
+    "path": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+    "disposable": true,
+    "title": "The Gate at Low Tide",
+    "planned_chapters": 25,
+    "accepted_chapters": 4,
+    "accepted_scenes": 11,
+    "source_module": "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206/src/auteur/__init__.py",
+    "python_version": "3.14.3",
+    "chapter4_authoring_source_head": "52f6600aa41968aec41f363a0f3fe328b57aaf83",
+    "status_projection_source_head": "aa0f0ed8c7f30bfad826b694e62b271e1b45229a"
+  },
+  "predecessor": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/journey.json",
+  "plan_continuity": {
+    "command": "auteur plan render blueprint.yaml 4 --project .",
+    "returncode": 0,
+    "captured_at_source_head": "52f6600aa41968aec41f363a0f3fe328b57aaf83",
+    "continuity_chapters": [
+      1,
+      2,
+      3
+    ],
+    "matched_accepted_blueprint_milestones": [
+      "Mara: Finds that the old notes omit whether the copied mark is the fixed datum.",
+      "Davin: Recognizes that a complete-looking log does not identify its measurement reference."
+    ],
+    "blueprint_written": true,
+    "evidence": "chapter4-plan-render-after-arc-reconciliation.stdout.txt"
+  },
+  "chapter4": {
+    "outline": {
+      "path": "book7-project/chapters/04/outline.yaml",
+      "bytes": 4604,
+      "sha256": "d7da79ab99555cc01270e1fb702b476db0b0592727e95598feb6e7cf5df10c14",
+      "artifact_id": "chapter_04",
+      "owner_command": "auteur state accept chapters/04/outline.yaml --type chapter_outline",
+      "lifecycle": "accepted",
+      "authority": "canonical",
+      "freshness": "fresh",
+      "health": "valid",
+      "content_hash": "sha256:7f321cc15b777685faa4db408ea95d02f1778c1a7c070af868b82c3731a66fa6",
+      "cartographer_validation": "PASS",
+      "state_check": {
+        "exit_code": 0,
+        "errors": 0,
+        "warnings": 9,
+        "info": 3
+      },
+      "summary": "Mara and Davin turn the unresolved pressure question into a narrow, current request. A one-time pressure-phase window is authorized with equipment-only access, a stated interval, no adjustments, and a stop condition. They record that this permission does not renew personal availability or prove cause, then prepare to observe before deciding whether any repair is warranted."
+    },
+    "authoring": {
+      "outline_source": "host-agent response to the actual rendered Cartographer prompt; no external model call",
+      "scene_count": 3,
+      "authorial_scope": "The Blueprint remains unchanged; the current pressure-phase reading, cause, and repair decision remain open."
+    },
+    "scenes": [
+      {
+        "scene_id": "name-the-test",
+        "realization": {
+          "path": "book7-project/chapters/04/scenes/name-the-test.yaml",
+          "bytes": 1250,
+          "sha256": "a2646308b1b367ed274542d52aab7b96ccff4c974343fcb5681b4bcfa2e3485c",
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "freshness": "fresh",
+          "health": "valid",
+          "content_hash": "sha256:8559adbc327d91dd30c26c197335bd5089e5db0d8897ed3828f621e6597282d6"
+        },
+        "expression": {
+          "candidate_id": null,
+          "path": "chapters/04/scenes/name-the-test/prose_v001.md",
+          "bytes": 1541,
+          "sha256": "ccf13c17b95ed40da4d7c3d9317a33b675fc616e176d069c29a3ff15d071dc39",
+          "word_count": null,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "content_hash": "sha256:e16add4441e26ac2340fb1d9959e7eb45e5132d48f04db3cba1e8ca9bb203884",
+          "validation_findings": []
+        }
+      },
+      {
+        "scene_id": "request-the-window",
+        "realization": {
+          "path": "book7-project/chapters/04/scenes/request-the-window.yaml",
+          "bytes": 1242,
+          "sha256": "a9aef5e1f7f132511f6c9a9b6955e58fc192bed718256ff2f6f6efa98701c3a6",
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "freshness": "fresh",
+          "health": "valid",
+          "content_hash": "sha256:d92c66bbc3ad3974215faacba8b621c6fc65130a85147d237d2318617f7a8200"
+        },
+        "expression": {
+          "candidate_id": null,
+          "path": "chapters/04/scenes/request-the-window/prose_v001.md",
+          "bytes": 1689,
+          "sha256": "281f7e1f62dcab79f6916875074278ff55cfd0cc553aedf56e726a2a9a58856c",
+          "word_count": null,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "content_hash": "sha256:7dd81fc0b7b913a2cbc5611bd390891c30424ce680f33fa9e49153f5236a4184",
+          "validation_findings": []
+        }
+      },
+      {
+        "scene_id": "record-the-boundary",
+        "realization": {
+          "path": "book7-project/chapters/04/scenes/record-the-boundary.yaml",
+          "bytes": 1224,
+          "sha256": "0a8d3eb575527d5b0fc36ca18e9134767440fd30186dd7f9b2b34f067cb4584e",
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "freshness": "fresh",
+          "health": "valid",
+          "content_hash": "sha256:fa5a6bcb80550eedd0127912e850b45a463165c61f6b949aa76ce5c8b09c4877"
+        },
+        "expression": {
+          "candidate_id": null,
+          "path": "chapters/04/scenes/record-the-boundary/prose_v001.md",
+          "bytes": 1499,
+          "sha256": "bf3f11fc5ea97ade91e8fb47184b2bb30b529bb1a79afce491b2b8187f5763c5",
+          "word_count": null,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "content_hash": "sha256:215f4454fc1e70893c8d4e84b98ac268036b8ac131f9a6757759793c71e4ba2c",
+          "validation_findings": []
+        }
+      }
+    ],
+    "chapter_expression": {
+      "artifact_id": "chapter_04:expression_v001",
+      "lifecycle": "accepted",
+      "authority": "derived",
+      "accepted_by": "delegated-simulated-author",
+      "content_hash": "sha256:920103a16f13505e8cc4f90efc387cd4e97c872f24f7c6b08751aa4ef7365acb",
+      "content_file": {
+        "path": "book7-project/chapters/04/expression/chapter_v001.md",
+        "bytes": 5073,
+        "sha256": "0f78402f6183c40259f56758d88a20fad625acc455f1c492a19e46b25c63ce5b"
+      },
+      "source_order": [
+        "name-the-test",
+        "request-the-window",
+        "record-the-boundary"
+      ],
+      "validation_findings": []
+    }
+  },
+  "book_expression": {
+    "artifact_id": "book_01:expression_v004",
+    "revision": 4,
+    "lifecycle": "proposed",
+    "authority": "derived",
+    "freshness": "fresh",
+    "chapter_ids": [
+      "chapter_01",
+      "chapter_02",
+      "chapter_03",
+      "chapter_04"
+    ],
+    "accepted": false,
+    "manuscript_candidate": {
+      "path": "book7-project/book/expression/book_v004.md",
+      "bytes": 38162,
+      "sha256": "d2f6119a97c6ee24b731c66a90561084d44b45c36ee1a4ad8517dc86d7c92a37"
+    },
+    "status_projection": {
+      "expression": "proposed (rev 4)",
+      "manuscript": "candidate (book_v004.md)",
+      "acceptances": 0,
+      "completions": 0,
+      "latest_acceptance": null,
+      "latest_completion": null,
+      "accepted": false,
+      "proposal": {
+        "expression_id": "book_01:expression_v004",
+        "revision": 4,
+        "freshness": "fresh",
+        "manuscript": "book_v004.md"
+      },
+      "publication": {
+        "status": "not_published",
+        "formats": [],
+        "created_at": null
+      }
+    },
+    "owner_inspection": "chapter4-book-expression-inspect.stdout.txt"
+  },
+  "workflow_next": {
+    "command": "auteur plan render blueprint.yaml 5",
+    "exit_code": 0,
+    "label": "Continue with Chapter 5",
+    "authority": "read_only",
+    "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+    "auto_executable": false
+  },
+  "readonly_checks": {
+    "source_head": "aa0f0ed8c7f30bfad826b694e62b271e1b45229a",
+    "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "project_root": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+    "checks": [
+      {
+        "name": "chapter4-outline-validation",
+        "argv": [
+          "cartographer",
+          "validate",
+          "chapters/04/outline.yaml",
+          "--blueprint",
+          "blueprint.yaml"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter4-outline-validation.stdout.txt",
+          "bytes": 53,
+          "sha256": "f8231652f0291e733974859dcd4d176a9b060965a3b7c9a7e8a65956679a9b4a"
+        },
+        "stderr": {
+          "path": "chapter4-outline-validation.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        }
+      },
+      {
+        "name": "chapter4-state-check",
+        "argv": [
+          "state",
+          "check",
+          ".",
+          "--outline",
+          "chapters/04/outline.yaml"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter4-state-check.stdout.txt",
+          "bytes": 3628,
+          "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+        },
+        "stderr": {
+          "path": "chapter4-state-check.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        }
+      },
+      {
+        "name": "chapter4-book-expression-inspect",
+        "argv": [
+          "expression",
+          "inspect-book",
+          "book_01:expression_v004",
+          "--project",
+          ".",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter4-book-expression-inspect.stdout.txt",
+          "bytes": 2791,
+          "sha256": "5d92105026f9532613ce45b6ac078615e12376e9100e25ef6c222dc10737f1f7"
+        },
+        "stderr": {
+          "path": "chapter4-book-expression-inspect.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        }
+      },
+      {
+        "name": "chapter4-workflow-next",
+        "argv": [
+          "workflow",
+          "next",
+          ".",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter4-workflow-next.stdout.txt",
+          "bytes": 777,
+          "sha256": "d5880fa73300f85136f8c98cea636a33291e1792799419b30abb13e16043ceb8"
+        },
+        "stderr": {
+          "path": "chapter4-workflow-next.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        }
+      },
+      {
+        "name": "chapter4-status",
+        "argv": [
+          "status",
+          "--project",
+          ".",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter4-status.stdout.txt",
+          "bytes": 2959,
+          "sha256": "8d26105b78a59c6db1e897d7b77ed42a06f7ef8a1f24d485a9261f2f9a2e3df4"
+        },
+        "stderr": {
+          "path": "chapter4-status.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        }
+      }
+    ]
+  },
+  "project_delta": {
+    "predecessor_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+    "captured_files": 30,
+    "deleted_files": 0,
+    "captured_bytes_verified_against_live_project": true,
+    "evidence": "project-delta.json"
+  },
+  "validation": {
+    "status_projection": {
+      "focused": "tests/test_status_publication_projection.py passed",
+      "integration": "tests/test_workflow_cli.py and tests/test_release_integrity.py passed (44 tests)",
+      "ruff": "PASS on src/auteur/status.py and tests/test_status_publication_projection.py",
+      "git_diff_check": "PASS"
+    },
+    "chapter_continuity": {
+      "focused": "The seven-file chapter planning/generation/continuation slice passed; one legacy planning fixture was skipped as incompatible.",
+      "ruff": "PASS on the changed Python files"
+    },
+    "actual_cli": "All five read-only Chapter 4 verification commands returned exit code 0; their raw stdout and stderr are captured in this folder.",
+    "pytest_environment_note": "Windows pytest exited 0; Python printed an atexit PermissionError while cleaning its shared pytest-current temp pointer."
+  },
+  "limits": [
+    "Four of 25 planned Chapters have accepted Chapter Expressions; the Book Expression is fresh and proposed, not accepted.",
+    "No Book reconciliation, acceptance, completion, local export, or Series import occurred.",
+    "This is a disposable host-agent-authored journey with delegated simulated-author acceptance; it is not human usability evidence or an independent creative assessment.",
+    "This does not establish C9/M5, jointly satisfy C1-C12, or attain M6; no full L3 or release qualification was run."
+  ]
+}

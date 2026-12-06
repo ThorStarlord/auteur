@@ -1,0 +1,59 @@
+artifact_id: chapter_04:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_04
+  revision: 1
+  content_hash: sha256:7f321cc15b777685faa4db408ea95d02f1778c1a7c070af868b82c3731a66fa6
+source_scenes:
+- scene_id: name-the-test
+  expression_candidate_id: name-the-test:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:e16add4441e26ac2340fb1d9959e7eb45e5132d48f04db3cba1e8ca9bb203884
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:8559adbc327d91dd30c26c197335bd5089e5db0d8897ed3828f621e6597282d6
+  freshness: fresh
+  review_state: none
+- scene_id: request-the-window
+  expression_candidate_id: request-the-window:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:7dd81fc0b7b913a2cbc5611bd390891c30424ce680f33fa9e49153f5236a4184
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:d92c66bbc3ad3974215faacba8b621c6fc65130a85147d237d2318617f7a8200
+  freshness: fresh
+  review_state: none
+- scene_id: record-the-boundary
+  expression_candidate_id: record-the-boundary:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:215f4454fc1e70893c8d4e84b98ac268036b8ac131f9a6757759793c71e4ba2c
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:fa5a6bcb80550eedd0127912e850b45a463165c61f6b949aa76ce5c8b09c4877
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- name-the-test
+- request-the-window
+- record-the-boundary
+section_map:
+- section_id: name-the-test
+  kind: scene
+  expression_revision: 1
+- section_id: request-the-window
+  kind: scene
+  expression_revision: 1
+- section_id: record-the-boundary
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:920103a16f13505e8cc4f90efc387cd4e97c872f24f7c6b08751aa4ef7365acb
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T17:10:07.536926+00:00'
+accepted_by: delegated-simulated-author
