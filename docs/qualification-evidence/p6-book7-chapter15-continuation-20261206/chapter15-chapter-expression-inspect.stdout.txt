@@ -1,0 +1,4 @@
+Chapter chapter_15 | assembly revision 1 | draft | fresh | valid
+  report-the-paired-reading -> prose_v002 (fresh)
+  the-word-held -> prose_v001 (fresh)
+  keep-the-note-with-its-observer -> prose_v001 (fresh)

@@ -1,0 +1,117 @@
+scope: chapter
+chapter_index: 15
+chapter_summary: >-
+  The neighboring gate group reports a newly authorized paired observation made
+  against its own fixed housing edge. The collar held the same measured position
+  across that short ebb interval, but the group still has no earlier baseline
+  and cannot infer historical movement or longer-term safety. When a resident
+  wants the note to say the gate held and to name Mara and Davin as reviewers,
+  they keep the result specific and let the group own its record and any next
+  authorization.
+scenes:
+  - scene_id: report-the-paired-reading
+    pov_character: Davin
+    location: Neighborhood meeting table, at the other gate group's report
+    summary: >-
+      The neighboring group returns with a result from a paired observation its
+      own steward authorized for one ebb interval. The collar sat two millimeters
+      below the witness line at both readings against the fixed housing edge.
+      Davin recognizes the useful comparison without treating it as a cause or
+      a guarantee about another tide.
+    key_events:
+      - The neighboring group says its equipment steward authorized one paired observation.
+      - The same named fixed housing edge and witness line were used at both readings.
+      - The collar measured two millimeters below the witness line at the beginning and end of the interval.
+      - No earlier baseline exists for comparing this interval with the phrase returned to mark.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: attentive to the missing comparison in the group's first note
+        after: encouraged by the paired reading while keeping its short interval in view
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Uses the local evidence lesson as a question, not a diagnosis of another gate.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: attentive and cautiously encouraged
+  - scene_id: the-word-held
+    pov_character: Mara
+    location: Neighborhood meeting table, during discussion of the written result
+    summary: >-
+      A resident wants the note to say that the neighboring gate held steady and
+      suggests listing Mara and Davin as reviewers so others will trust it. Mara
+      wants to offer reassurance, but the pair did not witness the observation,
+      and the matching readings cover only one short interval. Davin helps her
+      distinguish a useful comparison from a claim about past movement, future
+      safety, or their personal availability.
+    key_events:
+      - A resident proposes the phrase held steady and asks to list Mara and Davin as reviewers.
+      - Mara and Davin state that they did not witness or authorize the observation.
+      - They distinguish no measured change during this interval from historical cause or future performance.
+      - Mara resists turning a bounded result into reassurance beyond the evidence.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: eager to make a useful result reassuring to the neighbors
+        after: willing to let a precise limit carry less certainty but more trust
+      - character: Davin
+        field: emotional
+        before: encouraged by a comparable reading
+        after: alert to the way a confident label can turn a local result into a broader claim
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Shares bounded reassurance without promising a future outcome.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Keeps equipment evidence separate from personal identity and availability.
+        delta_pct: 0
+    estimated_tension: 6
+    emotional_tone: concerned and careful
+  - scene_id: keep-the-note-with-its-observer
+    pov_character: Davin
+    location: Neighborhood meeting table, as the group revises its own note
+    summary: >-
+      The group revises its line to say that the two readings matched across the
+      authorized interval, with the earlier baseline, cause, and future
+      performance still unknown. It attributes the observation to its own
+      authorized record and leaves Mara and Davin off the equipment review.
+      Any further observation will need the group's own current authority.
+    key_events:
+      - The group chooses wording that states the paired readings and their interval without saying the gate is safe.
+      - The note remains with the group and its authorized observer rather than assigning review authority to Mara and Davin.
+      - Any next observation, diagnosis, or invitation remains a separate decision for the neighboring group.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: alert to a confident label outrunning the reading
+        after: satisfied that a limited record can still be useful without claiming an answer
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Leaves the record's limits explicit and future attendance undecided.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: measured and unresolved
+arc_pushes:
+  - The neighboring group uses its own current authority to produce a paired observation.
+  - Equal readings add evidence about one interval without supplying a historical baseline or safety guarantee.
+  - Mara and Davin refuse to let their names or local finding stand in for another group's observation.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The paired reading is treated as a bounded equipment observation without assigning intent or cause.
+  - rule: No villain reveal.
+    how_honored: The different gate's result does not identify a culprit or hidden motive.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: Mara and Davin are not named as the other group's reviewers or assigned future participation.
+  - rule: No Series-ending resolution.
+    how_honored: The earlier baseline, longer-term performance, cause, and any cross-gate practice remain open.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or availability
+  - Series-ending resolution
+estimated_chapter_tension: 5
+thematic_reinforcement: >-
+  A careful comparison can add real knowledge while leaving historical cause,
+  future safety, and personal participation for the right evidence and authority.
+conflict_report: null

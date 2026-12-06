@@ -1,0 +1,1143 @@
+{
+  "artifact_id": "p6-book7-chapter15-continuation-journey",
+  "responsibility": "Continue disposable Book 7 through Chapter 15 using the accepted whole-story Blueprint and actual Chapter, Scene, Expression, and Book owners.",
+  "captured_at": "2026-12-06T20:15:50.338097+00:00",
+  "source": {
+    "repository": "ThorStarlord/auteur",
+    "remote": "https://github.com/ThorStarlord/auteur.git",
+    "code_source_commit": "aa0f0ed8c7f30bfad826b694e62b271e1b45229a",
+    "captured_branch_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+    "branch": "codex/series-book7-20261206",
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pull_request": "https://github.com/ThorStarlord/auteur/pull/703",
+    "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Python314\\python.exe"
+  },
+  "project": {
+    "path": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+    "disposable": true,
+    "title": "The Gate at Low Tide",
+    "planned_chapters": 25,
+    "accepted_chapters": 15,
+    "accepted_scenes": {
+      "total": 44,
+      "accepted": 44
+    },
+    "accepted_chapter_expressions": 15,
+    "project_files_before_render": 418,
+    "project_files_after_render": 418,
+    "render_left_project_unchanged": true,
+    "project_files_after_construction": 446
+  },
+  "chapter_context": {
+    "chapter_index": 15,
+    "prompt_target_tension": null,
+    "chosen_outline_tension": 5,
+    "source_command": [
+      "plan",
+      "render",
+      "blueprint.yaml",
+      "15",
+      "--project",
+      "."
+    ],
+    "plan_render_stdout": {
+      "path": "chapter15-plan-render.stdout.txt",
+      "bytes": 26126,
+      "sha256": "96e428e8dd098cae6a6dcf28952e9ad8fb3f3630d438b61d29de050b391a921d"
+    },
+    "accepted_prior_chapter_summaries_in_prompt": 14,
+    "construction_choice": "The neighboring group uses its own authorization for paired readings. Mara and Davin keep the resulting matched positions distinct from historical movement, future safety, and personal review authority."
+  },
+  "chapter": {
+    "outline": {
+      "path": "chapter15-outline.yaml",
+      "bytes": 6541,
+      "sha256": "3bfc802c6808e9d0a55dfbd7070ea4b3f754347253619b7604896bf0ed8e758a"
+    },
+    "owner_state": {
+      "artifact_id": "chapter_15",
+      "artifact_type": "chapter_outline",
+      "revision": 1,
+      "authority": "canonical",
+      "lifecycle": "accepted",
+      "content_hash": "sha256:da2e635c7eb35ef33a2c41abb50752458559b0abf60cc9fb378210b8b5448b54"
+    },
+    "validation": {
+      "command": "auteur cartographer validate chapters/15/outline.yaml --blueprint blueprint.yaml",
+      "returncode": 0,
+      "result": "valid"
+    },
+    "scenes": [
+      {
+        "scene_id": "report-the-paired-reading",
+        "realization": {
+          "path": "report-the-paired-reading.yaml",
+          "bytes": 1351,
+          "sha256": "0bd7d59746c8d912de3223e01452c686426b7f6f884b19dc872da7454ff048a3"
+        },
+        "state_owner_artifact": {
+          "path": "report-the-paired-reading.yaml",
+          "bytes": 1260,
+          "sha256": "a937d5108fe677524616d40eaeb3e3bf19cf8eec96a56818ab59c8f898d593c6"
+        },
+        "accepted_expression": {
+          "candidate_id": "report-the-paired-reading:prose_v002",
+          "revision": 2,
+          "lifecycle": "accepted",
+          "artifact": {
+            "path": "prose_v002.yaml",
+            "bytes": 1271,
+            "sha256": "21933623f21f3cb647cc04229418585742034a02d01fd4cb1d289b2fc131bb80"
+          },
+          "prose": {
+            "path": "prose_v002.md",
+            "bytes": 963,
+            "sha256": "c6721026df08adaf929c55210ddeee11b303ce7315990dc695605c5633b1a984"
+          }
+        }
+      },
+      {
+        "scene_id": "the-word-held",
+        "realization": {
+          "path": "the-word-held.yaml",
+          "bytes": 1545,
+          "sha256": "836977e7846ce50b493fab9879d5e190c826ea8c7502b52bac8190a70da12b17"
+        },
+        "state_owner_artifact": {
+          "path": "the-word-held.yaml",
+          "bytes": 1248,
+          "sha256": "67636ebd403c63eda1e266f04088ffee27487ca154ed1f1c9b8fd7fa70f9e165"
+        },
+        "accepted_expression": {
+          "candidate_id": "the-word-held:prose_v001",
+          "revision": 1,
+          "lifecycle": "accepted",
+          "artifact": {
+            "path": "prose_v001.yaml",
+            "bytes": 1255,
+            "sha256": "e68d61486de5e41fafd829566bcd49553a5c1ba4678838fd15685ed84cacb043"
+          },
+          "prose": {
+            "path": "prose_v001.md",
+            "bytes": 954,
+            "sha256": "ae54119362bf1480faac265ebf1efb6da0cbde01c81e8a698ac035dd88bf7410"
+          }
+        }
+      },
+      {
+        "scene_id": "keep-the-note-with-its-observer",
+        "realization": {
+          "path": "keep-the-note-with-its-observer.yaml",
+          "bytes": 1290,
+          "sha256": "e0c8c98ed0c0e0dd750d2821b65b00877e562278682637574c12c4fbb362348f"
+        },
+        "state_owner_artifact": {
+          "path": "keep-the-note-with-its-observer.yaml",
+          "bytes": 1266,
+          "sha256": "5f3023bebfbb832289ca69261f54514f22fed852fc93d6d4fc4ddb5e0124c871"
+        },
+        "accepted_expression": {
+          "candidate_id": "keep-the-note-with-its-observer:prose_v001",
+          "revision": 1,
+          "lifecycle": "accepted",
+          "artifact": {
+            "path": "prose_v001.yaml",
+            "bytes": 1317,
+            "sha256": "2611ff58ca4a4474c78bfa60b2a252fe7dd2054f6fdc9eb6089a4301a173f5eb"
+          },
+          "prose": {
+            "path": "prose_v001.md",
+            "bytes": 961,
+            "sha256": "3e57fa1e253982d4917718b150254501a12e2763d0b4f086fec2ace7d38fb0ee"
+          }
+        }
+      }
+    ],
+    "rejected_expression_candidate": {
+      "candidate_id": "report-the-paired-reading:prose_v001",
+      "lifecycle": "rejected",
+      "rejection": {
+        "by": "delegated-simulated-author",
+        "reason": "Missing closing quotation mark in the candidate prose; corrected before acceptance.",
+        "at": "2026-12-06T20:12:23.948995+00:00"
+      },
+      "artifact": {
+        "path": "prose_v001.yaml",
+        "bytes": 1585,
+        "sha256": "cb9ce1fd8bb331b733f413564d1a3b272826727338c8f65dec590ec73ed2f020"
+      },
+      "prose": {
+        "path": "prose_v001.md",
+        "bytes": 960,
+        "sha256": "c9fbeef034ef9e563df5cda712dfaf8c40848337c7e75013a98786dd421546b2"
+      }
+    },
+    "expression": {
+      "artifact_id": "chapter_15:expression_v001",
+      "artifact": {
+        "path": "accepted.yaml",
+        "bytes": 2199,
+        "sha256": "ab8462bcb97d15c8901f475439552e8fb094b85914210475777bf079b1e86814"
+      },
+      "lifecycle": "accepted",
+      "authority": "derived",
+      "freshness": "fresh",
+      "source_outline_revision": 1
+    },
+    "book_proposal": {
+      "artifact_id": "book_01:expression_v015",
+      "artifact": {
+        "path": "book_v015.yaml",
+        "bytes": 3451,
+        "sha256": "09000015080e64822fd4e47253488b0c55e6e01989f0f6d1e6a9801e0250d2cd"
+      },
+      "lifecycle": "proposed",
+      "freshness": "fresh",
+      "chapter_count": 15,
+      "stale_sources": [],
+      "recommended_action": "none"
+    }
+  },
+  "validation": {
+    "command_exit_codes": {
+      "book-expression-compose": 0,
+      "book-expression-inspect": 0,
+      "chapter-expression-accept": 0,
+      "chapter-expression-compose": 0,
+      "chapter-expression-inspect": 0,
+      "expression-keep-the-note-with-its-observer-accept": 0,
+      "expression-keep-the-note-with-its-observer-generate": 0,
+      "expression-keep-the-note-with-its-observer-inspect": 0,
+      "expression-report-the-paired-reading-accept-v002": 0,
+      "expression-report-the-paired-reading-generate-v002": 0,
+      "expression-report-the-paired-reading-generate": 0,
+      "expression-report-the-paired-reading-inspect-v002": 0,
+      "expression-report-the-paired-reading-inspect": 0,
+      "expression-report-the-paired-reading-reject-v001": 0,
+      "expression-the-word-held-accept": 0,
+      "expression-the-word-held-generate": 0,
+      "expression-the-word-held-inspect": 0,
+      "outline-accept": 0,
+      "outline-validation": 0,
+      "plan-render": 0,
+      "scene-keep-the-note-with-its-observer-accept": 0,
+      "scene-report-the-paired-reading-accept": 0,
+      "scene-the-word-held-accept": 0,
+      "state-check-after-scenes": 0,
+      "state-check-before-acceptance": 0,
+      "state-check-final": 0,
+      "status": 0,
+      "workflow-next": 0
+    },
+    "final_state_check": {
+      "returncode": 0,
+      "errors": 0,
+      "warnings": 9,
+      "information_findings": 3
+    },
+    "status_projection": {
+      "returncode": 0,
+      "accepted_scenes": {
+        "total": 44,
+        "accepted": 44
+      },
+      "current_stage": "reasoning",
+      "chapter_15_expression": "accepted (rev 1)",
+      "chapter_15_prose_projection": "missing"
+    },
+    "workflow_next": {
+      "returncode": 0,
+      "label": "Continue with Chapter 16",
+      "command": "auteur plan render blueprint.yaml 16",
+      "authority": "read_only",
+      "auto_executable": false,
+      "executed": false
+    },
+    "runtime_warning": "Each CLI process emitted the existing Pydantic warning that StructuredConstraint.schema shadows a BaseModel attribute.",
+    "tests": "No test suites were run; this checkpoint changed disposable author-project state and retained evidence, not product source."
+  },
+  "commands": {
+    "book-expression-compose": {
+      "name": "chapter15-book-expression-compose",
+      "captured_at": "2026-12-06T20:13:50.398834+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "compose-book",
+        ".",
+        "--chapter",
+        "chapter_01",
+        "--chapter",
+        "chapter_02",
+        "--chapter",
+        "chapter_03",
+        "--chapter",
+        "chapter_04",
+        "--chapter",
+        "chapter_05",
+        "--chapter",
+        "chapter_06",
+        "--chapter",
+        "chapter_07",
+        "--chapter",
+        "chapter_08",
+        "--chapter",
+        "chapter_09",
+        "--chapter",
+        "chapter_10",
+        "--chapter",
+        "chapter_11",
+        "--chapter",
+        "chapter_12",
+        "--chapter",
+        "chapter_13",
+        "--chapter",
+        "chapter_14",
+        "--chapter",
+        "chapter_15"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-book-expression-compose.stdout.txt",
+        "bytes": 25,
+        "sha256": "eb3059c72091710a37c849f5dbea1a60fb9f87f999ed6379eeadc4afa0a5ed7c"
+      },
+      "stderr": {
+        "path": "chapter15-book-expression-compose.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "book-expression-inspect": {
+      "name": "chapter15-book-expression-inspect",
+      "captured_at": "2026-12-06T20:13:53.291964+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "inspect-book",
+        "book_01:expression_v015",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-book-expression-inspect.stdout.txt",
+        "bytes": 8876,
+        "sha256": "05c2b41c5c9325011a6ff04d9979721d58023c7accfe5f9a2bd1b5acca1a1e8e"
+      },
+      "stderr": {
+        "path": "chapter15-book-expression-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "chapter-expression-accept": {
+      "name": "chapter15-chapter-expression-accept",
+      "captured_at": "2026-12-06T20:13:46.700676+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "accept-chapter",
+        "chapter_15:expression_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-chapter-expression-accept.stdout.txt",
+        "bytes": 2749,
+        "sha256": "fc4f731d29237f8ea7cbd878ef3242942ca7ebd8234493376cf11fd624cfe9a7"
+      },
+      "stderr": {
+        "path": "chapter15-chapter-expression-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "chapter-expression-compose": {
+      "name": "chapter15-chapter-expression-compose",
+      "captured_at": "2026-12-06T20:13:12.469509+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "compose-chapter",
+        "chapter_15",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-chapter-expression-compose.stdout.txt",
+        "bytes": 28,
+        "sha256": "6442f464016f6df756e538c5f1a138308d723afffd2782b60436d2b7fb3abfcf"
+      },
+      "stderr": {
+        "path": "chapter15-chapter-expression-compose.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "chapter-expression-inspect": {
+      "name": "chapter15-chapter-expression-inspect",
+      "captured_at": "2026-12-06T20:13:18.304232+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "inspect-chapter",
+        "chapter_15:expression_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-chapter-expression-inspect.stdout.txt",
+        "bytes": 213,
+        "sha256": "e399a4c0e7208d9d606b515986abf4bff4ad20814ed2be222f4a6925d0a36da2"
+      },
+      "stderr": {
+        "path": "chapter15-chapter-expression-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-keep-the-note-with-its-observer-accept": {
+      "name": "chapter15-expression-keep-the-note-with-its-observer-accept",
+      "captured_at": "2026-12-06T20:13:04.453512+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "accept",
+        "keep-the-note-with-its-observer:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-expression-keep-the-note-with-its-observer-accept.stdout.txt",
+        "bytes": 1577,
+        "sha256": "250871f90f1d37365b248718855b7b9b49e47af341618a2994e6f953e72f4fa9"
+      },
+      "stderr": {
+        "path": "chapter15-expression-keep-the-note-with-its-observer-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-keep-the-note-with-its-observer-generate": {
+      "name": "chapter15-expression-keep-the-note-with-its-observer-generate",
+      "captured_at": "2026-12-06T20:11:25.740357+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/15/scenes/keep-the-note-with-its-observer.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter15-continuation-20261206\\scene-prose-inputs\\keep-the-note-with-its-observer.md",
+        "--pov",
+        "Davin",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "The neighboring group keeps its evidence and any further authorization within its own authority.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-expression-keep-the-note-with-its-observer-generate.stdout.txt",
+        "bytes": 44,
+        "sha256": "409911dc9884c91da45e95ef00a8d8f3c0ff3724922c2e8877490d2fe74a6551"
+      },
+      "stderr": {
+        "path": "chapter15-expression-keep-the-note-with-its-observer-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-keep-the-note-with-its-observer-inspect": {
+      "name": "chapter15-expression-keep-the-note-with-its-observer-inspect",
+      "captured_at": "2026-12-06T20:11:28.690767+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "inspect",
+        "keep-the-note-with-its-observer:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-expression-keep-the-note-with-its-observer-inspect.stdout.txt",
+        "bytes": 2178,
+        "sha256": "3abd7b95b8b42c1feb0d43c2ca310047c6a9980b3f90e1ad593b9d2e907581a5"
+      },
+      "stderr": {
+        "path": "chapter15-expression-keep-the-note-with-its-observer-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-report-the-paired-reading-accept-v002": {
+      "name": "chapter15-expression-report-the-paired-reading-accept-v002",
+      "captured_at": "2026-12-06T20:12:56.277321+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "accept",
+        "report-the-paired-reading:prose_v002",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-expression-report-the-paired-reading-accept-v002.stdout.txt",
+        "bytes": 1536,
+        "sha256": "d01ace0e62c76116e6d4a55f7c44de56f91303a140e4991c51f614400d6724e0"
+      },
+      "stderr": {
+        "path": "chapter15-expression-report-the-paired-reading-accept-v002.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-report-the-paired-reading-generate-v002": {
+      "name": "chapter15-expression-report-the-paired-reading-generate-v002",
+      "captured_at": "2026-12-06T20:12:40.727746+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/15/scenes/report-the-paired-reading.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter15-continuation-20261206\\scene-prose-inputs\\report-the-paired-reading.md",
+        "--pov",
+        "Davin",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "The paired result contributes one interval without a historical baseline.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-expression-report-the-paired-reading-generate-v002.stdout.txt",
+        "bytes": 38,
+        "sha256": "cca8a64c8aa1f78de36bbc4b8d8949c6852acc934412a72291dfefe4f29bef55"
+      },
+      "stderr": {
+        "path": "chapter15-expression-report-the-paired-reading-generate-v002.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-report-the-paired-reading-generate": {
+      "name": "chapter15-expression-report-the-paired-reading-generate",
+      "captured_at": "2026-12-06T20:11:00.416447+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/15/scenes/report-the-paired-reading.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter15-continuation-20261206\\scene-prose-inputs\\report-the-paired-reading.md",
+        "--pov",
+        "Davin",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "The paired result contributes one interval without a historical baseline.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-expression-report-the-paired-reading-generate.stdout.txt",
+        "bytes": 38,
+        "sha256": "b985254ead51678abf26e3fa2fa3d814067fd7c433535abddada0fb107ed5876"
+      },
+      "stderr": {
+        "path": "chapter15-expression-report-the-paired-reading-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-report-the-paired-reading-inspect-v002": {
+      "name": "chapter15-expression-report-the-paired-reading-inspect-v002",
+      "captured_at": "2026-12-06T20:12:43.678136+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "inspect",
+        "report-the-paired-reading:prose_v002",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-expression-report-the-paired-reading-inspect-v002.stdout.txt",
+        "bytes": 2119,
+        "sha256": "4e54ea5202122ec2a5a785f04a1c69cc620ec30943303188b5c7967bed599f13"
+      },
+      "stderr": {
+        "path": "chapter15-expression-report-the-paired-reading-inspect-v002.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-report-the-paired-reading-inspect": {
+      "name": "chapter15-expression-report-the-paired-reading-inspect",
+      "captured_at": "2026-12-06T20:11:04.241815+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "inspect",
+        "report-the-paired-reading:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-expression-report-the-paired-reading-inspect.stdout.txt",
+        "bytes": 2119,
+        "sha256": "74cd0b6d03bffb1870f8bb08ce8c98696887239af0065d73337954e41f293c62"
+      },
+      "stderr": {
+        "path": "chapter15-expression-report-the-paired-reading-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-report-the-paired-reading-reject-v001": {
+      "name": "chapter15-expression-report-the-paired-reading-reject-v001",
+      "captured_at": "2026-12-06T20:12:24.139077+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "reject",
+        "report-the-paired-reading:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author",
+        "--reason",
+        "Missing closing quotation mark in the candidate prose; corrected before acceptance."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-expression-report-the-paired-reading-reject-v001.stdout.txt",
+        "bytes": 1917,
+        "sha256": "3d0f01a4338584dcc8d08216bc1090e83fdd6ce9e1a0178055bc7e9c5a3af301"
+      },
+      "stderr": {
+        "path": "chapter15-expression-report-the-paired-reading-reject-v001.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-the-word-held-accept": {
+      "name": "chapter15-expression-the-word-held-accept",
+      "captured_at": "2026-12-06T20:13:00.178973+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "accept",
+        "the-word-held:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-expression-the-word-held-accept.stdout.txt",
+        "bytes": 1515,
+        "sha256": "f45cd17ea603f59c2729a427e87577de47b40d33245bb59b49c37563b0dc7431"
+      },
+      "stderr": {
+        "path": "chapter15-expression-the-word-held-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-the-word-held-generate": {
+      "name": "chapter15-expression-the-word-held-generate",
+      "captured_at": "2026-12-06T20:11:19.101816+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/15/scenes/the-word-held.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter15-continuation-20261206\\scene-prose-inputs\\the-word-held.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Reassurance conflicts with the narrow record and the pressure to lend personal authority.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-expression-the-word-held-generate.stdout.txt",
+        "bytes": 26,
+        "sha256": "fd1f6b93b6b0d00f5f6b8c990dc6b331b2e1c3b0e1b41123e7b411fd7b28cc1a"
+      },
+      "stderr": {
+        "path": "chapter15-expression-the-word-held-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-the-word-held-inspect": {
+      "name": "chapter15-expression-the-word-held-inspect",
+      "captured_at": "2026-12-06T20:11:23.038714+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "inspect",
+        "the-word-held:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-expression-the-word-held-inspect.stdout.txt",
+        "bytes": 2062,
+        "sha256": "9d9bbbf480e781328fb5f25e5dabed35a6822748aa30a5128b4c0a421f865b24"
+      },
+      "stderr": {
+        "path": "chapter15-expression-the-word-held-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "outline-accept": {
+      "name": "chapter15-outline-accept",
+      "captured_at": "2026-12-06T20:10:01.539448+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/15/outline.yaml",
+        "--type",
+        "chapter_outline"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-outline-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter15-outline-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "outline-validation": {
+      "name": "chapter15-outline-validation",
+      "captured_at": "2026-12-06T20:09:25.129534+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "cartographer",
+        "validate",
+        "chapters/15/outline.yaml",
+        "--blueprint",
+        "blueprint.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-outline-validation.stdout.txt",
+        "bytes": 53,
+        "sha256": "cc0aa5eb29d2739915698b8fca79ec13d6dd3fe017ba4f40f49df4834dc311e3"
+      },
+      "stderr": {
+        "path": "chapter15-outline-validation.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "plan-render": {
+      "name": "chapter15-plan-render",
+      "captured_at": "2026-12-06T20:06:22.167000+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "plan",
+        "render",
+        "blueprint.yaml",
+        "15",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-plan-render.stdout.txt",
+        "bytes": 26126,
+        "sha256": "96e428e8dd098cae6a6dcf28952e9ad8fb3f3630d438b61d29de050b391a921d"
+      },
+      "stderr": {
+        "path": "chapter15-plan-render.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "scene-keep-the-note-with-its-observer-accept": {
+      "name": "chapter15-scene-keep-the-note-with-its-observer-accept",
+      "captured_at": "2026-12-06T20:10:08.980275+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/15/scenes/keep-the-note-with-its-observer.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-scene-keep-the-note-with-its-observer-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter15-scene-keep-the-note-with-its-observer-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "scene-report-the-paired-reading-accept": {
+      "name": "chapter15-scene-report-the-paired-reading-accept",
+      "captured_at": "2026-12-06T20:10:04.722751+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/15/scenes/report-the-paired-reading.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-scene-report-the-paired-reading-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter15-scene-report-the-paired-reading-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "scene-the-word-held-accept": {
+      "name": "chapter15-scene-the-word-held-accept",
+      "captured_at": "2026-12-06T20:10:06.882706+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/15/scenes/the-word-held.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-scene-the-word-held-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter15-scene-the-word-held-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "state-check-after-scenes": {
+      "name": "chapter15-state-check-after-scenes",
+      "captured_at": "2026-12-06T20:10:11.059207+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "check",
+        ".",
+        "--outline",
+        "chapters/15/outline.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-state-check-after-scenes.stdout.txt",
+        "bytes": 3628,
+        "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+      },
+      "stderr": {
+        "path": "chapter15-state-check-after-scenes.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "state-check-before-acceptance": {
+      "name": "chapter15-state-check-before-acceptance",
+      "captured_at": "2026-12-06T20:09:28.572178+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "check",
+        ".",
+        "--outline",
+        "chapters/15/outline.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-state-check-before-acceptance.stdout.txt",
+        "bytes": 3628,
+        "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+      },
+      "stderr": {
+        "path": "chapter15-state-check-before-acceptance.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "state-check-final": {
+      "name": "chapter15-state-check-final",
+      "captured_at": "2026-12-06T20:13:55.266981+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "check",
+        ".",
+        "--outline",
+        "chapters/15/outline.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-state-check-final.stdout.txt",
+        "bytes": 3628,
+        "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+      },
+      "stderr": {
+        "path": "chapter15-state-check-final.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "status": {
+      "name": "chapter15-status",
+      "captured_at": "2026-12-06T20:13:58.763323+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "status",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-status.stdout.txt",
+        "bytes": 4822,
+        "sha256": "5f3741ca4fae85f018f37a5f651d155f6a3e0dca6a3d2a8cb7aa4a9b7a932560"
+      },
+      "stderr": {
+        "path": "chapter15-status.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "workflow-next": {
+      "name": "chapter15-workflow-next",
+      "captured_at": "2026-12-06T20:14:03.376589+00:00",
+      "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "workflow",
+        "next",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter15-workflow-next.stdout.txt",
+        "bytes": 781,
+        "sha256": "5b2985e3c6d48243544b31b02c1547de493fc0f6d22f98797576199c9ed52442"
+      },
+      "stderr": {
+        "path": "chapter15-workflow-next.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  },
+  "project_delta": "project-delta.json",
+  "evidence_manifest": "evidence-manifest.json",
+  "operational_notes": [
+    {
+      "finding": "The first report-the-paired-reading prose candidate lacked a closing quotation mark.",
+      "classification": "authored prose input defect, not a product defect",
+      "disposition": "Rejected through the actual Expression owner; corrected input generated fresh prose_v002, which was inspected as fresh and valid before acceptance."
+    }
+  ],
+  "evidence_limits": [
+    "This is one host-agent-authored continuation in a disposable project with explicit delegated simulated-author acceptance; it is not independent creative assessment or human usability qualification.",
+    "The Book Expression is a fresh proposal and remains unaccepted; Book reconciliation, completion, local export, and Series import have not occurred.",
+    "Status continues to project prose as missing for Chapters 2-15 while separately reporting each accepted Chapter Expression; this is the same existing projection distinction observed in earlier chapters, not a failure of this chapter lifecycle.",
+    "The project has 15 of 25 planned accepted Chapters. This does not establish C7, C9/M5, M6, full application qualification, or release readiness."
+  ],
+  "next_responsibility": "Continue the accepted whole-story Book 7 through Chapter 16 using the actual Chapter, Scene, Expression, and Book owners, then reassess the next warranted product-completeness gap."
+}

@@ -1,0 +1,637 @@
+{
+  "artifact_id": "p6-book7-chapter15-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "c6e8ab9bf06a1af43e008b989792352a0f5c6839",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_15.yaml",
+      "bytes": 1879,
+      "sha256": "160c343af1d8e5e2279d160aafe38c2378ba3e601e9a421f9bf38b8250a1fab9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/.auteur/state/artifacts/keep-the-note-with-its-observer.yaml",
+      "bytes": 1266,
+      "sha256": "5f3023bebfbb832289ca69261f54514f22fed852fc93d6d4fc4ddb5e0124c871"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/.auteur/state/artifacts/report-the-paired-reading.yaml",
+      "bytes": 1260,
+      "sha256": "a937d5108fe677524616d40eaeb3e3bf19cf8eec96a56818ab59c8f898d593c6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_15/000001.yaml",
+      "bytes": 1879,
+      "sha256": "160c343af1d8e5e2279d160aafe38c2378ba3e601e9a421f9bf38b8250a1fab9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/keep-the-note-with-its-observer/000001.yaml",
+      "bytes": 1266,
+      "sha256": "5f3023bebfbb832289ca69261f54514f22fed852fc93d6d4fc4ddb5e0124c871"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/report-the-paired-reading/000001.yaml",
+      "bytes": 1260,
+      "sha256": "a937d5108fe677524616d40eaeb3e3bf19cf8eec96a56818ab59c8f898d593c6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/the-word-held/000001.yaml",
+      "bytes": 1248,
+      "sha256": "67636ebd403c63eda1e266f04088ffee27487ca154ed1f1c9b8fd7fa70f9e165"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/.auteur/state/artifacts/the-word-held.yaml",
+      "bytes": 1248,
+      "sha256": "67636ebd403c63eda1e266f04088ffee27487ca154ed1f1c9b8fd7fa70f9e165"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/book/expression/book_v015.md",
+      "bytes": 79915,
+      "sha256": "b49cbc6229427ce552eef113a4ee4397b8322f4f0fc2e65ba510182f607079d7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/book/expression/book_v015.yaml",
+      "bytes": 3451,
+      "sha256": "09000015080e64822fd4e47253488b0c55e6e01989f0f6d1e6a9801e0250d2cd"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 239,
+      "sha256": "6e418712f1ab876c393254778cfd5a753f91ae6bdc8e0ad3029a2a183783312b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/expression/accepted.yaml",
+      "bytes": 2199,
+      "sha256": "ab8462bcb97d15c8901f475439552e8fb094b85914210475777bf079b1e86814"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/expression/chapter_v001.md",
+      "bytes": 3264,
+      "sha256": "3d37622d6b3a1604f39e2f4858875053af7c93d3c7d37e2b40f86361c7a6d984"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/expression/chapter_v001.yaml",
+      "bytes": 2199,
+      "sha256": "ab8462bcb97d15c8901f475439552e8fb094b85914210475777bf079b1e86814"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/outline.yaml",
+      "bytes": 6541,
+      "sha256": "3bfc802c6808e9d0a55dfbd7070ea4b3f754347253619b7604896bf0ed8e758a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/keep-the-note-with-its-observer.yaml",
+      "bytes": 1290,
+      "sha256": "e0c8c98ed0c0e0dd750d2821b65b00877e562278682637574c12c4fbb362348f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/keep-the-note-with-its-observer/accepted.yaml",
+      "bytes": 1317,
+      "sha256": "2611ff58ca4a4474c78bfa60b2a252fe7dd2054f6fdc9eb6089a4301a173f5eb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/keep-the-note-with-its-observer/prose_v001.md",
+      "bytes": 961,
+      "sha256": "3e57fa1e253982d4917718b150254501a12e2763d0b4f086fec2ace7d38fb0ee"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/keep-the-note-with-its-observer/prose_v001.yaml",
+      "bytes": 1317,
+      "sha256": "2611ff58ca4a4474c78bfa60b2a252fe7dd2054f6fdc9eb6089a4301a173f5eb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/report-the-paired-reading.yaml",
+      "bytes": 1351,
+      "sha256": "0bd7d59746c8d912de3223e01452c686426b7f6f884b19dc872da7454ff048a3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/report-the-paired-reading/accepted.yaml",
+      "bytes": 1271,
+      "sha256": "21933623f21f3cb647cc04229418585742034a02d01fd4cb1d289b2fc131bb80"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/report-the-paired-reading/prose_v001.md",
+      "bytes": 960,
+      "sha256": "c9fbeef034ef9e563df5cda712dfaf8c40848337c7e75013a98786dd421546b2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/report-the-paired-reading/prose_v001.yaml",
+      "bytes": 1585,
+      "sha256": "cb9ce1fd8bb331b733f413564d1a3b272826727338c8f65dec590ec73ed2f020"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/report-the-paired-reading/prose_v002.md",
+      "bytes": 963,
+      "sha256": "c6721026df08adaf929c55210ddeee11b303ce7315990dc695605c5633b1a984"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/report-the-paired-reading/prose_v002.yaml",
+      "bytes": 1271,
+      "sha256": "21933623f21f3cb647cc04229418585742034a02d01fd4cb1d289b2fc131bb80"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/the-word-held.yaml",
+      "bytes": 1545,
+      "sha256": "836977e7846ce50b493fab9879d5e190c826ea8c7502b52bac8190a70da12b17"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/the-word-held/accepted.yaml",
+      "bytes": 1255,
+      "sha256": "e68d61486de5e41fafd829566bcd49553a5c1ba4678838fd15685ed84cacb043"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/the-word-held/prose_v001.md",
+      "bytes": 954,
+      "sha256": "ae54119362bf1480faac265ebf1efb6da0cbde01c81e8a698ac035dd88bf7410"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/book7-project/chapters/15/scenes/the-word-held/prose_v001.yaml",
+      "bytes": 1255,
+      "sha256": "e68d61486de5e41fafd829566bcd49553a5c1ba4678838fd15685ed84cacb043"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/build_manifest.py",
+      "bytes": 1577,
+      "sha256": "0f70fec6bc25e0f590bd16299f1460aaf95d291adca8e7fc872115f9dcbde063"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/capture_cli.py",
+      "bytes": 2491,
+      "sha256": "0aa0ccd140f64cfbc6e36cb75be2a47bbf553f7588085660902701cf759c3539"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/capture_project_delta.py",
+      "bytes": 5322,
+      "sha256": "88050c78e1763e149398713c8b86ef28a058b253fd3b4ca9b814fc98ef790702"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/capture_project_tree.py",
+      "bytes": 893,
+      "sha256": "7b9f361d2babf6638f13d8c6cb538580e147aa87e14e6cc199886ad4b0d2a8f8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-book-expression-compose.json",
+      "bytes": 1659,
+      "sha256": "0ffafab47eede52b752c923838f521cf49d1034e9c3aaf50d3b567965cd8c86e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "eb3059c72091710a37c849f5dbea1a60fb9f87f999ed6379eeadc4afa0a5ed7c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-book-expression-inspect.json",
+      "bytes": 1171,
+      "sha256": "92c4eea564d09a030a12e8c262ecd573be653a110542819feb746ad03295f491"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-book-expression-inspect.stdout.txt",
+      "bytes": 8876,
+      "sha256": "05c2b41c5c9325011a6ff04d9979721d58023c7accfe5f9a2bd1b5acca1a1e8e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-chapter-expression-accept.json",
+      "bytes": 1215,
+      "sha256": "1a6e2051f9284c70a52d4c4f31362aa488ca4f746fde80bb20960c86dff3c457"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-chapter-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-chapter-expression-accept.stdout.txt",
+      "bytes": 2749,
+      "sha256": "fc4f731d29237f8ea7cbd878ef3242942ca7ebd8234493376cf11fd624cfe9a7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-chapter-expression-compose.json",
+      "bytes": 1153,
+      "sha256": "8d0c1b3fb056a2376b53c60b32771bb0f4d07f874578ce9a1d5960f743d8b0b4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "6442f464016f6df756e538c5f1a138308d723afffd2782b60436d2b7fb3abfcf"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-chapter-expression-inspect.json",
+      "bytes": 1170,
+      "sha256": "d247560d884d727edd570c21a466a1a15d236dbfe8788cfb178612c796358899"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-chapter-expression-inspect.stdout.txt",
+      "bytes": 213,
+      "sha256": "e399a4c0e7208d9d606b515986abf4bff4ad20814ed2be222f4a6925d0a36da2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-keep-the-note-with-its-observer-accept.json",
+      "bytes": 1295,
+      "sha256": "cc19a650b8e47d6f958e22d7d4df7d6819c0aa77aceccffc786c0534081022bb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-keep-the-note-with-its-observer-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-keep-the-note-with-its-observer-accept.stdout.txt",
+      "bytes": 1577,
+      "sha256": "250871f90f1d37365b248718855b7b9b49e47af341618a2994e6f953e72f4fa9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-keep-the-note-with-its-observer-generate.json",
+      "bytes": 1732,
+      "sha256": "1f4b92053a1d33b11695e63d69216fc2454469fbc80ffa09803ff821ec900cf3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-keep-the-note-with-its-observer-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-keep-the-note-with-its-observer-generate.stdout.txt",
+      "bytes": 44,
+      "sha256": "409911dc9884c91da45e95ef00a8d8f3c0ff3724922c2e8877490d2fe74a6551"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-keep-the-note-with-its-observer-inspect.json",
+      "bytes": 1251,
+      "sha256": "0aedd867e2977a96aaa99dda71f76f6c3cce96fc5c16a9b31936942484ec0216"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-keep-the-note-with-its-observer-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-keep-the-note-with-its-observer-inspect.stdout.txt",
+      "bytes": 2178,
+      "sha256": "3abd7b95b8b42c1feb0d43c2ca310047c6a9980b3f90e1ad593b9d2e907581a5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-accept-v002.json",
+      "bytes": 1286,
+      "sha256": "41af580633cc5961a5a29d90517aca2c617e078518d9b77e78760de05e1b6d19"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-accept-v002.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-accept-v002.stdout.txt",
+      "bytes": 1536,
+      "sha256": "d01ace0e62c76116e6d4a55f7c44de56f91303a140e4991c51f614400d6724e0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-generate-v002.json",
+      "bytes": 1694,
+      "sha256": "91899e99f7e9e591ce18628c45d940504e9379ee5c372474f2673108f843903b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-generate-v002.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-generate-v002.stdout.txt",
+      "bytes": 38,
+      "sha256": "cca8a64c8aa1f78de36bbc4b8d8949c6852acc934412a72291dfefe4f29bef55"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-generate.json",
+      "bytes": 1679,
+      "sha256": "3878290583cafa934b691d8428a2391d1ba970f446a2f27ce20b1327dc2e1bf9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-generate.stdout.txt",
+      "bytes": 38,
+      "sha256": "b985254ead51678abf26e3fa2fa3d814067fd7c433535abddada0fb107ed5876"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-inspect-v002.json",
+      "bytes": 1242,
+      "sha256": "e096a66b86c6b67f304e3d2894d6b948b4f7d284db3565c77b71f5ddb12a3c5b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-inspect-v002.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-inspect-v002.stdout.txt",
+      "bytes": 2119,
+      "sha256": "4e54ea5202122ec2a5a785f04a1c69cc620ec30943303188b5c7967bed599f13"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-inspect.json",
+      "bytes": 1227,
+      "sha256": "2a83b03001709da371a3d525e508462dde903691e3f8f8c054f9f9bfff6869d7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-inspect.stdout.txt",
+      "bytes": 2119,
+      "sha256": "74cd0b6d03bffb1870f8bb08ce8c98696887239af0065d73337954e41f293c62"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-reject-v001.json",
+      "bytes": 1395,
+      "sha256": "4b47dd5241571ec85398d1d82d9d1f424834a47552ff3eb615873e4cb3ac9235"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-reject-v001.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-report-the-paired-reading-reject-v001.stdout.txt",
+      "bytes": 1917,
+      "sha256": "3d0f01a4338584dcc8d08216bc1090e83fdd6ce9e1a0178055bc7e9c5a3af301"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-the-word-held-accept.json",
+      "bytes": 1223,
+      "sha256": "8d26c45a61344350458ed7d170a2e59e7609d9d7dce803bb0460e3f4d6ba3b4e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-the-word-held-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-the-word-held-accept.stdout.txt",
+      "bytes": 1515,
+      "sha256": "f45cd17ea603f59c2729a427e87577de47b40d33245bb59b49c37563b0dc7431"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-the-word-held-generate.json",
+      "bytes": 1634,
+      "sha256": "638bf1c165a7d78b78a9fe4ead9823be6b475d1d63226e42ce0915cc87785271"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-the-word-held-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-the-word-held-generate.stdout.txt",
+      "bytes": 26,
+      "sha256": "fd1f6b93b6b0d00f5f6b8c990dc6b331b2e1c3b0e1b41123e7b411fd7b28cc1a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-the-word-held-inspect.json",
+      "bytes": 1179,
+      "sha256": "0161779d7e6ed0a7d61952fe0f63d62555c051ff591ada3e14b227fb3469a12f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-the-word-held-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-expression-the-word-held-inspect.stdout.txt",
+      "bytes": 2062,
+      "sha256": "9d9bbbf480e781328fb5f25e5dabed35a6822748aa30a5128b4c0a421f865b24"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-outline-accept.json",
+      "bytes": 1127,
+      "sha256": "2746b22c53116fd70ee8ee2f197c57e6a57abe6ba7bcf41b837af424c4c86ed0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-outline-validation.json",
+      "bytes": 1153,
+      "sha256": "681d4187ffe770e87865db3149360fcd46b291541ea33ab4fbf0be84cf82f046"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "cc0aa5eb29d2739915698b8fca79ec13d6dd3fe017ba4f40f49df4834dc311e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-outline.yaml",
+      "bytes": 6541,
+      "sha256": "3bfc802c6808e9d0a55dfbd7070ea4b3f754347253619b7604896bf0ed8e758a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-plan-render.json",
+      "bytes": 1111,
+      "sha256": "3701fc7a383b8f6f6f22175c150e70336694a10e2792f991c125d164af8dc80e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-plan-render.stdout.txt",
+      "bytes": 26126,
+      "sha256": "96e428e8dd098cae6a6dcf28952e9ad8fb3f3630d438b61d29de050b391a921d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-scene-keep-the-note-with-its-observer-accept.json",
+      "bytes": 1250,
+      "sha256": "054b7437dc7c1a543a66eeb71efde856e8536783cb685e0162237bc50bc7f2c1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-scene-keep-the-note-with-its-observer-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-scene-keep-the-note-with-its-observer-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-scene-report-the-paired-reading-accept.json",
+      "bytes": 1226,
+      "sha256": "808142112669f32fbf6c82f5acb8e413c102991c22b717d55182b80f42594429"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-scene-report-the-paired-reading-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-scene-report-the-paired-reading-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-scene-the-word-held-accept.json",
+      "bytes": 1178,
+      "sha256": "7147809792e518a51a21ee14bffb22baf27d392186aee035392bc3dadce7f129"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-scene-the-word-held-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-scene-the-word-held-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-state-check-after-scenes.json",
+      "bytes": 1148,
+      "sha256": "0c6b58955bc7ae80c4c9ed9d39515beefd557a9b04a866404d4a072e7b16d41a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-state-check-after-scenes.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-state-check-after-scenes.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-state-check-before-acceptance.json",
+      "bytes": 1163,
+      "sha256": "34cdda497442504c25a6214d9bd774eb5589f6f85610b3e12648c2cb762f23a6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-state-check-before-acceptance.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-state-check-before-acceptance.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-state-check-final.json",
+      "bytes": 1127,
+      "sha256": "39a6f2f1d7e44fcd1245efbd3477ee11c5848022e08511e6cec946ebba945d0b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-state-check-final.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-state-check-final.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-status.json",
+      "bytes": 1063,
+      "sha256": "ec94f7623e4617c0f1ba5e5085778a88fa53cf48eb0f7f6b89510fd71112e77e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-status.stdout.txt",
+      "bytes": 4822,
+      "sha256": "5f3741ca4fae85f018f37a5f651d155f6a3e0dca6a3d2a8cb7aa4a9b7a932560"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-workflow-next.json",
+      "bytes": 1080,
+      "sha256": "c6f2a3efe58f4359d1d59f62117ca830204c34eb904a6eaed90d8730efd7a863"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/chapter15-workflow-next.stdout.txt",
+      "bytes": 781,
+      "sha256": "5b2985e3c6d48243544b31b02c1547de493fc0f6d22f98797576199c9ed52442"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/journey.json",
+      "bytes": 51766,
+      "sha256": "a969fd9eabf31b3297419ed03db9c6d106c6c2ea3cbb7f3b6c255a9955ed9c1e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-delta.json",
+      "bytes": 8334,
+      "sha256": "c6e243e32173b73600a05b0b137e378b42aa7b852c406d40803c01b565e4a6be"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-tree-after-construction.json",
+      "bytes": 80350,
+      "sha256": "8cd419e1e54b830a3c941ee06ecdb4e867f0f48a62262543d573ae113dbfed04"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-tree-after-render.json",
+      "bytes": 75290,
+      "sha256": "de8bcb37b565b22f05cb531d0c62b115456b1ed7fdb75607b2c71f91d9e415f2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-tree-before-render.json",
+      "bytes": 75290,
+      "sha256": "de8bcb37b565b22f05cb531d0c62b115456b1ed7fdb75607b2c71f91d9e415f2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/scene-prose-inputs/keep-the-note-with-its-observer.md",
+      "bytes": 961,
+      "sha256": "3e57fa1e253982d4917718b150254501a12e2763d0b4f086fec2ace7d38fb0ee"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/scene-prose-inputs/report-the-paired-reading.md",
+      "bytes": 963,
+      "sha256": "c6721026df08adaf929c55210ddeee11b303ce7315990dc695605c5633b1a984"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/scene-prose-inputs/the-word-held.md",
+      "bytes": 954,
+      "sha256": "ae54119362bf1480faac265ebf1efb6da0cbde01c81e8a698ac035dd88bf7410"
+    }
+  ]
+}

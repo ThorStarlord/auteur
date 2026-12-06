@@ -1,0 +1,200 @@
+{
+  "artifact_id": "p6-book7-chapter15-project-delta",
+  "algorithm": "sha256",
+  "predecessor_snapshot": "Chapter 3 full project plus Chapter 4 through Chapter 14 project deltas",
+  "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+  "previous_deltas": [
+    "docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json"
+  ],
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_file_count": 446,
+  "reconstructed_predecessor_file_count": 418,
+  "changed_or_added_count": 29,
+  "deleted_since_predecessor": [],
+  "captured_files": [
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_15.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "160c343af1d8e5e2279d160aafe38c2378ba3e601e9a421f9bf38b8250a1fab9"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/keep-the-note-with-its-observer.yaml",
+      "change": "added",
+      "bytes": 1266,
+      "sha256": "5f3023bebfbb832289ca69261f54514f22fed852fc93d6d4fc4ddb5e0124c871"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/report-the-paired-reading.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "a937d5108fe677524616d40eaeb3e3bf19cf8eec96a56818ab59c8f898d593c6"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_15/000001.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "160c343af1d8e5e2279d160aafe38c2378ba3e601e9a421f9bf38b8250a1fab9"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/keep-the-note-with-its-observer/000001.yaml",
+      "change": "added",
+      "bytes": 1266,
+      "sha256": "5f3023bebfbb832289ca69261f54514f22fed852fc93d6d4fc4ddb5e0124c871"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/report-the-paired-reading/000001.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "a937d5108fe677524616d40eaeb3e3bf19cf8eec96a56818ab59c8f898d593c6"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/the-word-held/000001.yaml",
+      "change": "added",
+      "bytes": 1248,
+      "sha256": "67636ebd403c63eda1e266f04088ffee27487ca154ed1f1c9b8fd7fa70f9e165"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/the-word-held.yaml",
+      "change": "added",
+      "bytes": 1248,
+      "sha256": "67636ebd403c63eda1e266f04088ffee27487ca154ed1f1c9b8fd7fa70f9e165"
+    },
+    {
+      "path": "book7-project/book/expression/book_v015.md",
+      "change": "added",
+      "bytes": 79915,
+      "sha256": "b49cbc6229427ce552eef113a4ee4397b8322f4f0fc2e65ba510182f607079d7"
+    },
+    {
+      "path": "book7-project/book/expression/book_v015.yaml",
+      "change": "added",
+      "bytes": 3451,
+      "sha256": "09000015080e64822fd4e47253488b0c55e6e01989f0f6d1e6a9801e0250d2cd"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "change": "changed",
+      "bytes": 239,
+      "sha256": "6e418712f1ab876c393254778cfd5a753f91ae6bdc8e0ad3029a2a183783312b"
+    },
+    {
+      "path": "book7-project/chapters/15/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 2199,
+      "sha256": "ab8462bcb97d15c8901f475439552e8fb094b85914210475777bf079b1e86814"
+    },
+    {
+      "path": "book7-project/chapters/15/expression/chapter_v001.md",
+      "change": "added",
+      "bytes": 3264,
+      "sha256": "3d37622d6b3a1604f39e2f4858875053af7c93d3c7d37e2b40f86361c7a6d984"
+    },
+    {
+      "path": "book7-project/chapters/15/expression/chapter_v001.yaml",
+      "change": "added",
+      "bytes": 2199,
+      "sha256": "ab8462bcb97d15c8901f475439552e8fb094b85914210475777bf079b1e86814"
+    },
+    {
+      "path": "book7-project/chapters/15/outline.yaml",
+      "change": "added",
+      "bytes": 6541,
+      "sha256": "3bfc802c6808e9d0a55dfbd7070ea4b3f754347253619b7604896bf0ed8e758a"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/keep-the-note-with-its-observer.yaml",
+      "change": "added",
+      "bytes": 1290,
+      "sha256": "e0c8c98ed0c0e0dd750d2821b65b00877e562278682637574c12c4fbb362348f"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/keep-the-note-with-its-observer/accepted.yaml",
+      "change": "added",
+      "bytes": 1317,
+      "sha256": "2611ff58ca4a4474c78bfa60b2a252fe7dd2054f6fdc9eb6089a4301a173f5eb"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/keep-the-note-with-its-observer/prose_v001.md",
+      "change": "added",
+      "bytes": 961,
+      "sha256": "3e57fa1e253982d4917718b150254501a12e2763d0b4f086fec2ace7d38fb0ee"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/keep-the-note-with-its-observer/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1317,
+      "sha256": "2611ff58ca4a4474c78bfa60b2a252fe7dd2054f6fdc9eb6089a4301a173f5eb"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/report-the-paired-reading.yaml",
+      "change": "added",
+      "bytes": 1351,
+      "sha256": "0bd7d59746c8d912de3223e01452c686426b7f6f884b19dc872da7454ff048a3"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/report-the-paired-reading/accepted.yaml",
+      "change": "added",
+      "bytes": 1271,
+      "sha256": "21933623f21f3cb647cc04229418585742034a02d01fd4cb1d289b2fc131bb80"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/report-the-paired-reading/prose_v001.md",
+      "change": "added",
+      "bytes": 960,
+      "sha256": "c9fbeef034ef9e563df5cda712dfaf8c40848337c7e75013a98786dd421546b2"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/report-the-paired-reading/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1585,
+      "sha256": "cb9ce1fd8bb331b733f413564d1a3b272826727338c8f65dec590ec73ed2f020"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/report-the-paired-reading/prose_v002.md",
+      "change": "added",
+      "bytes": 963,
+      "sha256": "c6721026df08adaf929c55210ddeee11b303ce7315990dc695605c5633b1a984"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/report-the-paired-reading/prose_v002.yaml",
+      "change": "added",
+      "bytes": 1271,
+      "sha256": "21933623f21f3cb647cc04229418585742034a02d01fd4cb1d289b2fc131bb80"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/the-word-held.yaml",
+      "change": "added",
+      "bytes": 1545,
+      "sha256": "836977e7846ce50b493fab9879d5e190c826ea8c7502b52bac8190a70da12b17"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/the-word-held/accepted.yaml",
+      "change": "added",
+      "bytes": 1255,
+      "sha256": "e68d61486de5e41fafd829566bcd49553a5c1ba4678838fd15685ed84cacb043"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/the-word-held/prose_v001.md",
+      "change": "added",
+      "bytes": 954,
+      "sha256": "ae54119362bf1480faac265ebf1efb6da0cbde01c81e8a698ac035dd88bf7410"
+    },
+    {
+      "path": "book7-project/chapters/15/scenes/the-word-held/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1255,
+      "sha256": "e68d61486de5e41fafd829566bcd49553a5c1ba4678838fd15685ed84cacb043"
+    }
+  ]
+}
