@@ -1,0 +1,16 @@
+﻿id: as-of-line
+chapter_id: chapter_03
+participants: [inez, nessa, ren]
+pov_character_id: inez
+location: building noticeboard
+summary: Nessa adds the coverage interval and next invitation date on separate lines; Ren checks the boundary when asked, and Inez leaves the coming week open.
+goal: Inez wants the board to show what is currently covered without exposing who chose it.
+opposition: A full-looking count is reassuring, but the next interval has not been offered.
+turn: The date line distinguishes the prior week's true count from the next week's open squares.
+decision: Nessa posts an explicit window; Ren confirms dates only; Inez does not fill the open square with an old mark.
+outcome: The board becomes current and useful while leaving the next choice with residents.
+knowledge: []
+emotional_changes:
+  - Quiet relief remains honest about what is still unknown.
+arc_realizations:
+  - Trust can include an open square when the count names its time window.

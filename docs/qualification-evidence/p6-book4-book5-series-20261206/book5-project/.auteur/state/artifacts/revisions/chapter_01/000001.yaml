@@ -1,0 +1,73 @@
+artifact_id: chapter_01
+artifact_type: chapter_outline
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:94d58a53d668f5e8fba7f09a8f31148381404822ad1ec243cbab39570e57e30a
+dependencies:
+- artifact_id: story_identity
+  artifact_type: story_identity
+  path: story_identity.yaml
+  kind: semantic
+  source: inferred
+  projection:
+    id: story_identity.structural
+    version: 1
+    fields:
+    - genre
+    - emotional_core
+    - target_experience
+    - story_type
+    - central_engine
+    - core_answer
+    - not_this
+    - open_questions
+    - recommendation_mode
+    - best_basis
+    - why_this_is_best
+    - rejected_directions
+    - author_overrides
+    - characters
+    - genre_contract_snapshot
+  projected_hash: sha256:cc1ec72d2253d9f583f0f47d1804d89565b6aa8925e62d28fb3ac55ae6a3f0ad
+  full_content_hash: sha256:b81288efc4f6d802ec971f2b7531c86c536803d3c79196f640cde5152e4e9fc7
+  fields:
+  - genre
+  - emotional_core
+  - target_experience
+  - story_type
+  - central_engine
+  - core_answer
+  - not_this
+  - open_questions
+  - recommendation_mode
+  - best_basis
+  - why_this_is_best
+  - rejected_directions
+  - author_overrides
+  - characters
+  - genre_contract_snapshot
+  revision: null
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_01
+  projected_hash: sha256:1b4552fc072d0972a10f2feb3167858246609417c17894e7949a43cda5ac54d0
+  full_content_hash: sha256:54bae9bc2667be7304ea2f78937dfcfd9ea592727a02f57004902a8987c76deb
+  fields:
+  - chapters.chapter_01
+  revision: 2
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

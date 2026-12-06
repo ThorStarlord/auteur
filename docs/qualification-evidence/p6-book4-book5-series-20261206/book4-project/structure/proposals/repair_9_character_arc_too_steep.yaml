@@ -1,0 +1,28 @@
+proposal_id: repair_9_character_arc_too_steep
+type: repair
+source_rule: character.arc.too_steep
+source_domain: structure
+summary: 'warning diagnostic character.arc.too_steep in report context scope: Character
+  ''Ren Ito'' arc covers 100% over 1 chapters (~100% per chapter). The arc may feel
+  rushed. Evidence: character.name = Ren Ito; arc_start_percentage = 0; arc_end_percentage
+  = 100; estimated_chapters = 1'
+options:
+- id: preserve_intent_1
+  summary: Increase chapter count or adjust arc percentages for more gradual progression.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: preserve_intent_2
+  summary: Add intermediate milestones to ensure the arc does not skip stages.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: challenge_intent_1
+  summary: Keep steep arc if the transformation is meant to be abrupt or crisis-driven.
+  tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint
+    before the author edits the proposal data.
+  data: {}
+selection:
+  selected_option_id: ''
+  custom_data: {}
+decision: null

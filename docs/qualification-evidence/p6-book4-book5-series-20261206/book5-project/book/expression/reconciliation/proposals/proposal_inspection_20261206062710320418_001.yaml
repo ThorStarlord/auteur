@@ -1,0 +1,29 @@
+proposal_id: proposal_inspection_20261206062710320418_001
+artifact_type: book_expression_proposal
+authority: derived
+lifecycle: proposed
+book_expression_id: book_01:expression_v001
+source_book_revision: 1
+source_book_hash: sha256:a704e5830aa840d33a6c5ab8139e78d2de49f92aed92a0429583753abb6faee9
+source_inspection_id: inspection_20261206062710320418
+proposal_type: book_title_change_proposal
+target: book_01
+expected_revision: 1
+expected_hash: sha256:a704e5830aa840d33a6c5ab8139e78d2de49f92aed92a0429583753abb6faee9
+original: Before the Strip Turns
+proposed: A Count for This Week
+evidence:
+  finding_id: book:title
+  owner: book_expression
+  target_id: book_01
+  classification: title_changed
+  source_revision: 1
+  source_hash: sha256:a704e5830aa840d33a6c5ab8139e78d2de49f92aed92a0429583753abb6faee9
+  original_text: Before the Strip Turns
+  edited_text: A Count for This Week
+  recommended_proposal: book_title_change_proposal
+transformation:
+  id: expression.propose_book_change
+  version: 1
+created_at: '2026-12-06T06:27:38.959665+00:00'
+freshness: fresh

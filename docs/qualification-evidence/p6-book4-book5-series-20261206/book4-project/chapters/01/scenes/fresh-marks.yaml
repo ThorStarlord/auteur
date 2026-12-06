@@ -1,0 +1,16 @@
+﻿id: fresh-marks
+chapter_id: chapter_01
+participants: [inez, ren, nessa]
+pov_character_id: inez
+location: building noticeboard
+summary: Inez posts the newly chosen coverage, leaves unclaimed intervals open, and sets a date to ask again. Ren agrees to check future dates only when invited.
+goal: Inez wants the public rota to distinguish confirmed coverage from what remains undecided.
+opposition: Nessa asks whether this week's choices can simply carry into the next rota.
+turn: Inez sees the blank interval as a truthful record, not a failure she must conceal.
+decision: She marks the next invitation date instead of extending current offers; Ren names the boundary of his continuing help.
+outcome: The rota ends with honest open squares, fresh marks for one week, and no automatic renewal.
+knowledge: []
+emotional_changes:
+  - Quiet relief holds alongside the work still to be done.
+arc_realizations:
+  - Inez lets a promise end where the person who made it chose to end it.

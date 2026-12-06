@@ -1,0 +1,11 @@
+artifact_type: book_completion_transaction_manifest
+completion_id: book_completion_00c3a8c44c9ba03c31dc2267c8735e65
+source_acceptance_id: book_acceptance_6e6bc0c68704c178205a694db879224b
+staged_artifacts:
+- completion_record.yaml
+targets:
+  completion_record: book\expression\reconciliation\completions\book_completion_00c3a8c44c9ba03c31dc2267c8735e65.yaml
+  manifest: book\expression\reconciliation\completions\manifests\book_completion_00c3a8c44c9ba03c31dc2267c8735e65.yaml
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

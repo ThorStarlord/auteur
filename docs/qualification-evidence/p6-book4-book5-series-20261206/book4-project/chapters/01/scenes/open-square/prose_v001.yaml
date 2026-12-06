@@ -1,0 +1,46 @@
+candidate_id: open-square:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: rejected
+authority: candidate
+source_scene:
+  artifact_id: open-square
+  revision: 1
+  content_hash: sha256:934ff1ca7594d421ab1446a6f2214beae2d4758b3bb3dbbe434157cf12126382
+  path: chapters\01\scenes\open-square.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:caf11023f2c2304142c7632977b25376d94084f2299358e7b4c4e6e3cb152aa7
+generated_at: '2026-12-06T05:48:26.217295+00:00'
+accepted_at: null
+accepted_by: null
+accepted_revision: null
+validation_findings: []
+review_state: none
+metadata_revision: 2
+review_history:
+- state: rejected
+  by: simulated-author
+  reason: Replaced the UTF-8 BOM working file with clean text before review.
+  at: '2026-12-06T05:49:32.395416+00:00'
+realization_evidence: {}
+rejection:
+  by: simulated-author
+  reason: Replaced the UTF-8 BOM working file with clean text before review.
+  at: '2026-12-06T05:49:32.395416+00:00'
+reviewed_source: null

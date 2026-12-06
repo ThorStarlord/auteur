@@ -1,0 +1,42 @@
+artifact_type: book_reconciliation_completion
+completion_id: book_completion_931f1cfa8908283fc02f3539dd0ff1f0
+authority: derived
+lifecycle: completed
+canonical: false
+source_inspection_id: inspection_20261206055615655684
+source_plan_id: book_application_set_807ba20f5421dcb7
+source_publication_id: book_publication_807ba20f5421dcb7
+source_recomposition_id: book_recomposition_book_publication_807ba20f5421dcb7
+source_comparison_id: book_comparison_366f7d0606a36d039f1b9010548af428
+source_acceptance_id: book_acceptance_60300253085cc9312da2d3ceb171a8aa
+accepted_book:
+  expression_id: book_01:accepted_v002
+  revision: 2
+  content_hash: sha256:861f894959a59b1610e27c17532c126d442b2f9be4108f9cae33744ef7892441
+  pointer_id: accepted_book_pointer_f2be1fd342205317
+chapter_reconciliations:
+- chapter_id: chapter_01
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+book_owned_resolutions:
+- resolution: applied
+  candidate_id: book_candidate_708b2737ea1da051de34de54e90cc487
+  accepted_source_id: book_accepted_title_v001_91a9d2beacf1adab
+external_manuscript:
+  path: C:\Users\Admin\AppData\Local\Temp\auteur-book4-after-repair-4a6i9d6z\book4-project\working\book-title-review.md
+  content_hash: sha256:861f894959a59b1610e27c17532c126d442b2f9be4108f9cae33744ef7892441
+verification:
+  exact_match: true
+  residual_counts:
+    exact_match: 3
+    book_owned_residual: 0
+    chapter_owned_residual: 0
+    structural_residual: 0
+    marker_residual: 0
+    unresolved_residual: 0
+completed_at: '2026-12-06T05:57:55.995772+00:00'
+reason: Simulated author completed the title review and kept the exact recomposed
+  Chapter text.
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

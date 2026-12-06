@@ -1,0 +1,30 @@
+artifact_id: sunday-record
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:995b2176de0ef53a327511e6d2cf0f61447c731ed3004354e6a7d43085e51753
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_02
+  projected_hash: sha256:5f728795d3d280251f6fb8936f478b09aa6bc15231b223c153caca736338b687
+  full_content_hash: sha256:54bae9bc2667be7304ea2f78937dfcfd9ea592727a02f57004902a8987c76deb
+  fields:
+  - chapters.chapter_02
+  revision: 2
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

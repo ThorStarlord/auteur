@@ -1,0 +1,36 @@
+artifact_type: book_reconciliation_acceptance
+acceptance_id: book_acceptance_6e6bc0c68704c178205a694db879224b
+authority: decision
+lifecycle: decided
+source_comparison_id: book_comparison_4c33dfb8b3876e7c44ee4df7c3267681
+source_recomposition_id: book_recomposition_book_publication_559f4898d50be98c
+accepted_book_expression_id: book_01:accepted_v002
+accepted_book_revision: 2
+previous_book_expression_id: book_01:expression_v001
+previous_book_revision: 1
+accepted_chapter_sources:
+- chapter_id: chapter_01
+  pointer_id: chapter_01:expression_v001
+  revision: 1
+- chapter_id: chapter_02
+  pointer_id: chapter_02:expression_v001
+  revision: 1
+- chapter_id: chapter_03
+  pointer_id: chapter_03:expression_v001
+  revision: 1
+accepted_book_owned_sources:
+- owned_kind: title
+  target_id: book_01
+  pointer_id: book_pointer_title_87aa5a1a62206b6c
+  revision: 1
+reason: Simulated author accepts the exact recomposition with the Book-owned title
+  A Count for This Week; all three accepted Chapters are unchanged.
+accepted_at: '2026-12-06T06:28:43.041375+00:00'
+pointer_transition:
+  previous_pointer_id: null
+  current_pointer_id: accepted_book_pointer_bb17972716363491
+  previous_pointer_target: 1
+  current_pointer_target: 2
+transformation:
+  id: expression.accept_recomposed_book
+  version: 1

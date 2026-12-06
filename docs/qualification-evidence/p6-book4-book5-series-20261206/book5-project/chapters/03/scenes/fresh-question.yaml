@@ -1,0 +1,16 @@
+﻿id: fresh-question
+chapter_id: chapter_03
+participants: [inez, nessa]
+pov_character_id: inez
+location: common room
+summary: Nessa asks whether the resident wants another interval; the resident declines this week and asks to be invited again later.
+goal: Nessa wants to know whether she may place any coverage mark in the new interval.
+opposition: The old count is easy to reuse, but no current offer has been made.
+turn: The resident declines this week without giving a reason and leaves a later invitation open.
+decision: Nessa records no current coverage and keeps the response private.
+outcome: An open interval remains honest rather than appearing unfinished by mistake.
+knowledge: []
+emotional_changes:
+  - The room makes space for an answer that is not yet a yes.
+arc_realizations:
+  - An invitation is not an obligation to accept.

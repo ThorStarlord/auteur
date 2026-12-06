@@ -1,0 +1,16 @@
+﻿id: count-without-window
+chapter_id: chapter_01
+participants: [inez, nessa]
+pov_character_id: inez
+location: building noticeboard
+summary: Inez finds two intervals counted as covered beneath a date strip for the coming week, with no label showing which period the count describes.
+goal: Inez wants to know which week the covered count describes before the next invitation is made.
+opposition: The board looks current, but its date strip points ahead and the count has no visible boundary.
+turn: Nessa remembers writing the total at the end of the previous week.
+decision: Inez asks what period the count covers instead of asking who offered help.
+outcome: The public total becomes a question about time rather than a claim about a resident.
+knowledge: []
+emotional_changes:
+  - Familiar routine turns uncertain when the dates and count diverge.
+arc_realizations:
+  - A confident public count can be true for the wrong week.

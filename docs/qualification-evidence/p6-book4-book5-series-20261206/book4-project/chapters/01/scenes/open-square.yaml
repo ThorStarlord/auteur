@@ -1,0 +1,16 @@
+﻿id: open-square
+chapter_id: chapter_01
+participants: [inez, nessa]
+pov_character_id: inez
+location: common room
+summary: Inez and Nessa show residents how the copied marks create false certainty. The residents choose a public rota that records open and covered intervals without names or private reasons, then make fresh choices for the coming week.
+goal: Inez wants a usable schedule that does not turn a past offer into a future obligation.
+opposition: Leaving every interval blank could obscure available help, while copying names forward would claim consent no one gave.
+turn: Residents agree that coverage can be shown separately from identity, and one resident chooses only the next week's interval.
+decision: Nessa replaces the carried list with open squares and records only the fresh intervals residents choose to show.
+outcome: The schedule is useful again without claiming more than the residents offered.
+knowledge: []
+emotional_changes:
+  - Concern becomes practical relief as residents shape the process.
+arc_realizations:
+  - A visible gap can be honest and still invite help.

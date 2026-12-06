@@ -1,0 +1,44 @@
+recomposition_id: book_recomposition_book_publication_807ba20f5421dcb7
+artifact_type: book_reconciliation_recomposition
+authority: derived
+lifecycle: proposed
+role: reconciliation_recomposition
+canonical: false
+book_expression_id: book_01:expression_v001:recomposition
+source_book_expression: book_01:expression_v001
+source_book_revision: 1
+content_hash: sha256:c6792146c831f3d871e6d861e63462ea25e22e467ceadeaebe88b771ab21e9ee
+title_rendering: The Open Square
+separator: '---'
+order:
+- chapter_01
+chapters:
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:b9be88ded5d0d0d51a665c658a8e754836fb9a481228551390067289cfdd79db
+insertions: []
+source_pointers:
+  chapters:
+  - chapter_id: chapter_01
+    pointer_id: chapter_01:expression_v001
+  book_owned:
+    separator_pointer_id: null
+    order_pointer_id: null
+    title_rendering_pointer_id: book_pointer_title_87aa5a1a62206b6c
+    inserted_material_pointer_ids: []
+inspection_id: inspection_20261206055615655684
+publication_id: book_publication_807ba20f5421dcb7
+recomposed_at: '2026-12-06T05:57:29.320505+00:00'
+provenance:
+  method: pointer_based_recomposition
+  transformation:
+    id: expression.recompose_book_from_accepted_sources
+    version: 1
+  book_revision_at_approval:
+  - owned_kind: title
+    target_id: book_01
+    book_revision_at_approval: 1
+    book_hash_at_approval: sha256:ff6270a8f4a6bf4d7412f4a282159dd832f0acd822a685967a8d26f2d36182ca
+  validation_status: fresh
+  accepted_book_pointer_changed: false

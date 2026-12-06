@@ -1,0 +1,39 @@
+candidate_id: folded-strip:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: folded-strip
+  revision: 1
+  content_hash: sha256:e5976490b1ca18b1534b77cea47e693777bacfa88248550e336515bb604081de
+  path: chapters\01\scenes\folded-strip.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:08a82fe60a3fda15830dce496b38317ad86848d87f5f568419381ee11ef5da2a
+generated_at: '2026-12-06T06:23:14.600960+00:00'
+accepted_at: '2026-12-06T06:24:27.557287+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

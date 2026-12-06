@@ -1,0 +1,20 @@
+accepted_source_id: book_accepted_title_v001_bb81160e43bfe157
+artifact_type: accepted_book_owned_source
+owned_kind: title
+authority: accepted
+lifecycle: accepted
+book_expression_id: book_01:expression_v001
+target_id: book_01
+revision: 1
+source_decision_id: book_candidate_decision_1bd540b4ee991453a16d58b73967306f
+source_candidate_id: book_candidate_36bb67e50a74a7fe275af226e6b7fef6
+candidate_type: book_title_rendering_candidate
+publication_id: book_publication_559f4898d50be98c
+source_book_revision: 1
+source_book_hash: sha256:a704e5830aa840d33a6c5ab8139e78d2de49f92aed92a0429583753abb6faee9
+original: Before the Strip Turns
+proposed: A Count for This Week
+transformation:
+  id: expression.accept_book_owned_source
+  version: 1
+created_at: '2026-12-06T06:28:18.131732+00:00'

@@ -845,5 +845,170 @@
       "book3_copy_unchanged_during_import": true
     },
     "claim_ceiling": "This demonstrates accepted Book 3 source use in Book 4 planning, an accepted distinct Book 4 Direction and Identity, Blueprint compilation, and deterministic whole-story diagnosis. The current Blueprint still has 6 warnings and 1 information finding. No Book 4 Structure, Chapter, prose, or Book Expression was accepted; this does not qualify C9/M5 or M6."
+  },
+  "book4_and_book5_continuity_20261206": {
+    "status": "COMPLETED / BOOKS 4 AND 5 ACCEPTED, RECONCILED, EXPORTED, AND CONNECTED TO SERIES",
+    "execution_base_head": "6a828ad3c4104aff770509640da22cb642be5555",
+    "execution_branch": "codex/c9-book-expression-source-20261206",
+    "temporary_project_root": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book4-after-repair-4a6i9d6z",
+    "retained_snapshot": "docs/qualification-evidence/p6-book4-book5-series-20261206/",
+    "snapshot_files": 295,
+    "snapshot_bytes": 766593,
+    "project_mutations": "All Books and Series work used disposable projects. The retained Book 3 source project remained unchanged.",
+    "book4": {
+      "series_book_number": 4,
+      "accepted_direction_title": "After the Repair",
+      "final_book_title": "The Open Square",
+      "direction_source": "Series Book Direction owner; based on the exact Book 3 outcome references listed in the prior Book 3 continuity entry.",
+      "identity": "Accepted through the Identity owner and compiled to the Book 4 Blueprint.",
+      "structure": {
+        "source": "Author-selected proposal and existing Structure apply owner.",
+        "final_diagnosis": {
+          "errors": 0,
+          "warnings": 13,
+          "information": 1
+        }
+      },
+      "realization": {
+        "accepted_scene_expressions": 4,
+        "accepted_chapters": 1,
+        "accepted_book_expression": "book_01:expression_v001"
+      },
+      "book_reconciliation": {
+        "completed_reconciliation_id": "book_completion_931f1cfa8908283fc02f3539dd0ff1f0",
+        "accepted_expression_id": "book_01:accepted_v002",
+        "acceptance_id": "book_acceptance_60300253085cc9312da2d3ceb171a8aa",
+        "pointer_id": "accepted_book_pointer_f2be1fd342205317",
+        "content_hash": "sha256:861f894959a59b1610e27c17532c126d442b2f9be4108f9cae33744ef7892441",
+        "title_change": "The Book reconciliation owner applied the simulated author's Book-owned title decision from After the Repair to The Open Square; Chapter sources were unchanged.",
+        "comparison_exact_match": true,
+        "residual_count": 0,
+        "local_html_export": "auteur publish succeeded with title The Open Square."
+      },
+      "series_source_receipt": "book-expression-source-531861e1914b4c78dfaecb73fae300e3",
+      "accepted_series_outcome": {
+        "candidate_id": "rooms-in-common-book-4-open-square-v2",
+        "bundle_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+        "revision": 1,
+        "facts": [
+          "B4-01~CD9CEC: post-repair schedule marks were copied, not fresh offers",
+          "B4-02~B705A3: public count, private names and reasons",
+          "B4-03~0F3E35: future intervals require a fresh ask; current offers do not renew themselves"
+        ]
+      }
+    },
+    "book5": {
+      "series_book_number": 5,
+      "accepted_direction_title": "Before the Strip Turns",
+      "direction_proposal_id": "book-direction-38d0f1b6f2fe405e81fdd3495437179a",
+      "direction_core": "A count was accurate for the previous week but the strip advanced; a privacy-friendly count needs an explicit date window.",
+      "prior_context": {
+        "fresh_series_review": true,
+        "review_disposition": "fresh, clear, zero continuity warnings",
+        "selected_sources": [
+          "B3-01~B9763E: resident's repair-interval offer remains open and private",
+          "B3-02~5E18D5: Ren checks records only when asked",
+          "B3-03~75BF6E: post-repair renewal is unresolved",
+          "B4-01~CD9CEC: temporary schedule marks were copied, not volunteered",
+          "B4-02~B705A3: counts are public while names and reasons remain private",
+          "B4-03~0F3E35: future intervals need a fresh ask"
+        ],
+        "resume_note": "The Book 5 planning intent and Series review ran in fresh CLI/service processes; the review surfaced active commitments and the Book 3 to Book 4 causal-support relation."
+      },
+      "identity": "Accepted through the existing Identity owner.",
+      "structure": {
+        "proposal": "Author-selected whole-story Structure proposal v3 was applied in place through the existing CLI owner.",
+        "final_diagnosis": {
+          "errors": 0,
+          "warnings": 15,
+          "information": 0
+        },
+        "warning_scope": "Advisory whole-story diagnostics remain, including the intentional no-villain mystery shape, short Mystery runway, and multiple character-change guidance."
+      },
+      "realization": {
+        "accepted_chapter_outlines": 3,
+        "accepted_scene_realizations": 6,
+        "accepted_scene_expressions": 6,
+        "accepted_chapter_expressions": 3,
+        "accepted_book_expression": "book_01:expression_v001"
+      },
+      "book_reconciliation": {
+        "inspection_id": "inspection_20261206062710320418",
+        "routing_id": "routing_inspection_20261206062710320418",
+        "proposal_id": "proposal_inspection_20261206062710320418_001",
+        "application_set_id": "book_application_set_559f4898d50be98c",
+        "publication_id": "book_publication_559f4898d50be98c",
+        "candidate_id": "book_candidate_36bb67e50a74a7fe275af226e6b7fef6",
+        "author_decision": "Simulated author selected the Book-owned title A Count for This Week because the reveal turns on the count interval; accepted Book Direction and Story Identity remained unchanged.",
+        "recomposition_id": "book_recomposition_book_publication_559f4898d50be98c",
+        "comparison_id": "book_comparison_4c33dfb8b3876e7c44ee4df7c3267681",
+        "comparison_exact_match": true,
+        "residual_count": 0,
+        "accepted_expression_id": "book_01:accepted_v002",
+        "acceptance_id": "book_acceptance_6e6bc0c68704c178205a694db879224b",
+        "pointer_id": "accepted_book_pointer_bb17972716363491",
+        "content_hash": "sha256:b951670c61ef4533bb768d1489774c7b602a272928189ab202fb586275ba9f8a",
+        "completion_id": "book_completion_00c3a8c44c9ba03c31dc2267c8735e65",
+        "local_html_export": "exports/a-count-for-this-week.html"
+      },
+      "series_source_receipt": "book-expression-source-26c9dd05e669f7161d6cde0bd9de1173",
+      "accepted_series_outcome": {
+        "candidate_id": "rooms-in-common-book-5-count-for-this-week",
+        "bundle_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+        "revision": 1,
+        "facts": [
+          "B5-01~E5F363: the public count names its interval; the next invitation is separate and reasons stay private",
+          "B5-02~59E923: an anonymous resident's one-week offer ended Sunday, they declined the next interval, and a later invitation remains open",
+          "B5-03~F99928: Ren can verify dates when asked, not consent or future availability"
+        ]
+      }
+    },
+    "book3_source_preservation": {
+      "original_project_file_count": 90,
+      "original_project_tree_sha256": "6ed68fb65ce05c29ca6209d0f74e1442e3068d3de64c6403edb6c03959568cce",
+      "unchanged": true
+    },
+    "structure_apply_in_place_regression": {
+      "boundary": "CLI dispatch to existing Structure apply owners",
+      "defect": "The CLI parsed --in-place but failed to pass the flag into both selected-proposal and recorded-decision handlers, so both could target the current directory instead of the source Blueprint.",
+      "regression_test": "tests/test_structure_workflow_fixture.py::test_structure_apply_in_place_targets_source_for_selected_and_accepted_proposals",
+      "red_before_fix": "Both parameter cases failed before the dispatch fix.",
+      "focused_validation": "The complete focused fixture file passed: 7 passed. Ruff passed on the changed source and test; git diff --check passed."
+    },
+    "claim_ceiling": "This establishes a bounded actual Book 3 to Book 4 to Book 5 Series construction path with accepted Book sources, Book reconciliation, local export, exact source receipts, explicit outcomes, and fresh Book 5 context review. It materially advances C9/P6 but does not complete M5/C9: Books 1 and 2 in this disposable replay were reconstructed only from retained summaries; no Series-level consolidation/conclusion choice was exercised. C1-C12 have not been reconciled on one exact integrated supported baseline; M6, human usability, and release qualification remain open."
+  },
+  "windows_studio_bridge_output_encoding_20261206": {
+    "status": "REPAIRED / FOCUSED BRIDGE VALIDATION PASSED",
+    "failure_classification": "Windows CLI presentation/serialization boundary. Python stdout used cp1252 and could not encode non-BMP narrative text; no narrative authority or persistence boundary was involved.",
+    "reproduction": {
+      "environment": "Windows, Python 3.14.3, PYTHONUTF8 unset, default cp1252 stdout",
+      "source": "Fresh disposable CanvasStore project with Story Vision 'A story with a moving star [U+1F9ED].'",
+      "command": "python -m auteur.beginner.studio_architecture --project <project> --canvas story-one resume",
+      "before_fix": "Exit 1 with UnicodeEncodeError at print(json.dumps(result, indent=2, ensure_ascii=False)); stdout was empty."
+    },
+    "repair": {
+      "cli_modules": [
+        "src/auteur/beginner/studio_architecture.py",
+        "src/auteur/beginner/studio_architecture_inquiry.py",
+        "src/auteur/series/working_book_architecture.py"
+      ],
+      "change": "The three documented bridge CLIs serialize console JSON with ensure_ascii=True. Architecture handoff no longer requires PYTHONUTF8, and the bridge commands in docs/agents/studio-architecture-bridge.md no longer set it. Internal request serialization and fingerprints are unchanged."
+    },
+    "after_fix": "Fresh process with PYTHONUTF8 unset exited 0; stdout decoded as ASCII and parsed as JSON; the Story Vision including U+1F9ED round-tripped exactly.",
+    "regression_test": "tests/test_beginner_studio_architecture_apply_cli.py::test_resume_cli_emits_json_for_non_ascii_story_text_without_utf8_mode",
+    "focused_validation": {
+      "command": "python -m pytest tests/test_beginner_studio_architecture_apply_cli.py tests/test_beginner_studio_architecture.py tests/test_beginner_studio_architecture_inquiry.py tests/test_series_working_book_architecture.py -q",
+      "exit_code": 0,
+      "result": "All collected tests passed. Windows pytest emitted an atexit PermissionError while removing its default pytest-current temp pointer after the green run; no test failed.",
+      "ruff": "Ruff passed for the changed CLI/test files. studio_architecture_inquiry.py has 12 pre-existing E701/E702 formatting findings outside this diff; rerunning with those two rules ignored passed.",
+      "diff_check": "git diff --check passed.",
+      "not_run": [
+        "full L3 regression",
+        "served browser journey",
+        "human usability study",
+        "release qualification"
+      ]
+    },
+    "claim_ceiling": "The observed Windows cp1252 serialization failure is repaired for the Architecture, Inquiry and Working Book bridge JSON output paths. This is focused CLI compatibility evidence; it does not establish C11/M2, C12/M6, human usability, or release qualification."
   }
 }

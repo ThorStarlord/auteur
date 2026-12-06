@@ -1,0 +1,66 @@
+﻿scope: chapter
+chapter_index: 3
+chapter_summary: Nessa accepts the count was truthful only for the previous week. The group chooses to publish an explicit time window, leave the coming interval open, and set a new invitation date.
+scenes:
+  - scene_id: fresh-question
+    pov_character: Inez Vale
+    location: common room
+    summary: Nessa asks whether the resident wants another interval. The resident declines this week and asks to be invited again later; no one writes the name or reason on the public page.
+    key_events:
+      - Nessa asks for a new choice instead of extending the old offer.
+      - The resident declines the coming week while leaving a later invitation possible.
+      - Nessa accepts that a truthful board can still show an open interval.
+    character_state_changes: []
+    arc_advancements:
+      - character: Nessa Flores
+        milestone_touched: Stops using a complete-looking page as reassurance and waits for a fresh answer.
+        delta_pct: 25
+      - character: Inez Vale
+        milestone_touched: Leaves a current interval open when no one has chosen it.
+        delta_pct: 20
+    estimated_tension: 6
+    emotional_tone: Honest uncertainty with room for choice
+  - scene_id: as-of-line
+    pov_character: Inez Vale
+    location: building noticeboard
+    summary: Nessa labels the count with its interval and writes the next invitation date separately. Ren checks the date boundary when asked; Inez lets one square remain open and the resident unnamed.
+    key_events:
+      - The board now says which interval the covered count describes.
+      - The next invitation date is separate from current coverage.
+      - Ren confirms the date boundary but does not become a standing witness.
+      - Inez sees that the open square is accurate, not a gap to fill with an old mark.
+    character_state_changes: []
+    arc_advancements:
+      - character: Inez Vale
+        milestone_touched: Trusts a count only when its time window is visible.
+        delta_pct: 15
+      - character: Ren Ito
+        milestone_touched: Names the edge between a record check and an offer.
+        delta_pct: 15
+      - character: Nessa Flores
+        milestone_touched: Posts a provisional count and leaves the future interval open.
+        delta_pct: 25
+    estimated_tension: 6
+    emotional_tone: Quiet relief without false closure
+arc_pushes:
+  - Nessa lets a public record remain visibly incomplete until someone chooses the interval.
+  - Ren keeps his witness role conditional and bounded.
+  - Inez lets the open square carry the truth instead of a guess.
+contract_compliance:
+  - rule: A count applies only to its stated interval and does not renew an offer.
+    how_honored: The new heading names the coverage window and the next invitation day separately.
+  - rule: The resident remains unnamed and gives no public reason.
+    how_honored: The board records only covered intervals and open squares.
+  - rule: The answer comes from fair temporal clues, not sabotage.
+    how_honored: The count was accurate for the week before the strip advanced.
+expected_elements_touched:
+  - The old count is shown to describe the previous week.
+  - A new choice is asked for instead of inherited.
+  - The public page shows its time window and leaves open intervals visible.
+forbidden_tropes_avoided:
+  - Automatic renewal of a past offer.
+  - A public identity reveal to solve a record mismatch.
+  - A culprit reveal for an honest posting boundary error.
+estimated_chapter_tension: 6
+thematic_reinforcement: A time-bounded count preserves both privacy and trust, even when the honest answer is an open square.
+conflict_report: null

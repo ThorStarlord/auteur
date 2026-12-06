@@ -1,0 +1,39 @@
+candidate_id: open-square:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: open-square
+  revision: 1
+  content_hash: sha256:934ff1ca7594d421ab1446a6f2214beae2d4758b3bb3dbbe434157cf12126382
+  path: chapters\01\scenes\open-square.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:78b3d4fb47ac28ede9423d03a9d7c7db154ef78a07d4c9447ca5838bd9298b54
+generated_at: '2026-12-06T05:49:40.265617+00:00'
+accepted_at: '2026-12-06T05:50:13.364800+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -1,0 +1,30 @@
+pointer_id: book_pointer_title_87aa5a1a62206b6c
+artifact_type: current_accepted_source_pointer
+authority: pointer
+lifecycle: current
+owned_kind: title
+element_id: book_01
+book_expression_id: book_01:expression_v001
+current_revision: 1
+current_accepted_source_id: book_accepted_title_v001_bb81160e43bfe157
+active_decision_id: book_candidate_decision_1bd540b4ee991453a16d58b73967306f
+decision_sequence: 1
+publication_id: book_publication_559f4898d50be98c
+source_book_revision: 1
+source_book_hash: sha256:a704e5830aa840d33a6c5ab8139e78d2de49f92aed92a0429583753abb6faee9
+decided_at: '2026-12-06T06:28:18.131732+00:00'
+reason: Simulated author selects A Count for This Week because the reveal turns on
+  the count interval; accepted Book Direction and Story Identity stay unchanged.
+transformation:
+  id: expression.point_accepted_book_source
+  version: 1
+updated_at: '2026-12-06T06:28:18.131732+00:00'
+history:
+- revision: 1
+  accepted_source_id: book_accepted_title_v001_bb81160e43bfe157
+  decision_id: book_candidate_decision_1bd540b4ee991453a16d58b73967306f
+  decision_sequence: 1
+  publication_id: book_publication_559f4898d50be98c
+  decided_at: '2026-12-06T06:28:18.131732+00:00'
+  reason: Simulated author selects A Count for This Week because the reveal turns
+    on the count interval; accepted Book Direction and Story Identity stay unchanged.

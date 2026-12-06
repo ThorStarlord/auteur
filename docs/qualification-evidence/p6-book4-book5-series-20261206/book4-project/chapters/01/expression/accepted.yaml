@@ -1,0 +1,71 @@
+artifact_id: chapter_01:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_01
+  revision: 1
+  content_hash: sha256:267a756af741f147f6a336a9cc13caa84ece100c72f6ef5fb80578d0ced419f7
+source_scenes:
+- scene_id: date-strip
+  expression_candidate_id: date-strip:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:a67e2da7b008e2b67c5326d74cd1fa6d3aaaca075b6d7f01dc8ce020f583a7c8
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:7499f0f56439464acd5188ce7292c0bd9b9c0acc63c57ac62dc02803ca73cd38
+  freshness: fresh
+  review_state: none
+- scene_id: carbon-copy
+  expression_candidate_id: carbon-copy:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:aaa2bfb8609198f1763a43f22247572693960111bce2d8688a822a357e74c02b
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:6bf8e3126dae3e680d399e3be0a0b17f6b622d527a9c7705284d7ed24f4ff64a
+  freshness: fresh
+  review_state: none
+- scene_id: open-square
+  expression_candidate_id: open-square:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:78b3d4fb47ac28ede9423d03a9d7c7db154ef78a07d4c9447ca5838bd9298b54
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:934ff1ca7594d421ab1446a6f2214beae2d4758b3bb3dbbe434157cf12126382
+  freshness: fresh
+  review_state: none
+- scene_id: fresh-marks
+  expression_candidate_id: fresh-marks:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:8fa17f532f1a325a37b625f2183d0eec20b53a479cce7b9782d88d390ffcd7bb
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:353e4b454bb30905f54adfde8d2eba11c368967fecb1ac1636552d5b310372dd
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- date-strip
+- carbon-copy
+- open-square
+- fresh-marks
+section_map:
+- section_id: date-strip
+  kind: scene
+  expression_revision: 2
+- section_id: carbon-copy
+  kind: scene
+  expression_revision: 2
+- section_id: open-square
+  kind: scene
+  expression_revision: 2
+- section_id: fresh-marks
+  kind: scene
+  expression_revision: 2
+content_hash: sha256:b9be88ded5d0d0d51a665c658a8e754836fb9a481228551390067289cfdd79db
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T05:51:29.104772+00:00'
+accepted_by: simulated-author

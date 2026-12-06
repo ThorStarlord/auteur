@@ -1,0 +1,473 @@
+identity:
+  title: Before the Strip Turns
+  author_intent: The covered count is accurate for the interval that just ended, but
+    the date strip has advanced to the next interval without a fresh count. The resident's
+    one-week offer did not carry forward; the board's unbounded count made the old
+    interval look current. Inez and Nessa add a visible time window while keeping
+    names and reasons private, and Ren checks the dates only when asked.
+  target_experience:
+    primary: curiosity
+    progression: unease -> investigation -> recognition
+    secondary:
+    - tenderness
+    avoid:
+    - easy accusation
+    primary_emotional_promise: curiosity
+    secondary_palette:
+    - tenderness
+    avoided_experiences:
+    - easy accusation
+    emotional_trajectory: null
+    genre_emotion_stack: null
+    pov_experience_contracts: null
+  length_class: short_story
+  genre: mystery
+  subgenre: null
+  subgenres: []
+  mode: intimate
+  medium: short_story
+  medium_contract:
+    medium: short_story
+    format: short_form
+    release_model: complete_release
+    interaction_model: passive_reader
+    unit_of_delivery: story
+    representation_units:
+    - compressed prose
+    - scenes
+    - turns
+    modulation_biases:
+    - compression
+    - single dominant movement
+    medium_failure_modes:
+    - too many threads for the available runway
+  target_audience: adult
+  pov_type: third_person_limited_single
+  genre_contract_snapshot:
+    genre_id: mystery
+    display_name: Mystery
+    core_truth: The truth exists, can be discovered through logic, and has a cost.
+    audience_product: Intellectual satisfaction, epistemic certainty, revelation.
+    primary_excitement_beats:
+    - the crime or puzzle presented
+    - red herring or false lead
+    - key clue discovered
+    - the detective endangered or high stakes
+    - the final revelation or confrontation
+    required_tropes:
+    - clue logic
+    - clever deduction
+    - suspect pool
+    optional_tropes:
+    - noir detective
+    - locked room puzzle
+    - unreliable witness
+    forbidden_mismatches:
+    - no logical explanation
+    - unsolvable puzzle
+    - the real mystery is forgiving oneself
+    - random culprit introduced at the last minute without clues
+    common_failure_modes:
+    - The detective spends more time in therapy than investigating clues
+    - The puzzle is resolved by a magic coincidence rather than deduction
+    psychology_budget:
+      level: functional
+      reason: Mystery runs on clue logic, deduction, and final revelation. The detective
+        needs motivation clarity and sharp texture, but too much therapeutic wound
+        weakens the puzzle.
+      motivation_clarity: required
+      psychological_depth: optional
+      character_texture: encouraged
+    scope_profile:
+      natural_lengths:
+      - short_story
+      - novella
+      - novel
+      minimum_viable_length: short_story
+      default_length: novel
+      narrative_runway: medium
+      recommended_complexity: standard
+      mechanical_load: medium
+      worldbuilding_load: low
+      cast_load: medium
+      compression_strategies:
+      - Use a compact suspect pool.
+      - Limit clue logic to one central chain.
+      - Avoid parallel timelines unless length expands.
+      expansion_strategies:
+      - Add suspects, red herrings, procedural detail, or institutional coverup only
+        with more runway.
+      scope_failure_modes:
+      - Too many suspects for the chosen length.
+      - Layered clue logic has no room for fair setup and payoff.
+    setup_contract:
+      emotional_runway: medium
+      relationship_establishment: optional
+      baseline_world_establishment: required
+      minimum_setup_beats:
+      - Establish the detective's context or state of the world
+      - Introduce the victim or situation before the crime is discovered (or right
+        at the crime scene)
+      - Establish the legitimacy of the investigation
+      forbidden_shortcuts:
+      - Stating the crime's significance without showing why the community/victim
+        mattered
+      compression_strategies:
+      - Begin immediately at the crime scene and backfill the victim's ordinary bond
+        via physical clues
+    default_engine_biases:
+    - Deductive logic and plot progression are primary; interiority serves clue logic
+    recommended_subversions:
+    - The detective solves the mystery perfectly but the social/legal outcome is compromised
+  genre_overrides: {}
+structure:
+  estimated_chapters: 3
+  estimated_word_count: 5000
+  act_structure: three_act
+  max_pov_characters: 1
+  max_characters_total: 5
+  subplot_budget: 2
+  scope_contract:
+    recommended_complexity: standard
+    narrative_runway: medium
+    mechanical_load: medium
+    setting_footprint: null
+    timeframe: null
+    worldbuilding_load: low
+    cast_load: medium
+    trope_load: null
+    scope_notes:
+    - Auto-generated from Mystery contract.
+    - 'Natural lengths: short_story, novella, novel.'
+    scope_warnings: []
+story_engine:
+  main_thread:
+    type: main_plot
+    want:
+      author_text: Inez wants to identify the interval described by the posted coverage
+        count before anyone relies on it.
+      checkable_claims:
+      - The public count has no visible period label.
+      - The date strip points to the next interval while the coverage marks remain
+        from the previous grid.
+      consequence_scale: null
+      escalation_ceiling: null
+    resistance:
+      author_text: The count was accurate when written, but the strip now points ahead;
+        the resident's one-week offer and reason remain private.
+      checkable_claims:
+      - A count can remain legible after its time boundary disappears.
+      - No public name is needed to compare the grid with its date strip.
+      consequence_scale: null
+      escalation_ceiling: null
+    conflict:
+      author_text: Inez and Nessa must determine whether the offer changed or only
+        the public time window disappeared, while Ren checks dates only when asked.
+      checkable_claims:
+      - Ren can verify posted dates, not consent or future availability.
+      - Inez must solve the discrepancy without asking who offered help.
+      consequence_scale: null
+      escalation_ceiling: null
+    stakes:
+      author_text: If an old count looks current, a neighbor may wait for help no
+        one offered; demanding a name would make private care public.
+      checkable_claims:
+      - The public display can mislead even when no one acted maliciously.
+      - A private offer stays bounded to its chosen interval.
+      consequence_scale: null
+      escalation_ceiling: null
+    change:
+      author_text: Inez verifies the time window before seeking identity; Nessa labels
+        the count's interval and leaves it provisional until clear; Ren states what
+        a date check can and cannot establish.
+      checkable_claims:
+      - The next grid separates current coverage from the next invitation date.
+      - A later interval remains open until someone chooses it.
+      consequence_scale: null
+      escalation_ceiling: null
+    thematic_function: The date strip, count mark, and open square make curiosity
+      test what a public number covers before it asks who accepted help.
+  threads:
+  - name: Nessa learns to leave a count provisional
+    type: character_arc
+    want:
+      author_text: Nessa wants the board ready before the next invitation day so neighbors
+        can see help is available.
+      checkable_claims: []
+      consequence_scale: null
+      escalation_ceiling: null
+    resistance:
+      author_text: An unqualified count looks reassuring, but the offer it reflects
+        ended with a previous week.
+      checkable_claims: []
+      consequence_scale: null
+      escalation_ceiling: null
+    conflict:
+      author_text: Nessa must choose between a complete-looking page and a visible
+        interval label that may leave some squares open.
+      checkable_claims: []
+      consequence_scale: null
+      escalation_ceiling: null
+    stakes:
+      author_text: Reusing the count may promise help beyond consent; showing an open
+        square risks making the practice look unreliable.
+      checkable_claims: []
+      consequence_scale: null
+      escalation_ceiling: null
+    change:
+      author_text: Nessa posts the covered interval and next invitation date separately,
+        leaving the count provisional until it is current.
+      checkable_claims: []
+      consequence_scale: null
+      escalation_ceiling: null
+    supports_main_by:
+    - complicates
+    - pressures_change
+    thematic_function: Nessa's move from visible completeness to a time-bounded count
+      lets the open square carry uncertainty without turning it into a failure.
+  - name: Ren defines the edge of a date check
+    type: relationship_arc
+    want:
+      author_text: Ren wants to help verify the rota only within the record checks
+        he accepts when asked.
+      checkable_claims: []
+      consequence_scale: null
+      escalation_ceiling: null
+    resistance:
+      author_text: A correct date comparison could be mistaken for proof that a resident
+        renewed an offer.
+      checkable_claims: []
+      consequence_scale: null
+      escalation_ceiling: null
+    conflict:
+      author_text: Ren checks the strip and the posted grid, then must distinguish
+        what the dates show from what only the resident can choose.
+      checkable_claims: []
+      consequence_scale: null
+      escalation_ceiling: null
+    stakes:
+      author_text: If his check is treated as consent, his witness role becomes a
+        proxy role; if he says nothing, the visible evidence remains confused.
+      checkable_claims: []
+      consequence_scale: null
+      escalation_ceiling: null
+    change:
+      author_text: Ren confirms the date boundary when asked and states that he cannot
+        verify a person's answer or a later week.
+      checkable_claims: []
+      consequence_scale: null
+      escalation_ceiling: null
+    supports_main_by:
+    - reveals
+    - pressures_change
+    thematic_function: Ren separates the truth of a date strip from the truth of an
+      offer, showing how bounded witnessing can support trust.
+contract:
+  content_rating: R
+  explicit_violence: implied_only
+  explicit_sex: fade_to_black
+  profanity: moderate
+  on_page_torture: false
+  child_harm: false
+  mandatory_ending_tone: bittersweet
+  expected_elements: []
+  forbidden_tropes: []
+  rejected_outcomes: []
+  profile_emotional_targets: {}
+  custom_rules:
+  - A repeat of Book 4's copied temporary schedule mystery.
+  - A secret deletion or malicious alteration of the rota.
+  - Requiring residents to disclose names or reasons to prove a current offer.
+  - A standing promise that the resident will help in later weeks.
+emotional_design:
+  overall_emotional_arc: Curiosity at a confident public count -> unease about its
+    missing dates -> patient investigation -> recognition that a bounded offer needs
+    a bounded display.
+  per_act_tones:
+  - act_index: 1
+    label: Setup
+    tone: 'Unease: Establishing the initial situation and the core desire: Inez wants
+      to know why the public rota says a future interva.'
+  - act_index: 2
+    label: Confrontation
+    tone: 'Investigation: Rising conflict driven by the core resistance: The count
+      was accurate when posted, but its date strip now p.'
+  - act_index: 3
+    label: Resolution
+    tone: 'Recognition: The final confrontation, high stakes, and the ultimate transformation:
+      Inez learns to verify the interval before seeking an identit.'
+characters:
+- name: Inez Vale
+  role: protagonist
+  arc_type: growth
+  arc_start_percentage: 0
+  arc_end_percentage: 90
+  current_arc_percentage: 0
+  key_milestones:
+  - at_percentage: 25
+    description: Treats the confident count as a clue and notices it lacks a time
+      window.
+  - at_percentage: 55
+    description: Chooses to compare the strip and count before asking for any resident's
+      identity.
+  - at_percentage: 85
+    description: Helps publish a count with an explicit interval and leaves the next
+      one open.
+  current_state:
+    location: null
+    physical: null
+    emotional: null
+    inventory: []
+    relationships: []
+    secrets_known: []
+  identity:
+    archetype:
+      core: observer
+      shadow: hero
+    psychology:
+      fear: Reaching a confident answer by asking someone to expose private information.
+      desire: Shared information that can be trusted without making a neighbor legible
+        to everyone.
+      contradictions:
+      - Wants every discrepancy explained but refuses to use a name as a shortcut.
+    texture:
+      habits:
+      - Traces the edge of a date strip before touching the count marks.
+      behavioral_tells:
+      - Re-reads the interval label when she is tempted to ask who made an offer.
+  categorization: null
+- name: Ren Ito
+  role: ally
+  arc_type: growth
+  arc_start_percentage: 0
+  arc_end_percentage: 80
+  current_arc_percentage: 0
+  key_milestones:
+  - at_percentage: 35
+    description: Agrees to check the posted dates when Inez asks.
+  - at_percentage: 70
+    description: Names the boundary between verifying a date and verifying consent.
+  current_state:
+    location: null
+    physical: null
+    emotional: null
+    inventory: []
+    relationships: []
+    secrets_known: []
+  identity:
+    archetype:
+      core: ally
+      shadow: observer
+    psychology:
+      fear: Being treated as a proxy for a choice he cannot make.
+      desire: To help in the narrow way he has chosen and be asked again before any
+        later check.
+      contradictions:
+      - Notices patterns quickly but will not turn observation into authority.
+    texture:
+      gestures:
+      - Taps the date strip, never the private offer slip.
+  categorization: null
+- name: Nessa Flores
+  role: supporting
+  arc_type: growth
+  arc_start_percentage: 0
+  arc_end_percentage: 85
+  current_arc_percentage: 0
+  key_milestones:
+  - at_percentage: 30
+    description: Wants the board to look complete before neighbors see it.
+  - at_percentage: 60
+    description: Finds the count was written before the strip advanced.
+  - at_percentage: 85
+    description: Posts the interval and invitation date separately, accepting a visible
+      open square.
+  current_state:
+    location: null
+    physical: null
+    emotional: null
+    inventory: []
+    relationships: []
+    secrets_known: []
+  identity:
+    archetype:
+      core: everyman
+      shadow: guardian
+    psychology:
+      fear: Neighbors will see an unfinished board as a failure to help.
+      desire: A dependable invitation practice that does not assign anyone without
+        asking.
+      contradictions:
+      - Wants to prevent gaps but no longer wants reassurance built from an old answer.
+    texture:
+      habits:
+      - Squares paper to the noticeboard before reading its date aloud.
+      behavioral_tells:
+      - Pauses over the count mark when the interval heading changes.
+  categorization: null
+tension_waveform:
+  target_curve:
+  - chapter_index: 1
+    score: 9
+    label: opening_climax
+  realized_scores: []
+theme:
+  central_question: When a shared count hides its time window, how can neighbors keep
+    it useful without making private choices public?
+  thesis: Curiosity serves trust when it asks what a count covers before asking who
+    stands behind it.
+  motifs:
+  - date strip
+  - open square
+  - count mark
+profile_derivation: null
+identity_propagation:
+  outcomes:
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[0]
+    value: A repeat of Book 4's copied temporary schedule mystery.
+    source: not_this[0]
+    reason: null
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[1]
+    value: A secret deletion or malicious alteration of the rota.
+    source: not_this[1]
+    reason: null
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[2]
+    value: Requiring residents to disclose names or reasons to prove a current offer.
+    source: not_this[2]
+    reason: null
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[3]
+    value: A standing promise that the resident will help in later weeks.
+    source: not_this[3]
+    reason: null
+  - rule: identity.naming.protagonist
+    classification: DIRECT_DETERMINISTIC
+    destination: characters[0].name
+    value: Inez Vale
+    source: characters[0].name
+    reason: null
+  - rule: identity.propagation.role_rule.ambiguous_subject
+    classification: BLOCKED_INSUFFICIENT_EXPLICIT_INPUT
+    destination: null
+    value: Ren Ito
+    source: characters[1].undergoes_central_change
+    reason: Multiple declared transformation subjects; no single unambiguous correspondence
+      exists (BLOCKED, no mutation).
+  - rule: identity.propagation.role_rule.ambiguous_subject
+    classification: BLOCKED_INSUFFICIENT_EXPLICIT_INPUT
+    destination: null
+    value: Nessa Flores
+    source: characters[2].undergoes_central_change
+    reason: Multiple declared transformation subjects; no single unambiguous correspondence
+      exists (BLOCKED, no mutation).
+structural_referents: []
+cartographer_model: null
+bard_model: null
+critic_model: null

@@ -1,0 +1,47 @@
+artifact_id: chapter_03:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_03
+  revision: 2
+  content_hash: sha256:6033dccbffe160d8cd553a1bc0ead44300abe914e7e828f107c8d93df2874bd3
+source_scenes:
+- scene_id: fresh-question
+  expression_candidate_id: fresh-question:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:6fb83eaf66460fd1d67bf5750c967c1eba2e9d40d1aac33b929c5c0384730e64
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:9577ec4200adb40b492e6ccbb5a058c5a6a95d1bb0fcf18235fa08b7854939f5
+  freshness: fresh
+  review_state: none
+- scene_id: as-of-line
+  expression_candidate_id: as-of-line:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:1fbcd7fcc41f66f5262a079c193e27249a31d274e2e17a3f03cbcf1f1dc57bad
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:9458b983cfefa719fb772d686dc16e081b2b19213738744fa52bfb30316ea195
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- fresh-question
+- as-of-line
+section_map:
+- section_id: fresh-question
+  kind: scene
+  expression_revision: 1
+- section_id: as-of-line
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:94a34f6aa36fff0160aed631d6972497b9cb7f7d79e4e4945c02e8b634227cc1
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T06:25:34.126013+00:00'
+accepted_by: simulated-author

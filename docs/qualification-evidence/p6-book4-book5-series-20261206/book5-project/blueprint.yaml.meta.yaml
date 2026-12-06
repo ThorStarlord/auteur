@@ -1,0 +1,12 @@
+applied_from_proposal: book5_author_completed_structure_v3
+applied_at: '2026-12-06T06:15:54.172995+00:00'
+selected_option_id: author_completed_structure
+decision:
+  selected_option_id: author_completed_structure
+  custom_data: {}
+  status: accepted
+  author: simulated-author
+  references:
+  - book-5-direction@1
+  - book-4-outcome@1
+  accepted_at: '2026-12-06T06:15:52.729408Z'

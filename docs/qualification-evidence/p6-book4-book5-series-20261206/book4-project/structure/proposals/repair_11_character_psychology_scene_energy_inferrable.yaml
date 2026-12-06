@@ -1,0 +1,27 @@
+proposal_id: repair_11_character_psychology_scene_energy_inferrable
+type: repair
+source_rule: character.psychology.scene_energy_inferrable
+source_domain: structure
+summary: 'info diagnostic character.psychology.scene_energy_inferrable in report context
+  structural_forces: Character ''Inez Vale'' (protagonist) has texture and psychology
+  data from which a SceneEnergySignature could be inferred. Run ''auteur character
+  categorize'' to generate atmospheric profile (pressure style, spatial behavior,
+  silence quality). Evidence: character.name = Inez Vale; has_texture = [''Leaves
+  space beside a blank line rather than filling it in.'']; has_psychology = True'
+options:
+- id: preserve_intent_1
+  summary: Run 'auteur character categorize' to infer a SceneEnergySignature for 'Inez
+    Vale'.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: challenge_intent_1
+  summary: Skip if the character's atmospheric impact is not needed for downstream
+    scene generation.
+  tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint
+    before the author edits the proposal data.
+  data: {}
+selection:
+  selected_option_id: ''
+  custom_data: {}
+decision: null

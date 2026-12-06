@@ -1,0 +1,16 @@
+﻿id: sunday-record
+chapter_id: chapter_02
+participants: [inez, ren]
+pov_character_id: inez
+location: maintenance desk
+summary: At Inez's request, Ren checks the dated record and confirms the count was written Sunday before the strip advanced on Monday.
+goal: Inez wants to know whether the old count was carried into a new interval.
+opposition: The record can confirm posting dates but cannot say whether anyone chose another week.
+turn: Ren verifies that the total predates the strip by one day and names the boundary of his check.
+decision: Inez treats the dates as evidence about the count's period, not consent.
+outcome: The count is shown to describe the week that ended.
+knowledge: []
+emotional_changes:
+  - Focused uncertainty gives way to a limited factual answer.
+arc_realizations:
+  - A witness can establish the record's date without speaking for a resident.

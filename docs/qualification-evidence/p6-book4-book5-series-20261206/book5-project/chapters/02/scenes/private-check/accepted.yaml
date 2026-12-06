@@ -1,0 +1,39 @@
+candidate_id: private-check:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: private-check
+  revision: 1
+  content_hash: sha256:68b9601d9a3f7924365ee0eafe54213be2b0b3e9e94c0fc5f151a8f6c618ccc1
+  path: chapters\02\scenes\private-check.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:c48240a25d589b009233191a0b4b7ecfc09c933c918252548796ecaf88bd5043
+generated_at: '2026-12-06T06:23:19.314302+00:00'
+accepted_at: '2026-12-06T06:24:32.531483+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

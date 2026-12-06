@@ -1,0 +1,38 @@
+decision_id: book_candidate_decision_1bd540b4ee991453a16d58b73967306f
+artifact_type: book_candidate_decision
+authority: decision
+lifecycle: decided
+candidate_id: book_candidate_36bb67e50a74a7fe275af226e6b7fef6
+book_expression_id: book_01:expression_v001
+candidate_type: book_title_rendering_candidate
+publication_id: book_publication_559f4898d50be98c
+source_plan_id: book_application_set_559f4898d50be98c
+decision:
+  status: approved
+  reason: Simulated author selects A Count for This Week because the reveal turns
+    on the count interval; accepted Book Direction and Story Identity stay unchanged.
+  decided_by: author
+  decided_at: '2026-12-06T06:28:18.131732+00:00'
+decision_sequence: 1
+supersedes: null
+source_candidate_id: book_candidate_36bb67e50a74a7fe275af226e6b7fef6
+source_candidate_revision: 1
+source_candidate_hash: sha256:161abb6d9661130bb4bf7928fb1467f6f37129edb916ab10b7b3910eacbe9e08
+source_book_revision: 1
+source_book_hash: sha256:a704e5830aa840d33a6c5ab8139e78d2de49f92aed92a0429583753abb6faee9
+transformation:
+  id: expression.decide_book_candidate
+  version: 1
+created_at: '2026-12-06T06:28:18.131732+00:00'
+decided_at: '2026-12-06T06:28:18.131732+00:00'
+freshness:
+  status: fresh
+  reasons: []
+accepted_source_id: book_accepted_title_v001_bb81160e43bfe157
+accepted_source_path: book\expression\reconciliation\accepted-sources\book_accepted_title_v001_bb81160e43bfe157.yaml
+pointer_moved: true
+pointer:
+  owned_kind: title
+  element_id: book_01
+  current_revision: 1
+  current_accepted_source_id: book_accepted_title_v001_bb81160e43bfe157

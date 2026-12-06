@@ -1,0 +1,57 @@
+﻿scope: chapter
+chapter_index: 2
+chapter_summary: Ren verifies when the strip and the count were posted, and Inez privately asks whether the one-week offer included the coming interval.
+scenes:
+  - scene_id: sunday-record
+    pov_character: Inez Vale
+    location: maintenance desk
+    summary: At Inez's request, Ren checks the posting dates against the maintenance desk's dated record. He confirms the count was written Sunday and the strip advanced Monday, but says the record cannot prove anyone's consent.
+    key_events:
+      - Ren compares only the date sequence he was asked to check.
+      - The count predates the strip's change by one day.
+      - Ren states that a timestamp can identify a period without identifying an offer's owner.
+    character_state_changes: []
+    arc_advancements:
+      - character: Ren Ito
+        milestone_touched: Agrees to check the posted dates when asked.
+        delta_pct: 35
+      - character: Inez Vale
+        milestone_touched: Uses the date boundary as evidence rather than a reason to identify a resident.
+        delta_pct: 20
+    estimated_tension: 8
+    emotional_tone: Concentrated inquiry with a boundary in view
+  - scene_id: private-check
+    pov_character: Inez Vale
+    location: common room doorway
+    summary: Inez asks the anonymous resident privately whether the earlier one-week offer covered the coming interval. The resident says it ended with the previous week and gives no public name or reason.
+    key_events:
+      - Inez asks only about the interval, not the resident's identity or reason.
+      - The resident confirms that the one-week offer ended with the previous week.
+      - The public count is shown to be old, not maliciously altered.
+    character_state_changes: []
+    arc_advancements:
+      - character: Inez Vale
+        milestone_touched: Separates the time boundary from the identity of the person who chose the interval.
+        delta_pct: 20
+      - character: Ren Ito
+        milestone_touched: Distinguishes checking dates from confirming consent or future availability.
+        delta_pct: 30
+    estimated_tension: 8
+    emotional_tone: Suspicion resolving into recognition
+arc_pushes:
+  - Ren's bounded witness role becomes a precise date check, not a proxy for a resident's choice.
+  - Inez learns that a private answer can settle the relevant interval without becoming public evidence.
+contract_compliance:
+  - rule: Ren verifies dates only when asked and does not speak for the resident.
+    how_honored: He confirms the count and strip dates, then leaves consent to the resident.
+  - rule: The one-week offer does not renew automatically.
+    how_honored: The resident confirms that the offer ended with the prior week.
+expected_elements_touched:
+  - The count was recorded before the date strip advanced.
+  - The one-week offer was not current for the next interval.
+forbidden_tropes_avoided:
+  - Treating a date check as proof of consent.
+  - Revealing a resident's name or reason to explain the discrepancy.
+estimated_chapter_tension: 8
+thematic_reinforcement: Ren can verify which week a count described, but only the resident can choose another week.
+conflict_report: null

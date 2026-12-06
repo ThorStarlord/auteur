@@ -1,0 +1,48 @@
+artifact_type: book_reconciliation_completion
+completion_id: book_completion_00c3a8c44c9ba03c31dc2267c8735e65
+authority: derived
+lifecycle: completed
+canonical: false
+source_inspection_id: inspection_20261206062710320418
+source_plan_id: book_application_set_559f4898d50be98c
+source_publication_id: book_publication_559f4898d50be98c
+source_recomposition_id: book_recomposition_book_publication_559f4898d50be98c
+source_comparison_id: book_comparison_4c33dfb8b3876e7c44ee4df7c3267681
+source_acceptance_id: book_acceptance_6e6bc0c68704c178205a694db879224b
+accepted_book:
+  expression_id: book_01:accepted_v002
+  revision: 2
+  content_hash: sha256:b951670c61ef4533bb768d1489774c7b602a272928189ab202fb586275ba9f8a
+  pointer_id: accepted_book_pointer_bb17972716363491
+chapter_reconciliations:
+- chapter_id: chapter_01
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_02
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_03
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+book_owned_resolutions:
+- resolution: applied
+  candidate_id: book_candidate_36bb67e50a74a7fe275af226e6b7fef6
+  accepted_source_id: book_accepted_title_v001_bb81160e43bfe157
+external_manuscript:
+  path: working\book5-title-review.md
+  content_hash: sha256:b951670c61ef4533bb768d1489774c7b602a272928189ab202fb586275ba9f8a
+verification:
+  exact_match: true
+  residual_counts:
+    exact_match: 5
+    book_owned_residual: 0
+    chapter_owned_residual: 0
+    structural_residual: 0
+    marker_residual: 0
+    unresolved_residual: 0
+completed_at: '2026-12-06T06:29:29.769863+00:00'
+reason: Simulated author completes the Book title review; the accepted recomposition
+  exactly matches the marked manuscript.
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

@@ -1,0 +1,10 @@
+routing_id: routing_inspection_20261206062710320418
+source_inspection_id: inspection_20261206062710320418
+source_book_expression: book_01:expression_v001
+external_manuscript_hash: sha256:b951670c61ef4533bb768d1489774c7b602a272928189ab202fb586275ba9f8a
+chapter_routes: []
+book_proposals:
+- proposal_inspection_20261206062710320418_001
+unresolved: []
+status: routed
+created_at: '2026-12-06T06:27:38.961804+00:00'

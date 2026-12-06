@@ -1,0 +1,20 @@
+accepted_source_id: book_accepted_title_v001_91a9d2beacf1adab
+artifact_type: accepted_book_owned_source
+owned_kind: title
+authority: accepted
+lifecycle: accepted
+book_expression_id: book_01:expression_v001
+target_id: book_01
+revision: 1
+source_decision_id: book_candidate_decision_5f0fe92653f7683e8af248012997ffa4
+source_candidate_id: book_candidate_708b2737ea1da051de34de54e90cc487
+candidate_type: book_title_rendering_candidate
+publication_id: book_publication_807ba20f5421dcb7
+source_book_revision: 1
+source_book_hash: sha256:ff6270a8f4a6bf4d7412f4a282159dd832f0acd822a685967a8d26f2d36182ca
+original: After the Repair
+proposed: The Open Square
+transformation:
+  id: expression.accept_book_owned_source
+  version: 1
+created_at: '2026-12-06T05:57:27.803602+00:00'

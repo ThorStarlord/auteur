@@ -1,0 +1,16 @@
+run_type: publishing_run
+snapshot_id: pub_167cecc76cc658fb
+source_book:
+  book_expression_id: book_01:accepted_v002
+  revision: 2
+  content_hash: sha256:b951670c61ef4533bb768d1489774c7b602a272928189ab202fb586275ba9f8a
+title: A Count for This Week
+author: Unknown Author
+formats:
+- html
+renderers:
+- format: html
+  version: 1
+  output_path: C:\Users\Admin\AppData\Local\Temp\auteur-book4-after-repair-4a6i9d6z\book5-project\exports\a-count-for-this-week.html
+  output_hash: sha256:f2489a750fe8807cd6572a7ef2c53d73505ba2e15df1aa49dacbcaf0771408af
+created_at: '2026-12-06T06:29:33.872392+00:00'

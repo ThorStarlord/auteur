@@ -1,0 +1,30 @@
+proposal_id: repair_13_scope_fit_complexity_mismatch
+type: repair
+source_rule: scope.fit.complexity_mismatch
+source_domain: structure
+summary: 'warning diagnostic scope.fit.complexity_mismatch in report context scope:
+  The ''ScopeComplexity.STANDARD'' complexity recommended by the genre exceeds the
+  ''focused'' complexity declared in the scope contract. The story machinery may not
+  fit the container. Evidence: genre.recommended_complexity = standard; scope_contract.recommended_complexity
+  = focused'
+options:
+- id: preserve_intent_1
+  summary: Increase scope_contract.recommended_complexity to match the genre contract.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: preserve_intent_2
+  summary: Scale back the narrative machinery (fewer threads, simpler arcs).
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: challenge_intent_1
+  summary: Keep the compressed container if the author intends a tight, focused execution
+    of a complex genre.
+  tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint
+    before the author edits the proposal data.
+  data: {}
+selection:
+  selected_option_id: ''
+  custom_data: {}
+decision: null

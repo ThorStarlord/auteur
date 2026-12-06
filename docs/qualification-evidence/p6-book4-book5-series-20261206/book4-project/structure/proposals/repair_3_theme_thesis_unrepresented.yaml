@@ -1,0 +1,25 @@
+proposal_id: repair_3_theme_thesis_unrepresented
+type: repair
+source_rule: theme.thesis_unrepresented
+source_domain: structure
+summary: 'warning diagnostic theme.thesis_unrepresented in report context theme: The
+  theme thesis is not echoed by any thread thematic_function. Evidence: theme.thesis
+  = The pursuit of Inez wants to learn why every  leads to Inez''s curiosity leads
+  her tow, resulting in Inez separates open intervals .; No meaningful thesis terms
+  appear in story_engine thematic functions.'
+options:
+- id: preserve_intent_1
+  summary: Revise one thread thematic_function to explicitly test the thesis.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: challenge_intent_1
+  summary: Revise the thesis if the threads are already expressing the real thematic
+    argument.
+  tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint
+    before the author edits the proposal data.
+  data: {}
+selection:
+  selected_option_id: ''
+  custom_data: {}
+decision: null

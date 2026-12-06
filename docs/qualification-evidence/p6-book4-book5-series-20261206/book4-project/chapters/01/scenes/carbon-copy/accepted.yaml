@@ -1,0 +1,39 @@
+candidate_id: carbon-copy:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: carbon-copy
+  revision: 1
+  content_hash: sha256:6bf8e3126dae3e680d399e3be0a0b17f6b622d527a9c7705284d7ed24f4ff64a
+  path: chapters\01\scenes\carbon-copy.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:aaa2bfb8609198f1763a43f22247572693960111bce2d8688a822a357e74c02b
+generated_at: '2026-12-06T05:49:35.421466+00:00'
+accepted_at: '2026-12-06T05:50:11.158643+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

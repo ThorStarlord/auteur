@@ -1,0 +1,16 @@
+run_type: publishing_run
+snapshot_id: pub_395519c85965bb22
+source_book:
+  book_expression_id: book_01:expression_v001
+  revision: 1
+  content_hash: sha256:a704e5830aa840d33a6c5ab8139e78d2de49f92aed92a0429583753abb6faee9
+title: Before the Strip Turns
+author: Unknown Author
+formats:
+- html
+renderers:
+- format: html
+  version: 1
+  output_path: C:\Users\Admin\AppData\Local\Temp\auteur-book4-after-repair-4a6i9d6z\book5-project\exports\before-the-strip-turns.html
+  output_hash: sha256:dadf22491e2a0916071b60794b64a4806d933567c45691f3344f15099dce97aa
+created_at: '2026-12-06T06:26:52.822980+00:00'
