@@ -92,6 +92,11 @@ def _user_message(call: PlanningCall) -> str:
         _section("STRUCTURAL FORCES", _structural_forces_block(call)),
         _section("CHARACTER CONTRADICTIONS", _contradictions_block(call)),
         _section("ARC DIRECTIVES", _arc_block(call)),
+        *(
+            [_section("ACCEPTED PRIOR CHAPTERS", _accepted_prior_chapters_block(call))]
+            if call.accepted_prior_chapters
+            else []
+        ),
         _section("THEMATIC BEAT", call.thematic_beat),
         "Produce the YAML outline now. No prose, no commentary.",
     ])
@@ -168,9 +173,9 @@ def _tension_block(call: PlanningCall) -> str:
     history = (
         ", ".join(str(s) for s in call.recent_tension_scores)
         if call.recent_tension_scores
-        else "(no prior chapters)"
+        else "(none supplied)"
     )
-    return f"{target_line}\nRecent realized scores: {history}"
+    return f"{target_line}\nRecent planned target scores: {history}"
 
 
 def _structural_forces_block(call: PlanningCall) -> str:
@@ -211,5 +216,37 @@ def _arc_block(call: PlanningCall) -> str:
             f"    next milestone: {milestone}\n"
             f"    state: {d.state_summary}"
         )
+        if d.next_milestone:
+            character_key = d.character.strip().casefold()
+            milestone_key = " ".join(d.next_milestone.casefold().split())
+            touched_in = [
+                chapter.chapter_index
+                for chapter in call.accepted_prior_chapters
+                if any(
+                    item.character.strip().casefold() == character_key
+                    and " ".join(item.milestone.casefold().split()) == milestone_key
+                    for item in chapter.milestones_touched
+                )
+            ]
+            if touched_in:
+                chapters = ", ".join(f"Chapter {index}" for index in touched_in)
+                block += (
+                    f"\n    accepted outline history records this milestone as touched in {chapters}; "
+                    "continue from its consequences instead of replaying it solely because the "
+                    "Blueprint percentage remains unchanged. Preserve the authored percentage."
+                )
         lines.append(block)
+    return "\n".join(lines)
+
+
+def _accepted_prior_chapters_block(call: PlanningCall) -> str:
+    lines = []
+    for chapter in call.accepted_prior_chapters:
+        lines.append(f"- Chapter {chapter.chapter_index}: {chapter.summary}")
+        lines.extend(f"  - Recorded arc advancement: {item}" for item in chapter.arc_advancements)
+        if chapter.estimated_tension is not None:
+            lines.append(
+                "  - Accepted estimate: "
+                f"{chapter.estimated_tension}/10 (not a realized measurement)"
+            )
     return "\n".join(lines)
