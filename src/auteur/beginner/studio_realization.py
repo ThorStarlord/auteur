@@ -448,6 +448,50 @@ def _built_on_architecture(store: CanvasStore, current: dict | None) -> str | No
     return json.loads(request.user)["source"]["architecture_request_sha256"]
 
 
+REALIZATION_GUIDE = "docs/agents/studio-architecture-bridge.md"
+
+
+def realization_handoff(store: CanvasStore, *, status: str, request: HostAgentRequest | None) -> dict:
+    """The owner's own realization bridge commands and the message the author can give a coding agent.
+
+    It names commands and runs nothing. A first realization becomes the current proposal when submitted; a revision is
+    stored as a review that the author applies in Studio. Applying never accepts prose.
+    """
+    base = (
+        f'python -m auteur.beginner.studio_realization --project "{store.project_root}" --canvas {store.canvas_id}'
+    )
+    handoff: dict[str, str] = {
+        "show": f"{base} show",
+        "guide": REALIZATION_GUIDE,
+        "environment": "PYTHONUTF8=1",
+    }
+    if status == "awaiting_host_agent":
+        handoff["complete"] = f"{base} complete-file --candidate <realization.json>"
+        revision = bool(request and request.settings.get("operation") == "revise")
+        outcome = (
+            "A revision is stored as a review; the author applies it in Studio, and applying changes only the "
+            "working proposal."
+            if revision else
+            "A first realization becomes the current proposal when submitted."
+        )
+        handoff["message"] = (
+            f'Please fulfil the pending Story Realization request for the Auteur canvas "{store.canvas_id}".\n'
+            f"1. Read the request: {handoff['show']}\n"
+            f"2. Write the complete realization candidate as ONE JSON object, following the request's instructions "
+            f"and {REALIZATION_GUIDE}.\n"
+            f"3. Submit it: {handoff['complete']}\n"
+            f"{outcome} Every realization is a noncanonical proposal and never accepts prose. "
+            "Set PYTHONUTF8=1 first (PowerShell: $env:PYTHONUTF8 = '1')."
+        )
+    elif status == "review_ready":
+        handoff["message"] = (
+            f'A realization revision for the Auteur canvas "{store.canvas_id}" is ready for the author to review. '
+            f"Read it with: {handoff['show']}\n"
+            "The author applies it in Studio; the coding agent does not apply it. Applying never accepts prose."
+        )
+    return handoff
+
+
 def project_realization(store: CanvasStore) -> dict:
     store.load()
     pointer = _read(_root(store) / "latest_request.json")
@@ -483,10 +527,12 @@ def project_realization(store: CanvasStore) -> dict:
                 stale = True
     context = _recorded_context(store, current) if current else None
     goal = _recorded_goal(store, current) if current else None
+    status = ("review_ready" if review else "awaiting_host_agent" if pending
+              else "stale" if stale else "ready" if current else "not_started")
     return {
-        "status": "review_ready" if review else "awaiting_host_agent" if pending
-                  else "stale" if stale else "ready" if current else "not_started",
+        "status": status,
         "request": request.model_dump() if pending and not review else None,
+        "handoff": realization_handoff(store, status=status, request=request if pending else None),
         # Format 3 only: which recorded dependency made the candidate stale.
         "changed_sources": changed,
         "candidate": current["candidate"] if current else None,

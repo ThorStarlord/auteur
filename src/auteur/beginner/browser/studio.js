@@ -1279,6 +1279,8 @@
     });
     $("realization-handoff").hidden = !projection.request;
     $("realization-request").value = projection.request ? JSON.stringify(projection.request, null, 2) : "";
+    // The owner's realization bridge commands, with the message the author gives the coding agent. Studio runs nothing.
+    $("realization-agent-message").value = projection.handoff && projection.handoff.message ? projection.handoff.message : "";
     $("realization-review").hidden = !state.realizationReview;
     var currentGoal = projection.candidate_creative_goal;
     $("realization-current-goal").hidden = typeof currentGoal !== "string";
@@ -4171,6 +4173,13 @@
   });
   $("realization-develop").addEventListener("click", function () { requestRealization(""); });
   $("realization-refresh").addEventListener("click", checkRealizationResult);
+  $("realization-copy-message").addEventListener("click", function () {
+    var message = $("realization-agent-message");
+    function selectIt() { message.focus(); message.select(); status("The message is selected; copy it with your keyboard."); }
+    try {
+      navigator.clipboard.writeText(message.value).then(function () { status("Message copied. Give it to your coding agent."); }, selectIt);
+    } catch (error) { selectIt(); }
+  });
   $("realization-revise").addEventListener("click", function () {
     var instruction = $("realization-instruction").value.trim();
     if (!instruction) { $("realization-status").textContent = "Describe the desired change first."; return; }

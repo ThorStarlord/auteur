@@ -211,12 +211,21 @@
           <button id="realization-apply" type="button">Apply to working realization</button>
         </section>
         <details id="realization-handoff" hidden>
-          <summary>Coding-agent request / response (advanced)</summary>
-          <label for="realization-request">Pending request</label>
-          <textarea id="realization-request" rows="5" readonly></textarea>
-          <label for="realization-response">HostAgentResponse JSON (manual fallback)</label>
-          <textarea id="realization-response" rows="4"></textarea>
-          <button id="realization-complete" type="button">Validate and load realization</button>
+          <summary>Coding-agent request and completion</summary>
+          <p>Give the message below to your active coding agent. It runs the owner's own commands on this project; nothing is accepted as prose.</p>
+          <label for="realization-agent-message">What to give your coding agent</label>
+          <textarea id="realization-agent-message" rows="7" readonly aria-label="Message for your coding agent"></textarea>
+          <button id="realization-copy-message" type="button">Copy the message</button>
+          <details>
+            <summary>Exact request (reference)</summary>
+            <textarea id="realization-request" rows="5" readonly></textarea>
+          </details>
+          <details>
+            <summary>Paste the coding agent's response yourself (manual fallback)</summary>
+            <label for="realization-response">HostAgentResponse JSON</label>
+            <textarea id="realization-response" rows="4"></textarea>
+            <button id="realization-complete" type="button">Validate and load realization</button>
+          </details>
         </details>
       </section>
       <div id="architecture-work-area" class="architecture-work-area">
