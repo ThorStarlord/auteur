@@ -320,8 +320,14 @@ class ArtifactStore:
                     specs.append(DependencySpec("blueprint", "blueprint", blueprint, DependencyKind.STRUCTURAL, DependencySource.INFERRED, fields, Projection(id="blueprint.chapter", version=1, fields=fields)))
                 if chapter_id:
                     chapter_path = next((candidate for candidate in (self.project / f"{chapter_id}.yaml", self.project / "chapters" / str(chapter_id) / "outline.yaml") if candidate.exists()), None)
+                    chapter_number = str(chapter_id).removeprefix("chapter_")
+                    if chapter_path is None and chapter_number.isdigit():
+                        chapter_path = next((
+                            candidate for candidate in self.project.glob("chapters/*/outline.yaml")
+                            if candidate.parent.name.isdigit() and int(candidate.parent.name) == int(chapter_number)
+                        ), None)
                     if chapter_path:
-                        specs.append(DependencySpec(str(chapter_id), "chapter_outline", chapter_path, DependencyKind.STRUCTURAL, DependencySource.INFERRED))
+                        specs.append(DependencySpec(self._artifact_id(chapter_path), "chapter_outline", chapter_path, DependencyKind.STRUCTURAL, DependencySource.INFERRED))
                 follows = ((data.get("temporal_relation") or {}).get("follows_scene"))
                 if follows:
                     previous = next((candidate for candidate in (path.parent / f"{follows}.yaml", self.project / "scenes" / f"{follows}.yaml") if candidate.exists()), None)
