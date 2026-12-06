@@ -470,7 +470,10 @@
       "file": "book3-project/chapters/01/outline.yaml",
       "scene_count": 5,
       "validator": "auteur cartographer validate chapters/01/outline.yaml --blueprint blueprint.yaml",
-      "exit_code": 0
+      "exit_code": 0,
+      "source_sha256": "sha256:c7ef5caa73944deb8e22d02e1568ed8780475c5fce187edf82cf4462808833a2",
+      "snapshot_sha256": "sha256:6f1cab9b2c80fe79d54683bb6e9ff36cdb02f35f3f93fefe11885482d2c0a071",
+      "snapshot_note": "The retained YAML snapshot has normalized LF endings and one final newline; parsed content is unchanged."
     },
     "realization_candidate": {
       "file": "book3-project/working/scene_private_confirmation.md",
@@ -569,7 +572,9 @@
       "sha256": "sha256:c7ef5caa73944deb8e22d02e1568ed8780475c5fce187edf82cf4462808833a",
       "validation": "auteur cartographer validate chapters/01/outline.yaml --blueprint blueprint.yaml",
       "exit_code": 0,
-      "origin": "Reused the already authored and validated same-Direction Book 3 outline; no provider was called."
+      "origin": "Reused the already authored and validated same-Direction Book 3 outline; no provider was called.",
+      "snapshot_sha256": "sha256:6f1cab9b2c80fe79d54683bb6e9ff36cdb02f35f3f93fefe11885482d2c0a071",
+      "snapshot_note": "The retained YAML snapshot has normalized LF endings and one final newline; the recorded sha256 is the original project file hash."
     },
     "realization": {
       "initial_candidates": 0,
