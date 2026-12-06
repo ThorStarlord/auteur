@@ -1,0 +1,22 @@
+{
+  "source_commit": "bd35aebf89d67e32ef5cd362acd5c5b0892c58ab",
+  "acceptance": {
+    "command": "auteur state accept chapters/03/outline.yaml --type chapter_outline",
+    "returncode": 0,
+    "stdout_bytes": 0,
+    "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+  },
+  "status": {
+    "command": "auteur state status chapters/03/outline.yaml",
+    "returncode": 0,
+    "artifact_id": "chapter_03",
+    "artifact_type": "chapter_outline",
+    "revision": 1,
+    "lifecycle": "accepted",
+    "authority": "canonical",
+    "freshness": "fresh",
+    "health": "valid",
+    "content_hash": "sha256:98db6e94565e9d300101a548a943dab85b424953c1bf1878515bfae1df5b0fdb",
+    "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+  }
+}

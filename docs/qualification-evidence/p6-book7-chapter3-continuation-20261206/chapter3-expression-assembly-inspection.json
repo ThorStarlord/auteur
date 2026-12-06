@@ -1,0 +1,134 @@
+{
+  "source_commit": "bd35aebf89d67e32ef5cd362acd5c5b0892c58ab",
+  "project_root": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "commands": [
+    {
+      "label": "scene-compare-the-register-expression-accept",
+      "command": "auteur expression accept compare-the-register:prose_v001 --project . --by delegated-simulated-author",
+      "returncode": 0,
+      "stdout": "{\r\n  \"candidate_id\": \"compare-the-register:prose_v001\",\r\n  \"artifact_type\": \"expression_scene_prose\",\r\n  \"revision\": 1,\r\n  \"lifecycle\": \"accepted\",\r\n  \"authority\": \"canonical\",\r\n  \"source_scene\": {\r\n    \"artifact_id\": \"compare-the-register\",\r\n    \"revision\": 1,\r\n    \"content_hash\": \"sha256:43ca60a033bfb80f95291a7f85cc4ebeb88af3b8b7bc3355c201e68c8271902b\",\r\n    \"path\": \"chapters\\\\03\\\\scenes\\\\compare-the-register.yaml\"\r\n  },\r\n  \"transformation\": {\r\n    \"id\": \"realization.generate_expression\",\r\n    \"category\": \"generation\",\r\n    \"family\": \"knowledge_creation\",\r\n    \"version\": 1\r\n  },\r\n  \"executor\": {\r\n    \"kind\": \"host-agent\",\r\n    \"provider\": null,\r\n    \"model\": null,\r\n    \"configuration_hash\": \"sha256:04a3cc4813102f17526d1d17e04a77cf4189e48c18218c0b459ce98018e69fd3\"\r\n  },\r\n  \"expression_constraints\": {\r\n    \"pov\": \"Mara\",\r\n    \"tense\": \"past\",\r\n    \"narrative_distance\": \"close\",\r\n    \"voice_id\": null,\r\n    \"target_effect\": \"Make the missing reference in the inherited register concrete without implying cause.\",\r\n    \"content_boundaries\": []\r\n  },\r\n  \"content_hash\": \"sha256:dbb0dca724eed2cbd94379b06edf5813b14c8deb08e59682affa4e8e09a86be2\",\r\n  \"generated_at\": \"2026-12-06T16:15:06.564760+00:00\",\r\n  \"accepted_at\": \"2026-12-06T16:16:07.630984+00:00\",\r\n  \"accepted_by\": \"delegated-simulated-author\",\r\n  \"accepted_revision\": 1,\r\n  \"validation_findings\": [],\r\n  \"review_state\": \"none\",\r\n  \"metadata_revision\": 1,\r\n  \"review_history\": [],\r\n  \"realization_evidence\": {},\r\n  \"rejection\": null,\r\n  \"reviewed_source\": null\r\n}\r\n",
+      "stdout_sha256": "1f2b059c50811cc6df91d85935dcb51418379274cd156da43684dd26fc116ec6",
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "label": "scene-test-the-wording-expression-accept",
+      "command": "auteur expression accept test-the-wording:prose_v001 --project . --by delegated-simulated-author",
+      "returncode": 0,
+      "stdout": "{\r\n  \"candidate_id\": \"test-the-wording:prose_v001\",\r\n  \"artifact_type\": \"expression_scene_prose\",\r\n  \"revision\": 1,\r\n  \"lifecycle\": \"accepted\",\r\n  \"authority\": \"canonical\",\r\n  \"source_scene\": {\r\n    \"artifact_id\": \"test-the-wording\",\r\n    \"revision\": 1,\r\n    \"content_hash\": \"sha256:f07edba35e9fa91e9353dd6a704e051c30a6044296d8fc46d97b504f07208c1d\",\r\n    \"path\": \"chapters\\\\03\\\\scenes\\\\test-the-wording.yaml\"\r\n  },\r\n  \"transformation\": {\r\n    \"id\": \"realization.generate_expression\",\r\n    \"category\": \"generation\",\r\n    \"family\": \"knowledge_creation\",\r\n    \"version\": 1\r\n  },\r\n  \"executor\": {\r\n    \"kind\": \"host-agent\",\r\n    \"provider\": null,\r\n    \"model\": null,\r\n    \"configuration_hash\": \"sha256:bf95cb8f130f28517c89ce206ada01269f3c8ecb4799e624fc0a573984fb9efe\"\r\n  },\r\n  \"expression_constraints\": {\r\n    \"pov\": \"Davin\",\r\n    \"tense\": \"past\",\r\n    \"narrative_distance\": \"close\",\r\n    \"voice_id\": null,\r\n    \"target_effect\": \"Show why exact-looking records cannot distinguish the two physical references.\",\r\n    \"content_boundaries\": []\r\n  },\r\n  \"content_hash\": \"sha256:29e5b8071b135ba905c0e0aeb11f3819b9acded2302f3283eb8ee673cc982747\",\r\n  \"generated_at\": \"2026-12-06T16:15:08.648690+00:00\",\r\n  \"accepted_at\": \"2026-12-06T16:16:10.180698+00:00\",\r\n  \"accepted_by\": \"delegated-simulated-author\",\r\n  \"accepted_revision\": 1,\r\n  \"validation_findings\": [],\r\n  \"review_state\": \"none\",\r\n  \"metadata_revision\": 1,\r\n  \"review_history\": [],\r\n  \"realization_evidence\": {},\r\n  \"rejection\": null,\r\n  \"reviewed_source\": null\r\n}\r\n",
+      "stdout_sha256": "3043dc74a7a1277da28ceb8763c5675275ab67e7496549a8bb945c0acf3edb7e",
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "label": "scene-separate-the-evidence-expression-accept",
+      "command": "auteur expression accept separate-the-evidence:prose_v001 --project . --by delegated-simulated-author",
+      "returncode": 0,
+      "stdout": "{\r\n  \"candidate_id\": \"separate-the-evidence:prose_v001\",\r\n  \"artifact_type\": \"expression_scene_prose\",\r\n  \"revision\": 1,\r\n  \"lifecycle\": \"accepted\",\r\n  \"authority\": \"canonical\",\r\n  \"source_scene\": {\r\n    \"artifact_id\": \"separate-the-evidence\",\r\n    \"revision\": 1,\r\n    \"content_hash\": \"sha256:32f61b43ddb53feefe66860a417d1ada119f70ae4f478790aa2cbfaf90261cfa\",\r\n    \"path\": \"chapters\\\\03\\\\scenes\\\\separate-the-evidence.yaml\"\r\n  },\r\n  \"transformation\": {\r\n    \"id\": \"realization.generate_expression\",\r\n    \"category\": \"generation\",\r\n    \"family\": \"knowledge_creation\",\r\n    \"version\": 1\r\n  },\r\n  \"executor\": {\r\n    \"kind\": \"host-agent\",\r\n    \"provider\": null,\r\n    \"model\": null,\r\n    \"configuration_hash\": \"sha256:56d88641c0759366101546f36550ccf63d7b78f15fef603689348bb37ff07aaf\"\r\n  },\r\n  \"expression_constraints\": {\r\n    \"pov\": \"Mara\",\r\n    \"tense\": \"past\",\r\n    \"narrative_distance\": \"close\",\r\n    \"voice_id\": null,\r\n    \"target_effect\": \"Carry the evidence limit into a next question without renewing permission or deciding a repair.\",\r\n    \"content_boundaries\": []\r\n  },\r\n  \"content_hash\": \"sha256:82a3f16fac1c4c2271ba0a7fadd49cdf3eff85b516102627d5a5e192c88d8a9a\",\r\n  \"generated_at\": \"2026-12-06T16:15:11.272432+00:00\",\r\n  \"accepted_at\": \"2026-12-06T16:16:12.599033+00:00\",\r\n  \"accepted_by\": \"delegated-simulated-author\",\r\n  \"accepted_revision\": 1,\r\n  \"validation_findings\": [],\r\n  \"review_state\": \"none\",\r\n  \"metadata_revision\": 1,\r\n  \"review_history\": [],\r\n  \"realization_evidence\": {},\r\n  \"rejection\": null,\r\n  \"reviewed_source\": null\r\n}\r\n",
+      "stdout_sha256": "050726a4a08399d16ed89c3ab0cca32a9f089dad66d35e06ebd0811a3c435979",
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "label": "chapter3-expression-compose",
+      "command": "auteur expression compose-chapter chapter_03 --project .",
+      "returncode": 0,
+      "stdout": "chapter_03:expression_v001\r\n",
+      "stdout_sha256": "77dce2cb70e4d564a57fad3349a27ea2f8920cdf7bb3ed22d7105ca4f130e7ee",
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "label": "chapter3-expression-inspect",
+      "command": "auteur expression inspect-chapter chapter_03:expression_v001 --project . --json",
+      "returncode": 0,
+      "stdout": "{\r\n  \"metadata\": {\r\n    \"artifact_id\": \"chapter_03:expression_v001\",\r\n    \"artifact_type\": \"expression_chapter\",\r\n    \"revision\": 1,\r\n    \"lifecycle\": \"draft\",\r\n    \"authority\": \"derived\",\r\n    \"review_state\": \"none\",\r\n    \"source_chapter\": {\r\n      \"artifact_id\": \"chapter_03\",\r\n      \"revision\": 1,\r\n      \"content_hash\": \"sha256:98db6e94565e9d300101a548a943dab85b424953c1bf1878515bfae1df5b0fdb\"\r\n    },\r\n    \"source_scenes\": [\r\n      {\r\n        \"scene_id\": \"compare-the-register\",\r\n        \"expression_candidate_id\": \"compare-the-register:prose_v001\",\r\n        \"expression_revision\": 1,\r\n        \"expression_content_hash\": \"sha256:dbb0dca724eed2cbd94379b06edf5813b14c8deb08e59682affa4e8e09a86be2\",\r\n        \"source_scene_revision\": 1,\r\n        \"source_scene_content_hash\": \"sha256:43ca60a033bfb80f95291a7f85cc4ebeb88af3b8b7bc3355c201e68c8271902b\",\r\n        \"freshness\": \"fresh\",\r\n        \"review_state\": \"none\"\r\n      },\r\n      {\r\n        \"scene_id\": \"test-the-wording\",\r\n        \"expression_candidate_id\": \"test-the-wording:prose_v001\",\r\n        \"expression_revision\": 1,\r\n        \"expression_content_hash\": \"sha256:29e5b8071b135ba905c0e0aeb11f3819b9acded2302f3283eb8ee673cc982747\",\r\n        \"source_scene_revision\": 1,\r\n        \"source_scene_content_hash\": \"sha256:f07edba35e9fa91e9353dd6a704e051c30a6044296d8fc46d97b504f07208c1d\",\r\n        \"freshness\": \"fresh\",\r\n        \"review_state\": \"none\"\r\n      },\r\n      {\r\n        \"scene_id\": \"separate-the-evidence\",\r\n        \"expression_candidate_id\": \"separate-the-evidence:prose_v001\",\r\n        \"expression_revision\": 1,\r\n        \"expression_content_hash\": \"sha256:82a3f16fac1c4c2271ba0a7fadd49cdf3eff85b516102627d5a5e192c88d8a9a\",\r\n        \"source_scene_revision\": 1,\r\n        \"source_scene_content_hash\": \"sha256:32f61b43ddb53feefe66860a417d1ada119f70ae4f478790aa2cbfaf90261cfa\",\r\n        \"freshness\": \"fresh\",\r\n        \"review_state\": \"none\"\r\n      }\r\n    ],\r\n    \"transitions\": [],\r\n    \"transition_source_hash\": null,\r\n    \"source_order\": [\r\n      \"compare-the-register\",\r\n      \"test-the-wording\",\r\n      \"separate-the-evidence\"\r\n    ],\r\n    \"section_map\": [\r\n      {\r\n        \"section_id\": \"compare-the-register\",\r\n        \"kind\": \"scene\",\r\n        \"expression_revision\": 1\r\n      },\r\n      {\r\n        \"section_id\": \"test-the-wording\",\r\n        \"kind\": \"scene\",\r\n        \"expression_revision\": 1\r\n      },\r\n      {\r\n        \"section_id\": \"separate-the-evidence\",\r\n        \"kind\": \"scene\",\r\n        \"expression_revision\": 1\r\n      }\r\n    ],\r\n    \"content_hash\": \"sha256:bc3e0a7dfcb97485730d85e3052f28e423fc560ddbf5c321b88af2a68d4a2cd2\",\r\n    \"transformation\": {\r\n      \"id\": \"expression.compose_chapter\",\r\n      \"version\": 1,\r\n      \"executor\": \"deterministic\"\r\n    },\r\n    \"validation_findings\": [],\r\n    \"accepted_at\": null,\r\n    \"accepted_by\": null\r\n  },\r\n  \"status\": {\r\n    \"artifact_id\": \"chapter_03:expression_v001\",\r\n    \"freshness\": \"fresh\",\r\n    \"review_state\": \"none\",\r\n    \"lifecycle\": \"draft\",\r\n    \"stale_reasons\": [],\r\n    \"health\": \"valid\"\r\n  }\r\n}\r\n",
+      "stdout_sha256": "25b5b0910841c50dcb4190560d5d447ed8b56bbdbb292b4475d683df8c37d165",
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    }
+  ],
+  "inspection": {
+    "metadata": {
+      "artifact_id": "chapter_03:expression_v001",
+      "artifact_type": "expression_chapter",
+      "revision": 1,
+      "lifecycle": "draft",
+      "authority": "derived",
+      "review_state": "none",
+      "source_chapter": {
+        "artifact_id": "chapter_03",
+        "revision": 1,
+        "content_hash": "sha256:98db6e94565e9d300101a548a943dab85b424953c1bf1878515bfae1df5b0fdb"
+      },
+      "source_scenes": [
+        {
+          "scene_id": "compare-the-register",
+          "expression_candidate_id": "compare-the-register:prose_v001",
+          "expression_revision": 1,
+          "expression_content_hash": "sha256:dbb0dca724eed2cbd94379b06edf5813b14c8deb08e59682affa4e8e09a86be2",
+          "source_scene_revision": 1,
+          "source_scene_content_hash": "sha256:43ca60a033bfb80f95291a7f85cc4ebeb88af3b8b7bc3355c201e68c8271902b",
+          "freshness": "fresh",
+          "review_state": "none"
+        },
+        {
+          "scene_id": "test-the-wording",
+          "expression_candidate_id": "test-the-wording:prose_v001",
+          "expression_revision": 1,
+          "expression_content_hash": "sha256:29e5b8071b135ba905c0e0aeb11f3819b9acded2302f3283eb8ee673cc982747",
+          "source_scene_revision": 1,
+          "source_scene_content_hash": "sha256:f07edba35e9fa91e9353dd6a704e051c30a6044296d8fc46d97b504f07208c1d",
+          "freshness": "fresh",
+          "review_state": "none"
+        },
+        {
+          "scene_id": "separate-the-evidence",
+          "expression_candidate_id": "separate-the-evidence:prose_v001",
+          "expression_revision": 1,
+          "expression_content_hash": "sha256:82a3f16fac1c4c2271ba0a7fadd49cdf3eff85b516102627d5a5e192c88d8a9a",
+          "source_scene_revision": 1,
+          "source_scene_content_hash": "sha256:32f61b43ddb53feefe66860a417d1ada119f70ae4f478790aa2cbfaf90261cfa",
+          "freshness": "fresh",
+          "review_state": "none"
+        }
+      ],
+      "transitions": [],
+      "transition_source_hash": null,
+      "source_order": [
+        "compare-the-register",
+        "test-the-wording",
+        "separate-the-evidence"
+      ],
+      "section_map": [
+        {
+          "section_id": "compare-the-register",
+          "kind": "scene",
+          "expression_revision": 1
+        },
+        {
+          "section_id": "test-the-wording",
+          "kind": "scene",
+          "expression_revision": 1
+        },
+        {
+          "section_id": "separate-the-evidence",
+          "kind": "scene",
+          "expression_revision": 1
+        }
+      ],
+      "content_hash": "sha256:bc3e0a7dfcb97485730d85e3052f28e423fc560ddbf5c321b88af2a68d4a2cd2",
+      "transformation": {
+        "id": "expression.compose_chapter",
+        "version": 1,
+        "executor": "deterministic"
+      },
+      "validation_findings": [],
+      "accepted_at": null,
+      "accepted_by": null
+    },
+    "status": {
+      "artifact_id": "chapter_03:expression_v001",
+      "freshness": "fresh",
+      "review_state": "none",
+      "lifecycle": "draft",
+      "stale_reasons": [],
+      "health": "valid"
+    }
+  }
+}

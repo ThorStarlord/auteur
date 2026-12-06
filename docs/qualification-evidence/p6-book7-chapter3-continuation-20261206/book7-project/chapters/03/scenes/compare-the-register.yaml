@@ -1,0 +1,22 @@
+id: compare-the-register
+chapter_id: chapter_03
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor maintenance office, records table
+goal: Identify what physical reference the inherited gate settings describe.
+opposition: The register records values under the label old mark, while the current drawing distinguishes the fixed datum from the replaceable collar.
+turn: An apparently complete entry has a date and a setting but no column, note, or symbol that identifies its reference.
+decision: Mara marks the historical reference unknown instead of treating the recorded value as the fixed datum.
+outcome: The dates and settings remain preserved as historical observations, but they cannot establish which mark was measured.
+knowledge:
+- The gate drawing identifies a fixed datum and a replaceable collar as separate references.
+- The inherited register calls a value the old mark without naming either reference.
+- No physical cause or movement is established by the register.
+emotional_changes:
+- Mara: guarded urgency -> focused uncertainty
+- Davin: methodical attention -> careful doubt
+arc_realizations:
+- Mara recognizes that the old notes omit whether the copied mark is the fixed datum.
+- Davin sees that a complete-looking entry can still omit its measurement reference.

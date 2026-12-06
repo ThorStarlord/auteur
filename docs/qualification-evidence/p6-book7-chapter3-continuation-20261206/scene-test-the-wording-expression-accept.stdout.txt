@@ -1,0 +1,45 @@
+{
+  "candidate_id": "test-the-wording:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "test-the-wording",
+    "revision": 1,
+    "content_hash": "sha256:f07edba35e9fa91e9353dd6a704e051c30a6044296d8fc46d97b504f07208c1d",
+    "path": "chapters\\03\\scenes\\test-the-wording.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:bf95cb8f130f28517c89ce206ada01269f3c8ecb4799e624fc0a573984fb9efe"
+  },
+  "expression_constraints": {
+    "pov": "Davin",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "Show why exact-looking records cannot distinguish the two physical references.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:29e5b8071b135ba905c0e0aeb11f3819b9acded2302f3283eb8ee673cc982747",
+  "generated_at": "2026-12-06T16:15:08.648690+00:00",
+  "accepted_at": "2026-12-06T16:16:10.180698+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

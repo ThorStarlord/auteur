@@ -1,0 +1,40 @@
+candidate_id: compare-the-register:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: compare-the-register
+  revision: 1
+  content_hash: sha256:43ca60a033bfb80f95291a7f85cc4ebeb88af3b8b7bc3355c201e68c8271902b
+  path: chapters\03\scenes\compare-the-register.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:04a3cc4813102f17526d1d17e04a77cf4189e48c18218c0b459ce98018e69fd3
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Make the missing reference in the inherited register concrete without
+    implying cause.
+  content_boundaries: []
+content_hash: sha256:dbb0dca724eed2cbd94379b06edf5813b14c8deb08e59682affa4e8e09a86be2
+generated_at: '2026-12-06T16:15:06.564760+00:00'
+accepted_at: '2026-12-06T16:16:07.630984+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

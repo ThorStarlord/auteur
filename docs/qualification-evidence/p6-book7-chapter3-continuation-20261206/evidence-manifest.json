@@ -1,0 +1,886 @@
+{
+  "artifact_id": "p6-book7-chapter3-continuation-manifest",
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": "book7-project/.auteur/beginner/chapter_generation/chapter-01/m6-book7-chapter1-v2.receipt.json",
+      "bytes": 741,
+      "sha256": "334d2e483b8ddf834f5347140b3cd38315a9a751815101ca0d8bd8facada2127"
+    },
+    {
+      "path": "book7-project/.auteur/beginner/chapter_generation/chapter-01/m6-book7-chapter1-v2.request.json",
+      "bytes": 6461,
+      "sha256": "471cf82b410468a243d2c18e3c1416c270d4b3dfeae58644dec21520d2a82bfd"
+    },
+    {
+      "path": "book7-project/.auteur/beginner/chapter_generation/chapter-01/m6-book7-chapter1-v2.response.json",
+      "bytes": 19273,
+      "sha256": "50bfe6940c319abf1e15b89af9af23c002c103038802d7ef47331368bcc78967"
+    },
+    {
+      "path": "book7-project/.auteur/beginner/chapter_generation/chapter-01/m6-book7-chapter1.receipt.json",
+      "bytes": 401,
+      "sha256": "c7b76d306f8c86c5255e44dab7c2b8bf672663a33aef4837ba04a4b1a0d8d290"
+    },
+    {
+      "path": "book7-project/.auteur/beginner/chapter_generation/chapter-01/m6-book7-chapter1.request.json",
+      "bytes": 6488,
+      "sha256": "f9c7b31ea27b5057e1351c4b552b61c71d9db8a0a4d0ded7ccceb2706a90e565"
+    },
+    {
+      "path": "book7-project/.auteur/book7-clean-chapter.md",
+      "bytes": 18799,
+      "sha256": "8eda651ad42f641fb2c2a688c886f1da74a3587dcffc8353371688ad0d2b6d7e"
+    },
+    {
+      "path": "book7-project/.auteur/book7-scene-slices/bounded-comparison.md",
+      "bytes": 10971,
+      "sha256": "a390f866bd9383b56556e412469882714fd6f26c5c42230e6651167e6fda19b8"
+    },
+    {
+      "path": "book7-project/.auteur/book7-scene-slices/inherited-reference.md",
+      "bytes": 7826,
+      "sha256": "33a7eeced72e92841c33377334bca4deebff0d6c2783f32fcba093d189e4f067"
+    },
+    {
+      "path": "book7-project/.auteur/project.yaml",
+      "bytes": 37,
+      "sha256": "8c216a7786a316c0b06db39f60ba75daa82196fda0a6e1906a9fc5436539b23b"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/bounded-comparison.yaml",
+      "bytes": 1694,
+      "sha256": "62b1dc59a72b52fd614ffbda147e9617c6f5797a8809f092e21e91fc10eca71e"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_01.yaml",
+      "bytes": 1879,
+      "sha256": "d5cc7771065130cbeb94bff551f3df3630d779d6a40e2aeac0bc2c9b2d1a3c7d"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_02.yaml",
+      "bytes": 1879,
+      "sha256": "60f953d6a3b7cb12cfa34461a73c43d94eeb729659c6df91f6be65f0fdd02656"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_03.yaml",
+      "bytes": 1879,
+      "sha256": "0f3459e2a4f24405237b9ff5aea73127d61db74130ed4908c16d2f40270dd169"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/compare-the-register.yaml",
+      "bytes": 1255,
+      "sha256": "a5c313abe01a775fe7c26e7b5f18d53018374ebafb098da8e446712e3c65f545"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/fresh-observation-window.yaml",
+      "bytes": 1259,
+      "sha256": "fcf784e59e094559710b4c406545d337bacd384afbaaaac6566d0a0cdd628b8f"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/inherited-reference.yaml",
+      "bytes": 1254,
+      "sha256": "96deb9286057118ac44af1b0e8852789adc0d356e1d7f501ddf507e43c1a1709"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/limits-on-the-notice.yaml",
+      "bytes": 1698,
+      "sha256": "6c6d8819d3bec68023b4650229fc5e307e708c3d73b10536fee7a6267eee5f54"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/preserve-the-setting.yaml",
+      "bytes": 1706,
+      "sha256": "2146c04dfd3fd7d741e1e2de9dfc36bf71d89eb7d85c4d6f11fe1359e12d90ee"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/bounded-comparison/000001.yaml",
+      "bytes": 1694,
+      "sha256": "62b1dc59a72b52fd614ffbda147e9617c6f5797a8809f092e21e91fc10eca71e"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_01/000001.yaml",
+      "bytes": 1879,
+      "sha256": "d5cc7771065130cbeb94bff551f3df3630d779d6a40e2aeac0bc2c9b2d1a3c7d"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_02/000001.yaml",
+      "bytes": 1879,
+      "sha256": "60f953d6a3b7cb12cfa34461a73c43d94eeb729659c6df91f6be65f0fdd02656"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_03/000001.yaml",
+      "bytes": 1879,
+      "sha256": "0f3459e2a4f24405237b9ff5aea73127d61db74130ed4908c16d2f40270dd169"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/compare-the-register/000001.yaml",
+      "bytes": 1255,
+      "sha256": "a5c313abe01a775fe7c26e7b5f18d53018374ebafb098da8e446712e3c65f545"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/fresh-observation-window/000001.yaml",
+      "bytes": 1259,
+      "sha256": "fcf784e59e094559710b4c406545d337bacd384afbaaaac6566d0a0cdd628b8f"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/inherited-reference/000001.yaml",
+      "bytes": 1254,
+      "sha256": "96deb9286057118ac44af1b0e8852789adc0d356e1d7f501ddf507e43c1a1709"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/limits-on-the-notice/000001.yaml",
+      "bytes": 1698,
+      "sha256": "6c6d8819d3bec68023b4650229fc5e307e708c3d73b10536fee7a6267eee5f54"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/preserve-the-setting/000001.yaml",
+      "bytes": 1706,
+      "sha256": "2146c04dfd3fd7d741e1e2de9dfc36bf71d89eb7d85c4d6f11fe1359e12d90ee"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/separate-the-evidence/000001.yaml",
+      "bytes": 1256,
+      "sha256": "35e1e88d08cb7ac122b9cb4cddb8fdfd516a1c61a4d4046c4a3bb206c0ef4caf"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/test-the-wording/000001.yaml",
+      "bytes": 1251,
+      "sha256": "6b7b5aeae2f30e63ee7a2290177ecc466ffec886ba9ecdf2a8c157831283beed"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/separate-the-evidence.yaml",
+      "bytes": 1256,
+      "sha256": "35e1e88d08cb7ac122b9cb4cddb8fdfd516a1c61a4d4046c4a3bb206c0ef4caf"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/test-the-wording.yaml",
+      "bytes": 1251,
+      "sha256": "6b7b5aeae2f30e63ee7a2290177ecc466ffec886ba9ecdf2a8c157831283beed"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-applications/app_1320245fea519328.yaml",
+      "bytes": 530772,
+      "sha256": "46f7160b9a04c7d302a45bcfc998336010c35532ade80b63f6e5fee1e222e719"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-applications/app_62975816731d76ca.yaml",
+      "bytes": 823907,
+      "sha256": "696bdc6c2a72e1f41bdc870545fdddeb18a20cf15e7e0bd92acb2f0af8090109"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-applications/app_d818a863250bcef6.yaml",
+      "bytes": 799937,
+      "sha256": "707f5b1850513b9550ab360ab2c531577b326af61e9b0509e61a3a2b112eb990"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-events/evt_3a77d46491a28bc5.yaml",
+      "bytes": 246,
+      "sha256": "c25a8f698b7c6be73fc76fac80242267c9541ff6840ee7c22784c8685dd6705a"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-events/evt_3e6e1153a1af2313.yaml",
+      "bytes": 167,
+      "sha256": "8bb352e004e2c0bbafabea63f8d7fa7c856567e9de7e13c0e3a634479506de58"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-events/evt_63230edde04d59a0.yaml",
+      "bytes": 167,
+      "sha256": "9614bf60573dddea18f0d483a602bf19e16cf537be3677a6e988c6b0dc8e3fd0"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-events/evt_7e1d4a950ad32fb8.yaml",
+      "bytes": 192,
+      "sha256": "fc7355a76adf7c6f24749b226469f47d581835c626f7a2719cca972375cd8742"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-events/evt_980dc699d0817e62.yaml",
+      "bytes": 192,
+      "sha256": "aa9795310e9e1874e3aab8fc3ec8008dbc3d943e58c0aee2ffbdc0c3dac9e125"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-events/evt_a6012760c3a34acd.yaml",
+      "bytes": 246,
+      "sha256": "3a13f97e1fce4f88ed26a6e0b0f575ab31265ff3391c4d7429e4758bcf61cb0d"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-events/evt_a869a1b69751d2cb.yaml",
+      "bytes": 246,
+      "sha256": "872b591c7c39227d5cc3ec2afd1e10883b4b1d0bf6b28d41b2463aba009da617"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-events/evt_b4f267704e24542d.yaml",
+      "bytes": 167,
+      "sha256": "c06f17f2ed881ed615aa853ae1019b110b572ee4e357c09bf2a005aadfb1308a"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-events/evt_bc7aa4a39a7715e5.yaml",
+      "bytes": 192,
+      "sha256": "aee7ea1e077e2b345787f617b4647d7c70900502f4f7562e7c2ba5eebf8449f1"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-plans/plan_246dca4f006a9845317d3b51.yaml",
+      "bytes": 17006,
+      "sha256": "a8881ccb57842d6e185ce03f1f6a117057f45ea359ac1d9c3ebc45a04c392bca"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-plans/plan_29636bf4270edd7ffec62b55.yaml",
+      "bytes": 19469,
+      "sha256": "76f9185736a12f08c3203950a96fcfb3991b8db6d5aa2a5c5358c1521647f686"
+    },
+    {
+      "path": "book7-project/.auteur/structure/revision-plans/plan_d743646ab651caae1f08257d.yaml",
+      "bytes": 18170,
+      "sha256": "9a469aab3bec2ad60018f43e4abd67b56b465a30e6dd384611b6a463b1d7ca82"
+    },
+    {
+      "path": "book7-project/bible.json",
+      "bytes": 1088,
+      "sha256": "f0f4b98ed5664e19d10101b72f39e346765c31a175421adbe4e913a701882a4b"
+    },
+    {
+      "path": "book7-project/blueprint.yaml",
+      "bytes": 22427,
+      "sha256": "7608cf7ec55a1c13dfeb62a07fcc406676d7429f09ff3cc47d2ba1f9c320ec29"
+    },
+    {
+      "path": "book7-project/book/expression/book_v001.md",
+      "bytes": 18929,
+      "sha256": "84582ca70ac44802092194e4e7ecf20bc8d3483a93c47e3865efab43eaeffbf0"
+    },
+    {
+      "path": "book7-project/book/expression/book_v001.yaml",
+      "bytes": 564,
+      "sha256": "ff9f229ecd1ba0460043f543d8c9d61dbfec16a9d6ab142533d39dd8bbabca68"
+    },
+    {
+      "path": "book7-project/book/expression/book_v002.md",
+      "bytes": 27184,
+      "sha256": "a79941cb6159c40413298d62d0e0d4269d5e5ba8605bc373c5bb6f336875cfc9"
+    },
+    {
+      "path": "book7-project/book/expression/book_v002.yaml",
+      "bytes": 771,
+      "sha256": "0f99d6596e0d6c625fe5f33e77b596589eed60194049bb6bce53acbd9bda732a"
+    },
+    {
+      "path": "book7-project/book/expression/book_v003.md",
+      "bytes": 33231,
+      "sha256": "85349f94547438b7054bd730690abcb3a50f3f8e4e93347423e5a364763126ee"
+    },
+    {
+      "path": "book7-project/book/expression/book_v003.yaml",
+      "bytes": 978,
+      "sha256": "9db1664e1d6d52d234f709880e1afeeb6b964d8f1688c628b3c053edd6ac4e9b"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "bytes": 71,
+      "sha256": "8b8726c90801e72926a0d50b303fe9d60a20a2be87ef364961df6514079b627a"
+    },
+    {
+      "path": "book7-project/chapters/01/draft_v1.md",
+      "bytes": 18612,
+      "sha256": "b5d5c4b943f581dc534ab53aade44ea28ea42747938b7e72fcf17d8d69ea5883"
+    },
+    {
+      "path": "book7-project/chapters/01/draft_v1.meta.json",
+      "bytes": 667,
+      "sha256": "7b450f8eaedc6b4b0226609af4907446403a053006f4f750e57fb350b183b61c"
+    },
+    {
+      "path": "book7-project/chapters/01/expression/accepted.yaml",
+      "bytes": 1658,
+      "sha256": "8c3d853b909c9206993f7a29646a292f94ac586e4cdd17f8bf8f1cda529f7e97"
+    },
+    {
+      "path": "book7-project/chapters/01/expression/chapter_v001.md",
+      "bytes": 19033,
+      "sha256": "cedd0c8577834aa67d4243ad0eb17628c06b0d48ad6e18484039a9dddb828fb9"
+    },
+    {
+      "path": "book7-project/chapters/01/expression/chapter_v001.yaml",
+      "bytes": 1658,
+      "sha256": "8c3d853b909c9206993f7a29646a292f94ac586e4cdd17f8bf8f1cda529f7e97"
+    },
+    {
+      "path": "book7-project/chapters/01/final.md",
+      "bytes": 18612,
+      "sha256": "b5d5c4b943f581dc534ab53aade44ea28ea42747938b7e72fcf17d8d69ea5883"
+    },
+    {
+      "path": "book7-project/chapters/01/outline.yaml",
+      "bytes": 3075,
+      "sha256": "39eeab5227a30add1918ef812ec1927cb752dc8644f8bc40666894e3360a8083"
+    },
+    {
+      "path": "book7-project/chapters/01/scenes/bounded-comparison/accepted.yaml",
+      "bytes": 1206,
+      "sha256": "5003795858125a3436211d87c00c2c7aa580863c4391e248ccad3819f5b2018f"
+    },
+    {
+      "path": "book7-project/chapters/01/scenes/bounded-comparison/prose_v001.md",
+      "bytes": 10971,
+      "sha256": "a390f866bd9383b56556e412469882714fd6f26c5c42230e6651167e6fda19b8"
+    },
+    {
+      "path": "book7-project/chapters/01/scenes/bounded-comparison/prose_v001.yaml",
+      "bytes": 1206,
+      "sha256": "5003795858125a3436211d87c00c2c7aa580863c4391e248ccad3819f5b2018f"
+    },
+    {
+      "path": "book7-project/chapters/01/scenes/bounded-comparison.yaml",
+      "bytes": 1326,
+      "sha256": "db9f67ec080fa420855f821108b1732f2df6cab671db567afb573dc12da429ed"
+    },
+    {
+      "path": "book7-project/chapters/01/scenes/inherited-reference/accepted.yaml",
+      "bytes": 1209,
+      "sha256": "e863a66a426146a7127ce7edf36a02ce163d75d2cd73ba848c2dff6f97f06f72"
+    },
+    {
+      "path": "book7-project/chapters/01/scenes/inherited-reference/prose_v001.md",
+      "bytes": 7826,
+      "sha256": "33a7eeced72e92841c33377334bca4deebff0d6c2783f32fcba093d189e4f067"
+    },
+    {
+      "path": "book7-project/chapters/01/scenes/inherited-reference/prose_v001.yaml",
+      "bytes": 1209,
+      "sha256": "e863a66a426146a7127ce7edf36a02ce163d75d2cd73ba848c2dff6f97f06f72"
+    },
+    {
+      "path": "book7-project/chapters/01/scenes/inherited-reference.yaml",
+      "bytes": 1135,
+      "sha256": "fd793b92cc79cb21b6682db204d569bb7c2773be439dae086e40168d8082d1a8"
+    },
+    {
+      "path": "book7-project/chapters/02/expression/accepted.yaml",
+      "bytes": 2179,
+      "sha256": "5cb5708ed01281a460927ef4945d433bf466b1386b2facfdf73255053388b98d"
+    },
+    {
+      "path": "book7-project/chapters/02/expression/chapter_v001.md",
+      "bytes": 8399,
+      "sha256": "f27b48edd00aa488edbd00f6b1ea5e556ed330ccd6660621bdf9e0226f2c4db3"
+    },
+    {
+      "path": "book7-project/chapters/02/expression/chapter_v001.yaml",
+      "bytes": 2179,
+      "sha256": "5cb5708ed01281a460927ef4945d433bf466b1386b2facfdf73255053388b98d"
+    },
+    {
+      "path": "book7-project/chapters/02/outline.yaml",
+      "bytes": 4650,
+      "sha256": "70404059bea29e0aa7c5832fc1e82de980626e03ebf1114ef789b55309449dfb"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/fresh-observation-window/accepted.yaml",
+      "bytes": 1297,
+      "sha256": "511be3b4cdccb25fd2db579eab5d21cd2347e220d54852e024b2ccf47d87bd9b"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/fresh-observation-window/prose_v001.md",
+      "bytes": 2814,
+      "sha256": "af63905ed07e0bec3c5f59b85b2a97cc760b83cd6f01625b0d6cdb68ed160aeb"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/fresh-observation-window/prose_v001.yaml",
+      "bytes": 1297,
+      "sha256": "511be3b4cdccb25fd2db579eab5d21cd2347e220d54852e024b2ccf47d87bd9b"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/fresh-observation-window.md",
+      "bytes": 2794,
+      "sha256": "bf2786b2a725ea5e124358448bd7cc275ac1bb7210f1ddf210e086bc0de22c0a"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/fresh-observation-window.yaml",
+      "bytes": 1320,
+      "sha256": "88e9f45801aaf6bf348eb6139968990f3d18de32d1c4f9d96819791595ada8aa"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/limits-on-the-notice/accepted.yaml",
+      "bytes": 1268,
+      "sha256": "ff078b3e19e85b43b70f05e1b9d65be4b4cf8ebc10d3949c74d13f63bbeff77c"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/limits-on-the-notice/prose_v001.md",
+      "bytes": 2556,
+      "sha256": "ba6bc8c6ebbe8de604f5f69bb6af0562e4b054f7ae4099b8150b15b3c94582c6"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/limits-on-the-notice/prose_v001.yaml",
+      "bytes": 1268,
+      "sha256": "ff078b3e19e85b43b70f05e1b9d65be4b4cf8ebc10d3949c74d13f63bbeff77c"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/limits-on-the-notice.md",
+      "bytes": 2530,
+      "sha256": "7e723d8f3fa153253c875cab4eabbb5a6f24d735b0ce5aa1aa3c659086bee01a"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/limits-on-the-notice.yaml",
+      "bytes": 1508,
+      "sha256": "230c321ffc63f43dd287ecfb780f2d846b14d3f33316c2b25c748e6222625384"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/preserve-the-setting/accepted.yaml",
+      "bytes": 1263,
+      "sha256": "d42e117ff74a4e59b002fe84a22528c9a8c9ef605ffcf395c6aebbbe212c72ce"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/preserve-the-setting/prose_v001.md",
+      "bytes": 2651,
+      "sha256": "5d313d30911c1141af0729e6dda8b15c82f5043aaa238c8205a0b509820665b5"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/preserve-the-setting/prose_v001.yaml",
+      "bytes": 1263,
+      "sha256": "d42e117ff74a4e59b002fe84a22528c9a8c9ef605ffcf395c6aebbbe212c72ce"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/preserve-the-setting.md",
+      "bytes": 2627,
+      "sha256": "10e89543f71c6edcba502b59cd0c10e3a0f181ba413b97faf1f5f2207e05d611"
+    },
+    {
+      "path": "book7-project/chapters/02/scenes/preserve-the-setting.yaml",
+      "bytes": 1312,
+      "sha256": "ce508f03884a9ef5e31e60bfb0b00d37daded0cc51fabdd9cd8d41ed7102aae9"
+    },
+    {
+      "path": "book7-project/chapters/03/expression/accepted.yaml",
+      "bytes": 2151,
+      "sha256": "45c9b0d1fee8f94747ef103e9db5f0fb0b46151b4c937511c1df0f83a387c0e0"
+    },
+    {
+      "path": "book7-project/chapters/03/expression/chapter_v001.md",
+      "bytes": 6177,
+      "sha256": "6259f85be3d2166a5fc091a847b78543024e86dd176cedf7d40d62e790838091"
+    },
+    {
+      "path": "book7-project/chapters/03/expression/chapter_v001.yaml",
+      "bytes": 2151,
+      "sha256": "45c9b0d1fee8f94747ef103e9db5f0fb0b46151b4c937511c1df0f83a387c0e0"
+    },
+    {
+      "path": "book7-project/chapters/03/outline.yaml",
+      "bytes": 5057,
+      "sha256": "988d665fe52055ad979ce873eee0f3a8b0f46b4e2a3004eb85e46a31ba6df677"
+    },
+    {
+      "path": "book7-project/chapters/03/scenes/compare-the-register/accepted.yaml",
+      "bytes": 1272,
+      "sha256": "31cb1fbd5e19c4c981d68f2cc3e4e72ec05dd99a9e5b364106ee6998745ca110"
+    },
+    {
+      "path": "book7-project/chapters/03/scenes/compare-the-register/prose_v001.md",
+      "bytes": 1949,
+      "sha256": "1e8c5dd8caaa0ae14ccf83cd64826e0ffaef116624781d897a19ccc532d705f8"
+    },
+    {
+      "path": "book7-project/chapters/03/scenes/compare-the-register/prose_v001.yaml",
+      "bytes": 1272,
+      "sha256": "31cb1fbd5e19c4c981d68f2cc3e4e72ec05dd99a9e5b364106ee6998745ca110"
+    },
+    {
+      "path": "book7-project/chapters/03/scenes/compare-the-register.yaml",
+      "bytes": 1297,
+      "sha256": "e0d44983eb3f36484ac1587eea430ecc69c4e68f3bfd4f3f923770b9682039f6"
+    },
+    {
+      "path": "book7-project/chapters/03/scenes/separate-the-evidence/accepted.yaml",
+      "bytes": 1285,
+      "sha256": "9a23f20917c77f00a960ba26a25b85ad0e139357033609b8a98e9fc673161bfa"
+    },
+    {
+      "path": "book7-project/chapters/03/scenes/separate-the-evidence/prose_v001.md",
+      "bytes": 1976,
+      "sha256": "613228ab35486188cf54d0a3e69f86f62083c9fbb7648417573e9be30c3ec5e1"
+    },
+    {
+      "path": "book7-project/chapters/03/scenes/separate-the-evidence/prose_v001.yaml",
+      "bytes": 1285,
+      "sha256": "9a23f20917c77f00a960ba26a25b85ad0e139357033609b8a98e9fc673161bfa"
+    },
+    {
+      "path": "book7-project/chapters/03/scenes/separate-the-evidence.yaml",
+      "bytes": 1510,
+      "sha256": "59c35f06c1be57b290ecefa5ea70c67d77266a4f312751c54c82b0e96d798826"
+    },
+    {
+      "path": "book7-project/chapters/03/scenes/test-the-wording/accepted.yaml",
+      "bytes": 1254,
+      "sha256": "40e17135d72a30e739c2da7941f7a2970f6915fdc39685264fe125d99db746ec"
+    },
+    {
+      "path": "book7-project/chapters/03/scenes/test-the-wording/prose_v001.md",
+      "bytes": 1894,
+      "sha256": "4f89f12a707df65b0a48f2e5ef7c61acac799b73ed85b8b8a5fdb0d0ad89280d"
+    },
+    {
+      "path": "book7-project/chapters/03/scenes/test-the-wording/prose_v001.yaml",
+      "bytes": 1254,
+      "sha256": "40e17135d72a30e739c2da7941f7a2970f6915fdc39685264fe125d99db746ec"
+    },
+    {
+      "path": "book7-project/chapters/03/scenes/test-the-wording.yaml",
+      "bytes": 1272,
+      "sha256": "483be8d9cae32f20f752c05e7c430bfaa165f98357b6a81896089442668882d9"
+    },
+    {
+      "path": "book7-project/story_identity.yaml",
+      "bytes": 6707,
+      "sha256": "36492b92c63c17731cb0a4718321c369773c86bdb48fc5d6c89ed74785274772"
+    },
+    {
+      "path": "book7-project/structure/diagnostics/state_report.json",
+      "bytes": 9579,
+      "sha256": "e9b99ebadb22e369e0be0f74e063fb66566350d34df469b974107b09532baa0f"
+    },
+    {
+      "path": "book7-project/structure/proposals/book7-character-content-identity-v1.json",
+      "bytes": 15363,
+      "sha256": "7f486b958be5356ce6f222891d119f00c9247242c3e79e7f8ee50f05af4f91ed"
+    },
+    {
+      "path": "book7-project/structure/proposals/book7-whole-story-refinement-v2.json",
+      "bytes": 14287,
+      "sha256": "84bf224b4773394f121149b76da3fc098370710372fe81d10310eaa75a9917ff"
+    },
+    {
+      "path": "book7-project/structure/proposals/book7-whole-story.json",
+      "bytes": 13538,
+      "sha256": "6463be937b81faa3c932d7c9435f21108cbf6d5958b7d7259dce3a2d20854bba"
+    },
+    {
+      "path": "chapter3-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "chapter3-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "d8ccb8712f0a8fdc7e32bc016eac89dc8be39a1e1464e40546ca437ae412b379"
+    },
+    {
+      "path": "chapter3-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "chapter3-book-expression-inspect.stdout.txt",
+      "bytes": 2259,
+      "sha256": "af855e180229ed04dd3d6eeefd51e22afe88f12daa54927d19b1f72f2dec4325"
+    },
+    {
+      "path": "chapter3-book-projection.json",
+      "bytes": 12196,
+      "sha256": "d5137b28e8b1434cf39104ec964cc845226495559644736c4ddadafe6294d574"
+    },
+    {
+      "path": "chapter3-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "chapter3-expression-accept.stdout.txt",
+      "bytes": 2701,
+      "sha256": "7a3b50e17f8add05c2d88f2e37924763253bb5e12c0a84a2fbc98958b7adce7d"
+    },
+    {
+      "path": "chapter3-expression-assembly-inspection.json",
+      "bytes": 14151,
+      "sha256": "bb9d463d8f03a8214980ac3a98edd09e6f308140e1a7ac13d27c99b7df00d2c8"
+    },
+    {
+      "path": "chapter3-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "chapter3-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "77dce2cb70e4d564a57fad3349a27ea2f8920cdf7bb3ed22d7105ca4f130e7ee"
+    },
+    {
+      "path": "chapter3-expression-generation.json",
+      "bytes": 3699,
+      "sha256": "77dcd658420282d43e8d09f2272193bc72cd878cc95eb9efcf24c9891ff7594e"
+    },
+    {
+      "path": "chapter3-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "chapter3-expression-inspect.stdout.txt",
+      "bytes": 3021,
+      "sha256": "25b5b0910841c50dcb4190560d5d447ed8b56bbdbb292b4475d683df8c37d165"
+    },
+    {
+      "path": "chapter3-expression-inspections.json",
+      "bytes": 8070,
+      "sha256": "e1a2bfc7f0066f95879bce89e4a679c62dbc3ffa6c8b6da4c50791bf6d819221"
+    },
+    {
+      "path": "chapter3-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "chapter3-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "chapter3-outline-acceptance.json",
+      "bytes": 815,
+      "sha256": "b7ba07d5ea15a31ea05e9f6b546ca544a521aa1956da0caba9d7b2d1719922fd"
+    },
+    {
+      "path": "chapter3-outline-record.json",
+      "bytes": 1426,
+      "sha256": "229f83c899ec9c84d6e18b76c358bab278956bd1bb2af267a65037197281c9bd"
+    },
+    {
+      "path": "chapter3-outline-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "chapter3-outline-status.stdout.json",
+      "bytes": 2677,
+      "sha256": "65b18ba9d3e6f4c27cae05f48439f1a097adcc5b0a7779d1021a967606bc89e2"
+    },
+    {
+      "path": "chapter3-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "chapter3-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "42c07e3433e2356f4bd729fcf0c5a095eed132cc46067a041af08501e5793084"
+    },
+    {
+      "path": "chapter3-plan-render.json",
+      "bytes": 901,
+      "sha256": "92aeda445fbbc54c77a686ac00696bdf9a26c183b4d4856a8b01b69a1d561c82"
+    },
+    {
+      "path": "chapter3-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "chapter3-plan-render.stdout.txt",
+      "bytes": 6662,
+      "sha256": "e12561bdaf05b79a704b3159b63b165d78ece5cade4c745d0fda8e80e35c3045"
+    },
+    {
+      "path": "chapter3-product-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "chapter3-product-status.stdout.txt",
+      "bytes": 2586,
+      "sha256": "20fd8f286957e12b1c233a39f8890e2351d80884c9d62fbe6e5af7297ba2bd4d"
+    },
+    {
+      "path": "chapter3-realization-acceptances.json",
+      "bytes": 2577,
+      "sha256": "bbaff43acf14e51c527d5480a4520d6fbf6cac6892ca7d0fb33b09c3ff6f8725"
+    },
+    {
+      "path": "chapter3-state-check.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "chapter3-state-check.stdout.txt",
+      "bytes": 3634,
+      "sha256": "23cb765af7c81efe693456e04babf4ed7b629f5e463101a002de6438520e9c64"
+    },
+    {
+      "path": "chapter3-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "chapter3-workflow-next.stdout.txt",
+      "bytes": 777,
+      "sha256": "f7e0d550180916b4b029b8d5f739b3fe076f5ba89cd101590c903a1c95c8d0bf"
+    },
+    {
+      "path": "journey.json",
+      "bytes": 8439,
+      "sha256": "199facb5abc9e3d102561256be7414166e3ce61a0a06030b0f78132b7deebc3b"
+    },
+    {
+      "path": "scene-compare-the-register-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-compare-the-register-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scene-compare-the-register-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-compare-the-register-expression-accept.stdout.txt",
+      "bytes": 1532,
+      "sha256": "1f2b059c50811cc6df91d85935dcb51418379274cd156da43684dd26fc116ec6"
+    },
+    {
+      "path": "scene-compare-the-register-expression-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-compare-the-register-expression-generate.stdout.txt",
+      "bytes": 33,
+      "sha256": "6ae9da012ff90847c22472b35497c9a7f3fe131508eaa322b7203c1395a62c8a"
+    },
+    {
+      "path": "scene-compare-the-register-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-compare-the-register-expression-inspect.stdout.txt",
+      "bytes": 2100,
+      "sha256": "c84f7e7df70424142ee98d82b557afe0c007faa9908447d20072d49241a9d153"
+    },
+    {
+      "path": "scene-compare-the-register-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-compare-the-register-status.stdout.json",
+      "bytes": 1833,
+      "sha256": "e282a39484fed2e97a4d4c66ef4394d3e593306d1b6a7bd87da2e5e7acd927ab"
+    },
+    {
+      "path": "scene-prose-inputs/compare-the-register.md",
+      "bytes": 1934,
+      "sha256": "dbb0dca724eed2cbd94379b06edf5813b14c8deb08e59682affa4e8e09a86be2"
+    },
+    {
+      "path": "scene-prose-inputs/separate-the-evidence.md",
+      "bytes": 1963,
+      "sha256": "82a3f16fac1c4c2271ba0a7fadd49cdf3eff85b516102627d5a5e192c88d8a9a"
+    },
+    {
+      "path": "scene-prose-inputs/test-the-wording.md",
+      "bytes": 1881,
+      "sha256": "29e5b8071b135ba905c0e0aeb11f3819b9acded2302f3283eb8ee673cc982747"
+    },
+    {
+      "path": "scene-separate-the-evidence-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-separate-the-evidence-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scene-separate-the-evidence-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-separate-the-evidence-expression-accept.stdout.txt",
+      "bytes": 1545,
+      "sha256": "050726a4a08399d16ed89c3ab0cca32a9f089dad66d35e06ebd0811a3c435979"
+    },
+    {
+      "path": "scene-separate-the-evidence-expression-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-separate-the-evidence-expression-generate.stdout.txt",
+      "bytes": 34,
+      "sha256": "e4385493798ef0249f428aeaa5f582c576b554cad825dec7f14a7583a35132ac"
+    },
+    {
+      "path": "scene-separate-the-evidence-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-separate-the-evidence-expression-inspect.stdout.txt",
+      "bytes": 2116,
+      "sha256": "f3660d636064cc5b267ce6fc65e402b771eff923c7d26cb8003e4cfe4682b8a7"
+    },
+    {
+      "path": "scene-separate-the-evidence-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-separate-the-evidence-status.stdout.json",
+      "bytes": 1835,
+      "sha256": "04a08121f38f853f509b7c6574fbe237752c5b0f3b848d39d4d1d3d38a5ecb45"
+    },
+    {
+      "path": "scene-test-the-wording-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-test-the-wording-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scene-test-the-wording-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-test-the-wording-expression-accept.stdout.txt",
+      "bytes": 1514,
+      "sha256": "3043dc74a7a1277da28ceb8763c5675275ab67e7496549a8bb945c0acf3edb7e"
+    },
+    {
+      "path": "scene-test-the-wording-expression-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-test-the-wording-expression-generate.stdout.txt",
+      "bytes": 29,
+      "sha256": "25d6ffb8099ea7166faf283b32f73d0138720d38b46f1c7b5e0e1221f6f5e660"
+    },
+    {
+      "path": "scene-test-the-wording-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-test-the-wording-expression-inspect.stdout.txt",
+      "bytes": 2070,
+      "sha256": "7e42432e96bbb2cdc0bb55cb340dde58f3e13b8044f45f9643b50f8ccd60b809"
+    },
+    {
+      "path": "scene-test-the-wording-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "scene-test-the-wording-status.stdout.json",
+      "bytes": 1825,
+      "sha256": "3085e8bb2e4ead4fb078491f5dae9eb2433e517a9ab111003d2ceb69a5247585"
+    }
+  ]
+}

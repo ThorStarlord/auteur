@@ -1,0 +1,76 @@
+scope: chapter
+chapter_index: 2
+chapter_summary: >-
+  With a newly authorized, one-tide observation window, Mara and Davin inspect the
+  flood gate without disturbing its setting. A retained scratch on the fixed datum
+  differs from the copied paint mark on the replaceable collar, but the still-water
+  comparison cannot show which reference moves under pressure. Mara holds the quick
+  reset and Davin records the limits of the evidence before they share a narrow test
+  plan with the neighbors.
+scenes:
+  - scene_id: fresh-observation-window
+    pov_character: Mara
+    location: Harbor maintenance office and flood-gate inspection platform
+    summary: >-
+      Mara obtains a current authorization for one equipment-only observation interval,
+      then takes Davin to the gate at low water. They find an older scratch on the fixed
+      datum that is distinct from the copied paint tick on the replaceable collar, while
+      the unpressured mechanism remains still.
+    key_events:
+      - The current authorization names one tide interval and observation purpose; it does not authorize an adjustment or future access.
+      - Davin aligns the equipment drawing with the gate's fixed datum and finds the retained scratch separate from the collar's copied paint tick.
+      - The collar has not moved during the low-water inspection, so the physical cause remains unproven.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 3
+    emotional_tone: curious and cautious
+  - scene_id: preserve-the-setting
+    pov_character: Mara
+    location: Flood-gate inspection platform
+    summary: >-
+      As the tide begins to load the gate, Mara considers resetting the collar to the
+      familiar copied value before the stores face another risk. Davin shows that such
+      a change would erase the very relationship the test needs to observe, and Mara
+      keeps the mechanism untouched despite the cost of waiting.
+    key_events:
+      - Mara weighs a quick reset against leaving the uncertain setting in place until the bounded observation is complete.
+      - Davin records separate baseline values for the fixed scratch and the collar mark, each with its reference and time.
+      - Mara decides not to disturb the collar; the record states that the baseline cannot establish movement under tide pressure.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 4
+    emotional_tone: concerned and restrained
+  - scene_id: limits-on-the-notice
+    pov_character: Mara
+    location: Harbor maintenance office, records table
+    summary: >-
+      Davin turns the protocol into a shared equipment note that names the date, tide
+      interval, references, and limits without identifying anyone's availability. Mara
+      gives the neighbors a clear next step while leaving both the result and any repair
+      decision open.
+    key_events:
+      - Davin's record specifies one before-and-after observation, a fixed datum, a copied mark, and no adjustment during the interval.
+      - Mara removes wording that could imply a cause, fault, standing access, or a future obligation.
+      - The neighbor notice says the test window is authorized for this tide only and that no mechanical conclusion has yet been established.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 4
+    emotional_tone: practical and unresolved
+arc_pushes:
+  - Mara chooses to preserve physical evidence instead of making a confident repair from an ambiguous inherited mark.
+  - Davin records that exact measurements remain uninterpretable without named references and limits.
+  - Mara and Davin arrange one current, purpose-bounded observation without treating it as standing permission.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The different marks are recorded as a physical reference gap, not as evidence of intent.
+  - rule: No villain reveal.
+    how_honored: No person is blamed and the mechanism's cause remains unproven.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: A new authorization names one observation interval and grants no future access or personal obligation.
+  - rule: No Series-ending resolution.
+    how_honored: The local test has not yet established the cause, repair, or any broader practice.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 4
+thematic_reinforcement: A record can support shared action only when it identifies the reference, the interval, and what the observation cannot yet prove.
+conflict_report: null
