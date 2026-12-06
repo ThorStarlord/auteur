@@ -1,0 +1,40 @@
+candidate_id: separate-result-from-duty:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: separate-result-from-duty
+  revision: 1
+  content_hash: sha256:06d488fbb2def13449ae50fe83eaa21beda04685532a7645a45e78721a8ade72
+  path: chapters\11\scenes\separate-result-from-duty.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:aca4915de823116614f294a185dda52565355ce60c260ed0975af79de52dfe3e
+expression_constraints:
+  pov: Davin
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Careful record-making turns the one-tide result into useful evidence
+    while separating it from future personal duty.
+  content_boundaries: []
+content_hash: sha256:d0396316c9b20559d4bbc8b5cf9e7357bb81dc9dbb5e81c1b94723ffa2f5679d
+generated_at: '2026-12-06T19:10:21.682462+00:00'
+accepted_at: '2026-12-06T19:12:00.881123+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

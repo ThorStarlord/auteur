@@ -1,0 +1,40 @@
+candidate_id: post-the-bounded-note:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: draft
+authority: candidate
+source_scene:
+  artifact_id: post-the-bounded-note
+  revision: 1
+  content_hash: sha256:e6bef4bc89dd01cfd3b254f134fbd974ac36476e3e235aa15b0303a4ff5afa6b
+  path: chapters\11\scenes\post-the-bounded-note.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:9c13a89ea978a67881500a77447ec90e1fbe9c0233696be7bbabe975c686331c
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: The shared note offers cautious relief while leaving future performance
+    and any next observer unresolved.
+  content_boundaries: []
+content_hash: sha256:252e321e96a26b02c2a6c481c2810afa2a3ffcc03477ef64fbeb079977ca5fbd
+generated_at: '2026-12-06T19:10:24.990050+00:00'
+accepted_at: null
+accepted_by: null
+accepted_revision: null
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

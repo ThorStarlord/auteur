@@ -1,0 +1,45 @@
+{
+  "candidate_id": "post-the-bounded-note:prose_v002",
+  "artifact_type": "expression_scene_prose",
+  "revision": 2,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "post-the-bounded-note",
+    "revision": 1,
+    "content_hash": "sha256:e6bef4bc89dd01cfd3b254f134fbd974ac36476e3e235aa15b0303a4ff5afa6b",
+    "path": "chapters\\11\\scenes\\post-the-bounded-note.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:53ac93a01c2ded8192892809f700b8355a71ba92b3622e54b4396c20e1372eee"
+  },
+  "expression_constraints": {
+    "pov": "Mara",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "The local record prompts a question about transfer to other gates, but one observation does not establish a shared practice.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:b2d5e5e19fbe1ef201f105f3e21d543e83b6f0a8ad67c22f390e81fade8868d4",
+  "generated_at": "2026-12-06T19:11:35.435875+00:00",
+  "accepted_at": "2026-12-06T19:12:03.809909+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}
