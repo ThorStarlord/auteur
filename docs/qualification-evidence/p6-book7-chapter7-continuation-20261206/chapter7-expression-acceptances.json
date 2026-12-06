@@ -1,0 +1,74 @@
+{
+  "source_head": "1a997b8716599b2cd740e06dacbbce212b9d9485",
+  "acceptances": [
+    {
+      "scene_id": "confirm-the-scope",
+      "argv": [
+        "expression",
+        "accept",
+        "confirm-the-scope:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter7-expression-confirm-the-scope-accept.stdout.txt",
+        "bytes": 1537,
+        "sha256": "38b146ce4ef1f725392e1ab105b2986c2588ed6afd72b914e92d60f53ecb565c"
+      },
+      "stderr": {
+        "path": "chapter7-expression-confirm-the-scope-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "read-the-contact-mark",
+      "argv": [
+        "expression",
+        "accept",
+        "read-the-contact-mark:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter7-expression-read-the-contact-mark-accept.stdout.txt",
+        "bytes": 1562,
+        "sha256": "b0471f43f0bdcefffb0a23e84af2f5bee65e4bd31dc9d215c61d50bd89caca90"
+      },
+      "stderr": {
+        "path": "chapter7-expression-read-the-contact-mark-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "close-the-visit",
+      "argv": [
+        "expression",
+        "accept",
+        "close-the-visit:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter7-expression-close-the-visit-accept.stdout.txt",
+        "bytes": 1526,
+        "sha256": "42d882cf3f6facefd15ad65832380464e8611a26751c56600f7462ece9f10482"
+      },
+      "stderr": {
+        "path": "chapter7-expression-close-the-visit-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

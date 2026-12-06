@@ -1,0 +1,106 @@
+{
+  "source_head": "1a997b8716599b2cd740e06dacbbce212b9d9485",
+  "executor_kind": "host-agent",
+  "provider_called": false,
+  "generations": [
+    {
+      "scene_id": "confirm-the-scope",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/07/scenes/confirm-the-scope.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter7-continuation-20261206\\scene-prose-inputs\\confirm-the-scope.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Begin a single scoped diagnostic visit without widening its authority or touching the gate setting.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/confirm-the-scope.md",
+      "word_count": 235,
+      "stdout": {
+        "path": "chapter7-expression-confirm-the-scope-generate.stdout.txt",
+        "bytes": 30,
+        "sha256": "3c890531c11aa97810b21e1815f9c82c7504334dc18f1792662fe6b08a1d4f2a"
+      },
+      "stderr": {
+        "path": "chapter7-expression-confirm-the-scope-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "read-the-contact-mark",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/07/scenes/read-the-contact-mark.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter7-continuation-20261206\\scene-prose-inputs\\read-the-contact-mark.md",
+        "--pov",
+        "Davin",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Show a measurable contact clue while preserving the difference between observed marks and an established cause.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/read-the-contact-mark.md",
+      "word_count": 232,
+      "stdout": {
+        "path": "chapter7-expression-read-the-contact-mark-generate.stdout.txt",
+        "bytes": 34,
+        "sha256": "4933ebe1b0044e87e6f474cfdacca1f45cf2be2319de8dd4c32d2969c3aa5e77"
+      },
+      "stderr": {
+        "path": "chapter7-expression-read-the-contact-mark-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "close-the-visit",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/07/scenes/close-the-visit.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter7-continuation-20261206\\scene-prose-inputs\\close-the-visit.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Close the visit and share an accurate finding that does not imply diagnosis or renewed access.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/close-the-visit.md",
+      "word_count": 223,
+      "stdout": {
+        "path": "chapter7-expression-close-the-visit-generate.stdout.txt",
+        "bytes": 28,
+        "sha256": "c4952ca3069fedbfe3f834855a5eb445b00a27406ad8f81d66ebbc7ad54d2a9f"
+      },
+      "stderr": {
+        "path": "chapter7-expression-close-the-visit-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

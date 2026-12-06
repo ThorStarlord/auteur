@@ -1,0 +1,100 @@
+scope: chapter
+chapter_index: 7
+chapter_summary: >-
+  Under the one monitored diagnostic visit newly authorized in Chapter 6, Mara and
+  Davin accompany a qualified inspector as she examines the replaceable collar and
+  its attachment without adjusting the gate. The inspection finds a polished edge
+  and a displaced witness line consistent with the measured collar movement, but
+  the marks cannot date the movement or establish its cause. They close the visit
+  with the setting unchanged and prepare a report that separates observation from
+  diagnosis.
+scenes:
+  - scene_id: confirm-the-scope
+    pov_character: Mara
+    location: Harbor flood gate, north service platform
+    summary: >-
+      Before the diagnostic visit begins, Mara reads the one-visit authorization
+      aloud with the inspector and Davin. The inspector confines the work to the
+      collar and attachment and confirms that no loosening, adjustment, or gate
+      operation is permitted.
+    key_events:
+      - Mara identifies the current authorization and its stop condition before access begins.
+      - Davin records the start time and the fixed datum selected for the inspection notes.
+      - The inspector confirms that the gate will remain idle and untouched during the visit.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: guarded about allowing a narrow inspection to become an implied repair
+        after: attentive to the written scope and ready to stop if it expands
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Begins the diagnostic visit within its current scope instead of treating earlier access as standing permission.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: watchful and deliberate
+  - scene_id: read-the-contact-mark
+    pov_character: Davin
+    location: Harbor flood gate, collar attachment
+    summary: >-
+      The inspector finds a polished crescent along one edge of the collar's
+      attachment slot and a witness line displaced from the fixed datum. The
+      pattern is consistent with collar movement but cannot show when it occurred,
+      what produced it, or whether it explains the gate's return to its old stop.
+    key_events:
+      - The inspector photographs and measures the polished edge without loosening a fastener.
+      - Davin records each measurement against the named fixed datum rather than the copied paint mark.
+      - Mara asks whether the marks identify a cause; the inspector limits the answer to what the surface shows.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: concerned that the neighbors will mistake a new mark for a complete explanation
+        after: confident that the report can preserve the measurement and its limit together
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Makes a physical inspection record that names its reference and does not convert a witness mark into a diagnosis.
+        delta_pct: 0
+    estimated_tension: 6
+    emotional_tone: unsettled but precise
+  - scene_id: close-the-visit
+    pov_character: Mara
+    location: Harbor flood gate, north service platform
+    summary: >-
+      Mara and Davin review the inspector's wording before the authorized visit
+      ends. They retain the new contact mark as evidence, leave the gate setting
+      unchanged, and note that any load test or repair would require separate
+      current authorization.
+    key_events:
+      - The report distinguishes the observed polished edge from any claim about its age or cause.
+      - Mara refuses language that presents the collar mark as proof of fault or a completed diagnosis.
+      - Davin records the visit's end and the remaining questions without implying renewed access.
+    character_state_changes: []
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Shares a qualified observation without presenting it as proof or authorization for repair.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: restrained and unresolved
+arc_pushes:
+  - Mara uses the fresh, narrow permission while keeping urgency from widening the inspection or authorizing repair.
+  - Davin records the inspector's contact marks against the fixed datum and keeps measurement separate from diagnosis.
+  - The inspection adds a physical clue but leaves the cause, timing, and safe repair open.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The report describes a contact mark and does not infer who caused it or why.
+  - rule: No villain reveal.
+    how_honored: The inspector's finding remains limited to observable equipment surfaces.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: The one-visit authorization is checked at entry and closed at the end; further work is left to a new request.
+  - rule: No Series-ending resolution.
+    how_honored: The inspection does not establish the collar's cause, repair, or the wider harbor outcome.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access
+  - Series-ending resolution
+estimated_chapter_tension: 5
+thematic_reinforcement: >-
+  A community can act on shared evidence when the reference, permission, and limits
+  travel with each observation.
+conflict_report: null

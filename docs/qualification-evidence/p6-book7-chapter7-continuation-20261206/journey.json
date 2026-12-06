@@ -1,0 +1,299 @@
+{
+  "responsibility": "Continue the disposable Book 7 through Chapter 7 using the accepted Blueprint and actual Chapter, Scene, Expression, and Book owners.",
+  "source": {
+    "repository": "ThorStarlord/auteur",
+    "code_commit": "473f5f3a559b73c2bee615a71f0598af4d4ccb85",
+    "captured_branch_head": "1a997b8716599b2cd740e06dacbbce212b9d9485",
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pull_request": "https://github.com/ThorStarlord/auteur/pull/703"
+  },
+  "project": {
+    "path": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+    "disposable": true,
+    "title": "The Gate at Low Tide",
+    "planned_chapters": 25,
+    "accepted_chapters": 7,
+    "accepted_scenes": {
+      "total": 20,
+      "accepted": 20
+    },
+    "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "python_version": "3.14.5"
+  },
+  "predecessor": "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/journey.json",
+  "plan_continuity": {
+    "command": "auteur plan render blueprint.yaml 7 --project .",
+    "returncode": 0,
+    "captured_at_source_head": "1a997b8716599b2cd740e06dacbbce212b9d9485",
+    "stdout_encoding": "cp1252",
+    "continuity_chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "accepted_prior_chapter_count": 6,
+    "blueprint_written": false,
+    "project_unchanged": true,
+    "evidence": "chapter7-plan-render.stdout.txt"
+  },
+  "chapter7": {
+    "outline": {
+      "path": "book7-project/chapters/07/outline.yaml",
+      "bytes": 5552,
+      "sha256": "b45afc2027124022e17bb9723c15f04fc1b383200787b3f8f92c1b82690d8d32",
+      "artifact_id": "chapter_07",
+      "owner_command": "auteur state accept chapters/07/outline.yaml --type chapter_outline",
+      "lifecycle": "accepted",
+      "authority": "canonical",
+      "freshness": "fresh",
+      "health": "valid",
+      "cartographer_validation": "PASS",
+      "state_check": {
+        "exit_code": 0,
+        "errors": 0,
+        "warnings": 9,
+        "info": 3
+      },
+      "summary": "Under the one monitored diagnostic visit newly authorized in Chapter 6, Mara and Davin accompany a qualified inspector as she examines the replaceable collar and its attachment without adjusting the gate. The inspection finds a polished edge and a displaced witness line consistent with the measured collar movement, but the marks cannot date the movement or establish its cause. They close the visit with the setting unchanged and prepare a report that separates observation from diagnosis."
+    },
+    "authoring": {
+      "outline_source": "host-agent response to the actual rendered Cartographer prompt; no external model call",
+      "scene_count": 3,
+      "accepted_by": "existing State and Expression owners; simulated-author acceptance was delegated",
+      "result": "Within the one-visit authorization from Chapter 6, a qualified inspection records a polished crescent and displaced witness line. The marks are consistent with movement but do not establish timing, cause, or why the gate returns to its old stop; no adjustment occurs."
+    },
+    "scenes": [
+      {
+        "scene_id": "confirm-the-scope",
+        "realization": {
+          "path": "book7-project/chapters/07/scenes/confirm-the-scope.yaml",
+          "bytes": 1480,
+          "sha256": "39c707e21449c6203c9109fe17f1cf76f87ec2353b730ac015f7193cb703159a",
+          "artifact_id": "confirm-the-scope",
+          "artifact_type": "scene_realization",
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "freshness": "fresh",
+          "health": "valid",
+          "content_hash": "sha256:89cca18b854accd7e5835d7987301a5296aa99c34b604f2ba2572778e5e347cc"
+        },
+        "expression": {
+          "path": "book7-project/chapters/07/scenes/confirm-the-scope/prose_v001.md",
+          "bytes": 1360,
+          "sha256": "18c30c1072a48f77116280605824304ccd9a6de2298ddd1913e1876be7439fad",
+          "candidate_id": null,
+          "word_count": 235,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "content_hash": "sha256:b183a0a1d1ffe73a15094683f76942b5e8ca104895ad361d6207e168d1db393e",
+          "validation_findings": [],
+          "executor": {
+            "kind": "host-agent",
+            "provider": null,
+            "model": null
+          }
+        }
+      },
+      {
+        "scene_id": "read-the-contact-mark",
+        "realization": {
+          "path": "book7-project/chapters/07/scenes/read-the-contact-mark.yaml",
+          "bytes": 1699,
+          "sha256": "56d4434ef9d7849538d69c2a68be65dc112a043fb624696c63ef6ec49fb860ca",
+          "artifact_id": "read-the-contact-mark",
+          "artifact_type": "scene_realization",
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "freshness": "fresh",
+          "health": "valid",
+          "content_hash": "sha256:505c87d9bf03f95233d3e4eb755358ebc7e1890dfb193e4a0c03b916cc659902"
+        },
+        "expression": {
+          "path": "book7-project/chapters/07/scenes/read-the-contact-mark/prose_v001.md",
+          "bytes": 1357,
+          "sha256": "0f13659a1b31f44ce70eb481e5bdcc5142499000b692691b972bf52453815617",
+          "candidate_id": null,
+          "word_count": 232,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "content_hash": "sha256:3598aa0a1f49423a1c0a1b313643768730cf9a5c468443e3e4d8f28abb7828ad",
+          "validation_findings": [],
+          "executor": {
+            "kind": "host-agent",
+            "provider": null,
+            "model": null
+          }
+        }
+      },
+      {
+        "scene_id": "close-the-visit",
+        "realization": {
+          "path": "book7-project/chapters/07/scenes/close-the-visit.yaml",
+          "bytes": 1469,
+          "sha256": "17f7cbc43d95d9691bdbfd97d6be8f6343c6f181b9c3b16af0f6d4cf92c4d8bd",
+          "artifact_id": "close-the-visit",
+          "artifact_type": "scene_realization",
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "freshness": "fresh",
+          "health": "valid",
+          "content_hash": "sha256:c9c224cba144e993ed082dbfcf12dd52ba1dd3eb0e072e7ea23d1ec451cd7767"
+        },
+        "expression": {
+          "path": "book7-project/chapters/07/scenes/close-the-visit/prose_v001.md",
+          "bytes": 1325,
+          "sha256": "f6cce14de3f885fb2a3161700b09277f0722430f77af6ea97f15287d93fa6654",
+          "candidate_id": null,
+          "word_count": 223,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "content_hash": "sha256:913f343d154e3e4e47700e5d15b17399a03b3a439a18e617cf4fe9e7a4e5b2b4",
+          "validation_findings": [],
+          "executor": {
+            "kind": "host-agent",
+            "provider": null,
+            "model": null
+          }
+        }
+      }
+    ],
+    "chapter_expression": {
+      "artifact_id": "chapter_07:expression_v001",
+      "lifecycle": "accepted",
+      "authority": "derived",
+      "accepted_by": "delegated-simulated-author",
+      "content_hash": "sha256:dd25c0d9e7a9c5e59c657293f6690d0e46bf8816ee1ae1b31e25daa7ea22e099",
+      "content_file": {
+        "path": "book7-project/chapters/07/expression/chapter_v001.md",
+        "bytes": 4398,
+        "sha256": "c6a360059e644107cb234d0e26d48ab9e1a9d550f8bcf0311ffeccee7c4ed9ce"
+      },
+      "source_order": [
+        "confirm-the-scope",
+        "read-the-contact-mark",
+        "close-the-visit"
+      ],
+      "validation_findings": [],
+      "freshness_at_preaccept_inspection": "fresh",
+      "inspection_evidence": "chapter7-chapter-expression-inspect.stdout.txt",
+      "acceptance_evidence": "chapter7-chapter-expression-accept.stdout.txt"
+    },
+    "book_expression": {
+      "artifact_id": "book_01:expression_v007",
+      "lifecycle": "proposed",
+      "authority": "derived",
+      "freshness": "fresh",
+      "chapter_count": 7,
+      "chapter_ids": [
+        "chapter_01",
+        "chapter_02",
+        "chapter_03",
+        "chapter_04",
+        "chapter_05",
+        "chapter_06",
+        "chapter_07"
+      ],
+      "stale_sources": [],
+      "manuscript_candidate": {
+        "path": "book/expression/book_v007.md",
+        "bytes": 52678,
+        "sha256": "8f912c55433054fa350216eeafb7af73924b19e65076fdf5060f8812c6467977"
+      },
+      "accepted": false,
+      "assembly_complete": false,
+      "evidence": "chapter7-book-expression-inspect.stdout.txt"
+    },
+    "status_projection": {
+      "book": {
+        "expression": "proposed (rev 7)",
+        "manuscript": "candidate (book_v007.md)",
+        "acceptances": 0,
+        "completions": 0,
+        "latest_acceptance": null,
+        "latest_completion": null,
+        "accepted": false,
+        "proposal": {
+          "expression_id": "book_01:expression_v007",
+          "revision": 7,
+          "freshness": "fresh",
+          "manuscript": "book_v007.md"
+        },
+        "publication": {
+          "status": "not_published",
+          "formats": [],
+          "created_at": null
+        }
+      },
+      "stages": {
+        "identity": {
+          "complete": true,
+          "detail": "The Gate at Low Tide"
+        },
+        "structure": {
+          "complete": true,
+          "detail": "0 errors, 9 warnings"
+        },
+        "realization": {
+          "complete": true,
+          "detail": "20 of 20 scenes accepted"
+        },
+        "drafting": {
+          "complete": true,
+          "detail": "7 chapters with content"
+        },
+        "reasoning": {
+          "complete": false,
+          "detail": "not started"
+        },
+        "reconciliation": {
+          "complete": false,
+          "detail": "not_started"
+        },
+        "acceptance": {
+          "complete": false,
+          "detail": "0 acceptances"
+        },
+        "assembly": {
+          "complete": false,
+          "detail": "proposed (rev 7)"
+        },
+        "publishing": {
+          "complete": false,
+          "detail": "not published"
+        }
+      },
+      "evidence": "chapter7-status.stdout.txt"
+    },
+    "workflow_next": {
+      "action": {
+        "label": "Continue with Chapter 8",
+        "command": "auteur plan render blueprint.yaml 8",
+        "authority": "read_only",
+        "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+        "auto_executable": false
+      },
+      "executed": false,
+      "alerts": [],
+      "evidence": "chapter7-workflow-next.stdout.txt"
+    },
+    "project_delta": {
+      "file_count": 227,
+      "changed_or_added_count": 30,
+      "deleted_count": 0,
+      "path": "project-delta.json"
+    }
+  },
+  "evidence_limits": [
+    "This is one host-agent-authored continuation, not independent creative assessment or human UX qualification.",
+    "The Book Expression remains proposed and unaccepted; no reconciliation, completion, export, or Series import occurred.",
+    "The inspection was recorded as story state within the one-visit grant, without an adjustment or definitive cause.",
+    "This does not qualify C9/M5, M6, full application operation, or release readiness; no L3 or release qualification was run."
+  ],
+  "next_responsibility": "Continue Book 7 through Chapter 8 using the accepted whole-story Blueprint and current Chapter, Scene, Expression, and Book owners; then select the next warranted C1-C12 gap."
+}

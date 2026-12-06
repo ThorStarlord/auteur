@@ -1,0 +1,196 @@
+{
+  "artifact_id": "p6-book7-chapter7-project-delta",
+  "algorithm": "sha256",
+  "predecessor_snapshot": "Chapter 3 full project plus Chapter 4, Chapter 5, and Chapter 6 project deltas",
+  "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+  "chapter4_delta": "docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/project-delta.json",
+  "chapter5_delta": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+  "chapter6_delta": "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json",
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_file_count": 227,
+  "reconstructed_predecessor_file_count": 198,
+  "changed_or_added_count": 30,
+  "deleted_since_predecessor": [],
+  "captured_files": [
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_07.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "45c5ce72a7fe32cd8fc78a8fc8a3298f3db748cdaaa6dc6e528bfd02b35da0fa"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/close-the-visit.yaml",
+      "change": "added",
+      "bytes": 1250,
+      "sha256": "90c230eb34e4eaf0b7ae8e156c4996a766973c2b15bc5034f48f041520dcdd03"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/confirm-the-scope.yaml",
+      "change": "added",
+      "bytes": 1252,
+      "sha256": "9cee9da4bf60680cc28f398767ec2770ef3c1c098bc682aed6e47ab233164ec6"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/read-the-contact-mark.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "75bffbab21b8436b111666fc6985753c103397ad6f4254f3ced5afe4acd92811"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_07/000001.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "45c5ce72a7fe32cd8fc78a8fc8a3298f3db748cdaaa6dc6e528bfd02b35da0fa"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/close-the-visit/000001.yaml",
+      "change": "added",
+      "bytes": 1250,
+      "sha256": "90c230eb34e4eaf0b7ae8e156c4996a766973c2b15bc5034f48f041520dcdd03"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/confirm-the-scope/000001.yaml",
+      "change": "added",
+      "bytes": 1252,
+      "sha256": "9cee9da4bf60680cc28f398767ec2770ef3c1c098bc682aed6e47ab233164ec6"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/read-the-contact-mark/000001.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "75bffbab21b8436b111666fc6985753c103397ad6f4254f3ced5afe4acd92811"
+    },
+    {
+      "path": "book7-project/book/expression/book_v007.md",
+      "change": "added",
+      "bytes": 52678,
+      "sha256": "8f912c55433054fa350216eeafb7af73924b19e65076fdf5060f8812c6467977"
+    },
+    {
+      "path": "book7-project/book/expression/book_v007.yaml",
+      "change": "added",
+      "bytes": 1788,
+      "sha256": "3366d25dcffa8c03b1da4ac06c9e7f6536a4038652e7fea142e26ae8d7be9633"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "change": "changed",
+      "bytes": 127,
+      "sha256": "237dcc62f48484bd45c5aceddc27f12a8d310fbe188eeff7407b964df58f496b"
+    },
+    {
+      "path": "book7-project/chapters/07/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 2135,
+      "sha256": "5e3e22ca2ef75279e43e1ade8b1611af8eda6d1505158b5204891b633836968c"
+    },
+    {
+      "path": "book7-project/chapters/07/expression/chapter_v001.md",
+      "change": "added",
+      "bytes": 4398,
+      "sha256": "c6a360059e644107cb234d0e26d48ab9e1a9d550f8bcf0311ffeccee7c4ed9ce"
+    },
+    {
+      "path": "book7-project/chapters/07/expression/chapter_v001.yaml",
+      "change": "added",
+      "bytes": 2135,
+      "sha256": "5e3e22ca2ef75279e43e1ade8b1611af8eda6d1505158b5204891b633836968c"
+    },
+    {
+      "path": "book7-project/chapters/07/outline.yaml",
+      "change": "added",
+      "bytes": 5552,
+      "sha256": "b45afc2027124022e17bb9723c15f04fc1b383200787b3f8f92c1b82690d8d32"
+    },
+    {
+      "path": "book7-project/chapters/07/scenes/close-the-visit.yaml",
+      "change": "added",
+      "bytes": 1469,
+      "sha256": "17f7cbc43d95d9691bdbfd97d6be8f6343c6f181b9c3b16af0f6d4cf92c4d8bd"
+    },
+    {
+      "path": "book7-project/chapters/07/scenes/close-the-visit/accepted.yaml",
+      "change": "added",
+      "bytes": 1266,
+      "sha256": "9bbaa956e02734b1c78094f9cd905100789e7956608d275c265551b93cd6c4b2"
+    },
+    {
+      "path": "book7-project/chapters/07/scenes/close-the-visit/prose_v001.md",
+      "change": "added",
+      "bytes": 1325,
+      "sha256": "f6cce14de3f885fb2a3161700b09277f0722430f77af6ea97f15287d93fa6654"
+    },
+    {
+      "path": "book7-project/chapters/07/scenes/close-the-visit/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1266,
+      "sha256": "9bbaa956e02734b1c78094f9cd905100789e7956608d275c265551b93cd6c4b2"
+    },
+    {
+      "path": "book7-project/chapters/07/scenes/confirm-the-scope.yaml",
+      "change": "added",
+      "bytes": 1480,
+      "sha256": "39c707e21449c6203c9109fe17f1cf76f87ec2353b730ac015f7193cb703159a"
+    },
+    {
+      "path": "book7-project/chapters/07/scenes/confirm-the-scope/accepted.yaml",
+      "change": "added",
+      "bytes": 1277,
+      "sha256": "580557804a40bbf4db337c67e21f5d477fcb878fcceb7c7bb9522facbe5f267f"
+    },
+    {
+      "path": "book7-project/chapters/07/scenes/confirm-the-scope/prose_v001.md",
+      "change": "added",
+      "bytes": 1360,
+      "sha256": "18c30c1072a48f77116280605824304ccd9a6de2298ddd1913e1876be7439fad"
+    },
+    {
+      "path": "book7-project/chapters/07/scenes/confirm-the-scope/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1277,
+      "sha256": "580557804a40bbf4db337c67e21f5d477fcb878fcceb7c7bb9522facbe5f267f"
+    },
+    {
+      "path": "book7-project/chapters/07/scenes/read-the-contact-mark.yaml",
+      "change": "added",
+      "bytes": 1699,
+      "sha256": "56d4434ef9d7849538d69c2a68be65dc112a043fb624696c63ef6ec49fb860ca"
+    },
+    {
+      "path": "book7-project/chapters/07/scenes/read-the-contact-mark/accepted.yaml",
+      "change": "added",
+      "bytes": 1302,
+      "sha256": "d87129cba23c779db8e1c632f19b5f371beec90e521d5b1b0221ed58f299cf08"
+    },
+    {
+      "path": "book7-project/chapters/07/scenes/read-the-contact-mark/prose_v001.md",
+      "change": "added",
+      "bytes": 1357,
+      "sha256": "0f13659a1b31f44ce70eb481e5bdcc5142499000b692691b972bf52453815617"
+    },
+    {
+      "path": "book7-project/chapters/07/scenes/read-the-contact-mark/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1302,
+      "sha256": "d87129cba23c779db8e1c632f19b5f371beec90e521d5b1b0221ed58f299cf08"
+    },
+    {
+      "path": "book7-project/working/host-agent/chapter-07/close-the-visit.txt",
+      "change": "added",
+      "bytes": 1325,
+      "sha256": "f6cce14de3f885fb2a3161700b09277f0722430f77af6ea97f15287d93fa6654"
+    },
+    {
+      "path": "book7-project/working/host-agent/chapter-07/confirm-the-scope.txt",
+      "change": "added",
+      "bytes": 1360,
+      "sha256": "18c30c1072a48f77116280605824304ccd9a6de2298ddd1913e1876be7439fad"
+    },
+    {
+      "path": "book7-project/working/host-agent/chapter-07/read-the-contact-mark.txt",
+      "change": "added",
+      "bytes": 1357,
+      "sha256": "0f13659a1b31f44ce70eb481e5bdcc5142499000b692691b972bf52453815617"
+    }
+  ]
+}
