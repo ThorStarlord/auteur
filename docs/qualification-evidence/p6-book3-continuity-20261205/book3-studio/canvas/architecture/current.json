@@ -1,0 +1,372 @@
+{
+  "request_sha256": "ff05acc2ee765ed7cf0b99fb31681839f665d392d85a70169f4020ec789965c8",
+  "source_sha256": "16eb845ec66cfcb52b6f22b162accb109b9b9ff9ea09cac109972ca35781e839",
+  "candidate": {
+    "schema_version": 2,
+    "summary": "A fair, intimate rota mystery follows Inez from a visible missing shift through a bounded record inquiry to recognition that public absence can protect a resident?s choice. Ren?s witness role remains voluntary. Curiosity advances through unease, investigation and recognition, with tenderness supported by the preservation of privacy. The mechanism resolves who changed the entry without deciding the resident?s private reason or the rota?s future after repairs.",
+    "nodes": [
+      {
+        "id": "genre_mystery",
+        "title": "Fair local mystery",
+        "category": "genre",
+        "summary": "A bounded question about a missing volunteer shift is resolved through evidence available before the explanation; consensual care is not cast as villainy.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "reader_curiosity",
+        "title": "Curiosity into recognition",
+        "category": "reader_experience",
+        "summary": "Unease at a confirmed shift disappearing becomes investigation of the edit, then recognition of a resident-controlled privacy choice, with tenderness rather than accusation.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "engine_shift_inquiry",
+        "title": "Trace the rota edit",
+        "category": "engine",
+        "summary": "A confirmed volunteer shift vanishes before lift repair. Inez follows the edit through fair, visible evidence without treating a missing name as proof of a withdrawn offer or inviting private reasons into public view.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "engine_public_boundary",
+        "title": "Keep absence legible",
+        "category": "engine",
+        "summary": "The rota can identify an uncovered interval while keeping the resident?s reason private; whether the board can do this cleanly remains an author question.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "thread_inez_inquiry",
+        "title": "Inez investigates without accusation",
+        "category": "thread",
+        "summary": "Inez traces who changed the rota entry and establishes the resident?s choice before the resident explains it, preserving the distinction between a public record and private motive. Exact clue sequence remains open.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "thread_ren_role",
+        "title": "Ren chooses his witness role",
+        "category": "thread",
+        "summary": "Ren may help verify the record only within a role he freely chooses; cooperation does not make him the resident?s proxy voice.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "trope_fair_clue",
+        "title": "Fair clue trail",
+        "category": "trope",
+        "summary": "The changed entry leaves a discoverable trail shown before explanation, while evidence identifies the edit without exposing the resident?s private reason.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "structure_open_interval",
+        "title": "Visible interval, private reason",
+        "category": "structure",
+        "summary": "A schedule marks the lift-repair interval that needs coverage without naming a resident or publishing why an offer changed.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "theme_consent_without_surveillance",
+        "title": "Care without surveillance",
+        "category": "theme",
+        "summary": "Useful coordination does not require public access to a resident?s motive; an offer and the visibility of its giver remain separately controlled.",
+        "scope": "whole_story",
+        "parent_id": null
+      }
+    ],
+    "links": [
+      {
+        "id": "link_gap_curiosity",
+        "source": "engine_shift_inquiry",
+        "target": "reader_curiosity",
+        "function": "The unexplained disappearance produces unease and a fair question before a person is blamed."
+      },
+      {
+        "id": "link_mystery_engine",
+        "source": "genre_mystery",
+        "target": "engine_shift_inquiry",
+        "function": "The governing mystery organizes evidence around who changed a confirmed shift and why the public record differs."
+      },
+      {
+        "id": "link_inez_evidence",
+        "source": "thread_inez_inquiry",
+        "target": "trope_fair_clue",
+        "function": "Inez?s inquiry makes the edit discoverable before its explanation without relying on a last-minute reveal."
+      },
+      {
+        "id": "link_boundary_structure",
+        "source": "engine_public_boundary",
+        "target": "structure_open_interval",
+        "function": "The scheduling mechanism separates an uncovered interval from a resident?s name and reason."
+      },
+      {
+        "id": "link_ren_boundary",
+        "source": "thread_ren_role",
+        "target": "thread_inez_inquiry",
+        "function": "Ren can verify a record within a role he chooses; this limits how Inez obtains help and prevents proxy speech."
+      },
+      {
+        "id": "link_theme_boundary",
+        "source": "structure_open_interval",
+        "target": "theme_consent_without_surveillance",
+        "function": "Keeping the interval legible without the private reason makes consent practical rather than merely a stated value."
+      }
+    ],
+    "phases": [
+      {
+        "id": "phase_discrepancy",
+        "title": "The shift disappears",
+        "order": 0,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "genre_mystery",
+            "basic_emotions": [],
+            "trope_functions": [],
+            "structural_function": "Establish a confirmed shift and its absence as a fair, bounded puzzle."
+          }
+        ],
+        "reader_experience": "Unease and curiosity; a visible gap invites inquiry without identifying a culprit.",
+        "aesthetic": null,
+        "narrative_function": "Establish the lift-repair need, the confirmed shift, and the changed rota entry without exposing a private motive.",
+        "transition": null,
+        "parallel_with": []
+      },
+      {
+        "id": "phase_trace",
+        "title": "Trace the edit",
+        "order": 1,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "genre_mystery",
+            "basic_emotions": [],
+            "trope_functions": [
+              "The rota discrepancy leads to evidence about the edit before explanation."
+            ],
+            "structural_function": "Let Inez test the record and Ren?s voluntarily bounded witness role while keeping competing explanations open until evidence narrows them."
+          }
+        ],
+        "reader_experience": "Investigation with tenderness; evidence narrows the question without making helpful neighbors suspicious by default.",
+        "aesthetic": null,
+        "narrative_function": "Make the edit traceable before the resident speaks; exact clues and the timing of her explanation remain unresolved.",
+        "transition": null,
+        "parallel_with": []
+      },
+      {
+        "id": "phase_recognition",
+        "title": "Recognize the choice",
+        "order": 2,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "genre_mystery",
+            "basic_emotions": [],
+            "trope_functions": [],
+            "structural_function": "Resolve the local question as the resident?s choice to remove her name from public view, not as withdrawal of her offer or an act of sabotage."
+          }
+        ],
+        "reader_experience": "Recognition and tenderness without a claim to the resident?s private reason.",
+        "aesthetic": null,
+        "narrative_function": "Pay off who changed the entry and preserve the resident?s control of any explanation; leave the post-repair practice and Ren?s lasting role for author choice.",
+        "transition": null,
+        "parallel_with": []
+      }
+    ],
+    "open_questions": [
+      "Did the volunteer remove the shift herself, and what evidence can establish that before she speaks?",
+      "Can Inez keep the open interval visible while leaving the resident's reason private?",
+      "What role does Ren want after the building begins relying on him as a witness?",
+      "Will the neighbors maintain the opt-in rota after the lift repair ends?"
+    ],
+    "open_question_ids": [
+      "q-shift-owner",
+      "q-interval-privacy",
+      "q-ren-witness-role",
+      "q-rota-after-repair"
+    ],
+    "opportunities": [],
+    "interpretations": [],
+    "emotion_targets": [],
+    "complex_emotions": [],
+    "genre_contracts": [
+      {
+        "genre_node_id": "genre_mystery",
+        "role": "governing",
+        "emotion_target_ids": [],
+        "complex_emotion_ids": [],
+        "trope_functions": [
+          "A visible rota discrepancy opens a fair investigation whose evidence precedes explanation."
+        ],
+        "trope_function_refs": [
+          {
+            "function_index": 0,
+            "trope_node_id": "trope_fair_clue"
+          }
+        ],
+        "narrative_engine": "A confirmed volunteer shift disappears from the lift-repair rota; Inez traces the edit through evidence without converting absence into blame.",
+        "structural_pattern": "visible discrepancy -> evidence-led tracing -> recognition of a resident-controlled public choice; private motive and post-repair continuation stay open",
+        "aesthetic_strategies": [
+          "Ordinary record details carry the clue work.",
+          "Tenderness comes from respecting the boundary around private reasons."
+        ],
+        "payoff_expectations": [
+          "The reader can understand who changed the entry before the explanation.",
+          "The local puzzle resolves without making consensual help villainous."
+        ]
+      }
+    ],
+    "genre_interactions": []
+  },
+  "governing_objective": {
+    "authority": "author_expressed",
+    "story_vision": "Disposable simulated-author directive: develop the already accepted Rooms in Common Book 3 Direction, The Open Shift. Preserve its mystery: a confirmed volunteer shift disappears from the lift-repair rota; Inez traces who changed the edit and learns a resident chose to remove her name from public view without withdrawing the offer to help. Keep the resident in control of whether her offer is public and her private reason undisclosed without permission. Ren may verify a record only within a role he freely chooses; he is not a proxy for a neighbor. Resolve the local mystery through fair clues shown before the explanation. Keep the four accepted Book 3 author questions unresolved: who removed the shift and what evidence establishes it before the resident speaks; how to keep the open interval visible without the resident?s reason; what witness role Ren wants; and whether the opt-in rota continues after repairs. Do not repeat the earlier key or altered-date mysteries, carry prior key permissions into volunteering, or change the accepted Book 3 Direction. Promise curiosity through unease, investigation, and recognition with tenderness, in an intimate short mystery.",
+    "instruction": null,
+    "note": "The author's expressed creative objective for this working proposal. It is not accepted Story Identity, and the candidate summary is an interpretation of it rather than the objective itself."
+  },
+  "premise_status": {
+    "authority": "working_architecture_not_canon",
+    "author_expressed": {
+      "source": "story_vision_and_author_named_emotion_targets",
+      "emotion_targets": [],
+      "note": "A source-origin claim only: the author's own text names this emotion. It is not acceptance of the agent's elaboration."
+    },
+    "accepted": {
+      "source": "accepted_story_identity",
+      "commitments": {
+        "central_engine": {
+          "change": "Inez moves from treating privacy as silence to making care visible through consent and clear shared rules.",
+          "conflict": "Solving the key mystery requires Inez to ask direct questions without turning private help into public suspicion.",
+          "resistance": "Neighbors protected one another with informal access, so every clue exposes a confidence someone expected her to keep.",
+          "stakes": "A careless accusation could break trust in the building, while silence could leave residents unable to agree on safe access.",
+          "want": "Inez wants to discover who returned the old brass key and why it appeared now."
+        },
+        "target_experience": {
+          "avoid": [
+            "easy accusation"
+          ],
+          "avoided_experiences": [
+            "easy accusation"
+          ],
+          "primary": "curiosity",
+          "primary_emotional_promise": "curiosity",
+          "progression": "unease -> suspicion -> recognition",
+          "secondary": [
+            "tenderness"
+          ],
+          "secondary_palette": [
+            "tenderness"
+          ]
+        },
+        "story_type": {
+          "genre": "mystery",
+          "length_class": "short_story",
+          "medium": "short_story",
+          "mode": "intimate",
+          "subgenres": [],
+          "target_audience": "adult"
+        },
+        "hard_constraints": [
+          "The key owner and destination must be deducible from clues shown before the reveal.",
+          "No neighbor is treated as a villain for giving or receiving consensual help."
+        ],
+        "not_this": [
+          "A crime thriller",
+          "A reveal based on a last-minute culprit"
+        ]
+      }
+    },
+    "provisional_agent_interpretation": {
+      "summary": true,
+      "nodes": [
+        "engine_public_boundary",
+        "engine_shift_inquiry",
+        "genre_mystery",
+        "reader_curiosity",
+        "structure_open_interval",
+        "theme_consent_without_surveillance",
+        "thread_inez_inquiry",
+        "thread_ren_role",
+        "trope_fair_clue"
+      ],
+      "links": [
+        "link_boundary_structure",
+        "link_gap_curiosity",
+        "link_inez_evidence",
+        "link_mystery_engine",
+        "link_ren_boundary",
+        "link_theme_boundary"
+      ],
+      "note": "Every node, link and the summary are noncanonical working material proposed by the agent."
+    },
+    "unresolved": {
+      "open_questions": [
+        "Did the volunteer remove the shift herself, and what evidence can establish that before she speaks?",
+        "Can Inez keep the open interval visible while leaving the resident's reason private?",
+        "What role does Ren want after the building begins relying on him as a witness?",
+        "Will the neighbors maintain the opt-in rota after the lift repair ends?"
+      ]
+    }
+  },
+  "working_interpretations": {
+    "authority": "agent_interpretation",
+    "count": 0,
+    "items": [],
+    "requires_author_decision": [],
+    "note": "Consequential readings the agent is using while proposing this architecture. They are recommendations, not author-established commitments, and none becomes canon without the existing acceptance path."
+  },
+  "author_emotion_grounding": [],
+  "question_changes": {
+    "identity_introduced": true,
+    "questions": [
+      {
+        "id": "q-shift-owner",
+        "index": 0,
+        "text": "Did the volunteer remove the shift herself, and what evidence can establish that before she speaks?",
+        "status": "introduced"
+      },
+      {
+        "id": "q-interval-privacy",
+        "index": 1,
+        "text": "Can Inez keep the open interval visible while leaving the resident's reason private?",
+        "status": "introduced"
+      },
+      {
+        "id": "q-ren-witness-role",
+        "index": 2,
+        "text": "What role does Ren want after the building begins relying on him as a witness?",
+        "status": "introduced"
+      },
+      {
+        "id": "q-rota-after-repair",
+        "index": 3,
+        "text": "Will the neighbors maintain the opt-in rota after the lift repair ends?",
+        "status": "introduced"
+      }
+    ],
+    "removed": []
+  },
+  "design_guidance_sha256": "51111d34211382831d8e13d52c11193d844a3b1f49bb4b338d807981e1726b44"
+}

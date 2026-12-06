@@ -1,0 +1,33 @@
+artifact_type: book_reconciliation_acceptance
+acceptance_id: book_acceptance_ca8bcd6527257c845742d8a8efc620b8
+authority: decision
+lifecycle: decided
+source_comparison_id: book_comparison_ea5fab15aecdcfce3a26ff12be8b6c88
+source_recomposition_id: book_recomposition_book_publication_902853e6c830fe9d
+accepted_book_expression_id: book_01:accepted_v004
+accepted_book_revision: 4
+previous_book_expression_id: book_01:accepted_v003
+previous_book_revision: 3
+accepted_chapter_sources:
+- chapter_id: chapter_01
+  pointer_id: chapter_01:expression_v001
+  revision: 1
+- chapter_id: chapter_02
+  pointer_id: chapter_02:expression_v004
+  revision: 4
+accepted_book_owned_sources:
+- owned_kind: title
+  target_id: book_01
+  pointer_id: book_pointer_title_87aa5a1a62206b6c
+  revision: 1
+reason: Simulated-author acceptance after exact comparison of the preserved title,
+  both accepted Chapters, order, and separator.
+accepted_at: '2026-12-05T21:12:29.513611+00:00'
+pointer_transition:
+  previous_pointer_id: accepted_book_pointer_9e5e5965d329c8e0
+  current_pointer_id: accepted_book_pointer_e7cfbd065e019b3f
+  previous_pointer_target: 3
+  current_pointer_target: 4
+transformation:
+  id: expression.accept_recomposed_book
+  version: 1

@@ -21,7 +21,9 @@ from auteur.host_agent import (
     write_host_agent_request,
     write_host_agent_response,
 )
+from auteur.expression.composition import ChapterExpressionStore
 from auteur.project import Project, resolve_chapter_directory
+from auteur.provenance import ArtifactStore, Lifecycle
 
 from .continuation import build_contextual_chapter_plan
 
@@ -104,7 +106,48 @@ def _load_outline(root: Path, chapter_index: int) -> dict[str, Any]:
     existing = value.get("chapter_index")
     if existing is not None and existing != chapter_index:
         raise ValueError("Chapter outline belongs to a different Chapter")
-    return {**value, "scope": value.get("scope", "chapter"), "chapter_index": chapter_index}
+    scenes = value.get("scenes", [])
+    if not isinstance(scenes, list):
+        raise ValueError(f"Chapter {chapter_index} outline scenes must be a list")
+    resolved_scenes: list[dict[str, Any]] = []
+    artifact_store = ArtifactStore(root)
+    expected_chapter_id = ChapterExpressionStore(root).chapter_id(chapter_index)
+    chapter_dir = _chapter_dir(root, chapter_index)
+    for scene in scenes:
+        if isinstance(scene, dict):
+            resolved_scenes.append(scene)
+            continue
+        if not isinstance(scene, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", scene):
+            raise ValueError(f"Chapter {chapter_index} outline contains an invalid Scene reference")
+        scene_path = chapter_dir / "scenes" / f"{scene}.yaml"
+        if scene_path.is_symlink() or not scene_path.resolve().is_relative_to(root.resolve()):
+            raise ValueError(f"Chapter {chapter_index} Scene references must stay inside the project")
+        if not scene_path.is_file():
+            raise FileNotFoundError(f"Chapter {chapter_index} outline references missing Scene {scene}")
+        metadata = artifact_store.status(scene_path, "scene_realization")
+        if (
+            metadata.artifact_type != "scene_realization"
+            or metadata.lifecycle is not Lifecycle.ACCEPTED
+            or metadata.health != "valid"
+            or metadata.freshness != "fresh"
+            or metadata.content_hash != artifact_store.content_hash(scene_path)
+        ):
+            raise ValueError(f"Chapter {chapter_index} outline reference {scene} is not an accepted Scene")
+        scene_data = yaml.safe_load(scene_path.read_text(encoding="utf-8"))
+        if not isinstance(scene_data, dict) or scene_data.get("id") != scene:
+            raise ValueError(f"Chapter {chapter_index} outline reference {scene} has invalid Scene data")
+        if scene_data.get("chapter_id") != expected_chapter_id:
+            raise ValueError(
+                f"Chapter {chapter_index} outline reference {scene} belongs to "
+                f"{scene_data.get('chapter_id')!r}, not {expected_chapter_id!r}"
+            )
+        resolved_scenes.append(scene_data)
+    return {
+        **value,
+        "scenes": resolved_scenes,
+        "scope": value.get("scope", "chapter"),
+        "chapter_index": chapter_index,
+    }
 
 
 def _revision_source(

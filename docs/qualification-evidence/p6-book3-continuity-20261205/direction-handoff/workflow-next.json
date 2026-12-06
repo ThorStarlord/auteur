@@ -1,0 +1,14 @@
+﻿{
+  "action": "WorkflowAction(label='Inspect Book 3 working architecture', command='auteur series working-book show C:/Users/Admin/AppData/Local/Temp/auteur-p6-book3-direction-handoff-20261205 --canvas rooms-in-common-book3 --book 3', authority=<AuthorityLevel.READ_ONLY: 'read_only'>, description='Resume or inspect the existing noncanonical Working Book for Book 3. This is read-only and does not accept or change story canon.', auto_executable=False)",
+  "executed": false,
+  "alerts": [
+    "12 decision(s) have lifecycle gaps"
+  ],
+  "action_details": {
+    "label": "Inspect Book 3 working architecture",
+    "command": "auteur series working-book show C:/Users/Admin/AppData/Local/Temp/auteur-p6-book3-direction-handoff-20261205 --canvas rooms-in-common-book3 --book 3",
+    "authority": "read_only",
+    "description": "Resume or inspect the existing noncanonical Working Book for Book 3. This is read-only and does not accept or change story canon.",
+    "auto_executable": false
+  }
+}

@@ -1,0 +1,49 @@
+artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+bundle_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+candidate_id: rooms-in-common-book-2-accepted-outcome
+book_number: 2
+transitions:
+- transition_id: mrs-bell-date-is-reminder
+  subject: Mrs. Bell
+  attribute: second date on the key request
+  before: null
+  after: Penciled a second date as a private reminder to ask about the request, not
+    as renewal or authority to hold a key.
+  explanation: Inez sees that the date sits in the margin outside the resident's named
+    interval. Mrs. Bell says she meant to remind herself to ask, not to extend anyone's
+    access.
+- transition_id: resident-chooses-fresh-interval
+  subject: unnamed recovering resident
+  attribute: requested key access interval
+  before: Requests key custody for one week during surgery recovery; the request names
+    the person and return date.
+  after: When asked privately, chooses one new one-week interval and its return date;
+    the choice is recorded at the resident's direction.
+  explanation: Inez follows the Book 2 Focus choice and asks privately; the resident
+    explicitly chooses a fresh bounded interval.
+- transition_id: request-practice-adds-private-renewal
+  subject: Inez Vale and the building
+  attribute: practice for future key requests
+  before: Inez asks for who, why, and until when in a register kept with the caretaker;
+    the resident may change the answer.
+  after: The end date prompts a private conversation; only the resident's updated
+    choice changes the interval, and another person's reminder is not permission.
+  explanation: The altered date tests the practice introduced in Book 1; Inez clarifies
+    how the process handles a changed need without exposing private details.
+- transition_id: ren-remains-witness-not-keyholder
+  subject: Ren Ito
+  attribute: role in the new request practice
+  before: He signs as a witness, not as a keyholder.
+  after: Remains a witness, not a keyholder; helps Inez check the date only after
+    she asks and does not speak for the resident.
+  explanation: The earlier witness role carries into Book 2 as a bounded collaboration
+    with Inez, while the affected resident keeps control of the choice.
+- transition_id: inez-ren-check-date-together
+  subject: Inez Vale and Ren Ito
+  attribute: coordination around key requests
+  before: null
+  after: Inez asks Ren for a second look at the date; Ren helps inspect the record
+    and waits for the resident's answer.
+  explanation: Their work becomes more trusting after Book 1's uneasy repair, while
+    Ren remains outside the resident's permission decision.
+resolved_commitment_ids: []

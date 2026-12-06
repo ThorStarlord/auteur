@@ -1,0 +1,12 @@
+{
+  "project_copy": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p6-book3-direction-handoff-20261205",
+  "unchanged_across_working_book_completion": true,
+  "files": {
+    "story_identity.yaml": "8ec6047dd6965eba9ddc54cebf6f623ef80cd8be58d989e2451c09d370ea4c25",
+    ".auteur/series/vertical-slice/accepted/series-direction.yaml": "b4b0f9ce18eaff78096c0ebe2ac265cbf217947ff145956e6e80cd38d18939fa",
+    ".auteur/series/vertical-slice/accepted/book-3-direction.yaml": "3d837694fbbd3d57b392e9ff45860d53102072fed1f27da7b41123b446509734",
+    ".auteur/series/vertical-slice/accepted/realization/realization-bundle-rooms-in-common-book-1-accepted-outcome-v2.yaml": "f6e2873c682b940287f5e03d89784afe70ba5bd85f5cc7dd8a903b9518a17b8d",
+    ".auteur/series/vertical-slice/accepted/realization/realization-bundle-rooms-in-common-book-2-accepted-outcome.yaml": "d2b6aed5e32b1fefea103d4ca129f8930a8f98ecc01f8269cf41787c6d44b0b5"
+  },
+  "comparison_note": "Pre/post hashes compared in the owner-completion process; all were equal. The accepted Book 3 direction and accepted Series direction remain read-only inputs."
+}

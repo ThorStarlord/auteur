@@ -1,0 +1,39 @@
+candidate_id: unchanged-coverage:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: unchanged-coverage
+  revision: 1
+  content_hash: sha256:d9066c6b86ff68d2ecd4faedd6760c4c97ed87d2149f171905cba71d71232079
+  path: chapters\01\scenes\unchanged-coverage.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:e66cdc34209cd32c90f904d47f7bbf3d128a624a31ef55da7983250911a4c2f3
+generated_at: '2026-12-06T03:11:10.976802+00:00'
+accepted_at: '2026-12-06T03:11:12.673782+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

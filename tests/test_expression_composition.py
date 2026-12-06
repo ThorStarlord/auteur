@@ -43,6 +43,27 @@ def test_three_accepted_scene_expressions_compose_with_markers_and_section_map(t
     assert {scene: scene.read_text(encoding="utf-8") for scene in scenes} == before
 
 
+def test_chapter_composition_reads_cartographer_scene_id_fields(tmp_path: Path) -> None:
+    project, _, outline = make_project(tmp_path)
+    data = yaml.safe_load(outline.read_text(encoding="utf-8"))
+    data["chapter_index"] = 7
+    data["chapter_summary"] = "Resolve the archive question."
+    data["scenes"] = [
+        {"scene_id": scene_id, "summary": f"Outline for {scene_id}."}
+        for scene_id in ("scene_07_02", "scene_07_01", "scene_07_03")
+    ]
+    write_yaml(outline, data)
+    ArtifactStore(project).accept(outline, "chapter_outline")
+
+    assembly = ChapterExpressionStore(project).compose("07")
+
+    assert [item["scene_id"] for item in assembly.source_scenes] == [
+        "scene_07_02",
+        "scene_07_01",
+        "scene_07_03",
+    ]
+
+
 def test_mixed_scene_expression_revisions_are_valid(tmp_path: Path) -> None:
     project, scenes, _ = make_project(tmp_path)
     expressions = ExpressionStore(project)

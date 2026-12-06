@@ -165,6 +165,7 @@ def test_develop_review_apply_and_return_changes_only_the_working_book(browser, 
     outside = outside_book(project)
     page, log = open_atelier(browser, base)
     open_book(page)
+    assert "No explicit Series planning intent was recorded for this Book" in page.evaluate(FOLIO)
     before = page.evaluate(SNAP)
     develop(page)
     folio = page.evaluate(FOLIO)
@@ -209,6 +210,89 @@ def test_develop_review_apply_and_return_changes_only_the_working_book(browser, 
                              f"beginner/studio/canvases/{CANVAS}/books/24/apply"]
     assert not log["errors"]
     assert current(project)["revision_number"] == 1 and outside_book(project) == outside
+
+
+def test_current_series_history_packet_is_visible_with_relevance_and_exact_sources(browser, served):
+    project, base = served()
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    history = {
+        "state": "current",
+        "planning_intent": {"intent": "Carry the resident's fresh interval into the next Book."},
+        "accepted_facts": [{
+            "ref": {"artifact_id": "outcome-book-2", "revision": 1, "fact_id": "resident-chooses-interval"},
+            "summary": "The resident chooses one fresh week and a return date.",
+            "why_matters_now": "Book 3 planning explicitly references this accepted fact, so it matters now.",
+            "disposition": "active",
+            "is_current_constraint": True,
+        }],
+        "accepted_sources": [{
+            "artifact_id": "outcome-book-2", "revision": 1,
+            "lifecycle": "accepted", "content_hash": "sha256:abc123",
+        }],
+    }
+    accepted_direction = {
+        "state": "accepted",
+        "authority": "accepted_book_direction_read_only",
+        "artifact_id": "book-24-direction",
+        "proposal_id": "direction-proposal",
+        "revision": 2,
+        "lifecycle": "accepted",
+        "content_hash": "sha256:def456",
+        "accepted_series_direction": {
+            "artifact_id": "series-direction", "revision": 3, "content_hash": "sha256:series123",
+        },
+        "freshness": "current",
+        "direction": {
+            "identity": {
+                "title": "The Open Shift",
+                "core_answer": "A resident changes the repair rota without withdrawing her offer to help.",
+                "central_engine": {
+                    "want": "Inez wants to find who removed the shift.",
+                    "resistance": "The repair team protects private choices.",
+                    "conflict": "Public coordination risks exposing the resident.",
+                    "stakes": "The repair may lose trust and access.",
+                    "change": "Inez learns to coordinate without making consent public.",
+                },
+            },
+            "series_commitment_ids": ["repair-with-consent"],
+        },
+    }
+
+    def with_history(route):
+        response = route.fetch()
+        payload = response.json()
+        payload["accepted_series_history"] = history
+        payload["accepted_book_direction"] = accepted_direction
+        route.fulfill(response=response, json=payload)
+
+    page.route("**/books/24", with_history)
+    try:
+        page.goto(f"{base}/studio.html?canvas={CANVAS}&atelier", wait_until="networkidle")
+        page.wait_for_selector("#studio-atelier .atl-star", state="attached", timeout=20000)
+        page.evaluate(CLICK, LEDGER)
+        page.wait_for_function("document.querySelector('#studio-atelier .atl-series .atl-series-status')", timeout=10000)
+        page.locator(q("series-open:24")).click()
+        page.wait_for_function(f"({SNAP}).series.status === 'ready'", timeout=10000)
+        page.wait_for_selector('#studio-atelier [aria-label="Accepted Book Direction for Book 24"]', timeout=10000)
+        page.wait_for_function(
+            "document.querySelector('#studio-atelier .atl-folio').innerText.includes('Carry the resident\\'s fresh interval')",
+            timeout=10000,
+        )
+        folio = page.locator("#studio-atelier .atl-folio").inner_text()
+        assert "The resident chooses one fresh week and a return date." in folio
+        assert "Book 3 planning explicitly references this accepted fact" in folio
+        page.locator('#studio-atelier [aria-label="Accepted Series history for Book 24"] summary').click()
+        assert "outcome-book-2 @ revision 1" in page.locator("#studio-atelier .atl-folio").inner_text()
+        folio = page.locator("#studio-atelier .atl-folio").inner_text()
+        direction_text = page.locator('#studio-atelier [aria-label="Accepted Book Direction for Book 24"]').inner_text()
+        assert "The Open Shift" in direction_text and "A resident changes the repair rota" in direction_text
+        assert "book-24-direction @ revision 2" in direction_text
+        assert "does not accept or overwrite this Project’s Story Identity" in direction_text
+        assert not errors
+    finally:
+        page.close()
 
 
 def test_a_blocked_review_offers_no_apply_and_prepares_again_with_the_wider_scope(browser, served):

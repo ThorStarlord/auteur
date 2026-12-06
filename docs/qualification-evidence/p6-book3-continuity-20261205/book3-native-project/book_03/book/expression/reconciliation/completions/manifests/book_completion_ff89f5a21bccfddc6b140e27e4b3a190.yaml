@@ -1,0 +1,11 @@
+artifact_type: book_completion_transaction_manifest
+completion_id: book_completion_ff89f5a21bccfddc6b140e27e4b3a190
+source_acceptance_id: book_acceptance_548b67285bb15121c7d2e42ee805ce8f
+staged_artifacts:
+- completion_record.yaml
+targets:
+  completion_record: C:\Users\Admin\AppData\Local\Temp\auteur-p6-book3-native-handoff-20261205-run2\book_03\book\expression\reconciliation\completions\book_completion_ff89f5a21bccfddc6b140e27e4b3a190.yaml
+  manifest: C:\Users\Admin\AppData\Local\Temp\auteur-p6-book3-native-handoff-20261205-run2\book_03\book\expression\reconciliation\completions\manifests\book_completion_ff89f5a21bccfddc6b140e27e4b3a190.yaml
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

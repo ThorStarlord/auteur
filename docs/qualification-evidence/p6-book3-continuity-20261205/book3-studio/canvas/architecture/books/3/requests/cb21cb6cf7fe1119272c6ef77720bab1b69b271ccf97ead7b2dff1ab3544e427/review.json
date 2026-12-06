@@ -1,0 +1,714 @@
+{
+  "authority": "working_revision_review_not_acceptance",
+  "request_sha256": "cb21cb6cf7fe1119272c6ef77720bab1b69b271ccf97ead7b2dff1ab3544e427",
+  "book_number": 3,
+  "baseline": {
+    "request_sha256": "ef773eb2359d28d69edc6e244e4e2d1963492f854a29b4d84528ee24cabfe6d6",
+    "content_sha256": "9b3279c8e10aa3bf6ae6cd8ab207c6cafcb4c1baf4e155800c54f9c6a8b91516",
+    "revision_number": 0
+  },
+  "revision_number": 1,
+  "mode": "holistic",
+  "instruction": "Make the prior Inez?Ren collaboration materially change Book 3: distinguish Inez?s inquiry trajectory from Ren?s voluntary witness-role trajectory, and show how the accepted Book 2 date-check fact becomes public reliance that they must renegotiate. Keep the resident?s separate fresh key interval bounded to key access. Preserve all four open author decisions; do not add scenes, choose Ren?s final role, or decide whether the rota continues after repair.",
+  "permitted_ids": null,
+  "changes": {
+    "added": [
+      {
+        "id": "edge-mutual-trust",
+        "collection": "typed_edges",
+        "references": [
+          "agent-inez",
+          "eng-witness-expectation"
+        ]
+      },
+      {
+        "id": "edge-witness-expectation",
+        "collection": "typed_edges",
+        "references": [
+          "eng-witness-expectation"
+        ]
+      },
+      {
+        "id": "eng-witness-expectation",
+        "collection": "engines",
+        "references": []
+      },
+      {
+        "id": "resolution-witness-boundary",
+        "collection": "local_resolution",
+        "references": []
+      }
+    ],
+    "changed": [
+      {
+        "id": "agent-inez",
+        "collection": "agents",
+        "classification": "interpretive",
+        "fields_changed": [
+          "attribution",
+          "epistemic_status",
+          "provenance",
+          "text"
+        ],
+        "before_text": "Inez wants to identify the rota edit from evidence before making a public accusation; her investigation must not expose a private reason.",
+        "after_text": "Inez?s separate trajectory is to trace the changed rota entry without exposing a private reason, then stop treating a trusted helper as automatically available: she asks Ren what role he chooses before involving him again."
+      },
+      {
+        "id": "agent-ren",
+        "collection": "agents",
+        "classification": "interpretive",
+        "fields_changed": [
+          "attribution",
+          "epistemic_status",
+          "provenance",
+          "text"
+        ],
+        "before_text": "Ren?s previous record-checking with Inez is source-bound to Book 2. Whether he now chooses to be a witness, and on what terms, remains open.",
+        "after_text": "Accepted Book 2 fact realization-bundle-rooms-in-common-book-2-accepted-outcome@1/inez-ren-check-date-together records a requested second look and Ren waiting for the resident?s answer. Book 3?s new public reliance turns that bounded cooperation into a possible expectation. Ren?s independent trajectory is to define the witness role he chooses or decline it; his final choice stays open."
+      },
+      {
+        "id": "consequence-mutual-witness",
+        "collection": "series_consequences",
+        "classification": "interpretive",
+        "fields_changed": [
+          "attribution",
+          "epistemic_status",
+          "provenance",
+          "text"
+        ],
+        "before_text": "Book 2?s requested date check gives Inez and Ren a history of cooperation; this Book can make that collaboration more mutual only if Ren freely chooses the role he will take.",
+        "after_text": "Accepted Book 2 fact realization-bundle-rooms-in-common-book-2-accepted-outcome@1/inez-ren-check-date-together records private, requested collaboration. Book 3 changes its significance: community reliance may turn a one-time ask into an expected witness duty, so Inez must treat Ren?s freely chosen boundary as part of their developing trust."
+      }
+    ],
+    "removed": []
+  },
+  "preserved": {
+    "ids": [
+      "agent-resident-choice",
+      "alt-private-only",
+      "assume-anonymous-gap",
+      "choice-open-interval",
+      "consequence-new-domain",
+      "cost-inference",
+      "decision-interval-privacy",
+      "decision-ren-role",
+      "decision-rota-future",
+      "decision-shift-owner",
+      "edge-boundary",
+      "edge-evidence",
+      "edge-ren",
+      "eng-trace-edit",
+      "fn-open-shift",
+      "inh-bounded-key-permission",
+      "inh-requested-witness",
+      "later-opt-in-rota",
+      "option-hidden-gap",
+      "option-visible-gap",
+      "resolution-resident-edit",
+      "transformation-opt-in",
+      "unresolved-domain-boundary",
+      "unresolved-evidence-path"
+    ],
+    "count": 24
+  },
+  "unexpected_changes": [],
+  "dependency_implications": [],
+  "consequence_candidates": [],
+  "series_consequences": [
+    {
+      "series_node_id": "thread_inez_inquiry",
+      "cited_by": [
+        "agent-inez",
+        "eng-witness-expectation",
+        "resolution-witness-boundary"
+      ],
+      "exists_in_series": true,
+      "basis": "explicit_series_reference",
+      "series_state": "unchanged",
+      "status": "inspection_recommended"
+    },
+    {
+      "series_node_id": "thread_ren_role",
+      "cited_by": [
+        "agent-ren",
+        "consequence-mutual-witness",
+        "edge-witness-expectation",
+        "eng-witness-expectation",
+        "resolution-witness-boundary"
+      ],
+      "exists_in_series": true,
+      "basis": "explicit_series_reference",
+      "series_state": "unchanged",
+      "status": "inspection_recommended"
+    }
+  ],
+  "author_decisions": [],
+  "question_associations": {
+    "added": [],
+    "removed": [],
+    "retained": [],
+    "authority": "association_only",
+    "note": "An association records that an element engages a question. It does not establish that the element answers, settles, develops or inherits from the question, and it changes no element's authority."
+  },
+  "authority_changes": [],
+  "unresolved_effects": [
+    {
+      "id": "agent-ren",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "consequence-mutual-witness",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    }
+  ],
+  "withdrawal": null,
+  "responsibility": {
+    "delegated": {
+      "book_number": 3,
+      "question": "Who removed the confirmed shift, and what evidence establishes the edit before the resident speaks?",
+      "pressure": "The lift repair needs coverage, but a public record can coordinate help while exposing a resident; absence can leave a real interval uncovered and does not authorize anyone to disclose a private reason."
+    },
+    "deliverable": {
+      "advanced": true,
+      "advanced_ids": [
+        "resolution-witness-boundary"
+      ],
+      "local_resolution_count": 2
+    },
+    "alternative_responsibilities_added": [],
+    "alternative_responsibility_total": 0,
+    "note": "The delegated Book deliverable is its function, choice and local resolution. An alternative responsibility is a direction discovered while doing that work; adding one is reported, and it is never by itself a reason to abandon the Book."
+  },
+  "applicable": true,
+  "applied": false,
+  "note": "Mechanical references are dependencies to inspect, not evidence of a narrative contradiction. This is a working proposal. It changes no Series, accepted, or intention state.",
+  "candidate": {
+    "schema_version": 1,
+    "book_number": 3,
+    "title": "The Open Shift",
+    "function": {
+      "id": "fn-open-shift",
+      "text": "A fair rota mystery tests whether Inez can trace a changed volunteer entry while a resident controls how her offer appears and Ren chooses any witness role for himself.",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "engine_shift_inquiry"
+        },
+        {
+          "kind": "series_node",
+          "id": "engine_public_boundary"
+        },
+        {
+          "kind": "source_item",
+          "id": "story-vision"
+        }
+      ],
+      "provenance": "agent_proposed",
+      "attribution": null,
+      "epistemic_status": null,
+      "interpretation": null,
+      "question": "Who removed the confirmed shift, and what evidence establishes the edit before the resident speaks?",
+      "pressure": "The lift repair needs coverage, but a public record can coordinate help while exposing a resident; absence can leave a real interval uncovered and does not authorize anyone to disclose a private reason."
+    },
+    "inherited": [
+      {
+        "id": "inh-bounded-key-permission",
+        "text": "Accepted Book 2 fact realization-bundle-rooms-in-common-book-2-accepted-outcome@1/resident-chooses-fresh-interval records the resident choosing a fresh one-week interval for key access. That permission stays with its person, purpose, and interval; it does not authorize a different volunteer offer.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "engine_public_boundary"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-direction"
+          }
+        ],
+        "provenance": "agent_proposed",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null
+      },
+      {
+        "id": "inh-requested-witness",
+        "text": "Accepted Book 2 fact realization-bundle-rooms-in-common-book-2-accepted-outcome@1/inez-ren-check-date-together records Inez asking Ren to check a date and Ren waiting for the resident's answer. It supports continuity in their collaboration, but it does not decide whether Ren accepts a new public witness role.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "thread_ren_role"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-direction"
+          }
+        ],
+        "provenance": "agent_proposed",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null
+      }
+    ],
+    "engines": [
+      {
+        "id": "eng-trace-edit",
+        "text": "A missing confirmed shift creates the local puzzle; tracing the edit can distinguish a resident-controlled change from withdrawal or sabotage without turning care into an accusation.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "engine_shift_inquiry"
+          },
+          {
+            "kind": "series_node",
+            "id": "trope_fair_clue"
+          }
+        ],
+        "provenance": "agent_proposed",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null,
+        "condition": "A confirmed volunteer shift is absent from the lift-repair rota before the repair interval.",
+        "choice": "Inez must decide how to follow the edit while protecting the resident?s control of her name and reason.",
+        "consequence": "The edit is traced through fair evidence before the resident speaks; the exact evidence remains an author question.",
+        "changed_state": "The rota can show an uncovered interval without treating a public name or private reason as necessary for coordination.",
+        "new_possibility": "The residents may keep an opt-in rota after repairs, if they choose it."
+      },
+      {
+        "id": "eng-witness-expectation",
+        "text": "The private, requested Book 2 collaboration can be mistaken for standing public availability when the building begins relying on Ren as a witness. Book 3 tests whether cooperation becomes mutual only after Ren sets his own boundary.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "thread_inez_inquiry"
+          },
+          {
+            "kind": "series_node",
+            "id": "thread_ren_role"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-direction"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "condition": "Earlier accepted Book 2 fact realization-bundle-rooms-in-common-book-2-accepted-outcome@1/inez-ren-check-date-together records one asked-for date check; Book 3 introduces community reliance on a witness role.",
+        "choice": "Inez and Ren must clarify whether and how Ren chooses to take part before his access is treated as an ongoing duty.",
+        "consequence": "Inez?s investigation and Ren?s boundary-setting become distinct trajectories whose coordination changes the meaning of their prior trust.",
+        "changed_state": "A prior one-time favor may become a freely chosen, bounded collaboration rather than an assumed standing obligation.",
+        "new_possibility": null
+      }
+    ],
+    "agents": [
+      {
+        "id": "agent-inez",
+        "text": "Inez?s separate trajectory is to trace the changed rota entry without exposing a private reason, then stop treating a trusted helper as automatically available: she asks Ren what role he chooses before involving him again.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "thread_inez_inquiry"
+          },
+          {
+            "kind": "source_item",
+            "id": "story-vision"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "name": "Inez Vale",
+        "name_source": {
+          "kind": "source_item",
+          "id": "story-vision"
+        }
+      },
+      {
+        "id": "agent-ren",
+        "text": "Accepted Book 2 fact realization-bundle-rooms-in-common-book-2-accepted-outcome@1/inez-ren-check-date-together records a requested second look and Ren waiting for the resident?s answer. Book 3?s new public reliance turns that bounded cooperation into a possible expectation. Ren?s independent trajectory is to define the witness role he chooses or decline it; his final choice stays open.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "thread_ren_role"
+          },
+          {
+            "kind": "source_item",
+            "id": "story-vision"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "name": "Ren Ito",
+        "name_source": {
+          "kind": "source_item",
+          "id": "story-vision"
+        }
+      },
+      {
+        "id": "agent-resident-choice",
+        "text": "The resident controls whether her own volunteer offer is named; no other character supplies her private reason without permission.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "engine_public_boundary"
+          },
+          {
+            "kind": "source_item",
+            "id": "story-vision"
+          }
+        ],
+        "provenance": "agent_proposed",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null,
+        "name": null,
+        "name_source": null
+      }
+    ],
+    "choice": {
+      "id": "choice-open-interval",
+      "text": "Provisional working choice to test: coordinate by showing the uncovered interval while withholding the resident?s name and reason. This does not settle whether the display is safe or how it is achieved.",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "engine_public_boundary"
+        },
+        {
+          "kind": "series_node",
+          "id": "structure_open_interval"
+        }
+      ],
+      "provenance": "agent_proposed",
+      "attribution": null,
+      "epistemic_status": null,
+      "interpretation": null,
+      "options": [
+        {
+          "id": "option-visible-gap",
+          "text": "Show an unassigned interval without the resident?s name or private reason.",
+          "refs": [],
+          "provenance": "agent_proposed",
+          "attribution": null,
+          "epistemic_status": null,
+          "interpretation": null
+        },
+        {
+          "id": "option-hidden-gap",
+          "text": "Hide the interval until the resident chooses whether the offer is public.",
+          "refs": [],
+          "provenance": "hypothetical",
+          "attribution": null,
+          "epistemic_status": null,
+          "interpretation": null
+        }
+      ],
+      "chosen_option_id": "option-visible-gap",
+      "costs_kept_visible": [
+        {
+          "id": "cost-inference",
+          "text": "Even an unnamed interval may let neighbors infer whose offer changed from timing or local knowledge.",
+          "refs": [],
+          "provenance": "agent_proposed",
+          "attribution": null,
+          "epistemic_status": null,
+          "interpretation": null
+        }
+      ],
+      "transformation": {
+        "id": "transformation-opt-in",
+        "text": "The rota would coordinate open needs without turning residents into standing public assignments.",
+        "refs": [],
+        "provenance": "agent_proposed",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null
+      }
+    },
+    "local_resolution": [
+      {
+        "id": "resolution-resident-edit",
+        "text": "Inez traces the edit to the resident?s choice to remove her name from public view; the offer to help was not withdrawn. The evidence path is not yet selected.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "thread_inez_inquiry"
+          },
+          {
+            "kind": "series_node",
+            "id": "trope_fair_clue"
+          }
+        ],
+        "provenance": "agent_proposed",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null,
+        "closure": true
+      },
+      {
+        "id": "resolution-witness-boundary",
+        "text": "The new reliance makes the earlier date-check collaboration consequential, but Ren?s chosen witness role and the shape of mutual trust remain for the author.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "thread_inez_inquiry"
+          },
+          {
+            "kind": "series_node",
+            "id": "thread_ren_role"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-direction"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null,
+        "closure": false
+      }
+    ],
+    "series_consequences": [
+      {
+        "id": "consequence-new-domain",
+        "text": "The earlier accepted key-access facts stay bounded to their recorded people, purpose, and intervals. This Book tests a separate volunteer practice rather than transferring key permission to a rota.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "engine_public_boundary"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-direction"
+          }
+        ],
+        "provenance": "agent_proposed",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null,
+        "kind": "changes"
+      },
+      {
+        "id": "consequence-mutual-witness",
+        "text": "Accepted Book 2 fact realization-bundle-rooms-in-common-book-2-accepted-outcome@1/inez-ren-check-date-together records private, requested collaboration. Book 3 changes its significance: community reliance may turn a one-time ask into an expected witness duty, so Inez must treat Ren?s freely chosen boundary as part of their developing trust.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "thread_ren_role"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-direction"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "kind": "complicates"
+      }
+    ],
+    "later_possibilities": [
+      {
+        "id": "later-opt-in-rota",
+        "text": "An opt-in rota might continue after the lift repair, but the neighbors? decision is explicitly unresolved.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "structure_open_interval"
+          }
+        ],
+        "provenance": "agent_proposed",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null,
+        "kind": "enabled"
+      }
+    ],
+    "assumptions": [
+      {
+        "id": "assume-anonymous-gap",
+        "text": "A rota can show an uncovered interval without naming the resident or publishing her private reason.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "engine_public_boundary"
+          },
+          {
+            "kind": "series_node",
+            "id": "structure_open_interval"
+          }
+        ],
+        "provenance": "agent_proposed",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null,
+        "reversal": "Reverse if the building?s timing, board layout, or small volunteer pool would still identify the resident from an unnamed gap."
+      }
+    ],
+    "alternatives": [
+      {
+        "id": "alt-private-only",
+        "text": "Hold the interval privately until the resident chooses what, if anything, to display.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "engine_public_boundary"
+          }
+        ],
+        "provenance": "hypothetical",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null,
+        "title": "Keep the gap off the public rota",
+        "status": "hypothetical",
+        "rationale": "This protects against inference from an anonymous entry, but it may leave neighbors unable to see that repair coverage is open.",
+        "responsibility": "in_service"
+      }
+    ],
+    "unresolved": [
+      {
+        "id": "unresolved-evidence-path",
+        "text": "The accepted direction requires clues before explanation, but does not yet choose the record, witness, or sequence that proves who changed the shift.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "trope_fair_clue"
+          },
+          {
+            "kind": "source_item",
+            "id": "story-vision"
+          }
+        ],
+        "provenance": "unresolved",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null
+      },
+      {
+        "id": "unresolved-domain-boundary",
+        "text": "Book 2?s accepted fresh interval concerns key access. No accepted fact authorizes transferring that permission to the new volunteer rota.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "engine_public_boundary"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-3-direction"
+          }
+        ],
+        "provenance": "unresolved",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null
+      }
+    ],
+    "open_author_decisions": [
+      {
+        "id": "decision-shift-owner",
+        "text": "The author decides which fair evidence establishes who removed the shift before the resident speaks.",
+        "refs": [],
+        "provenance": "unresolved",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null,
+        "series_question_index": 0,
+        "series_question_sha256": "1fa1b2ff5388a85b12e424c8de5d7328e1bea846ebd5426959544cc700b76d48",
+        "series_question_version": "ff05acc2ee765ed7cf0b99fb31681839f665d392d85a70169f4020ec789965c8"
+      },
+      {
+        "id": "decision-interval-privacy",
+        "text": "The author decides whether and how the open interval can remain visible without exposing the resident or her reason.",
+        "refs": [],
+        "provenance": "unresolved",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null,
+        "series_question_index": 1,
+        "series_question_sha256": "7f23c8d87df3988c74b95897591c5086f4768338c30ff12afb706eab49450082",
+        "series_question_version": "ff05acc2ee765ed7cf0b99fb31681839f665d392d85a70169f4020ec789965c8"
+      },
+      {
+        "id": "decision-ren-role",
+        "text": "The author decides what witness role, if any, Ren chooses as the building begins to rely on him.",
+        "refs": [],
+        "provenance": "unresolved",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null,
+        "series_question_index": 2,
+        "series_question_sha256": "ce3eee9e5a5bab769091f4dcddf4078d28a40f00110607cf0dbdf2b6b7721d99",
+        "series_question_version": "ff05acc2ee765ed7cf0b99fb31681839f665d392d85a70169f4020ec789965c8"
+      },
+      {
+        "id": "decision-rota-future",
+        "text": "The author decides whether neighbors maintain the opt-in rota after repair work ends.",
+        "refs": [],
+        "provenance": "unresolved",
+        "attribution": null,
+        "epistemic_status": null,
+        "interpretation": null,
+        "series_question_index": 3,
+        "series_question_sha256": "e3c4c166004eabe91fe2306f730db92ba91afe4fb8bd332971aba82667683615",
+        "series_question_version": "ff05acc2ee765ed7cf0b99fb31681839f665d392d85a70169f4020ec789965c8"
+      }
+    ],
+    "typed_edges": [
+      {
+        "id": "edge-evidence",
+        "source": "eng-trace-edit",
+        "target": {
+          "kind": "series_node",
+          "id": "trope_fair_clue"
+        },
+        "dependency": "pressures",
+        "function": "The confirmed gap creates a clue problem that must be traced before explanation."
+      },
+      {
+        "id": "edge-boundary",
+        "source": "choice-open-interval",
+        "target": {
+          "kind": "series_node",
+          "id": "engine_public_boundary"
+        },
+        "dependency": "depends_on",
+        "function": "The provisional display choice depends on keeping a resident-controlled privacy boundary intact."
+      },
+      {
+        "id": "edge-ren",
+        "source": "eng-trace-edit",
+        "target": {
+          "kind": "series_node",
+          "id": "thread_ren_role"
+        },
+        "dependency": "pressures",
+        "function": "Inez?s investigation presses Ren?s still-open choice about whether to verify the record."
+      },
+      {
+        "id": "edge-witness-expectation",
+        "source": "eng-witness-expectation",
+        "target": {
+          "kind": "series_node",
+          "id": "thread_ren_role"
+        },
+        "dependency": "pressures",
+        "function": "The new public expectation pressures Ren to define his voluntary witness role."
+      },
+      {
+        "id": "edge-mutual-trust",
+        "source": "eng-witness-expectation",
+        "target": {
+          "kind": "book_element",
+          "id": "agent-inez"
+        },
+        "dependency": "transforms",
+        "function": "Ren?s chosen boundary can transform how Inez asks for and shares investigative help."
+      }
+    ]
+  },
+  "decision_versions": []
+}

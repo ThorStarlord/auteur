@@ -70,6 +70,37 @@ def test_structure_proposal_select_records_only_proposal_decision(tmp_path: Path
     assert (project / "blueprint.yaml").read_bytes() == blueprint_before
 
 
+def test_structure_proposal_select_records_author_custom_data(tmp_path: Path, capsys):
+    project, path = _project(tmp_path)
+    patch_path = project / "author-patch.yaml"
+    patch_path.write_text(
+        "theme:\n  thesis: A neighborhood can keep help available without making each neighbor's reasons public.\n",
+        encoding="utf-8",
+    )
+    identity_before = (project / "story_identity.yaml").read_bytes()
+    blueprint_before = (project / "blueprint.yaml").read_bytes()
+
+    assert main([
+        "structure", "proposal", "select", str(path.relative_to(project)),
+        "--option", "sharpen_midpoint", "--author", "Simulated author",
+        "--custom-data", str(patch_path.relative_to(project)),
+        "--project", str(project), "--json",
+    ]) == 0
+    payload = json.loads(capsys.readouterr().out)
+    saved = StructureProposal.model_validate(yaml.safe_load(path.read_text(encoding="utf-8")))
+
+    assert payload["ready_for_revision_plan"] is True
+    assert saved.selection.custom_data == {
+        "theme": {
+            "thesis": "A neighborhood can keep help available without making each neighbor's reasons public."
+        }
+    }
+    assert saved.decision is not None
+    assert saved.decision.custom_data == saved.selection.custom_data
+    assert (project / "story_identity.yaml").read_bytes() == identity_before
+    assert (project / "blueprint.yaml").read_bytes() == blueprint_before
+
+
 def test_invalid_option_fails_without_rewriting_proposal(tmp_path: Path, capsys):
     project, path = _project(tmp_path)
     before = path.read_bytes()

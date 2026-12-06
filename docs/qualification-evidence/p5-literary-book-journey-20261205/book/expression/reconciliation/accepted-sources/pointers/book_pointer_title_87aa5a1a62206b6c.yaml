@@ -1,0 +1,38 @@
+pointer_id: book_pointer_title_87aa5a1a62206b6c
+artifact_type: current_accepted_source_pointer
+authority: pointer
+lifecycle: current
+owned_kind: title
+element_id: book_01
+book_expression_id: book_01:expression_v003
+current_revision: 1
+current_accepted_source_id: book_accepted_title_v001_e4abe36905cdef9c
+active_decision_id: book_candidate_decision_cddb5bf7e1bff68470f63941a8569fcb
+decision_sequence: 1
+publication_id: book_publication_902853e6c830fe9d
+source_book_revision: 3
+source_book_hash: sha256:a8d0afd227fc6c64e8723b3b90d71b63649903f0feeefe98072d8ac645826489
+decided_at: '2026-12-05T21:12:05.938613+00:00'
+reason: Preserve the already accepted Book title while updating the newly accepted
+  Chapter 2 text.
+transformation:
+  id: expression.point_accepted_book_source
+  version: 1
+updated_at: '2026-12-05T21:12:05.938613+00:00'
+history:
+- revision: 1
+  accepted_source_id: book_accepted_title_v001_a2208d96b29ef8ba
+  decision_id: book_candidate_decision_e1240efaf3e63ed823fb41d3248ff913
+  decision_sequence: 1
+  publication_id: book_publication_6c227cdca867cce4
+  decided_at: '2026-12-05T15:10:22.537023+00:00'
+  reason: 'Simulated author choice after reviewing the complete two-chapter Book:
+    the lobby bowl is the recurring image that best holds the story together.'
+- revision: 1
+  accepted_source_id: book_accepted_title_v001_e4abe36905cdef9c
+  decision_id: book_candidate_decision_cddb5bf7e1bff68470f63941a8569fcb
+  decision_sequence: 1
+  publication_id: book_publication_902853e6c830fe9d
+  decided_at: '2026-12-05T21:12:05.938613+00:00'
+  reason: Preserve the already accepted Book title while updating the newly accepted
+    Chapter 2 text.

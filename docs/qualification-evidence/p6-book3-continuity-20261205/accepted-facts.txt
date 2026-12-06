@@ -1,0 +1,31 @@
+Accepted facts through Book 2
+[B1-01~448A70] Ren Ito.permission to hold Ada's brass key is Held the key by Ada's agreement for the Thursday tin, with no copy..
+  Accepted in Book 1
+  Accepted source: artifact realization-bundle-rooms-in-common-book-1-accepted-outcome-v2, revision 1, fact ren-held-ada-key-by-agreement
+[B1-02~DEC1F6] Ren Ito.permission to hold Ada's brass key is Returned the key after Ada's death; that permission ended..
+  Accepted in Book 1
+  Accepted source: artifact realization-bundle-rooms-in-common-book-1-accepted-outcome-v2, revision 1, fact ada-key-permission-ended
+[B1-03~5AB31B] Inez Vale and the building.practice for future key requests is Inez asks for who, why, and until when in a register kept with the caretaker; the resident may change the answer..
+  Accepted in Book 1
+  Accepted source: artifact realization-bundle-rooms-in-common-book-1-accepted-outcome-v2, revision 1, fact private-help-made-bounded
+[B1-04~AC900E] Ren Ito.role in the new request practice is He signs as a witness, not as a keyholder..
+  Accepted in Book 1
+  Accepted source: artifact realization-bundle-rooms-in-common-book-1-accepted-outcome-v2, revision 1, fact ren-became-witness-not-keyholder
+[B1-05~51C56D] unnamed recovering resident.requested key access interval is Requests key custody for one week during surgery recovery; the request names the person and return date..
+  Accepted in Book 1
+  Accepted source: artifact realization-bundle-rooms-in-common-book-1-accepted-outcome-v2, revision 1, fact one-week-recovery-request-opened
+[B2-01~67EF1D] Mrs. Bell.second date on the key request is Penciled a second date as a private reminder to ask about the request, not as renewal or authority to hold a key..
+  Accepted in Book 2
+  Accepted source: artifact realization-bundle-rooms-in-common-book-2-accepted-outcome, revision 1, fact mrs-bell-date-is-reminder
+[B2-02~F19A24] unnamed recovering resident.requested key access interval is When asked privately, chooses one new one-week interval and its return date; the choice is recorded at the resident's direction..
+  Accepted in Book 2
+  Accepted source: artifact realization-bundle-rooms-in-common-book-2-accepted-outcome, revision 1, fact resident-chooses-fresh-interval
+[B2-03~B5E9B2] Inez Vale and the building.practice for future key requests is The end date prompts a private conversation; only the resident's updated choice changes the interval, and another person's reminder is not permission..
+  Accepted in Book 2
+  Accepted source: artifact realization-bundle-rooms-in-common-book-2-accepted-outcome, revision 1, fact request-practice-adds-private-renewal
+[B2-04~CAF596] Ren Ito.role in the new request practice is Remains a witness, not a keyholder; helps Inez check the date only after she asks and does not speak for the resident..
+  Accepted in Book 2
+  Accepted source: artifact realization-bundle-rooms-in-common-book-2-accepted-outcome, revision 1, fact ren-remains-witness-not-keyholder
+[B2-05~A2AD19] Inez Vale and Ren Ito.coordination around key requests is Inez asks Ren for a second look at the date; Ren helps inspect the record and waits for the resident's answer..
+  Accepted in Book 2
+  Accepted source: artifact realization-bundle-rooms-in-common-book-2-accepted-outcome, revision 1, fact inez-ren-check-date-together

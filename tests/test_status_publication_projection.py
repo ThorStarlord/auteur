@@ -115,3 +115,31 @@ def test_current_reconciliation_takes_precedence_over_legacy_completion(
     assert status["reconciliation"]["status"] == "inspected"
     assert status["stages"]["reconciliation"]["complete"] is False
     assert status["suggested_command"] is not None
+
+
+def test_reconciliation_status_selects_latest_completion_by_timestamp(
+    tmp_path: Path,
+) -> None:
+    project = _make_accepted_book(tmp_path)
+    completions = (
+        project
+        / "book"
+        / "expression"
+        / "reconciliation"
+        / "completions"
+    )
+    completions.mkdir(parents=True)
+    (completions / "completion_z_older.yaml").write_text(
+        "completion_id: completion_z_older\n"
+        "completed_at: '2026-12-01T12:00:00+00:00'\n",
+        encoding="utf-8",
+    )
+    (completions / "completion_a_newer.yaml").write_text(
+        "completion_id: completion_a_newer\n"
+        "completed_at: '2026-12-05T12:00:00+00:00'\n",
+        encoding="utf-8",
+    )
+
+    status = gather_status(project)
+
+    assert status["reconciliation"]["completion"] == "completion_a_newer"

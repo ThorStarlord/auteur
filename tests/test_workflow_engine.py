@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 import yaml
@@ -240,6 +241,65 @@ class TestExecuteSafety:
         )
         result = engine.execute(action)
         assert not result["executed"]
+
+    def test_installed_console_cli_is_used_instead_of_repo_relative_wrapper(
+        self, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+    ) -> None:
+        checkout = tmp_path / "checkout"
+        project = tmp_path / "project"
+        checkout.mkdir()
+        project.mkdir()
+        scripts = tmp_path / "Scripts"
+        scripts.mkdir()
+        executable = scripts / "auteur.exe"
+        executable.write_text("stub", encoding="utf-8")
+        monkeypatch.chdir(checkout)
+        lookups: list[str] = []
+
+        def fake_which(name: str) -> str | None:
+            lookups.append(name)
+            return str(executable) if name == "auteur.exe" else ".\\Auteur.CMD"
+
+        monkeypatch.setattr("auteur.workflow.engine.shutil.which", fake_which)
+        action = WorkflowAction(
+            label="Run current-project review",
+            command="auteur status --project .",
+            authority=AuthorityLevel.READ_ONLY,
+        )
+        engine = WorkflowEngine(project)
+        monkeypatch.setattr(
+            engine, "analyze", lambda: SimpleNamespace(current_stage=None, actions=[action])
+        )
+        observed: dict[str, object] = {}
+
+        def fake_run(command, **kwargs):
+            observed["command"] = command
+            observed["cwd"] = kwargs.get("cwd")
+            return SimpleNamespace(returncode=0, stdout="ok", stderr="")
+
+        monkeypatch.setattr("auteur.workflow.engine.subprocess.run", fake_run)
+
+        result = engine.execute(action)
+
+        assert result["executed"] is True
+        assert observed["command"][0] == str(executable.resolve())
+        assert observed["cwd"] == str(project)
+        assert lookups == ["auteur.exe"]
+
+    def test_relative_cli_fallback_is_anchored_before_project_cwd(
+        self, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+    ) -> None:
+        from auteur.workflow.engine import _find_auteur_command
+
+        checkout = tmp_path / "checkout"
+        checkout.mkdir()
+        monkeypatch.chdir(checkout)
+        monkeypatch.setattr(
+            "auteur.workflow.engine.shutil.which",
+            lambda name: ".\\Auteur.CMD" if name == "auteur" else None,
+        )
+
+        assert _find_auteur_command() == str((checkout / "Auteur.CMD").resolve())
 
 
 class TestValidateArgSafety:

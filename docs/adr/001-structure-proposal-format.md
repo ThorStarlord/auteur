@@ -44,12 +44,18 @@ selection:
   custom_data: {} (optional, for manual author overrides)
 ```
 
+When an author supplies `custom_data`, it is deep-merged over the selected
+option's `data`; author values take precedence at matching fields. The recorded
+selection remains a proposal decision until the existing revision or apply
+owner explicitly applies it.
+
 ### Workflow
 
 1.  **Generate**: Auteur runs an analyzer or generator and emits one or more proposal files using this YAML format. The concrete storage location is tool-defined and not yet standardized by the current CLI or project layout.
 2.  **Review**: The author reviews the options and their tradeoffs.
 3.  **Select**: The author sets `selected_option_id` to the ID of their chosen option.
-4.  **Apply**: `apply_proposal_to_blueprint()` can read an accepted proposal, merge the data from the selected option into a validated blueprint, and write a new blueprint file by default. In-place application requires an explicit flag and original path. This ADR defines the artifact format for that workflow, but does not require a `structure/` directory or an `auteur structure apply` command in the current implementation.
+   Author-authored Blueprint overrides may be supplied as `custom_data` during selection.
+4.  **Apply**: `apply_proposal_to_blueprint()` can read an accepted proposal, merge the selected option's data and author overrides into a validated blueprint, and write a new blueprint file by default. In-place application requires an explicit flag and original path. This ADR defines the artifact format for that workflow, but does not require a `structure/` directory or an `auteur structure apply` command in the current implementation.
 
 ## Consequences
 

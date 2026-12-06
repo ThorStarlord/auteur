@@ -120,6 +120,63 @@ def test_valid_complete_structure_replacement_still_applies_atomically(tmp_path:
     assert saved["structure"]["subplot_budget"] == 4
 
 
+def test_apply_revision_executes_distinct_operations_for_the_same_blueprint(tmp_path: Path):
+    project = _project(tmp_path)
+    blueprint = project / "blueprint.yaml"
+    expected = canonical_content_hash(blueprint)
+    thesis = "A neighborhood can keep help available without naming each person's reasons."
+    thematic_function = "The search tests how help can remain visible while a neighbor's reasons stay private."
+    operations = [
+        RevisionOperation(
+            operation_id="update_theme_thesis",
+            target_id="blueprint",
+            target_type="blueprint",
+            operation_type=RevisionOperationType.UPDATE_OUTLINE_FIELD,
+            requested_change={"field": "theme.thesis", "value": thesis},
+            order=0,
+        ),
+        RevisionOperation(
+            operation_id="update_thematic_function",
+            target_id="blueprint",
+            target_type="blueprint",
+            operation_type=RevisionOperationType.UPDATE_OUTLINE_FIELD,
+            requested_change={
+                "field": "story_engine.main_thread.thematic_function",
+                "value": thematic_function,
+            },
+            order=1,
+        ),
+    ]
+    plan = StructuralRevisionPlan(
+        plan_id="plan_multiple_blueprint_operations",
+        project=project.name,
+        source_ids=["author_selection"],
+        target_ids=["blueprint"],
+        target_hashes={"blueprint": expected},
+        operations=operations,
+        scope=RevisionScope(target_artifact_ids=["blueprint"]),
+        preconditions=[
+            RevisionPrecondition(
+                target_id="blueprint",
+                expected_hash=expected,
+                actual_hash=expected,
+                met=True,
+            )
+        ],
+    )
+
+    result = apply_revision(plan, project, confirmed=True)
+    saved = yaml.safe_load(blueprint.read_text(encoding="utf-8"))
+
+    assert result.state == "applied"
+    assert [item.operation_ids for item in result.target_results] == [
+        ["update_theme_thesis"],
+        ["update_thematic_function"],
+    ]
+    assert saved["theme"]["thesis"] == thesis
+    assert saved["story_engine"]["main_thread"]["thematic_function"] == thematic_function
+
+
 def test_confirmation_gate_still_prevents_any_replacement(tmp_path: Path):
     project = _project(tmp_path)
     before = (project / "blueprint.yaml").read_bytes()

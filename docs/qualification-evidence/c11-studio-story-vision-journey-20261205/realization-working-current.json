@@ -1,0 +1,38 @@
+{
+  "request_sha256": "b2023a5563495901dbb1ee8300526af36f04190a18201fb520ecfc64e4140c38",
+  "source_sha256": "4ac1c232dcfca94d843b5e8ab2d75407bca0c33f8a9b954a93c747d5be117d08",
+  "candidate": {
+    "schema_version": 1,
+    "summary": "Two provisional scene routes make contestable stewardship concrete. In either, a person whose harm is invoked refuses public reuse of a fragment associated with the harbor bells, stopping the easiest coordination path. The alternatives differ in how neighbors carry the cost; neither settles the bells' literal nature, the keeper's identity, or the ending.",
+    "elements": [
+      {
+        "id": "route-walk-after-refusal",
+        "kind": "scene",
+        "title": "The route has to be walked",
+        "description": "After a storm, neighbors want to coordinate repairs using a fragment associated with the harbor bells. A person whose harm the fragment invokes refuses its public reuse, so the new keeper stops the proposed reading. The group must check the damaged quay and mark passable routes from present conditions; the delay carries work past the next tide and requires more neighbors to take the later shift. The refusal changes what the town can do next without turning silence into consent.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "consentable_stewardship"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "capacity-tally-after-refusal",
+        "kind": "scene",
+        "title": "A new basis for the repair roster",
+        "description": "A second possible treatment: after a storm, neighbors begin assigning quay-repair duties by citing a fragment associated with the harbor bells. When the person whose harm is invoked refuses public reuse, the keeper halts that assignment. Instead, neighbors share only their present availability and immediate needs on a temporary roster. It takes longer to reach a plan, and the uneven spare time in the group still leaves a fairness dispute; the group has to keep negotiating rather than treating remembered harm as a permanent debt.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "consentable_stewardship"
+        ],
+        "anchor_refs": []
+      }
+    ],
+    "links": [],
+    "architecture_feedback": [],
+    "open_questions": [
+      "Which provisional cost better serves the intended tender unease: delayed access while neighbors verify present conditions, or an unresolved dispute over who can take repair shifts?",
+      "Does the person who refuses want to join the later renegotiation, or should their refusal remain sufficient without requiring further participation?"
+    ]
+  }
+}

@@ -12,6 +12,9 @@ from pathlib import Path
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict
+import yaml
+
+from auteur.expression.composition import ChapterExpression, ChapterExpressionStore
 
 
 class StoryNotice(BaseModel):
@@ -80,17 +83,30 @@ def _chapters(root: Path, attention: list[StoryNotice]) -> dict[int, Path]:
 
 
 def read_accepted_history(root: Path, chapters: dict[int, Path],
-                          attention: list[StoryNotice]) -> tuple[dict[int, bytes], list[StoryNotice]]:
+                          attention: list[StoryNotice]) -> tuple[dict[int, bytes], list[StoryNotice], dict[int, Path]]:
     """Return historical prose bytes and notices, never candidate-only evidence."""
     accepted: dict[int, bytes] = {}
+    accepted_paths: dict[int, Path] = {}
+    chapter_expressions = ChapterExpressionStore(root)
     for index, path in chapters.items():
         final = path / "final.md"
         if final.is_file():
+            # ADR 021 keeps final.md as the accepted Chapter authority when the
+            # post-draft lifecycle is present. A current Book-side accepted
+            # Chapter Expression is continuity evidence only when final.md is
+            # absent; this projection never creates or promotes final.md.
+            source = final
+        else:
+            source = _accepted_book_expression_path(
+                root, path, index, chapter_expressions, attention,
+            )
+        if source is not None:
             try:
-                accepted[index] = final.read_bytes()
+                accepted[index] = source.read_bytes()
+                accepted_paths[index] = source
             except OSError:
                 attention.append(_notice("The kept Chapter could not be read.",
-                                         final.relative_to(root).as_posix(), index))
+                                         source.relative_to(root).as_posix(), index))
     bible = _mapping(root / "bible.json", root, attention)
     events = bible.get("events", [])
     if not isinstance(events, list):
@@ -112,11 +128,58 @@ def read_accepted_history(root: Path, chapters: dict[int, Path],
         with_events.add(index)
     for index in accepted.keys() - with_events:
         history.append(StoryNotice(summary=f"Chapter {index} kept.", chapter_index=index,
-                                   source_ref=(chapters[index] / "final.md").relative_to(root).as_posix(),
+                                   source_ref=accepted_paths[index].relative_to(root).as_posix(),
                                    state="Kept"))
     # Reverse chronology, preserving event order within each Chapter.
     history.sort(key=lambda item: item.chapter_index or 0)
-    return accepted, list(reversed(history))
+    return accepted, list(reversed(history)), accepted_paths
+
+
+def _accepted_book_expression_path(
+    root: Path,
+    chapter_path: Path,
+    chapter_index: int,
+    expressions: ChapterExpressionStore,
+    attention: list[StoryNotice],
+) -> Path | None:
+    """Read accepted Book-side Chapter prose without promoting it to ``final.md`` authority."""
+    pointer = chapter_path / "expression" / "accepted.yaml"
+    if not pointer.is_file():
+        return None
+    source_ref = pointer.relative_to(root).as_posix()
+    try:
+        raw = yaml.safe_load(pointer.read_text(encoding="utf-8"))
+        if not isinstance(raw, dict) or not isinstance(raw.get("artifact_id"), str):
+            raise ValueError("accepted Chapter Expression pointer is malformed")
+        pointer_expression = ChapterExpression.model_validate(raw)
+        expression = expressions.inspect(pointer_expression.artifact_id)
+        if pointer_expression != expression:
+            raise ValueError("accepted Chapter Expression pointer does not match its record")
+        if expression.lifecycle.value != "accepted":
+            raise ValueError("Chapter Expression is not accepted")
+        if expression.source_chapter.get("artifact_id") != expressions.chapter_id(chapter_index):
+            raise ValueError("Chapter Expression belongs to another Chapter")
+        status = expressions.status(expression.artifact_id)
+        if status.get("freshness") != "fresh" or status.get("health") != "valid":
+            attention.append(_notice(
+                "The accepted Chapter Expression is stale or invalid. Review its source before relying on its continuity.",
+                source_ref,
+                chapter_index,
+            ))
+            return None
+        content = chapter_path / "expression" / f"chapter_v{expression.revision:03d}.md"
+        content_text = content.read_text(encoding="utf-8")
+        expected_hash = expression.content_hash.removeprefix("sha256:")
+        if hashlib.sha256(content_text.encode("utf-8")).hexdigest() != expected_hash:
+            raise ValueError("accepted Chapter Expression content does not match its record")
+        return content
+    except (OSError, UnicodeError, ValueError, KeyError, TypeError, yaml.YAMLError):
+        attention.append(_notice(
+            "The accepted Chapter Expression could not be verified. Review its source before relying on its continuity.",
+            source_ref,
+            chapter_index,
+        ))
+        return None
 
 
 def read_pending_updates(root: Path, accepted: dict[int, bytes],
@@ -168,7 +231,7 @@ def project_book_orientation(project_root: Path, *, planned_chapters: int = 0) -
     root = Path(project_root)
     attention: list[StoryNotice] = []
     chapters = _chapters(root, attention)
-    accepted, history = read_accepted_history(root, chapters, attention)
+    accepted, history, accepted_paths = read_accepted_history(root, chapters, attention)
     pending = read_pending_updates(root, accepted, attention)
     working: set[int] = set()
     for index, path in chapters.items():
@@ -200,6 +263,6 @@ def project_book_orientation(project_root: Path, *, planned_chapters: int = 0) -
         current_chapter=current, current_chapter_state=state,
         recent_changes=tuple(history[:5]), pending_updates=pending,
         needs_attention=tuple(attention),
-        accepted_chapter_refs=tuple((chapters[index] / "final.md").relative_to(root).as_posix() for index in accepted),
+        accepted_chapter_refs=tuple(accepted_paths[index].relative_to(root).as_posix() for index in accepted),
         next_story_action=action, next_action_chapter=target, orientation_reason=reason,
     )

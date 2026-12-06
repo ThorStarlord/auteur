@@ -1,0 +1,11 @@
+﻿{
+  "action": "Refresh Series continuity context for Book 2",
+  "executed": true,
+  "exit_code": 0,
+  "stdout": "Series Map: Book 2\n\nCurrent constraints\n- Every Book must expose a consequential conflict between official history and lived memory.\n  Why it matters now: Accepted Series commitment contested-history is carried by accepted Book 1 direction history, so it remains a constraint on Book 2 planning.\n",
+  "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-series-journey-20261205\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n",
+  "authority": "derived_artifact",
+  "alerts": [
+    "4 decision(s) have lifecycle gaps"
+  ]
+}

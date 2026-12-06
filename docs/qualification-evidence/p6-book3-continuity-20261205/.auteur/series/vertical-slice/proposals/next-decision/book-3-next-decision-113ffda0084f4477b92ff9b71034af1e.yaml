@@ -1,0 +1,39 @@
+proposal_id: book-3-next-decision-113ffda0084f4477b92ff9b71034af1e
+book_number: 3
+question: How should Inez and Ren handle an unexplained change to a temporary volunteer
+  rota during the building's lift repair?
+recommended_option_id: resident-confirmed-shifts
+options:
+- option_id: resident-confirmed-shifts
+  label: Publish only resident-confirmed shifts
+  summary: Each volunteer chooses whether their own shift is visible; Inez and Ren
+    privately check changes and show open intervals without names or reasons.
+  tradeoff: The schedule stays incomplete while people decide, and visible gaps may
+    remain.
+  incompatible_with_state_refs: []
+  incompatibility_reason: null
+- option_id: private-confirmation-pairs
+  label: Keep the rota private and confirm one person at a time
+  summary: Inez and Ren ask each volunteer privately and publish no names or shift
+    changes until direct confirmation.
+  tradeoff: This protects privacy but slows coordination and hides open intervals
+    from other volunteers.
+  incompatible_with_state_refs: []
+  incompatibility_reason: null
+rationale: 'Book 2 established that a reminder does not renew an interval, the resident
+  chooses the next one, and Inez and Ren can check a date together. For a volunteer
+  rota, treat those facts as bounded history rather than automatic authority: each
+  resident controls whether their own shift is visible. Let the unexplained change
+  start a fair local mystery while keeping personal reasons private.'
+accepted_input_refs:
+- artifact_id: series-direction
+  revision: 1
+- artifact_id: book-1-direction
+  revision: 1
+- artifact_id: book-2-direction
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+  revision: 1
+status: resolved

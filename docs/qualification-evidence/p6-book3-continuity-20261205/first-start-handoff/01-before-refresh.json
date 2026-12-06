@@ -1,0 +1,14 @@
+﻿{
+  "action": "WorkflowAction(label='Refresh Series continuity context for Book 2', command='auteur series journey map C:/Users/Admin/AppData/Local/Temp/auteur-p6-first-start-20261205-521b083fb121444aa025f9182096b4f7 --book 2 --repeated', authority=<AuthorityLevel.DERIVED_ARTIFACT: 'derived_artifact'>, description='An accepted Book 2 Direction and explicit planning intent are available. Refresh the Series-owned derived continuity context before continuing Book construction; this does not accept or change story canon.', auto_executable=False)",
+  "executed": false,
+  "alerts": [
+    "4 decision(s) have lifecycle gaps"
+  ],
+  "action_details": {
+    "label": "Refresh Series continuity context for Book 2",
+    "command": "auteur series journey map C:/Users/Admin/AppData/Local/Temp/auteur-p6-first-start-20261205-521b083fb121444aa025f9182096b4f7 --book 2 --repeated",
+    "authority": "derived_artifact",
+    "description": "An accepted Book 2 Direction and explicit planning intent are available. Refresh the Series-owned derived continuity context before continuing Book construction; this does not accept or change story canon.",
+    "auto_executable": false
+  }
+}

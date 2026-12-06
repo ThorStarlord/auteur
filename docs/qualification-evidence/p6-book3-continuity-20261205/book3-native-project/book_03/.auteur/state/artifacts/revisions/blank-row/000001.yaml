@@ -1,0 +1,29 @@
+artifact_id: blank-row
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:5ab8956687160a1c7a5d1ac670543b94218ab8e68741b4b0f902703cf75e700b
+dependencies:
+- artifact_id: chapter_01
+  artifact_type: chapter_outline
+  path: chapters\01\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:d5972e0e4f733a94cf27577ca6d65bb6659529e386b9c0b7b12272523a3c1705
+  full_content_hash: sha256:d5972e0e4f733a94cf27577ca6d65bb6659529e386b9c0b7b12272523a3c1705
+  fields: []
+  revision: 2
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated-author
+rationale: Scene Realization follows the accepted Cartographer outline and preserves
+  its stated outcome.

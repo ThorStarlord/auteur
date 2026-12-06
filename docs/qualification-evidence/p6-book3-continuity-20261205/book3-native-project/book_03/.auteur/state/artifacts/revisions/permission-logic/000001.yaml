@@ -1,0 +1,42 @@
+artifact_id: permission-logic
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:7214bcc0dadd01fbb19b313d0ee825f4126d6931ee77a7febd00d2dfd3890887
+dependencies:
+- artifact_id: chapter_01
+  artifact_type: chapter_outline
+  path: chapters\01\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:d5972e0e4f733a94cf27577ca6d65bb6659529e386b9c0b7b12272523a3c1705
+  full_content_hash: sha256:d5972e0e4f733a94cf27577ca6d65bb6659529e386b9c0b7b12272523a3c1705
+  fields: []
+  revision: 2
+- artifact_id: unchanged-coverage
+  artifact_type: scene_realization
+  path: chapters\01\scenes\unchanged-coverage.yaml
+  kind: state_order
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:d9066c6b86ff68d2ecd4faedd6760c4c97ed87d2149f171905cba71d71232079
+  full_content_hash: sha256:d9066c6b86ff68d2ecd4faedd6760c4c97ed87d2149f171905cba71d71232079
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated-author
+rationale: Scene Realization follows the accepted Cartographer outline and preserves
+  its stated outcome.

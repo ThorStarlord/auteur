@@ -1,0 +1,35 @@
+candidate_id: ext_88c293a020f9
+target_id: 0d5de0788e95
+status: registered
+lineage:
+  parent_candidate_id: null
+  source_artifact_id: C:\Users\Admin\AppData\Local\Temp\auteur-p6-book3-identity-20261205-h_av3vf0\book_03\working\scene_private_confirmation.md
+  source_artifact_hash: ''
+  generation_method: external:author
+obligations:
+- 4570c45fa26c
+- 7ceb0a95f6c8
+- 40fa35a2fd5d
+preserved_regions:
+- region_id: 6dbf84403258
+  scene_id: private-confirmation
+  beat_id: ''
+  section_id: ''
+  artifact_reference: ''
+  status: unknown
+  reason: Scene file not found
+content_artifact_ref: C:\Users\Admin\AppData\Local\Temp\auteur-p6-book3-identity-20261205-h_av3vf0\book_03\working\scene_private_confirmation.md
+content_artifact_hash: sha256:b7fbe53f9d06c2fb6d7eb45cb09805297f96340157f7862f97a7a8b5f036cea3
+provenance:
+  registered_at: '2026-12-06T02:34:34.858236+00:00'
+  author: author
+  chapter_index: 1
+  scene_id: private-confirmation
+created_at: '2026-12-06T02:34:34.858270+00:00'
+authority: authority_bearing
+canonical: false
+evaluation_references: []
+freshness: fresh
+generation_strategy: external
+obligations_satisfied: []
+obligations_unsatisfied: []

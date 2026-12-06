@@ -1,0 +1,26 @@
+artifact_type: book_reconciliation_acceptance
+acceptance_id: book_acceptance_548b67285bb15121c7d2e42ee805ce8f
+authority: decision
+lifecycle: decided
+source_comparison_id: book_comparison_45e5c00f13656e70c824c2afcb33248d
+source_recomposition_id: book_recomposition_book_publication_cc91ba5a811e1bb8
+accepted_book_expression_id: book_01:accepted_v002
+accepted_book_revision: 2
+previous_book_expression_id: book_01:expression_v001
+previous_book_revision: 1
+accepted_chapter_sources:
+- chapter_id: chapter_01
+  pointer_id: chapter_01:expression_v001
+  revision: 1
+accepted_book_owned_sources: []
+reason: Simulated author approved the exact recomposition of the accepted Book; retain
+  the existing title.
+accepted_at: '2026-12-06T03:22:35.466352+00:00'
+pointer_transition:
+  previous_pointer_id: null
+  current_pointer_id: accepted_book_pointer_d485228b5e88ee0e
+  previous_pointer_target: 1
+  current_pointer_target: 2
+transformation:
+  id: expression.accept_recomposed_book
+  version: 1

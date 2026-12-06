@@ -1,0 +1,32 @@
+plan_id: book_application_set_902853e6c830fe9d
+artifact_type: book_reconciliation_plan
+authority: derived
+lifecycle: planned
+source_inspection_id: inspection_20261205211143396862
+source_book_expression: book_01:expression_v003
+source_book_revision: 3
+source_book_hash: sha256:a8d0afd227fc6c64e8723b3b90d71b63649903f0feeefe98072d8ac645826489
+external_manuscript_hash: sha256:a30aa29bc6417a20ef8bcffa15dabff70fc947fe96cc6d9636a958203be42024
+selected_proposals:
+- proposal_inspection_20261205211143396862_001
+planned_outputs:
+- output_type: book_title_rendering_candidate
+  target_id: book_01
+  source_proposal_id: proposal_inspection_20261205211143396862_001
+  planned_candidate_id: book_candidate_eb38ec44a3744bd2d9d32cdbc2bf7b02
+  original: The Spare Key
+  proposed: The Bowl Under the Lamp
+conflicts: []
+freshness_results:
+- proposal_id: proposal_inspection_20261205211143396862_001
+  classification: fresh
+  reasons: []
+  proposal_type: book_title_change_proposal
+  target_id: book_01
+readiness:
+  status: ready
+  reasons: []
+transformation:
+  id: expression.publish_book_application
+  version: 1
+created_at: '2026-12-05T21:11:55.518776+00:00'

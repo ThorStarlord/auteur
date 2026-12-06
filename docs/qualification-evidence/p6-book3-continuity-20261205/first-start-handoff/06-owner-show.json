@@ -1,0 +1,1793 @@
+﻿{
+  "book_number": 2,
+  "status": "awaiting_host_agent",
+  "authority": "working_noncanonical",
+  "freshness_details": null,
+  "accepted_book_direction": {
+    "state": "accepted",
+    "authority": "accepted_book_direction_read_only",
+    "artifact_id": "book-2-direction",
+    "proposal_id": "book-direction-6d1666182ad54bb5973a8e0fbc63f5f6",
+    "revision": 1,
+    "lifecycle": "accepted",
+    "content_hash": "sha256:33e056e4ac82bb8fbbe7b6fc84b444f8a806a3008c3d3c0ea46e5a82c3aa2a68",
+    "accepted_series_direction": {
+      "artifact_id": "series-direction",
+      "revision": 1,
+      "content_hash": "sha256:37b2bc7f4f9b718c1753fd774e7c84f9eec08cbce5d427c9aa53aa3513ecdc68"
+    },
+    "current_series_direction": {
+      "artifact_id": "series-direction",
+      "revision": 1,
+      "content_hash": "sha256:37b2bc7f4f9b718c1753fd774e7c84f9eec08cbce5d427c9aa53aa3513ecdc68"
+    },
+    "freshness": "current",
+    "direction": {
+      "book_number": 2,
+      "identity": {
+        "title": "A Different Harbor",
+        "core_answer": "Telling the truth requires protecting the people erased by the official record.",
+        "target_experience": {
+          "primary": "suspicion",
+          "progression": "curiosity -> distrust -> costly clarity",
+          "secondary": [],
+          "avoid": [
+            "effortless certainty"
+          ],
+          "primary_emotional_promise": "suspicion",
+          "secondary_palette": [],
+          "avoided_experiences": [
+            "effortless certainty"
+          ],
+          "emotional_trajectory": null,
+          "genre_emotion_stack": null,
+          "pov_experience_contracts": null
+        },
+        "story_type": {
+          "medium": "novel",
+          "mode": "procedural",
+          "genre": "mystery",
+          "subgenres": [],
+          "target_audience": "adult",
+          "length_class": null
+        },
+        "central_engine": {
+          "want": "Recover a ledger that proves the city falsified the archive.",
+          "resistance": "The archive's custodians erase witnesses and replace records faster than they can be verified.",
+          "conflict": "The investigator must authenticate the ledger while deciding which witnesses can survive public exposure.",
+          "stakes": "Publishing too soon will destroy the witnesses; waiting will let the custodians erase the truth.",
+          "change": "The investigator learns that preserving truth requires responsibility for the people bound to it."
+        },
+        "architecture_preferences": null,
+        "hard_constraints": [],
+        "not_this": [
+          "A complete account of every future Book."
+        ],
+        "open_questions": [
+          "Which witness can safely authenticate the ledger?"
+        ],
+        "confidence": 0.82,
+        "alternatives": [],
+        "recommendation_mode": "opinionated",
+        "best_basis": "genre_aligned",
+        "why_this_is_best": "It tests the Series promise through one bounded archival conflict.",
+        "rejected_directions": [],
+        "author_overrides": [],
+        "characters": [],
+        "genre_contract_snapshot": {
+          "genre_id": "mystery",
+          "display_name": "Mystery",
+          "core_truth": "The truth exists, can be discovered through logic, and has a cost.",
+          "audience_product": "Intellectual satisfaction, epistemic certainty, revelation.",
+          "primary_excitement_beats": [
+            "the crime or puzzle presented",
+            "red herring or false lead",
+            "key clue discovered",
+            "the detective endangered or high stakes",
+            "the final revelation or confrontation"
+          ],
+          "required_tropes": [
+            "clue logic",
+            "clever deduction",
+            "suspect pool"
+          ],
+          "optional_tropes": [
+            "noir detective",
+            "locked room puzzle",
+            "unreliable witness"
+          ],
+          "forbidden_mismatches": [
+            "no logical explanation",
+            "unsolvable puzzle",
+            "the real mystery is forgiving oneself",
+            "random culprit introduced at the last minute without clues"
+          ],
+          "common_failure_modes": [
+            "The detective spends more time in therapy than investigating clues",
+            "The puzzle is resolved by a magic coincidence rather than deduction"
+          ],
+          "psychology_budget": {
+            "level": "functional",
+            "reason": "Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.",
+            "motivation_clarity": "required",
+            "psychological_depth": "optional",
+            "character_texture": "encouraged"
+          },
+          "scope_profile": {
+            "natural_lengths": [
+              "short_story",
+              "novella",
+              "novel"
+            ],
+            "minimum_viable_length": "short_story",
+            "default_length": "novel",
+            "narrative_runway": "medium",
+            "recommended_complexity": "standard",
+            "mechanical_load": "medium",
+            "worldbuilding_load": "low",
+            "cast_load": "medium",
+            "compression_strategies": [
+              "Use a compact suspect pool.",
+              "Limit clue logic to one central chain.",
+              "Avoid parallel timelines unless length expands."
+            ],
+            "expansion_strategies": [
+              "Add suspects, red herrings, procedural detail, or institutional coverup only with more runway."
+            ],
+            "scope_failure_modes": [
+              "Too many suspects for the chosen length.",
+              "Layered clue logic has no room for fair setup and payoff."
+            ]
+          },
+          "setup_contract": {
+            "emotional_runway": "medium",
+            "relationship_establishment": "optional",
+            "baseline_world_establishment": "required",
+            "minimum_setup_beats": [
+              "Establish the detective's context or state of the world",
+              "Introduce the victim or situation before the crime is discovered (or right at the crime scene)",
+              "Establish the legitimacy of the investigation"
+            ],
+            "forbidden_shortcuts": [
+              "Stating the crime's significance without showing why the community/victim mattered"
+            ],
+            "compression_strategies": [
+              "Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues"
+            ]
+          },
+          "default_engine_biases": [
+            "Deductive logic and plot progression are primary; interiority serves clue logic"
+          ],
+          "recommended_subversions": [
+            "The detective solves the mystery perfectly but the social/legal outcome is compromised"
+          ]
+        },
+        "genre_profile": null
+      },
+      "series_commitment_ids": [
+        "contested-history"
+      ]
+    },
+    "source_item_id": "series-book-direction-2-33e056e4ac82",
+    "snapshot_sha256": "fb2745e7a1018507b11e7cd11e25eb435dacea391f41313f8e0aca6237d8e894"
+  },
+  "request": {
+    "schema": "auteur_host_agent_request_v1",
+    "request_id": "book-2-50de8a433d8ccedd:bfe19c90c1f38e7d",
+    "candidate_id": "book-2-50de8a433d8ccedd",
+    "role": "working_book_architecture",
+    "created_at": "2026-12-06T01:16:07.078508+00:00",
+    "system": "You are developing ONE Book's working architecture for a long-form Series. Output exactly one JSON object, schema_version 1, and nothing else. This is a noncanonical proposal: never accept, never write prose or chapters, never create character identities, character commitments or relationship states.\n\nTop level: schema_version, book_number, title, function, inherited, engines, agents, choice, local_resolution, series_consequences, later_possibilities, assumptions, alternatives, unresolved, open_author_decisions, typed_edges.\nEvery element: id (lowercase, starts with a letter), attribution, epistemic_status, text (the substance, as long as it needs to be, under 8000 characters), refs, and interpretation only where the element is source-derived.\n- attribution: derived (cite the source in refs; put your own contribution in interpretation), agent_proposed (your own working inference), or unattributed (the source asserts it without naming a source; do not guess one). Never author_fixed, accepted, unlabelled, author-declared or author-supplied.\n- epistemic_status: asserted (the working proposal states it), hypothetical (an alternative not taken), unresolved (a genuinely open question or missing information), conditional (depends on an assumption or author decision you cite in refs; never assert a claim that depends on an author decision), rejected.\n- Conditional: a conditional element cites the assumption or author decision it depends on in refs, as a book_element reference to an assumption or to an open_author_decisions item of this Book.\n- An assumption may state no reversal (reversal null) when none is known. That leaves the reversal unknown; it does not make the assumption unresolved.\n- Unresolved: every element listed under unresolved has epistemic_status unresolved.\n- refs: {kind, id}. kind series_node (an id in series_architecture.candidate.nodes), book_element (an id you define in this object), source_item (an id listed in visible_source_ids), series_proposal (a trajectory id listed in series_proposals), creative_proposal (a ref listed in series_creative_proposals), prior_book_element (a ref listed in prior_books). Every ref must resolve; cite a kind only from the list the packet carries for it.\n- refs of kind series_question: {kind, id} where id is the identity of an open question (the id of an entry in series_architecture.open_questions; a version without identities offers none). Use it only when this element itself engages that continuing question. It records an association, not an answer: it does not say the element settles, develops, inherits from or agrees with the question. Place it on an element's refs (not on open_author_decisions, a typed edge target or a name source). Give only kind and id: the owner records the question's position, wording and Series version.\n- function: question, pressure, and at least one series_node ref.\n- engines: condition, consequence, changed_state (required); choice, new_possibility (optional).\n- agents: motives, institutions and constraints. Give a proper name only when a visible source item states it; then name_source must be a source_item or series_node ref. Never invent a name.\n- choice: two to six options (each an element), chosen_option_id, costs_kept_visible (one or more elements), transformation (an element).\n- local_resolution: items with closure true or false. series_consequences: items with kind changes, preserves or complicates. later_possibilities: items with kind enabled or closed.\n- assumptions: agent_proposed assumptions MUST state a reversal condition. If you cannot state one, mark the assumption unresolved with reversal null.\n- alternatives: title, status \"hypothetical\", rationale, attribution \"agent_proposed\", epistemic_status \"hypothetical\".\n- unresolved: missing information and author-reserved decisions.\n- open_author_decisions: attribution derived and epistemic_status unresolved; series_question_index and series_question_sha256 copied exactly from series_architecture.open_questions. Use them only for a Series open question this Book must leave to the author. A working Book does not settle an author decision.\n- typed_edges: {id, source (a Book element id), target (a ref), dependency (sets_up, pays_off, depends_on, pressures, contradicts or transforms), function}; a typed edge target is a Book element or a Series node, never a series_question.\n- A source_item whose source_authority is operator_placeholder is a construction placeholder, never author material. Cite it for what its text says, label an inherited claim based only on it as agent_proposed, and never describe its text as the author's words.\n- A creative_proposal is a noncanonical working idea from a Series construction. When this element develops it, explain in text what this Book makes of it; use interpretation only for a genuinely derived element. Do not describe it as already in the Book, and do not describe it as author-adopted.\n- A prior_book_element is an accepted noncanonical working record of an earlier Book, not realized prose. Build on it, and do not describe it as shown on the page.\nPreserve the source's causal, motivational and prospective substance; do not compress it into labels. Do not fabricate attribution, reversal conditions or references to make the object valid. Cite what the source says and mark what it does not say.\n- Inherited claims marked derived require a visible source_item from the author's source. A series_node, series_proposal, creative_proposal, prior_book_element, book_element, or series_question alone is not author source. A source_item marked operator_placeholder is not author material even if its id is visible. For inherited material grounded only in these working sources, use agent_proposed and retain its references and uncertainty. Never cite an unrelated author source merely to satisfy the rule. This rule concerns inherited claims; an open_author_decisions item is derived from its exact question binding.\n- Only a derived element may contain interpretation. Put your contribution to an agent_proposed or unattributed element in text; omit interpretation. A creative proposal's source.label (including author-fixed) does not adopt the proposal or establish an author fact.\n- When accepted_series_history is present, its planning_intent and repeated_context are a read-only, source-bound view supplied by the Series owner. The selected context may inform this provisional Book proposal, but it is not author prose, a Book outcome, or a requirement to incorporate every entry. Keep the Book's interpretation and consequences provisional. Do not invent a Ref kind for accepted facts; when useful, name their exact artifact_id, revision, and fact_id in the element text, and label the Book inference agent_proposed. Preserve uncertainty and the planning intent's stated relevance.\n- When accepted_book_direction is present, it is the Series owner's verified accepted direction for this exact Book, not this Project's accepted Identity and not Book prose. The matching source_item is the one whose id equals the accepted_book_direction.source_item_id field in the packet; it contains the same exact direction and is the only source_item basis for its names and commitments. Preserve its title and central engine in this working proposal; develop consequences provisionally, retain unresolved choices, and cite the source item when an element depends on a direction detail. Do not write story_identity.yaml or accept any layer. If freshness is series_direction_revised, identify it as a historical source rather than implying it follows the current Series Direction.",
+    "user": "{\"accepted_book_direction\": {\"accepted_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:37b2bc7f4f9b718c1753fd774e7c84f9eec08cbce5d427c9aa53aa3513ecdc68\", \"revision\": 1}, \"artifact_id\": \"book-2-direction\", \"authority\": \"accepted_book_direction_read_only\", \"content_hash\": \"sha256:33e056e4ac82bb8fbbe7b6fc84b444f8a806a3008c3d3c0ea46e5a82c3aa2a68\", \"current_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:37b2bc7f4f9b718c1753fd774e7c84f9eec08cbce5d427c9aa53aa3513ecdc68\", \"revision\": 1}, \"direction\": {\"book_number\": 2, \"identity\": {\"alternatives\": [], \"architecture_preferences\": null, \"author_overrides\": [], \"best_basis\": \"genre_aligned\", \"central_engine\": {\"change\": \"The investigator learns that preserving truth requires responsibility for the people bound to it.\", \"conflict\": \"The investigator must authenticate the ledger while deciding which witnesses can survive public exposure.\", \"resistance\": \"The archive's custodians erase witnesses and replace records faster than they can be verified.\", \"stakes\": \"Publishing too soon will destroy the witnesses; waiting will let the custodians erase the truth.\", \"want\": \"Recover a ledger that proves the city falsified the archive.\"}, \"characters\": [], \"confidence\": 0.82, \"core_answer\": \"Telling the truth requires protecting the people erased by the official record.\", \"genre_contract_snapshot\": {\"audience_product\": \"Intellectual satisfaction, epistemic certainty, revelation.\", \"common_failure_modes\": [\"The detective spends more time in therapy than investigating clues\", \"The puzzle is resolved by a magic coincidence rather than deduction\"], \"core_truth\": \"The truth exists, can be discovered through logic, and has a cost.\", \"default_engine_biases\": [\"Deductive logic and plot progression are primary; interiority serves clue logic\"], \"display_name\": \"Mystery\", \"forbidden_mismatches\": [\"no logical explanation\", \"unsolvable puzzle\", \"the real mystery is forgiving oneself\", \"random culprit introduced at the last minute without clues\"], \"genre_id\": \"mystery\", \"optional_tropes\": [\"noir detective\", \"locked room puzzle\", \"unreliable witness\"], \"primary_excitement_beats\": [\"the crime or puzzle presented\", \"red herring or false lead\", \"key clue discovered\", \"the detective endangered or high stakes\", \"the final revelation or confrontation\"], \"psychology_budget\": {\"character_texture\": \"encouraged\", \"level\": \"functional\", \"motivation_clarity\": \"required\", \"psychological_depth\": \"optional\", \"reason\": \"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"}, \"recommended_subversions\": [\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"], \"required_tropes\": [\"clue logic\", \"clever deduction\", \"suspect pool\"], \"scope_profile\": {\"cast_load\": \"medium\", \"compression_strategies\": [\"Use a compact suspect pool.\", \"Limit clue logic to one central chain.\", \"Avoid parallel timelines unless length expands.\"], \"default_length\": \"novel\", \"expansion_strategies\": [\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"], \"mechanical_load\": \"medium\", \"minimum_viable_length\": \"short_story\", \"narrative_runway\": \"medium\", \"natural_lengths\": [\"short_story\", \"novella\", \"novel\"], \"recommended_complexity\": \"standard\", \"scope_failure_modes\": [\"Too many suspects for the chosen length.\", \"Layered clue logic has no room for fair setup and payoff.\"], \"worldbuilding_load\": \"low\"}, \"setup_contract\": {\"baseline_world_establishment\": \"required\", \"compression_strategies\": [\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"], \"emotional_runway\": \"medium\", \"forbidden_shortcuts\": [\"Stating the crime's significance without showing why the community/victim mattered\"], \"minimum_setup_beats\": [\"Establish the detective's context or state of the world\", \"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\", \"Establish the legitimacy of the investigation\"], \"relationship_establishment\": \"optional\"}}, \"genre_profile\": null, \"hard_constraints\": [], \"not_this\": [\"A complete account of every future Book.\"], \"open_questions\": [\"Which witness can safely authenticate the ledger?\"], \"recommendation_mode\": \"opinionated\", \"rejected_directions\": [], \"story_type\": {\"genre\": \"mystery\", \"length_class\": null, \"medium\": \"novel\", \"mode\": \"procedural\", \"subgenres\": [], \"target_audience\": \"adult\"}, \"target_experience\": {\"avoid\": [\"effortless certainty\"], \"avoided_experiences\": [\"effortless certainty\"], \"emotional_trajectory\": null, \"genre_emotion_stack\": null, \"pov_experience_contracts\": null, \"primary\": \"suspicion\", \"primary_emotional_promise\": \"suspicion\", \"progression\": \"curiosity -> distrust -> costly clarity\", \"secondary\": [], \"secondary_palette\": []}, \"title\": \"A Different Harbor\", \"why_this_is_best\": \"It tests the Series promise through one bounded archival conflict.\"}, \"series_commitment_ids\": [\"contested-history\"]}, \"freshness\": \"current\", \"lifecycle\": \"accepted\", \"proposal_id\": \"book-direction-6d1666182ad54bb5973a8e0fbc63f5f6\", \"revision\": 1, \"snapshot_sha256\": \"fb2745e7a1018507b11e7cd11e25eb435dacea391f41313f8e0aca6237d8e894\", \"source_item_id\": \"series-book-direction-2-33e056e4ac82\"}, \"accepted_series_history\": {\"accepted_facts\": [{\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-recovered-founding-ledger@1/founding-ledger-exposed\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-recovered-founding-ledger\", \"fact_id\": \"founding-ledger-exposed\", \"revision\": 1}, \"summary\": \"archive.founding_record is confirmed fraudulent.\", \"why_matters_now\": \"Accepted fact founding-ledger-exposed sets current archive.founding_record to confirmed fraudulent, but Book 2 planning does not reference it, so it remains derived support only.\"}], \"accepted_sources\": [{\"artifact_id\": \"series-direction\", \"artifact_type\": \"series_direction\", \"content_hash\": \"sha256:37b2bc7f4f9b718c1753fd774e7c84f9eec08cbce5d427c9aa53aa3513ecdc68\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"artifact_type\": \"book_direction\", \"content_hash\": \"sha256:2ac82a0c66039603287e8372832bf46bd78093280928f7f06287b82edaf152ae\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-recovered-founding-ledger\", \"artifact_type\": \"accepted_realization_bundle\", \"content_hash\": \"sha256:982f78b40b5988794185fac4eb5ed0860d7f0cdbcdb75ec436c4c968328967c2\", \"lifecycle\": \"accepted\", \"revision\": 1}], \"authority\": \"accepted_series_context_not_canon\", \"book_number\": 2, \"planning_intent\": {\"book_number\": 2, \"intent\": \"Test a new Book direction against the accepted first-Book history.\", \"relevance_refs\": []}, \"repeated_context\": {\"book_number\": 2, \"derivation_version\": \"repeated-map-focus-v2-r1\", \"entries\": [{\"disposition\": \"active\", \"entry_id\": \"contested-history\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"commitment\", \"source_refs\": [{\"artifact_id\": \"series-direction\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"revision\": 1}], \"summary\": \"Every Book must expose a consequential conflict between official history and lived memory.\", \"why_matters_now\": \"Accepted Series commitment contested-history is carried by accepted Book 1 direction history, so it remains a constraint on Book 2 planning.\"}], \"generated_from\": [{\"artifact_id\": \"series-direction\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-recovered-founding-ledger\", \"revision\": 1}], \"groups\": [], \"history_entries\": [{\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-recovered-founding-ledger@1/founding-ledger-exposed\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-recovered-founding-ledger\", \"fact_id\": \"founding-ledger-exposed\", \"revision\": 1}], \"summary\": \"archive.founding_record is confirmed fraudulent.\", \"why_matters_now\": \"Accepted fact founding-ledger-exposed sets current archive.founding_record to confirmed fraudulent, but Book 2 planning does not reference it, so it remains derived support only.\"}], \"trigger_refs\": []}, \"snapshot_sha256\": \"36f3da9d421358f09670459c05b5c91ba83647d802e4be401b79752799d59db0\"}, \"author_source\": {\"accepted_book_direction\": {\"accepted_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:37b2bc7f4f9b718c1753fd774e7c84f9eec08cbce5d427c9aa53aa3513ecdc68\", \"revision\": 1}, \"artifact_id\": \"book-2-direction\", \"authority\": \"accepted_book_direction_read_only\", \"content_hash\": \"sha256:33e056e4ac82bb8fbbe7b6fc84b444f8a806a3008c3d3c0ea46e5a82c3aa2a68\", \"current_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:37b2bc7f4f9b718c1753fd774e7c84f9eec08cbce5d427c9aa53aa3513ecdc68\", \"revision\": 1}, \"direction\": {\"book_number\": 2, \"identity\": {\"alternatives\": [], \"architecture_preferences\": null, \"author_overrides\": [], \"best_basis\": \"genre_aligned\", \"central_engine\": {\"change\": \"The investigator learns that preserving truth requires responsibility for the people bound to it.\", \"conflict\": \"The investigator must authenticate the ledger while deciding which witnesses can survive public exposure.\", \"resistance\": \"The archive's custodians erase witnesses and replace records faster than they can be verified.\", \"stakes\": \"Publishing too soon will destroy the witnesses; waiting will let the custodians erase the truth.\", \"want\": \"Recover a ledger that proves the city falsified the archive.\"}, \"characters\": [], \"confidence\": 0.82, \"core_answer\": \"Telling the truth requires protecting the people erased by the official record.\", \"genre_contract_snapshot\": {\"audience_product\": \"Intellectual satisfaction, epistemic certainty, revelation.\", \"common_failure_modes\": [\"The detective spends more time in therapy than investigating clues\", \"The puzzle is resolved by a magic coincidence rather than deduction\"], \"core_truth\": \"The truth exists, can be discovered through logic, and has a cost.\", \"default_engine_biases\": [\"Deductive logic and plot progression are primary; interiority serves clue logic\"], \"display_name\": \"Mystery\", \"forbidden_mismatches\": [\"no logical explanation\", \"unsolvable puzzle\", \"the real mystery is forgiving oneself\", \"random culprit introduced at the last minute without clues\"], \"genre_id\": \"mystery\", \"optional_tropes\": [\"noir detective\", \"locked room puzzle\", \"unreliable witness\"], \"primary_excitement_beats\": [\"the crime or puzzle presented\", \"red herring or false lead\", \"key clue discovered\", \"the detective endangered or high stakes\", \"the final revelation or confrontation\"], \"psychology_budget\": {\"character_texture\": \"encouraged\", \"level\": \"functional\", \"motivation_clarity\": \"required\", \"psychological_depth\": \"optional\", \"reason\": \"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"}, \"recommended_subversions\": [\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"], \"required_tropes\": [\"clue logic\", \"clever deduction\", \"suspect pool\"], \"scope_profile\": {\"cast_load\": \"medium\", \"compression_strategies\": [\"Use a compact suspect pool.\", \"Limit clue logic to one central chain.\", \"Avoid parallel timelines unless length expands.\"], \"default_length\": \"novel\", \"expansion_strategies\": [\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"], \"mechanical_load\": \"medium\", \"minimum_viable_length\": \"short_story\", \"narrative_runway\": \"medium\", \"natural_lengths\": [\"short_story\", \"novella\", \"novel\"], \"recommended_complexity\": \"standard\", \"scope_failure_modes\": [\"Too many suspects for the chosen length.\", \"Layered clue logic has no room for fair setup and payoff.\"], \"worldbuilding_load\": \"low\"}, \"setup_contract\": {\"baseline_world_establishment\": \"required\", \"compression_strategies\": [\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"], \"emotional_runway\": \"medium\", \"forbidden_shortcuts\": [\"Stating the crime's significance without showing why the community/victim mattered\"], \"minimum_setup_beats\": [\"Establish the detective's context or state of the world\", \"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\", \"Establish the legitimacy of the investigation\"], \"relationship_establishment\": \"optional\"}}, \"genre_profile\": null, \"hard_constraints\": [], \"not_this\": [\"A complete account of every future Book.\"], \"open_questions\": [\"Which witness can safely authenticate the ledger?\"], \"recommendation_mode\": \"opinionated\", \"rejected_directions\": [], \"story_type\": {\"genre\": \"mystery\", \"length_class\": null, \"medium\": \"novel\", \"mode\": \"procedural\", \"subgenres\": [], \"target_audience\": \"adult\"}, \"target_experience\": {\"avoid\": [\"effortless certainty\"], \"avoided_experiences\": [\"effortless certainty\"], \"emotional_trajectory\": null, \"genre_emotion_stack\": null, \"pov_experience_contracts\": null, \"primary\": \"suspicion\", \"primary_emotional_promise\": \"suspicion\", \"progression\": \"curiosity -> distrust -> costly clarity\", \"secondary\": [], \"secondary_palette\": []}, \"title\": \"A Different Harbor\", \"why_this_is_best\": \"It tests the Series promise through one bounded archival conflict.\"}, \"series_commitment_ids\": [\"contested-history\"]}, \"freshness\": \"current\", \"lifecycle\": \"accepted\", \"proposal_id\": \"book-direction-6d1666182ad54bb5973a8e0fbc63f5f6\", \"revision\": 1, \"snapshot_sha256\": \"fb2745e7a1018507b11e7cd11e25eb435dacea391f41313f8e0aca6237d8e894\", \"source_item_id\": \"series-book-direction-2-33e056e4ac82\"}, \"book_source\": [{\"content\": \"Book two turns the gate table into a question of trust. The council must decide whether the ledger may be read by the children who inherit it. The return stays promised.\", \"group\": \"book-2\", \"id\": \"book-2-source\", \"title\": \"Book 2 source\"}, {\"accepted_source\": {\"accepted_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:37b2bc7f4f9b718c1753fd774e7c84f9eec08cbce5d427c9aa53aa3513ecdc68\", \"revision\": 1}, \"artifact_id\": \"book-2-direction\", \"authority\": \"accepted_book_direction_read_only\", \"content_hash\": \"sha256:33e056e4ac82bb8fbbe7b6fc84b444f8a806a3008c3d3c0ea46e5a82c3aa2a68\", \"current_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:37b2bc7f4f9b718c1753fd774e7c84f9eec08cbce5d427c9aa53aa3513ecdc68\", \"revision\": 1}, \"freshness\": \"current\", \"lifecycle\": \"accepted\", \"proposal_id\": \"book-direction-6d1666182ad54bb5973a8e0fbc63f5f6\", \"revision\": 1, \"snapshot_sha256\": \"fb2745e7a1018507b11e7cd11e25eb435dacea391f41313f8e0aca6237d8e894\"}, \"content\": \"{\\\"book_number\\\": 2, \\\"identity\\\": {\\\"alternatives\\\": [], \\\"architecture_preferences\\\": null, \\\"author_overrides\\\": [], \\\"best_basis\\\": \\\"genre_aligned\\\", \\\"central_engine\\\": {\\\"change\\\": \\\"The investigator learns that preserving truth requires responsibility for the people bound to it.\\\", \\\"conflict\\\": \\\"The investigator must authenticate the ledger while deciding which witnesses can survive public exposure.\\\", \\\"resistance\\\": \\\"The archive's custodians erase witnesses and replace records faster than they can be verified.\\\", \\\"stakes\\\": \\\"Publishing too soon will destroy the witnesses; waiting will let the custodians erase the truth.\\\", \\\"want\\\": \\\"Recover a ledger that proves the city falsified the archive.\\\"}, \\\"characters\\\": [], \\\"confidence\\\": 0.82, \\\"core_answer\\\": \\\"Telling the truth requires protecting the people erased by the official record.\\\", \\\"genre_contract_snapshot\\\": {\\\"audience_product\\\": \\\"Intellectual satisfaction, epistemic certainty, revelation.\\\", \\\"common_failure_modes\\\": [\\\"The detective spends more time in therapy than investigating clues\\\", \\\"The puzzle is resolved by a magic coincidence rather than deduction\\\"], \\\"core_truth\\\": \\\"The truth exists, can be discovered through logic, and has a cost.\\\", \\\"default_engine_biases\\\": [\\\"Deductive logic and plot progression are primary; interiority serves clue logic\\\"], \\\"display_name\\\": \\\"Mystery\\\", \\\"forbidden_mismatches\\\": [\\\"no logical explanation\\\", \\\"unsolvable puzzle\\\", \\\"the real mystery is forgiving oneself\\\", \\\"random culprit introduced at the last minute without clues\\\"], \\\"genre_id\\\": \\\"mystery\\\", \\\"optional_tropes\\\": [\\\"noir detective\\\", \\\"locked room puzzle\\\", \\\"unreliable witness\\\"], \\\"primary_excitement_beats\\\": [\\\"the crime or puzzle presented\\\", \\\"red herring or false lead\\\", \\\"key clue discovered\\\", \\\"the detective endangered or high stakes\\\", \\\"the final revelation or confrontation\\\"], \\\"psychology_budget\\\": {\\\"character_texture\\\": \\\"encouraged\\\", \\\"level\\\": \\\"functional\\\", \\\"motivation_clarity\\\": \\\"required\\\", \\\"psychological_depth\\\": \\\"optional\\\", \\\"reason\\\": \\\"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\\\"}, \\\"recommended_subversions\\\": [\\\"The detective solves the mystery perfectly but the social/legal outcome is compromised\\\"], \\\"required_tropes\\\": [\\\"clue logic\\\", \\\"clever deduction\\\", \\\"suspect pool\\\"], \\\"scope_profile\\\": {\\\"cast_load\\\": \\\"medium\\\", \\\"compression_strategies\\\": [\\\"Use a compact suspect pool.\\\", \\\"Limit clue logic to one central chain.\\\", \\\"Avoid parallel timelines unless length expands.\\\"], \\\"default_length\\\": \\\"novel\\\", \\\"expansion_strategies\\\": [\\\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\\\"], \\\"mechanical_load\\\": \\\"medium\\\", \\\"minimum_viable_length\\\": \\\"short_story\\\", \\\"narrative_runway\\\": \\\"medium\\\", \\\"natural_lengths\\\": [\\\"short_story\\\", \\\"novella\\\", \\\"novel\\\"], \\\"recommended_complexity\\\": \\\"standard\\\", \\\"scope_failure_modes\\\": [\\\"Too many suspects for the chosen length.\\\", \\\"Layered clue logic has no room for fair setup and payoff.\\\"], \\\"worldbuilding_load\\\": \\\"low\\\"}, \\\"setup_contract\\\": {\\\"baseline_world_establishment\\\": \\\"required\\\", \\\"compression_strategies\\\": [\\\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\\\"], \\\"emotional_runway\\\": \\\"medium\\\", \\\"forbidden_shortcuts\\\": [\\\"Stating the crime's significance without showing why the community/victim mattered\\\"], \\\"minimum_setup_beats\\\": [\\\"Establish the detective's context or state of the world\\\", \\\"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\\\", \\\"Establish the legitimacy of the investigation\\\"], \\\"relationship_establishment\\\": \\\"optional\\\"}}, \\\"genre_profile\\\": null, \\\"hard_constraints\\\": [], \\\"not_this\\\": [\\\"A complete account of every future Book.\\\"], \\\"open_questions\\\": [\\\"Which witness can safely authenticate the ledger?\\\"], \\\"recommendation_mode\\\": \\\"opinionated\\\", \\\"rejected_directions\\\": [], \\\"story_type\\\": {\\\"genre\\\": \\\"mystery\\\", \\\"length_class\\\": null, \\\"medium\\\": \\\"novel\\\", \\\"mode\\\": \\\"procedural\\\", \\\"subgenres\\\": [], \\\"target_audience\\\": \\\"adult\\\"}, \\\"target_experience\\\": {\\\"avoid\\\": [\\\"effortless certainty\\\"], \\\"avoided_experiences\\\": [\\\"effortless certainty\\\"], \\\"emotional_trajectory\\\": null, \\\"genre_emotion_stack\\\": null, \\\"pov_experience_contracts\\\": null, \\\"primary\\\": \\\"suspicion\\\", \\\"primary_emotional_promise\\\": \\\"suspicion\\\", \\\"progression\\\": \\\"curiosity -> distrust -> costly clarity\\\", \\\"secondary\\\": [], \\\"secondary_palette\\\": []}, \\\"title\\\": \\\"A Different Harbor\\\", \\\"why_this_is_best\\\": \\\"It tests the Series promise through one bounded archival conflict.\\\"}, \\\"series_commitment_ids\\\": [\\\"contested-history\\\"]}\", \"group\": \"book-2\", \"id\": \"series-book-direction-2-33e056e4ac82\", \"title\": \"Accepted Book 2 Direction\"}], \"creative_intentions\": [], \"story_vision\": [{\"content\": \"A shared water commons; wonder, belonging and a long return.\", \"id\": \"story-vision\", \"title\": \"Story Vision\"}]}, \"book_number\": 2, \"operation\": \"develop\", \"schema\": \"auteur_working_book_architecture_request_v1\", \"series_architecture\": {\"candidate\": {\"complex_emotions\": [], \"emotion_targets\": [], \"genre_contracts\": [], \"genre_interactions\": [], \"interpretations\": [], \"links\": [{\"function\": \"the ledger keeps the return open\", \"id\": \"ledger_to_return\", \"source\": \"eng_ledger\", \"target\": \"str_long_return\"}], \"nodes\": [{\"category\": \"reader_experience\", \"id\": \"rx_wonder\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"Readers feel the scale of shared water.\", \"title\": \"Wonder at the commons\"}, {\"category\": \"engine\", \"id\": \"eng_ledger\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"Every withdrawal is recorded and can be disputed.\", \"title\": \"The ledger\"}, {\"category\": \"structure\", \"id\": \"str_long_return\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"A promised return that the Series must eventually confront.\", \"title\": \"The long return\"}, {\"category\": \"other\", \"id\": \"inst_gate\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"An institution that allots water at the gate.\", \"title\": \"Gate table\"}], \"open_questions\": [\"Who may read the shared ledger?\", \"How much of the long return is promised?\"], \"opportunities\": [], \"phases\": [], \"schema_version\": 2, \"summary\": \"A shared ledger governs the water commons across generations.\"}, \"candidate_sha256\": \"2a87f612eed90c713b36c69aed88c1d1f0f36f9c3a361853be33580576b5670b\", \"open_questions\": [{\"index\": 0, \"sha256\": \"c1ec85551002b503c1a6626fc559dff943a762c9cd765f9146bc1e6300d78045\", \"text\": \"Who may read the shared ledger?\"}, {\"index\": 1, \"sha256\": \"1c8e188d817b6e52e5ef078c56c176b9cadc8c7604630d7ca66f873fbf8a6d21\", \"text\": \"How much of the long return is promised?\"}], \"request_sha256\": \"bb3ba41fe2dcd9e628aebdb3cc9163777df0df8ce9fd3645e5111678be084044\"}, \"visible_source_ids\": [\"book-2-source\", \"series-book-direction-2-33e056e4ac82\", \"story-vision\"]}",
+    "settings": {
+      "book_number": 2,
+      "series_request_sha256": "bb3ba41fe2dcd9e628aebdb3cc9163777df0df8ce9fd3645e5111678be084044",
+      "source_sha256": "7310b54f917a70a6179be512000a0fc65916c83147906eb031e317f3fe132d6b",
+      "freshness_format": 1,
+      "develop_instruction": 3,
+      "accepted_series_history_sha256": "36f3da9d421358f09670459c05b5c91ba83647d802e4be401b79752799d59db0"
+    },
+    "request_sha256": "bfe19c90c1f38e7d61d9291d8a816e917fb290e176da50188864d0ba54673039",
+    "output_contract": {
+      "schema": "auteur_host_agent_output_contract_v1",
+      "version": 1,
+      "model": "WorkingBookArchitecture",
+      "json_schema": {
+        "$defs": {
+          "AgentElement": {
+            "additionalProperties": false,
+            "description": "A Book-level motive or constraint. A proper name requires a visible source for the name.",
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Id",
+                "type": "string"
+              },
+              "text": {
+                "maxLength": 8000,
+                "minLength": 1,
+                "title": "Text",
+                "type": "string"
+              },
+              "refs": {
+                "items": {
+                  "$ref": "#/$defs/Ref"
+                },
+                "maxItems": 24,
+                "title": "Refs",
+                "type": "array"
+              },
+              "provenance": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "author_fixed",
+                      "derived",
+                      "agent_proposed",
+                      "hypothetical",
+                      "unresolved",
+                      "accepted",
+                      "unlabelled"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Provenance"
+              },
+              "attribution": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "derived",
+                      "agent_proposed",
+                      "unattributed"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Attribution"
+              },
+              "epistemic_status": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "asserted",
+                      "hypothetical",
+                      "unresolved",
+                      "conditional",
+                      "rejected"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Epistemic Status"
+              },
+              "interpretation": {
+                "anyOf": [
+                  {
+                    "maxLength": 2000,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Interpretation"
+              },
+              "name": {
+                "anyOf": [
+                  {
+                    "maxLength": 120,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Name"
+              },
+              "name_source": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/Ref"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null
+              }
+            },
+            "required": [
+              "id",
+              "text"
+            ],
+            "title": "AgentElement",
+            "type": "object"
+          },
+          "AlternativeElement": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Id",
+                "type": "string"
+              },
+              "text": {
+                "maxLength": 8000,
+                "minLength": 1,
+                "title": "Text",
+                "type": "string"
+              },
+              "refs": {
+                "items": {
+                  "$ref": "#/$defs/Ref"
+                },
+                "maxItems": 24,
+                "title": "Refs",
+                "type": "array"
+              },
+              "provenance": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "author_fixed",
+                      "derived",
+                      "agent_proposed",
+                      "hypothetical",
+                      "unresolved",
+                      "accepted",
+                      "unlabelled"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Provenance"
+              },
+              "attribution": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "derived",
+                      "agent_proposed",
+                      "unattributed"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Attribution"
+              },
+              "epistemic_status": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "asserted",
+                      "hypothetical",
+                      "unresolved",
+                      "conditional",
+                      "rejected"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Epistemic Status"
+              },
+              "interpretation": {
+                "anyOf": [
+                  {
+                    "maxLength": 2000,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Interpretation"
+              },
+              "title": {
+                "maxLength": 160,
+                "minLength": 1,
+                "title": "Title",
+                "type": "string"
+              },
+              "status": {
+                "const": "hypothetical",
+                "title": "Status",
+                "type": "string"
+              },
+              "rationale": {
+                "maxLength": 2000,
+                "minLength": 1,
+                "title": "Rationale",
+                "type": "string"
+              },
+              "responsibility": {
+                "default": "in_service",
+                "enum": [
+                  "in_service",
+                  "alternative_responsibility"
+                ],
+                "title": "Responsibility",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "title",
+              "status",
+              "rationale"
+            ],
+            "title": "AlternativeElement",
+            "type": "object"
+          },
+          "AssumptionElement": {
+            "additionalProperties": false,
+            "description": "A provisional assumption. An unknown reversal is recorded as unknown; it is not an open author question.",
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Id",
+                "type": "string"
+              },
+              "text": {
+                "maxLength": 8000,
+                "minLength": 1,
+                "title": "Text",
+                "type": "string"
+              },
+              "refs": {
+                "items": {
+                  "$ref": "#/$defs/Ref"
+                },
+                "maxItems": 24,
+                "title": "Refs",
+                "type": "array"
+              },
+              "provenance": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "author_fixed",
+                      "derived",
+                      "agent_proposed",
+                      "hypothetical",
+                      "unresolved",
+                      "accepted",
+                      "unlabelled"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Provenance"
+              },
+              "attribution": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "derived",
+                      "agent_proposed",
+                      "unattributed"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Attribution"
+              },
+              "epistemic_status": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "asserted",
+                      "hypothetical",
+                      "unresolved",
+                      "conditional",
+                      "rejected"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Epistemic Status"
+              },
+              "interpretation": {
+                "anyOf": [
+                  {
+                    "maxLength": 2000,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Interpretation"
+              },
+              "reversal": {
+                "anyOf": [
+                  {
+                    "maxLength": 1200,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Reversal"
+              }
+            },
+            "required": [
+              "id",
+              "text"
+            ],
+            "title": "AssumptionElement",
+            "type": "object"
+          },
+          "BookElement": {
+            "additionalProperties": false,
+            "description": "One Book element. Two forms are readable; an element uses only one of them.\n\nLegacy form (Book records written before this correction): `provenance` alone. Its `unresolved`\nvalue mixed unknown attribution, genuine open questions and assumptions without a reversal, so\nlegacy `unresolved` stays ambiguous and is never reinterpreted.\n\nExplicit form: `attribution` (what supports the statement) and `epistemic_status` (where the statement\nstands in the working proposal). Commitment authority is projected from these and from the author\ndecision list. It is never stored, so no element can carry an authority claim of its own.",
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Id",
+                "type": "string"
+              },
+              "text": {
+                "maxLength": 8000,
+                "minLength": 1,
+                "title": "Text",
+                "type": "string"
+              },
+              "refs": {
+                "items": {
+                  "$ref": "#/$defs/Ref"
+                },
+                "maxItems": 24,
+                "title": "Refs",
+                "type": "array"
+              },
+              "provenance": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "author_fixed",
+                      "derived",
+                      "agent_proposed",
+                      "hypothetical",
+                      "unresolved",
+                      "accepted",
+                      "unlabelled"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Provenance"
+              },
+              "attribution": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "derived",
+                      "agent_proposed",
+                      "unattributed"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Attribution"
+              },
+              "epistemic_status": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "asserted",
+                      "hypothetical",
+                      "unresolved",
+                      "conditional",
+                      "rejected"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Epistemic Status"
+              },
+              "interpretation": {
+                "anyOf": [
+                  {
+                    "maxLength": 2000,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Interpretation"
+              }
+            },
+            "required": [
+              "id",
+              "text"
+            ],
+            "title": "BookElement",
+            "type": "object"
+          },
+          "ChoiceBlock": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Id",
+                "type": "string"
+              },
+              "text": {
+                "maxLength": 8000,
+                "minLength": 1,
+                "title": "Text",
+                "type": "string"
+              },
+              "refs": {
+                "items": {
+                  "$ref": "#/$defs/Ref"
+                },
+                "maxItems": 24,
+                "title": "Refs",
+                "type": "array"
+              },
+              "provenance": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "author_fixed",
+                      "derived",
+                      "agent_proposed",
+                      "hypothetical",
+                      "unresolved",
+                      "accepted",
+                      "unlabelled"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Provenance"
+              },
+              "attribution": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "derived",
+                      "agent_proposed",
+                      "unattributed"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Attribution"
+              },
+              "epistemic_status": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "asserted",
+                      "hypothetical",
+                      "unresolved",
+                      "conditional",
+                      "rejected"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Epistemic Status"
+              },
+              "interpretation": {
+                "anyOf": [
+                  {
+                    "maxLength": 2000,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Interpretation"
+              },
+              "options": {
+                "items": {
+                  "$ref": "#/$defs/BookElement"
+                },
+                "maxItems": 6,
+                "minItems": 2,
+                "title": "Options",
+                "type": "array"
+              },
+              "chosen_option_id": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Chosen Option Id",
+                "type": "string"
+              },
+              "costs_kept_visible": {
+                "items": {
+                  "$ref": "#/$defs/BookElement"
+                },
+                "maxItems": 12,
+                "minItems": 1,
+                "title": "Costs Kept Visible",
+                "type": "array"
+              },
+              "transformation": {
+                "$ref": "#/$defs/BookElement"
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "options",
+              "chosen_option_id",
+              "costs_kept_visible",
+              "transformation"
+            ],
+            "title": "ChoiceBlock",
+            "type": "object"
+          },
+          "ClosureElement": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Id",
+                "type": "string"
+              },
+              "text": {
+                "maxLength": 8000,
+                "minLength": 1,
+                "title": "Text",
+                "type": "string"
+              },
+              "refs": {
+                "items": {
+                  "$ref": "#/$defs/Ref"
+                },
+                "maxItems": 24,
+                "title": "Refs",
+                "type": "array"
+              },
+              "provenance": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "author_fixed",
+                      "derived",
+                      "agent_proposed",
+                      "hypothetical",
+                      "unresolved",
+                      "accepted",
+                      "unlabelled"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Provenance"
+              },
+              "attribution": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "derived",
+                      "agent_proposed",
+                      "unattributed"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Attribution"
+              },
+              "epistemic_status": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "asserted",
+                      "hypothetical",
+                      "unresolved",
+                      "conditional",
+                      "rejected"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Epistemic Status"
+              },
+              "interpretation": {
+                "anyOf": [
+                  {
+                    "maxLength": 2000,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Interpretation"
+              },
+              "closure": {
+                "title": "Closure",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "closure"
+            ],
+            "title": "ClosureElement",
+            "type": "object"
+          },
+          "ConsequenceElement": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Id",
+                "type": "string"
+              },
+              "text": {
+                "maxLength": 8000,
+                "minLength": 1,
+                "title": "Text",
+                "type": "string"
+              },
+              "refs": {
+                "items": {
+                  "$ref": "#/$defs/Ref"
+                },
+                "maxItems": 24,
+                "title": "Refs",
+                "type": "array"
+              },
+              "provenance": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "author_fixed",
+                      "derived",
+                      "agent_proposed",
+                      "hypothetical",
+                      "unresolved",
+                      "accepted",
+                      "unlabelled"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Provenance"
+              },
+              "attribution": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "derived",
+                      "agent_proposed",
+                      "unattributed"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Attribution"
+              },
+              "epistemic_status": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "asserted",
+                      "hypothetical",
+                      "unresolved",
+                      "conditional",
+                      "rejected"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Epistemic Status"
+              },
+              "interpretation": {
+                "anyOf": [
+                  {
+                    "maxLength": 2000,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Interpretation"
+              },
+              "kind": {
+                "enum": [
+                  "changes",
+                  "preserves",
+                  "complicates"
+                ],
+                "title": "Kind",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "kind"
+            ],
+            "title": "ConsequenceElement",
+            "type": "object"
+          },
+          "DecisionElement": {
+            "additionalProperties": false,
+            "description": "An author decision, bound to one Series open question by index and text hash. It stays unresolved.",
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Id",
+                "type": "string"
+              },
+              "text": {
+                "maxLength": 8000,
+                "minLength": 1,
+                "title": "Text",
+                "type": "string"
+              },
+              "refs": {
+                "items": {
+                  "$ref": "#/$defs/Ref"
+                },
+                "maxItems": 24,
+                "title": "Refs",
+                "type": "array"
+              },
+              "provenance": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "author_fixed",
+                      "derived",
+                      "agent_proposed",
+                      "hypothetical",
+                      "unresolved",
+                      "accepted",
+                      "unlabelled"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Provenance"
+              },
+              "attribution": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "derived",
+                      "agent_proposed",
+                      "unattributed"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Attribution"
+              },
+              "epistemic_status": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "asserted",
+                      "hypothetical",
+                      "unresolved",
+                      "conditional",
+                      "rejected"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Epistemic Status"
+              },
+              "interpretation": {
+                "anyOf": [
+                  {
+                    "maxLength": 2000,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Interpretation"
+              },
+              "series_question_index": {
+                "maximum": 63,
+                "minimum": 0,
+                "title": "Series Question Index",
+                "type": "integer"
+              },
+              "series_question_sha256": {
+                "pattern": "^[0-9a-f]{64}$",
+                "title": "Series Question Sha256",
+                "type": "string"
+              },
+              "series_question_id": {
+                "anyOf": [
+                  {
+                    "pattern": "^q-[a-z0-9][a-z0-9_-]{0,60}$",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Series Question Id"
+              },
+              "series_question_version": {
+                "anyOf": [
+                  {
+                    "pattern": "^[0-9a-f]{64}$",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Series Question Version"
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "series_question_index",
+              "series_question_sha256"
+            ],
+            "title": "DecisionElement",
+            "type": "object"
+          },
+          "DependencyType": {
+            "enum": [
+              "sets_up",
+              "pays_off",
+              "depends_on",
+              "pressures",
+              "contradicts",
+              "transforms"
+            ],
+            "title": "DependencyType",
+            "type": "string"
+          },
+          "EngineElement": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Id",
+                "type": "string"
+              },
+              "text": {
+                "maxLength": 8000,
+                "minLength": 1,
+                "title": "Text",
+                "type": "string"
+              },
+              "refs": {
+                "items": {
+                  "$ref": "#/$defs/Ref"
+                },
+                "maxItems": 24,
+                "title": "Refs",
+                "type": "array"
+              },
+              "provenance": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "author_fixed",
+                      "derived",
+                      "agent_proposed",
+                      "hypothetical",
+                      "unresolved",
+                      "accepted",
+                      "unlabelled"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Provenance"
+              },
+              "attribution": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "derived",
+                      "agent_proposed",
+                      "unattributed"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Attribution"
+              },
+              "epistemic_status": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "asserted",
+                      "hypothetical",
+                      "unresolved",
+                      "conditional",
+                      "rejected"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Epistemic Status"
+              },
+              "interpretation": {
+                "anyOf": [
+                  {
+                    "maxLength": 2000,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Interpretation"
+              },
+              "condition": {
+                "maxLength": 1200,
+                "minLength": 1,
+                "title": "Condition",
+                "type": "string"
+              },
+              "choice": {
+                "anyOf": [
+                  {
+                    "maxLength": 1200,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Choice"
+              },
+              "consequence": {
+                "maxLength": 1200,
+                "minLength": 1,
+                "title": "Consequence",
+                "type": "string"
+              },
+              "changed_state": {
+                "maxLength": 1200,
+                "minLength": 1,
+                "title": "Changed State",
+                "type": "string"
+              },
+              "new_possibility": {
+                "anyOf": [
+                  {
+                    "maxLength": 1200,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "New Possibility"
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "condition",
+              "consequence",
+              "changed_state"
+            ],
+            "title": "EngineElement",
+            "type": "object"
+          },
+          "FunctionBlock": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Id",
+                "type": "string"
+              },
+              "text": {
+                "maxLength": 8000,
+                "minLength": 1,
+                "title": "Text",
+                "type": "string"
+              },
+              "refs": {
+                "items": {
+                  "$ref": "#/$defs/Ref"
+                },
+                "maxItems": 24,
+                "title": "Refs",
+                "type": "array"
+              },
+              "provenance": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "author_fixed",
+                      "derived",
+                      "agent_proposed",
+                      "hypothetical",
+                      "unresolved",
+                      "accepted",
+                      "unlabelled"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Provenance"
+              },
+              "attribution": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "derived",
+                      "agent_proposed",
+                      "unattributed"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Attribution"
+              },
+              "epistemic_status": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "asserted",
+                      "hypothetical",
+                      "unresolved",
+                      "conditional",
+                      "rejected"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Epistemic Status"
+              },
+              "interpretation": {
+                "anyOf": [
+                  {
+                    "maxLength": 2000,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Interpretation"
+              },
+              "question": {
+                "maxLength": 1000,
+                "minLength": 1,
+                "title": "Question",
+                "type": "string"
+              },
+              "pressure": {
+                "maxLength": 2000,
+                "minLength": 1,
+                "title": "Pressure",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "question",
+              "pressure"
+            ],
+            "title": "FunctionBlock",
+            "type": "object"
+          },
+          "PossibilityElement": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Id",
+                "type": "string"
+              },
+              "text": {
+                "maxLength": 8000,
+                "minLength": 1,
+                "title": "Text",
+                "type": "string"
+              },
+              "refs": {
+                "items": {
+                  "$ref": "#/$defs/Ref"
+                },
+                "maxItems": 24,
+                "title": "Refs",
+                "type": "array"
+              },
+              "provenance": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "author_fixed",
+                      "derived",
+                      "agent_proposed",
+                      "hypothetical",
+                      "unresolved",
+                      "accepted",
+                      "unlabelled"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Provenance"
+              },
+              "attribution": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "derived",
+                      "agent_proposed",
+                      "unattributed"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Attribution"
+              },
+              "epistemic_status": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "asserted",
+                      "hypothetical",
+                      "unresolved",
+                      "conditional",
+                      "rejected"
+                    ],
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Epistemic Status"
+              },
+              "interpretation": {
+                "anyOf": [
+                  {
+                    "maxLength": 2000,
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Interpretation"
+              },
+              "kind": {
+                "enum": [
+                  "enabled",
+                  "closed"
+                ],
+                "title": "Kind",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "kind"
+            ],
+            "title": "PossibilityElement",
+            "type": "object"
+          },
+          "Ref": {
+            "additionalProperties": false,
+            "description": "A typed reference: a Series node, a Book element, a visible author-source item, a persistent Series question, or a\nstage of a completed Series-level synthesis carried into this Book as a noncanonical proposal (`series_proposal`).\n\nA `series_question` reference names the question by its stable identity; the owner records the binding (the\nquestion's position and wording at one Series version, and that version). The binding fields are owner-recorded:\na response may repeat them only when they equal what the owner records. They are dropped from the stored JSON\nwhen unset, so records written before question references existed keep their shape and content digest.",
+            "properties": {
+              "kind": {
+                "enum": [
+                  "series_node",
+                  "book_element",
+                  "source_item",
+                  "series_question",
+                  "series_proposal",
+                  "creative_proposal",
+                  "prior_book_element"
+                ],
+                "title": "Kind",
+                "type": "string"
+              },
+              "id": {
+                "maxLength": 120,
+                "minLength": 1,
+                "title": "Id",
+                "type": "string"
+              },
+              "series_question_index": {
+                "anyOf": [
+                  {
+                    "maximum": 63,
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Series Question Index"
+              },
+              "series_question_sha256": {
+                "anyOf": [
+                  {
+                    "pattern": "^[0-9a-f]{64}$",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Series Question Sha256"
+              },
+              "series_question_version": {
+                "anyOf": [
+                  {
+                    "pattern": "^[0-9a-f]{64}$",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Series Question Version"
+              }
+            },
+            "required": [
+              "kind",
+              "id"
+            ],
+            "title": "Ref",
+            "type": "object"
+          },
+          "TypedEdge": {
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Id",
+                "type": "string"
+              },
+              "source": {
+                "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+                "title": "Source",
+                "type": "string"
+              },
+              "target": {
+                "$ref": "#/$defs/Ref"
+              },
+              "dependency": {
+                "$ref": "#/$defs/DependencyType"
+              },
+              "function": {
+                "maxLength": 400,
+                "minLength": 1,
+                "title": "Function",
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "source",
+              "target",
+              "dependency",
+              "function"
+            ],
+            "title": "TypedEdge",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1,
+            "title": "Schema Version",
+            "type": "integer"
+          },
+          "book_number": {
+            "maximum": 60,
+            "minimum": 1,
+            "title": "Book Number",
+            "type": "integer"
+          },
+          "title": {
+            "maxLength": 160,
+            "minLength": 1,
+            "title": "Title",
+            "type": "string"
+          },
+          "function": {
+            "$ref": "#/$defs/FunctionBlock"
+          },
+          "inherited": {
+            "items": {
+              "$ref": "#/$defs/BookElement"
+            },
+            "maxItems": 24,
+            "title": "Inherited",
+            "type": "array"
+          },
+          "engines": {
+            "items": {
+              "$ref": "#/$defs/EngineElement"
+            },
+            "maxItems": 12,
+            "minItems": 1,
+            "title": "Engines",
+            "type": "array"
+          },
+          "agents": {
+            "items": {
+              "$ref": "#/$defs/AgentElement"
+            },
+            "maxItems": 16,
+            "title": "Agents",
+            "type": "array"
+          },
+          "choice": {
+            "$ref": "#/$defs/ChoiceBlock"
+          },
+          "local_resolution": {
+            "items": {
+              "$ref": "#/$defs/ClosureElement"
+            },
+            "maxItems": 16,
+            "minItems": 1,
+            "title": "Local Resolution",
+            "type": "array"
+          },
+          "series_consequences": {
+            "items": {
+              "$ref": "#/$defs/ConsequenceElement"
+            },
+            "maxItems": 16,
+            "minItems": 1,
+            "title": "Series Consequences",
+            "type": "array"
+          },
+          "later_possibilities": {
+            "items": {
+              "$ref": "#/$defs/PossibilityElement"
+            },
+            "maxItems": 16,
+            "title": "Later Possibilities",
+            "type": "array"
+          },
+          "assumptions": {
+            "items": {
+              "$ref": "#/$defs/AssumptionElement"
+            },
+            "maxItems": 24,
+            "minItems": 1,
+            "title": "Assumptions",
+            "type": "array"
+          },
+          "alternatives": {
+            "items": {
+              "$ref": "#/$defs/AlternativeElement"
+            },
+            "maxItems": 12,
+            "title": "Alternatives",
+            "type": "array"
+          },
+          "unresolved": {
+            "items": {
+              "$ref": "#/$defs/BookElement"
+            },
+            "maxItems": 32,
+            "title": "Unresolved",
+            "type": "array"
+          },
+          "open_author_decisions": {
+            "items": {
+              "$ref": "#/$defs/DecisionElement"
+            },
+            "maxItems": 16,
+            "title": "Open Author Decisions",
+            "type": "array"
+          },
+          "typed_edges": {
+            "items": {
+              "$ref": "#/$defs/TypedEdge"
+            },
+            "maxItems": 120,
+            "title": "Typed Edges",
+            "type": "array"
+          }
+        },
+        "required": [
+          "schema_version",
+          "book_number",
+          "title",
+          "function",
+          "engines",
+          "choice",
+          "local_resolution",
+          "series_consequences",
+          "assumptions"
+        ],
+        "title": "WorkingBookArchitecture",
+        "type": "object"
+      },
+      "json_schema_sha256": "c5a75b1577fc31784344e1ce34d420efeb2d04767b68fc6e0c089658a0e392ee"
+    }
+  },
+  "request_sha256": null,
+  "pending_request_sha256": "bfe19c90c1f38e7d61d9291d8a816e917fb290e176da50188864d0ba54673039",
+  "review": null,
+  "artifact": null
+}

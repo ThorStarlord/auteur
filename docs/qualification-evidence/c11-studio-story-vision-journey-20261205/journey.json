@@ -1,0 +1,129 @@
+{
+  "evidence_type": "bounded_product_use_not_qualification",
+  "recorded_at": "2026-12-05",
+  "source_identity": {
+    "git_head": "27f24c02931a599c7910dda1f554072aff3af845",
+    "branch": "codex/c11-studio-story-vision-journey-20261205",
+    "repository_root": "H:/GithubRepositories/auteur/.worktrees/c9-series-journey-20261205",
+    "git_common_dir": "H:/GithubRepositories/auteur/.git",
+    "python": "3.14.3",
+    "package_import": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-series-journey-20261205\\src\\auteur\\__init__.py",
+    "source_execution": "PYTHONPATH=src"
+  },
+  "disposable_canvas": {
+    "project_root": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-c11-story-vision-20261205",
+    "canvas_id": "canvas-mxau3fzq-1",
+    "revision_after_proposal_load": 9,
+    "story_vision": "At a tidal harbor where bells preserve fragments of shared memory, a new keeper wants remembrance to help the town act together without becoming compulsory. Each retelling can help neighbors coordinate after a storm, but public records can also turn grief into a permanent debt. I want a tender, uneasy story about learning from harm without making memory a weapon. Let collective choices matter more than a chosen savior; keep the concrete people, events, and ending open to discovery.",
+    "canvas_item_count": 1,
+    "accepted_story_identity": null
+  },
+  "studio_journey": [
+    {
+      "step": "served Studio entry",
+      "observation": "The actual /studio.html canvas page returned HTTP 200 and saved the visible Story Vision."
+    },
+    {
+      "step": "initial Architecture",
+      "request_sha256": "3fc01c7624cd17f39e1c05bc4bd6366b7335cc96e51a5df6b02aa401e5014e88",
+      "owner_status": "ready",
+      "working_nodes": 11,
+      "working_links": 11,
+      "phases": 3,
+      "observation": "Proposal loaded in the served Studio and labeled working, not accepted story."
+    },
+    {
+      "step": "natural-language revision",
+      "request_sha256": "34d8d40d89f5ed7e2c18378d6a8ead1e7455266575e3775000fd29b850114e24",
+      "owner_status": "review_ready",
+      "reviewed_in_studio": true,
+      "applied_in_studio": true,
+      "observation": "The revision made refusal consequential across engine, phases, emotional progression, and genre payoff; stable node/link/phase IDs were preserved. The visible status said the working Architecture changed and accepted story remained unchanged."
+    },
+    {
+      "step": "focused Realization handoff",
+      "focus_ids": [
+        "consentable_stewardship"
+      ],
+      "request_sha256": "b2023a5563495901dbb1ee8300526af36f04190a18201fb520ecfc64e4140c38",
+      "architecture_request_sha256": "34d8d40d89f5ed7e2c18378d6a8ead1e7455266575e3775000fd29b850114e24",
+      "owner_status": "ready",
+      "candidate_count": 2,
+      "candidate_titles": [
+        "The route has to be walked",
+        "A new basis for the repair roster"
+      ],
+      "observation": "Both proposed scenes cite the focused Architecture node and make refusal alter the next available coordination mechanism. The fresh served Studio showed both as dotted proposals under ?Agent story proposals? and stated that none is accepted fiction."
+    }
+  ],
+  "fresh_process_recovery": {
+    "architecture_status": "ready",
+    "architecture_candidate_request_sha256": "34d8d40d89f5ed7e2c18378d6a8ead1e7455266575e3775000fd29b850114e24",
+    "pending_architecture_review": null,
+    "architecture_node_count": 11,
+    "architecture_phase_count": 3,
+    "realization_status": "ready",
+    "realization_candidate_request_sha256": "b2023a5563495901dbb1ee8300526af36f04190a18201fb520ecfc64e4140c38",
+    "realization_element_count": 2,
+    "accepted_story_identity": null,
+    "studio_reload": {
+      "http_status": 200,
+      "page_errors": 0,
+      "candidate_titles_visible": true
+    }
+  },
+  "authority_and_claim_limits": {
+    "architecture_and_realization": "working proposals only",
+    "canonical_identity_or_story_acceptance": "none",
+    "existing_creative_projects_modified": false,
+    "human_usability_or_preference_evidence": false,
+    "independent_creative_effectiveness_evidence": false,
+    "claim_ceiling": "One source-executed agent-first Studio journey with a focused Realization handoff and fresh-process recovery. This does not establish C11, M2/M4, M6, release qualification, human UX, or independent creative effectiveness."
+  },
+  "artifacts": {
+    "architecture-initial-request.json": {
+      "sha256": "2fdb6bdfa156e072b763b82ab9d91644fbce8ef2231fd6a92586a407941b5caa",
+      "bytes": 49699
+    },
+    "architecture-initial-response.json": {
+      "sha256": "94895328a64ba268f882f52eddd59e825fd17e947463ff1566320b6fe95c0197",
+      "bytes": 16442
+    },
+    "architecture-revision-request.json": {
+      "sha256": "51bb23f4281c76b907f9c86c06b0267ffea230c53147303d3e0be9efce97c3fe",
+      "bytes": 66462
+    },
+    "architecture-revision-response.json": {
+      "sha256": "a6d558351f36b92fa7d7350d7665e83c085ec5d1407551b6e07b245af47e807a",
+      "bytes": 21771
+    },
+    "architecture-revision-review.json": {
+      "sha256": "17ede767d7757f050582537ba0656acd6b4c13b7e7565544705c89a366b53b70",
+      "bytes": 52292
+    },
+    "architecture-working-current.json": {
+      "sha256": "d6cbf1a7ceb316ce4f98d077de44fc045ccaed65b4a9137460bb507cb3ae8d30",
+      "bytes": 21833
+    },
+    "realization-request.json": {
+      "sha256": "0180994290989477b9993b5491ff92a34eb8357a842489b4055afc39e0f3036c",
+      "bytes": 23530
+    },
+    "realization-response.json": {
+      "sha256": "45ea2ee7fc2ea8dc4f3ab17830cbe195ecefa21227506544fd1d0cbedfb689ea",
+      "bytes": 2871
+    },
+    "realization-agent-candidate.json": {
+      "sha256": "7c3277192bf0c9ef71c0196ae19654fd83ff830800fa82e668fcce3b1c9731f5",
+      "bytes": 2323
+    },
+    "realization-working-current.json": {
+      "sha256": "3ee2e50633fbded52af35083a0e78a27b9b84f4c104f89e0b47fae1fde589efe",
+      "bytes": 2704
+    },
+    "canvas.json": {
+      "sha256": "8ec5975cfdd5ec2b80941e022f4ed1b156dce044b235f81fd722e1635f7823a6",
+      "bytes": 1707
+    }
+  }
+}

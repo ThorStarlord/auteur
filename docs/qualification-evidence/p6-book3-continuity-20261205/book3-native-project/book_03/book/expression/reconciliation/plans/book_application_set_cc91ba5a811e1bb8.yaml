@@ -1,0 +1,32 @@
+plan_id: book_application_set_cc91ba5a811e1bb8
+artifact_type: book_reconciliation_plan
+authority: derived
+lifecycle: planned
+source_inspection_id: inspection_20261206032113790359
+source_book_expression: book_01:expression_v001
+source_book_revision: 1
+source_book_hash: sha256:22e3614c9d96b29398bd6e9ccd544067b57842deceef0b80e709034768c82667
+external_manuscript_hash: sha256:bf7d70899918326b3d9e0317b8feef2c258a1bfb04084798e872f5e7525092b3
+selected_proposals:
+- proposal_inspection_20261206032113790359_001
+planned_outputs:
+- output_type: book_title_rendering_candidate
+  target_id: book_01
+  source_proposal_id: proposal_inspection_20261206032113790359_001
+  planned_candidate_id: book_candidate_761990b19f13b8eb72fbbe44e0595905
+  original: The Open Shift
+  proposed: Open Shift
+conflicts: []
+freshness_results:
+- proposal_id: proposal_inspection_20261206032113790359_001
+  classification: fresh
+  reasons: []
+  proposal_type: book_title_change_proposal
+  target_id: book_01
+readiness:
+  status: ready
+  reasons: []
+transformation:
+  id: expression.publish_book_application
+  version: 1
+created_at: '2026-12-06T03:21:33.891145+00:00'

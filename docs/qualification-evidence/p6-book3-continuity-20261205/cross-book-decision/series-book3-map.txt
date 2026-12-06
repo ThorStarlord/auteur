@@ -1,0 +1,13 @@
+﻿Series Map: Book 3
+
+Current constraints
+- Every book resolves its central local mystery through evidence available in the story, without making consensual care a villainous act.
+  Why it matters now: Accepted Series commitment fair_local_mystery is carried by accepted Book 1, Book 2 direction history, so it remains a constraint on Book 3 planning.
+- Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.
+  Why it matters now: Accepted Series commitment permission_current_only is carried by accepted Book 1, Book 2 direction history, so it remains a constraint on Book 3 planning.
+- Shared practices must preserve the affected resident's choice and keep private details out of public display.
+  Why it matters now: Accepted Series commitment resident_controlled_practice is carried by accepted Book 1, Book 2 direction history, so it remains a constraint on Book 3 planning.
+- unnamed recovering resident.requested key access interval is When asked privately, chooses one new one-week interval and its return date; the choice is recorded at the resident's direction..
+  Why it matters now: Book 3 planning explicitly references accepted fact resident-chooses-fresh-interval; its current unnamed recovering resident.requested key access interval state is When asked privately, chooses one new one-week interval and its return date; the choice is recorded at the resident's direction., so this current fact constrains Book 3.
+- Inez Vale and Ren Ito.coordination around key requests is Inez asks Ren for a second look at the date; Ren helps inspect the record and waits for the resident's answer..
+  Why it matters now: Book 3 planning explicitly references accepted fact inez-ren-check-date-together; its current Inez Vale and Ren Ito.coordination around key requests state is Inez asks Ren for a second look at the date; Ren helps inspect the record and waits for the resident's answer., so this current fact constrains Book 3.

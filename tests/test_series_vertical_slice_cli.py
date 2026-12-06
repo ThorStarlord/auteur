@@ -1,11 +1,13 @@
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 import pytest
 import yaml
 
 from auteur.cli import main
+from auteur.identity import StoryIdentity
 from auteur.series.vertical_slice_models import (
     BookDirection,
     RealizationCandidate,
@@ -480,3 +482,108 @@ def test_decide_records_only_the_workflow_action(
         service.load_accepted_book_direction(2),
         service.load_canonical_state(),
     ) == accepted_before
+
+
+def test_identity_candidate_exports_current_accepted_book_direction(
+    tmp_path: Path,
+    capsys,
+) -> None:
+    service, _ = _prepare_outcome_candidate(tmp_path)
+    accepted_path = service.store.accepted_book_direction_path(1)
+    sidecar_path = service.store.artifact_store.sidecar_path(accepted_path.stem)
+    accepted_before = accepted_path.read_bytes()
+    sidecar_before = sidecar_path.read_bytes()
+    output = tmp_path / "book_01" / "identity_candidate.yaml"
+
+    assert main(
+        [
+            "series",
+            "identity-candidate",
+            str(tmp_path),
+            "--book",
+            "1",
+            "--output",
+            str(output),
+        ]
+    ) == 0
+
+    assert "Identity candidate written" in capsys.readouterr().out
+    assert StoryIdentity.from_yaml(output) == service.load_accepted_book_direction(
+        1
+    ).direction.identity
+    source_record = json.loads(
+        output.with_name(output.name + ".source.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    direction_metadata = service.load_book_direction_metadata(1)
+    series_metadata = service.load_series_direction_metadata()
+    assert source_record["authority"] == "candidate_noncanonical"
+    assert source_record["source"]["artifact_id"] == "book-1-direction"
+    assert source_record["source"]["revision"] == direction_metadata.revision
+    assert source_record["source"]["content_hash"] == direction_metadata.content_hash
+    assert source_record["source"]["series_direction"]["revision"] == (
+        series_metadata.revision
+    )
+    assert source_record["candidate_sha256"].startswith("sha256:")
+    assert accepted_path.read_bytes() == accepted_before
+    assert sidecar_path.read_bytes() == sidecar_before
+    assert not (tmp_path / "story_identity.yaml").exists()
+
+
+def test_identity_candidate_refuses_stale_accepted_book_direction(
+    tmp_path: Path,
+    capsys,
+) -> None:
+    service, _ = _prepare_outcome_candidate(tmp_path)
+    current_series = service.load_accepted_series_direction()
+    proposal = service.propose_series_direction(
+        current_series.direction.model_copy(
+            update={"title": current_series.direction.title + " Revised"}
+        )
+    )
+    service.accept_series_direction(proposal.proposal_id, accepted_by="author")
+    output = tmp_path / "identity_candidate.yaml"
+
+    assert main(
+        [
+            "series",
+            "identity-candidate",
+            str(tmp_path),
+            "--book",
+            "1",
+            "--output",
+            str(output),
+        ]
+    ) == 1
+
+    assert "not current" in capsys.readouterr().out
+    assert not output.exists()
+    assert not output.with_name(output.name + ".source.json").exists()
+
+
+def test_identity_candidate_does_not_overwrite_existing_output(
+    tmp_path: Path,
+    capsys,
+) -> None:
+    service, _ = _prepare_outcome_candidate(tmp_path)
+    output = tmp_path / "identity_candidate.yaml"
+    original = "author-edited candidate\n"
+    output.write_text(original, encoding="utf-8")
+
+    assert main(
+        [
+            "series",
+            "identity-candidate",
+            str(tmp_path),
+            "--book",
+            "1",
+            "--output",
+            str(output),
+        ]
+    ) == 1
+
+    assert "Refusing to overwrite" in capsys.readouterr().out
+    assert output.read_text(encoding="utf-8") == original
+    assert not output.with_name(output.name + ".source.json").exists()
+    assert service.load_accepted_book_direction(1) is not None

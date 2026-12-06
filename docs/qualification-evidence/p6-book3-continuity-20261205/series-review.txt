@@ -1,0 +1,129 @@
+Series Continuity Review: Book 3
+
+CURRENT PLANNING DECISION
+Resume from the resident's fresh one-week choice and Inez and Ren's new date-checking collaboration. Develop a distinct next attraction only if it changes those relationships or obligations; preserve the no-automatic-renewal rule.
+
+SERIES DIRECTION
+Promise: Each book follows a fair, bounded mystery in a shared building whose answer changes how neighbors make room for care.
+Pressure: A private act of help becomes visible to the community, while public rules can outlast the need or silence the person they were meant to protect.
+Series open question: Can neighbors make care visible without turning temporary permission into surveillance or a standing claim?
+
+ACTIVE COMMITMENTS
+- Every book resolves its central local mystery through evidence available in the story, without making consensual care a villainous act.
+  Commitment ID: fair_local_mystery (series)
+- Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.
+  Commitment ID: permission_current_only (series)
+- Shared practices must preserve the affected resident's choice and keep private details out of public display.
+  Commitment ID: resident_controlled_practice (series)
+
+RESOLVED COMMITMENTS (HISTORY)
+- None recorded.
+
+WHAT THE ACCEPTED STORY CURRENTLY SAYS
+- Every book resolves its central local mystery through evidence available in the story, without making consensual care a villainous act.
+  Entry ID: fair_local_mystery; disposition: active
+- Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.
+  Entry ID: permission_current_only; disposition: active
+- Shared practices must preserve the affected resident's choice and keep private details out of public display.
+  Entry ID: resident_controlled_practice; disposition: active
+- unnamed recovering resident.requested key access interval is When asked privately, chooses one new one-week interval and its return date; the choice is recorded at the resident's direction..
+  Entry ID: realization-bundle-rooms-in-common-book-2-accepted-outcome@1/resident-chooses-fresh-interval; disposition: active
+- Inez Vale and Ren Ito.coordination around key requests is Inez asks Ren for a second look at the date; Ren helps inspect the record and waits for the resident's answer..
+  Entry ID: realization-bundle-rooms-in-common-book-2-accepted-outcome@1/inez-ren-check-date-together; disposition: active
+
+RELEVANT ACCEPTED HISTORY
+- Ren Ito.permission to hold Ada's brass key is Held the key by Ada's agreement for the Thursday tin, with no copy..
+  Entry ID: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/ren-held-ada-key-by-agreement; disposition: superseded
+- Ren Ito.permission to hold Ada's brass key is Returned the key after Ada's death; that permission ended..
+  Entry ID: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/ada-key-permission-ended; disposition: irrelevant
+- Inez Vale and the building.practice for future key requests is Inez asks for who, why, and until when in a register kept with the caretaker; the resident may change the answer..
+  Entry ID: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/private-help-made-bounded; disposition: superseded
+- Ren Ito.role in the new request practice is He signs as a witness, not as a keyholder..
+  Entry ID: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/ren-became-witness-not-keyholder; disposition: superseded
+- unnamed recovering resident.requested key access interval is Requests key custody for one week during surgery recovery; the request names the person and return date..
+  Entry ID: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/one-week-recovery-request-opened; disposition: superseded
+- Mrs. Bell.second date on the key request is Penciled a second date as a private reminder to ask about the request, not as renewal or authority to hold a key..
+  Entry ID: realization-bundle-rooms-in-common-book-2-accepted-outcome@1/mrs-bell-date-is-reminder; disposition: irrelevant
+- Inez Vale and the building.practice for future key requests is The end date prompts a private conversation; only the resident's updated choice changes the interval, and another person's reminder is not permission..
+  Entry ID: realization-bundle-rooms-in-common-book-2-accepted-outcome@1/request-practice-adds-private-renewal; disposition: irrelevant
+- Ren Ito.role in the new request practice is Remains a witness, not a keyholder; helps Inez check the date only after she asks and does not speak for the resident..
+  Entry ID: realization-bundle-rooms-in-common-book-2-accepted-outcome@1/ren-remains-witness-not-keyholder; disposition: irrelevant
+
+REVISION / CONTINUITY WARNINGS
+- None detected.
+
+LONG-RANGE SUPPORTING CONTEXT
+- Accepted history connects an earlier state to a later state across the Series.
+  Relation: causal-support-realization-bundle-rooms-in-common-book-1-accepted-outcome-v2-1-private-help-made-bounded-realization-bundle-rooms-in-common-book-2-accepted-outcome-1-request-practice-adds-private-renewal
+  Source evidence:
+    - realization-bundle-rooms-in-common-book-1-accepted-outcome-v2 (revision 1, fact private-help-made-bounded)
+  Target evidence:
+    - realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1, fact request-practice-adds-private-renewal)
+  Origin: DETERMINISTIC_DERIVATION; disposition: active
+  Rule version: accepted-state-support-v1
+  Relation evidence:
+    - realization-bundle-rooms-in-common-book-1-accepted-outcome-v2 (revision 1, fact private-help-made-bounded)
+    - realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1, fact request-practice-adds-private-renewal)
+  Source revisions:
+    - realization-bundle-rooms-in-common-book-1-accepted-outcome-v2 (revision 1)
+    - realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1)
+- Accepted history connects an earlier state to a later state across the Series.
+  Relation: causal-support-realization-bundle-rooms-in-common-book-1-accepted-outcome-v2-1-ren-became-witness-not-keyholder-realization-bundle-rooms-in-common-book-2-accepted-outcome-1-ren-remains-witness-not-keyholder
+  Source evidence:
+    - realization-bundle-rooms-in-common-book-1-accepted-outcome-v2 (revision 1, fact ren-became-witness-not-keyholder)
+  Target evidence:
+    - realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1, fact ren-remains-witness-not-keyholder)
+  Origin: DETERMINISTIC_DERIVATION; disposition: active
+  Rule version: accepted-state-support-v1
+  Relation evidence:
+    - realization-bundle-rooms-in-common-book-1-accepted-outcome-v2 (revision 1, fact ren-became-witness-not-keyholder)
+    - realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1, fact ren-remains-witness-not-keyholder)
+  Source revisions:
+    - realization-bundle-rooms-in-common-book-1-accepted-outcome-v2 (revision 1)
+    - realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1)
+- Accepted history connects an earlier state to a later state across the Series.
+  Relation: causal-support-realization-bundle-rooms-in-common-book-1-accepted-outcome-v2-1-one-week-recovery-request-opened-realization-bundle-rooms-in-common-book-2-accepted-outcome-1-resident-chooses-fresh-interval
+  Source evidence:
+    - realization-bundle-rooms-in-common-book-1-accepted-outcome-v2 (revision 1, fact one-week-recovery-request-opened)
+  Target evidence:
+    - realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1, fact resident-chooses-fresh-interval)
+  Origin: DETERMINISTIC_DERIVATION; disposition: active
+  Rule version: accepted-state-support-v1
+  Relation evidence:
+    - realization-bundle-rooms-in-common-book-1-accepted-outcome-v2 (revision 1, fact one-week-recovery-request-opened)
+    - realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1, fact resident-chooses-fresh-interval)
+  Source revisions:
+    - realization-bundle-rooms-in-common-book-1-accepted-outcome-v2 (revision 1)
+    - realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1)
+
+REVISION IMPACT
+Affected accepted artifacts remain accepted; no downstream artifact was rewritten.
+Affected accepted artifacts are not automatically rewrite instructions.
+AFFECTED ACCEPTED ARTIFACTS
+- None detected.
+SERIES DIRECTION IMPACT
+- Book 1: book-1-direction (fresh, accepted)
+- Book 2: book-2-direction (fresh, accepted)
+- Book 3: book-3-direction (fresh, accepted)
+
+WHAT REMAINS UNCHANGED
+Accepted downstream material remains accepted. This review does not rewrite it.
+No accepted story material has changed.
+
+DETAIL
+Freshness: fresh
+Semantic impact: clear
+Source history:
+- series-direction (revision 1)
+- book-1-direction (revision 1)
+- book-2-direction (revision 1)
+- realization-bundle-rooms-in-common-book-1-accepted-outcome-v2 (revision 1)
+- realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1)
+Current state evidence:
+- Ren Ito.permission to hold Ada's brass key: Returned the key after Ada's death; that permission ended. (realization-bundle-rooms-in-common-book-1-accepted-outcome-v2 (revision 1, fact ada-key-permission-ended))
+- Inez Vale and the building.practice for future key requests: The end date prompts a private conversation; only the resident's updated choice changes the interval, and another person's reminder is not permission. (realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1, fact request-practice-adds-private-renewal))
+- Ren Ito.role in the new request practice: Remains a witness, not a keyholder; helps Inez check the date only after she asks and does not speak for the resident. (realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1, fact ren-remains-witness-not-keyholder))
+- unnamed recovering resident.requested key access interval: When asked privately, chooses one new one-week interval and its return date; the choice is recorded at the resident's direction. (realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1, fact resident-chooses-fresh-interval))
+- Mrs. Bell.second date on the key request: Penciled a second date as a private reminder to ask about the request, not as renewal or authority to hold a key. (realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1, fact mrs-bell-date-is-reminder))
+- Inez Vale and Ren Ito.coordination around key requests: Inez asks Ren for a second look at the date; Ren helps inspect the record and waits for the resident's answer. (realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1, fact inez-ren-check-date-together))
+Map snapshot: global-map-book-3

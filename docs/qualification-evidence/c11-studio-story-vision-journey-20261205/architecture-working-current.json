@@ -1,0 +1,412 @@
+{
+  "request_sha256": "34d8d40d89f5ed7e2c18378d6a8ead1e7455266575e3775000fd29b850114e24",
+  "source_sha256": "108500a473b9ff98c46719e7a028d6098cef599ee28461fe800559bde150f822",
+  "candidate": {
+    "schema_version": 2,
+    "summary": "Working engine choice: recurring collective remembrance, with public-record authority and contestable stewardship as subordinate pressures. If a person whose harm is invoked refuses public use, the community loses its convenient basis for coordination and must renegotiate. The bell's literal status and the ending remain open.",
+    "nodes": [
+      {
+        "id": "collective_remembrance_engine",
+        "title": "Collective remembrance and coordination",
+        "category": "engine",
+        "summary": "Primary provisional engine: when disruption creates shared need, people revisit fragments preserved by the bells and choose how to use them together. If someone whose harm is invoked refuses public use, that fragment cannot supply the community's convenient basis for action; coordination must be renegotiated at real cost in time and trust. The renewed need then tests whether shared action can continue without bypassing refusal.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "public_record_authority",
+        "title": "Authority of the public record",
+        "category": "engine",
+        "summary": "A fragment that helps coordination can also be used as evidence of harm or as a lasting obligation. When an affected person refuses its public use, the group loses that ready-made basis and must seek another source or decide how to act without it; authority cannot simply override the refusal.",
+        "scope": "whole_story",
+        "parent_id": "collective_remembrance_engine"
+      },
+      {
+        "id": "consentable_stewardship",
+        "title": "Contestable stewardship",
+        "category": "engine",
+        "summary": "People whose harm is invoked can refuse public reuse of a fragment. That refusal interrupts the easiest coordination path and requires a slower collective renegotiation, with a real risk of delay and uneven burden. The keeper cannot resolve the cost by bypassing the refusal.",
+        "scope": "whole_story",
+        "parent_id": "collective_remembrance_engine"
+      },
+      {
+        "id": "collective_learning_thread",
+        "title": "Learning together after harm",
+        "category": "thread",
+        "summary": "Keep the town's shared capacity to learn as an ongoing test: remembrance should alter decisions while allowing disagreement about meaning and whether a fragment should travel forward. When refusal interrupts coordination, the community must find a new basis for action rather than treating silence as consent.",
+        "scope": "whole_story",
+        "parent_id": "collective_remembrance_engine"
+      },
+      {
+        "id": "memory_as_debt",
+        "title": "Memory turned into debt",
+        "category": "theme",
+        "summary": "When public memory is framed as debt, grief can be made to endure as a claim beyond its original context. A refusal can prevent a fragment from being used publicly as an obligation, but it does not erase the harm or guarantee that another basis for action will be easy to find.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "learning_without_ownership",
+        "title": "Learning without owning grief",
+        "category": "theme",
+        "summary": "Learning from harm need not require permanent exposure or possession of another person's grief. The community may still learn after public reuse is refused, but it must accept the time, uncertainty, and possible loss of coordination involved.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "keeper_as_steward",
+        "title": "Keeper as steward, not savior",
+        "category": "trope",
+        "summary": "The keeper can catalyze and safeguard a shared process, but personal revelation or sacrifice does not substitute for collective judgment. This is a provisional function of the keeper role already named in the Story Vision.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "speculative_social_drama",
+        "title": "Provisional speculative social drama",
+        "category": "genre",
+        "summary": "A working lens inferred from memory-preserving bells and civic choices, not an author-declared genre. Keep the uncanny rule open; foreground the social consequences of how memory is used.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "reader_tender_unease",
+        "title": "Tender unease about remembrance",
+        "category": "reader_experience",
+        "summary": "Invite tenderness toward attempts to act together while keeping each public use of memory ethically weighty. Solidarity should feel possible, but refusal must carry a real coordination cost that no keeper or institution can dismiss.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "bells_and_gaps",
+        "title": "Resonance, fragments, and silence",
+        "category": "aesthetic",
+        "summary": "Let recurring bell cadence and partial retellings carry the motif; contrast shared ritual with gaps, refusal, and the slower work of renegotiating action. No account is presented as complete merely because it is preserved.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "cycles_with_reconsideration",
+        "title": "Cycles of need and reconsideration",
+        "category": "structure",
+        "summary": "Move through renewed needs for coordination, increasingly consequential uses of memory, and a refusal that interrupts the easiest action path. The community must renegotiate a basis for acting together; this is an abstract progression, not a fixed act count or ending.",
+        "scope": "whole_story",
+        "parent_id": null
+      }
+    ],
+    "links": [
+      {
+        "id": "need-hardens-record",
+        "source": "collective_remembrance_engine",
+        "target": "public_record_authority",
+        "function": "Helpful recollection can harden into a claim, while refusal interrupts its public use."
+      },
+      {
+        "id": "need-requires-consent",
+        "source": "collective_remembrance_engine",
+        "target": "consentable_stewardship",
+        "function": "Recurring coordination makes consent operational and gives refusal real cost."
+      },
+      {
+        "id": "record-frames-debt",
+        "source": "public_record_authority",
+        "target": "memory_as_debt",
+        "function": "Public use can make remembered harm persist as obligation."
+      },
+      {
+        "id": "stewardship-supports-learning",
+        "source": "consentable_stewardship",
+        "target": "collective_learning_thread",
+        "function": "A refusal makes the community renegotiate rather than bypass consent."
+      },
+      {
+        "id": "keeper-bounds-authority",
+        "source": "keeper_as_steward",
+        "target": "consentable_stewardship",
+        "function": "The keeper cannot override refusal or resolve the cost alone."
+      },
+      {
+        "id": "structure-renews-engine",
+        "source": "cycles_with_reconsideration",
+        "target": "collective_remembrance_engine",
+        "function": "Each cycle tests whether action can continue after a refusal."
+      },
+      {
+        "id": "structure-shapes-experience",
+        "source": "cycles_with_reconsideration",
+        "target": "reader_tender_unease",
+        "function": "Repeated benefit and costly refusal deepen ethical pressure."
+      },
+      {
+        "id": "aesthetic-shapes-experience",
+        "source": "bells_and_gaps",
+        "target": "reader_tender_unease",
+        "function": "Recurrence, silence, and delay hold care and uncertainty together."
+      },
+      {
+        "id": "genre-frames-engine",
+        "source": "speculative_social_drama",
+        "target": "collective_remembrance_engine",
+        "function": "Keeps the unusual memory premise tied to shared civic choices."
+      },
+      {
+        "id": "debt-tests-learning",
+        "source": "memory_as_debt",
+        "target": "learning_without_ownership",
+        "function": "Debt exposes the risk of claiming another's grief."
+      },
+      {
+        "id": "thread-advances-theme",
+        "source": "collective_learning_thread",
+        "target": "learning_without_ownership",
+        "function": "Renegotiated decisions carry learning forward without forced reuse."
+      }
+    ],
+    "phases": [
+      {
+        "id": "useful_fragments",
+        "title": "Memory as practical help",
+        "order": 0,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "speculative social drama",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "speculative_social_drama",
+            "basic_emotions": [
+              "joy",
+              "sadness"
+            ],
+            "trope_functions": [
+              "The keeper opens a shared process without supplying a lone answer."
+            ],
+            "trope_function_refs": [
+              {
+                "function_index": 0,
+                "trope_node_id": "keeper_as_steward"
+              }
+            ],
+            "structural_function": "Establish that fragments associated with the bells can help people coordinate, while leaving their exact nature and reliability open."
+          }
+        ],
+        "reader_experience": "Curiosity and tentative solidarity, with a clear sense that any public reuse remains conditional.",
+        "aesthetic": "Let recurring bell cadence establish usefulness while partial retellings leave room for refusal.",
+        "narrative_function": "Establish the engine's practical value and seed that people whose harm is recalled can refuse public reuse, without explaining the bells' metaphysics.",
+        "transition": "The same usefulness invites people to treat a remembered fragment as an enduring claim.",
+        "parallel_with": []
+      },
+      {
+        "id": "record-becomes-claim",
+        "title": "Use becomes obligation",
+        "order": 1,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "speculative social drama",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "speculative_social_drama",
+            "basic_emotions": [
+              "fear",
+              "anger",
+              "sadness"
+            ],
+            "trope_functions": [
+              "The keeper's authority is tested by whether affected people can contest a record."
+            ],
+            "trope_function_refs": [
+              {
+                "function_index": 0,
+                "trope_node_id": "keeper_as_steward"
+              }
+            ],
+            "structural_function": "Escalate the social consequence of preserving a fragment by exposing how its public use can turn grief into debt."
+          }
+        ],
+        "reader_experience": "Unease and anger as refusal prevents the easiest coordination path and makes the community bear delay or find another basis.",
+        "aesthetic": "Return to earlier fragments in changed contexts; make pauses and disagreement perceptible when public reuse is refused.",
+        "narrative_function": "Make the cost of consent visible inside the engine: refusal protects people from coercive use, while lost convenience can delay shared action and distribute burdens unevenly.",
+        "transition": "A refusal removes the easiest basis for action; the next choice is whether the community can renegotiate without coercion.",
+        "parallel_with": []
+      },
+      {
+        "id": "shared-terms-of-return",
+        "title": "Who may carry memory forward",
+        "order": 2,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "speculative social drama",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "speculative_social_drama",
+            "basic_emotions": [
+              "fear",
+              "joy",
+              "sadness"
+            ],
+            "trope_functions": [
+              "The keeper enables collective judgment rather than resolving the conflict alone."
+            ],
+            "trope_function_refs": [
+              {
+                "function_index": 0,
+                "trope_node_id": "keeper_as_steward"
+              }
+            ],
+            "structural_function": "Turn the engine toward shared terms for contest, refusal, and reuse; the exact decision and outcome remain open."
+          }
+        ],
+        "reader_experience": "Wary relief if collective action resumes after a costly renegotiation, without certainty or compulsory agreement.",
+        "aesthetic": "Let changed patterns of repetition, silence, and delay register a shift in stewardship without implying that every harm is repaired.",
+        "narrative_function": "Test whether the community can build a new basis for action after refusal; leave the exact practice, its reach, and the ending open.",
+        "transition": "The payoff tests whether shared action can survive the cost of refusal, not whether a complete archive is achieved.",
+        "parallel_with": []
+      }
+    ],
+    "open_questions": [
+      "Are the bells literally preserving memories, preserving retellings, or should that distinction remain unresolved? The engine works with partial, contestable fragments either way.",
+      "Does refusal govern only public reuse, or should it also constrain retention and reuse through a different source? The working mechanism treats public reuse as refused and leaves other boundaries open."
+    ],
+    "open_question_ids": [
+      "q-bell-nature",
+      "q-retention-limit"
+    ],
+    "opportunities": [],
+    "interpretations": [
+      {
+        "id": "proposed-engine-hierarchy",
+        "interpretation": "Use one primary engine of collective remembrance and coordination, with record authority and consentable stewardship as subordinate pressures. This is an agent proposal inferred from the Vision's repeated practical value and danger; no author engine-hierarchy preference was supplied.",
+        "affects": [
+          "collective_remembrance_engine",
+          "public_record_authority",
+          "consentable_stewardship"
+        ],
+        "consequences": "Keeps the causal center legible while letting the record and stewardship pressures reshape the same renewable cycle.",
+        "alternative": "An ensemble may fit better if later material shows that shared need, public authority, and stewardship have no stable center.",
+        "author_decision_required": false
+      },
+      {
+        "id": "partial-record-assumption",
+        "interpretation": "Treat the bell-held material as partial and socially contestable for this working proposal; the Vision does not decide whether the bells preserve objective memories, preserve retellings, or work as a social ritual.",
+        "affects": [
+          "public_record_authority",
+          "consentable_stewardship",
+          "bells_and_gaps"
+        ],
+        "consequences": "Lets the story test what remembrance does without making the bell an omniscient truth source or fixing its metaphysical rule.",
+        "alternative": "If the bells independently preserve objective memory, tension may shift from contesting interpretation toward controlling access and use.",
+        "author_decision_required": false
+      },
+      {
+        "id": "refusal-cost-mechanism",
+        "interpretation": "For this working proposal, a person whose harm is invoked can refuse public reuse of that fragment. The refusal blocks the easy coordination route and requires a slower renegotiation; it does not decide whether private retention or another source is permissible.",
+        "affects": [
+          "collective_remembrance_engine",
+          "public_record_authority",
+          "consentable_stewardship",
+          "collective_learning_thread",
+          "cycles_with_reconsideration"
+        ],
+        "consequences": "Consent becomes causal: refusal protects against coercive use but produces delay, uncertainty, and possible uneven burdens that the shared process must address.",
+        "alternative": "A narrower refusal could bar only one mode of citation while allowing separately sourced evidence; that would reduce the cost and shift how authority is redistributed.",
+        "author_decision_required": false
+      }
+    ],
+    "emotion_targets": [
+      {
+        "id": "unease-about-authority",
+        "emotion": "fear",
+        "role": "primary",
+        "intended_effect": "Feel care and apprehension together as useful remembrance risks becoming a compulsory claim.",
+        "eliciting_condition": "A fragment helps coordination, then a person whose harm is invoked refuses public reuse and the group loses its convenient basis for acting.",
+        "aesthetic_strategy": "Return to fragments in changed contexts; let silence and the delay after refusal register, rather than solving the conflict with a complete account.",
+        "provenance": "agent_proposed"
+      },
+      {
+        "id": "sorrow-without-ownership",
+        "emotion": "sadness",
+        "role": "supporting",
+        "intended_effect": "Acknowledge loss without turning grief into a debt owed by later participants.",
+        "eliciting_condition": "A preserved fragment carries harm that recordkeeping cannot repair, and refusal may protect the harmed person while leaving others without an easy route to act.",
+        "aesthetic_strategy": "Keep some silences unresolved and let recollections coexist without declaring one complete.",
+        "provenance": "agent_proposed"
+      },
+      {
+        "id": "shared-agency-relief",
+        "emotion": "joy",
+        "role": "supporting",
+        "intended_effect": "Feel earned relief when collective response matters without erasing disagreement.",
+        "eliciting_condition": "After a costly delay, people find a different basis for acting together that does not bypass the refusal.",
+        "aesthetic_strategy": "Show shared procedure through consequential group choices rather than a single heroic disclosure.",
+        "provenance": "agent_proposed"
+      },
+      {
+        "id": "anger-at-weaponized-record",
+        "emotion": "anger",
+        "role": "contrasting",
+        "intended_effect": "Recognize anger when a remembered harm is used to compel or burden people beyond its context.",
+        "eliciting_condition": "An institution or group treats a fragment as a permanent claim or attempts to act as though a refusal were consent.",
+        "aesthetic_strategy": "Show the changed use of a fragment and the attempt to bypass refusal beside the competing context.",
+        "provenance": "agent_proposed"
+      }
+    ],
+    "complex_emotions": [
+      {
+        "id": "wary-tenderness",
+        "title": "Wary tenderness",
+        "basic_emotions": [
+          "fear",
+          "sadness",
+          "joy"
+        ],
+        "context": "Tenderness toward people trying to remember together coexists with fear that memory will become compulsory, sadness for harms no record can undo, and the strain of acting after refusal."
+      }
+    ],
+    "genre_contracts": [
+      {
+        "genre_node_id": "speculative_social_drama",
+        "role": "governing",
+        "emotion_target_ids": [
+          "unease-about-authority",
+          "sorrow-without-ownership",
+          "shared-agency-relief",
+          "anger-at-weaponized-record"
+        ],
+        "complex_emotion_ids": [
+          "wary-tenderness"
+        ],
+        "trope_functions": [
+          "The keeper's stewardship opens collective choice without making one person the savior or source of truth."
+        ],
+        "trope_function_refs": [
+          {
+            "function_index": 0,
+            "trope_node_id": "keeper_as_steward"
+          }
+        ],
+        "narrative_engine": "A recurring need for coordination sends people back to partial bell-held fragments; each use can aid cooperation or create public obligation. A refusal prevents the easy public reuse of a fragment and forces a slower renegotiation, renewing the contest over stewardship.",
+        "structural_pattern": "Recurrent shared need, rising authority pressure, a costly refusal, then a turn toward collectively renegotiated terms; this is a working progression, not a fixed act or duration scheme.",
+        "aesthetic_strategies": [
+          "Use the bells' recurrence and incomplete retellings as a repeated motif.",
+          "Make silence and delay after refusal perceptible; do not resolve the cost with a complete archive or a lone disclosure."
+        ],
+        "payoff_expectations": [
+          "The payoff should test whether collective action can resume after public reuse is refused, with a changed basis that preserves the shared-agency purpose; leave the exact practice and ending open."
+        ]
+      }
+    ],
+    "genre_interactions": []
+  },
+  "design_guidance_sha256": "bd5bf1c7e075936ed39818a9fc9fc196380ea9ecbd5aae479b5fd3ba9967f71c"
+}

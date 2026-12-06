@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 from copy import deepcopy
-from typing import Any
 from datetime import datetime, timezone
 
 import re
@@ -11,22 +10,11 @@ import yaml
 import os
 
 from auteur.blueprint import StoryBlueprint
-from auteur.structure.proposal_models import (
-    StructureProposal,
-)
+from auteur.structure.proposal_models import StructureProposal, _deep_merge
 
 
 def _proposal_slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", text.lower()).strip("_")
-
-
-def _deep_merge(base: dict[str, Any], patch: dict[str, Any]) -> dict[str, Any]:
-    for k, v in patch.items():
-        if isinstance(v, dict) and isinstance(base.get(k), dict):
-            base[k] = _deep_merge(base.get(k, {}), v)
-        else:
-            base[k] = v
-    return base
 
 
 def apply_proposal_to_blueprint(
@@ -58,7 +46,7 @@ def apply_proposal_to_blueprint(
 
     # Prepare merged blueprint data
     base = deepcopy(blueprint.model_dump())
-    patch = deepcopy(selected.data)
+    patch = proposal.selected_option_data()
     merged = _deep_merge(base, patch)
 
     # validate the merged blueprint

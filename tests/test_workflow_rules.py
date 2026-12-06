@@ -244,6 +244,21 @@ class TestRecommendActions:
         actions = recommend_actions(stages)
         assert any("outline" in a.label.lower() or "cartographer" in a.command for a in actions)
 
+    def test_blueprint_stage_cartographer_action_matches_cli(self, blueprint_project: Path) -> None:
+        import shlex
+
+        from auteur.cli_parser import build_parser
+
+        stages = detect_stages(blueprint_project)
+        action = next(a for a in recommend_actions(stages) if a.label == "Compile chapter outlines")
+
+        args = build_parser().parse_args(shlex.split(action.command)[1:])
+
+        assert args.command == "cartographer"
+        assert args.cartographer_command == "compile"
+        assert args.blueprint == Path("blueprint.yaml")
+        assert args.output == Path("cartographer_outline.yaml")
+
     def test_outline_stage(self, outline_project: Path) -> None:
         stages = detect_stages(outline_project)
         actions = recommend_actions(stages)

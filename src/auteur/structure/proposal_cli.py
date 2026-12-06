@@ -31,6 +31,12 @@ def parse_proposal_args(argv: list[str]) -> argparse.Namespace:
     select.add_argument("proposal", type=Path)
     select.add_argument("--option", required=True)
     select.add_argument("--author", default=None)
+    select.add_argument(
+        "--custom-data",
+        type=Path,
+        default=None,
+        help="Project-relative YAML file with author-authored Blueprint overrides.",
+    )
     select.add_argument("--project", type=Path, default=Path("."))
     select.add_argument("--json", action="store_true")
     return parser.parse_args(argv)
@@ -44,6 +50,21 @@ def _path(project: Path, proposal: Path) -> tuple[Path, Path]:
     if not path.is_file():
         raise ValueError(f"Structure proposal not found: {proposal}")
     return root, path
+
+
+def _load_custom_data(project: Path, path: Path | None) -> dict[str, object]:
+    if path is None:
+        return {}
+    root = project.resolve()
+    source = path.resolve() if path.is_absolute() else (root / path).resolve()
+    if not source.is_relative_to(root):
+        raise ValueError("Author custom-data path must stay inside the selected project")
+    if not source.is_file():
+        raise ValueError(f"Author custom-data file not found: {path}")
+    data = yaml.safe_load(source.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError("Author custom-data file must contain a YAML mapping")
+    return data
 
 
 def _load(path: Path) -> StructureProposal:
@@ -114,6 +135,7 @@ def _payload(project: Path, path: Path, proposal: StructureProposal) -> dict[str
             for option in proposal.options
         ],
         "selected_option_id": selected,
+        "custom_data": proposal.selection.custom_data,
         "decision": proposal.decision.model_dump(mode="json") if proposal.decision else None,
         "source_current": _tutor_current(project, proposal),
         "authority_status": _AUTHORITY,
@@ -155,6 +177,9 @@ def _print_human(data: dict[str, object]) -> None:
         print(f"    Tradeoffs: {option['tradeoffs']}")
     if data["source_current"] is False:
         print("Source currentness: STALE / UNRESOLVED")
+    if data["custom_data"]:
+        print("Author-authored Blueprint overrides:")
+        print(yaml.safe_dump(data["custom_data"], sort_keys=False, allow_unicode=True).rstrip())
     if data["next_command"]:
         print(f"Next authoritative workflow: {data['next_command']}")
     elif data["select_command"]:
@@ -175,8 +200,11 @@ def dispatch_proposal_argv(argv: list[str]) -> int:
             if existing:
                 if existing != args.option:
                     raise ValueError("Structure proposal is already selected; selection history is not overwritten")
+                if args.custom_data is not None:
+                    raise ValueError("Structure proposal is already selected; selection history is not overwritten")
             else:
-                proposal.accept(args.option, author=args.author)
+                custom_data = _load_custom_data(project, args.custom_data)
+                proposal.accept(args.option, custom_data=custom_data, author=args.author)
                 _atomic_save(path, proposal)
         data = _payload(project, path, proposal)
     except (ValueError, OSError) as exc:

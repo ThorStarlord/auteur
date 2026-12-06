@@ -1,0 +1,23 @@
+id: private-confirmation
+chapter_id: chapter_01
+participants:
+- inez
+- ren
+pov_character_id: inez
+location: quiet side of the repair desk
+summary: Inez asks the volunteer privately whether the interval is still offered,
+  without asking for a reason or repeating the name in public. The resident confirms
+  the shift and keeps control of whether any explanation is shared.
+goal: Inez wants to confirm whether the interval remains offered without asking for
+  a private reason.
+opposition: The volunteer may choose what to disclose, and the public record cannot
+  stand in for her answer.
+turn: The resident confirms the shift while keeping her name off the public rota.
+decision: Inez accepts the narrow answer and does not press for an explanation.
+outcome: The mystery is resolved by the visibility record and the resident’s own confirmation.
+knowledge: []
+emotional_changes:
+- Recognition and restraint
+arc_realizations:
+- Separates useful confirmation from entitlement to a reason.
+- Waits for the resident's own answer instead of supplying one.

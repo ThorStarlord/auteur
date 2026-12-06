@@ -1,0 +1,1077 @@
+snapshot_id: global-map-book-3
+planning_book_number: 3
+source_revisions:
+- artifact_id: series-direction
+  revision: 1
+- artifact_id: book-1-direction
+  revision: 1
+- artifact_id: book-2-direction
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+  revision: 1
+current_state_evidence:
+  Ren Ito.permission to hold Ada's brass key:
+    key: Ren Ito.permission to hold Ada's brass key
+    current_value: Returned the key after Ada's death; that permission ended.
+    current_fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: ada-key-permission-ended
+    superseded_fact_ids:
+    - ren-held-ada-key-by-agreement
+  Inez Vale and the building.practice for future key requests:
+    key: Inez Vale and the building.practice for future key requests
+    current_value: The end date prompts a private conversation; only the resident's
+      updated choice changes the interval, and another person's reminder is not permission.
+    current_fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: request-practice-adds-private-renewal
+    superseded_fact_ids:
+    - private-help-made-bounded
+  Ren Ito.role in the new request practice:
+    key: Ren Ito.role in the new request practice
+    current_value: Remains a witness, not a keyholder; helps Inez check the date only
+      after she asks and does not speak for the resident.
+    current_fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: ren-remains-witness-not-keyholder
+    superseded_fact_ids:
+    - ren-became-witness-not-keyholder
+  unnamed recovering resident.requested key access interval:
+    key: unnamed recovering resident.requested key access interval
+    current_value: When asked privately, chooses one new one-week interval and its
+      return date; the choice is recorded at the resident's direction.
+    current_fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: resident-chooses-fresh-interval
+    superseded_fact_ids:
+    - one-week-recovery-request-opened
+  Mrs. Bell.second date on the key request:
+    key: Mrs. Bell.second date on the key request
+    current_value: Penciled a second date as a private reminder to ask about the request,
+      not as renewal or authority to hold a key.
+    current_fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: mrs-bell-date-is-reminder
+    superseded_fact_ids: []
+  Inez Vale and Ren Ito.coordination around key requests:
+    key: Inez Vale and Ren Ito.coordination around key requests
+    current_value: Inez asks Ren for a second look at the date; Ren helps inspect
+      the record and waits for the resident's answer.
+    current_fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: inez-ren-check-date-together
+    superseded_fact_ids: []
+entries:
+- entry_id: fair_local_mystery
+  kind: commitment
+  summary: Every book resolves its central local mystery through evidence available
+    in the story, without making consensual care a villainous act.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  disposition: active
+  currentness: historical
+  is_current_constraint: false
+  commitment_ids: []
+  fact_ref: null
+  subject: null
+  attribute: null
+  before: null
+  after: null
+  book_number: null
+- entry_id: permission_current_only
+  kind: commitment
+  summary: Access given for care remains bounded by the named person, purpose, and
+    interval; an end date does not renew itself.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  disposition: active
+  currentness: historical
+  is_current_constraint: false
+  commitment_ids: []
+  fact_ref: null
+  subject: null
+  attribute: null
+  before: null
+  after: null
+  book_number: null
+- entry_id: resident_controlled_practice
+  kind: commitment
+  summary: Shared practices must preserve the affected resident's choice and keep
+    private details out of public display.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  disposition: active
+  currentness: historical
+  is_current_constraint: false
+  commitment_ids: []
+  fact_ref: null
+  subject: null
+  attribute: null
+  before: null
+  after: null
+  book_number: null
+- entry_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/ren-held-ada-key-by-agreement
+  kind: fact
+  summary: Ren Ito.permission to hold Ada's brass key is Held the key by Ada's agreement
+    for the Thursday tin, with no copy..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ren-held-ada-key-by-agreement
+  disposition: superseded
+  currentness: historical
+  is_current_constraint: false
+  commitment_ids:
+  - fair_local_mystery
+  - permission_current_only
+  - resident_controlled_practice
+  fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ren-held-ada-key-by-agreement
+  subject: Ren Ito
+  attribute: permission to hold Ada's brass key
+  before: null
+  after: Held the key by Ada's agreement for the Thursday tin, with no copy.
+  book_number: 1
+- entry_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/ada-key-permission-ended
+  kind: fact
+  summary: Ren Ito.permission to hold Ada's brass key is Returned the key after Ada's
+    death; that permission ended..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ada-key-permission-ended
+  disposition: active
+  currentness: current
+  is_current_constraint: true
+  commitment_ids:
+  - fair_local_mystery
+  - permission_current_only
+  - resident_controlled_practice
+  fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ada-key-permission-ended
+  subject: Ren Ito
+  attribute: permission to hold Ada's brass key
+  before: Held the key by Ada's agreement for the Thursday tin, with no copy.
+  after: Returned the key after Ada's death; that permission ended.
+  book_number: 1
+- entry_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/private-help-made-bounded
+  kind: fact
+  summary: Inez Vale and the building.practice for future key requests is Inez asks
+    for who, why, and until when in a register kept with the caretaker; the resident
+    may change the answer..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: private-help-made-bounded
+  disposition: superseded
+  currentness: historical
+  is_current_constraint: false
+  commitment_ids:
+  - fair_local_mystery
+  - permission_current_only
+  - resident_controlled_practice
+  fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: private-help-made-bounded
+  subject: Inez Vale and the building
+  attribute: practice for future key requests
+  before: null
+  after: Inez asks for who, why, and until when in a register kept with the caretaker;
+    the resident may change the answer.
+  book_number: 1
+- entry_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/ren-became-witness-not-keyholder
+  kind: fact
+  summary: Ren Ito.role in the new request practice is He signs as a witness, not
+    as a keyholder..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ren-became-witness-not-keyholder
+  disposition: superseded
+  currentness: historical
+  is_current_constraint: false
+  commitment_ids:
+  - fair_local_mystery
+  - permission_current_only
+  - resident_controlled_practice
+  fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ren-became-witness-not-keyholder
+  subject: Ren Ito
+  attribute: role in the new request practice
+  before: null
+  after: He signs as a witness, not as a keyholder.
+  book_number: 1
+- entry_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/one-week-recovery-request-opened
+  kind: fact
+  summary: unnamed recovering resident.requested key access interval is Requests key
+    custody for one week during surgery recovery; the request names the person and
+    return date..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: one-week-recovery-request-opened
+  disposition: superseded
+  currentness: historical
+  is_current_constraint: false
+  commitment_ids:
+  - fair_local_mystery
+  - permission_current_only
+  - resident_controlled_practice
+  fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: one-week-recovery-request-opened
+  subject: unnamed recovering resident
+  attribute: requested key access interval
+  before: null
+  after: Requests key custody for one week during surgery recovery; the request names
+    the person and return date.
+  book_number: 1
+- entry_id: realization-bundle-rooms-in-common-book-2-accepted-outcome@1/mrs-bell-date-is-reminder
+  kind: fact
+  summary: Mrs. Bell.second date on the key request is Penciled a second date as a
+    private reminder to ask about the request, not as renewal or authority to hold
+    a key..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: mrs-bell-date-is-reminder
+  disposition: active
+  currentness: current
+  is_current_constraint: true
+  commitment_ids:
+  - fair_local_mystery
+  - permission_current_only
+  - resident_controlled_practice
+  fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: mrs-bell-date-is-reminder
+  subject: Mrs. Bell
+  attribute: second date on the key request
+  before: null
+  after: Penciled a second date as a private reminder to ask about the request, not
+    as renewal or authority to hold a key.
+  book_number: 2
+- entry_id: realization-bundle-rooms-in-common-book-2-accepted-outcome@1/resident-chooses-fresh-interval
+  kind: fact
+  summary: unnamed recovering resident.requested key access interval is When asked
+    privately, chooses one new one-week interval and its return date; the choice is
+    recorded at the resident's direction..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: resident-chooses-fresh-interval
+  disposition: active
+  currentness: current
+  is_current_constraint: true
+  commitment_ids:
+  - fair_local_mystery
+  - permission_current_only
+  - resident_controlled_practice
+  fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: resident-chooses-fresh-interval
+  subject: unnamed recovering resident
+  attribute: requested key access interval
+  before: Requests key custody for one week during surgery recovery; the request names
+    the person and return date.
+  after: When asked privately, chooses one new one-week interval and its return date;
+    the choice is recorded at the resident's direction.
+  book_number: 2
+- entry_id: realization-bundle-rooms-in-common-book-2-accepted-outcome@1/request-practice-adds-private-renewal
+  kind: fact
+  summary: Inez Vale and the building.practice for future key requests is The end
+    date prompts a private conversation; only the resident's updated choice changes
+    the interval, and another person's reminder is not permission..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: request-practice-adds-private-renewal
+  disposition: active
+  currentness: current
+  is_current_constraint: true
+  commitment_ids:
+  - fair_local_mystery
+  - permission_current_only
+  - resident_controlled_practice
+  fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: request-practice-adds-private-renewal
+  subject: Inez Vale and the building
+  attribute: practice for future key requests
+  before: Inez asks for who, why, and until when in a register kept with the caretaker;
+    the resident may change the answer.
+  after: The end date prompts a private conversation; only the resident's updated
+    choice changes the interval, and another person's reminder is not permission.
+  book_number: 2
+- entry_id: realization-bundle-rooms-in-common-book-2-accepted-outcome@1/ren-remains-witness-not-keyholder
+  kind: fact
+  summary: Ren Ito.role in the new request practice is Remains a witness, not a keyholder;
+    helps Inez check the date only after she asks and does not speak for the resident..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: ren-remains-witness-not-keyholder
+  disposition: active
+  currentness: current
+  is_current_constraint: true
+  commitment_ids:
+  - fair_local_mystery
+  - permission_current_only
+  - resident_controlled_practice
+  fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: ren-remains-witness-not-keyholder
+  subject: Ren Ito
+  attribute: role in the new request practice
+  before: He signs as a witness, not as a keyholder.
+  after: Remains a witness, not a keyholder; helps Inez check the date only after
+    she asks and does not speak for the resident.
+  book_number: 2
+- entry_id: realization-bundle-rooms-in-common-book-2-accepted-outcome@1/inez-ren-check-date-together
+  kind: fact
+  summary: Inez Vale and Ren Ito.coordination around key requests is Inez asks Ren
+    for a second look at the date; Ren helps inspect the record and waits for the
+    resident's answer..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: inez-ren-check-date-together
+  disposition: active
+  currentness: current
+  is_current_constraint: true
+  commitment_ids:
+  - fair_local_mystery
+  - permission_current_only
+  - resident_controlled_practice
+  fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: inez-ren-check-date-together
+  subject: Inez Vale and Ren Ito
+  attribute: coordination around key requests
+  before: null
+  after: Inez asks Ren for a second look at the date; Ren helps inspect the record
+    and waits for the resident's answer.
+  book_number: 2
+historical_fact_refs:
+- artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+  revision: 1
+  fact_id: ren-held-ada-key-by-agreement
+- artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+  revision: 1
+  fact_id: ada-key-permission-ended
+- artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+  revision: 1
+  fact_id: private-help-made-bounded
+- artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+  revision: 1
+  fact_id: ren-became-witness-not-keyholder
+- artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+  revision: 1
+  fact_id: one-week-recovery-request-opened
+- artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+  revision: 1
+  fact_id: mrs-bell-date-is-reminder
+- artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+  revision: 1
+  fact_id: resident-chooses-fresh-interval
+- artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+  revision: 1
+  fact_id: request-practice-adds-private-renewal
+- artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+  revision: 1
+  fact_id: ren-remains-witness-not-keyholder
+- artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+  revision: 1
+  fact_id: inez-ren-check-date-together
+relations:
+- kind: causal_support
+  relation_id: causal-support-realization-bundle-rooms-in-common-book-1-accepted-outcome-v2-1-private-help-made-bounded-realization-bundle-rooms-in-common-book-2-accepted-outcome-1-request-practice-adds-private-renewal
+  origin: DETERMINISTIC_DERIVATION
+  source_fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: private-help-made-bounded
+  target_fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: request-practice-adds-private-renewal
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: private-help-made-bounded
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: request-practice-adds-private-renewal
+  source_revision_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+  rule_version: accepted-state-support-v1
+  disposition: active
+- kind: causal_support
+  relation_id: causal-support-realization-bundle-rooms-in-common-book-1-accepted-outcome-v2-1-ren-became-witness-not-keyholder-realization-bundle-rooms-in-common-book-2-accepted-outcome-1-ren-remains-witness-not-keyholder
+  origin: DETERMINISTIC_DERIVATION
+  source_fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ren-became-witness-not-keyholder
+  target_fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: ren-remains-witness-not-keyholder
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ren-became-witness-not-keyholder
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: ren-remains-witness-not-keyholder
+  source_revision_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+  rule_version: accepted-state-support-v1
+  disposition: active
+- kind: causal_support
+  relation_id: causal-support-realization-bundle-rooms-in-common-book-1-accepted-outcome-v2-1-one-week-recovery-request-opened-realization-bundle-rooms-in-common-book-2-accepted-outcome-1-resident-chooses-fresh-interval
+  origin: DETERMINISTIC_DERIVATION
+  source_fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: one-week-recovery-request-opened
+  target_fact_ref:
+    artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: resident-chooses-fresh-interval
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: one-week-recovery-request-opened
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: resident-chooses-fresh-interval
+  source_revision_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+  rule_version: accepted-state-support-v1
+  disposition: active
+- kind: pressure_group
+  relation_id: pressure-group-fair_local_mystery
+  origin: DETERMINISTIC_DERIVATION
+  target_commitment_or_pressure_ref:
+    artifact_id: series-direction
+    revision: 1
+    commitment_id: fair_local_mystery
+  members:
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: ada-key-permission-ended
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: private-help-made-bounded
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: ren-became-witness-not-keyholder
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: one-week-recovery-request-opened
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: mrs-bell-date-is-reminder
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: resident-chooses-fresh-interval
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: request-practice-adds-private-renewal
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: ren-remains-witness-not-keyholder
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: inez-ren-check-date-together
+    role: current_constraint
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ada-key-permission-ended
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: private-help-made-bounded
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ren-became-witness-not-keyholder
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: one-week-recovery-request-opened
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: mrs-bell-date-is-reminder
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: resident-chooses-fresh-interval
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: request-practice-adds-private-renewal
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: ren-remains-witness-not-keyholder
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: inez-ren-check-date-together
+  source_revision_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+  rule_version: archive-of-lies-v1
+  disposition: active
+- kind: pressure_group
+  relation_id: pressure-group-permission_current_only
+  origin: DETERMINISTIC_DERIVATION
+  target_commitment_or_pressure_ref:
+    artifact_id: series-direction
+    revision: 1
+    commitment_id: permission_current_only
+  members:
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: ada-key-permission-ended
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: private-help-made-bounded
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: ren-became-witness-not-keyholder
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: one-week-recovery-request-opened
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: mrs-bell-date-is-reminder
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: resident-chooses-fresh-interval
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: request-practice-adds-private-renewal
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: ren-remains-witness-not-keyholder
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: inez-ren-check-date-together
+    role: current_constraint
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ada-key-permission-ended
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: private-help-made-bounded
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ren-became-witness-not-keyholder
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: one-week-recovery-request-opened
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: mrs-bell-date-is-reminder
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: resident-chooses-fresh-interval
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: request-practice-adds-private-renewal
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: ren-remains-witness-not-keyholder
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: inez-ren-check-date-together
+  source_revision_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+  rule_version: archive-of-lies-v1
+  disposition: active
+- kind: pressure_group
+  relation_id: pressure-group-resident_controlled_practice
+  origin: DETERMINISTIC_DERIVATION
+  target_commitment_or_pressure_ref:
+    artifact_id: series-direction
+    revision: 1
+    commitment_id: resident_controlled_practice
+  members:
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: ada-key-permission-ended
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: private-help-made-bounded
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: ren-became-witness-not-keyholder
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: one-week-recovery-request-opened
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: mrs-bell-date-is-reminder
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: resident-chooses-fresh-interval
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: request-practice-adds-private-renewal
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: ren-remains-witness-not-keyholder
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: inez-ren-check-date-together
+    role: current_constraint
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ada-key-permission-ended
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: private-help-made-bounded
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ren-became-witness-not-keyholder
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: one-week-recovery-request-opened
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: mrs-bell-date-is-reminder
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: resident-chooses-fresh-interval
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: request-practice-adds-private-renewal
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: ren-remains-witness-not-keyholder
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: inez-ren-check-date-together
+  source_revision_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+  rule_version: archive-of-lies-v1
+  disposition: active
+pressure_groups:
+- kind: pressure_group
+  relation_id: pressure-group-fair_local_mystery
+  origin: DETERMINISTIC_DERIVATION
+  target_commitment_or_pressure_ref:
+    artifact_id: series-direction
+    revision: 1
+    commitment_id: fair_local_mystery
+  members:
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: ada-key-permission-ended
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: private-help-made-bounded
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: ren-became-witness-not-keyholder
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: one-week-recovery-request-opened
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: mrs-bell-date-is-reminder
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: resident-chooses-fresh-interval
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: request-practice-adds-private-renewal
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: ren-remains-witness-not-keyholder
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: inez-ren-check-date-together
+    role: current_constraint
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ada-key-permission-ended
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: private-help-made-bounded
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ren-became-witness-not-keyholder
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: one-week-recovery-request-opened
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: mrs-bell-date-is-reminder
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: resident-chooses-fresh-interval
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: request-practice-adds-private-renewal
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: ren-remains-witness-not-keyholder
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: inez-ren-check-date-together
+  source_revision_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+  rule_version: archive-of-lies-v1
+  disposition: active
+- kind: pressure_group
+  relation_id: pressure-group-permission_current_only
+  origin: DETERMINISTIC_DERIVATION
+  target_commitment_or_pressure_ref:
+    artifact_id: series-direction
+    revision: 1
+    commitment_id: permission_current_only
+  members:
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: ada-key-permission-ended
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: private-help-made-bounded
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: ren-became-witness-not-keyholder
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: one-week-recovery-request-opened
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: mrs-bell-date-is-reminder
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: resident-chooses-fresh-interval
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: request-practice-adds-private-renewal
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: ren-remains-witness-not-keyholder
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: inez-ren-check-date-together
+    role: current_constraint
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ada-key-permission-ended
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: private-help-made-bounded
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ren-became-witness-not-keyholder
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: one-week-recovery-request-opened
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: mrs-bell-date-is-reminder
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: resident-chooses-fresh-interval
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: request-practice-adds-private-renewal
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: ren-remains-witness-not-keyholder
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: inez-ren-check-date-together
+  source_revision_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+  rule_version: archive-of-lies-v1
+  disposition: active
+- kind: pressure_group
+  relation_id: pressure-group-resident_controlled_practice
+  origin: DETERMINISTIC_DERIVATION
+  target_commitment_or_pressure_ref:
+    artifact_id: series-direction
+    revision: 1
+    commitment_id: resident_controlled_practice
+  members:
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: ada-key-permission-ended
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: private-help-made-bounded
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: ren-became-witness-not-keyholder
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+      revision: 1
+      fact_id: one-week-recovery-request-opened
+    role: originating_history
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: mrs-bell-date-is-reminder
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: resident-chooses-fresh-interval
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: request-practice-adds-private-renewal
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: ren-remains-witness-not-keyholder
+    role: current_constraint
+  - fact_ref:
+      artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+      revision: 1
+      fact_id: inez-ren-check-date-together
+    role: current_constraint
+  evidence_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ada-key-permission-ended
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: private-help-made-bounded
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: ren-became-witness-not-keyholder
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+    fact_id: one-week-recovery-request-opened
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: mrs-bell-date-is-reminder
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: resident-chooses-fresh-interval
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: request-practice-adds-private-renewal
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: ren-remains-witness-not-keyholder
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+    fact_id: inez-ren-check-date-together
+  source_revision_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+    revision: 1
+  - artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+    revision: 1
+  rule_version: archive-of-lies-v1
+  disposition: active
+currentness:
+  realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/ren-held-ada-key-by-agreement: superseded
+  realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/ada-key-permission-ended: active
+  realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/private-help-made-bounded: superseded
+  realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/ren-became-witness-not-keyholder: superseded
+  realization-bundle-rooms-in-common-book-1-accepted-outcome-v2@1/one-week-recovery-request-opened: superseded
+  realization-bundle-rooms-in-common-book-2-accepted-outcome@1/mrs-bell-date-is-reminder: active
+  realization-bundle-rooms-in-common-book-2-accepted-outcome@1/resident-chooses-fresh-interval: active
+  realization-bundle-rooms-in-common-book-2-accepted-outcome@1/request-practice-adds-private-renewal: active
+  realization-bundle-rooms-in-common-book-2-accepted-outcome@1/ren-remains-witness-not-keyholder: active
+  realization-bundle-rooms-in-common-book-2-accepted-outcome@1/inez-ren-check-date-together: active
+derivation_version: global-map-v1
+source_fingerprint: 03795faf7f7e0aa047fef686564eddb6ca6cc0a5c194e390662ad68117a13312
+freshness: fresh
+semantic_impact: clear

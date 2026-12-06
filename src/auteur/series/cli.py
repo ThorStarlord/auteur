@@ -79,13 +79,45 @@ def register_series_subcommands(sub) -> None:
     p.add_argument("--book", type=int, required=True)
     p.add_argument("--detail", action="store_true", help="Show source and Map identifiers.")
 
+    working_book = commands.add_parser(
+        "working-book", help="Inspect or resume a canvas's noncanonical Book architecture."
+    )
+    working_book_commands = working_book.add_subparsers(
+        dest="working_book_command", required=True
+    )
+    for action in ("prepare", "show", "resume"):
+        p = working_book_commands.add_parser(action)
+        p.add_argument("project", type=Path)
+        p.add_argument("--canvas", required=True)
+        p.add_argument("--book", type=int, required=True)
+        if action == "prepare":
+            p.add_argument("--instruction", default=None)
+            p.add_argument("--target", action="append", default=[])
+            p.add_argument("--holistic", action="store_true")
+            p.add_argument(
+                "--series-decision",
+                default=None,
+                help="Explicitly include a resolved Series planning choice by proposal ID.",
+            )
+
+    p = commands.add_parser(
+        "identity-candidate",
+        help="Prepare a noncanonical Book Identity candidate from its accepted Direction.",
+    )
+    p.add_argument("project", type=Path)
+    p.add_argument("--book", type=int, required=True)
+    p.add_argument("--output", type=Path, required=True)
+
     p = commands.add_parser(
         "impact", help="Show accepted-artifact impact and reconciliation review order."
     )
     p.add_argument("project", type=Path)
 
     p = commands.add_parser(
-        "review", help="Show a read-only Series continuity review for a Book."
+        "review",
+        help=(
+            "Review Series continuity from accepted history; refresh derived Map data as needed."
+        ),
     )
     p.add_argument("project", type=Path)
     p.add_argument("--book", type=int, required=True)
@@ -499,6 +531,51 @@ def handle_series_journey_command(args) -> int:
 def handle_series_command(args) -> int:
     if args.series_command == "journey":
         return handle_series_journey_command(args)
+
+    if args.series_command == "working-book":
+        from auteur.beginner.studio_store import CanvasStore
+        from auteur.series.working_book_architecture import (
+            book_prepare,
+            book_project,
+            book_resume,
+        )
+
+        try:
+            store = CanvasStore(args.project, args.canvas)
+            if args.working_book_command == "prepare":
+                result = book_prepare(
+                    store,
+                    args.book,
+                    instruction=args.instruction,
+                    targets=tuple(args.target),
+                    holistic=args.holistic,
+                    series_decision_id=args.series_decision,
+                )
+            elif args.working_book_command == "show":
+                result = book_project(store, args.book)
+            else:
+                result = book_resume(store, args.book)
+            import json
+
+            print(json.dumps(result, indent=2, ensure_ascii=False))
+            return 0
+        except Exception as exc:
+            print(f"Error: {exc}")
+            return 1
+
+    if args.series_command == "identity-candidate":
+        try:
+            candidate_path, source_record_path = (
+                SeriesProductizationService(args.project)
+                .prepare_book_identity_candidate(args.book, args.output)
+            )
+            print(f"Identity candidate written: {candidate_path}")
+            print(f"Source record written: {source_record_path}")
+            print("The candidate is noncanonical; accept it through the Identity owner.")
+            return 0
+        except Exception as exc:
+            print(f"Error: {exc}")
+            return 1
 
     if args.series_command == "focus":
         try:

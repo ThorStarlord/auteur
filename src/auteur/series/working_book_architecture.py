@@ -718,8 +718,60 @@ def _check_number(book_number: int) -> None:
         raise ValueError("book number must be an integer from 1 to 60")
 
 
+def _accepted_book_direction(store: CanvasStore, book_number: int) -> dict | None:
+    """Read the exact accepted Series Direction for one Book, if its owner verifies it."""
+    from auteur.series.vertical_slice_service import SeriesVerticalSliceService
+
+    service = SeriesVerticalSliceService(store.project_root)
+    accepted = service.load_accepted_book_direction(book_number)
+    metadata = service.load_book_direction_metadata(book_number)
+    if accepted is None and metadata is None:
+        return None
+    if accepted is None or metadata is None:
+        raise ValueError(f"Book {book_number}'s accepted Series Direction could not be verified")
+
+    dependency = metadata.dependencies[0] if metadata.dependencies else None
+    current_series = service.load_accepted_series_direction()
+    current_series_metadata = service.load_series_direction_metadata()
+    current_ref = None
+    if current_series is not None and current_series_metadata is not None:
+        current_ref = {
+            "artifact_id": current_series.artifact_id,
+            "revision": current_series_metadata.revision,
+            "content_hash": current_series_metadata.content_hash,
+        }
+    accepted_ref = ({
+        "artifact_id": dependency.artifact_id,
+        "revision": dependency.revision,
+        "content_hash": dependency.full_content_hash,
+    } if dependency is not None else None)
+    is_current = accepted_ref is not None and current_ref == accepted_ref
+    snapshot = {
+        "authority": "accepted_book_direction_read_only",
+        "artifact_id": accepted.artifact_id,
+        "proposal_id": accepted.proposal_id,
+        "revision": metadata.revision,
+        "lifecycle": metadata.lifecycle.value,
+        "content_hash": metadata.content_hash,
+        "accepted_series_direction": accepted_ref,
+        "current_series_direction": current_ref,
+        "freshness": "current" if is_current else "series_direction_revised",
+        "direction": accepted.direction.model_dump(mode="json"),
+        "source_item_id": f"series-book-direction-{book_number}-{metadata.content_hash[7:19]}",
+    }
+    snapshot["snapshot_sha256"] = _digest(snapshot)
+    return snapshot
+
+
+def book_accepted_direction_context(store: CanvasStore, book_number: int) -> dict:
+    """Read-only projection of one Book's verified accepted Series Direction."""
+    _check_number(book_number)
+    direction = _accepted_book_direction(store, book_number)
+    return {"state": "not_planned"} if direction is None else {"state": "accepted", **direction}
+
+
 def _author_source(store: CanvasStore, book_number: int) -> dict:
-    """Author-visible source for one Book: the Story Vision, this Book's source items, and intentions."""
+    """Source visible to one Book request, including its verified accepted Series Direction."""
     canvas = store.load()
     vision = [
         {"id": item.id, "title": item.title, "content": item.content}
@@ -735,11 +787,26 @@ def _author_source(store: CanvasStore, book_number: int) -> dict:
         if item.source_authority is not None:
             entry["source_authority"] = item.source_authority
         book_items.append(entry)
+    accepted_direction = _accepted_book_direction(store, book_number)
+    if accepted_direction is not None:
+        book_items.append({
+            "id": accepted_direction["source_item_id"],
+            "title": f"Accepted Book {book_number} Direction",
+            "group": f"book-{book_number}",
+            "content": json.dumps(accepted_direction["direction"], ensure_ascii=False, sort_keys=True),
+            "accepted_source": {
+                key: value for key, value in accepted_direction.items()
+                if key not in ("direction", "source_item_id")
+            },
+        })
     intentions = [
         {"id": item.id, "title": item.title, "status": item.intention_status, "content": item.content}
         for item in canvas.items if item.intention_status is not None and item.source_authority is None
     ]
-    return {"story_vision": vision, "book_source": book_items, "creative_intentions": intentions}
+    source = {"story_vision": vision, "book_source": book_items, "creative_intentions": intentions}
+    if accepted_direction is not None:
+        source["accepted_book_direction"] = accepted_direction
+    return source
 
 
 def _labelled_book_source(items: list[dict]) -> list[dict]:
@@ -748,10 +815,8 @@ def _labelled_book_source(items: list[dict]) -> list[dict]:
     The label is added to the packet only: the source fingerprint is computed from the unlabelled source, so the label
     does not stale any existing Book (2026-11-28 provenance increment).
     """
-    return [
-        {**item, "authority": "operator_construction_placeholder"} if item.get("source_authority") else item
-        for item in items
-    ]
+    return [{**item, "authority": "operator_construction_placeholder"}
+            if item.get("source_authority") == "operator_placeholder" else item for item in items]
 
 
 def _visible_source_ids(source: dict) -> list[str]:
@@ -769,10 +834,165 @@ def _source_changed(store: CanvasStore, book_number: int, settings: dict) -> boo
     return _digest(_author_source(store, book_number)) != settings["source_sha256"]
 
 
+def _accepted_series_history(
+    store: CanvasStore,
+    book_number: int,
+    series_decision_id: str | None = None,
+) -> dict | None:
+    """Return the Series owner's explicit, accepted-history context for one Book request.
+
+    The Book receives a noncanonical snapshot of the saved Series owner output. It never refreshes
+    the Series owner's derived context; the Series workflow owns that operation.
+    """
+    if book_number <= 1:
+        return None
+    from auteur.series.vertical_slice_models import AcceptedFactRef
+    from auteur.series.vertical_slice_service import SeriesVerticalSliceService
+
+    service = SeriesVerticalSliceService(store.project_root)
+    intent = service.store.load_book_planning_intent(book_number)
+    if intent is None:
+        if series_decision_id is not None:
+            raise ValueError(
+                f"Book {book_number} has no explicit Series planning intent for a selected decision"
+            )
+        return None
+    context = service.store.load_repeated_book_context(book_number)
+    refresh_command = (
+        f"auteur series journey map <project> --book {book_number} --repeated"
+    )
+    if context is None:
+        raise ValueError(
+            f"Book {book_number} has explicit Series planning intent but no saved derived accepted context; "
+            f"ask the Series owner to refresh it with '{refresh_command}'"
+        )
+
+    history = service.load_repeated_history_for_book(book_number)
+    expected_refs = [history.series_ref, *history.book_refs, *history.realization_refs]
+    if context.generated_from != expected_refs:
+        raise ValueError(
+            f"Book {book_number}'s saved Series context does not match current accepted history; "
+            f"ask the Series owner to refresh it with '{refresh_command}'"
+        )
+    if context.trigger_refs != intent.relevance_refs:
+        raise ValueError(
+            f"Book {book_number}'s saved Series context does not match current planning intent; "
+            f"ask the Series owner to refresh it with '{refresh_command}'"
+        )
+    if not service.repeated_book_context_is_current(book_number):
+        raise ValueError(
+            f"Book {book_number}'s saved Series context does not match the current accepted history and planning intent; "
+            f"ask the Series owner to refresh it with '{refresh_command}'"
+        )
+
+    accepted_sources = []
+    for ref in expected_refs:
+        metadata = service.store.artifact_store.get_revision(ref.artifact_id, ref.revision)
+        accepted_sources.append({
+            "artifact_id": ref.artifact_id,
+            "revision": ref.revision,
+            "artifact_type": metadata.artifact_type,
+            "lifecycle": metadata.lifecycle.value,
+            "content_hash": metadata.content_hash,
+        })
+    accepted_facts = []
+    for entry in context.items:
+        if entry.kind != "fact":
+            continue
+        for ref in entry.source_refs:
+            if isinstance(ref, AcceptedFactRef):
+                accepted_facts.append({
+                    "ref": ref.model_dump(mode="json"),
+                    "entry_id": entry.entry_id,
+                    "summary": entry.summary,
+                    "why_matters_now": entry.why_matters_now,
+                    "disposition": entry.disposition,
+                    "is_current_constraint": entry.is_current_constraint,
+                })
+    snapshot = {
+        "authority": "accepted_series_context_not_canon",
+        "book_number": book_number,
+        "planning_intent": intent.model_dump(mode="json"),
+        "repeated_context": context.model_dump(mode="json"),
+        "accepted_sources": accepted_sources,
+        "accepted_facts": accepted_facts,
+    }
+    if series_decision_id is not None:
+            snapshot["series_planning_choice"] = service.selected_repeated_decision_context(
+                series_decision_id, book_number
+            )
+    snapshot["snapshot_sha256"] = _digest(snapshot)
+    return snapshot
+
+
+def _accepted_series_history_changed(store: CanvasStore, book_number: int, settings: dict) -> bool:
+    recorded_sha = settings.get("accepted_series_history_sha256")
+    try:
+        current = _accepted_series_history(
+            store, book_number, settings.get("series_decision_id")
+        )
+    except (OSError, ValueError, KeyError):
+        return True
+    current_sha = current["snapshot_sha256"] if current is not None else None
+    return recorded_sha != current_sha
+
+
+def book_accepted_series_history(store: CanvasStore, book_number: int) -> dict:
+    """Project the current or Book-captured Series history for read-only author inspection."""
+    _check_number(book_number)
+    if book_number <= 1:
+        return {"state": "not_applicable"}
+
+    refresh_command = f"auteur series journey map <project> --book {book_number} --repeated"
+    base = _book_root(store, book_number)
+    latest = _read(base / "latest_request.json")
+    if latest is not None:
+        request = load_host_agent_request(
+            base / "requests" / latest["request_sha256"] / "request.json"
+        )
+        packet = json.loads(request.user)
+        captured = packet.get("accepted_series_history")
+        if captured is not None:
+            stale = _accepted_series_history_changed(store, book_number, request.settings)
+            return {
+                **captured,
+                "state": "stale" if stale else "current",
+                **({
+                    "reason": "Accepted Series history changed since this Book request was prepared.",
+                    "refresh_command": refresh_command,
+                } if stale else {}),
+            }
+
+    record = _read(base / "current.json")
+    if record is not None and "accepted_series_history" in record:
+        stale = _accepted_series_history_changed(store, book_number, record)
+        return {
+            **record["accepted_series_history"],
+            "state": "stale" if stale else "current",
+            **({
+                "reason": "Accepted Series history changed since this Book snapshot was captured.",
+                "refresh_command": refresh_command,
+            } if stale else {}),
+        }
+
+    try:
+        history = _accepted_series_history(store, book_number)
+    except (OSError, ValueError, KeyError) as exc:
+        return {
+            "state": "stale",
+            "reason": str(exc),
+            "refresh_command": refresh_command,
+        }
+    if history is None:
+        return {"state": "not_planned"}
+    return {**history, "state": "current"}
+
+
 def _freshness(store: CanvasStore, book_number: int, record: dict) -> dict:
     series = _candidate(store)
     series_changed = series is None or series["request_sha256"] != record["series_request_sha256"]
     source_changed = _digest(_author_source(store, book_number)) != record["source_sha256"]
+    accepted_history_changed = _accepted_series_history_changed(store, book_number, record)
     if series is None:
         impact = "contradictory"
     else:
@@ -785,9 +1005,10 @@ def _freshness(store: CanvasStore, book_number: int, record: dict) -> dict:
             if current_nodes[node_id] != fingerprint:
                 impact = "suspect"
     return {
-        "freshness": "stale" if (series_changed or source_changed) else "ready",
+        "freshness": "stale" if (series_changed or source_changed or accepted_history_changed) else "ready",
         "series_changed": series_changed,
         "source_changed": source_changed,
+        "accepted_series_history_changed": accepted_history_changed,
         "semantic_impact": impact,
     }
 
@@ -814,6 +1035,7 @@ def book_prepare(
     targets: tuple[str, ...] = (), holistic: bool = False, expect: RevisionExpectation | None = None,
     associations: tuple[dict, ...] = (), proposals: tuple[str, ...] = (),
     creative: tuple[str, ...] = (), prior: tuple[int, ...] = (),
+    series_decision_id: str | None = None,
 ) -> dict:
     """Develop a Book when none exists. With an instruction or requested associations, prepare a reviewed revision.
 
@@ -829,14 +1051,16 @@ def book_prepare(
         predecessors = _predecessor_numbers(book_number, prior)
         # Sorted, so the same inputs give the same packet and identity whatever order the caller gives them.
         return _prepare_develop(store, book_number, tuple(sorted(dict.fromkeys(proposals))),
-                                tuple(sorted(dict.fromkeys(creative))), predecessors)
+                                tuple(sorted(dict.fromkeys(creative))), predecessors,
+                                series_decision_id=series_decision_id)
     if proposals:
         raise ValueError("Series synthesis proposals are carried into a develop request only, not into a revision")
     # A revision may newly engage creative proposals and predecessor records (2026-11-28 lineage increment); those its
     # baseline already carries are kept as well.
     return _prepare_revision(store, book_number, instruction or "", tuple(targets), holistic, expect,
                              tuple(associations), creative=tuple(sorted(dict.fromkeys(creative))),
-                             predecessors=_predecessor_numbers(book_number, prior))
+                             predecessors=_predecessor_numbers(book_number, prior),
+                             series_decision_id=series_decision_id)
 
 
 def _series_proposals(store: CanvasStore, shas: tuple[str, ...]) -> dict:
@@ -891,6 +1115,7 @@ def _series_proposals(store: CanvasStore, shas: tuple[str, ...]) -> dict:
 def _prepare_develop(
     store: CanvasStore, book_number: int, proposals: tuple[str, ...] = (),
     creative: tuple[str, ...] = (), predecessors: tuple[int, ...] = (),
+    *, series_decision_id: str | None = None,
 ) -> dict:
     """Open a develop request for one Book, built on the current working Series architecture."""
     with _FilesystemLock(store._path(".canvas.lock")):
@@ -925,6 +1150,13 @@ def _prepare_develop(
             "author_source": {**source, "book_source": _labelled_book_source(source["book_source"])},
             "visible_source_ids": _visible_source_ids(source),
         }
+        if "accepted_book_direction" in source:
+            packet["accepted_book_direction"] = source["accepted_book_direction"]
+        accepted_history = _accepted_series_history(
+            store, book_number, series_decision_id
+        )
+        if accepted_history is not None:
+            packet["accepted_series_history"] = accepted_history
         if proposals:
             # Only present when used, so that a Book developed without proposals keeps its identity.
             packet["series_proposals"] = _series_proposals(store, proposals)
@@ -942,6 +1174,10 @@ def _prepare_develop(
             # Historical requests retain their own instruction and settings.
             "develop_instruction": 3,
         }
+        if accepted_history is not None:
+            settings["accepted_series_history_sha256"] = accepted_history["snapshot_sha256"]
+        if series_decision_id is not None:
+            settings["series_decision_id"] = series_decision_id
         if proposals:
             settings["series_proposals"] = sorted(proposals)
         if creative:
@@ -961,7 +1197,9 @@ def _prepare_develop(
 
 _MAX_PREDECESSORS = 4
 # Inheritance a Book's accepted record carries forward through every applied revision (2026-11-28).
-_CARRIED_RECORD_KEYS = ("series_proposals", "series_creative_proposals", "prior_books")
+_CARRIED_RECORD_KEYS = (
+    "series_proposals", "series_creative_proposals", "prior_books", "series_decision_id",
+)
 _CARRIED_LINEAGE_KINDS = ("series_proposal", "creative_proposal", "prior_book_element")
 
 
@@ -1053,6 +1291,8 @@ def realization_book_elements(store: CanvasStore, refs: tuple[str, ...]) -> list
                 item = source_items.get(source.id)
                 if item and item.get("source_authority") == "operator_placeholder":
                     row["recorded_source_authority"] = "operator_construction_placeholder"
+                elif item and (item.get("accepted_source") or {}).get("authority") == "accepted_book_direction_read_only":
+                    row["recorded_source_authority"] = "accepted_series_book_direction"
                 else:
                     row["recorded_source_authority"] = "not_classified_here"
             elif source.kind == "prior_book_element":
@@ -1161,6 +1401,8 @@ def book_project(store: CanvasStore, book_number: int) -> dict:
         "book_number": book_number,
         "status": status,
         "authority": "working_noncanonical",
+        "freshness_details": _freshness(store, book_number, record) if record else None,
+        "accepted_book_direction": book_accepted_direction_context(store, book_number),
         "request": pending.model_dump() if pending is not None and review is None else None,
         "request_sha256": record["request_sha256"] if record else None,
         "pending_request_sha256": pending.request_sha256 if pending is not None else None,
@@ -1197,6 +1439,11 @@ def book_complete(store: CanvasStore, book_number: int, payload: dict) -> dict:
             raise BeginnerConcurrencyError(
                 "the Series architecture or the Book's source changed after this request; "
                 "response retained as stale evidence"
+            )
+        if _accepted_series_history_changed(store, book_number, settings):
+            write_host_agent_response(base / "requests" / sha / "stale_response.json", response)
+            raise BeginnerConcurrencyError(
+                "accepted Series history changed after this request; response retained as stale evidence"
             )
         changed = _prior_changed(store, settings)
         if changed:
@@ -1237,6 +1484,12 @@ def book_complete(store: CanvasStore, book_number: int, payload: dict) -> dict:
             "content_sha256": _digest(artifact_json),
             "authority": "working_noncanonical",
             "artifact": artifact_json,
+            **({"series_decision_id": settings["series_decision_id"]}
+               if "series_decision_id" in settings else {}),
+            **({
+                "accepted_series_history": packet["accepted_series_history"],
+                "accepted_series_history_sha256": settings["accepted_series_history_sha256"],
+            } if "accepted_series_history" in packet else {}),
             # The Series proposals this Book was developed from, by synthesis request, so the lineage stays inspectable.
             **({"series_proposals": settings["series_proposals"]} if "series_proposals" in settings else {}),
             **({"series_creative_proposals": settings["series_creative_proposals"]}
@@ -1244,6 +1497,8 @@ def book_complete(store: CanvasStore, book_number: int, payload: dict) -> dict:
             **({"prior_books": settings["prior_books"]} if "prior_books" in settings else {}),
             # The Book's own source, verbatim, so recovery does not depend on the canvas item still existing.
             "source_items": packet["author_source"]["book_source"],
+            **({"accepted_book_direction": packet["author_source"]["accepted_book_direction"]}
+               if "accepted_book_direction" in packet["author_source"] else {}),
         })
     return book_project(store, book_number)
 
@@ -1378,6 +1633,28 @@ def book_resume(store: CanvasStore, book_number: int) -> dict:
             "content_sha256": record["content_sha256"],
         },
     }
+    if "accepted_series_history" in record:
+        packet["accepted_series_history"] = {
+            **record["accepted_series_history"],
+            "freshness": "stale" if _accepted_series_history_changed(store, book_number, record) else "current",
+        }
+    current_direction = _accepted_book_direction(store, book_number)
+    recorded_direction = record.get("accepted_book_direction")
+    if recorded_direction is not None:
+        packet["accepted_book_direction"] = {
+            **recorded_direction,
+            "freshness": (
+                "stale" if current_direction is None
+                or current_direction["snapshot_sha256"] != recorded_direction["snapshot_sha256"]
+                else recorded_direction["freshness"]
+            ),
+        }
+    elif current_direction is not None:
+        packet["accepted_book_direction"] = {
+            **current_direction,
+            "freshness": "stale",
+            "reason": "This accepted Book Direction was not included when the working Book was developed.",
+        }
     lineage = record.get("lineage") or []
     added_revisions = 0
     advanced_revisions = 0
@@ -2586,6 +2863,8 @@ def _revision_packet(
             "assumptions": [item.model_dump(mode="json") for item in artifact.assumptions],
             "alternatives": [item.model_dump(mode="json") for item in artifact.alternatives],
         },
+        **({"accepted_book_direction": source["accepted_book_direction"]}
+           if "accepted_book_direction" in source else {}),
         "series_architecture": {
             "request_sha256": series["request_sha256"],
             "candidate_sha256": _digest(series["candidate"]),
@@ -2638,7 +2917,10 @@ def _check_expectation(store: CanvasStore, book_number: int, base: Path, current
             + "; read it again before replacing it")
     if expect.current_only and not holistic:
         settings = {"series_request_sha256": current["series_request_sha256"], "source_sha256": current["source_sha256"]}
-        if _series_changed(store, settings) or _source_changed(store, book_number, settings):
+        settings["accepted_series_history_sha256"] = current.get("accepted_series_history_sha256")
+        settings["series_decision_id"] = current.get("series_decision_id")
+        if (_series_changed(store, settings) or _source_changed(store, book_number, settings)
+                or _accepted_series_history_changed(store, book_number, settings)):
             raise BeginnerConcurrencyError(
                 f"Book {book_number} is out of date with the working Architecture or its source; only a "
                 "whole-Book revision can bring it up to date, so only a whole-Book revision can be prepared")
@@ -2648,6 +2930,7 @@ def _prepare_revision(
     store: CanvasStore, book_number: int, instruction: str, targets: tuple[str, ...], holistic: bool,
     expect: RevisionExpectation | None = None, associations: tuple[dict, ...] = (),
     creative: tuple[str, ...] = (), predecessors: tuple[int, ...] = (),
+    series_decision_id: str | None = None,
 ) -> dict:
     if not instruction.strip() and not associations:
         raise ValueError("a revision needs a non-empty instruction")
@@ -2662,6 +2945,11 @@ def _prepare_revision(
         current = _read(base / "current.json")
         if current is None:
             raise ValueError(f"Book {book_number} has no working architecture to revise; develop it first")
+        effective_decision_id = series_decision_id or current.get("series_decision_id")
+        if (series_decision_id is not None
+                and series_decision_id != current.get("series_decision_id")
+                and not holistic):
+            raise ValueError("changing the Series planning choice requires a holistic Book revision")
         if expect is not None:
             _check_expectation(store, book_number, base, current, expect, holistic)
         artifact = WorkingBookArchitecture.model_validate_json(json.dumps(current["artifact"]))
@@ -2685,6 +2973,11 @@ def _prepare_revision(
         source = _author_source(store, book_number)
         packet = _revision_packet(artifact, index, book_number, current, series, source,
                                   target_set, dependents, holistic, instruction, requested)
+        accepted_history = _accepted_series_history(
+            store, book_number, effective_decision_id
+        )
+        if accepted_history is not None:
+            packet["accepted_series_history"] = accepted_history
         # The inheritance the Book was developed from stays citable through a revision (2026-11-28 lineage increment).
         carried_packet, carried_settings = _carried_inheritance(store, current, creative, predecessors)
         packet.update(carried_packet)
@@ -2708,6 +3001,10 @@ def _prepare_revision(
                 {"element_id": row["element_id"], "question_id": row["question_id"]} for row in requested]}
                if requested else {}),
         }
+        if accepted_history is not None:
+            settings["accepted_series_history_sha256"] = accepted_history["snapshot_sha256"]
+        if effective_decision_id is not None:
+            settings["series_decision_id"] = effective_decision_id
         settings.update(carried_settings)
         request = build_host_agent_request(
             candidate_id=f"book-{book_number}-rev{settings['baseline_revision_number'] + 1}-"
@@ -2748,6 +3045,11 @@ def _complete_revision(
             "the Series architecture or the Book's source changed after this request; "
             "response retained as stale evidence"
         )
+    if _accepted_series_history_changed(store, book_number, settings):
+        write_host_agent_response(base / "requests" / sha / "stale_response.json", response)
+        raise BeginnerConcurrencyError(
+            "accepted Series history changed after this revision was prepared; response retained as stale evidence"
+        )
     changed = _prior_changed(store, settings)
     if changed:
         write_host_agent_response(base / "requests" / sha / "stale_response.json", response)
@@ -2772,7 +3074,8 @@ def _complete_revision(
     )
     partial = settings["mode"] != "holistic" and (
         current["series_request_sha256"] != settings["series_request_sha256"]
-        or current["source_sha256"] != settings["source_sha256"])
+        or current["source_sha256"] != settings["source_sha256"]
+        or current.get("accepted_series_history_sha256") != settings.get("accepted_series_history_sha256"))
     # What each decision was bound to before this revision: its own version, or for one stored before versions
     # were recorded, the Book's baseline. Recorded in the review so a re-validation never erases the earlier binding.
     bound_before = {item.id: item.series_question_version or current["series_request_sha256"]
@@ -2884,6 +3187,10 @@ def book_withdraw(store: CanvasStore, book_number: int, element_id: str, rationa
         _check_semantics(candidate)
         cand_index = _index_elements(candidate)
         _enforce_revision_rules(index, cand_index)
+        series_decision_id = current.get("series_decision_id")
+        accepted_history = _accepted_series_history(
+            store, book_number, series_decision_id
+        )
         settings = {
             "book_number": book_number,
             "operation": "withdraw",
@@ -2900,10 +3207,15 @@ def book_withdraw(store: CanvasStore, book_number: int, element_id: str, rationa
             "freshness_format": 2,
             "revision_instruction": 2,
         }
+        if accepted_history is not None:
+            settings["accepted_series_history_sha256"] = accepted_history["snapshot_sha256"]
+        if series_decision_id is not None:
+            settings["series_decision_id"] = series_decision_id
         user = json.dumps({
             "schema": REVISION_KIND, "operation": "withdraw", "book_number": book_number,
             "element": entry["element"].model_dump(mode="json"), "rationale": rationale,
             "baseline": {"request_sha256": current["request_sha256"], "content_sha256": current["content_sha256"]},
+            **({"accepted_series_history": accepted_history} if accepted_history is not None else {}),
         }, ensure_ascii=False, sort_keys=True)
         request = build_host_agent_request(
             candidate_id=f"book-{book_number}-withdraw-" + _digest({"user": user})[:16],
@@ -2944,9 +3256,14 @@ def book_apply_review(store: CanvasStore, book_number: int, request_sha256: str)
             raise BeginnerConcurrencyError("the working Book changed after this review was prepared; review again")
         request = load_host_agent_request(base / "requests" / request_sha256 / "request.json")
         settings = request.settings
+        packet = json.loads(request.user)
         if _series_changed(store, settings) or _source_changed(store, book_number, settings):
             raise BeginnerConcurrencyError(
                 "working context changed: the Series architecture or the Book's source changed; review again"
+            )
+        if _accepted_series_history_changed(store, book_number, settings):
+            raise BeginnerConcurrencyError(
+                "working context changed: accepted Series history changed; review again"
             )
         changed_predecessors = _prior_changed(store, settings)
         if changed_predecessors:
@@ -2968,7 +3285,8 @@ def book_apply_review(store: CanvasStore, book_number: int, request_sha256: str)
         # already kept, are carried forward. A concept it newly refers to is recorded as it is now.
         partial_on_stale = review["mode"] != "holistic" and (
             current.get("series_request_sha256") != settings["series_request_sha256"]
-            or current.get("source_sha256") != settings["source_sha256"])
+            or current.get("source_sha256") != settings["source_sha256"]
+            or current.get("accepted_series_history_sha256") != settings.get("accepted_series_history_sha256"))
         recorded_series = current["series_request_sha256"] if partial_on_stale else settings["series_request_sha256"]
         recorded_source = current["source_sha256"] if partial_on_stale else settings["source_sha256"]
         kept = (current.get("series_nodes") or {}) if partial_on_stale else {}
@@ -2993,6 +3311,12 @@ def book_apply_review(store: CanvasStore, book_number: int, request_sha256: str)
         # The inheritance the record was developed from is carried forward; the revision's own settings take precedence.
         carried = {key: current[key] for key in _CARRIED_RECORD_KEYS if key in current}
         carried.update({key: settings[key] for key in _CARRIED_RECORD_KEYS if key in settings})
+        if partial_on_stale or packet.get("operation") == "withdraw":
+            source_items = current.get("source_items", [])
+            accepted_direction = current.get("accepted_book_direction")
+        else:
+            source_items = packet.get("author_source", {}).get("book_source", current.get("source_items", []))
+            accepted_direction = packet.get("author_source", {}).get("accepted_book_direction")
         changed_ids = [entry["id"] for entry in review["changes"]["changed"]]
         _atomic_json_write(base / "current.json", {
             "book_number": book_number,
@@ -3005,7 +3329,16 @@ def book_apply_review(store: CanvasStore, book_number: int, request_sha256: str)
             "content_sha256": _digest(artifact_json),
             "authority": "working_noncanonical",
             "artifact": artifact_json,
-            "source_items": current.get("source_items", []),
+            "source_items": source_items,
+            **({"accepted_book_direction": accepted_direction} if accepted_direction is not None else {}),
+            **({
+                "accepted_series_history": current["accepted_series_history"],
+                "accepted_series_history_sha256": current["accepted_series_history_sha256"],
+            } if partial_on_stale and "accepted_series_history" in current else {}),
+            **({
+                "accepted_series_history": packet["accepted_series_history"],
+                "accepted_series_history_sha256": settings["accepted_series_history_sha256"],
+            } if not partial_on_stale and "accepted_series_history" in packet else {}),
             **carried,
             "revision_number": review["revision_number"],
             "lineage": lineage,
@@ -3166,6 +3499,33 @@ _INHERITED_SOURCE_RULE = (
     "source.label (including author-fixed) does not adopt the proposal or establish an author fact."
 )
 
+_ACCEPTED_SERIES_HISTORY_RULE = (
+    "\n- When accepted_series_history is present, its planning_intent and repeated_context are a read-only, "
+    "source-bound view supplied by the Series owner. The selected context may inform this provisional Book "
+    "proposal, but it is not author prose, a Book outcome, or a requirement to incorporate every entry. Keep "
+    "the Book's interpretation and consequences provisional. Do not invent a Ref kind for accepted facts; "
+    "when useful, name their exact artifact_id, revision, and fact_id in the element text, and label the Book "
+    "inference agent_proposed. Preserve uncertainty and the planning intent's stated relevance."
+)
+
+_SERIES_PLANNING_CHOICE_RULE = (
+    "\n- When accepted_series_history.series_planning_choice is present, it is one explicitly selected, "
+    "noncanonical Series planning choice. It can inform this working Book proposal as a possibility the "
+    "author chose to explore; do not describe it as accepted Book direction, Story Identity, or established "
+    "story canon. Keep any consequences provisional and preserve every still-open Book decision."
+)
+
+_ACCEPTED_BOOK_DIRECTION_RULE = (
+    "\n- When accepted_book_direction is present, it is the Series owner's verified accepted direction for this exact Book, "
+    "not this Project's accepted Identity and not Book prose. The matching source_item is the one whose id equals the "
+    "accepted_book_direction.source_item_id field in the packet; it contains the same exact direction and is the only "
+    "source_item basis for its names and commitments. Preserve its title "
+    "and central engine in this working proposal; develop consequences provisionally, retain unresolved choices, and cite "
+    "the source item when an element depends on a direction detail. Do not write story_identity.yaml or accept any layer. "
+    "If freshness is series_direction_revised, identify it as a historical source rather than implying it follows the current "
+    "Series Direction."
+)
+
 _BOOK_SYSTEM = _BOOK_SYSTEM_V2.replace(
     "When this element develops it, say in interpretation what this Book makes of it.",
     "When this element develops it, explain in text what this Book makes of it; "
@@ -3173,7 +3533,9 @@ _BOOK_SYSTEM = _BOOK_SYSTEM_V2.replace(
 ).replace(
     "label your use of it as your own inference or derivation",
     "label an inherited claim based only on it as agent_proposed",
-) + _INHERITED_SOURCE_RULE
+) + _INHERITED_SOURCE_RULE + _ACCEPTED_SERIES_HISTORY_RULE + _SERIES_PLANNING_CHOICE_RULE
+
+_BOOK_SYSTEM = _BOOK_SYSTEM + _ACCEPTED_BOOK_DIRECTION_RULE
 
 _BOOK_REVISION_SYSTEM = _BOOK_REVISION_SYSTEM_V1 + _INHERITED_SOURCE_RULE + (
     "\nFor a changed conditional element, cite an assumption or open author decision as "
@@ -3181,7 +3543,9 @@ _BOOK_REVISION_SYSTEM = _BOOK_REVISION_SYSTEM_V1 + _INHERITED_SOURCE_RULE + (
     "are derived and unresolved with their exact question binding, not series_question "
     "associations. A typed edge targets a Book element or Series node only. "
     "Unchanged historical elements retain their exact representation."
-)
+) + _ACCEPTED_SERIES_HISTORY_RULE + _SERIES_PLANNING_CHOICE_RULE
+
+_BOOK_REVISION_SYSTEM = _BOOK_REVISION_SYSTEM + _ACCEPTED_BOOK_DIRECTION_RULE
 
 
 if __name__ == "__main__":

@@ -14,6 +14,7 @@ import sys
 from pathlib import Path
 
 import pytest
+import yaml
 
 from auteur.beginner.persistence import BeginnerConcurrencyError
 from auteur.beginner.studio_book_development import (
@@ -23,6 +24,8 @@ from auteur.beginner.studio_book_development import (
 from auteur.beginner.studio_series_context import project_series_context
 from auteur.beginner.studio_store import CanvasStore
 from auteur.host_agent import HostAgentRequest, build_host_agent_response
+from auteur.series.vertical_slice_models import BookDirection, SeriesDirection
+from auteur.series.vertical_slice_service import SeriesVerticalSliceService
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "scripts"))
@@ -109,6 +112,8 @@ def cli(project: Path, *args: str) -> tuple[int, dict]:
 def test_projection_reads_the_book_its_elements_and_no_pending_request(project):
     view = project_book_development(project, CANVAS, 24)
     assert view["state"] == "working" and view["phase"] == "none" and view["authority"] == "working_noncanonical"
+    assert view["accepted_series_history"]["state"] == "not_planned"
+    assert view["accepted_book_direction"]["state"] == "not_planned"
     assert view["book"]["title"] == "The Uncounted Crew" and view["book"]["revision_number"] == 0
     element = next(e for e in view["elements"] if e["id"] == TARGET)
     assert element["collection"] == "engines" and "eng_ledger" in element["series_refs"]
@@ -116,6 +121,34 @@ def test_projection_reads_the_book_its_elements_and_no_pending_request(project):
     assert preview_book_scope(project, CANVAS, 24, {"targets": [TARGET]}) == {
         "targets": [TARGET], "dependents": ["edge-capability-hands", "edge-capability-lineage"],
         "permitted_ids": ["edge-capability-hands", "edge-capability-lineage", TARGET]}
+
+
+def test_projection_includes_exact_verified_accepted_book_direction(tmp_path):
+    root = tmp_path / "book-project"
+    root.mkdir()
+    canvas = CanvasStore(root, "book-canvas")
+    canvas.create()
+    fixtures = Path(__file__).parent / "fixtures" / "archive_of_lies_vertical_slice"
+    service = SeriesVerticalSliceService(root)
+    series = SeriesDirection.model_validate(
+        yaml.safe_load((fixtures / "series_direction.yaml").read_text(encoding="utf-8"))
+    )
+    series_proposal = service.propose_series_direction(series)
+    service.accept_series_direction(series_proposal.proposal_id, accepted_by="test-author")
+    direction = BookDirection.model_validate(
+        yaml.safe_load((fixtures / "book_1_direction.yaml").read_text(encoding="utf-8"))
+    ).model_copy(update={"book_number": 24})
+    proposal = service.propose_book_direction(direction)
+    accepted = service.accept_book_direction(proposal.proposal_id, accepted_by="test-author")
+
+    view = project_book_development(root, "book-canvas", 24)
+    projected = view["accepted_book_direction"]
+    assert projected["state"] == "accepted"
+    assert projected["authority"] == "accepted_book_direction_read_only"
+    assert projected["artifact_id"] == accepted.artifact_id
+    assert projected["revision"] == 1 and projected["freshness"] == "current"
+    assert projected["content_hash"].startswith("sha256:")
+    assert projected["direction"]["identity"]["title"] == accepted.direction.identity.title
 
 
 def test_the_whole_loop_through_the_owner_and_its_cli_changes_only_the_book(project):
