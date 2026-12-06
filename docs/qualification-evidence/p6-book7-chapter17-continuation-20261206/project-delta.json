@@ -1,0 +1,190 @@
+{
+  "artifact_id": "p6-book7-chapter17-project-delta",
+  "algorithm": "sha256",
+  "predecessor_snapshot": "Chapter 3 full project plus Chapter 4 through Chapter 16 project deltas",
+  "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+  "previous_deltas": [
+    "docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/project-delta.json"
+  ],
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_file_count": 498,
+  "reconstructed_predecessor_file_count": 472,
+  "changed_or_added_count": 27,
+  "deleted_since_predecessor": [],
+  "captured_files": [
+    {
+      "path": "book7-project/.auteur/state/artifacts/a-third-gate-question.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "5685f054f6ff967987c5922a9b9afc594cab3bbb6e70884842b3870a6f4413c2"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/ask-what-was-measured.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "892723541c8f4e3c82518e2d561fbdd79cf7a2bae1cfc5787f5db2bfeaf5fa8f"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_17.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "6b650436d5bfae3489451e776621bb347171734662b985e09ccee1b4dc0406e0"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/a-third-gate-question/000001.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "5685f054f6ff967987c5922a9b9afc594cab3bbb6e70884842b3870a6f4413c2"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/ask-what-was-measured/000001.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "892723541c8f4e3c82518e2d561fbdd79cf7a2bae1cfc5787f5db2bfeaf5fa8f"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_17/000001.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "6b650436d5bfae3489451e776621bb347171734662b985e09ccee1b4dc0406e0"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/take-the-questions-back/000001.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "e7ef11cf84523dca25c9015bbc72e72fc143cc8a6b10c4ab283c91c4c5d10961"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/take-the-questions-back.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "e7ef11cf84523dca25c9015bbc72e72fc143cc8a6b10c4ab283c91c4c5d10961"
+    },
+    {
+      "path": "book7-project/book/expression/book_v017.md",
+      "change": "added",
+      "bytes": 88545,
+      "sha256": "9146acd71538a316a40b557a451f2a885965bd4f4640f1d0070b4ac41b520902"
+    },
+    {
+      "path": "book7-project/book/expression/book_v017.yaml",
+      "change": "added",
+      "bytes": 3867,
+      "sha256": "1ac293cd876f5db1ebbf4c12e735ac7f5143b44221233c2be70fffd1710ebb25"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "change": "changed",
+      "bytes": 267,
+      "sha256": "16fdfd96c8aaddd5128feadef2534cc674813d41d865a75b42e64d1a3e9d84bb"
+    },
+    {
+      "path": "book7-project/chapters/17/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 2183,
+      "sha256": "ca4aba5cafab6304c397bef5b5f24505befe439f916c775f2449bd9c6987c583"
+    },
+    {
+      "path": "book7-project/chapters/17/expression/chapter_v001.md",
+      "change": "added",
+      "bytes": 5575,
+      "sha256": "e7fb15c26d145f0eccca7f562c6aa65ba64e34f6b09945a88c405fae6ff8dc0a"
+    },
+    {
+      "path": "book7-project/chapters/17/expression/chapter_v001.yaml",
+      "change": "added",
+      "bytes": 2183,
+      "sha256": "ca4aba5cafab6304c397bef5b5f24505befe439f916c775f2449bd9c6987c583"
+    },
+    {
+      "path": "book7-project/chapters/17/outline.yaml",
+      "change": "added",
+      "bytes": 6578,
+      "sha256": "98d77727a9e2bec4f7913184d195175bd117a9ddbffc10a129b3146bfbeaab2a"
+    },
+    {
+      "path": "book7-project/chapters/17/scenes/a-third-gate-question.yaml",
+      "change": "added",
+      "bytes": 1155,
+      "sha256": "34fe2c439b28d0bd2c58fa75ef96126f6d4eaec6542ceefb2f4aea442efc0e35"
+    },
+    {
+      "path": "book7-project/chapters/17/scenes/a-third-gate-question/accepted.yaml",
+      "change": "added",
+      "bytes": 1271,
+      "sha256": "2ea1920f8ff24c03db07340dc3ecfe642233e85ebee29ed27dd41e1031dbd5f1"
+    },
+    {
+      "path": "book7-project/chapters/17/scenes/a-third-gate-question/prose_v001.md",
+      "change": "added",
+      "bytes": 1629,
+      "sha256": "d699fb3e8d0fe8178a049c54c49476f8bfd8c6a5861f6a895f2f9e3c7d048c49"
+    },
+    {
+      "path": "book7-project/chapters/17/scenes/a-third-gate-question/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1271,
+      "sha256": "2ea1920f8ff24c03db07340dc3ecfe642233e85ebee29ed27dd41e1031dbd5f1"
+    },
+    {
+      "path": "book7-project/chapters/17/scenes/ask-what-was-measured.yaml",
+      "change": "added",
+      "bytes": 1538,
+      "sha256": "c15c219ce725ec7397b14857c1e6bcdd64e2a545bc00f07c0e0a5465e16fcb81"
+    },
+    {
+      "path": "book7-project/chapters/17/scenes/ask-what-was-measured/accepted.yaml",
+      "change": "added",
+      "bytes": 1286,
+      "sha256": "5d15d1ef917ac93ebb9467ff3fa7d36f7132c7f0fe17f64b9f80ecce3e5785d5"
+    },
+    {
+      "path": "book7-project/chapters/17/scenes/ask-what-was-measured/prose_v001.md",
+      "change": "added",
+      "bytes": 1884,
+      "sha256": "f04d077b70189b3366c230a7975609872e324dad76afb179038d713eeead1042"
+    },
+    {
+      "path": "book7-project/chapters/17/scenes/ask-what-was-measured/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1286,
+      "sha256": "5d15d1ef917ac93ebb9467ff3fa7d36f7132c7f0fe17f64b9f80ecce3e5785d5"
+    },
+    {
+      "path": "book7-project/chapters/17/scenes/take-the-questions-back.yaml",
+      "change": "added",
+      "bytes": 1275,
+      "sha256": "c5bef0393e7c1e050a49d4c4efabd588621e3b804a222f4ea65ab5bafdb88835"
+    },
+    {
+      "path": "book7-project/chapters/17/scenes/take-the-questions-back/accepted.yaml",
+      "change": "added",
+      "bytes": 1273,
+      "sha256": "04596436e15dcb916513b5acead5d8d5fbc423498e36ade07c729f139545e324"
+    },
+    {
+      "path": "book7-project/chapters/17/scenes/take-the-questions-back/prose_v001.md",
+      "change": "added",
+      "bytes": 1682,
+      "sha256": "f72619d15a012e401e13b8234104d9e0e6807a8a69c1c20eb26900c478b9102b"
+    },
+    {
+      "path": "book7-project/chapters/17/scenes/take-the-questions-back/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1273,
+      "sha256": "04596436e15dcb916513b5acead5d8d5fbc423498e36ade07c729f139545e324"
+    }
+  ]
+}

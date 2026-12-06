@@ -1,0 +1,119 @@
+scope: chapter
+chapter_index: 17
+chapter_summary: >-
+  After seeing the two separate records on the public board, a visitor from a
+  third gate group asks whether they can use a shared method to interpret a note
+  that says its mechanism returned to rest. Before Mara or Davin can answer, the
+  neighboring group's member asks what the note actually measured, against which
+  reference, and over what interval. The visitor sees that their own record
+  lacks those details and decides to take the questions to their equipment
+  steward, without requesting a diagnosis or creating a shared practice.
+scenes:
+  - scene_id: a-third-gate-question
+    pov_character: Mara
+    location: Community notice board, after the paired records are posted
+    summary: >-
+      A visitor from another gate group studies the separate notes and asks if
+      they show a method that can be used elsewhere. Their own slip says that a
+      mechanism returned to rest, but gives no physical reference or interval.
+      Mara is ready to help, then waits as the first neighboring group's member
+      asks what the visitor's note actually records.
+    key_events:
+      - A third gate group's visitor asks whether the displayed observations give a method that transfers to their equipment.
+      - The visitor's note uses returned to rest without a named reference, interval, or earlier reading.
+      - The neighboring group's member asks what was actually observed before Mara offers a comparison.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: relieved that two groups could share separate evidence
+        after: eager to help a new visitor but willing to see whether the question can travel without her answer
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Responds to one current request without turning it into recurring help.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: curious and restrained
+  - scene_id: ask-what-was-measured
+    pov_character: Davin
+    location: Community notice board, beside the third gate group's note
+    summary: >-
+      Davin can see the same missing reference in the visitor's wording, but the
+      note offers no evidence that the third gate shares either earlier
+      mechanism. The neighboring group's member continues the questions: when
+      was the observation made, what physical mark was used, and was there a
+      comparison? Mara resists converting recognition into a diagnosis.
+    key_events:
+      - The note names no reference, observation interval, or earlier comparison.
+      - Davin makes no connection between the third gate and either gate already represented on the board.
+      - Mara lets the visitor's group describe its own evidence and limits.
+      - The visitor realizes that their slip records a conclusion but not the observation beneath it.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: pleased that the records could be shared with clear limits
+        after: cautious that repeated language might again be mistaken for a shared mechanism
+      - character: Mara
+        field: emotional
+        before: eager to help the visitor quickly
+        after: willing to leave interpretation with the people who can establish the observation
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Uses the local evidence lesson as a question, not a diagnosis of another gate.
+        delta_pct: 0
+      - character: Mara
+        milestone_touched: Keeps another group's ambiguous wording separate from the local mechanical finding.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: attentive and careful
+  - scene_id: take-the-questions-back
+    pov_character: Mara
+    location: Community notice board, as the visitor leaves the meeting
+    summary: >-
+      The visitor chooses to ask their own equipment steward what was measured
+      and whether a further observation can be authorized. Mara and Davin offer
+      no procedure or future review; the neighboring group does not promise one
+      either. The displayed records remain examples of separate observations,
+      not a common template or conclusion.
+    key_events:
+      - The visitor takes the reference and interval questions back to their own group.
+      - Any new observation depends on that group's own current authority.
+      - Mara and Davin do not promise a later review or access to the third gate.
+      - The cause and condition of the third gate remain unknown.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: willing to leave interpretation with the people who can establish the observation
+        after: encouraged that a question can be useful without transferring an answer or a duty
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Offers a bounded inquiry without transferring a local conclusion.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Leaves the record's limits explicit and future attendance undecided.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: thoughtful and open
+arc_pushes:
+  - The public display lets another group carry an evidence question back to its own equipment and authority.
+  - The same phrase does not make three gates share a mechanism or diagnosis.
+  - Mara and Davin allow a useful question to travel without making their participation or answer travel with it.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The third gate note is treated as incomplete evidence without assigning intent or cause.
+  - rule: No villain reveal.
+    how_honored: The visitor's wording is an evidence limit, not a clue to a culprit.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: Neither the visitor nor the display creates a future review, access, or attendance role for Mara and Davin.
+  - rule: No Series-ending resolution.
+    how_honored: The third gate's observation, cause, authority, and future condition remain open.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or availability
+  - Series-ending resolution
+estimated_chapter_tension: 5
+thematic_reinforcement: >-
+  A question about evidence can travel farther than a result, while each answer
+  still belongs to the observation and authority that can support it.
+conflict_report: null

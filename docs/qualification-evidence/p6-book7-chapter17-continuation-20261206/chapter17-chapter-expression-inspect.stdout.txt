@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "artifact_id": "chapter_17:expression_v001",
+    "artifact_type": "expression_chapter",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "derived",
+    "review_state": "none",
+    "source_chapter": {
+      "artifact_id": "chapter_17",
+      "revision": 1,
+      "content_hash": "sha256:f1583f90f072670ac5a23df8ea175a796dd75b422ce52212e8cb94efac5c47ec"
+    },
+    "source_scenes": [
+      {
+        "scene_id": "a-third-gate-question",
+        "expression_candidate_id": "a-third-gate-question:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:007b7b3092ac0ed2c1ebd22afa7dda4c58696bb0d422bbccf99faf3caf29a2ac",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:85c5fca5e00f0f67bbfbac66f5ced742cb4df683e1f09288508a09803147c889",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "ask-what-was-measured",
+        "expression_candidate_id": "ask-what-was-measured:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:ef30c6a3a5054c6ebcf00d61fbea7513631e5d4746e69598bd233f89c07d00f4",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:930bdd6df36ddb31a65251af3300006703fe019749df746ac5d77d8119250e4e",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "take-the-questions-back",
+        "expression_candidate_id": "take-the-questions-back:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:47bd7099f10e83d29eee7043d212b219b90ff6ff5f9649d2c3df7db25ba5916e",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:b383f0111e047cf6300ac37e5b7227e832f7fa2ba922e4be360260b3776dca59",
+        "freshness": "fresh",
+        "review_state": "none"
+      }
+    ],
+    "transitions": [],
+    "transition_source_hash": null,
+    "source_order": [
+      "a-third-gate-question",
+      "ask-what-was-measured",
+      "take-the-questions-back"
+    ],
+    "section_map": [
+      {
+        "section_id": "a-third-gate-question",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "ask-what-was-measured",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "take-the-questions-back",
+        "kind": "scene",
+        "expression_revision": 1
+      }
+    ],
+    "content_hash": "sha256:25ed4065d8805bc26d31833849afd72f5b25acb57357b68d6640a36e37b2c2d3",
+    "transformation": {
+      "id": "expression.compose_chapter",
+      "version": 1,
+      "executor": "deterministic"
+    },
+    "validation_findings": [],
+    "accepted_at": null,
+    "accepted_by": null
+  },
+  "status": {
+    "artifact_id": "chapter_17:expression_v001",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "draft",
+    "stale_reasons": [],
+    "health": "valid"
+  }
+}

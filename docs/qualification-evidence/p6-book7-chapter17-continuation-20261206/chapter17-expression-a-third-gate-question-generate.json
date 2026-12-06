@@ -1,0 +1,38 @@
+{
+  "name": "chapter17-expression-a-third-gate-question-generate",
+  "captured_at": "2026-12-06T20:38:12.932444+00:00",
+  "source_head": "3ebd7cd72c196ce74980ea7915ea0f751119b939",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "argv": [
+    "expression",
+    "generate",
+    "chapters/17/scenes/a-third-gate-question.yaml",
+    "--text-file",
+    "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter17-continuation-20261206\\scene-prose-inputs\\a-third-gate-question.md",
+    "--pov",
+    "Mara",
+    "--tense",
+    "past",
+    "--narrative-distance",
+    "close",
+    "--target-effect",
+    "A question can travel to another gate without transferring a method or diagnosis.",
+    "--executor-kind",
+    "host-agent"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "chapter17-expression-a-third-gate-question-generate.stdout.txt",
+    "bytes": 34,
+    "sha256": "497d7878dd781c5644c890717b63ccb982f36b62086212f2bc44d2ba87865c27"
+  },
+  "stderr": {
+    "path": "chapter17-expression-a-third-gate-question-generate.stderr.txt",
+    "bytes": 246,
+    "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+  }
+}

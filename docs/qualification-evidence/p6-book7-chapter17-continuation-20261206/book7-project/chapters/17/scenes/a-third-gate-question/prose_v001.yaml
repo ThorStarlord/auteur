@@ -1,0 +1,40 @@
+candidate_id: a-third-gate-question:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: a-third-gate-question
+  revision: 1
+  content_hash: sha256:85c5fca5e00f0f67bbfbac66f5ced742cb4df683e1f09288508a09803147c889
+  path: chapters\17\scenes\a-third-gate-question.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:9ff0bbcb0c54affe3fa66041c123f1046e25f61e5e3abc6858b67084a2bf0d94
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: A question can travel to another gate without transferring a method
+    or diagnosis.
+  content_boundaries: []
+content_hash: sha256:007b7b3092ac0ed2c1ebd22afa7dda4c58696bb0d422bbccf99faf3caf29a2ac
+generated_at: '2026-12-06T20:38:12.837449+00:00'
+accepted_at: '2026-12-06T20:39:11.892849+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

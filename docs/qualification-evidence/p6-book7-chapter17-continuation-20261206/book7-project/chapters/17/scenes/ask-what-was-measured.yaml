@@ -1,0 +1,23 @@
+id: ask-what-was-measured
+chapter_id: chapter_17
+participants:
+- mara
+- davin
+pov_character_id: davin
+location: Community notice board, beside the third gate group's note
+goal: Keep a repeated phrase from being mistaken for evidence of a shared mechanism.
+opposition: The visitor's note records a conclusion without the reference or interval that would make it interpretable.
+turn: The visitor cannot say which mark was used or when the mechanism was checked.
+decision: Davin asks no further question about the mechanism and leaves the missing observation with its own group.
+outcome: The visitor recognizes that their note needs an account of what was seen before anyone can interpret it.
+knowledge:
+- The third gate note names no reference, observation interval, or earlier comparison.
+- Davin has no evidence that the third gate shares either mechanism already discussed.
+- The visitor can describe the note but cannot yet identify the observation beneath its conclusion.
+- Mara does not diagnose the third gate from a familiar phrase.
+emotional_changes:
+- Davin: pleased that separate records could be shared with clear limits -> cautious that familiar wording might again be taken for a shared mechanism
+- Mara: eager to help the visitor quickly -> willing to leave interpretation with the people who can establish the observation
+arc_realizations:
+- Davin uses a local evidence lesson as a question rather than a diagnosis of another gate.
+- Mara keeps another group's ambiguous wording separate from the local mechanical finding.
