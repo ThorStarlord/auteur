@@ -24,6 +24,8 @@ from auteur.series.vertical_slice_models import (
     BookPlanningContext,
     CanonicalState,
     GlobalMapSnapshot,
+    CurrentImportedBookExpressionSourcePointer,
+    ImportedBookExpressionSourceReceipt,
     DecisionAction,
     NextDecisionProposal,
     PlanningEntry,
@@ -73,6 +75,106 @@ class VerticalSliceStore:
         if book_number < 1:
             raise ValueError("Book number must be at least 1")
         return self.root / "accepted" / f"book-{book_number}-direction.yaml"
+
+    def imported_book_expression_sources_root(self, book_number: int) -> Path:
+        if book_number < 1:
+            raise ValueError("Book number must be at least 1")
+        return (
+            self.root
+            / "references"
+            / "book-expressions"
+            / f"book-{book_number}"
+        )
+
+    def imported_book_expression_receipts_dir(self, book_number: int) -> Path:
+        return self.imported_book_expression_sources_root(book_number) / "receipts"
+
+    def has_imported_book_expression_source_state(self, book_number: int) -> bool:
+        return (
+            self.imported_book_expression_receipts_dir(book_number).exists()
+            or self.current_imported_book_expression_source_path(book_number).exists()
+        )
+
+    def imported_book_expression_receipt_path(
+        self, book_number: int, receipt_id: str
+    ) -> Path:
+        if _PATH_SAFE_IDENTIFIER.fullmatch(receipt_id) is None:
+            raise ValueError("Book Expression source receipt ID must be path-safe")
+        return (
+            self.imported_book_expression_receipts_dir(book_number)
+            / f"{receipt_id}.yaml"
+        )
+
+    def current_imported_book_expression_source_path(
+        self, book_number: int
+    ) -> Path:
+        return self.imported_book_expression_sources_root(book_number) / "current.yaml"
+
+    def load_imported_book_expression_source_receipts(
+        self, book_number: int
+    ) -> list[ImportedBookExpressionSourceReceipt]:
+        receipts_dir = self.imported_book_expression_receipts_dir(book_number)
+        if not receipts_dir.is_dir():
+            return []
+        receipts: list[ImportedBookExpressionSourceReceipt] = []
+        for path in sorted(receipts_dir.glob("*.yaml")):
+            receipt = ImportedBookExpressionSourceReceipt.model_validate(
+                yaml.safe_load(path.read_text(encoding="utf-8"))
+            )
+            if receipt.source.book_number != book_number:
+                raise ValueError("Imported Book Expression source has the wrong Book number")
+            if path.stem != receipt.receipt_id:
+                raise ValueError("Imported Book Expression source receipt ID mismatch")
+            receipts.append(receipt)
+        return receipts
+
+    def load_current_imported_book_expression_source(
+        self, book_number: int
+    ) -> ImportedBookExpressionSourceReceipt | None:
+        pointer_path = self.current_imported_book_expression_source_path(book_number)
+        if not pointer_path.is_file():
+            return None
+        pointer = CurrentImportedBookExpressionSourcePointer.model_validate(
+            yaml.safe_load(pointer_path.read_text(encoding="utf-8"))
+        )
+        if pointer.book_number != book_number:
+            raise ValueError("Current imported Book Expression pointer has the wrong Book number")
+        receipt_path = self.imported_book_expression_receipt_path(
+            book_number, pointer.receipt_id
+        )
+        if not receipt_path.is_file():
+            raise ValueError("Current imported Book Expression receipt is missing")
+        receipt = ImportedBookExpressionSourceReceipt.model_validate(
+            yaml.safe_load(receipt_path.read_text(encoding="utf-8"))
+        )
+        if receipt.receipt_id != pointer.receipt_id:
+            raise ValueError("Current imported Book Expression receipt ID mismatch")
+        return receipt
+
+    def save_imported_book_expression_source(
+        self, receipt: ImportedBookExpressionSourceReceipt
+    ) -> None:
+        receipt_path = self.imported_book_expression_receipt_path(
+            receipt.source.book_number, receipt.receipt_id
+        )
+        if receipt_path.exists():
+            existing = ImportedBookExpressionSourceReceipt.model_validate(
+                yaml.safe_load(receipt_path.read_text(encoding="utf-8"))
+            )
+            if existing != receipt:
+                raise ValueError("Refusing to overwrite an imported Book Expression receipt")
+        else:
+            self._write_model(receipt_path, receipt)
+
+        self._write_model(
+            self.current_imported_book_expression_source_path(
+                receipt.source.book_number
+            ),
+            CurrentImportedBookExpressionSourcePointer(
+                book_number=receipt.source.book_number,
+                receipt_id=receipt.receipt_id,
+            ),
+        )
 
     @property
     def accepted_episodic_entry_form_path(self) -> Path:

@@ -36,6 +36,57 @@ class AcceptedBookExpressionRef(BaseModel):
     expression_id: str = Field(min_length=1)
     acceptance_id: str = Field(min_length=1)
     content_hash: str = Field(pattern=r"^sha256:[0-9a-f]{64}$")
+    source_receipt_id: str | None = Field(
+        default=None,
+        pattern=r"^book-expression-source-[0-9a-f]{32}$",
+        description=(
+            "Series-owned import receipt for a cross-project source; absent "
+            "for a Book stored in the Series project."
+        ),
+    )
+
+
+class ImportedArtifactProvenance(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    artifact_id: str = Field(min_length=1)
+    artifact_type: Literal["series_direction", "book_direction"]
+    revision: int = Field(ge=1)
+    content_hash: str = Field(pattern=r"^sha256:[0-9a-f]{64}$")
+
+
+class ImportedBookExpressionSourceReceipt(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    schema_version: Literal[1] = 1
+    authority: Literal["reference_noncanonical"] = "reference_noncanonical"
+    receipt_id: str = Field(pattern=r"^book-expression-source-[0-9a-f]{32}$")
+    source: AcceptedBookExpressionRef
+    identity_candidate_filename: str = Field(min_length=1)
+    identity_candidate_sha256: str = Field(pattern=r"^sha256:[0-9a-f]{64}$")
+    accepted_identity_sha256: str = Field(pattern=r"^sha256:[0-9a-f]{64}$")
+    book_direction_source: ImportedArtifactProvenance
+    series_direction_source: ImportedArtifactProvenance
+
+    @model_validator(mode="after")
+    def require_current_direction_sources_and_matching_identity(self) -> Self:
+        if self.book_direction_source.artifact_type != "book_direction":
+            raise ValueError("Imported Book source must identify a Book Direction")
+        if self.series_direction_source.artifact_type != "series_direction":
+            raise ValueError("Imported Book source must identify a Series Direction")
+        if self.identity_candidate_sha256 != self.accepted_identity_sha256:
+            raise ValueError(
+                "Imported Book Identity must match its accepted candidate exactly"
+            )
+        return self
+
+
+class CurrentImportedBookExpressionSourcePointer(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    schema_version: Literal[1] = 1
+    book_number: int = Field(ge=1)
+    receipt_id: str = Field(pattern=r"^book-expression-source-[0-9a-f]{32}$")
 
 
 class AcceptedFactRef(BaseModel):

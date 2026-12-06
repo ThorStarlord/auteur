@@ -680,8 +680,40 @@
     "remaining_gap": "The accepted Book 3 pointer is in the separate Book project. The Series owner current-book source helper reads BookAcceptanceStore only from its own project root, so no Book 3 Series outcome has yet bound this accepted pointer and its facts. Do not label the parent project Book 2 pointer as Book 3.",
     "claim_ceiling": "The disposable Book 3 journey reached accepted Identity, applied Structure, validated outline, five accepted Scene prose expressions, an accepted Chapter, accepted and exported Book manuscript, and exact accepted Book reconciliation with completed editorial workflow. This does not establish Book 3 as a Series outcome, cross-Book influence, C9/M5, M1/M4 qualification, human usability, independent creative effectiveness, or M6. Six open lifecycle decisions remain unsimulated."
   },
+  "series_source_import_implementation": {
+    "status": "IMPLEMENTED / FOCUSED OWNER INTEGRATION VERIFIED",
+    "command": "auteur series import-book-expression-source <series-project> --book <n> --book-project <book-project> --identity-candidate <candidate.yaml>",
+    "series_owned_result": "Immutable reference receipt and current pointer keyed to the explicit Series Book number; the accepted outcome pins the receipt ID. No Book manuscript copy or absolute Book-project path is stored, and no Book-project write occurs.",
+    "verified_flow": [
+      "Accepted Series and Book Directions prepared through existing Series owners",
+      "Identity candidate accepted through the existing Identity owner in a separate disposable Book project",
+      "Book Expression reconciled and accepted through the existing Book owner",
+      "Current accepted Book pointer imported into the Series project",
+      "Imported source attached to a noncanonical Series outcome candidate",
+      "Series outcome accepted through the existing Series owner with its exact import receipt ID",
+      "A later accepted Series Direction revision made the imported source historical and blocked its reuse for a new outcome",
+      "After accepting a current Book Direction revision, re-importing the same accepted Book pointer created a new receipt; the earlier Series outcome remained pinned to the old receipt and historical",
+      "Importing an external Book into a Series Book number with an earlier local accepted outcome left that outcome pinned to its local acceptance and reported it historical"
+    ],
+    "idempotent_import": true,
+    "tampered_candidate_rejected_before_series_write": true,
+    "book_project_unchanged_by_import": true,
+    "focused_validation": {
+      "command": "python -m pytest -q tests/test_series_book_expression_import.py tests/test_series_vertical_slice_cli.py tests/test_series_vertical_slice_service.py tests/test_series_vertical_slice_e2e.py",
+      "result": "116 passed in 45.20s; one existing Pydantic schema-name warning"
+    },
+    "supporting_checks": {
+      "ruff": "Passed on changed Python source and test files.",
+      "git_diff_check": "Passed."
+    },
+    "claim_ceiling": "This verifies the cross-project reference boundary and Series owner path on a disposable fixture project. It does not import the retained The Open Shift Book 3 project into its original Series source state, establish the artistic correctness of the fixture outcome, prove consequential cross-Book effects, or complete C9/M5, M6, human usability, or release qualification."
+  },
   "validation": {
     "focused_test_groups": [
+      {
+        "scope": "cross-project Book Expression import and Series owner consumption",
+        "result": "116 focused import, Series CLI/service, and Series end-to-end tests passed."
+      },
       {
         "scope": "Series/expression/workflow and Structure/convergence regressions",
         "result": "Both focused groups exited 0 on the current source state."
@@ -706,5 +738,59 @@
     "git_diff_check": "Passed; exit 0.",
     "full_suite": "Not run; no L3 trigger was selected.",
     "release_qualification": "Not run; no frozen release candidate was selected."
+  },
+  "series_expression_import_replay_20261206": {
+    "status": "COMPLETED / DISPOSABLE SERIES OWNER REPLAY",
+    "series_direction": "Rooms in Common accepted through the Series Direction owner in a fresh temporary project.",
+    "prior_book_reconstruction": {
+      "basis": "series-review.txt retained continuity summaries",
+      "owner_path": "Books 1 and 2 Directions and outcomes were accepted through the existing Series owners.",
+      "limitation": "These are explicit disposable simulated-author reconstructions, not the original accepted Book 1/2 artifacts."
+    },
+    "book_3": {
+      "accepted_direction": {
+        "artifact_id": "book-3-direction",
+        "title": "The Open Shift"
+      },
+      "identity_acceptance": "Series-exported candidate matched the retained StoryIdentity model and was accepted through the Identity owner in the disposable Book copy so its exact bytes matched the candidate.",
+      "import_command": "auteur series import-book-expression-source <series-project> --book 3 --book-project <book-project> --identity-candidate <candidate.yaml>",
+      "source": {
+        "series_book_number": 3,
+        "project_local_book_id": "book_01",
+        "revision": 2,
+        "expression_id": "book_01:accepted_v002",
+        "acceptance_id": "book_acceptance_548b67285bb15121c7d2e42ee805ce8f",
+        "content_hash": "sha256:22e3614c9d96b29398bd6e9ccd544067b57842deceef0b80e709034768c82667",
+        "series_receipt_id": "book-expression-source-b51ba84b0ba4a05038e255c62c1accfa"
+      },
+      "accepted_series_outcome": {
+        "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift-accepted-outcome",
+        "source_receipt_id": "book-expression-source-b51ba84b0ba4a05038e255c62c1accfa",
+        "fact_ids": [
+          "open-shift-offer-remained",
+          "rota-shows-covered-interval",
+          "ren-bounds-witness-role"
+        ],
+        "basis": "Accepted Book 3 manuscript and its resident-controlled offer, visible-interval/private-reason, and freely bounded witness-role decisions."
+      }
+    },
+    "book_4_resume": {
+      "planning_intent": "For Book 4, develop the unresolved post-repair opt-in rota question while preserving the resident-controlled display choice and Ren's explicitly bounded witness role; find a distinct community development rather than repeating Book 3's missing-name mystery.",
+      "relevance_refs": [
+        "realization-bundle-rooms-in-common-book-3-open-shift-accepted-outcome@1/open-shift-offer-remained",
+        "realization-bundle-rooms-in-common-book-3-open-shift-accepted-outcome@1/rota-shows-covered-interval",
+        "realization-bundle-rooms-in-common-book-3-open-shift-accepted-outcome@1/ren-bounds-witness-role"
+      ],
+      "fresh_service_context": "A new SeriesVerticalSliceService instance recovered the explicit intent and selected all three exact Book 3 refs as context triggers.",
+      "served_cli_review": "auteur series review <series-project> --book 4 completed and reported no continuity warnings."
+    },
+    "immutability": {
+      "retained_book3_project_files": 90,
+      "retained_book3_project_tree_sha256": "6ed68fb65ce05c29ca6209d0f74e1442e3068d3de64c6403edb6c03959568cce",
+      "retained_book3_project_unchanged": true,
+      "disposable_book_copy_unchanged_during_import": true,
+      "series_project": "temporary project was disposed after the replay"
+    },
+    "claim_ceiling": "This demonstrates the actual retained Book 3 accepted pointer flowing through Series import, outcome acceptance, and fresh Book 4 continuity context in a disposable replay. The earlier Book 1/2 state was reconstructed from summaries, not restored from original artifacts; no Book 4 Direction, structure, prose, or expression was created. It does not qualify C9/M5 or M6."
   }
 }
