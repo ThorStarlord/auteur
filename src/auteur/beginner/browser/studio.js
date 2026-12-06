@@ -961,6 +961,8 @@
     $("architecture-handoff").hidden = !projection.request;
     if (handoffArrived && pageArchitectureRequest) openAtelierDesk("Request for your coding agent", {quiet: true});
     $("architecture-request").value = projection.request ? JSON.stringify(projection.request, null, 2) : "";
+    // The owner's own bridge commands, with the message the author gives the coding agent. Studio runs nothing.
+    $("architecture-agent-message").value = projection.handoff && projection.handoff.message ? projection.handoff.message : "";
     // A revision asked for from the page's own agent controls opens the desk where the author can read it. Any other
     // revision (a Book's own work, for example) does not take the screen: the atlas's working line says it is ready.
     var reviewArrived = !!state.architectureReview && $("architecture-review").hidden;
@@ -4160,6 +4162,13 @@
     requestArchitecture(intent);
   });
   $("architecture-complete").addEventListener("click", function () { pageArchitectureRequest = true; submitArchitecture(); });
+  $("architecture-copy-message").addEventListener("click", function () {
+    var message = $("architecture-agent-message");
+    function selectIt() { message.focus(); message.select(); status("The message is selected; copy it with your keyboard."); }
+    try {
+      navigator.clipboard.writeText(message.value).then(function () { status("Message copied. Give it to your coding agent."); }, selectIt);
+    } catch (error) { selectIt(); }
+  });
   $("realization-develop").addEventListener("click", function () { requestRealization(""); });
   $("realization-refresh").addEventListener("click", checkRealizationResult);
   $("realization-revise").addEventListener("click", function () {

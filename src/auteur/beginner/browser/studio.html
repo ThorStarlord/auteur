@@ -170,13 +170,21 @@
           <button id="architecture-apply" type="button">Apply to working architecture</button>
         </section>
         <details id="architecture-handoff" hidden>
-          <summary>Host-agent request / completion (advanced)</summary>
-          <p>Studio creates an exact source-bound request. Your active coding agent can answer it and submit the corresponding host-agent response. The browser does not silently call a provider.</p>
-          <label for="architecture-request">Pending request packet</label>
-          <textarea id="architecture-request" rows="5" readonly></textarea>
-          <label for="architecture-response">HostAgentResponse JSON (manual fallback)</label>
-          <textarea id="architecture-response" rows="4" placeholder="Paste the complete signed-to-request response JSON here."></textarea>
-          <button id="architecture-complete" type="button">Validate and load response</button>
+          <summary>Coding-agent request and completion</summary>
+          <p>Studio creates an exact source-bound request. Give the message below to your active coding agent; it runs the owner's own commands on this project. The browser does not silently call a provider, and nothing is accepted as story meaning.</p>
+          <label for="architecture-agent-message">What to give your coding agent</label>
+          <textarea id="architecture-agent-message" rows="7" readonly aria-label="Message for your coding agent"></textarea>
+          <button id="architecture-copy-message" type="button">Copy the message</button>
+          <details>
+            <summary>Exact request packet (reference)</summary>
+            <textarea id="architecture-request" rows="5" readonly></textarea>
+          </details>
+          <details>
+            <summary>Paste the coding agent's response yourself (manual fallback)</summary>
+            <label for="architecture-response">HostAgentResponse JSON</label>
+            <textarea id="architecture-response" rows="4" placeholder="Paste the complete signed-to-request response JSON here."></textarea>
+            <button id="architecture-complete" type="button">Validate and load response</button>
+          </details>
         </details>
       </section>
       <section id="realization-tools" class="architecture-actions" hidden aria-label="Agent-assisted Story Realization">
