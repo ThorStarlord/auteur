@@ -46,8 +46,15 @@ def _normalize_windows_paths(command: str) -> str:
 
 
 def _find_auteur_command() -> str | None:
-    """Locate the ``auteur`` CLI executable on PATH."""
-    return shutil.which("auteur")
+    """Locate the ``auteur`` CLI executable on PATH as an absolute path.
+
+    Prefer the installed Windows console script over the repository's
+    ``Auteur.cmd`` helper, which changes directories before dispatch. Workflow
+    actions run from the project directory, so anchor any relative fallback
+    before changing the child process cwd.
+    """
+    executable = shutil.which("auteur.exe") or shutil.which("auteur")
+    return str(Path(executable).resolve()) if executable is not None else None
 
 
 def _validate_arg_safety(args: list[str]) -> str | None:

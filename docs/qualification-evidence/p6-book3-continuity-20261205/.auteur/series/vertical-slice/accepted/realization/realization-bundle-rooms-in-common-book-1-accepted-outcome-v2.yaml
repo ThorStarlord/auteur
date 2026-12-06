@@ -1,0 +1,42 @@
+artifact_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+bundle_id: realization-bundle-rooms-in-common-book-1-accepted-outcome-v2
+candidate_id: rooms-in-common-book-1-accepted-outcome-v2
+book_number: 1
+transitions:
+- transition_id: ren-held-ada-key-by-agreement
+  subject: Ren Ito
+  attribute: permission to hold Ada's brass key
+  before: null
+  after: Held the key by Ada's agreement for the Thursday tin, with no copy.
+  explanation: Ada's ledger note records the time-bounded reason and the no-copy condition.
+- transition_id: ada-key-permission-ended
+  subject: Ren Ito
+  attribute: permission to hold Ada's brass key
+  before: Held the key by Ada's agreement for the Thursday tin, with no copy.
+  after: Returned the key after Ada's death; that permission ended.
+  explanation: Ren says Ada asked him to put the key back after her death; no continuing
+    access is granted.
+- transition_id: private-help-made-bounded
+  subject: Inez Vale and the building
+  attribute: practice for future key requests
+  before: null
+  after: Inez asks for who, why, and until when in a register kept with the caretaker;
+    the resident may change the answer.
+  explanation: At the residents' meeting, Inez introduces a bounded, changeable request
+    practice while leaving Ada's identity private.
+- transition_id: ren-became-witness-not-keyholder
+  subject: Ren Ito
+  attribute: role in the new request practice
+  before: null
+  after: He signs as a witness, not as a keyholder.
+  explanation: The accepted meeting scene explicitly gives Ren a witness role and
+    withholds his name from the public explanation.
+- transition_id: one-week-recovery-request-opened
+  subject: unnamed recovering resident
+  attribute: requested key access interval
+  before: null
+  after: Requests key custody for one week during surgery recovery; the request names
+    the person and return date.
+  explanation: The accepted ending introduces this request as the next question. Whether
+    it should renew after its date is not decided in Book 1.
+resolved_commitment_ids: []

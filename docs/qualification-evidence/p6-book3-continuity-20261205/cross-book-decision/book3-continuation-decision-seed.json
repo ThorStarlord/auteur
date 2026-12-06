@@ -1,0 +1,19 @@
+﻿{
+  "question": "How should Ren and Inez's Book 2 trust develop as Book 3's rota becomes a community practice?",
+  "recommended_option_id": "ren-renews-by-choice",
+  "options": [
+    {
+      "option_id": "ren-renews-by-choice",
+      "label": "Renew Ren's witness role by choice",
+      "summary": "The neighbors may use an opt-in practice, while Ren and Inez agree on each role instead of treating a private favor as a standing duty.",
+      "tradeoff": "The relationship's growth becomes visible through repeated consent, while the practice begins with a narrower reach."
+    },
+    {
+      "option_id": "offer-community-rota",
+      "label": "Invite neighbors into an opt-in rota",
+      "summary": "Inez and Ren help offer a shared witness practice; Ren chooses whether to participate, and each resident controls how their own offer appears.",
+      "tradeoff": "A community practice creates a larger attraction, with more privacy and identification pressure to manage."
+    }
+  ],
+  "rationale": "The accepted Book 2 date-check was private and requested. Book 3's accepted direction shifts to a public rota and explicitly asks what role Ren wants; the recommendation preserves voluntary consent while making that prior trust carry a new cost."
+}

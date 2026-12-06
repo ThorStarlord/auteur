@@ -1,0 +1,45 @@
+inspection_id: inspection_20261205211143396862
+artifact_type: book_edit_inspection
+authority: derived
+lifecycle: generated
+book_expression_id: book_01:expression_v003
+book_revision: 3
+book_content_hash: sha256:a8d0afd227fc6c64e8723b3b90d71b63649903f0feeefe98072d8ac645826489
+external_manuscript:
+  path: C:\Users\Admin\AppData\Local\Temp\auteur-p5-book-journey-20261205\.auteur\p5-working-book-manuscript.md
+  content_hash: sha256:a30aa29bc6417a20ef8bcffa15dabff70fc947fe96cc6d9636a958203be42024
+marker_contract:
+  version: 1
+status: changed
+chapter_findings: []
+book_findings:
+- finding_id: book:title
+  owner: book_expression
+  target_id: book_01
+  classification: title_changed
+  source_revision: 3
+  source_hash: sha256:a8d0afd227fc6c64e8723b3b90d71b63649903f0feeefe98072d8ac645826489
+  original_text: The Spare Key
+  edited_text: The Bowl Under the Lamp
+  recommended_proposal: book_title_change_proposal
+unresolved_findings: []
+provenance:
+  transformation:
+    id: expression.inspect_book_manuscript
+    version: 1
+  accepted_book: book_01:expression_v003
+  accepted_chapters:
+  - chapter_id: chapter_01
+    chapter_expression_id: chapter_01:expression_v001
+    accepted_revision: 1
+    content_hash: sha256:b1ae2e780f1d48853bb3bd60d1e84b0ffce9cc721a7d395d49b41850e20fa19e
+    position: 1
+  - chapter_id: chapter_02
+    chapter_expression_id: chapter_02:expression_v004
+    accepted_revision: 4
+    content_hash: sha256:b7039c4f22838080661cd8ecca415413e7ab388959e433a50174edfa6298b7bd
+    position: 2
+  created_at: '2026-12-05T21:11:43.396920+00:00'
+freshness:
+  status: fresh
+  reasons: []

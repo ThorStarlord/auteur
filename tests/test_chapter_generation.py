@@ -6,11 +6,15 @@ from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
+import yaml
 
 import auteur.beginner.chapter_generation as generation
 from auteur.blueprint import StoryBlueprint
+from auteur.beginner.book_orientation import project_book_orientation
+from auteur.expression import ChapterExpressionStore, ExpressionStore
 from auteur.host_agent import build_host_agent_response, load_host_agent_request
 from auteur.project import Project
+from auteur.provenance import ArtifactStore
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -27,6 +31,78 @@ def project(tmp_path: Path) -> Path:
         encoding="utf-8",
     )
     return root
+
+
+def test_chapter_generation_resolves_accepted_scene_ids_for_bard(tmp_path):
+    root = project(tmp_path)
+    chapter_dir = root / "chapters" / "06"
+    outline = chapter_dir / "outline.yaml"
+    outline.write_text(
+        "chapter_index: 6\nchapter_summary: Resolve the archive\n"
+        "scenes:\n  - s6\n",
+        encoding="utf-8",
+    )
+    scene = chapter_dir / "scenes" / "s6.yaml"
+    scene.parent.mkdir(parents=True, exist_ok=True)
+    scene.write_text(
+        "id: s6\nchapter_id: chapter_06\n"
+        "summary: Mara decides what to disclose\n"
+        "outcome: The archive becomes public\n",
+        encoding="utf-8",
+    )
+    store = ArtifactStore(root)
+    store.accept(outline, "chapter_outline")
+    store.accept(scene, "scene_realization")
+
+    _, prompt, _, _ = generation._render(root, 6)
+
+    assert "summary: Mara decides what to disclose" in prompt
+    assert "outcome: The archive becomes public" in prompt
+
+
+def test_chapter_generation_rejects_accepted_scene_owned_by_another_chapter(tmp_path):
+    root = project(tmp_path)
+    chapter_dir = root / "chapters" / "06"
+    outline = chapter_dir / "outline.yaml"
+    outline.write_text(yaml.safe_dump({
+        "chapter_index": 6,
+        "chapter_summary": "Resolve the archive",
+        "scenes": ["s6"],
+    }), encoding="utf-8")
+    scene = chapter_dir / "scenes" / "s6.yaml"
+    scene.parent.mkdir(parents=True, exist_ok=True)
+    scene.write_text(yaml.safe_dump({
+        "id": "s6",
+        "chapter_id": "chapter_07",
+        "summary": "Mara decides what to disclose",
+    }), encoding="utf-8")
+    store = ArtifactStore(root)
+    store.accept(outline, "chapter_outline")
+    store.accept(scene, "scene_realization")
+
+    with pytest.raises(ValueError, match="belongs to 'chapter_07'.*'chapter_06'"):
+        generation._load_outline(root, 6)
+
+
+def test_chapter_generation_rejects_unaccepted_scene_ids(tmp_path):
+    root = project(tmp_path)
+    chapter_dir = root / "chapters" / "06"
+    outline = chapter_dir / "outline.yaml"
+    outline.write_text(
+        "chapter_index: 6\nchapter_summary: Resolve the archive\n"
+        "scenes:\n  - s6\n",
+        encoding="utf-8",
+    )
+    scene = chapter_dir / "scenes" / "s6.yaml"
+    scene.parent.mkdir(parents=True, exist_ok=True)
+    scene.write_text(
+        "id: s6\nchapter_id: chapter_06\nsummary: Unreviewed idea\n",
+        encoding="utf-8",
+    )
+    ArtifactStore(root).accept(outline, "chapter_outline")
+
+    with pytest.raises(ValueError, match="accepted Scene"):
+        generation._load_outline(root, 6)
 
 
 def install_context(monkeypatch, state: dict[str, str]) -> None:
@@ -50,6 +126,116 @@ def setup(tmp_path, monkeypatch):
 
 def request_for(prepared):
     return load_host_agent_request(prepared.request_path)
+
+
+def accept_expression_chapter(root: Path, chapter_index: int, prose: str) -> Path:
+    chapter_id = f"chapter_{chapter_index:02d}"
+    scene_id = f"scene_{chapter_index:02d}_01"
+    chapter_dir = root / "chapters" / f"{chapter_index:02d}"
+    outline = chapter_dir / "outline.yaml"
+    outline.parent.mkdir(parents=True, exist_ok=True)
+    outline.write_text(yaml.safe_dump({
+        "id": chapter_id,
+        "chapter_id": chapter_id,
+        "chapter_index": chapter_index,
+        "chapter_summary": f"Carry the story through Chapter {chapter_index}.",
+        "scenes": [scene_id],
+    }, sort_keys=False), encoding="utf-8")
+    ArtifactStore(root).accept(outline, "chapter_outline")
+
+    scene = chapter_dir / "scenes" / f"{scene_id}.yaml"
+    scene.parent.mkdir(parents=True, exist_ok=True)
+    scene.write_text(yaml.safe_dump({
+        "id": scene_id,
+        "chapter_id": chapter_id,
+        "participants": ["protagonist"],
+        "pov_character_id": "protagonist",
+        "outcome": f"Accepted outcome for {scene_id}.",
+    }, sort_keys=False), encoding="utf-8")
+    ArtifactStore(root).accept(scene, "scene_realization")
+
+    expressions = ExpressionStore(root)
+    candidate = expressions.generate(scene, prose)
+    expressions.accept(candidate.candidate_id)
+    chapters = ChapterExpressionStore(root)
+    assembly = chapters.compose(chapter_id)
+    chapters.accept(assembly.artifact_id, accepted_by="author")
+    return chapters.chapter_dir(chapter_id) / f"chapter_v{assembly.revision:03d}.md"
+
+
+def expression_project(tmp_path: Path) -> tuple[Path, Path, str]:
+    root = tmp_path / "expression-book"
+    blueprint = StoryBlueprint.from_yaml(ROOT / "examples" / "sample_blueprint.yaml")
+    Project.init(root, blueprint)
+    prose = "The old ledger showed who had once entrusted her with the brass key."
+    accepted = accept_expression_chapter(root, 1, prose)
+    chapter_two = root / "chapters" / "02"
+    chapter_two.mkdir(parents=True, exist_ok=True)
+    (chapter_two / "outline.yaml").write_text(
+        "chapter_index: 2\nchapter_summary: Resolve the question of who returned the key.\n"
+        "scenes:\n  - scene_id: scene_02_01\n    summary: Inez chooses how to ask without making an accusation.\n",
+        encoding="utf-8",
+    )
+    Project.load(root).write_draft(2, 1, "Inez began a Working revision of Chapter 2.")
+    return root, accepted, prose
+
+
+def test_book_orientation_recovers_accepted_chapter_expressions(tmp_path):
+    root = tmp_path / "expression-book"
+    blueprint = StoryBlueprint.from_yaml(ROOT / "examples" / "sample_blueprint.yaml")
+    Project.init(root, blueprint)
+    accepted = accept_expression_chapter(
+        root, 1, "The old ledger showed who had once entrusted her with the brass key."
+    )
+
+    orientation = project_book_orientation(root, planned_chapters=2)
+
+    assert orientation.current_chapter == 2
+    assert orientation.next_story_action == "Write Chapter 2"
+    assert orientation.accepted_chapter_refs == (accepted.relative_to(root).as_posix(),)
+
+
+def test_book_orientation_rejects_mismatched_chapter_expression_pointer(tmp_path):
+    root = tmp_path / "expression-book"
+    blueprint = StoryBlueprint.from_yaml(ROOT / "examples" / "sample_blueprint.yaml")
+    Project.init(root, blueprint)
+    accepted = accept_expression_chapter(root, 1, "Accepted Chapter prose.")
+    pointer = accepted.parent / "accepted.yaml"
+    metadata = yaml.safe_load(pointer.read_text(encoding="utf-8"))
+    metadata["lifecycle"] = "draft"
+    pointer.write_text(yaml.safe_dump(metadata, sort_keys=False), encoding="utf-8")
+
+    orientation = project_book_orientation(root, planned_chapters=2)
+
+    assert orientation.accepted_chapter_refs == ()
+    assert orientation.current_chapter == 1
+    assert orientation.needs_attention
+    assert "could not be verified" in orientation.needs_attention[0].summary
+
+
+def test_chapter_generation_can_select_accepted_book_expression_for_artistic_revision(tmp_path):
+    root, accepted, prose = expression_project(tmp_path)
+    ref = accepted.relative_to(root).as_posix()
+    goal = "Carry the earlier trust in Inez's restraint into her Chapter 2 question; preserve curiosity and avoid an easy accusation."
+    assert not (root / "chapters" / "01" / "final.md").exists()
+
+    prepared = generation.prepare_chapter_generation(
+        root, 2, command_id="expression-continuation",
+        selected_expression_refs=[ref], artistic_goal=goal,
+        revision_draft_version=1,
+    )
+    request = request_for(prepared)
+    orientation = project_book_orientation(root, planned_chapters=2)
+
+    assert orientation.current_chapter == 2
+    assert orientation.next_story_action == "Continue Chapter 2"
+    assert ref in request.user
+    assert prose in request.user
+    assert goal in request.user
+    assert "Inez began a Working revision of Chapter 2." in request.user
+    receipt = json.loads(prepared.receipt_path.read_text(encoding="utf-8"))
+    assert receipt["selected_expression_refs"] == [ref]
+    assert receipt["revision_draft_version"] == 1
 
 
 def test_prepare_binds_context_without_writing_draft(tmp_path, monkeypatch):

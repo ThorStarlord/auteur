@@ -17,6 +17,7 @@ from auteur.series.vertical_slice_models import (
     RelationDisposition,
     RelationOrigin,
 )
+from auteur.series.repeated_map_focus import select_focus_from_global_map
 from auteur.series.vertical_slice_service import SeriesVerticalSliceService
 
 
@@ -162,14 +163,116 @@ class SeriesProductizationService:
                 }
                 if book_number > 1 and planning_intent is not None:
                     project = self.service.store.project_root.resolve().as_posix()
-                    next_action = f"Review Series continuity for Book {book_number}"
                     command_path = f'"{project}"' if any(
                         character.isspace() for character in project
                     ) else project
-                    next_command = (
-                        "auteur series review "
-                        f"{command_path} --book {book_number}"
-                    )
+                    global_map = self.service.load_global_map(book_number)
+                    if global_map is None or global_map.freshness != "fresh":
+                        next_action = f"Review Series continuity for Book {book_number}"
+                        next_command = (
+                            "auteur series review "
+                            f"{command_path} --book {book_number}"
+                        )
+                    else:
+                        if not self.service.repeated_book_context_is_current(
+                            book_number
+                        ):
+                            next_action = (
+                                "Refresh Series continuity context for "
+                                f"Book {book_number}"
+                            )
+                            next_command = (
+                                "auteur series journey map "
+                                f"{command_path} --book {book_number} --repeated"
+                            )
+                        else:
+                            from auteur.beginner.studio_store import (
+                                CanvasStore,
+                                list_canvas_summaries,
+                            )
+                            from auteur.beginner.studio_architecture import (
+                                project_architecture,
+                            )
+                            from auteur.series.working_book_architecture import (
+                                book_project,
+                            )
+
+                            working_books = []
+                            preparable_canvases = []
+                            seen_canvas_ids: set[str] = set()
+                            for canvas in list_canvas_summaries(
+                                self.service.store.project_root
+                            ):
+                                canvas_id = canvas["canvas_id"]
+                                if (
+                                    canvas["state"] != "ready"
+                                    or canvas_id in seen_canvas_ids
+                                ):
+                                    continue
+                                seen_canvas_ids.add(canvas_id)
+                                store = CanvasStore(
+                                    self.service.store.project_root,
+                                    canvas_id,
+                                )
+                                working_book = book_project(store, book_number)
+                                if working_book["status"] != "not_started":
+                                    working_books.append(
+                                        (canvas_id, working_book)
+                                    )
+                                elif project_architecture(store)["status"] == "ready":
+                                    preparable_canvases.append(canvas_id)
+
+                            if len(working_books) == 1:
+                                canvas_id, working_book = working_books[0]
+                                command = (
+                                    "auteur series working-book "
+                                    f"{'resume' if working_book['status'] == 'ready' else 'show'} "
+                                    f"{command_path} --canvas {canvas_id} "
+                                    f"--book {book_number}"
+                                )
+                                if working_book["status"] == "ready":
+                                    next_action = (
+                                        f"Resume Book {book_number} working architecture"
+                                    )
+                                else:
+                                    next_action = (
+                                        f"Inspect Book {book_number} working architecture"
+                                    )
+                                next_command = command
+                            elif len(working_books) > 1:
+                                canvas_ids = sorted(
+                                    canvas_id for canvas_id, _ in working_books
+                                )
+                                next_action = (
+                                    f"Choose a Working Book canvas for Book {book_number} "
+                                    f"({', '.join(canvas_ids)})"
+                                )
+                                next_command = (
+                                    "auteur series working-book show "
+                                    f"{command_path} --canvas <canvas-id> "
+                                    f"--book {book_number}"
+                                )
+                            elif len(preparable_canvases) == 1:
+                                canvas_id = preparable_canvases[0]
+                                next_action = (
+                                    f"Prepare Book {book_number} working architecture"
+                                )
+                                next_command = (
+                                    "auteur series working-book prepare "
+                                    f"{command_path} --canvas {canvas_id} "
+                                    f"--book {book_number}"
+                                )
+                            elif len(preparable_canvases) > 1:
+                                canvas_ids = sorted(preparable_canvases)
+                                next_action = (
+                                    f"Choose a Studio canvas for Book {book_number} "
+                                    f"({', '.join(canvas_ids)})"
+                                )
+                                next_command = (
+                                    "auteur series working-book prepare "
+                                    f"{command_path} --canvas <canvas-id> "
+                                    f"--book {book_number}"
+                                )
 
         return {
             "title": accepted_series.direction.title,
@@ -185,7 +288,12 @@ class SeriesProductizationService:
     def build_focus(self, horizon: int) -> AuthorFocusReport:
         """Rebuild and render a Focus without creating or changing story authority."""
         snapshot = self.build_global_map(horizon)
-        context = self.service.derive_focus_from_global_map(horizon)
+        planning_intent = self.service.store.load_book_planning_intent(horizon)
+        if planning_intent is None:
+            raise ValueError(
+                "A Book planning intent is required before Focus"
+            )
+        context = select_focus_from_global_map(snapshot, planning_intent)
         connections = []
         for relation in snapshot.relations:
             if relation.kind != "causal_support":

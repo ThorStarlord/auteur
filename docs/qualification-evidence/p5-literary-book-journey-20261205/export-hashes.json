@@ -1,0 +1,10 @@
+{
+  "exports/book-v004/book.html": {
+    "sha256": "46dfe3055f346a85602e35e54474bbbf90f08580abcb7b78b30e88ed65682379",
+    "bytes": 9823
+  },
+  "exports/book-v004/book.epub": {
+    "sha256": "99fbab03ae2a552ee9350a3389d944b962d44f5bb3c62c2db311712918bf99fe",
+    "bytes": 12074
+  }
+}

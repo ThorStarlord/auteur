@@ -2686,8 +2686,10 @@
       if(note){var np=toneLine(note,'atl-book-note');np.tabIndex=-1;np.dataset.key='book-note:'+n;box.append(np);}
       if(!data){box.append(el('p','atl-note',st&&st.status==='error'?'Could not read Book '+n+'’s revision state: '+st.error:'Reading Book '+n+'’s revision state…'));
         if(st&&st.status==='error')actionButton(box,'Try again',function(){readBook(n,true);},'book-retry:'+n);det.append(box);return;}
-      if(data.state==='unreadable'){box.append(toneLine({tone:'bad',text:'Book '+n+' could not be read ('+data.reason+'). Nothing can be prepared for it here.'}));det.append(box);return;}
-      if(data.state!=='working'){box.append(el('p','atl-note','Book '+n+' has no working architecture to revise.'));det.append(box);return;}
+      if(data.state==='unreadable'){box.append(toneLine({tone:'bad',text:'Book '+n+' could not be read ('+data.reason+'). Nothing can be prepared for it here.'}));
+        renderBookSeriesHistory(box,n,data.accepted_series_history);renderAcceptedBookDirection(box,n,data.accepted_book_direction,null);det.append(box);return;}
+      if(data.state!=='working'){box.append(el('p','atl-note','Book '+n+' has no working architecture to revise.'));
+        renderBookSeriesHistory(box,n,data.accepted_series_history);renderAcceptedBookDirection(box,n,data.accepted_book_direction,null);det.append(box);return;}
       if(st.status==='error')box.append(toneLine({tone:'bad',text:'Could not read Book '+n+' again: '+st.error+'. Showing the read of '+readTime(st)+'.'}));
       var phase=data.phase,line=B.phaseLine(phase,n);
       // The phase is said once: a note about this same step already says it.
@@ -2695,9 +2697,84 @@
       if(phase==='stale'&&!dev)renderStale(box,n,data,from);
       else if(phase==='awaiting_coding_agent'&&!dev)renderAwaiting(box,n,data,from);
       else if((phase==='review_ready'||phase==='review_blocked')&&!dev)renderBookReview(box,n,data,from);
+      renderBookSeriesHistory(box,n,data.accepted_series_history);
+      renderAcceptedBookDirection(box,n,data.accepted_book_direction,data.book);
       renderBookQuestionLinks(box,n,data);
       if(dev)renderComposer(box,n,b,data,dev,from);
       det.append(box);
+    }
+    function renderBookSeriesHistory(box,n,history){
+      if(!history||history.state==='not_applicable')return;
+      var sec=el('section','atl-book-history');sec.setAttribute('aria-label','Accepted Series history for Book '+n);
+      sec.append(el('h6','atl-series-subtitle','Accepted Series history for Book '+n));
+      if(history.state==='not_planned'){
+        sec.append(el('p','atl-note','No explicit Series planning intent was recorded for this Book, so no accepted-history context was supplied.'));
+        box.append(sec);return;
+      }
+      if(history.state==='unreadable'){
+        sec.append(toneLine({tone:'bad',text:'Accepted Series history could not be read ('+(history.reason||'the saved context is unreadable')+').'}));
+        box.append(sec);return;
+      }
+      if(history.state==='stale'){
+        sec.append(toneLine({tone:'bad',text:history.reason||'This saved Series history context is stale; refresh it through the Series owner before continuing.'}));
+        if(history.refresh_command){var command=el('p','atl-note','Series owner refresh: ');
+          command.append(el('code','',history.refresh_command));sec.append(command);}
+      }else{
+        sec.append(el('p','atl-note','Current read-only continuity context from the Series owner. It informs this working Book; it is not Book prose or accepted Book content.'));
+      }
+      if(history.planning_intent&&history.planning_intent.intent)
+        sec.append(el('p','atl-series-line','Planning intent: '+history.planning_intent.intent));
+      var facts=history.accepted_facts||[];
+      if(facts.length){
+        var list=el('ul','atl-book-history-facts');
+        facts.forEach(function(f){
+          var item=el('li','atl-book-history-fact');
+          item.append(el('p','atl-series-text',f.summary||f.ref&&f.ref.fact_id||'Accepted historical fact'));
+          if(f.why_matters_now)item.append(el('p','atl-series-line','Why it matters now: '+f.why_matters_now));
+          item.append(el('p','atl-note','Standing: '+(f.disposition||'unspecified')+
+            (f.is_current_constraint?' Â· current constraint':'')));
+          list.append(item);
+        });
+        sec.append(el('p','atl-series-kicker','Selected accepted facts'),list);
+      }
+      var sources=history.accepted_sources||[];
+      if(sources.length){
+        var details=el('details','atl-book-history-sources');
+        details.append(el('summary','','Exact accepted sources ('+sources.length+')'));
+        var sourceList=el('ul','');
+        sources.forEach(function(s){sourceList.append(el('li','atl-note',s.artifact_id+' @ revision '+s.revision+
+          ' Â· '+s.lifecycle+' Â· '+s.content_hash));});
+        details.append(sourceList);sec.append(details);
+      }
+      box.append(sec);
+    }
+    function renderAcceptedBookDirection(box,n,direction,book){
+      if(!direction||direction.state==='not_planned')return;
+      var sec=el('section','atl-book-direction');sec.setAttribute('aria-label','Accepted Book Direction for Book '+n);
+      sec.append(el('h6','atl-series-subtitle','Accepted Book '+n+' Direction'));
+      if(direction.state==='unreadable'){
+        sec.append(toneLine({tone:'bad',text:'The Series owner could not verify this Book Direction ('+(direction.reason||'the accepted record is unreadable')+').'}));
+        box.append(sec);return;
+      }
+      if(direction.freshness==='series_direction_revised')
+        sec.append(toneLine({tone:'warn',text:'This accepted Book Direction was recorded against an earlier Series Direction revision. It remains a historical source.'}));
+      else
+        sec.append(el('p','atl-note','Read-only source verified by the Series owner. It does not accept or overwrite this Project’s Story Identity.'));
+      if(book&&book.source_changed)
+        sec.append(toneLine({tone:'warn',text:'The sources recorded for this working Book changed after it was developed. Review the Book through its owner before continuing.'}));
+      var identity=direction.direction&&direction.direction.identity||{};
+      if(identity.title)sec.append(el('p','atl-series-book','Title: '+identity.title));
+      if(identity.core_answer)sec.append(el('p','atl-series-text','Core answer: '+identity.core_answer));
+      var engine=identity.central_engine||{};
+      [['Want',engine.want],['Resistance',engine.resistance],['Conflict',engine.conflict],['Stakes',engine.stakes],['Change',engine.change]].forEach(function(row){
+        if(row[1])sec.append(el('p','atl-series-line',row[0]+': '+row[1]));
+      });
+      sec.append(el('p','atl-note','Exact accepted source: '+direction.artifact_id+' @ revision '+direction.revision+
+        ' · '+direction.lifecycle+' · '+direction.content_hash));
+      if(direction.accepted_series_direction)
+        sec.append(el('p','atl-note','Accepted against Series Direction '+direction.accepted_series_direction.artifact_id+
+          ' @ revision '+direction.accepted_series_direction.revision+' · '+direction.accepted_series_direction.content_hash));
+      box.append(sec);
     }
     // The questions this Book's elements engage. Each association says what it stands for now; it records engagement only.
     // Prose that names a question by its position is a qualified observation at the version the Book was written against, never

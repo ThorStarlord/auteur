@@ -1,0 +1,409 @@
+{
+  "repository_head": "27f24c02931a599c7910dda1f554072aff3af845",
+  "branch": "codex/c11-studio-story-vision-journey-20261205",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "import_path": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-series-journey-20261205\\src\\auteur\\__init__.py",
+  "project_copy": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p6-book3-journey-20261205",
+  "canonical_story_mutations_in_project_copy": [],
+  "series_review": {
+    "freshness": "fresh",
+    "semantic_impact": "clear",
+    "continuity_warnings": 0,
+    "note": "The review refreshes the derived Global Map and Focus in this disposable copy; it did not change accepted Series or Book Direction or outcome records."
+  },
+  "book_3": {
+    "accepted_direction": "The Open Shift",
+    "planning_intent": "Resume from the resident?s fresh one-week choice and Inez and Ren?s new date-checking collaboration; preserve no automatic renewal.",
+    "relevant_book_2_facts": [
+      "resident-chooses-fresh-interval",
+      "inez-ren-check-date-together"
+    ],
+    "fresh_context_resume": "The fresh CLI process restored the planning intent, accepted facts, active Series commitments, and resolved bounded next-decision record."
+  },
+  "product_boundary": "There is no current CLI route from the accepted sparse Book Direction to a normal Book project Identity/Blueprint/Structure. The direction and continuity review are source-qualified; Book 3 literary realization is not established.",
+  "command_results": {
+    "series-review": {
+      "exit_code": 0,
+      "stdout_sha256": "4ce5c7c19acbb4714aa1bf71d7d81b41db1b259f5c425a88df80471c3dce76e6",
+      "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-series-journey-20261205\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):"
+    },
+    "accepted-facts": {
+      "exit_code": 0,
+      "stdout_sha256": "a27ac36e894c232761a8f89e0aa2f468d7323c31a87ef59ebcaed84255633566",
+      "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-series-journey-20261205\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):"
+    },
+    "status": {
+      "exit_code": 0,
+      "stdout_sha256": "b79415a8f270804b439e53d95a6d5b3b992fa37c1bb32fa97bc46e91472d649d",
+      "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-series-journey-20261205\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):"
+    }
+  },
+  "relevant_source_file_sha256": {
+    "src/auteur/beginner/book_orientation.py": "efd12031b5006077143e7b80a97d3577a800a3bb2d4e3735505044c522637053",
+    "src/auteur/beginner/chapter_generation.py": "0a610cf586aaa29666bc65345b10295efed415ca8c256dae09fd36ea29c50528",
+    "src/auteur/beginner/post_draft.py": "ed457c406f3f0c11e4dbad2674c26787a2dd592f579e427218c725356bd371a7",
+    "src/auteur/status.py": "f6504c9f808f4ba8438c443826dffe54e70638e0fd91093fcf12fa0190db3bff",
+    "tests/test_chapter_generation.py": "cab9643eab1e304ae17f699b21079ff82f9698e6de88f7061f7e277b7dbecc2c",
+    "tests/test_status_publication_projection.py": "1c97dd8dd91f415e037f9b24e4619e2086b8318c301cb948be1af2c670f6eca8"
+  },
+  "relevant_source_tree_sha256": "fd4c06f4868322e356338f6ce785ec378225ce37e8f844be0758143371c22745",
+  "claim_ceiling": "This advances C9/P6/M5 through a current accepted Book 3 direction and a real fresh-context continuity review. It does not establish a normal Book 3 project, structure, prose, or completed C9/M5.",
+  "repository_head_at_execution": "27f24c02931a599c7910dda1f554072aff3af845",
+  "branch_at_execution": "codex/c11-studio-story-vision-journey-20261205",
+  "book3_working_architecture": {
+    "project_copy": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p6-book3-journey-20261205",
+    "canvas_id": "rooms-in-common-book3",
+    "canvas_revision": 3,
+    "simulated_author_input": "A disposable Story Vision grounded in the already accepted Book 3 Direction; all four accepted Book 3 questions were retained as unresolved. No accepted Identity was written.",
+    "construction_source": {
+      "item_id": "book-3-direction",
+      "group": "book-3",
+      "source_authority": "operator_placeholder"
+    },
+    "accepted_book3_direction": {
+      "title": "The Open Shift",
+      "artifact_id": "book-3-direction",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "content_hash": "sha256:eb993e55a54d28e3df2484e76a169428d1b430893d218a2b979785bffbe10843",
+      "core_answer": "When a volunteer shift disappears from the lift-repair rota, Inez traces the edit and learns that a resident chose to remove her name from public view without withdrawing her offer to help."
+    },
+    "studio_architecture": {
+      "request_sha256": "ff05acc2ee765ed7cf0b99fb31681839f665d392d85a70169f4020ec789965c8",
+      "node_count": 9,
+      "link_count": 6,
+      "phase_count": 3,
+      "open_question_ids": [
+        "q-shift-owner",
+        "q-interval-privacy",
+        "q-ren-witness-role",
+        "q-rota-after-repair"
+      ],
+      "authority": "working_noncanonical"
+    },
+    "series_planning_intent": {
+      "book_number": 3,
+      "intent": "Resume from the resident's fresh one-week choice and Inez and Ren's new date-checking collaboration. Develop a distinct next attraction only if it changes those relationships or obligations; preserve the no-automatic-renewal rule.",
+      "relevance_refs": [
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-2-accepted-outcome",
+          "fact_id": "resident-chooses-fresh-interval",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-2-accepted-outcome",
+          "fact_id": "inez-ren-check-date-together",
+          "revision": 1
+        }
+      ]
+    },
+    "planning_context_snapshot_sha256": "8cd1419339dac07907992f2d85bb50c321f4f058f72722a4cbae61c6b64b986a",
+    "selected_current_facts": [
+      {
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-2-accepted-outcome",
+          "fact_id": "resident-chooses-fresh-interval",
+          "revision": 1
+        },
+        "summary": "unnamed recovering resident.requested key access interval is When asked privately, chooses one new one-week interval and its return date; the choice is recorded at the resident's direction..",
+        "disposition": "active",
+        "is_current_constraint": true
+      },
+      {
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-2-accepted-outcome",
+          "fact_id": "inez-ren-check-date-together",
+          "revision": 1
+        },
+        "summary": "Inez Vale and Ren Ito.coordination around key requests is Inez asks Ren for a second look at the date; Ren helps inspect the record and waits for the resident's answer..",
+        "disposition": "active",
+        "is_current_constraint": true
+      }
+    ],
+    "validated_accepted_sources": [
+      {
+        "artifact_id": "series-direction",
+        "revision": 1,
+        "content_hash": "sha256:ab941c3f5b94d3ffb9438a36b29ce2c93725f3af8e2ff58b2b20ae22219c51f9",
+        "lifecycle": "accepted"
+      },
+      {
+        "artifact_id": "book-1-direction",
+        "revision": 1,
+        "content_hash": "sha256:844541037a138ececb1f22d44b07f70ec6c1079e9e6d35b8da3cddc5e1d7afba",
+        "lifecycle": "accepted"
+      },
+      {
+        "artifact_id": "book-2-direction",
+        "revision": 1,
+        "content_hash": "sha256:2f477ea54c4961740d7c7c674ddb47da34b41b9325b20d4cbd64481c545ad2b9",
+        "lifecycle": "accepted"
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-1-accepted-outcome-v2",
+        "revision": 1,
+        "content_hash": "sha256:5ff98423e6953aa0132f491374fa23507840572236c61a65f124393dbe6ba709",
+        "lifecycle": "accepted"
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-2-accepted-outcome",
+        "revision": 1,
+        "content_hash": "sha256:49562a747f8a6ca3121af492ab84e42986bd2b7d1904a9889b49b025147fb57a",
+        "lifecycle": "accepted"
+      }
+    ],
+    "working_book": {
+      "title": "The Open Shift",
+      "initial_request_sha256": "ef773eb2359d28d69edc6e244e4e2d1963492f854a29b4d84528ee24cabfe6d6",
+      "current_revision_request_sha256": "cb21cb6cf7fe1119272c6ef77720bab1b69b271ccf97ead7b2dff1ab3544e427",
+      "content_sha256": "1bfb5bec99187af94760ddbe976e90812878a13223c1693d13d50794d9e5f8cf",
+      "accepted_series_history_sha256": "8cd1419339dac07907992f2d85bb50c321f4f058f72722a4cbae61c6b64b986a",
+      "revision_number": 1,
+      "authority": "working_noncanonical",
+      "revision_review": {
+        "applied_review": {
+          "mode": "holistic",
+          "decision_versions": [],
+          "added": [
+            "edge-mutual-trust",
+            "edge-witness-expectation",
+            "eng-witness-expectation",
+            "resolution-witness-boundary"
+          ],
+          "changed": [
+            "agent-inez",
+            "agent-ren",
+            "consequence-mutual-witness"
+          ],
+          "removed": [],
+          "preserved_count": 24,
+          "representation_only": [],
+          "consequence_candidates": [],
+          "author_decisions": [],
+          "question_associations": {
+            "added": [],
+            "removed": [],
+            "retained": [],
+            "authority": "association_only",
+            "note": "An association records that an element engages a question. It does not establish that the element answers, settles, develops or inherits from the question, and it changes no element's authority."
+          },
+          "requested_question_associations": null,
+          "withdrawal": null,
+          "currentness": "current"
+        },
+        "review_applicable": true,
+        "review_request_sha256": "cb21cb6cf7fe1119272c6ef77720bab1b69b271ccf97ead7b2dff1ab3544e427"
+      },
+      "fresh_process_resume": {
+        "freshness": "ready",
+        "semantic_impact": "clear",
+        "accepted_series_history_changed": false,
+        "history_freshness": "current",
+        "open_author_decisions": [
+          {
+            "id": "decision-shift-owner",
+            "question_id": "q-shift-owner",
+            "state": "current_wording"
+          },
+          {
+            "id": "decision-interval-privacy",
+            "question_id": "q-interval-privacy",
+            "state": "current_wording"
+          },
+          {
+            "id": "decision-ren-role",
+            "question_id": "q-ren-witness-role",
+            "state": "current_wording"
+          },
+          {
+            "id": "decision-rota-future",
+            "question_id": "q-rota-after-repair",
+            "state": "current_wording"
+          }
+        ],
+        "revision_number": 1
+      }
+    },
+    "canonical_story_mutations": [],
+    "project_story_identity_file_exists": true,
+    "book3_realized_chapters": [],
+    "book3_accepted_book_expression": null,
+    "working_book_tests": "30 passed: tests/test_series_working_book_architecture.py",
+    "p5_boundary_tests": "93 passed: Book orientation, Chapter generation, post-draft, contextual continuation, author context and status publication projection",
+    "ruff": "All checks passed on changed source and tests.",
+    "claim_ceiling": "The real Series owner supplied exact accepted history to a substantive, revised Working Book architecture; owner review/application and fresh-process context recovery are verified. This advances P6/C9 and M5 evidence but does not claim Book 3 Structure, Chapters, prose, accepted Book expression, full C9/M5, M6, human UX or independent creative effectiveness."
+  },
+  "book3_direction_handoff": {
+    "project_copy": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p6-book3-direction-handoff-20261205",
+    "canvas_id": "rooms-in-common-book3",
+    "repository_head_at_execution": "27f24c02931a599c7910dda1f554072aff3af845",
+    "branch_at_execution": "codex/c11-studio-story-vision-journey-20261205",
+    "python_import": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-series-journey-20261205\\src\\auteur\\series\\working_book_architecture.py",
+    "request_sha256": "7f0b8df9492d5b0c8d1b51af5605fe81aba9a33c97282a28b097ba57f98b464f",
+    "source_sha256": "b1a668491a51eae5c127b236cc6542287862c9cd72cd3b49431e23d8d13af7c4",
+    "working_content_sha256": "3e272a294a79f60a7c67fe070b843caa9f4d4b911039b65891d6b2b5e84add13",
+    "title": "The Open Shift",
+    "authority": "working_noncanonical",
+    "accepted_book_direction": {
+      "artifact_id": "book-3-direction",
+      "revision": 1,
+      "content_hash": "sha256:eb993e55a54d28e3df2484e76a169428d1b430893d218a2b979785bffbe10843",
+      "snapshot_sha256": "ad5f3226cffcce60c891b8bd9d372c03a71d3847dca88bc6200061a6e9ccefd0",
+      "source_item_id": "series-book-direction-3-eb993e55a54d",
+      "accepted_series_direction": {
+        "artifact_id": "series-direction",
+        "content_hash": "sha256:ab941c3f5b94d3ffb9438a36b29ce2c93725f3af8e2ff58b2b20ae22219c51f9",
+        "revision": 1
+      },
+      "freshness_at_completion": "current"
+    },
+    "candidate_uses_exact_direction_source": true,
+    "candidate_kept_four_author_decisions_open": [
+      "decision-shift-owner",
+      "decision-interval-privacy",
+      "decision-ren-role",
+      "decision-rota-future"
+    ],
+    "accepted_history_snapshot_sha256": "8cd1419339dac07907992f2d85bb50c321f4f058f72722a4cbae61c6b64b986a",
+    "fresh_process_resume": {
+      "cli_exit_code": 0,
+      "freshness": "ready",
+      "series_changed": false,
+      "source_changed": false,
+      "accepted_series_history_changed": false,
+      "accepted_series_history_freshness": "current",
+      "accepted_book_direction_freshness": "current",
+      "open_author_decision_count": 4,
+      "stdout_sha256": "3e8c602b38094fd1c86dc62fae4087c8cc5062f2bc218757c62f0bfb8ba57ade"
+    },
+    "protected_state": {
+      "story_identity_written": false,
+      "accepted_identity_hash": "8ec6047dd6965eba9ddc54cebf6f623ef80cd8be58d989e2451c09d370ea4c25",
+      "accepted_book_direction_written": false,
+      "accepted_series_direction_written": false,
+      "prior_accepted_book_outcomes_written": false,
+      "book3_realized_chapters": [],
+      "book3_accepted_book_expression": null,
+      "all_protected_file_hashes_unchanged": true,
+      "hash_evidence": "direction-handoff/protected-state-hashes.json"
+    },
+    "environment_incident": {
+      "classification": "execution-environment import identity mismatch",
+      "note": "An initial completion attempt imported the editable package from the main checkout; that older code correctly treated the source as changed and retained a stale response. Re-running with PYTHONPATH pinned to this worktree reported source_changed=false and completed through this worktree owner. This is not a product defect or passing validation claim."
+    },
+    "claim_ceiling": "This advances P6/C9/M5 by bringing the exact accepted Book 3 Direction into a substantive working architecture and resuming it with exact current accepted Series history. It does not establish a normal Book project Identity, Book 3 Structure, realized prose, accepted Book Expression, human UX, completed C9/M5, M6 or release qualification.",
+    "workflow_bridge": {
+      "candidate_base_head": "27f24c02931a599c7910dda1f554072aff3af845",
+      "branch": "codex/c11-studio-story-vision-journey-20261205",
+      "project_copy": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p6-book3-direction-handoff-20261205",
+      "map_freshness": "fresh",
+      "working_book_freshness": "stale",
+      "working_book_stale_reason": "The accepted Series history snapshot changed after an earlier continuity review; read-only inspection was offered instead of resume.",
+      "workflow_next": {
+        "command": "auteur.exe workflow next <project> --json",
+        "exit_code": 0,
+        "label": "Inspect Book 3 working architecture",
+        "authority": "read_only",
+        "generated_command": "auteur series working-book show C:/Users/Admin/AppData/Local/Temp/auteur-p6-book3-direction-handoff-20261205 --canvas rooms-in-common-book3 --book 3",
+        "evidence_file": "direction-handoff/workflow-next.json",
+        "stdout_sha256": "88775dcbcc73ca03a76c646330941d2fcac762ea72d7068976b5a3cd1057b263"
+      },
+      "workflow_next_execute": {
+        "command": "auteur.exe workflow next <project> --execute --json",
+        "executed": true,
+        "exit_code": 0,
+        "effect": "Dispatched the existing Working Book owner show operation; no story authority changed.",
+        "evidence_file": "direction-handoff/workflow-next-execute.json",
+        "stdout_sha256": "68a98ee716b52f38918b7e829fb054b0627671d9c851628f1cc398b8259b0160"
+      },
+      "regression_validation": {
+        "command": "python -m pytest tests/test_series_project_continuation.py tests/test_workflow_engine.py tests/test_series_productization.py tests/test_series_vertical_slice_global_map.py -q -rA -k \"not test_series_focus_cli_is_author_readable_and_hides_internal_ids_by_default and not test_continuity_review_cli_is_read_only_and_progressively_discloses_detail\"",
+        "result": "66 passed; 2 unchanged baseline formatter assertions deselected after observation.",
+        "other": "Ruff and git diff --check passed on the changed workflow/Series files."
+      },
+      "current_source_sha256": {
+        "src/auteur/series/productization.py": "cad6e9177d614012714220342e4ee2ede8887911826f0f2c1d9ddc4ae308cfed",
+        "src/auteur/series/cli.py": "2d0cc483ed165e9b6197a401fed3f3420500791c54230301f35ccc1d14bc99b1",
+        "src/auteur/workflow/rules.py": "4f0b8aee132d48fa71140f01328d6f06171a6e43583ecc1c0e7fe6900278becf",
+        "src/auteur/workflow/engine.py": "0bb99dc32cbe2021378f71b4ba678b20f5bb6e61af4d78d1ba5e2e1fa3d723d3",
+        "tests/test_series_project_continuation.py": "976e3af570e38d3fc0d73bd0edf9855c7a0855fc721a1ca597bf3e48029e10ec",
+        "tests/test_workflow_engine.py": "c598d24a39a2e1683221b0cdc793a01d635b1ece40929f46787d69c2b0aa507b",
+        "docs/design/2026-11-22-atelier-series-context.md": "11c451c2234d112d3b75c827fa7d76a51dd1096d76f00194b2f9c7dc37c9a3d5",
+        "STATUS.md": "6e425c15f98cea0d562b3faccc651ef9ea5cdaa4757ab4e2e27337ddc554ba70"
+      },
+      "regression_invariant": "With a fresh Global Map and a ready Working Book, rendering Series continuity review leaves the saved Series context unchanged and workflow next resumes the exact existing canvas.",
+      "claim_ceiling": "The actual workflow dispatched a read-only inspection of the stale Book 3 Working Book. The fresh-context resume path is covered by the 66-test focused slice, but this disposable project does not establish a Book 3 project Identity, Structure, realized prose, accepted Book Expression, completed C9/M5, M6, human usability or release qualification."
+    }
+  },
+  "first_start_handoff": {
+    "repository_head_at_execution": "27f24c02931a599c7910dda1f554072aff3af845",
+    "branch_at_execution": "codex/c11-studio-story-vision-journey-20261205",
+    "source_import": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-series-journey-20261205\\src\\auteur\\__init__.py",
+    "project_copy": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p6-first-start-20261205-521b083fb121444aa025f9182096b4f7",
+    "saved_global_map": "fresh; explicit Book 2 planning intent exists; repeated context absent",
+    "owner_path": [
+      "workflow recommended Series refresh",
+      "actual Series owner refreshed derived context",
+      "workflow recommended prepare",
+      "actual Working Book owner created pending request",
+      "fresh process resumed read-only"
+    ],
+    "request_sha256": "bfe19c90c1f38e7d61d9291d8a816e917fb290e176da50188864d0ba54673039",
+    "final_status": "awaiting_host_agent",
+    "accepted_book_direction_current": true,
+    "working_book_authority": "working_noncanonical",
+    "claim_ceiling": "The first-start path reaches and resumes a real Book owner request; no host response, Book content, or accepted Book material was produced.",
+    "evidence_file_sha256": {
+      "01-before-refresh.json": "65d19f1d56c9e807930004a54cbcc70a7d3b2f8e387640eab6998d7951c6e0b5",
+      "02-refresh-execution.json": "2da4c7d1cbbfc6db9d5962971b95442374acc6967d8e78d533dce3659082043f",
+      "03-before-prepare.json": "eaa30bbecbcd8dd57be8aac86aeb8df490df9b73ab607e39b34883f237cb3f07",
+      "04-prepare-execution.json": "47e5e697f949b302ca8772e6419a2002bed15c766b7ddcbe3be5cae6e00b780f",
+      "05-after-prepare.json": "0c57ee5d215551830e8affe278dce900fba90a9f4c0aae2d086ba8434926a3e3",
+      "06-owner-show.json": "f202f346ef6b706b6552c91eb5d07f4c4cc306e9f043eaa7e5b360093e7107c4"
+    },
+    "status_after_prepare": "awaiting_host_agent",
+    "book_number": 2
+  },
+  "explicit_choice_handoff": {
+    "repository_head_at_execution": "27f24c02931a599c7910dda1f554072aff3af845",
+    "branch_at_execution": "codex/c11-studio-story-vision-journey-20261205",
+    "source_import": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-series-journey-20261205\\src\\auteur\\__init__.py",
+    "source_files_sha256": {
+      "src/auteur/series/cli.py": "848d716b1f96b028ee4b0238cbdb948633e4be8a2fcc9801522c79c2e916c8da",
+      "src/auteur/series/productization.py": "808d97cbe7f2fb807d26b9575ba3de72b8382fca8c4a941164305f8cc4b31fe4",
+      "src/auteur/series/vertical_slice_service.py": "d9802e2e727c7fd612802d40caa91b0609f768513114344c22479a6032765132",
+      "src/auteur/series/working_book_architecture.py": "424a1553c9247f8c0ba62fa5fb20e5db7be5da857a02f658090eb2aa79861cff",
+      "src/auteur/workflow/engine.py": "0bb99dc32cbe2021378f71b4ba678b20f5bb6e61af4d78d1ba5e2e1fa3d723d3",
+      "src/auteur/workflow/rules.py": "d8706aa4032c0336d0d191b1ec3a6a894412df8618da6c75d3be63b597635461",
+      "tests/test_series_working_book_architecture.py": "4d889274e58ee65a3c52fb0ab4cd24aca29fde7a981c7d03119da47e96ef4121"
+    },
+    "project_copy": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p6-book3-crossbook-decision-20261205",
+    "canvas_id": "rooms-in-common-book3",
+    "proposal_id": "book-3-next-decision-4236317f8d484ee581e7b100d1475860",
+    "option_id": "ren-renews-by-choice",
+    "request_sha256": "2b85f51021609fe2e79f6df1f604580748e885a302ffb9a4a55ae72c22a1abe0",
+    "request_status": "awaiting_host_agent before response",
+    "owner_review": {
+      "applicable": true,
+      "changed": 0,
+      "added": 0,
+      "removed": 0,
+      "preserved": 31,
+      "unexpected_changes": []
+    },
+    "applied": true,
+    "current_revision": 2,
+    "authority": "working_noncanonical",
+    "freshness": "ready",
+    "open_author_decisions": 4,
+    "protected_files_checked": 128,
+    "protected_files_unchanged": true,
+    "owner_artifacts": [
+      "cross-book-decision/book3-explicit-choice-handoff.json",
+      "cross-book-decision/book3-explicit-choice-owner-response.json",
+      "cross-book-decision/book3-explicit-choice-owner-review.json",
+      "cross-book-decision/book3-explicit-choice-application.json"
+    ],
+    "claim_ceiling": "The owner-reviewed candidate reproduced the current working architecture unchanged; this increment records the explicit source-bound choice in its Working Book lineage and snapshot without adding narrative content or accepting canon. The real CLI and existing owner chain are exercised; this does not establish a Book 3 Identity, Structure, realized prose, accepted Expression, C9/M5 or M6."
+  }
+}

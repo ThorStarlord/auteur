@@ -1231,6 +1231,14 @@ class SeriesVerticalSliceService:
         self, book_number: int
     ) -> RepeatedBookPlanningContext:
         """Derive opening Book-N continuity from accepted history through N-1."""
+        context = self.build_repeated_book_context(book_number)
+        self.store.save_repeated_book_context(context)
+        return context
+
+    def build_repeated_book_context(
+        self, book_number: int
+    ) -> RepeatedBookPlanningContext:
+        """Build current repeated continuity in memory without persisting it."""
         planning_entry = self.store.load_planning_entry(book_number)
         planning_intent = self.store.load_book_planning_intent(book_number)
         if planning_entry is None or planning_intent is None:
@@ -1255,8 +1263,73 @@ class SeriesVerticalSliceService:
             planning_intent,
             self.derive_current_state_evidence(book_number),
         )
-        self.store.save_repeated_book_context(context)
         return context
+
+    def repeated_book_context_is_current(self, book_number: int) -> bool:
+        """Check a saved continuity context against current owner inputs without saving."""
+        if self.store.load_planning_entry(book_number) is None:
+            return False
+        saved = self.store.load_repeated_book_context(book_number)
+        if saved is None:
+            return False
+        try:
+            expected = self.build_repeated_book_context(book_number)
+        except ValueError:
+            return False
+        return saved == expected
+
+    def selected_repeated_decision_context(
+        self, proposal_id: str, book_number: int
+    ) -> dict[str, object]:
+        """Read a current, explicitly selected repeated-Book choice as noncanonical context."""
+        if not self.repeated_book_context_is_current(book_number):
+            raise ValueError(
+                f"Book {book_number}'s saved Series context is missing or stale; "
+                "refresh it through the Series owner before using a planning choice"
+            )
+        proposal = self.store.load_next_decision_proposal(proposal_id)
+        if proposal.book_number != book_number:
+            raise ValueError(
+                f"Series planning choice {proposal_id} belongs to Book "
+                f"{proposal.book_number}, not Book {book_number}"
+            )
+        actions = self.store.load_decision_actions(proposal_id)
+        if proposal.status != "resolved" or len(actions) != 1:
+            raise ValueError(
+                f"Series planning choice {proposal_id} needs one explicitly selected option"
+            )
+        action = actions[0]
+        if action.action not in {"choose_recommended", "choose_other"}:
+            raise ValueError(
+                f"Series planning choice {proposal_id} is deferred, not selected"
+            )
+        context = self.build_repeated_book_context(book_number)
+        validate_repeated_proposal(proposal, context)
+        option = next(
+            (
+                option
+                for option in proposal.options
+                if option.option_id == action.selected_option_id
+            ),
+            None,
+        )
+        if option is None:
+            raise ValueError(
+                f"Series planning choice {proposal_id} selects an option not present in its proposal"
+            )
+        return {
+            "authority": "noncanonical_series_planning_choice",
+            "proposal_id": proposal.proposal_id,
+            "book_number": proposal.book_number,
+            "question": proposal.question,
+            "action": action.model_dump(mode="json"),
+            "selected_option": option.model_dump(mode="json"),
+            "rationale": proposal.rationale,
+            "accepted_input_refs": [
+                ref.model_dump(mode="json")
+                for ref in proposal.accepted_input_refs
+            ],
+        }
 
     def enter_book_planning(
         self, book_number: int, *, entered_by: str

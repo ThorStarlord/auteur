@@ -10,8 +10,10 @@ import sys
 from pathlib import Path
 
 import pytest
+import yaml
 from pydantic import ValidationError
 
+from auteur.cli_parser import build_parser
 from auteur.beginner.persistence import BeginnerConcurrencyError
 from auteur.beginner.studio_architecture import (
     apply_architecture_review, complete_architecture, prepare_architecture,
@@ -19,10 +21,21 @@ from auteur.beginner.studio_architecture import (
 from auteur.beginner.studio_store import CanvasStore
 from auteur.host_agent import HostAgentRequest, build_host_agent_response
 from auteur.provenance.store import ArtifactStore
+from auteur.series.repeated_map_focus import RepeatedDecisionSeed
 from auteur.series import working_book_architecture as wba
+from auteur.series.vertical_slice_models import (
+    ArtifactRef,
+    AcceptedFactRef,
+    BookDirection,
+    DecisionOption,
+    RealizationCandidate,
+    SeriesDirection,
+    StateTransition,
+)
 from auteur.series.vertical_slice_service import SeriesVerticalSliceService
 from auteur.series.working_book_architecture import (
-    WorkingBookArchitecture, book_complete, book_prepare, book_project, book_resume,
+    WorkingBookArchitecture, book_accepted_series_history, book_apply_review, book_complete, book_prepare,
+    book_project, book_resume,
 )
 
 SRC = Path(__file__).resolve().parents[1] / "src"
@@ -30,6 +43,7 @@ QUESTIONS = [
     "Who may read the shared ledger?",
     "How much of the long return is promised?",
 ]
+SERIES_FIXTURES = Path(__file__).parent / "fixtures" / "archive_of_lies_vertical_slice"
 
 
 def _sha(text: str) -> str:
@@ -67,7 +81,7 @@ BOOK_SOURCE = (
 )
 
 
-def make_store(tmp_path: Path, *, series: bool = True) -> CanvasStore:
+def make_store(tmp_path: Path, *, series: bool = True, book_source: bool = True) -> CanvasStore:
     store = CanvasStore(tmp_path, "book-canvas")
     store.create()
     store.apply(
@@ -76,15 +90,54 @@ def make_store(tmp_path: Path, *, series: bool = True) -> CanvasStore:
                           "content": "A shared water commons; wonder, belonging and a long return."},
                  "position": {"x": 20, "y": 50}},
     )
-    store.apply(
-        "create-item", expected_revision=store.load().revision, command_id="book-two-source",
-        payload={"item": {"id": "book-2-source", "kind": "note", "title": "Book 2 source",
-                          "group": "book-2", "content": BOOK_SOURCE},
-                 "position": {"x": 20, "y": 200}},
-    )
+    if book_source:
+        store.apply(
+            "create-item", expected_revision=store.load().revision, command_id="book-two-source",
+            payload={"item": {"id": "book-2-source", "kind": "note", "title": "Book 2 source",
+                              "group": "book-2", "content": BOOK_SOURCE},
+                     "position": {"x": 20, "y": 200}},
+        )
     if series:
         develop_series(store)
     return store
+
+
+def accepted_book1_history(tmp_path: Path) -> tuple[SeriesVerticalSliceService, AcceptedFactRef]:
+    service = SeriesVerticalSliceService(tmp_path)
+    series = SeriesDirection.model_validate(
+        yaml.safe_load((SERIES_FIXTURES / "series_direction.yaml").read_text(encoding="utf-8"))
+    )
+    series_proposal = service.propose_series_direction(series)
+    service.accept_series_direction(series_proposal.proposal_id, accepted_by="test-author")
+    direction = BookDirection.model_validate(
+        yaml.safe_load((SERIES_FIXTURES / "book_1_direction.yaml").read_text(encoding="utf-8"))
+    )
+    book_proposal = service.propose_book_direction(direction)
+    service.accept_book_direction(book_proposal.proposal_id, accepted_by="test-author")
+    outcome = RealizationCandidate.model_validate(
+        yaml.safe_load((SERIES_FIXTURES / "book_1_outcome.yaml").read_text(encoding="utf-8"))
+    )
+    service.propose_realization(outcome)
+    accepted = service.accept_realization(outcome.candidate_id, accepted_by="test-author")
+    fact = AcceptedFactRef(
+        artifact_id=accepted.artifact_id,
+        revision=1,
+        fact_id=accepted.transitions[0].transition_id,
+    )
+    service.enter_repeated_book_planning(
+        2, entered_by="test-author", intent="Carry the accepted ledger finding into Book 2.",
+        relevance_refs=[fact],
+    )
+    service.derive_repeated_book_context(2)
+    return service, fact
+
+
+def accept_book2_direction(service: SeriesVerticalSliceService):
+    direction = BookDirection.model_validate(
+        yaml.safe_load((SERIES_FIXTURES / "book_1_direction.yaml").read_text(encoding="utf-8"))
+    ).model_copy(update={"book_number": 2})
+    proposal = service.propose_book_direction(direction)
+    return service.accept_book_direction(proposal.proposal_id, accepted_by="test-author")
 
 
 def respond(status: dict, data: dict) -> dict:
@@ -242,6 +295,371 @@ def test_develop_persists_validated_book_and_no_accepted_or_series_state_changes
     assert finished["artifact"]["title"] == "The Gate Question"
     assert snapshot(store) == before
     assert not (tmp_path / "story_identity.yaml").exists()
+
+
+def test_develop_and_resume_retain_the_series_owners_relevant_accepted_history(tmp_path):
+    service, fact = accepted_book1_history(tmp_path)
+    store = make_store(tmp_path)
+    status = book_prepare(store, 2)
+    request = HostAgentRequest(**status["request"])
+    packet = json.loads(request.user)
+
+    history = packet["accepted_series_history"]
+    assert history["authority"] == "accepted_series_context_not_canon"
+    assert history["planning_intent"]["intent"] == "Carry the accepted ledger finding into Book 2."
+    assert history["repeated_context"]["book_number"] == 2
+    fact_entries = [item for item in history["repeated_context"]["entries"] if item["kind"] == "fact"]
+    assert fact.model_dump(mode="json") in fact_entries[0]["source_refs"]
+    assert any(item["ref"] == fact.model_dump(mode="json") for item in history["accepted_facts"])
+    assert any(item["artifact_id"] == fact.artifact_id and item["revision"] == fact.revision
+               for item in history["accepted_sources"])
+    assert request.settings["accepted_series_history_sha256"] == history["snapshot_sha256"]
+
+    response = build_host_agent_response(
+        request, json.dumps(book_artifact()), runtime="test", model="UNAVAILABLE",
+    ).model_dump()
+    finished = book_complete(store, 2, response)
+    saved = json.loads((store.directory / "architecture" / "books" / "2" / "current.json").read_text())
+    assert saved["accepted_series_history_sha256"] == history["snapshot_sha256"]
+    assert finished["status"] == "ready"
+
+    recovered = book_resume(store, 2)
+    assert recovered["packet"]["accepted_series_history"]["freshness"] == "current"
+    assert recovered["packet"]["accepted_series_history"]["snapshot_sha256"] == history["snapshot_sha256"]
+    assert service.load_accepted_series_direction() is not None
+
+
+def test_book_develop_uses_verified_accepted_direction_without_duplicate_canvas_source(tmp_path):
+    store = make_store(tmp_path, book_source=False)
+    service, _ = accepted_book1_history(tmp_path)
+    accepted = accept_book2_direction(service)
+
+    status = book_prepare(store, 2)
+    request = HostAgentRequest(**status["request"])
+    packet = json.loads(request.user)
+    source = packet["author_source"]["accepted_book_direction"]
+
+    assert [row["id"] for row in packet["author_source"]["book_source"]] == [source["source_item_id"]]
+    assert source["authority"] == "accepted_book_direction_read_only"
+    assert source["artifact_id"] == accepted.artifact_id == "book-2-direction"
+    assert source["revision"] == 1
+    assert source["content_hash"].startswith("sha256:")
+    assert source["freshness"] == "current"
+    assert source["direction"]["identity"]["title"] == accepted.direction.identity.title
+    assert request.settings["source_sha256"] == wba._digest(packet["author_source"])
+
+    candidate = book_artifact()
+    candidate["function"]["refs"][1]["id"] = source["source_item_id"]
+    completed = book_complete(store, 2, respond(status, candidate))
+    assert completed["status"] == "ready"
+    record = json.loads((store.directory / "architecture" / "books" / "2" / "current.json").read_text())
+    assert record["accepted_book_direction"] == source
+    resumed = book_resume(store, 2)
+    assert resumed["packet"]["accepted_book_direction"]["freshness"] == "current"
+
+
+def test_changing_accepted_book_direction_after_prepare_refuses_candidate(tmp_path):
+    store = make_store(tmp_path)
+    service, _ = accepted_book1_history(tmp_path)
+    accepted = accept_book2_direction(service)
+    status = book_prepare(store, 2)
+    revised_direction = accepted.direction.model_copy(update={
+        "identity": accepted.direction.identity.model_copy(update={"title": "The Revised Gate Question"}),
+    })
+    proposal = service.propose_book_direction(revised_direction)
+    service.accept_book_direction(proposal.proposal_id, accepted_by="test-author")
+
+    with pytest.raises(BeginnerConcurrencyError, match="Book's source changed"):
+        book_complete(store, 2, respond(status, book_artifact()))
+
+
+def test_book_history_projection_shows_exact_snapshot_and_stale_state_without_refreshing(tmp_path):
+    service, fact = accepted_book1_history(tmp_path)
+    store = make_store(tmp_path)
+    before = book_accepted_series_history(store, 2)
+    assert before["state"] == "current"
+    assert before["planning_intent"]["intent"] == "Carry the accepted ledger finding into Book 2."
+    assert any(row["ref"] == fact.model_dump(mode="json") for row in before["accepted_facts"])
+
+    book_prepare(store, 2)
+    context_path = service.store.repeated_book_context_path(2)
+    context_before = context_path.read_bytes()
+    service.enter_repeated_book_planning(
+        2,
+        entered_by="test-author",
+        intent="Remove the selected Book 2 history fact.",
+        relevance_refs=[],
+    )
+
+    stale = book_accepted_series_history(store, 2)
+    assert stale["state"] == "stale"
+    assert stale["snapshot_sha256"] == before["snapshot_sha256"]
+    assert stale["refresh_command"] == "auteur series journey map <project> --book 2 --repeated"
+    assert context_path.read_bytes() == context_before
+
+
+def test_accepted_series_context_change_after_prepare_refuses_book_completion(tmp_path):
+    service, fact = accepted_book1_history(tmp_path)
+    proposal = service.propose_repeated_next_decision(
+        2,
+        decision_seed=RepeatedDecisionSeed(
+            question="How should the Book continue the accepted relationship?",
+            recommended_option_id="renew-by-choice",
+            options=(
+                DecisionOption(option_id="renew-by-choice", label="Renew by choice", summary="Bounded renewal.",
+                               tradeoff="The practice begins with a narrower reach."),
+                DecisionOption(option_id="invite-neighbors", label="Invite neighbors", summary="Shared renewal.",
+                               tradeoff="More people increase coordination pressure."),
+            ),
+            rationale="This explores the accepted relationship's next consequence.",
+        ),
+    )
+    service.record_decision_action(proposal.proposal_id, action="choose_recommended", repeated=True)
+    store = make_store(tmp_path)
+    status = book_prepare(store, 2, series_decision_id=proposal.proposal_id)
+    service.enter_repeated_book_planning(
+        2, entered_by="test-author", intent="Change the explicitly selected Book 2 relevance.",
+        relevance_refs=[fact],
+    )
+    service.derive_repeated_book_context(2)
+    request = HostAgentRequest(**status["request"])
+    response = build_host_agent_response(
+        request, json.dumps(book_artifact()), runtime="test", model="UNAVAILABLE",
+    ).model_dump()
+
+    with pytest.raises(BeginnerConcurrencyError, match="accepted Series history changed after this request"):
+        book_complete(store, 2, response)
+
+    stale = store.directory / "architecture" / "books" / "2" / "requests" / request.request_sha256 / "stale_response.json"
+    assert stale.exists()
+    assert book_project(store, 2)["artifact"] is None
+
+
+@pytest.mark.parametrize("context_state", ["missing", "stale"])
+def test_book_prepare_requires_current_persisted_series_context_without_refreshing_it(
+    tmp_path, context_state,
+):
+    service, fact = accepted_book1_history(tmp_path)
+    context_path = service.store.repeated_book_context_path(2)
+    if context_state == "missing":
+        service.store.delete_repeated_book_context(2)
+        previous = None
+    else:
+        previous = context_path.read_bytes()
+        service.enter_repeated_book_planning(
+            2,
+            entered_by="test-author",
+            intent="Change the explicitly selected Book 2 relevance.",
+            relevance_refs=[],
+        )
+
+    store = make_store(tmp_path)
+    with pytest.raises(ValueError, match="Series owner.*refresh.*journey map"):
+        book_prepare(store, 2)
+
+    if previous is None:
+        assert not context_path.exists()
+    else:
+        assert context_path.read_bytes() == previous
+    assert book_project(store, 2)["artifact"] is None
+
+
+def test_book_prepare_captures_explicit_series_planning_choice(tmp_path):
+    service, _fact = accepted_book1_history(tmp_path)
+    proposal = service.propose_repeated_next_decision(
+        2,
+        decision_seed=RepeatedDecisionSeed(
+            question="How should the Book continue the accepted relationship?",
+            recommended_option_id="renew-by-choice",
+            options=(
+                DecisionOption(
+                    option_id="renew-by-choice",
+                    label="Renew the role by choice",
+                    summary="A character chooses a bounded continuation.",
+                    tradeoff="The practice begins with a narrower reach.",
+                ),
+                DecisionOption(
+                    option_id="invite-neighbors",
+                    label="Invite neighbors",
+                    summary="Extend the practice through voluntary neighbors.",
+                    tradeoff="More people increase coordination pressure.",
+                ),
+            ),
+            rationale="The selected relationship change carries the prior Book forward.",
+        ),
+    )
+    action = service.record_decision_action(
+        proposal.proposal_id,
+        action="choose_recommended",
+        repeated=True,
+    )
+    store = make_store(tmp_path)
+
+    prepared = book_prepare(
+        store, 2, series_decision_id=proposal.proposal_id
+    )
+    request = HostAgentRequest(**prepared["request"])
+    packet = json.loads(request.user)
+    decision = packet["accepted_series_history"]["series_planning_choice"]
+
+    assert request.settings["series_decision_id"] == proposal.proposal_id
+    assert decision["authority"] == "noncanonical_series_planning_choice"
+    assert decision["proposal_id"] == proposal.proposal_id
+    assert decision["action"] == action.model_dump(mode="json")
+    assert decision["selected_option"] == proposal.options[0].model_dump(mode="json")
+    assert decision["accepted_input_refs"] == [
+        ref.model_dump(mode="json") for ref in proposal.accepted_input_refs
+    ]
+    response = build_host_agent_response(
+        request, json.dumps(book_artifact()), runtime="test", model="UNAVAILABLE",
+    ).model_dump()
+    assert book_complete(store, 2, response)["status"] == "ready"
+    current = json.loads((store.directory / "architecture" / "books" / "2" / "current.json").read_text())
+    assert current["series_decision_id"] == proposal.proposal_id
+    resumed = book_resume(store, 2)
+    assert resumed["packet"]["accepted_series_history"]["series_planning_choice"]["proposal_id"] == proposal.proposal_id
+
+
+@pytest.mark.parametrize("record_action", [None, "defer"])
+def test_book_prepare_rejects_unselected_series_planning_choice(tmp_path, record_action):
+    service, _fact = accepted_book1_history(tmp_path)
+    proposal = service.propose_repeated_next_decision(
+        2,
+        decision_seed=RepeatedDecisionSeed(
+            question="How should the Book continue the accepted relationship?",
+            recommended_option_id="renew-by-choice",
+            options=(
+                DecisionOption(option_id="renew-by-choice", label="Renew by choice", summary="Bounded renewal.",
+                               tradeoff="The practice begins with a narrower reach."),
+                DecisionOption(option_id="invite-neighbors", label="Invite neighbors", summary="Shared renewal.",
+                               tradeoff="More people increase coordination pressure."),
+            ),
+            rationale="This explores the accepted relationship's next consequence.",
+        ),
+    )
+    if record_action == "defer":
+        service.record_decision_action(proposal.proposal_id, action="defer", repeated=True)
+    store = make_store(tmp_path)
+
+    with pytest.raises(ValueError, match="one explicitly selected option"):
+        book_prepare(store, 2, series_decision_id=proposal.proposal_id)
+
+
+def test_book_prepare_rejects_series_choice_for_another_book(tmp_path):
+    service, _fact = accepted_book1_history(tmp_path)
+    accept_book2_direction(service)
+    book2_outcome = RealizationCandidate(
+        candidate_id="book-2-choice-test-outcome",
+        book_number=2,
+        summary="Book 2 records the custodian's admission.",
+        transitions=[StateTransition(
+            transition_id="book-2-custodian-admission",
+            subject="custodian",
+            attribute="admission",
+            after="recorded",
+            explanation="The custodian admits protecting the archive record.",
+        )],
+        source_refs=[ArtifactRef(artifact_id="book-2-direction", revision=1)],
+    )
+    service.propose_realization(book2_outcome)
+    accepted_book2 = service.accept_realization(
+        book2_outcome.candidate_id, accepted_by="test-author"
+    )
+    book2_fact = AcceptedFactRef(
+        artifact_id=accepted_book2.artifact_id,
+        revision=1,
+        fact_id="book-2-custodian-admission",
+    )
+    proposal = service.propose_repeated_next_decision(
+        2,
+        decision_seed=RepeatedDecisionSeed(
+            question="How should the Book continue the accepted relationship?",
+            recommended_option_id="renew-by-choice",
+            options=(
+                DecisionOption(option_id="renew-by-choice", label="Renew by choice", summary="Bounded renewal.",
+                               tradeoff="The practice begins with a narrower reach."),
+                DecisionOption(option_id="invite-neighbors", label="Invite neighbors", summary="Shared renewal.",
+                               tradeoff="More people increase coordination pressure."),
+            ),
+            rationale="This explores the accepted relationship's next consequence.",
+        ),
+    )
+    service.record_decision_action(proposal.proposal_id, action="choose_recommended", repeated=True)
+    service.enter_repeated_book_planning(
+        3, entered_by="test-author", intent="Carry the Book 2 admission into Book 3.",
+        relevance_refs=[book2_fact],
+    )
+    service.derive_repeated_book_context(3)
+
+    with pytest.raises(ValueError, match="belongs to Book 2, not Book 3"):
+        service.selected_repeated_decision_context(proposal.proposal_id, 3)
+
+
+def test_working_book_prepare_cli_accepts_explicit_series_decision_id():
+    args = build_parser().parse_args([
+        "series", "working-book", "prepare", "project", "--canvas", "canvas-a", "--book", "3",
+        "--series-decision", "proposal-a",
+    ])
+
+    assert args.series_decision == "proposal-a"
+
+
+def test_accepted_series_context_change_after_revision_prepare_refuses_completion(tmp_path):
+    service, fact = accepted_book1_history(tmp_path)
+    store = make_store(tmp_path)
+    finished = develop_book(store)
+    prepared = book_prepare(store, 2, instruction="Reconsider the Book's central choice.", holistic=True)
+    request = HostAgentRequest(**prepared["request"])
+    packet = json.loads(request.user)
+    assert packet["accepted_series_history"]["snapshot_sha256"] == request.settings["accepted_series_history_sha256"]
+
+    service.enter_repeated_book_planning(
+        2, entered_by="test-author", intent="Change the explicitly selected Book 2 relevance.",
+        relevance_refs=[fact],
+    )
+    service.derive_repeated_book_context(2)
+    response = build_host_agent_response(
+        request, json.dumps(finished["artifact"]), runtime="test", model="UNAVAILABLE",
+    ).model_dump()
+
+    with pytest.raises(BeginnerConcurrencyError, match="accepted Series history changed after this revision"):
+        book_complete(store, 2, response)
+
+    stale = store.directory / "architecture" / "books" / "2" / "requests" / request.request_sha256 / "stale_response.json"
+    assert stale.exists()
+    assert book_project(store, 2)["artifact"]["title"] == finished["artifact"]["title"]
+
+
+def test_accepted_series_context_change_after_revision_review_refuses_application(tmp_path):
+    service, fact = accepted_book1_history(tmp_path)
+    store = make_store(tmp_path)
+    finished = develop_book(store)
+    prepared = book_prepare(store, 2, instruction="Sharpen the trust pressure.", holistic=True)
+    request = HostAgentRequest(**prepared["request"])
+    revised = copy.deepcopy(finished["artifact"])
+    engine = revised["engines"][0]
+    engine.pop("provenance")
+    engine.update(attribution="agent_proposed", epistemic_status="asserted")
+    engine["text"] = "The earlier favor can become a standing expectation unless trust includes a chosen boundary."
+    response = build_host_agent_response(
+        request, json.dumps(revised), runtime="test", model="UNAVAILABLE",
+    ).model_dump()
+    reviewed = book_complete(store, 2, response)
+    assert reviewed["review"]["applicable"] is True
+
+    service.enter_repeated_book_planning(
+        2, entered_by="test-author", intent="Change the explicitly selected Book 2 relevance.",
+        relevance_refs=[fact],
+    )
+    service.derive_repeated_book_context(2)
+    with pytest.raises(BeginnerConcurrencyError, match="accepted Series history changed; review again"):
+        book_apply_review(store, 2, request.request_sha256)
+
+    resumed = book_resume(store, 2)
+    assert resumed["freshness"] == "stale"
+    assert resumed["accepted_series_history_changed"] is True
+    assert resumed["packet"]["accepted_series_history"]["freshness"] == "stale"
+    assert book_project(store, 2)["artifact"] == finished["artifact"]
 
 
 # --- lifecycle --------------------------------------------------------------------------

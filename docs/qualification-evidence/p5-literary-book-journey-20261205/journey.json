@@ -1,0 +1,171 @@
+{
+  "repository_head": "27f24c02931a599c7910dda1f554072aff3af845",
+  "branch": "codex/c11-studio-story-vision-journey-20261205",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "import_path": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-series-journey-20261205\\src\\auteur\\__init__.py",
+  "project_copy": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p5-book-journey-20261205",
+  "source_identity": {
+    "src/auteur/beginner/book_orientation.py": "efd12031b5006077143e7b80a97d3577a800a3bb2d4e3735505044c522637053",
+    "src/auteur/beginner/chapter_generation.py": "0a610cf586aaa29666bc65345b10295efed415ca8c256dae09fd36ea29c50528",
+    "src/auteur/beginner/post_draft.py": "ed457c406f3f0c11e4dbad2674c26787a2dd592f579e427218c725356bd371a7",
+    "src/auteur/status.py": "f6504c9f808f4ba8438c443826dffe54e70638e0fd91093fcf12fa0190db3bff",
+    "tests/test_chapter_generation.py": "cab9643eab1e304ae17f699b21079ff82f9698e6de88f7061f7e277b7dbecc2c",
+    "tests/test_status_publication_projection.py": "1c97dd8dd91f415e037f9b24e4619e2086b8318c301cb948be1af2c670f6eca8"
+  },
+  "story": {
+    "title": "The Spare Key",
+    "genre": "mystery",
+    "medium": "short_story",
+    "mode": "intimate"
+  },
+  "journey": {
+    "accepted_chapters": [
+      "chapters/01/expression/chapter_v001.md",
+      "chapters/02/expression/chapter_v004.md"
+    ],
+    "chapter_count": 2,
+    "accepted_scene_count": 4,
+    "chapter_2_working_revisions": [
+      "draft_v1.md",
+      "draft_v2.md"
+    ],
+    "earlier_accepted_expression_used_for_continuation": "Chapter 1 accepted Expression was available as earlier Book context when continuing Chapter 2.",
+    "chapter_2_final_accepted_expression": "chapters/02/expression/chapter_v004.md",
+    "book_reconciliation": {
+      "status": "completed",
+      "inspection": "inspection_202612052",
+      "publication": null,
+      "acceptance": "book_acceptance_ca8bcd6527257c84",
+      "completion": "book_completion_579da08860b26132",
+      "routing": "routing_inspection_2",
+      "plan": "book_application_set"
+    },
+    "fresh_process_orientation": {
+      "current_chapter": 2,
+      "current_chapter_state": "Working",
+      "recent_changes": [
+        {
+          "summary": "Chapter 2 kept.",
+          "source_ref": "chapters/02/expression/chapter_v004.md",
+          "state": "Kept",
+          "chapter_index": 2,
+          "blocking": false
+        },
+        {
+          "summary": "Chapter 1 kept.",
+          "source_ref": "chapters/01/expression/chapter_v001.md",
+          "state": "Kept",
+          "chapter_index": 1,
+          "blocking": false
+        }
+      ],
+      "pending_updates": [],
+      "needs_attention": [],
+      "accepted_chapter_refs": [
+        "chapters/01/expression/chapter_v001.md",
+        "chapters/02/expression/chapter_v004.md"
+      ],
+      "next_story_action": "Continue Chapter 2",
+      "next_action_chapter": 2,
+      "orientation_reason": "Continue the first Chapter without a kept current draft; prior kept versions remain history."
+    }
+  },
+  "accepted_book": {
+    "book_id": "book_01",
+    "revision": 4,
+    "expression_id": "book_01:accepted_v004",
+    "content_hash": "sha256:a30aa29bc6417a20ef8bcffa15dabff70fc947fe96cc6d9636a958203be42024",
+    "acceptance_id": "book_acceptance_ca8bcd6527257c845742d8a8efc620b8",
+    "completion_id": "book_completion_579da08860b261325e898beea7e4e06e",
+    "accepted_chapter_sources": [
+      {
+        "chapter_id": "chapter_01",
+        "expression_id": "chapter_01:expression_v001",
+        "revision": 1,
+        "content_hash": "sha256:b1ae2e780f1d48853bb3bd60d1e84b0ffce9cc721a7d395d49b41850e20fa19e",
+        "pointer_id": "chapter_01:expression_v001"
+      },
+      {
+        "chapter_id": "chapter_02",
+        "expression_id": "chapter_02:expression_v004",
+        "revision": 4,
+        "content_hash": "sha256:b7039c4f22838080661cd8ecca415413e7ab388959e433a50174edfa6298b7bd",
+        "pointer_id": "chapter_02:expression_v004"
+      }
+    ],
+    "accepted_at": "2026-12-05T21:12:29.513611+00:00",
+    "reason": "Simulated-author acceptance after exact comparison of the preserved title, both accepted Chapters, order, and separator."
+  },
+  "local_exports": {
+    "exports/book-v004/book.html": {
+      "sha256": "46dfe3055f346a85602e35e54474bbbf90f08580abcb7b78b30e88ed65682379",
+      "bytes": 9823
+    },
+    "exports/book-v004/book.epub": {
+      "sha256": "99fbab03ae2a552ee9350a3389d944b962d44f5bb3c62c2db311712918bf99fe",
+      "bytes": 12074
+    }
+  },
+  "status_snapshot": {
+    "structure_diagnostics": {
+      "errors": 0,
+      "warnings": 0,
+      "total": 0
+    },
+    "stages": {
+      "identity": {
+        "complete": true,
+        "detail": "The Spare Key"
+      },
+      "structure": {
+        "complete": true,
+        "detail": "0 errors, 0 warnings"
+      },
+      "realization": {
+        "complete": true,
+        "detail": "4 of 4 scenes accepted"
+      },
+      "drafting": {
+        "complete": true,
+        "detail": "2 chapters with content"
+      },
+      "reasoning": {
+        "complete": false,
+        "detail": "not started"
+      },
+      "reconciliation": {
+        "complete": true,
+        "detail": "completed"
+      },
+      "acceptance": {
+        "complete": true,
+        "detail": "2 acceptances"
+      },
+      "assembly": {
+        "complete": true,
+        "detail": "accepted (rev 4)"
+      },
+      "publishing": {
+        "complete": true,
+        "detail": "published (html, epub)"
+      }
+    },
+    "stale": [],
+    "blocks": []
+  },
+  "implementation": {
+    "summary": "Accepted Chapter Expression is used as prior-book context when final.md is absent; accepted chapter pointers are checked against their exact version metadata and freshness; Chapter outline scene IDs resolve through accepted Scene Realization records; status completion chooses by timestamp rather than filename hash order.",
+    "changed_source_files": [
+      "src/auteur/beginner/book_orientation.py",
+      "src/auteur/beginner/chapter_generation.py",
+      "src/auteur/beginner/post_draft.py",
+      "src/auteur/status.py"
+    ]
+  },
+  "limits": {
+    "claim_ceiling": "One disposable two-Chapter Book journey reached accepted Book Expression, completion, local HTML/EPUB export, and fresh-process re-entry. This advances bounded C6/C7/C8 evidence; it is not full M1/M4 qualification or M6.",
+    "human_ux": "Not tested; author choices were explicitly simulated through existing owners.",
+    "independent_creative_effectiveness": "Not established.",
+    "release_qualification": "Not run."
+  }
+}

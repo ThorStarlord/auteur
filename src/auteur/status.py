@@ -306,9 +306,18 @@ def _reconciliation_status(project_root: Path) -> dict[str, Any]:
         result["status"] = "accepted"
 
     # Completions
-    completions = sorted(book_recon.glob("completions/*.yaml"))
-    if completions:
-        result["completion"] = completions[-1].stem[:32]
+    completion_files = sorted(book_recon.glob("completions/*.yaml"))
+    completion_records = [
+        data
+        for path in completion_files
+        if (data := _read_yaml(path)) is not None
+    ]
+    if completion_records:
+        latest_completion = max(
+            completion_records, key=lambda data: data.get("completed_at", "")
+        )
+        completion_id = latest_completion.get("completion_id")
+        result["completion"] = str(completion_id)[:32] if completion_id else None
         result["status"] = "completed"
 
     return result

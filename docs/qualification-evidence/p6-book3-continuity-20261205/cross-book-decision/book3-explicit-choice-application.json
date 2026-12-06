@@ -1,0 +1,33 @@
+{
+  "source_head": "27f24c02931a599c7910dda1f554072aff3af845",
+  "source_import": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-series-journey-20261205\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p6-book3-crossbook-decision-20261205",
+  "canvas": "rooms-in-common-book3",
+  "request_sha256": "2b85f51021609fe2e79f6df1f604580748e885a302ffb9a4a55ae72c22a1abe0",
+  "response_sha256": "718c15f4f10074e9060fe95caf1d065c3808a897cc636fb1762cb3f945e33e4d",
+  "choice": {
+    "proposal_id": "book-3-next-decision-4236317f8d484ee581e7b100d1475860",
+    "option_id": "ren-renews-by-choice",
+    "action": "choose_recommended",
+    "authority": "noncanonical_series_planning_choice"
+  },
+  "owner_review": {
+    "applicable": true,
+    "changed": 0,
+    "added": 0,
+    "removed": 0,
+    "preserved": 31,
+    "unexpected_changes": []
+  },
+  "applied": true,
+  "authority": "working_noncanonical",
+  "current_revision": 2,
+  "freshness": "ready",
+  "accepted_series_history_changed": false,
+  "open_author_decisions": 4,
+  "series_decision_id_persisted": "book-3-next-decision-4236317f8d484ee581e7b100d1475860",
+  "protected_files_checked": 128,
+  "protected_files_unchanged": true,
+  "protected_file_changes": [],
+  "candidate_note": "The owner-reviewed candidate reproduced the current working architecture unchanged; this increment records the explicit source-bound choice in its Working Book lineage and snapshot without adding narrative content or accepting canon."
+}

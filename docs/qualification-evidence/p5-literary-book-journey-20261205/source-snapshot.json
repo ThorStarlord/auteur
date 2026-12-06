@@ -1,0 +1,16 @@
+{
+  "repository_head": "27f24c02931a599c7910dda1f554072aff3af845",
+  "branch": "codex/c11-studio-story-vision-journey-20261205",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "import_path": "H:\\GithubRepositories\\auteur\\.worktrees\\c9-series-journey-20261205\\src\\auteur\\__init__.py",
+  "relevant_working_tree_files_sha256": {
+    "src/auteur/beginner/book_orientation.py": "efd12031b5006077143e7b80a97d3577a800a3bb2d4e3735505044c522637053",
+    "src/auteur/beginner/chapter_generation.py": "0a610cf586aaa29666bc65345b10295efed415ca8c256dae09fd36ea29c50528",
+    "src/auteur/beginner/post_draft.py": "ed457c406f3f0c11e4dbad2674c26787a2dd592f579e427218c725356bd371a7",
+    "src/auteur/status.py": "f6504c9f808f4ba8438c443826dffe54e70638e0fd91093fcf12fa0190db3bff",
+    "tests/test_chapter_generation.py": "cab9643eab1e304ae17f699b21079ff82f9698e6de88f7061f7e277b7dbecc2c",
+    "tests/test_status_publication_projection.py": "1c97dd8dd91f415e037f9b24e4619e2086b8318c301cb948be1af2c670f6eca8"
+  },
+  "relevant_source_tree_sha256": "fd4c06f4868322e356338f6ce785ec378225ce37e8f844be0758143371c22745",
+  "execution_note": "The owner journey was executed on the same base HEAD with the uncommitted P5 continuity changes. The full accepted-pointer consistency guard was added after the owner journey and is covered by a failing-then-passing regression; this fresh status and orientation read used the worktree source after that guard."
+}

@@ -1,0 +1,35 @@
+﻿Series Focus: Book 3
+
+Decision
+How should Ren and Inez's Book 2 trust develop as Book 3's rota becomes a community practice?
+
+Recommendation
+Renew Ren's witness role by choice: The neighbors may use an opt-in practice, while Ren and Inez agree on each role instead of treating a private favor as a standing duty.
+
+Why this is preferred
+The accepted Book 2 date-check was private and requested. Book 3's accepted direction shifts to a public rota and explicitly asks what role Ren wants; the recommendation preserves voluntary consent while making that prior trust carry a new cost.
+
+Principal tradeoff
+The relationship's growth becomes visible through repeated consent, while the practice begins with a narrower reach.
+
+This is a planning choice, not Book 3 canon.
+It is not part of accepted Book 3 yet.
+Choosing an option records what you want to explore next. You can change or develop it before accepting a Book 3 direction.
+
+Your choices
+- Choose recommended: Renew Ren's witness role by choice
+- Choose another option:
+  - Invite neighbors into an opt-in rota: Inez and Ren help offer a shared witness practice; Ren chooses whether to participate, and each resident controls how their own offer appears.
+    Tradeoff: A community practice creates a larger attraction, with more privacy and identification pressure to manage.
+- Defer
+
+Proposal ID: book-3-next-decision-4236317f8d484ee581e7b100d1475860
+Accepted input sources
+- series-direction (revision 1)
+- book-1-direction (revision 1)
+- book-2-direction (revision 1)
+- realization-bundle-rooms-in-common-book-1-accepted-outcome-v2 (revision 1)
+- realization-bundle-rooms-in-common-book-2-accepted-outcome (revision 1)
+Option IDs
+- Renew Ren's witness role by choice: ren-renews-by-choice
+- Invite neighbors into an opt-in rota: offer-community-rota

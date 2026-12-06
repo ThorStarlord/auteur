@@ -1,0 +1,11 @@
+book_number: 3
+intent: Resume from the resident's fresh one-week choice and Inez and Ren's new date-checking
+  collaboration. Develop a distinct next attraction only if it changes those relationships
+  or obligations; preserve the no-automatic-renewal rule.
+relevance_refs:
+- artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+  revision: 1
+  fact_id: resident-chooses-fresh-interval
+- artifact_id: realization-bundle-rooms-in-common-book-2-accepted-outcome
+  revision: 1
+  fact_id: inez-ren-check-date-together

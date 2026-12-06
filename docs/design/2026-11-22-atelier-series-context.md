@@ -89,7 +89,7 @@ added anywhere. No new spatial mode: the atlas does not move while plans are rea
 - The Series journey keeps every proposal file, accepted ones included. The view counts proposal files
   besides the current accepted records and shows none of them.
 
-## Path to owner-routed editing (not built)
+## Path to owner-routed editing (partial)
 
 Every record carries `{owner, artifact, path, ref, revision, content_hash}`. A later increment can route
 an action to its owner with exactly the source and freshness check that owner already requires:
@@ -99,6 +99,59 @@ an action to its owner with exactly the source and freshness check that owner al
 | Working Book element | `book_prepare(store, n, instruction=…, targets=(id,))` → review → `book_apply_review` | Architecture request and Book source unchanged; exact review SHA |
 | Series/Book Direction | `propose_series_direction` / `propose_book_direction` → `accept_*` | Book: current Series Direction revision and content hash |
 | Full Series plan | author edit of `series_identity.yaml`, then `auteur series validate` | schema validation only; no acceptance record exists |
+
+### P6/C9: accepted history in a Working Book request
+
+Cross-system authoring was not warranted by the original read-only Studio-context question. The owner-endorsed P6/C9
+construction outcome now warrants a narrower integration: when an explicit Book planning intent and its fresh
+`RepeatedBookPlanningContext` exist, the Working Book owner may include that context as a read-only request packet.
+It carries the continuity owner's selected entries, dispositions, why-now explanations, and exact accepted source
+references/revisions. The Book candidate remains working and noncanonical; this packet is derived continuity guidance,
+not author prose, a new Architecture link, or an acceptance of any Book decision.
+
+The Book request and stored working record must retain the exact context snapshot. Completion, revision application,
+freshness projection, and resume must detect when its accepted source revisions or derived context have changed. If
+explicit planning intent exists but its required context is missing or stale, surface that the continuity owner must
+refresh it; do not silently omit the history or rebuild the author's intent. No new fact-reference type or authority
+owner is introduced by this increment.
+
+The Studio's existing Book-development read projection should make that same snapshot inspectable beside the working
+Book: show the explicit planning intent, selected accepted facts and their `why_matters_now` explanations, dispositions,
+exact accepted source revisions and hashes, and whether the saved context is current. Missing or stale context should
+identify the existing Series-owner refresh action. This view is read-only and adds no second history store.
+
+When an author has also recorded a noncanonical Series planning choice, the Working Book owner can receive that
+specific choice through optional `--series-decision <proposal-id>` on `working-book prepare`. The Series owner must
+verify that the proposal belongs to this Book, has one explicit selected option, and still matches accepted history.
+The request carries the exact question, selected option and tradeoff, action, proposal ID, and accepted source refs
+inside the existing captured Series-history packet. Its snapshot hash participates in the existing Book freshness
+check, so changed accepted inputs refuse completion or application. The selection is advisory working context; it
+does not update Book Direction, Story Identity, Structure, or accepted story canon. Omitting the option during first
+preparation keeps the existing request shape. On revision, a previously captured selection carries forward; changing
+it requires a holistic Book revision.
+
+The same Book request also needs the current Book's own accepted `BookDirection`, when one exists. Read and verify it
+through the Series owner; carry its exact artifact id, revision, content hash, accepted direction and accepted Series
+revision as read-only source context. An explicit request to develop that Book may use the accepted direction as its
+only Book source, so the author does not have to recreate the same direction as a working canvas note. If it has since
+been replaced, the already-prepared request is stale. The Book proposal remains `working_noncanonical`; this handoff
+does not write `story_identity.yaml`, accept Identity, infer a Studio graph link, or create a new canonical Book owner.
+If the Series Direction on which the Book Direction depends has since changed, keep that historical status visible in
+the source packet so the author can make the bounded continuation decision knowingly.
+
+The existing Series workflow now exposes the Working Book owner through
+`auteur series working-book prepare|show|resume <project> --canvas <id> --book <n>`. After a fresh continuity Map,
+`auteur status` and `auteur workflow next` first verify the saved repeated context against current accepted sources
+and explicit relevance refs. If that context is missing or stale, the next action is the Series owner's explicit
+`journey map --repeated` refresh. Once it is current, one unique canvas with a current Series architecture can
+prepare the Book; an existing unique Book can be resumed or inspected. Multiple eligible canvases are shown for
+author selection and are never guessed. Pending or stale records are shown for inspection.
+
+Continuity review renders Focus from the current Global Map without rewriting the Series owner's saved repeated
+context. A missing or stale Global Map may be rebuilt and saved as a derived artifact during review; accepted sources
+and the repeated context remain untouched. The CLI's explicit Series `journey map --repeated` operation refreshes
+the saved repeated context. This is a bounded bridge to existing owners, not a new Book owner or an automatic
+Identity/Structure promotion path.
 
 ## Independent review
 

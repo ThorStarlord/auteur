@@ -522,23 +522,17 @@ def project_chapter_outcome(project_root: Path, chapter_index: int) -> dict[str,
 
 
 def project_next_chapter_context(project_root: Path, chapter_index: int) -> dict[str, Any]:
-    """Project context for planning N from accepted prior chapter artifacts."""
-    # Match the existing owners' padded/unpadded paths and padded precedence.
-    # Sort Chapter numbers, not filenames (where Chapter 10 precedes Chapter 2).
-    prior_paths: dict[int, Path] = {}
-    for path in (project_root / "chapters").glob("*/final.md"):
-        name = path.parent.name
-        if not path.is_file() or not re.fullmatch(r"[0-9]+", name):
+    """Project context for planning N from accepted prior Chapter sources."""
+    from .book_orientation import project_book_orientation
+
+    prior_refs = []
+    for source_ref in project_book_orientation(project_root).accepted_chapter_refs:
+        match = re.match(r"chapters/([0-9]+)/", source_ref)
+        if not match:
             continue
-        index = int(name)
-        if not 0 < index < chapter_index or name not in {str(index), f"{index:02d}"}:
-            continue
-        if index not in prior_paths or name == f"{index:02d}":
-            prior_paths[index] = path
-    prior_refs = [
-        {"chapter_index": index, "path": path.relative_to(project_root).as_posix()}
-        for index, path in sorted(prior_paths.items())
-    ]
+        index = int(match.group(1))
+        if 0 < index < chapter_index:
+            prior_refs.append({"chapter_index": index, "path": source_ref})
     bible: Any = {}
     bible_path = project_root / "bible.json"
     if bible_path.is_file():

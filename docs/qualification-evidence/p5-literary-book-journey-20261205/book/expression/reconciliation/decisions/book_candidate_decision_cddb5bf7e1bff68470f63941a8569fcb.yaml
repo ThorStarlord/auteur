@@ -1,0 +1,38 @@
+decision_id: book_candidate_decision_cddb5bf7e1bff68470f63941a8569fcb
+artifact_type: book_candidate_decision
+authority: decision
+lifecycle: decided
+candidate_id: book_candidate_eb38ec44a3744bd2d9d32cdbc2bf7b02
+book_expression_id: book_01:expression_v003
+candidate_type: book_title_rendering_candidate
+publication_id: book_publication_902853e6c830fe9d
+source_plan_id: book_application_set_902853e6c830fe9d
+decision:
+  status: approved
+  reason: Preserve the already accepted Book title while updating the newly accepted
+    Chapter 2 text.
+  decided_by: simulated_author
+  decided_at: '2026-12-05T21:12:05.938613+00:00'
+decision_sequence: 1
+supersedes: null
+source_candidate_id: book_candidate_eb38ec44a3744bd2d9d32cdbc2bf7b02
+source_candidate_revision: 1
+source_candidate_hash: sha256:b39fc11120784631545060cce977e135987244b7b91b28db1325687bc1d82017
+source_book_revision: 3
+source_book_hash: sha256:a8d0afd227fc6c64e8723b3b90d71b63649903f0feeefe98072d8ac645826489
+transformation:
+  id: expression.decide_book_candidate
+  version: 1
+created_at: '2026-12-05T21:12:05.938613+00:00'
+decided_at: '2026-12-05T21:12:05.938613+00:00'
+freshness:
+  status: fresh
+  reasons: []
+accepted_source_id: book_accepted_title_v001_e4abe36905cdef9c
+accepted_source_path: C:\Users\Admin\AppData\Local\Temp\auteur-p5-book-journey-20261205\book\expression\reconciliation\accepted-sources\book_accepted_title_v001_e4abe36905cdef9c.yaml
+pointer_moved: true
+pointer:
+  owned_kind: title
+  element_id: book_01
+  current_revision: 1
+  current_accepted_source_id: book_accepted_title_v001_e4abe36905cdef9c

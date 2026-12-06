@@ -1,12 +1,15 @@
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
+from shutil import copytree
 from types import SimpleNamespace
 
 import yaml
 
 from auteur.cli import main
+from auteur.host_agent import HostAgentRequest, build_host_agent_response
 from auteur.series.vertical_slice_models import (
     BookDirection,
     RealizationCandidate,
@@ -16,6 +19,14 @@ from auteur.series.vertical_slice_service import SeriesVerticalSliceService
 from auteur.status import format_status, gather_status
 from auteur.workflow.engine import WorkflowEngine
 from auteur.workflow.models import AuthorityLevel, WorkflowAction
+from auteur.series.working_book_architecture import (
+    book_complete,
+    book_prepare,
+    book_project,
+)
+
+sys.path.insert(0, str(Path(__file__).parent))
+from test_series_working_book_architecture import book_artifact, make_store  # noqa: E402
 
 
 FIXTURE_ROOT = Path(__file__).parent / "fixtures" / "archive_of_lies_vertical_slice"
@@ -133,6 +144,188 @@ def test_status_exposes_active_series_book_and_review_path(
     assert "Series: Archive of Lies" in formatted
     assert "Current Book: 2 — A Different Harbor (accepted direction, fresh)" in formatted
     assert expected_command in formatted
+
+
+def test_fresh_continuity_handoff_resumes_the_current_working_book(
+    tmp_path: Path,
+    capsys,
+) -> None:
+    project = tmp_path / "project with spaces"
+    _build_active_book_two(project)
+    SeriesVerticalSliceService(project).derive_repeated_book_context(2)
+    store = make_store(project)
+    pending = book_prepare(store, 2)
+    request = HostAgentRequest(**pending["request"])
+    response = build_host_agent_response(
+        request, json.dumps(book_artifact(2)), runtime="test", model="fixture"
+    )
+    book_complete(store, 2, response.model_dump())
+    assert book_project(store, 2)["status"] == "ready"
+    copytree(store.directory, store.directory.parent / "book-canvas-copy")
+
+    from auteur.series.productization import SeriesProductizationService
+
+    SeriesProductizationService(project).build_continuity_review(2)
+    assert book_project(store, 2)["status"] == "ready"
+    status = gather_status(project)
+    expected_command = (
+        "auteur series working-book resume "
+        f'"{project.resolve().as_posix()}" --canvas book-canvas --book 2'
+    )
+
+    assert status["series"]["next_action"] == "Resume Book 2 working architecture"
+    assert status["series"]["next_command"] == expected_command
+    assert status["suggested_command"] == expected_command
+    action = WorkflowEngine(project).analyze().actions[0]
+    assert action.label == "Resume Book 2 working architecture"
+    assert action.command == expected_command
+    assert action.authority == AuthorityLevel.READ_ONLY
+
+    assert main(
+        [
+            "series", "working-book", "resume", str(project),
+            "--canvas", "book-canvas", "--book", "2",
+        ]
+    ) == 0
+    resumed = json.loads(capsys.readouterr().out)
+    assert resumed["freshness"] == "ready"
+    assert resumed["artifact"]["title"] == "The Gate Question"
+
+
+def test_status_refreshes_missing_repeated_context_before_book_preparation(
+    tmp_path: Path,
+) -> None:
+    project = tmp_path / "project with spaces"
+    _build_active_book_two(project)
+    service = SeriesVerticalSliceService(project)
+    service.build_global_map(2)
+    assert service.store.load_repeated_book_context(2) is None
+
+    status = gather_status(project)
+
+    expected_command = (
+        "auteur series journey map "
+        f'"{project.resolve().as_posix()}" --book 2 --repeated'
+    )
+    assert status["series"]["next_action"] == (
+        "Refresh Series continuity context for Book 2"
+    )
+    assert status["series"]["next_command"] == expected_command
+    assert service.store.load_repeated_book_context(2) is None
+    action = WorkflowEngine(project).analyze().actions[0]
+    assert action.label == "Refresh Series continuity context for Book 2"
+    assert action.authority == AuthorityLevel.DERIVED_ARTIFACT
+
+
+def test_status_refreshes_context_when_planning_relevance_changes(
+    tmp_path: Path,
+) -> None:
+    project = tmp_path / "project"
+    _build_active_book_two(project)
+    service = SeriesVerticalSliceService(project)
+    service.build_global_map(2)
+    previous = service.derive_repeated_book_context(2)
+    history = service.load_repeated_history_for_book(2)
+    service.enter_repeated_book_planning(
+        2,
+        entered_by="test-author",
+        intent="Carry one accepted earlier fact into Book 2 planning.",
+        relevance_refs=[history.accepted_fact_refs[0]],
+    )
+
+    status = gather_status(project)
+
+    assert status["series"]["next_action"] == (
+        "Refresh Series continuity context for Book 2"
+    )
+    assert service.store.load_repeated_book_context(2) == previous
+
+
+def test_status_prepares_book_on_a_unique_ready_studio_canvas(
+    tmp_path: Path,
+) -> None:
+    project = tmp_path / "project with spaces"
+    _build_active_book_two(project)
+    service = SeriesVerticalSliceService(project)
+    service.build_global_map(2)
+    service.derive_repeated_book_context(2)
+    make_store(project)
+
+    status = gather_status(project)
+    expected_command = (
+        "auteur series working-book prepare "
+        f'"{project.resolve().as_posix()}" --canvas book-canvas --book 2'
+    )
+
+    assert status["series"]["next_action"] == (
+        "Prepare Book 2 working architecture"
+    )
+    assert status["series"]["next_command"] == expected_command
+    action = WorkflowEngine(project).analyze().actions[0]
+    assert action.label == "Prepare Book 2 working architecture"
+    assert action.command == expected_command
+    assert action.authority.value == "candidate_generation"
+
+
+def test_status_requires_author_canvas_choice_when_multiple_canvases_can_prepare(
+    tmp_path: Path,
+) -> None:
+    from auteur.beginner.studio_store import CanvasStore
+    from auteur.series.working_book_architecture import book_project
+
+    project = tmp_path / "project"
+    _build_active_book_two(project)
+    service = SeriesVerticalSliceService(project)
+    service.build_global_map(2)
+    service.derive_repeated_book_context(2)
+    primary = make_store(project)
+    second = CanvasStore(project, "second-canvas")
+    second.create()
+    second.apply(
+        "create-item",
+        expected_revision=0,
+        command_id="vision-created",
+        payload={
+            "item": {
+                "id": "story-vision",
+                "kind": "note",
+                "title": "Story Vision",
+                "content": "A shared water commons; wonder, belonging and a long return.",
+            },
+            "position": {"x": 20, "y": 50},
+        },
+    )
+    second.apply(
+        "create-item",
+        expected_revision=second.load().revision,
+        command_id="book-source-created",
+        payload={
+            "item": {
+                "id": "book-2-source",
+                "kind": "note",
+                "title": "Book 2 source",
+                "group": "book-2",
+                "content": "The second Book tests how trust changes under pressure.",
+            },
+            "position": {"x": 20, "y": 200},
+        },
+    )
+    from test_series_working_book_architecture import develop_series
+
+    develop_series(second)
+    assert book_project(primary, 2)["status"] == "not_started"
+    assert book_project(second, 2)["status"] == "not_started"
+
+    status = gather_status(project)
+
+    assert status["series"]["next_action"] == (
+        "Choose a Studio canvas for Book 2 (book-canvas, second-canvas)"
+    )
+    assert status["series"]["next_command"].endswith(
+        "--canvas <canvas-id> --book 2"
+    )
+    action = WorkflowEngine(project).analyze().actions[0]
+    assert action.authority == AuthorityLevel.AUTHORITY_BEARING
 
 
 def test_workflow_next_surfaces_series_continuation_before_unrelated_gaps(

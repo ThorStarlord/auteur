@@ -1,0 +1,29 @@
+{
+  "current_chapter": 2,
+  "current_chapter_state": "Working",
+  "recent_changes": [
+    {
+      "summary": "Chapter 2 kept.",
+      "source_ref": "chapters/02/expression/chapter_v004.md",
+      "state": "Kept",
+      "chapter_index": 2,
+      "blocking": false
+    },
+    {
+      "summary": "Chapter 1 kept.",
+      "source_ref": "chapters/01/expression/chapter_v001.md",
+      "state": "Kept",
+      "chapter_index": 1,
+      "blocking": false
+    }
+  ],
+  "pending_updates": [],
+  "needs_attention": [],
+  "accepted_chapter_refs": [
+    "chapters/01/expression/chapter_v001.md",
+    "chapters/02/expression/chapter_v004.md"
+  ],
+  "next_story_action": "Continue Chapter 2",
+  "next_action_chapter": 2,
+  "orientation_reason": "Continue the first Chapter without a kept current draft; prior kept versions remain history."
+}

@@ -24,6 +24,9 @@ from pydantic import ValidationError
 
 from auteur.beginner.studio_store import CanvasStore
 from auteur.series.working_book_architecture import (
+    RevisionExpectation,
+    book_accepted_direction_context,
+    book_accepted_series_history,
     book_apply_review,
     book_complete,
     book_elements,
@@ -34,7 +37,6 @@ from auteur.series.working_book_architecture import (
     book_review_elements,
     book_revision_scope,
     book_series_references,
-    RevisionExpectation,
 )
 
 SCHEMA = "studio-book-development/1"
@@ -109,9 +111,19 @@ def _phase(owner: dict, pending: dict | None) -> str:
 def project_book_development(project_root: Path, canvas_id: str, book_number: int) -> dict:
     """Read-only: one Book's working record, its elements, and where its revision lifecycle stands."""
     store = _store(project_root, canvas_id)
+    try:
+        series_history = book_accepted_series_history(store, book_number)
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        series_history = {"state": "unreadable", "reason": _reason(exc)}
+    try:
+        accepted_direction = book_accepted_direction_context(store, book_number)
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        accepted_direction = {"state": "unreadable", "reason": _reason(exc)}
     out: dict[str, Any] = {
         "schema": SCHEMA, "authority": "working_noncanonical", "canvas_id": canvas_id,
         "book_number": book_number, "owner": OWNER_MODULE,
+        "accepted_series_history": series_history,
+        "accepted_book_direction": accepted_direction,
     }
     try:
         owner = book_project(store, book_number)

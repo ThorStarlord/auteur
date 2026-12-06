@@ -1,0 +1,14 @@
+﻿{
+  "action": "WorkflowAction(label='Prepare Book 2 working architecture', command='auteur series working-book prepare C:/Users/Admin/AppData/Local/Temp/auteur-p6-first-start-20261205-521b083fb121444aa025f9182096b4f7 --canvas book-canvas --book 2', authority=<AuthorityLevel.CANDIDATE_GENERATION: 'candidate_generation'>, description=\"Prepare a noncanonical Working Book request for Book 2 from this canvas's current Series architecture and source. This does not accept or change story canon.\", auto_executable=False)",
+  "executed": false,
+  "alerts": [
+    "4 decision(s) have lifecycle gaps"
+  ],
+  "action_details": {
+    "label": "Prepare Book 2 working architecture",
+    "command": "auteur series working-book prepare C:/Users/Admin/AppData/Local/Temp/auteur-p6-first-start-20261205-521b083fb121444aa025f9182096b4f7 --canvas book-canvas --book 2",
+    "authority": "candidate_generation",
+    "description": "Prepare a noncanonical Working Book request for Book 2 from this canvas's current Series architecture and source. This does not accept or change story canon.",
+    "auto_executable": false
+  }
+}

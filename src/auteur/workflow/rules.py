@@ -502,7 +502,7 @@ def recommend_actions(
 def _recommend_series_continuation_actions(
     status: dict[str, Any] | None,
 ) -> list[WorkflowAction]:
-    """Expose an available accepted-Series continuity review in the workflow."""
+    """Expose the next accepted-Series continuation step in the workflow."""
     series = status.get("series") if isinstance(status, dict) else None
     if not isinstance(series, dict):
         return []
@@ -519,17 +519,40 @@ def _recommend_series_continuation_actions(
     book_number = current_book.get("number")
     if not isinstance(book_number, int):
         return []
+    if label.startswith(("Review Series continuity", "Refresh Series continuity")):
+        description = (
+            f"An accepted Book {book_number} Direction and explicit planning "
+            "intent are available. Refresh the Series-owned derived continuity "
+            "context before continuing Book construction; this does not accept "
+            "or change story canon."
+        )
+        authority = AuthorityLevel.DERIVED_ARTIFACT
+    elif label.startswith("Prepare Book"):
+        description = (
+            f"Prepare a noncanonical Working Book request for Book {book_number} "
+            "from this canvas's current Series architecture and source. This "
+            "does not accept or change story canon."
+        )
+        authority = AuthorityLevel.CANDIDATE_GENERATION
+    elif label.startswith("Choose "):
+        description = (
+            "More than one eligible canvas is available. Select the intended "
+            "canvas ID before preparing or inspecting a Working Book."
+        )
+        authority = AuthorityLevel.AUTHORITY_BEARING
+    else:
+        description = (
+            f"Resume or inspect the existing noncanonical Working Book for "
+            f"Book {book_number}. This is read-only and does not accept or "
+            "change story canon."
+        )
+        authority = AuthorityLevel.READ_ONLY
     return [
         WorkflowAction(
             label=label,
             command=command,
-            authority=AuthorityLevel.DERIVED_ARTIFACT,
-            description=(
-                f"An accepted Book {book_number} Direction and explicit planning "
-                "intent are available. Review continuity against accepted history "
-                "before continuing Book construction; this does not accept or "
-                "change story canon."
-            ),
+            authority=authority,
+            description=description,
         )
     ]
 

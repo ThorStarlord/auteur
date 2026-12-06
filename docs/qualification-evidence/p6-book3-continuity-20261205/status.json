@@ -1,0 +1,122 @@
+{
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p6-book3-journey-20261205",
+  "gathered_at": "2026-12-05T21:46:05.480609+00:00",
+  "identity": {
+    "status": "present",
+    "genre": "mystery",
+    "mode": "intimate",
+    "medium": "short_story",
+    "title": "The Spare Key"
+  },
+  "blueprint": {
+    "status": "present",
+    "chapters": 0,
+    "planned_chapters": 1
+  },
+  "structure_diagnostics": {
+    "errors": 0,
+    "warnings": 0,
+    "total": 0
+  },
+  "scenes": {
+    "total": 4,
+    "accepted": 4
+  },
+  "stages": {
+    "identity": {
+      "complete": true,
+      "detail": "The Spare Key"
+    },
+    "structure": {
+      "complete": true,
+      "detail": "0 errors, 0 warnings"
+    },
+    "realization": {
+      "complete": true,
+      "detail": "4 of 4 scenes accepted"
+    },
+    "drafting": {
+      "complete": true,
+      "detail": "2 chapters with content"
+    },
+    "reasoning": {
+      "complete": false,
+      "detail": "not started"
+    },
+    "reconciliation": {
+      "complete": true,
+      "detail": "completed"
+    },
+    "acceptance": {
+      "complete": true,
+      "detail": "2 acceptances"
+    },
+    "assembly": {
+      "complete": true,
+      "detail": "accepted (rev 4)"
+    },
+    "publishing": {
+      "complete": true,
+      "detail": "published (html, epub)"
+    }
+  },
+  "current_stage": "reasoning",
+  "chapters": [
+    {
+      "chapter_id": "01",
+      "expression": "accepted (rev 1)",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "02",
+      "expression": "accepted (rev 4)",
+      "reconciliation": "inspected",
+      "scenes": 2
+    }
+  ],
+  "book": {
+    "expression": "accepted (rev 4)",
+    "manuscript": "exists (book_book_01_v004_accepted.yaml)",
+    "acceptances": 2,
+    "completions": 2,
+    "latest_acceptance": "2026-12-05T21:12:29.513611+00:00",
+    "latest_completion": "2026-12-05T21:12:37.061458+00:00",
+    "accepted": true,
+    "accepted_at": "2026-12-05T21:12:29.511983+00:00",
+    "publication": {
+      "status": "published",
+      "formats": [
+        "html",
+        "epub"
+      ],
+      "created_at": "2026-12-05T21:14:33.848483+00:00"
+    }
+  },
+  "series": {
+    "title": "Rooms in Common",
+    "current_book": {
+      "number": 3,
+      "title": "The Open Shift",
+      "direction": "accepted",
+      "freshness": "fresh",
+      "planning_intent": "present"
+    },
+    "next_action": "Review Series continuity for Book 3",
+    "next_command": "auteur series review C:/Users/Admin/AppData/Local/Temp/auteur-p6-book3-journey-20261205 --book 3"
+  },
+  "reconciliation": {
+    "status": "completed",
+    "inspection": "inspection_202612052",
+    "publication": null,
+    "acceptance": "book_acceptance_ca8bcd6527257c84",
+    "completion": "book_completion_579da08860b26132",
+    "routing": "routing_inspection_2",
+    "plan": "book_application_set"
+  },
+  "lifecycle": {},
+  "commitment": {},
+  "stale": [],
+  "blocks": [],
+  "suggested_command": "auteur series review C:/Users/Admin/AppData/Local/Temp/auteur-p6-book3-journey-20261205 --book 3"
+}
