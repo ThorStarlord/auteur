@@ -121,7 +121,7 @@ def test_compile_novel_romance():
     assert blueprint.tension_waveform.target_curve[3].chapter_index == 25
 
 
-def test_compile_emotional_context_truncates_at_a_complete_word():
+def test_compile_generated_identity_excerpts_are_bounded_at_complete_words():
     identity = StoryIdentity(
         title="The Open Interval",
         core_answer="A public open square leaves its interval uncovered; a later invitation does not provide coverage.",
@@ -138,17 +138,50 @@ def test_compile_emotional_context_truncates_at_a_complete_word():
             target_audience=TargetAudience.ADULT,
         ),
         central_engine=HighLevelCentralEngine(
-            want="Inez wants to understand why an open square and a later invitation are read as one promise despite separate dates.",
-            resistance="The prior offer ended and the resident declined the next interval.",
-            conflict="Inez follows dated evidence without asking for the resident's identity.",
-            stakes="A neighbor may wait for help never offered.",
-            change="Inez accepts the record's limits as sufficient evidence.",
+            want=(
+                "to understand why an open square and a later invitation are read as one promise despite separate dates, "
+                "leaving a neighbor waiting for help never offered."
+            ),
+            resistance=(
+                "The prior offer ended Sunday, but the resident declined the next interval and the later invitation has "
+                "its own date without creating future coverage, consent, or availability."
+            ),
+            conflict=(
+                "Inez follows dated evidence without asking for the resident's identity, while Nessa makes a public "
+                "display legible and Ren checks dates only when asked, leaving future choice open."
+            ),
+            stakes=(
+                "Confusing an open square with future coverage could leave a neighbor waiting for help that was never "
+                "offered; exposing the resident's name or reason would violate privacy and choice."
+            ),
+            change=(
+                "Inez accepts the record's limits as sufficient evidence; Nessa separates covered intervals from later "
+                "invitations; Ren makes verification a shared record practice rather than a standing personal duty."
+            ),
         ),
     )
 
     blueprint = compile_to_blueprint(identity)
 
-    assert "an open square and a later\u2026." in blueprint.emotional_design.per_act_tones[0].tone
+    assert "to understand why an open square and a later invitation are\u2026." in (
+        blueprint.emotional_design.per_act_tones[0].tone
+    )
+
+    assert blueprint.theme.thesis == (
+        "The pursuit of to understand why an open\u2026 leads to Inez follows dated evidence\u2026, "
+        "resulting in Inez accepts the record's\u2026."
+    )
+
+    main_thread = blueprint.story_engine.main_thread
+    generated_claims = (
+        main_thread.want.checkable_claims
+        + main_thread.resistance.checkable_claims
+        + main_thread.conflict.checkable_claims
+        + main_thread.stakes.checkable_claims
+        + main_thread.change.checkable_claims
+    )
+    assert len(generated_claims) == 6
+    assert all(claim.endswith("\u2026") for claim in generated_claims)
 
 
 def test_compile_explicit_length_override():
