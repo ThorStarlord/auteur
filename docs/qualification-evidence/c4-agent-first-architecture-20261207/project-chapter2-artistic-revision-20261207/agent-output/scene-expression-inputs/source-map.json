@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "purpose": "Record exact accepted Chapter prose mapped into Scene Expression owner inputs without modifying source prose.",
+  "authority": "derived_working_evidence",
+  "items": [
+    {
+      "scene_id": "scene_01_01",
+      "chapter_id": "chapter_01",
+      "source_ref": "chapters/01/final.md",
+      "source_sha256": "e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01",
+      "source_authority": "accepted_beginner_chapter_expression",
+      "paragraph_range_inclusive": [
+        1,
+        77
+      ],
+      "paragraph_count": 77,
+      "word_count": 2900,
+      "segment_sha256": "e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01",
+      "input_ref": "agent-output/scene-expression-inputs/chapter_01_scene_01_01.md",
+      "authority": "working_scene_expression_input",
+      "boundary_basis": "accepted one-Scene Chapter 1 outline"
+    },
+    {
+      "scene_id": "scene-02-01",
+      "chapter_id": "chapter_02",
+      "source_ref": "chapters/02/final.md",
+      "source_sha256": "c13cd62eb76ff67c3f527ac7a92720f18e886a14b0b108ecfacdc20aa33316fa",
+      "source_authority": "accepted_beginner_chapter_expression",
+      "paragraph_range_inclusive": [
+        1,
+        47
+      ],
+      "paragraph_count": 47,
+      "word_count": 1070,
+      "segment_sha256": "b6b5ba865c048e2f7bb74de463280752cd5a323f145f4defd31fd770de4b645f",
+      "input_ref": "agent-output/scene-expression-inputs/chapter_02_scene-02-01.md",
+      "authority": "working_scene_expression_input",
+      "boundary_basis": "accepted chapter outline scene order; Chapter 2 split at accepted Scene Plan location transition"
+    },
+    {
+      "scene_id": "scene-02-02",
+      "chapter_id": "chapter_02",
+      "source_ref": "chapters/02/final.md",
+      "source_sha256": "c13cd62eb76ff67c3f527ac7a92720f18e886a14b0b108ecfacdc20aa33316fa",
+      "source_authority": "accepted_beginner_chapter_expression",
+      "paragraph_range_inclusive": [
+        48,
+        140
+      ],
+      "paragraph_count": 93,
+      "word_count": 1865,
+      "segment_sha256": "b91721a2763e4bc1df90bcb784ef7c5d435e7b809ffd74817310a48a91776365",
+      "input_ref": "agent-output/scene-expression-inputs/chapter_02_scene-02-02.md",
+      "authority": "working_scene_expression_input",
+      "boundary_basis": "accepted chapter outline scene order; Chapter 2 split at accepted Scene Plan location transition"
+    }
+  ]
+}

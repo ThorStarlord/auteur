@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter2-artistic-revision-pass2-20261207",
+  "chapter_index": 2,
+  "candidate_id": "chapter-02-c4-chapter2-artistic-revision-pass2-20261207",
+  "source_fingerprint": "1df3c19f6bfbdf562f8902b6d08506196688c1fc805f4a8fb4aeca77affe6a57",
+  "request_id": "chapter-02-c4-chapter2-artistic-revision-pass2-20261207:4bf2c42128724aae",
+  "request_sha256": "4bf2c42128724aaea1638dfb2e464008af52e8c7a90c66c68ed7a5c15be5c3d4",
+  "selected_expression_refs": [
+    "chapters/01/final.md"
+  ],
+  "artistic_goal": "Expand this revision to the requested chapter-length range, aiming around 3,000 words, by deepening existing moments only. Add concrete reactions to rain, paper, bells, rope, and the ledger. Do not add a scene, person, place, causal evidence, culprit, chart key, or decision. Keep the same accepted Chapter plan and all three explanations open. Tighten repetition and carry the brass-weight and unknown motifs forward with changed meaning.",
+  "revision_draft_version": 2,
+  "draft_version": 3,
+  "candidate_sha256": "3e4ab242748b694776f8efd96f30d35c57027c2f384269ceabc275d4c08fc177",
+  "response_sha256": "cee82bdbde66e6a4972161deaafaed2502dd0ee21b84dd545e515d946182339e",
+  "response_file": "c4-chapter2-artistic-revision-pass2-20261207.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

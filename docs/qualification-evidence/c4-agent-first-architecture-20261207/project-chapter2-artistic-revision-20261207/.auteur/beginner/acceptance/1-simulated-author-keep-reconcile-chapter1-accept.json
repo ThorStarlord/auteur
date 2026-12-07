@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 1,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Turn the premise into an active problem: Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.",
+      "tension": null
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01",
+  "chapter_index": 1,
+  "command_id": "simulated-author-keep-reconcile-chapter1-accept",
+  "status": "complete"
+}

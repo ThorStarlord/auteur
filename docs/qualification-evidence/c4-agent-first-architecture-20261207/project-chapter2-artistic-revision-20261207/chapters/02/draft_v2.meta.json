@@ -1,0 +1,14 @@
+{
+  "chapter_index": 2,
+  "draft_version": 2,
+  "status": "working",
+  "candidate_sha256": "ea1d226176a80af172f9615a7210291864a937730f9e13f7440b31fb55215c85",
+  "generation_request_id": "chapter-02-c4-chapter2-artistic-revision-20261207:5b21f2d9cbf3805a",
+  "generation_request_sha256": "5b21f2d9cbf3805a5816b8553797ff14dd45b8fca825a136f35854d712088439",
+  "generation_response_sha256": "53b860e656c731e1c7ec22e83de5f5cbe613c04e7a2079573e0136192fdd4110",
+  "generation_source_fingerprint": "d347607f76ddd98de595926a365279ed489f813ce4277554006055235f5d05eb",
+  "generation_backend": "host-agent",
+  "generation_runtime": "UNAVAILABLE",
+  "generation_model": "UNAVAILABLE",
+  "generation_revision_draft_version": 1
+}

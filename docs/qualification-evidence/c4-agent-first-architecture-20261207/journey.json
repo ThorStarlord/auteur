@@ -106,5 +106,69 @@
     "fresh_process_recovery": "Applied Architecture reopened ready with 12 nodes, 13 links, and 5 phases; the Studio Realization owner reopened ready with the same request-bound proposal. The accepted two-Chapter continuation reopened through status with both prose files marked accepted and the stale Chapter 1 preparation command suppressed.",
     "artifacts": ["story-vision.json", "requests/", "responses/", "agent-output/", "commands/", "harness/"]
   },
-  "claim_ceiling": "This is bounded installed operational evidence for one agent-first Story Vision, working Architecture generation/revision/recovery, a source-linked provisional Story Realization, and actual Chapter 1/2 planning, drafting, accepted prior-text continuity, and explicit Chapter acceptance. It does not demonstrate a reviewable plan-aligned Scene/Chapter Expression chain, a Book Expression or completed/exported Book, selected authorial causal direction, human visual-browser usability, independent creative effectiveness, full M1/M2/M4/M6, L3, or release qualification."
+  "chapter_expression_book_continuation": {
+    "source_commit": "39e3e05efe8698eed606ada43a074ca28bc5366d",
+    "source_branch": "codex/series-book7-20261206",
+    "disposable_project": "project-chapter2-artistic-revision-20261207/",
+    "runtime": "Python 3.12.8 venv console entry `auteur.exe`, with PYTHONPATH pointing to this worktree's src; imported auteur.__file__ resolved inside the worktree.",
+    "accepted_chapter_sources": [
+      {"chapter": 1, "source_ref": "chapters/01/final.md", "sha256": "e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01", "words": 2900},
+      {"chapter": 2, "source_ref": "chapters/02/final.md", "sha256": "c13cd62eb76ff67c3f527ac7a92720f18e886a14b0b108ecfacdc20aa33316fa", "words": 2935}
+    ],
+    "structure_acceptance": {
+      "chapter_01": {"artifact_id": "chapter_01", "revision": 1, "content_hash": "sha256:3eb3bf73e2cbbd448c972265aa69a95ebebb9d8de30f1e412941d7c55464dc67", "lifecycle": "accepted", "health": "valid", "freshness": "fresh"},
+      "chapter_02_plan": {"artifact_id": "chapter_02", "revision": 2, "content_hash": "sha256:d28f105160bfdefd042939414d32b8350202aadf1a6460ace802bd51aba0f53b", "request_sha256": "741436f88a3ff38e3bf8188c6e55b7e4d7e7d427386dbcd07ca33683e319fd64", "lifecycle": "accepted", "health": "valid", "freshness": "fresh"},
+      "scene_realizations": [
+        {"scene_id": "scene_01_01", "revision": 1, "content_hash": "sha256:a4ae86bdad135fa4fb54fa09f2533203b635439d80cda56e13f21c8a14da8324", "lifecycle": "accepted", "health": "valid", "freshness": "fresh", "status": "incomplete"},
+        {"scene_id": "scene-02-01", "revision": 1, "content_hash": "sha256:bb8074f0a3dd61c30070154af719dde4c84e3c2faf96a40ca74e3b0deea63207", "lifecycle": "accepted", "health": "valid", "freshness": "fresh"},
+        {"scene_id": "scene-02-02", "revision": 1, "content_hash": "sha256:7154db6607cc6535475bc9ffb132d088ec1f0102f5d71bfad2c246625e7e7dcf", "lifecycle": "accepted", "health": "valid", "freshness": "fresh"}
+      ],
+      "acceptance_owner": "ArtifactStore with explicit simulated-author identity and rationale; all actions apply only to this disposable copy."
+    },
+    "scene_expression_inputs": {
+      "source_map": "project-chapter2-artistic-revision-20261207/agent-output/scene-expression-inputs/source-map.json",
+      "basis": "Exact accepted Chapter final text partitioned according to the accepted Chapter Scene order. Chapter 2 Scene 2 begins at paragraph 48, 'She went up the narrow stair to the chart room'; Chapter 1 preserves the accepted one-Scene plan.",
+      "scene_expressions": [
+        {"candidate_id": "scene_01_01:prose_v001", "content_hash": "sha256:e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01", "words": 2900, "lifecycle": "accepted", "health": "valid", "freshness": "fresh", "validation_findings": []},
+        {"candidate_id": "scene-02-01:prose_v001", "content_hash": "sha256:b6b5ba865c048e2f7bb74de463280752cd5a323f145f4defd31fd770de4b645f", "words": 1070, "lifecycle": "accepted", "health": "valid", "freshness": "fresh", "validation_findings": []},
+        {"candidate_id": "scene-02-02:prose_v001", "content_hash": "sha256:b91721a2763e4bc1df90bcb784ef7c5d435e7b809ffd74817310a48a91776365", "words": 1865, "lifecycle": "accepted", "health": "valid", "freshness": "fresh", "validation_findings": []}
+      ],
+      "prose_changed": false
+    },
+    "chapter_expressions": [
+      {"artifact_id": "chapter_01:expression_v001", "content_hash": "sha256:c19789f14d50bb0d334708b8d29797f826efe290871e91c5372e3297dc551fb3", "words": 2900, "source_order": ["scene_01_01"], "lifecycle": "accepted", "health": "valid", "freshness": "fresh", "clean_export_matches_accepted_final": true},
+      {"artifact_id": "chapter_02:expression_v001", "content_hash": "sha256:15a0319813c565bc28d923e39a6e4d5e8e3bcf4c7ecb5fee10b56dcf132f1f51", "words": 2935, "source_order": ["scene-02-01", "scene-02-02"], "lifecycle": "accepted", "health": "valid", "freshness": "fresh", "clean_export_matches_accepted_final": true}
+    ],
+    "book_expression": {
+      "artifact_id": "book_01:expression_v001",
+      "title": "The outward reckoning",
+      "chapter_order": ["chapter_01", "chapter_02"],
+      "lifecycle": "proposed",
+      "freshness": "fresh",
+      "accepted_book_record_created": false,
+      "local_export": "project-chapter2-artistic-revision-20261207/agent-output/partial-book-v001.md",
+      "export_sha256": "b3239560cc98154ab8569f11a2c3d0ab87424328cea805027a68ac580cb9d740",
+      "word_count": 5840,
+      "export_matches_exact_accepted_chapters_with_title_and_separator": true,
+      "auteur_markers_remaining": false
+    },
+    "unchanged_authorial_state": {
+      "story_identity_and_blueprint_changed": false,
+      "accepted_chapter_finals_changed": false,
+      "chapter_02_draft_v3_accepted": false,
+      "three_causal_readings_preserved": ["deliberate alteration", "dangerous choice", "mistaken record"]
+    },
+    "implementation_defect": "The first actual Book export contained extra blank lines around structural markers. The BookExpressionStore exporter was repaired at its owning boundary; a regression test failed before the fix and passed after it.",
+    "verification": {
+      "focused_chapter_book_expression_slice": "38 passed, 1 skipped; exit code 0",
+      "original_project_chapter_author_context_bard_slice": "92 passed; exit code 0",
+      "ruff": "passed on changed source and tests",
+      "git_diff_check": "passed",
+      "pytest_environment_note": "Windows pytest printed an atexit PermissionError while cleaning pytest-current after successful exit; test processes returned exit code 0.",
+      "qualification_ceiling": "Focused L1/L2 development evidence only; no L3 regression or release qualification."
+    },
+    "retained_tree_note": "The project tree is committed with disposable author and product artifacts. Its local Beginner workspace command logs contain capability owner tokens and temporary lock files; those paths are excluded from Git. The active local project remains intact.",
+    "claim_ceiling": "This demonstrates an accepted Chapter plan to Scene Realization to accepted Scene Expression to accepted Chapter Expression to fresh proposed two-Chapter Book assembly and exact clean local Markdown export on the current source. It does not establish a complete Book against the project's novel-scale plan, a Chapter review artifact for draft_v3, Book reconciliation/completion, C7, M4/M6, human usability, independent creative effectiveness, full L3, or release qualification."
+  },
+  "claim_ceiling": "This is bounded installed operational evidence for one agent-first Story Vision, working Architecture generation/revision/recovery, a source-linked provisional Story Realization, and actual Chapter 1/2 planning, drafting, accepted prior-text continuity, explicit Chapter acceptance, accepted Scene/Chapter Expression chains, and a fresh proposed partial Book export. It does not establish a complete Book, a Chapter review artifact for draft_v3, Book reconciliation/completion, selected authorial causal direction, human visual-browser usability, independent creative effectiveness, full M1/M2/M4/M6, C7, L3, or release qualification."
 }
