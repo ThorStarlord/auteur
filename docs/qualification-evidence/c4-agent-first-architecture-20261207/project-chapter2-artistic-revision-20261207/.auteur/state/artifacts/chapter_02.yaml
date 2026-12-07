@@ -1,11 +1,11 @@
 artifact_id: chapter_02
 artifact_type: chapter_outline
 schema_version: 1
-revision: 2
+revision: 4
 authority: canonical
 lifecycle: accepted
 review_state: none
-content_hash: sha256:d28f105160bfdefd042939414d32b8350202aadf1a6460ace802bd51aba0f53b
+content_hash: sha256:694290fb024021d40bfabc81b0f6d9a84252b585a8148ca362b18559dadb90d0
 dependencies:
 - artifact_id: story_identity
   artifact_type: story_identity
@@ -68,7 +68,7 @@ dependencies:
 stale_reasons: []
 invalid_reasons: []
 provenance_state: tracked
-accepted_at: '2026-12-07T18:52:45.365602+00:00'
+accepted_at: '2026-12-07T21:30:41.049380+00:00'
 accepted_by: author
-rationale: Explicitly accepted Chapter planning proposal c4-chapter2-refresh-plan-20261207
-  (command simulated-author-reaccept-c4-chapter2-plan-20261207).
+rationale: Explicitly accepted Chapter planning proposal c4-chapter2-plan-refresh-final-20261207
+  (command accept-c4-chapter2-plan-refresh-final-20261207).

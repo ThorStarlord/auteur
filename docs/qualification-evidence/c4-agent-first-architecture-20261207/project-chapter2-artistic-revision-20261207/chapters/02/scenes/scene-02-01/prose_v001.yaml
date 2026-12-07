@@ -1,7 +1,7 @@
 candidate_id: scene-02-01:prose_v001
 artifact_type: expression_scene_prose
 revision: 1
-lifecycle: accepted
+lifecycle: replaced
 authority: canonical
 source_scene:
   artifact_id: scene-02-01

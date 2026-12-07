@@ -1,7 +1,7 @@
 artifact_id: scene-03-02
 artifact_type: scene_realization
 schema_version: 1
-revision: 1
+revision: 2
 authority: canonical
 lifecycle: accepted
 review_state: none
@@ -31,14 +31,15 @@ dependencies:
     id: full
     version: 1
     fields: []
-  projected_hash: sha256:f72a7a507f3606484c112e57e26606165b5451dfeff4156473e7a2f3e4e7bfc4
-  full_content_hash: sha256:f72a7a507f3606484c112e57e26606165b5451dfeff4156473e7a2f3e4e7bfc4
+  projected_hash: sha256:2e4c10c6cb7e445dcc0ed4041b02d6aa6e13784d6688cd83e1f61a8ffe01ad38
+  full_content_hash: sha256:2e4c10c6cb7e445dcc0ed4041b02d6aa6e13784d6688cd83e1f61a8ffe01ad38
   fields: []
-  revision: 2
+  revision: 4
 stale_reasons: []
 invalid_reasons: []
 provenance_state: tracked
 accepted_at: null
 accepted_by: simulated-author
-rationale: Accept the Working Scene projection of the current Chapter 3 plan; all
-  causal readings remain open.
+rationale: Reviewed and re-accepted the unchanged Working Scene projection after the
+  accepted Chapter plan provenance refresh; embedded Scene plan is identical to the
+  current accepted plan.

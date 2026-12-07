@@ -1,0 +1,74 @@
+artifact_id: chapter_05
+artifact_type: chapter_outline
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:2221c2fd71b2d8d2ac94737d2eeec80323472c2186c5d10f9e0c27a7243c6ad6
+dependencies:
+- artifact_id: story_identity
+  artifact_type: story_identity
+  path: story_identity.yaml
+  kind: semantic
+  source: inferred
+  projection:
+    id: story_identity.structural
+    version: 1
+    fields:
+    - genre
+    - emotional_core
+    - target_experience
+    - story_type
+    - central_engine
+    - core_answer
+    - not_this
+    - open_questions
+    - recommendation_mode
+    - best_basis
+    - why_this_is_best
+    - rejected_directions
+    - author_overrides
+    - characters
+    - genre_contract_snapshot
+  projected_hash: sha256:d4d8e9da40721a1ca2e91395bdbbcf4123868e2b3e3b255ef7232a8267066422
+  full_content_hash: sha256:dada872f67ac693fa2bfb29260c874012d5d7727557c7af899c9b625506ce482
+  fields:
+  - genre
+  - emotional_core
+  - target_experience
+  - story_type
+  - central_engine
+  - core_answer
+  - not_this
+  - open_questions
+  - recommendation_mode
+  - best_basis
+  - why_this_is_best
+  - rejected_directions
+  - author_overrides
+  - characters
+  - genre_contract_snapshot
+  revision: 1
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_05
+  projected_hash: sha256:ae8a6610e65f152bc622f8923e5104d5355851669791f7497dd4ae0261748146
+  full_content_hash: sha256:2abfc6fe79ff96d981d95b9b7e8377d622525fde904231244526a65b21c9cafb
+  fields:
+  - chapters.chapter_05
+  revision: null
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-07T22:18:57.197045+00:00'
+accepted_by: author
+rationale: Explicitly accepted Chapter planning proposal c4-chapter5-plan-20261207
+  (command c4-simulated-author-accept-chapter5-plan-20261207).

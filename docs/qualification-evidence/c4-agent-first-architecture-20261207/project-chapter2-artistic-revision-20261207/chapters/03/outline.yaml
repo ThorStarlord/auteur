@@ -96,10 +96,10 @@ thematic_reinforcement: A record can narrow what is known, but people still bear
 conflict_report: null
 source_provenance:
   kind: accepted_prior_chapter_context
-  plan_command_id: c4-chapter3-plan-refresh-20261207
-  request_id: chapter-03-plan-c4-chapter3-plan-refresh-20261207:f2457f3a89a88abd
-  request_sha256: f2457f3a89a88abdf5b44db1751c310031f733a398b76eab9432c06033bed322
-  source_fingerprint: 339751f5343ea585304fa6bc0c3c133029e6c9b679a781ebef45915407581df3
+  plan_command_id: c4-chapter3-plan-refresh-final-20261207
+  request_id: chapter-03-plan-c4-chapter3-plan-refresh-final-20261207:6d70da637c91e864
+  request_sha256: 6d70da637c91e8641b99a58ea8b98d50f3bb64699c9b0713488eede2347287ab
+  source_fingerprint: 6d912499af3de29e45dc1435cde42b4b869a1cbf5865e5d2d715bc84d7b043a8
   accepted_chapter_refs:
   - chapters/01/final.md
   - chapters/02/final.md

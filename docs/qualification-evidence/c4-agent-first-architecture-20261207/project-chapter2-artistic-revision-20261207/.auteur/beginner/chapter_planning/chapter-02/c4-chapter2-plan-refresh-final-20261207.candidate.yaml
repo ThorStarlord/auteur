@@ -1,0 +1,69 @@
+scope: chapter
+chapter_index: 2
+chapter_summary: Lysa receives an independent reading before the ferry's next bell.
+  It gives her a new observation but cannot distinguish deliberate alteration, a dangerous
+  choice, or a mistaken record. She commits to tracing how the chart and ledger were
+  made and compared before naming a cause or a culprit.
+scenes:
+- scene_id: scene-02-01
+  pov_character: Lysa
+  location: harbor quay
+  summary: A runner returns from the outer post with a wind reading taken without
+    seeing either sheet. The reading differs from what Lysa can see at the quay, but
+    its time and reference do not align cleanly with the chart's unlabeled mark or
+    the ledger copy.
+  key_events:
+  - The ferry remains on the one-bell hold the master agreed to.
+  - Lysa records the reading before comparing it with either chart.
+  - The independent observation narrows the question without deciding which record
+    is reliable.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: The deadline sharpens while the evidence remains unsettled.
+- scene_id: scene-02-02
+  pov_character: Lysa
+  location: chart room
+  summary: Lysa aligns the new reading with the chart and ledger, then tests what
+    the marks can actually establish. Their time references do not share a clear key.
+    The ledger keeper can describe how the copy was carried forward but cannot identify
+    who made the disputed mark or what it meant.
+  key_events:
+  - A second comparison still permits a deliberate mark, a pressured choice, or a
+    recording error.
+  - Lysa asks for the record's source and handling history instead of accusing a person.
+  - Before the next bell, Lysa commits to tracing the chart's provenance and making
+    the uncertainty explicit to the ferry master.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: Resolve to investigate without claiming more than the records show.
+arc_pushes:
+- Lysa turns a public warning into a disciplined search for the record's source.
+contract_compliance:
+- rule: Clue logic must support the eventual mystery resolution.
+  how_honored: The new reading is dated and recorded as independent evidence, but
+    does not settle its relation to the chart.
+- rule: The final revelation remains one of several reasonable readings until later
+    evidence earns a choice.
+  how_honored: This Chapter preserves all three causal explanations and introduces
+    no identified culprit.
+expected_elements_touched:
+- Independent corroboration
+- Provenance of the disputed record
+forbidden_tropes_avoided:
+- A coincidental reading that conclusively solves the mystery
+estimated_chapter_tension: 6
+thematic_reinforcement: Taking responsibility for a warning does not make a record
+  certain.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter2-plan-refresh-final-20261207
+  request_id: chapter-02-plan-c4-chapter2-plan-refresh-final-20261207:e8a8b80fa887a154
+  request_sha256: e8a8b80fa887a1549fba83c78d9b8479d4e83ba11a3244a92875b5dde0abd4c6
+  source_fingerprint: 723ec48fd9b1cb0845a03ca5c6203174729858a84eeabb84b23b924c58a87261
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md

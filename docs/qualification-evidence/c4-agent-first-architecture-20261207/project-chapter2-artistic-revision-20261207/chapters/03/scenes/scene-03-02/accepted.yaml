@@ -1,11 +1,11 @@
-candidate_id: scene-03-02:prose_v001
+candidate_id: scene-03-02:prose_v002
 artifact_type: expression_scene_prose
-revision: 1
+revision: 2
 lifecycle: accepted
 authority: canonical
 source_scene:
   artifact_id: scene-03-02
-  revision: 1
+  revision: 2
   content_hash: sha256:aefca629d2391882afacedea0bcbfdc56aa541aeeb4f84b1ee32272e08155bfe
   path: chapters\03\scenes\scene-03-02.yaml
 transformation:
@@ -26,10 +26,10 @@ expression_constraints:
   target_effect: Preserve the accepted Chapter text and unresolved causal readings.
   content_boundaries: []
 content_hash: sha256:a01883836414b64fb876171da46c06b1c3ed5000c0ade3f5feac7b3797cacb3c
-generated_at: '2026-12-07T20:56:12.890592+00:00'
-accepted_at: '2026-12-07T20:56:13.955376+00:00'
+generated_at: '2026-12-07T21:55:41.595820+00:00'
+accepted_at: '2026-12-07T21:55:41.846911+00:00'
 accepted_by: simulated-author
-accepted_revision: 1
+accepted_revision: 2
 validation_findings: []
 review_state: none
 metadata_revision: 1

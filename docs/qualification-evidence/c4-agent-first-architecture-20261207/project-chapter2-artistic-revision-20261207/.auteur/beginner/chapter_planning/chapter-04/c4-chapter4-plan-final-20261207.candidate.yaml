@@ -1,0 +1,104 @@
+scope: chapter
+chapter_index: 4
+chapter_summary: Lysa follows the missing scale reference through a separate index
+  and finds a record for a key kept apart from the chart papers, but no key, handler,
+  or link to the pale line. She reports that narrower record trail without deciding
+  whether the mark was deliberate, a safety choice, or a mistake, while the ferry
+  master sets a firm limit on further delay.
+scenes:
+- scene_id: scene-04-01
+  pov_character: Lysa
+  location: harbor records office
+  summary: Lysa and the ledger keeper follow the earlier sheet's receipt dates into
+    the older index. They find a separate scale-key entry filed apart from the chart
+    papers, but it names no recipient and does not say that the key explained the
+    pale line.
+  key_events:
+  - The keeper checks the older index against the receipt dates without treating adjacent
+    entries as a transfer record.
+  - Lysa copies the scale-key entry and its filing reference exactly, leaving the
+    handler and purpose blank.
+  character_state_changes:
+  - character: Lysa
+    field: investigation
+    before: the missing scale reference has no recorded location
+    after: a separate scale-key record supplies a bounded place to search, while its
+      connection to the chart remains unproved
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: A narrow lead appears without resolving the record.
+- scene_id: scene-04-02
+  pov_character: Lysa
+  location: chart room
+  summary: Lysa and the keeper check the indexed storage reference and the chart papers.
+    The key is not with the surviving sheets, and the index cannot establish whether
+    it was used, separated, or misfiled.
+  key_events:
+  - Lysa records that the key is absent from the chart file rather than claiming it
+    was removed.
+  - She asks the keeper to check the next older volume for a transfer entry before
+    the ferry's next bell.
+  - The three readings?deliberate alteration, a safety choice, and a recording mistake?remain
+    consistent with the incomplete record.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: The available record narrows the search but sharpens the deadline.
+- scene_id: scene-04-03
+  pov_character: Lysa
+  location: ferry gangplank
+  summary: Before the next bell, Lysa tells the master that the index locates a separate
+    key record but does not connect it to the chart line. The master agrees to hold
+    the ferry only until the coming bell, after which he will decide with the evidence
+    then available.
+  key_events:
+  - Lysa separates what the index records from what it cannot establish about safety
+    or authorship.
+  - The master states the next bell as the limit of the current delay and makes the
+    limit clear to the waiting passengers.
+  - Lysa accepts responsibility for reporting the result of the bounded search without
+    making the sailing decision for the master.
+  character_state_changes:
+  - character: Lysa
+    field: public_responsibility
+    before: the master has granted another interval without a fixed next decision
+    after: she has agreed to report by a named bell while leaving the sailing decision
+      with the master
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: The evidence remains incomplete as public patience runs short.
+arc_pushes:
+- Lysa turns the absent scale reference into a bounded search through the separate
+  index.
+- She takes public responsibility for reporting a narrower provenance trail without
+  converting it into a verdict.
+contract_compliance:
+- rule: Mystery evidence must support a later earned explanation.
+  how_honored: The separate key record creates a traceable lead, while its missing
+    handler and unproved relation to the pale line keep all three causal readings
+    open.
+- rule: The record must not be presented as a safety verdict.
+  how_honored: Lysa reports the index and the absence of the key without calling the
+    chart safe or dangerous.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- No culprit is identified from the separate index entry.
+- No interpretation of the chart line is asserted as established fact.
+estimated_chapter_tension: 6
+thematic_reinforcement: Seeking a fuller record costs time to people who must decide
+  before certainty arrives.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter4-plan-final-20261207
+  request_id: chapter-04-plan-c4-chapter4-plan-final-20261207:6e6cb026cdb24cfe
+  request_sha256: 6e6cb026cdb24cfed7dcf9bed77bcedcf029d0366b9a58eadce366c20d84a66a
+  source_fingerprint: e6b2c3720bc3cd760fee6e742a53a8d8aa0a83b7159ff4c7025e59fff61faf77
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md

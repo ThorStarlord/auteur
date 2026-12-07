@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter4-revision-4-20261207",
+  "chapter_index": 4,
+  "candidate_id": "chapter-04-c4-chapter4-revision-4-20261207",
+  "source_fingerprint": "a9d0c26add1734b3d48b7a3cf1a8613492d3985bfdf47fa67519f60cdcb2c698",
+  "request_id": "chapter-04-c4-chapter4-revision-4-20261207:ec8004eac6d74508",
+  "request_sha256": "ec8004eac6d745088f3b2e231bb4f9489eb2e8bb7a9a0ac7b28466991b329fab",
+  "artistic_goal": "Preserve the current prose and established facts while aligning the three scene locations with the accepted outline: begin in the harbor records office for the older-index search; clearly move to the chart room to check the indexed storage reference and chart papers; then clearly move to the ferry gangplank for Lysa?s report before the bell. Do not add a scene, identify a culprit, decide whether the chart is safe, or resolve the three causal readings. Keep the ledger keeper he/him and retain readable quotation marks.",
+  "revision_draft_version": 4,
+  "draft_version": 5,
+  "candidate_sha256": "478871de68ac032a10c2b9b19dea9d32d2acb7a47a3cb52e7c36cd6840bb19e1",
+  "response_sha256": "79792d1d2df6b8d2771dce741944713e78789b535c47c3c8a17ba2f6da6f6f1f",
+  "response_file": "c4-chapter4-revision-4-20261207.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

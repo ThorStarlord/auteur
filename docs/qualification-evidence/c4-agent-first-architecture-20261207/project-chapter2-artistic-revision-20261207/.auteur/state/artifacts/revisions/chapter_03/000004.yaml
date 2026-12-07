@@ -1,0 +1,74 @@
+artifact_id: chapter_03
+artifact_type: chapter_outline
+schema_version: 1
+revision: 4
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:2e4c10c6cb7e445dcc0ed4041b02d6aa6e13784d6688cd83e1f61a8ffe01ad38
+dependencies:
+- artifact_id: story_identity
+  artifact_type: story_identity
+  path: story_identity.yaml
+  kind: semantic
+  source: inferred
+  projection:
+    id: story_identity.structural
+    version: 1
+    fields:
+    - genre
+    - emotional_core
+    - target_experience
+    - story_type
+    - central_engine
+    - core_answer
+    - not_this
+    - open_questions
+    - recommendation_mode
+    - best_basis
+    - why_this_is_best
+    - rejected_directions
+    - author_overrides
+    - characters
+    - genre_contract_snapshot
+  projected_hash: sha256:d4d8e9da40721a1ca2e91395bdbbcf4123868e2b3e3b255ef7232a8267066422
+  full_content_hash: sha256:dada872f67ac693fa2bfb29260c874012d5d7727557c7af899c9b625506ce482
+  fields:
+  - genre
+  - emotional_core
+  - target_experience
+  - story_type
+  - central_engine
+  - core_answer
+  - not_this
+  - open_questions
+  - recommendation_mode
+  - best_basis
+  - why_this_is_best
+  - rejected_directions
+  - author_overrides
+  - characters
+  - genre_contract_snapshot
+  revision: 1
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_03
+  projected_hash: sha256:416897f7efc2ed487f5f7c4aead83a6ca81ed016760e7e767488df7f99b65059
+  full_content_hash: sha256:2abfc6fe79ff96d981d95b9b7e8377d622525fde904231244526a65b21c9cafb
+  fields:
+  - chapters.chapter_03
+  revision: null
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-07T21:30:53.547815+00:00'
+accepted_by: author
+rationale: Explicitly accepted Chapter planning proposal c4-chapter3-plan-refresh-final-20261207
+  (command accept-c4-chapter3-plan-refresh-final-20261207).

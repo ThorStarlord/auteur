@@ -1,0 +1,40 @@
+id: scene_05_02
+chapter_id: chapter_05
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ scene-05-02\ncanonical_scene_id: scene_05_02\naccepted_plan_path: chapters/05/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_05\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:2221c2fd71b2d8d2ac94737d2eeec80323472c2186c5d10f9e0c27a7243c6ad6\nplan_request_id:\
+  \ chapter-05-plan-c4-chapter5-plan-20261207:7cdf72e98fe6f150\nplan_request_sha256:\
+  \ 7cdf72e98fe6f150b3cbb6629d55dba4dc4eaee3aca79dcccab6c18ccc9f7001\nscene_plan:\n\
+  \  scene_id: scene-05-02\n  pov_character: Lysa\n  location: chart room\n  summary:\
+  \ Lysa checks the two dates against the earlier sheet, later copy, and measurement\n\
+  \    slip, keeping each source distinct. The comparison cannot show whether the\
+  \ entry\n    was corrected, separately filed, or misread, so she prepares a bounded\
+  \ account\n    for the master.\n  key_events:\n  - Lysa compares only the recorded\
+  \ dates and references; she draws no transfer line\n    between them.\n  - The keeper\
+  \ confirms that the older register does not explain what its date measures.\n  -\
+  \ Lysa leaves the handler, the key?s use, and its relation to the pale line unresolved.\n\
+  \  character_state_changes: []\n  arc_advancements: []\n  estimated_tension: 6\n\
+  \  emotional_tone: Careful comparison preserves uncertainty while time narrows.\n\
+  projection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

@@ -1,7 +1,7 @@
 artifact_id: scene-02-02
 artifact_type: scene_realization
 schema_version: 1
-revision: 1
+revision: 2
 authority: canonical
 lifecycle: accepted
 review_state: none
@@ -31,14 +31,15 @@ dependencies:
     id: full
     version: 1
     fields: []
-  projected_hash: sha256:d28f105160bfdefd042939414d32b8350202aadf1a6460ace802bd51aba0f53b
-  full_content_hash: sha256:d28f105160bfdefd042939414d32b8350202aadf1a6460ace802bd51aba0f53b
+  projected_hash: sha256:694290fb024021d40bfabc81b0f6d9a84252b585a8148ca362b18559dadb90d0
+  full_content_hash: sha256:694290fb024021d40bfabc81b0f6d9a84252b585a8148ca362b18559dadb90d0
   fields: []
-  revision: 2
+  revision: 4
 stale_reasons: []
 invalid_reasons: []
 provenance_state: tracked
-accepted_at: '2026-12-07T19:32:15.423243+00:00'
+accepted_at: null
 accepted_by: simulated-author
-rationale: Accept the Working projection of the current accepted Chapter 2 Scene Plan
-  for the existing accepted prose section from the chart-room return onward.
+rationale: Reviewed and re-accepted the unchanged Working Scene projection after the
+  accepted Chapter plan provenance refresh; embedded Scene plan is identical to the
+  current accepted plan.

@@ -1,0 +1,107 @@
+scope: chapter
+chapter_index: 5
+chapter_summary: A second harbor register dates the separate scale-key reference earlier
+  than the index does. Lysa records the conflicting sources without connecting either
+  date to a chart transfer; the ferry master allows one final bounded interval to
+  compare them, leaving the sailing decision and all three causal readings open.
+scenes:
+- scene_id: scene-05-01
+  pov_character: Lysa
+  location: harbor records office
+  summary: Lysa and the ledger keeper check the next older register against the separate
+    scale-key entry. A matching reference appears with a date before the earlier sheet
+    returned, in conflict with the later date in the index, but the register does
+    not describe a transfer or name a handler.
+  key_events:
+  - The keeper locates the same scale-key reference in a different harbor register.
+  - Lysa records the older date and the index date in separate columns with their
+    source pages.
+  - The register gives no recipient, chart number, or movement connecting the key
+    to either sheet.
+  character_state_changes:
+  - character: Lysa
+    field: investigation
+    before: the separate key entry has one date in the index and no known handler
+    after: a second register gives a conflicting date for the same reference, without
+      recording a transfer
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: A second record changes the chronology but not the explanation.
+- scene_id: scene-05-02
+  pov_character: Lysa
+  location: chart room
+  summary: Lysa checks the two dates against the earlier sheet, later copy, and measurement
+    slip, keeping each source distinct. The comparison cannot show whether the entry
+    was corrected, separately filed, or misread, so she prepares a bounded account
+    for the master.
+  key_events:
+  - Lysa compares only the recorded dates and references; she draws no transfer line
+    between them.
+  - The keeper confirms that the older register does not explain what its date measures.
+  - Lysa leaves the handler, the key?s use, and its relation to the pale line unresolved.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: Careful comparison preserves uncertainty while time narrows.
+- scene_id: scene-05-03
+  pov_character: Lysa
+  location: ferry gangplank
+  summary: Before the coming bell, Lysa reports the conflicting dates and their limits
+    to the master. He grants one final interval to compare the source records, then
+    will decide with the evidence available; he makes no finding about the chart?s
+    safety.
+  key_events:
+  - Lysa reports both dates with their source references and states that neither records
+    a transfer.
+  - The master permits one final bounded interval because the second register gives
+    a new record to compare.
+  - The master keeps the sailing decision and names the next bell as the limit; Lysa
+    commits to return with the comparison.
+  character_state_changes:
+  - character: Lysa
+    field: public_responsibility
+    before: the master will decide at the coming bell unless a record gives reason
+      for more time
+    after: she has reported a conflicting record and accepted responsibility for one
+      final source comparison before the next bell
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: A bounded reprieve makes the next report consequential.
+arc_pushes:
+- Lysa moves from tracing one index entry to comparing conflicting source dates before
+  committing to a final bounded search.
+- She accepts public responsibility for the comparison without declaring a cause or
+  safety verdict.
+contract_compliance:
+- rule: Mystery evidence must support an earned explanation.
+  how_honored: The second date changes the live chronology but gives no transfer,
+    recipient, or link to the chart; deliberate alteration, a safety choice, and a
+    recording mistake remain possible.
+- rule: The record must not be presented as a safety verdict.
+  how_honored: Lysa reports what each register records and explicitly leaves the chart?s
+    safety and the sailing decision to the master.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- No culprit is inferred from the conflicting dates.
+- No chart mechanism or safety outcome is invented.
+- No causal reading is selected as established fact.
+estimated_chapter_tension: 6
+thematic_reinforcement: A fuller record buys time but makes those waiting for a decision
+  bear another interval of uncertainty.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter5-plan-20261207
+  request_id: chapter-05-plan-c4-chapter5-plan-20261207:7cdf72e98fe6f150
+  request_sha256: 7cdf72e98fe6f150b3cbb6629d55dba4dc4eaee3aca79dcccab6c18ccc9f7001
+  source_fingerprint: 49411500a4b4634ed3f2144996937823278e521a91b05ef6c1ca9a2d3558bdaa
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md

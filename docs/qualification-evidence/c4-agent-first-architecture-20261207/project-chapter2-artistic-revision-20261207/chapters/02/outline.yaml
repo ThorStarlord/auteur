@@ -59,10 +59,10 @@ thematic_reinforcement: Taking responsibility for a warning does not make a reco
 conflict_report: null
 source_provenance:
   kind: accepted_prior_chapter_context
-  plan_command_id: c4-chapter2-refresh-plan-20261207
-  request_id: chapter-02-plan-c4-chapter2-refresh-plan-20261207:741436f88a3ff38e
-  request_sha256: 741436f88a3ff38e3bf8188c6e55b7e4d7e7d427386dbcd07ca33683e319fd64
-  source_fingerprint: ac0a38e7636448caceb15b39117401b167bcae74e2dc697fb7bee8b659f5a670
+  plan_command_id: c4-chapter2-plan-refresh-final-20261207
+  request_id: chapter-02-plan-c4-chapter2-plan-refresh-final-20261207:e8a8b80fa887a154
+  request_sha256: e8a8b80fa887a1549fba83c78d9b8479d4e83ba11a3244a92875b5dde0abd4c6
+  source_fingerprint: 723ec48fd9b1cb0845a03ca5c6203174729858a84eeabb84b23b924c58a87261
   accepted_chapter_refs:
   - chapters/01/final.md
   accepted_expression_refs:

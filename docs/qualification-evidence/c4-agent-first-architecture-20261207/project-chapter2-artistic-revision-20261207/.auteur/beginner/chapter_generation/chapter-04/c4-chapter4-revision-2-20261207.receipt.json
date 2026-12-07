@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter4-revision-2-20261207",
+  "chapter_index": 4,
+  "candidate_id": "chapter-04-c4-chapter4-revision-2-20261207",
+  "source_fingerprint": "4143e67b37217372315f94ba6f20db96add06a1930e0fe706c022149cbf4dfb6",
+  "request_id": "chapter-04-c4-chapter4-revision-2-20261207:b654b3231b0c910b",
+  "request_sha256": "b654b3231b0c910b3d27662ee4e65024b5848a448ee2be2cd51c339031ea792d",
+  "artistic_goal": "Preserve the accepted three-Scene outline and all three unresolved readings by explicitly naming deliberate alteration, a safety choice, and a recording mistake. Maintain he/him for the established ledger keeper. Remove any anachronistic camera reference. Keep the draft within the requested length.",
+  "revision_draft_version": 2,
+  "draft_version": 3,
+  "candidate_sha256": "c3f07e293505c61d5cbbb2d81c51dea560dbcddb87ce6d1b00abbf444b5cbfa6",
+  "response_sha256": "07d1f6f14c771d59b0929400c53f501d342682a3089ab9c2416f77f4b6b56099",
+  "response_file": "c4-chapter4-revision-2-20261207.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

@@ -1,0 +1,59 @@
+artifact_id: chapter_04:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_04
+  revision: 1
+  content_hash: sha256:5a83da089066028d2935a757e14247b2858dab438740f995b06432e33d777415
+source_scenes:
+- scene_id: scene-04-01
+  expression_candidate_id: scene-04-01:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:478da9bfb726ed40a8f3714e82e1fd1b8b2b9d4020083735fbcafa1570c6c77f
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:587430bdbba127073576da5ad5431208856fae5c43f68dcaee3d252536f57bbc
+  freshness: fresh
+  review_state: none
+- scene_id: scene-04-02
+  expression_candidate_id: scene-04-02:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:e504dfb21b4091faf902c0ab24f7d3d3f7e537fa7efd51beb68ea4c7598f06d5
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:6327684c4b769e89d44c80cc4263d16ae57862e05f2937ea7d877e4efda6b451
+  freshness: fresh
+  review_state: none
+- scene_id: scene-04-03
+  expression_candidate_id: scene-04-03:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:08f336f8cd657a7297c00a1ff5bc827c0b6eb6e31095a8e02b7d878f225e6c60
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:5ba477c969974eca1102470309a3b0d6092c8adbb8e2f3ae94c25c46848ff882
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- scene-04-01
+- scene-04-02
+- scene-04-03
+section_map:
+- section_id: scene-04-01
+  kind: scene
+  expression_revision: 1
+- section_id: scene-04-02
+  kind: scene
+  expression_revision: 1
+- section_id: scene-04-03
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:ac2445b979819d2cfcc848ad88af24942b2000077a344e15277a94aba6957c25
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-07T21:57:20.390854+00:00'
+accepted_by: simulated-author
