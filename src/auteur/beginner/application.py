@@ -802,7 +802,11 @@ class BeginnerWorkspaceApplication:
             raise BeginnerWorkspaceError(
                 "architecture analysis is stale; reanalyze the premise before continuing"
             )
-        basis = discovery_basis_fingerprint(analysis, session.working_composition)
+        basis = discovery_basis_fingerprint(
+            analysis,
+            session.working_composition,
+            session.guidance_genre,
+        )
         operation_payload = {
             "operation": "continue_from_architecture",
             "premise_fingerprint": premise_fingerprint(session.premise),
@@ -838,6 +842,7 @@ class BeginnerWorkspaceApplication:
             recommendation = self.discovery_recommender.recommend(
                 premise=session.premise,
                 analysis=analysis,
+                guidance_genre=session.guidance_genre,
             )
             recommendation = recommendation.model_copy(
                 update={"source_basis_fingerprint": basis}
@@ -2367,6 +2372,7 @@ class BeginnerWorkspaceApplication:
         current_discovery_basis = discovery_basis_fingerprint(
             analysis,
             session.working_composition,
+            session.guidance_genre,
         )
         if recommendation.source_basis_fingerprint != current_discovery_basis:
             raise BeginnerWorkspaceError(

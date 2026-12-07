@@ -209,6 +209,7 @@ def test_default_curated_discovery_with_no_dimensions_can_promote_identity(tmp_p
         assert projection["mapping_preview"] is not None
         assert projection["mapping_preview"]["ready_to_accept"] is True
         assert projection["mapping_preview"]["candidate_identity"]["title"] == direction["title"]
+        assert projection["mapping_preview"]["candidate_identity"]["story_type"]["genre"] == "mystery"
 
         projection = command_json(server, workspace_id, "accept-identity", projection, {})
 
