@@ -1,0 +1,88 @@
+{
+  "record_type": "installed_product_smoke",
+  "recorded_at": "2026-12-06",
+  "repository": "ThorStarlord/auteur",
+  "source": {
+    "workspace_root": "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206",
+    "git_common_dir": "H:/GithubRepositories/auteur/.git",
+    "branch": "codex/series-book7-20261206",
+    "base_sha": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "source_sha": "dae6a46b2a06c75f9a7f54dc9d7f8ba959c9774b",
+    "wheel": {
+      "filename": "auteur-1.0.0-py3-none-any.whl",
+      "sha256": "efc2c679d140c5f8623ff8f9b84be02943121916f9efba5d7967e24a5964e043",
+      "import_path": "venv/Lib/site-packages/auteur/__init__.py"
+    }
+  },
+  "runtime": {
+    "python": "3.14.3",
+    "platform": "Windows x64",
+    "installation": "fresh disposable venv; declared runtime dependencies installed"
+  },
+  "project": {
+    "seed": "docs/qualification-evidence/m1-core-journey-20261205/current-head-reentry-20261206/project",
+    "seed_record": "docs/qualification-evidence/m1-core-journey-20261205/current-head-reentry-20261206/result.json",
+    "disposable_copy": true,
+    "preexisting_user_project": false,
+    "title": "The Wrong Wind",
+    "accepted_book_title": "A Mark in the Wind",
+    "initial_book_status": "accepted (rev 2)",
+    "reconciliation": "completed",
+    "publication_before_smoke": "published (HTML and EPUB)"
+  },
+  "commands": [
+    {
+      "command": "auteur status --project <copy> --json",
+      "exit_code": 0,
+      "result": "accepted (rev 2); reconciliation completed; publication published"
+    },
+    {
+      "command": "auteur workflow next --json <copy>",
+      "exit_code": 0,
+      "current_stage": null,
+      "action": "All stages complete"
+    },
+    {
+      "command": "auteur publish --project <copy> --format html,epub --output-dir <copy>/exports-installed-run3",
+      "exit_code": 0,
+      "result": "Published A Mark in the Wind"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "exports-installed-run3/book.html",
+      "bytes": 6586,
+      "sha256": "0a8e946e85868c0049d92d7c272a77153ed1d4e0453c82f3cfd30681f92c1ab7"
+    },
+    {
+      "path": "exports-installed-run3/book.epub",
+      "bytes": 8404,
+      "sha256": "4cefbc71fb66f8468fbea4a122b8f1b2d14e3a1d8a7662c36638e37113177195"
+    }
+  ],
+  "integrity": {
+    "existing_narrative_files_before": 53,
+    "existing_narrative_files_after": 53,
+    "unchanged": true,
+    "excluded_noncanonical_paths": [
+      ".auteur/publishing/**",
+      "exports-current-head/**",
+      "exports-installed-run3/**"
+    ]
+  },
+  "failure_and_repair": {
+    "initial_source_sha": "3bc9fe7148e8226d69e3edc66fcdc6b484913ab5",
+    "initial_workflow_action": "Draft first chapter",
+    "owning_defect": "workflow stage detection counted only legacy draft_v*.md files and missed accepted Chapter Expressions",
+    "repair_source_sha": "dae6a46b2a06c75f9a7f54dc9d7f8ba959c9774b",
+    "regression_test_red_before_repair": true
+  },
+  "focused_validation": {
+    "command": "python -m pytest -o addopts= tests/test_workflow_rules.py tests/test_workflow_engine.py tests/test_workflow_cli.py tests/test_book_acceptance_smoke.py -q",
+    "result": "77 passed, 1 existing Pydantic warning",
+    "ruff": "passed on src/auteur/workflow/rules.py and tests/test_book_acceptance_smoke.py",
+    "git_diff_check": "passed",
+    "windows_pytest_atexit": "pytest exited 0; shared pytest-current cleanup printed PermissionError afterward"
+  },
+  "claim_limit": "One installed-wheel status, workflow, and local export smoke against a retained accepted short-story project. Not installed-artifact qualification, the full supported path on the installed wheel, full regression, human usability, M1 completion, M6 completion, or release qualification."
+}
