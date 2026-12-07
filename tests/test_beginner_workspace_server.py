@@ -220,6 +220,92 @@ def test_default_curated_discovery_with_no_dimensions_can_promote_identity(tmp_p
         assert (tmp_path / "story_identity.yaml").exists()
 
 
+def test_default_server_carries_accepted_structure_into_chapter_scene_plan(tmp_path):
+    premise = (
+        "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered "
+        "and who changed it. I want the truth to matter, but I am not sure whether the story is about "
+        "a culprit, a dangerous choice, or a mistaken record."
+    )
+    structure_choices = {
+        "structure.investigation-disruption": "Forward progress with setbacks",
+        "structure.clue-distribution": "Even clue distribution",
+        "structure.final-revelation": "Solution is one of several reasonable readings",
+    }
+    with running_default_server(tmp_path) as server:
+        _, projection = post_json(
+            server,
+            "/api/beginner/workspaces",
+            {
+                **create_payload("create-structure-continuation", "workspace-structure-continuation"),
+                "premise": premise,
+            },
+        )
+        workspace_id = projection["workspace"]["workspace_id"]
+        projection = command_json(server, workspace_id, "continue-architecture", projection, {})
+        direction = projection["discovery"]["directions"][1]
+        projection = command_json(
+            server,
+            workspace_id,
+            "select-direction",
+            projection,
+            {"direction_id": direction["direction_id"]},
+        )
+        projection = command_json(server, workspace_id, "accept-direction", projection, {})
+        projection = command_json(server, workspace_id, "accept-identity", projection, {})
+        assert projection["identity_candidate"]["story_type"]["genre"] == "mystery"
+
+        while not projection["navigator"][2]["review_available"]:
+            card = projection["decision_card"]
+            option = structure_choices[card["card_id"]]
+            projection = command_json(
+                server,
+                workspace_id,
+                "select",
+                projection,
+                {"card_id": card["card_id"], "option": option},
+            )
+            projection = command_json(
+                server,
+                workspace_id,
+                "continue",
+                projection,
+                {"card_id": card["card_id"]},
+            )
+
+        projection = command_json(
+            server,
+            workspace_id,
+            "open-review",
+            projection,
+            {"stage": "story_structure"},
+        )
+        projection = command_json(server, workspace_id, "accept-structure", projection, {})
+        assert "whole_story_structure" in {
+            reference["milestone_id"] for reference in projection["canonical_refs"]
+        }
+
+        projection = command_json(server, workspace_id, "propose-outline", projection, {})
+        constraints = projection["continuation"]["outline_proposal"]["structure_constraints"]
+        assert all(value in " ".join(constraints) for value in structure_choices.values())
+
+        projection = command_json(server, workspace_id, "accept-outline", projection, {})
+        projection = command_json(server, workspace_id, "propose-chapter-plan", projection, {})
+        projection = command_json(server, workspace_id, "accept-chapter-plan", projection, {})
+        projection = command_json(server, workspace_id, "propose-scene-plans", projection, {})
+        scene_constraints = projection["continuation"]["scene_plans"][0]["continuity_constraints"]
+        assert all(value in " ".join(scene_constraints) for value in structure_choices.values())
+        projection = command_json(server, workspace_id, "accept-scene-plans", projection, {})
+
+        from auteur.beginner.continuation import ContinuationState
+        from auteur.beginner.drafting import _outline_from_continuation
+
+        draft_outline = _outline_from_continuation(
+            ContinuationState.model_validate(projection["continuation"])
+        )
+        draft_constraints = draft_outline["scenes"][0]["continuity_constraints"]
+        assert all(value in " ".join(draft_constraints) for value in structure_choices.values())
+
+
 def test_http_projection_exposes_composed_decision_and_inspector_views(tmp_path):
     with running_server(tmp_path) as server:
         _, created = create_degraded_workspace(server)

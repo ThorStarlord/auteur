@@ -13,3 +13,4 @@ def test_browser_exposes_story_development_continuation_surface() -> None:
     assert "prepare-draft-handoff" in app
     assert "Auteur can handle the planning machinery for you." in html
     assert "step-by-step control" in html
+    assert "Accepted Structure choices" in app

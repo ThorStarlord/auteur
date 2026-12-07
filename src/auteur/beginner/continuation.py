@@ -32,6 +32,7 @@ class OutlineProposal(BaseModel):
     title: str = Field(min_length=1)
     source_refs: tuple[str, ...] = Field(min_length=1)
     source_fingerprint: str = ""
+    structure_constraints: tuple[str, ...] = ()
     chapters: tuple[OutlineChapter, ...]
 
 
