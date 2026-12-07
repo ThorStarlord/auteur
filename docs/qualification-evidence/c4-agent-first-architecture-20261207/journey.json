@@ -16,23 +16,43 @@
     "nonstudio_project_sha256_before_and_after": "5eb63c072529c176bb298c4a3248d9d49caeb2513b3f78c3d05ca6c0217fa882"
   },
   "architecture": {
-    "served_browser_assets": ["/studio.html", "/studio_full_architecture.js", "/studio_architecture_agent_bridge.js"],
+    "served_browser_assets": [
+      "/studio.html",
+      "/studio_full_architecture.js",
+      "/studio_architecture_agent_bridge.js"
+    ],
     "initial_request_sha256": "b2bfd7e19bdabf447ad5643095cc34f5cd4cb2217d9ee127e36392762b14ea93",
-    "initial_projection": {"nodes": 12, "links": 12, "phases": 5},
+    "initial_projection": {
+      "nodes": 12,
+      "links": 12,
+      "phases": 5
+    },
     "revision_instruction": "Clarify how the winter-ferry departure deadline changes investigative pressure over time: connect clue interpretation to narrowing chances to intervene, then to a consequential choice about acting on incomplete knowledge. Keep Mystery as the governing genre and preserve the source's uncertainty about a culprit, a dangerous choice, or a mistaken record. Do not invent concrete cast, places, events, culprit, or chart mechanics. Revise only the affected engine, structural progression, and links; preserve unrelated reader-experience and aesthetic components and keep unresolved interpretations explicit.",
     "revision_request_sha256": "0698fd1fb341666c0dce6e366ad56e0630c5a33a879aa9dc2e6a99e929bb4aa6",
     "review_and_apply": "The revision was staged while the initial candidate remained current, then explicitly applied only to the noncanonical working architecture.",
-    "applied_projection": {"nodes": 12, "links": 13, "phases": 5},
+    "applied_projection": {
+      "nodes": 12,
+      "links": 13,
+      "phases": 5
+    },
     "preserved": "Node and phase IDs remained stable. Governing Mystery, reader tension, fair-clue logic, and aesthetic nodes were unchanged. The owner added schema defaults during projection; the applied graph reopened identically in a fresh Python process and fresh HTTP server.",
     "canonical_identity_and_blueprint_changed": false
   },
   "realization": {
     "owner": "auteur.beginner.studio_realization",
     "request_sha256": "be0a014fc2a8243635975e8b5078be00ddc6cbe33c8a802d802e5382890fe4d5",
-    "focused_architecture_nodes": ["engine_investigation", "engine_departure_deadline"],
+    "focused_architecture_nodes": [
+      "engine_investigation",
+      "engine_departure_deadline"
+    ],
     "response_envelope_sha256": "c239c8a9dd5b88af5f76286600eb31b1e03651addf0a57d205b6b3f780b08014",
     "candidate_sha256": "225eff5b7296840ae1643ec4f19d04a7e2d9744b0194da2abb728bb2f5e4dc5b",
-    "candidate": {"elements": 8, "links": 5, "all_elements_architecture_linked": true, "focus_coverage_complete": true},
+    "candidate": {
+      "elements": 8,
+      "links": 5,
+      "all_elements_architecture_linked": true,
+      "focus_coverage_complete": true
+    },
     "content": "An active coding-agent response created provisional concrete possibilities for Lysa and the chart/ferry setting, with three explicit alternative readings: deliberate alteration, a dangerous choice, and a mistaken record. The candidate leaves culprit, chart mechanics, hazard, Lysa's role and relationships, and her final action open.",
     "authority": "The served owner admitted the response as a noncanonical working Story Realization. No Identity, Structure, Chapter, prose, or acceptance record was changed.",
     "canonical_identity_and_blueprint_changed": false,
@@ -64,7 +84,11 @@
       "word_count": 2935,
       "accepted": true,
       "chapter_1_full_accepted_expression_reached_planning_and_drafting": true,
-      "causal_possibilities_preserved": ["deliberate alteration", "dangerous choice", "mistaken record"],
+      "causal_possibilities_preserved": [
+        "deliberate alteration",
+        "dangerous choice",
+        "mistaken record"
+      ],
       "review_available": false,
       "review_error": "review artifact missing for draft_v1",
       "plan_alignment": "unobservable: prose has no explicit Scene headings",
@@ -104,7 +128,14 @@
     "server": "Installed BeginnerWorkspaceServer over local HTTP",
     "agent_response": "Authored by the active coding agent from the exact persisted host-agent request and submitted through the existing response contract; no model-provider call or independent creative assessment is claimed.",
     "fresh_process_recovery": "Applied Architecture reopened ready with 12 nodes, 13 links, and 5 phases; the Studio Realization owner reopened ready with the same request-bound proposal. The accepted two-Chapter continuation reopened through status with both prose files marked accepted and the stale Chapter 1 preparation command suppressed.",
-    "artifacts": ["story-vision.json", "requests/", "responses/", "agent-output/", "commands/", "harness/"]
+    "artifacts": [
+      "story-vision.json",
+      "requests/",
+      "responses/",
+      "agent-output/",
+      "commands/",
+      "harness/"
+    ]
   },
   "chapter_expression_book_continuation": {
     "source_commit": "39e3e05efe8698eed606ada43a074ca28bc5366d",
@@ -112,16 +143,63 @@
     "disposable_project": "project-chapter2-artistic-revision-20261207/",
     "runtime": "Python 3.12.8 venv console entry `auteur.exe`, with PYTHONPATH pointing to this worktree's src; imported auteur.__file__ resolved inside the worktree.",
     "accepted_chapter_sources": [
-      {"chapter": 1, "source_ref": "chapters/01/final.md", "sha256": "e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01", "words": 2900},
-      {"chapter": 2, "source_ref": "chapters/02/final.md", "sha256": "c13cd62eb76ff67c3f527ac7a92720f18e886a14b0b108ecfacdc20aa33316fa", "words": 2935}
+      {
+        "chapter": 1,
+        "source_ref": "chapters/01/final.md",
+        "sha256": "e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01",
+        "words": 2900
+      },
+      {
+        "chapter": 2,
+        "source_ref": "chapters/02/final.md",
+        "sha256": "c13cd62eb76ff67c3f527ac7a92720f18e886a14b0b108ecfacdc20aa33316fa",
+        "words": 2935
+      }
     ],
     "structure_acceptance": {
-      "chapter_01": {"artifact_id": "chapter_01", "revision": 1, "content_hash": "sha256:3eb3bf73e2cbbd448c972265aa69a95ebebb9d8de30f1e412941d7c55464dc67", "lifecycle": "accepted", "health": "valid", "freshness": "fresh"},
-      "chapter_02_plan": {"artifact_id": "chapter_02", "revision": 2, "content_hash": "sha256:d28f105160bfdefd042939414d32b8350202aadf1a6460ace802bd51aba0f53b", "request_sha256": "741436f88a3ff38e3bf8188c6e55b7e4d7e7d427386dbcd07ca33683e319fd64", "lifecycle": "accepted", "health": "valid", "freshness": "fresh"},
+      "chapter_01": {
+        "artifact_id": "chapter_01",
+        "revision": 1,
+        "content_hash": "sha256:3eb3bf73e2cbbd448c972265aa69a95ebebb9d8de30f1e412941d7c55464dc67",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh"
+      },
+      "chapter_02_plan": {
+        "artifact_id": "chapter_02",
+        "revision": 2,
+        "content_hash": "sha256:d28f105160bfdefd042939414d32b8350202aadf1a6460ace802bd51aba0f53b",
+        "request_sha256": "741436f88a3ff38e3bf8188c6e55b7e4d7e7d427386dbcd07ca33683e319fd64",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh"
+      },
       "scene_realizations": [
-        {"scene_id": "scene_01_01", "revision": 1, "content_hash": "sha256:a4ae86bdad135fa4fb54fa09f2533203b635439d80cda56e13f21c8a14da8324", "lifecycle": "accepted", "health": "valid", "freshness": "fresh", "status": "incomplete"},
-        {"scene_id": "scene-02-01", "revision": 1, "content_hash": "sha256:bb8074f0a3dd61c30070154af719dde4c84e3c2faf96a40ca74e3b0deea63207", "lifecycle": "accepted", "health": "valid", "freshness": "fresh"},
-        {"scene_id": "scene-02-02", "revision": 1, "content_hash": "sha256:7154db6607cc6535475bc9ffb132d088ec1f0102f5d71bfad2c246625e7e7dcf", "lifecycle": "accepted", "health": "valid", "freshness": "fresh"}
+        {
+          "scene_id": "scene_01_01",
+          "revision": 1,
+          "content_hash": "sha256:a4ae86bdad135fa4fb54fa09f2533203b635439d80cda56e13f21c8a14da8324",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "status": "incomplete"
+        },
+        {
+          "scene_id": "scene-02-01",
+          "revision": 1,
+          "content_hash": "sha256:bb8074f0a3dd61c30070154af719dde4c84e3c2faf96a40ca74e3b0deea63207",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene-02-02",
+          "revision": 1,
+          "content_hash": "sha256:7154db6607cc6535475bc9ffb132d088ec1f0102f5d71bfad2c246625e7e7dcf",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh"
+        }
       ],
       "acceptance_owner": "ArtifactStore with explicit simulated-author identity and rationale; all actions apply only to this disposable copy."
     },
@@ -129,20 +207,70 @@
       "source_map": "project-chapter2-artistic-revision-20261207/agent-output/scene-expression-inputs/source-map.json",
       "basis": "Exact accepted Chapter final text partitioned according to the accepted Chapter Scene order. Chapter 2 Scene 2 begins at paragraph 48, 'She went up the narrow stair to the chart room'; Chapter 1 preserves the accepted one-Scene plan.",
       "scene_expressions": [
-        {"candidate_id": "scene_01_01:prose_v001", "content_hash": "sha256:e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01", "words": 2900, "lifecycle": "accepted", "health": "valid", "freshness": "fresh", "validation_findings": []},
-        {"candidate_id": "scene-02-01:prose_v001", "content_hash": "sha256:b6b5ba865c048e2f7bb74de463280752cd5a323f145f4defd31fd770de4b645f", "words": 1070, "lifecycle": "accepted", "health": "valid", "freshness": "fresh", "validation_findings": []},
-        {"candidate_id": "scene-02-02:prose_v001", "content_hash": "sha256:b91721a2763e4bc1df90bcb784ef7c5d435e7b809ffd74817310a48a91776365", "words": 1865, "lifecycle": "accepted", "health": "valid", "freshness": "fresh", "validation_findings": []}
+        {
+          "candidate_id": "scene_01_01:prose_v001",
+          "content_hash": "sha256:e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01",
+          "words": 2900,
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "validation_findings": []
+        },
+        {
+          "candidate_id": "scene-02-01:prose_v001",
+          "content_hash": "sha256:b6b5ba865c048e2f7bb74de463280752cd5a323f145f4defd31fd770de4b645f",
+          "words": 1070,
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "validation_findings": []
+        },
+        {
+          "candidate_id": "scene-02-02:prose_v001",
+          "content_hash": "sha256:b91721a2763e4bc1df90bcb784ef7c5d435e7b809ffd74817310a48a91776365",
+          "words": 1865,
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "validation_findings": []
+        }
       ],
       "prose_changed": false
     },
     "chapter_expressions": [
-      {"artifact_id": "chapter_01:expression_v001", "content_hash": "sha256:c19789f14d50bb0d334708b8d29797f826efe290871e91c5372e3297dc551fb3", "words": 2900, "source_order": ["scene_01_01"], "lifecycle": "accepted", "health": "valid", "freshness": "fresh", "clean_export_matches_accepted_final": true},
-      {"artifact_id": "chapter_02:expression_v001", "content_hash": "sha256:15a0319813c565bc28d923e39a6e4d5e8e3bcf4c7ecb5fee10b56dcf132f1f51", "words": 2935, "source_order": ["scene-02-01", "scene-02-02"], "lifecycle": "accepted", "health": "valid", "freshness": "fresh", "clean_export_matches_accepted_final": true}
+      {
+        "artifact_id": "chapter_01:expression_v001",
+        "content_hash": "sha256:c19789f14d50bb0d334708b8d29797f826efe290871e91c5372e3297dc551fb3",
+        "words": 2900,
+        "source_order": [
+          "scene_01_01"
+        ],
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "clean_export_matches_accepted_final": true
+      },
+      {
+        "artifact_id": "chapter_02:expression_v001",
+        "content_hash": "sha256:15a0319813c565bc28d923e39a6e4d5e8e3bcf4c7ecb5fee10b56dcf132f1f51",
+        "words": 2935,
+        "source_order": [
+          "scene-02-01",
+          "scene-02-02"
+        ],
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "clean_export_matches_accepted_final": true
+      }
     ],
     "book_expression": {
       "artifact_id": "book_01:expression_v001",
       "title": "The outward reckoning",
-      "chapter_order": ["chapter_01", "chapter_02"],
+      "chapter_order": [
+        "chapter_01",
+        "chapter_02"
+      ],
       "lifecycle": "proposed",
       "freshness": "fresh",
       "accepted_book_record_created": false,
@@ -156,7 +284,11 @@
       "story_identity_and_blueprint_changed": false,
       "accepted_chapter_finals_changed": false,
       "chapter_02_draft_v3_accepted": false,
-      "three_causal_readings_preserved": ["deliberate alteration", "dangerous choice", "mistaken record"]
+      "three_causal_readings_preserved": [
+        "deliberate alteration",
+        "dangerous choice",
+        "mistaken record"
+      ]
     },
     "implementation_defect": "The first actual Book export contained extra blank lines around structural markers. The BookExpressionStore exporter was repaired at its owning boundary; a regression test failed before the fix and passed after it.",
     "verification": {
@@ -168,7 +300,112 @@
       "qualification_ceiling": "Focused L1/L2 development evidence only; no L3 regression or release qualification."
     },
     "retained_tree_note": "The project tree is committed with disposable author and product artifacts. Its local Beginner workspace command logs contain capability owner tokens and temporary lock files; those paths are excluded from Git. The active local project remains intact.",
-    "claim_ceiling": "This demonstrates an accepted Chapter plan to Scene Realization to accepted Scene Expression to accepted Chapter Expression to fresh proposed two-Chapter Book assembly and exact clean local Markdown export on the current source. It does not establish a complete Book against the project's novel-scale plan, a Chapter review artifact for draft_v3, Book reconciliation/completion, C7, M4/M6, human usability, independent creative effectiveness, full L3, or release qualification."
+    "claim_ceiling": "This demonstrates accepted Chapters 1-3 carried through existing planning, drafting, acceptance, Scene and Chapter Expression owners into a fresh proposed three-Chapter Book assembly and local export. It does not complete the project's 25-Chapter Book, establish Book reconciliation/completion, C7, M4/M6, provider-backed Chapter critics, human usability, independent creative effectiveness, L3, or release qualification.",
+    "chapter_3": {
+      "source_commit": "f905dd6a4643f666ff9db725ebcd64322e10d98f",
+      "runtime": "Disposable Project through the source worktree; Python 3.12.8 venv console entry with PYTHONPATH resolving auteur inside this checkout.",
+      "planning": {
+        "owner": "Beginner Chapter Planning proposal and explicit accepted Chapter Outline",
+        "accepted_revision": 2,
+        "accepted_outline_sha256": "b80922c0e99640e662ba2c2b84505ad4d5c3107dd515120ab2bd4048d2930486",
+        "request_sha256": "f2457f3a89a88abdf5b44db1751c310031f733a398b76eab9432c06033bed322",
+        "source_fingerprint": "339751f5343ea585304fa6bc0c3c133029e6c9b679a781ebef45915407581df3",
+        "scene_ids": [
+          "scene-03-01",
+          "scene-03-02",
+          "scene-03-03"
+        ],
+        "preserved_causal_readings": [
+          "deliberate alteration",
+          "dangerous choice",
+          "mistaken record"
+        ]
+      },
+      "chapter_draft": {
+        "owner": "Beginner Chapter Generation completion, then explicit existing Chapter acceptance owner",
+        "request_sha256": "51912537ac6d60fb39e07180bb5e46fc3430e63d4d9568078c8170de779c9c04",
+        "response_sha256": "2eb59a6c113cebb35088e43aebf3c7d1fce3055de02d761d69b067bb8937359d",
+        "candidate_and_accepted_final_sha256": "955ee59b397f7c5b52ff63d8b24b0c1ad39450f0cd311445c3af150cd718ed01",
+        "word_count": 2950,
+        "explicit_scene_headings": 3,
+        "accepted": true,
+        "post_draft_critic_review": "not performed; no provider was configured, and refreshing the accepted plan left this draft metadata stale for source-freshness review."
+      },
+      "scene_and_chapter_expression": {
+        "realizations_and_scene_expressions": [
+          {
+            "scene_id": "scene-03-01",
+            "realization_hash": "sha256:beb8c95cebabba272c2072feac280259a497ff348c2b6a156ec702d1c4b3580a",
+            "accepted_scene_expression_hash": "sha256:484582216d38fdb323b58c6a177ce5e875d4cdbf92034ef1f02b9c25e1a3ed9a",
+            "validation_findings": []
+          },
+          {
+            "scene_id": "scene-03-02",
+            "realization_hash": "sha256:aefca629d2391882afacedea0bcbfdc56aa541aeeb4f84b1ee32272e08155bfe",
+            "accepted_scene_expression_hash": "sha256:a01883836414b64fb876171da46c06b1c3ed5000c0ade3f5feac7b3797cacb3c",
+            "validation_findings": []
+          },
+          {
+            "scene_id": "scene-03-03",
+            "realization_hash": "sha256:2080f0b133c19d400b1c81f8a460d46cf18154e514c4e094d6e3507c17cbc096",
+            "accepted_scene_expression_hash": "sha256:2e06b4013e7e264038511a26eeacf544d848d5e3ef7a453d31da4ae6bab79967",
+            "validation_findings": []
+          }
+        ],
+        "scene_input_source_map": "project-chapter2-artistic-revision-20261207/agent-output/scene-expression-inputs/chapter-03-source-map.json",
+        "source_map_sha256": "73c8723c1f3fcc0feacfed852bb0fbce84ae0fac343c4e689dbc178a29255988",
+        "prose_changed_during_partition": false,
+        "reconstructed_exactly": true,
+        "accepted_chapter_expression_id": "chapter_03:expression_v001",
+        "accepted_chapter_expression_hash": "sha256:2950bcce8a0ce375ea758e0adddc0794543fa9da242b2c740607264a00d66caf",
+        "clean_export_matches_accepted_final": true
+      },
+      "book_expression": {
+        "id": "book_01:expression_v002",
+        "chapter_order": [
+          "chapter_01",
+          "chapter_02",
+          "chapter_03"
+        ],
+        "lifecycle": "proposed",
+        "freshness": "fresh",
+        "accepted_book_record_created": false,
+        "local_export": "project-chapter2-artistic-revision-20261207/agent-output/partial-book-v002.md",
+        "export_sha256": "3a0d8ffa97c2bca013094697b3f43c572e2d03904922020e1a0759c8e485b047",
+        "word_count": 8810,
+        "auteur_markers_remaining": false,
+        "book_structure_order_write": "BookExpressionStore.compose wrote the three selected accepted Chapter IDs to the working book/structure.yaml; Book Structure and Book Expression remain unaccepted."
+      },
+      "authorial_boundary": {
+        "identity_and_blueprint_changed": false,
+        "architecture_remains_noncanonical": true,
+        "causal_readings_preserved": [
+          "deliberate alteration",
+          "dangerous choice",
+          "mistaken record"
+        ],
+        "book_acceptance_created": false
+      },
+      "implementation_defect": {
+        "finding": "After Chapter 3 acceptance, the accepted plan became stale because its source fingerprint hashed the whole Bible, including the current Chapter?s own newly accepted event.",
+        "repair": "Plan freshness now binds relevant accepted Chapter/source references and prior accepted Bible events and context notices only. Current Chapter outcomes do not invalidate their own planning fingerprint; changes to prior accepted events still invalidate a pending response.",
+        "regression_tests": [
+          "test_chapter_n_plan_is_proposed_then_explicitly_accepted_before_drafting",
+          "test_chapter_n_plan_rejects_response_after_a_prior_accepted_event_changes"
+        ]
+      },
+      "verification": {
+        "command": "PYTHONPATH=src python -m pytest -q tests/test_beginner_chapter_n_planning.py tests/test_beginner_chapter_generation_handoff.py tests/test_chapter_generation.py",
+        "collected": 67,
+        "passed": 66,
+        "skipped": 1,
+        "exit_code": 0,
+        "ruff": "passed",
+        "git_diff_check": "passed",
+        "pytest_environment_note": "Windows pytest printed its temporary-pointer cleanup PermissionError after successful exit."
+      },
+      "claim_ceiling": "This is source-level focused integration evidence for a third accepted Chapter carried through accepted Scene Realizations, Scene Expressions, Chapter Expression, and fresh proposed three-Chapter Book assembly/export. It does not complete the project's 25-Chapter Book, establish Book reconciliation or C7/M4/M6, provide configured-provider critic review, demonstrate visual browser usability or independent creative effectiveness, or qualify a release."
+    }
   },
   "chapter_review_action_verification": {
     "implementation_commit": "013882fe68cf00207b2d138d92be21139185e426",
@@ -185,5 +422,5 @@
     "limitations": "The retained Chapter 2 draft_v3 predates source-freshness metadata, so the action is not available for that artifact and no review report was created for it. No actual configured provider run or visual browser-click test was performed. The feature was tested from source, not an installed wheel.",
     "claim_ceiling": "This is focused source-level served-API, critic-runner, browser-contract, and owner regression evidence. It does not establish provider-backed review of the retained manuscript, Chapter acceptance, complete Book/C7/M4, M1, M6, human usability, L3 regression, or release qualification."
   },
-  "claim_ceiling": "This is bounded installed operational evidence for one agent-first Story Vision, working Architecture generation/revision/recovery, a source-linked provisional Story Realization, and actual Chapter 1/2 planning, drafting, accepted prior-text continuity, explicit Chapter acceptance, accepted Scene/Chapter Expression chains, and a fresh proposed partial Book export. It does not establish a complete Book, a Chapter review artifact for draft_v3, Book reconciliation/completion, selected authorial causal direction, human visual-browser usability, independent creative effectiveness, full M1/M2/M4/M6, C7, L3, or release qualification."
+  "claim_ceiling": "This is bounded product-use and focused source-level evidence for an agent-first Story Vision, working Architecture generation/revision/recovery, provisional Story Realization, and actual three-Chapter construction with explicit acceptance, accepted Scene/Chapter Expressions and proposed local Book export. It does not establish a complete Book, provider-backed Chapter review, Book reconciliation/completion, selected causal direction, human visual-browser usability, independent creative effectiveness, M1/M2/M4/M6, C7, L3, or release qualification."
 }

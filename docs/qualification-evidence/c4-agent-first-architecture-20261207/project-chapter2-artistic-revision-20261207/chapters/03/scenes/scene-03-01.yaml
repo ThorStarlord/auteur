@@ -1,0 +1,44 @@
+id: scene_03_01
+chapter_id: chapter_03
+status: draft
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ scene-03-01\ncanonical_scene_id: scene_03_01\naccepted_plan_path: chapters/03/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_03\naccepted_plan_revision: 2\naccepted_plan_content_hash:\
+  \ sha256:f72a7a507f3606484c112e57e26606165b5451dfeff4156473e7a2f3e4e7bfc4\nplan_request_id:\
+  \ chapter-03-plan-c4-chapter3-plan-refresh-20261207:f2457f3a89a88abd\nplan_request_sha256:\
+  \ f2457f3a89a88abdf5b44db1751c310031f733a398b76eab9432c06033bed322\nscene_plan:\n\
+  \  scene_id: scene-03-01\n  pov_character: Lysa\n  location: harbor records office\n\
+  \  summary: Lysa and the ledger keeper sort the three receipt entries by date and\
+  \ distinguish\n    the dates when sheets arrived from the dates when they were copied.\
+  \ The earliest\n    surviving entry points to an earlier chart sheet, but the record\
+  \ names neither\n    its source nor the person who handled it.\n  key_events:\n\
+  \  - Lysa preserves the receipt order and asks the keeper to describe only what\
+  \ the\n    entries record.\n  - The keeper retrieves an earlier sheet from the same\
+  \ file without claiming who\n    made its mark.\n  - The sheet and later copy share\
+  \ a pale line, while neither carries a readable scale\n    key.\n  character_state_changes:\n\
+  \  - character: Lysa\n    field: investigation\n    before: following dates without\
+  \ knowing whether an earlier sheet survived\n    after: tracing a surviving sheet\
+  \ whose handling history remains incomplete\n  arc_advancements:\n  - character:\
+  \ Lysa\n    milestone_touched: Following the source trail without naming a cause\n\
+  \    delta_pct: 0\n  estimated_tension: 5\n  emotional_tone: A traceable link emerges\
+  \ without resolving its meaning.\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

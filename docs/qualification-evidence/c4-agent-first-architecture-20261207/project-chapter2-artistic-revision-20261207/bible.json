@@ -19,10 +19,19 @@
         "manually_accepted": true
       },
       "accepted_content_sha256": "sha256:c13cd62eb76ff67c3f527ac7a92720f18e886a14b0b108ecfacdc20aa33316fa"
+    },
+    {
+      "chapter_index": 3,
+      "summary": "Before the ferry's next decision, Lysa follows the ledger's receipt dates to an earlier chart sheet and compares it with the later copy. The paper trail narrows where the disputed mark traveled but cannot show whether it was deliberate, a safety choice, or an error, so Lysa gives the ferry master and waiting passengers a bounded account of what the records establish.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:955ee59b397f7c5b52ff63d8b24b0c1ad39450f0cd311445c3af150cd718ed01"
     }
   ],
   "realized_tension": [
     null,
-    6
+    6,
+    5
   ]
 }

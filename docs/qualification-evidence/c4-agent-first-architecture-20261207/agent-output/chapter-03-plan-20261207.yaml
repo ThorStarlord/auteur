@@ -1,0 +1,88 @@
+scope: chapter
+chapter_index: 3
+chapter_summary: >-
+  Before the ferry's next decision, Lysa follows the ledger's receipt dates to
+  an earlier chart sheet and compares it with the later copy. The paper trail
+  narrows where the disputed mark traveled but cannot show whether it was
+  deliberate, a safety choice, or an error, so Lysa gives the ferry master and
+  waiting passengers a bounded account of what the records establish.
+scenes:
+  - scene_id: scene-03-01
+    pov_character: Lysa
+    location: harbor records office
+    summary: >-
+      Lysa and the ledger keeper sort the three receipt entries by date and
+      distinguish the dates when sheets arrived from the dates when they were
+      copied. The earliest surviving entry points to an earlier chart sheet,
+      but the record names neither its source nor the person who handled it.
+    key_events:
+      - Lysa preserves the receipt order and asks the keeper to describe only what the entries record.
+      - The keeper retrieves an earlier sheet from the same file without claiming who made its mark.
+      - The sheet and later copy share a pale line, while neither carries a readable scale key.
+    character_state_changes:
+      - character: Lysa
+        field: investigation
+        before: following dates without knowing whether an earlier sheet survived
+        after: tracing a surviving sheet whose handling history remains incomplete
+    arc_advancements:
+      - character: Lysa
+        milestone_touched: Following the source trail without naming a cause
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: A traceable link emerges without resolving its meaning.
+  - scene_id: scene-03-02
+    pov_character: Lysa
+    location: chart room
+    summary: >-
+      Lysa aligns the earlier sheet with the chart and ledger copy, then checks
+      whether the pale line has a stable position. The comparison changes with
+      the border used as a reference, leaving deliberate alteration, a safety
+      choice, and a recording error all possible.
+    key_events:
+      - Lysa records each alignment and keeps the earlier sheet separate from the later copy.
+      - The ledger keeper confirms that the file records receipt and copying, not the mark's meaning.
+      - Lysa adds the missing scale key and the unrecorded handoff as open questions rather than findings.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 5
+    emotional_tone: Careful comparison makes the limits of the evidence visible.
+  - scene_id: scene-03-03
+    pov_character: Lysa
+    location: ferry gangplank
+    summary: >-
+      Before the next bell, Lysa reports the recovered sheet and the limits of
+      its provenance to the master and waiting passengers. She does not call the
+      chart safe or dangerous; the master must decide whether the documented
+      uncertainty justifies another delay.
+    key_events:
+      - Lysa states what the earlier sheet adds and what it cannot establish about the disputed mark.
+      - She identifies the recommendation as her request and leaves the sailing decision with the master.
+      - The master keeps the ferry tied for one further bell while Lysa continues tracing the missing scale reference.
+    character_state_changes:
+      - character: Lysa
+        field: public_responsibility
+        before: reporting a new observation without a recommendation
+        after: making the limits and cost of her request public
+    arc_advancements:
+      - character: Lysa
+        milestone_touched: Commitment to search
+        delta_pct: 0
+    estimated_tension: 6
+    emotional_tone: The evidence is clearer, while the decision remains costly.
+arc_pushes:
+  - Lysa advances the provenance inquiry from a receipt list to a surviving earlier sheet.
+  - She accepts public responsibility for reporting uncertainty without converting it into a verdict.
+contract_compliance:
+  - rule: Mystery evidence must support a later earned explanation.
+    how_honored: The sheet adds a traceable comparison while leaving its scale, source, and mark meaning unresolved.
+  - rule: The causal reading remains open until later evidence earns a choice.
+    how_honored: The plan preserves deliberate alteration, a safety choice, and a recording error as live possibilities.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - No culprit is identified from the receipt dates or the earlier sheet.
+  - No single wind observation is treated as proof that the ferry is safe or unsafe.
+estimated_chapter_tension: 5
+thematic_reinforcement: >-
+  A record can narrow what is known, but people still bear the cost of acting
+  while its limits remain.
+conflict_report: null

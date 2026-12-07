@@ -1,0 +1,40 @@
+id: scene_03_02
+chapter_id: chapter_03
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ scene-03-02\ncanonical_scene_id: scene_03_02\naccepted_plan_path: chapters/03/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_03\naccepted_plan_revision: 2\naccepted_plan_content_hash:\
+  \ sha256:f72a7a507f3606484c112e57e26606165b5451dfeff4156473e7a2f3e4e7bfc4\nplan_request_id:\
+  \ chapter-03-plan-c4-chapter3-plan-refresh-20261207:f2457f3a89a88abd\nplan_request_sha256:\
+  \ f2457f3a89a88abdf5b44db1751c310031f733a398b76eab9432c06033bed322\nscene_plan:\n\
+  \  scene_id: scene-03-02\n  pov_character: Lysa\n  location: chart room\n  summary:\
+  \ Lysa aligns the earlier sheet with the chart and ledger copy, then checks\n  \
+  \  whether the pale line has a stable position. The comparison changes with the\
+  \ border\n    used as a reference, leaving deliberate alteration, a safety choice,\
+  \ and a recording\n    error all possible.\n  key_events:\n  - Lysa records each\
+  \ alignment and keeps the earlier sheet separate from the later\n    copy.\n  -\
+  \ The ledger keeper confirms that the file records receipt and copying, not the\n\
+  \    mark's meaning.\n  - Lysa adds the missing scale key and the unrecorded handoff\
+  \ as open questions rather\n    than findings.\n  character_state_changes: []\n\
+  \  arc_advancements: []\n  estimated_tension: 5\n  emotional_tone: Careful comparison\
+  \ makes the limits of the evidence visible.\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []
