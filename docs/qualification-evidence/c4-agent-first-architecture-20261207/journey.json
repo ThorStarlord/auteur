@@ -170,5 +170,20 @@
     "retained_tree_note": "The project tree is committed with disposable author and product artifacts. Its local Beginner workspace command logs contain capability owner tokens and temporary lock files; those paths are excluded from Git. The active local project remains intact.",
     "claim_ceiling": "This demonstrates an accepted Chapter plan to Scene Realization to accepted Scene Expression to accepted Chapter Expression to fresh proposed two-Chapter Book assembly and exact clean local Markdown export on the current source. It does not establish a complete Book against the project's novel-scale plan, a Chapter review artifact for draft_v3, Book reconciliation/completion, C7, M4/M6, human usability, independent creative effectiveness, full L3, or release qualification."
   },
+  "chapter_review_action_verification": {
+    "implementation_commit": "013882fe68cf00207b2d138d92be21139185e426",
+    "behavior": "The Beginner post-draft projection now exposes an explicit action to run the existing five Chapter critics against the exact latest Working draft, only when a provider is configured and the draft has matching byte and upstream freshness metadata. The served POST rechecks the submitted version/SHA and source context, writes the standard validation_vN.json artifact, reuses a matching report, and never accepts prose or writes final.md or Bible state.",
+    "provider_disclosure": "The browser states that the Working draft, Chapter outline, Blueprint, and Bible are sent to the configured provider.",
+    "verification": {
+      "served_review_api_browser_slice": "29 passed; exit code 0",
+      "chapter_generation_handoff_slice": "58 passed; exit code 0",
+      "ruff": "passed",
+      "node_check": "passed",
+      "git_diff_check": "passed",
+      "method": "A disposable Project and the real served HTTP route invoked the production five-critic runner with FakeClient responses. Coverage included hash and source freshness refusal before calls, successful artifact creation, idempotent replay, and no final.md write. No external provider was called."
+    },
+    "limitations": "The retained Chapter 2 draft_v3 predates source-freshness metadata, so the action is not available for that artifact and no review report was created for it. No actual configured provider run or visual browser-click test was performed. The feature was tested from source, not an installed wheel.",
+    "claim_ceiling": "This is focused source-level served-API, critic-runner, browser-contract, and owner regression evidence. It does not establish provider-backed review of the retained manuscript, Chapter acceptance, complete Book/C7/M4, M1, M6, human usability, L3 regression, or release qualification."
+  },
   "claim_ceiling": "This is bounded installed operational evidence for one agent-first Story Vision, working Architecture generation/revision/recovery, a source-linked provisional Story Realization, and actual Chapter 1/2 planning, drafting, accepted prior-text continuity, explicit Chapter acceptance, accepted Scene/Chapter Expression chains, and a fresh proposed partial Book export. It does not establish a complete Book, a Chapter review artifact for draft_v3, Book reconciliation/completion, selected authorial causal direction, human visual-browser usability, independent creative effectiveness, full M1/M2/M4/M6, C7, L3, or release qualification."
 }
