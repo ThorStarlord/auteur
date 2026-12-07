@@ -48,6 +48,7 @@ def _accept_chapter(
     prose: str,
     *,
     pov_character: str = "Mara",
+    arc_advancements: list[dict[str, object]] | None = None,
 ) -> None:
     chapter_id = f"chapter_{chapter_index:02d}"
     scene_id = f"scene_{chapter_index:02d}_01"
@@ -68,6 +69,7 @@ def _accept_chapter(
                         "summary": prose,
                         "key_events": [prose],
                         "emotional_tone": "resolve",
+                        "arc_advancements": arc_advancements or [],
                     }
                 ],
             },
@@ -106,6 +108,7 @@ def _project(
     *,
     generic_archetypes: bool = False,
     pov_character: str = "Mara",
+    accepted_arc_milestone: str | None = None,
 ) -> None:
     from auteur.blueprint import StoryBlueprint
 
@@ -114,6 +117,9 @@ def _project(
         for character in blueprint.characters:
             if character.role.value == "protagonist":
                 character.name = "Detective"
+                if accepted_arc_milestone and character.key_milestones:
+                    character.key_milestones[0].description = accepted_arc_milestone
+                    character.current_arc_percentage = 0
             elif character.role.value == "antagonist":
                 character.name = "Culprit"
     Project.init(root, blueprint)
@@ -122,6 +128,15 @@ def _project(
         1,
         "Mara copied the ledger entry before the ferry left.",
         pov_character=pov_character,
+        arc_advancements=(
+            [{
+                "character": pov_character,
+                "milestone_touched": accepted_arc_milestone,
+                "delta_pct": 0,
+            }]
+            if accepted_arc_milestone
+            else None
+        ),
     )
 
 
@@ -171,6 +186,29 @@ def test_chapter_plan_uses_named_pov_from_accepted_prior_outline(tmp_path: Path)
     assert "generic Blueprint archetype" in request.system
     assert "accepted prior Chapter POV evidence" in request.system
     assert "target was supplied" in request.system
+
+
+def test_generic_protagonist_arc_recognizes_accepted_named_pov_milestone(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    _project(
+        root,
+        generic_archetypes=True,
+        pov_character="Mara",
+        accepted_arc_milestone="Commitment to search",
+    )
+
+    prepared = prepare_chapter_plan(root, 2, command_id="chapter-2-arc-crosswalk")
+    request = load_host_agent_request(prepared.request_path)
+
+    assert "planning-only protagonist arc crosswalk" in request.user.lower()
+    assert "detective" in request.user.lower()
+    assert "mara" in request.user.lower()
+    assert "commitment to search" in request.user.lower()
+    assert "touched in chapter 1" in request.user.lower()
+    assert "preserve the authored blueprint label and percentage" in request.user.lower()
+    assert "does not rename the blueprint or identify the culprit" in request.user.lower()
 
 
 def test_chapter_plan_response_is_stale_after_accepted_prior_pov_changes(tmp_path: Path) -> None:
