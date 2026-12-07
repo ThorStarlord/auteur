@@ -4,9 +4,12 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
+
+import yaml
 
 from auteur.bard import draft_chapter as bard_draft
 from auteur.bible import StoryBible
@@ -26,6 +29,17 @@ class CandidateDraftResult:
     draft_path: Path
     validation_path: Path
     validation_passed: bool
+
+
+@dataclass(frozen=True)
+class CandidateReviewResult:
+    chapter_index: int
+    draft_version: int
+    draft_path: Path
+    validation_path: Path
+    candidate_sha256: str
+    report: ValidationReport
+    reused: bool
 
 
 def _draft_version(path: Path) -> int:
@@ -185,10 +199,14 @@ def draft_candidate_chapter(
         project.write_draft(1, version, prose)
 
     meta_path = chapter_dir / f"{draft_path.stem}.meta.json"
+    from .post_draft import chapter_review_upstream_fingerprint
+
+    upstream_fingerprint = chapter_review_upstream_fingerprint(project_root, 1)
     _write_json_atomic(
         meta_path,
         {
             "candidate_sha256": hashlib.sha256(draft_path.read_bytes()).hexdigest(),
+            "upstream_fingerprint": upstream_fingerprint,
             "planning_fingerprint": continuation.draft_handoff.source_fingerprint,
             "status": "validation_pending",
         },
@@ -209,13 +227,124 @@ def draft_candidate_chapter(
         meta_path,
         {
             "candidate_sha256": hashlib.sha256(draft_path.read_bytes()).hexdigest(),
+            "upstream_fingerprint": upstream_fingerprint,
             "validation_artifact": validation_path.name,
+            "reviewed_candidate_sha256": hashlib.sha256(draft_path.read_bytes()).hexdigest(),
+            "reviewed_upstream_fingerprint": upstream_fingerprint,
             "planning_fingerprint": continuation.draft_handoff.source_fingerprint,
             "status": "validated",
         },
     )
     _write_json_atomic(receipt_path, {**receipt, "status": "complete", "validation_passed": report.passed})
     return CandidateDraftResult(1, draft_path, validation_path, report.passed)
+
+
+def review_candidate_chapter(
+    project_root: Path,
+    chapter_index: int,
+    *,
+    draft_version: int,
+    candidate_sha256: str,
+    llm: LLMClient,
+) -> CandidateReviewResult:
+    """Run the existing Chapter critics on the exact current Working draft."""
+    if type(chapter_index) is not int or chapter_index < 1:
+        raise ValueError("chapter_index must be positive")
+    if type(draft_version) is not int or draft_version < 1:
+        raise ValueError("draft_version must be positive")
+    if not isinstance(candidate_sha256, str) or not re.fullmatch(r"[0-9a-f]{64}", candidate_sha256):
+        raise ValueError("candidate_sha256 must be a lowercase SHA-256 digest")
+
+    from .post_draft import chapter_review_upstream_fingerprint
+
+    root = Path(project_root).resolve()
+    project = Project.load(root)
+    chapter_dir = project.chapter_dir(chapter_index)
+    draft_path = chapter_dir / f"draft_v{draft_version}.md"
+    if not draft_path.is_file():
+        raise FileNotFoundError(f"Chapter draft does not exist: {draft_path.name}")
+    drafts = sorted(chapter_dir.glob("draft_v*.md"), key=_draft_version)
+    if not drafts or drafts[-1] != draft_path:
+        raise ValueError("only the latest Working Chapter draft can be reviewed")
+
+    draft_bytes = draft_path.read_bytes()
+    current_candidate_sha = hashlib.sha256(draft_bytes).hexdigest()
+    if current_candidate_sha != candidate_sha256:
+        raise ValueError("Chapter draft candidate changed; reload its current review before retrying")
+    final_path = chapter_dir / "final.md"
+    if final_path.is_file() and final_path.read_bytes() == draft_bytes:
+        raise ValueError("the latest Chapter draft is already accepted")
+
+    metadata_path = draft_path.with_suffix(".meta.json")
+    if not metadata_path.is_file():
+        raise ValueError("Chapter draft has no source freshness metadata; prepare a fresh draft before review")
+    metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+    if not isinstance(metadata, dict):
+        raise ValueError("Chapter draft metadata is invalid")
+    if metadata.get("candidate_sha256") != current_candidate_sha:
+        raise ValueError("Chapter draft metadata does not match its current bytes")
+    upstream_fingerprint = chapter_review_upstream_fingerprint(root, chapter_index)
+    if metadata.get("upstream_fingerprint") != upstream_fingerprint:
+        raise ValueError("Chapter draft is stale against the current story context")
+
+    validation_path = chapter_dir / f"validation_v{draft_version}.json"
+    if validation_path.is_file():
+        if (
+            metadata.get("reviewed_candidate_sha256") != current_candidate_sha
+            or metadata.get("reviewed_upstream_fingerprint") != upstream_fingerprint
+        ):
+            raise ValueError("a different or stale review already exists for this draft version")
+        report = ValidationReport.model_validate_json(validation_path.read_text(encoding="utf-8"))
+        return CandidateReviewResult(
+            chapter_index, draft_version, draft_path, validation_path,
+            current_candidate_sha, report, True,
+        )
+
+    outline_path = chapter_dir / "outline.yaml"
+    if not outline_path.is_file():
+        raise FileNotFoundError(f"Chapter outline does not exist: {outline_path}")
+    outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
+    if not isinstance(outline, dict):
+        raise ValueError("Chapter outline is invalid")
+
+    report = _run_critics_via_runtime(
+        draft=draft_bytes.decode("utf-8"),
+        outline=outline,
+        blueprint=project.blueprint,
+        bible=project.bible,
+        chapter_index=chapter_index,
+        iteration=draft_version,
+        llm=llm,
+        report_dir=root / ".auteur" / "reasoning",
+    )
+
+    latest_metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+    if (
+        hashlib.sha256(draft_path.read_bytes()).hexdigest() != current_candidate_sha
+        or chapter_review_upstream_fingerprint(root, chapter_index) != upstream_fingerprint
+        or not isinstance(latest_metadata, dict)
+        or latest_metadata.get("candidate_sha256") != current_candidate_sha
+        or latest_metadata.get("upstream_fingerprint") != upstream_fingerprint
+    ):
+        raise RuntimeError("Chapter or story context changed while its review was running")
+
+    project.write_validation(chapter_index, draft_version, report)
+    _write_json_atomic(
+        metadata_path,
+        {
+            **latest_metadata,
+            "candidate_sha256": current_candidate_sha,
+            "upstream_fingerprint": upstream_fingerprint,
+            "validation_artifact": validation_path.name,
+            "reviewed_candidate_sha256": current_candidate_sha,
+            "reviewed_upstream_fingerprint": upstream_fingerprint,
+            "status": "validated",
+        },
+    )
+    return CandidateReviewResult(
+        chapter_index, draft_version, draft_path, validation_path,
+        current_candidate_sha, report, False,
+    )
 
 
 def accept_beginner_chapter(project_root: Path, chapter_index: int) -> Any:

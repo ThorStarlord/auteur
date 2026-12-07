@@ -8,6 +8,7 @@ additively on the contemporary Beginner Workspace contracts.
 ## Implemented boundary
 
 - artifact-derived post-draft review projection;
+- explicit source-bound execution of the existing Chapter critics for a current host-agent draft when a provider is configured;
 - matching validation evidence and bounded plan-alignment projection;
 - stale-upstream detection from draft metadata;
 - noncanonical retry/editing handoff;
@@ -25,6 +26,22 @@ The Beginner layer does not directly create `final.md` or mutate
 `bible.json`. Acceptance is delegated to the existing chapter acceptance
 handler. Derived planning, review, revision handoff, and browser state do not
 become canon merely because they are deterministic or persisted.
+
+The GET `/api/beginner/chapters/<chapter>/review` route remains read-only. When
+the Beginner server has a configured provider and the latest Working draft has
+matching byte and upstream fingerprints, the browser offers **Run Chapter
+critics**. Its POST sends the exact draft version and SHA-256. The server
+rechecks the draft and current story context, then reuses the existing five
+Chapter critics and writes the normal `validation_vN.json` artifact. A matching
+existing report is reused without another provider call. A changed draft or
+story input fails before promotion; the operation never accepts prose or writes
+`final.md` or Bible state.
+
+The browser identifies that the Working draft, Chapter outline, Blueprint, and
+Bible are sent to the configured provider. If no provider is configured, or the
+draft lacks current source metadata, the automated action is unavailable and
+the author may still read, revise, or explicitly accept through the existing
+owner path. Host-agent completion itself does not call the critics.
 
 ## Validation intent
 

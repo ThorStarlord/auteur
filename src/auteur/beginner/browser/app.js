@@ -2296,6 +2296,9 @@
         "</div></article>"
       );
     }
+    var evidenceContainer = $("post-draft-evidence");
+    evidenceContainer.dataset.draftVersion = review.draft_version == null ? "" : String(review.draft_version);
+    evidenceContainer.dataset.candidateSha256 = review.draft_sha256 || "";
     var reviewNotes = [];
     if (review.review_error) {
       evidence.push(
@@ -2320,8 +2323,15 @@
     if (reviewNotes.length) {
       evidence.push(detailsRow("Auteur review", reviewNotes.join("")));
     }
-    $("post-draft-evidence").innerHTML = evidence.join("") ||
+    evidenceContainer.innerHTML = evidence.join("") ||
       '<p class="muted">No Chapter ' + chapter + ' draft exists yet.</p>';
+
+    var runReview = $("post-draft-run-review");
+    var reviewMissing = typeof review.review_error === "string" &&
+      /^review artifact missing for draft_v\d+$/.test(review.review_error);
+    runReview.hidden = !review.automated_review_available ||
+      !reviewMissing || !review.source_draft || review.accepted || review.stale || !review.draft_sha256;
+    $("post-draft-review-provider-note").hidden = runReview.hidden;
 
     var accept = $("post-draft-accept");
     var revise = $("post-draft-revise");
@@ -2377,6 +2387,30 @@
           $("post-draft-status").textContent = "Unable to load post-draft review: " + error.message;
         }
         return null;
+      });
+  }
+
+  function runPostDraftReview() {
+    var chapter = currentChapterFromQuery();
+    var evidence = $("post-draft-evidence");
+    var button = $("post-draft-run-review");
+    if (!chapter || !evidence.dataset.draftVersion || !evidence.dataset.candidateSha256) return;
+    button.disabled = true;
+    button.textContent = "Running Chapter critics…";
+    return fetch("/api/beginner/chapters/" + chapter + "/review", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({
+        draft_version: Number(evidence.dataset.draftVersion),
+        candidate_sha256: evidence.dataset.candidateSha256,
+      }),
+    })
+      .then(readJson)
+      .then(loadPostDraftReview)
+      .catch(function (error) {
+        $("post-draft-status").textContent = "Chapter review failed: " + error.message;
+        button.disabled = false;
+        button.textContent = "Run Chapter critics";
       });
   }
 
@@ -2861,6 +2895,7 @@
     });
     $("post-draft-accept").addEventListener("click", acceptLatestDraft);
     $("post-draft-revise").addEventListener("click", preparePostDraftRevision);
+    $("post-draft-run-review").addEventListener("click", runPostDraftReview);
     $("post-draft-keep-reconcile").addEventListener("click", function () {
       resolveCreativeDivergence("keep_and_reconcile");
     });

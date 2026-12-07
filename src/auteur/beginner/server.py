@@ -43,7 +43,7 @@ from .architecture_analysis import (
     ResilientArchitectureAnalyzer,
 )
 from .architecture_models import ArchitectureFacet, ArchitectureRole
-from .drafting import accept_beginner_chapter
+from .drafting import accept_beginner_chapter, review_candidate_chapter
 from .discovery import (
     DeterministicDiscoveryRecommender,
     DiscoveryRecommender,
@@ -580,7 +580,12 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 action = parts[4]
                 try:
                     if action == "review":
-                        self._send_json(200, project_draft_review(self.project_root, chapter_index))
+                        review = _json_value(project_draft_review(self.project_root, chapter_index))
+                        review["automated_review_available"] = (
+                            self.dependencies.drafting_client is not None
+                            and review["review_action_ready"]
+                        )
+                        self._send_json(200, review)
                         return
                     if action == "outcome":
                         self._send_json(200, project_chapter_outcome(self.project_root, chapter_index))
@@ -1223,6 +1228,38 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 action = parts[4]
                 payload = self._read_json()
                 try:
+                    if action == "review":
+                        if self.dependencies.drafting_client is None:
+                            raise BeginnerRequestError(
+                                503,
+                                "Configure a provider before running the Chapter critics.",
+                            )
+                        draft_version = payload.get("draft_version")
+                        candidate_sha256 = payload.get("candidate_sha256")
+                        if type(draft_version) is not int:
+                            raise BeginnerRequestError(400, "draft_version must be an integer")
+                        if not isinstance(candidate_sha256, str):
+                            raise BeginnerRequestError(400, "candidate_sha256 must be a string")
+                        result = review_candidate_chapter(
+                            self.project_root,
+                            chapter_index,
+                            draft_version=draft_version,
+                            candidate_sha256=candidate_sha256,
+                            llm=self.dependencies.drafting_client,
+                        )
+                        self._send_json(
+                            200,
+                            {
+                                "chapter_index": result.chapter_index,
+                                "draft_version": result.draft_version,
+                                "candidate_sha256": result.candidate_sha256,
+                                "validation_artifact": result.validation_path.relative_to(
+                                    self.project_root.resolve()
+                                ).as_posix(),
+                                "reused": result.reused,
+                            },
+                        )
+                        return
                     if action == "accept-latest-draft":
                         command_id = payload.get("command_id")
                         if not isinstance(command_id, str) or not command_id:

@@ -9,6 +9,7 @@ import pytest
 import yaml
 
 import auteur.beginner.chapter_generation as generation
+from auteur.beginner.post_draft import chapter_review_upstream_fingerprint, project_draft_review
 from auteur.blueprint import StoryBlueprint
 from auteur.beginner.book_orientation import project_book_orientation
 from auteur.expression import ChapterExpressionStore, ExpressionStore
@@ -275,6 +276,8 @@ def test_completion_writes_working_only_and_preserves_unknown_latency(tmp_path, 
     assert result.draft_path.name == "draft_v1.md"
     assert result.elapsed_seconds is None
     assert metadata["status"] == "working"
+    assert metadata["upstream_fingerprint"] == chapter_review_upstream_fingerprint(root, 6)
+    assert project_draft_review(root, 6).review_action_ready is True
     assert "generation_elapsed_seconds" not in metadata
     assert not (root / "chapters" / "06" / "final.md").exists()
 

@@ -848,6 +848,8 @@ def complete_chapter_generation(
         )
     metadata_path = draft_path.with_suffix(".meta.json")
     write_host_agent_response(response_path, response)
+    from .post_draft import chapter_review_upstream_fingerprint
+
     metadata: dict[str, Any] = {
         "chapter_index": chapter_index,
         "draft_version": version,
@@ -857,6 +859,7 @@ def complete_chapter_generation(
         "generation_request_sha256": request.request_sha256,
         "generation_response_sha256": response_sha,
         "generation_source_fingerprint": current_fingerprint,
+        "upstream_fingerprint": chapter_review_upstream_fingerprint(root, chapter_index),
         "generation_backend": response.backend,
         "generation_runtime": response.runtime,
         "generation_model": response.model,

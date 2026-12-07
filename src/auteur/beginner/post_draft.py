@@ -36,6 +36,7 @@ class DraftReviewProjection:
     source_draft: str | None
     draft_text: str | None
     draft_version: int | None
+    draft_sha256: str | None
     production_status: ChapterProductionStatus
     accepted: bool
     review_artifact: str | None = None
@@ -49,6 +50,7 @@ class DraftReviewProjection:
     recommended_next_action: str = ""
     stale: bool = False
     review_stale: bool = False
+    review_action_ready: bool = False
     creative_discoveries: list[dict[str, str]] = field(default_factory=list)
     reconciliation_available: bool = False
 
@@ -87,17 +89,28 @@ def _draft_version(path: Path) -> int:
     return int(match.group(1))
 
 
-def _upstream_fingerprint(project_root: Path) -> str:
+def chapter_review_upstream_fingerprint(project_root: Path, chapter_index: int) -> str:
+    """Fingerprint the accepted story and current/prior Chapter context."""
     digest = hashlib.sha256()
-    for path in sorted(
-        [
-            project_root / "story_identity.yaml",
-            project_root / "blueprint.yaml",
-            project_root / "outline.yaml",
-        ]
-        + list(project_root.glob("chapters/*/outline.yaml"))
-        + list(project_root.glob("chapters/*/scene*.yaml"))
-    ):
+    paths = [
+        project_root / "story_identity.yaml",
+        project_root / "blueprint.yaml",
+        project_root / "outline.yaml",
+        project_root / "bible.json",
+    ]
+    chapter_root = project_root / "chapters"
+    if chapter_root.is_dir():
+        for directory in chapter_root.iterdir():
+            try:
+                index = int(directory.name)
+            except ValueError:
+                continue
+            if not directory.is_dir() or index > chapter_index:
+                continue
+            paths.extend((directory / "outline.yaml", directory / "final.md"))
+            paths.extend(directory.glob("scene*.yaml"))
+            paths.extend((directory / "scenes").glob("*.yaml"))
+    for path in sorted(paths):
         if path.is_file():
             digest.update(path.relative_to(project_root).as_posix().encode())
             digest.update(path.read_bytes())
@@ -182,6 +195,7 @@ def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewP
     expression = latest if latest is not None else (final if final.is_file() else None)
     draft_text = expression.read_text(encoding="utf-8") if expression else None
     version = _draft_version(latest) if latest else None
+    draft_sha256 = hashlib.sha256(latest.read_bytes()).hexdigest() if latest else None
     accepted = final.is_file() and (latest is None or final.read_bytes() == latest.read_bytes())
     stale = False
     review_stale = False
@@ -195,7 +209,9 @@ def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewP
                 if not isinstance(metadata, dict):
                     raise ValueError("expected an object")
                 if "upstream_fingerprint" in metadata:
-                    stale = metadata.get("upstream_fingerprint") != _upstream_fingerprint(project_root)
+                    stale = metadata.get("upstream_fingerprint") != chapter_review_upstream_fingerprint(
+                        project_root, chapter_index
+                    )
                 expected_hash = metadata.get("candidate_sha256")
                 if "candidate_sha256" in metadata:
                     if not isinstance(expected_hash, str) or not re.fullmatch(r"[0-9a-fA-F]{64}", expected_hash):
@@ -205,6 +221,18 @@ def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewP
                 stale = True
                 review_stale = True
                 metadata_error = f"Invalid review metadata: {exc}"
+
+    review_action_ready = bool(
+        latest is not None
+        and not accepted
+        and not stale
+        and not review_stale
+        and draft_sha256 is not None
+        and metadata.get("candidate_sha256") == draft_sha256
+        and metadata.get("upstream_fingerprint")
+        == chapter_review_upstream_fingerprint(project_root, chapter_index)
+        and not (chapter_dir / f"validation_v{version}.json").is_file()
+    )
 
     blocking: list[str] = []
     warnings: list[str] = []
@@ -217,15 +245,23 @@ def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewP
             review_artifact = report_path.name
             try:
                 blocking, warnings = _findings(json.loads(report_path.read_text(encoding="utf-8")))
-                review_available = not review_stale
-                if review_stale:
-                    review_error = metadata_error or "The draft changed after this review. Review findings are stale."
+                review_available = not review_stale and not stale
+                if review_stale or stale:
+                    review_error = metadata_error or (
+                        "The draft changed after this review. Review findings are stale."
+                        if review_stale
+                        else "The draft was prepared against an older story plan."
+                    )
                     blocking = []
                     warnings = []
             except (OSError, json.JSONDecodeError, ValueError) as exc:
                 review_error = f"invalid review artifact: {exc}"
         else:
-            review_error = f"review artifact missing for draft_v{version}"
+            review_error = (
+                metadata_error or "The draft was prepared against an older story plan."
+                if stale
+                else f"review artifact missing for draft_v{version}"
+            )
 
     if accepted:
         status = ChapterProductionStatus.ACCEPTED
@@ -268,6 +304,7 @@ def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewP
         source_draft=latest.name if latest else None,
         draft_text=draft_text,
         draft_version=version,
+        draft_sha256=draft_sha256,
         production_status=status,
         accepted=accepted,
         review_artifact=review_artifact,
@@ -283,6 +320,7 @@ def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewP
         recommended_next_action=next_action,
         stale=stale,
         review_stale=review_stale,
+        review_action_ready=review_action_ready,
         creative_discoveries=discoveries,
         reconciliation_available=reconciliation_available,
     )
