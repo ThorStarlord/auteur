@@ -535,9 +535,18 @@ def _beginner_workspace_progress(project_root: Path) -> dict[str, Any] | None:
         and handoff.source_fingerprint
         == accepted_milestone_fingerprint(session.accepted_milestones)
     )
+    chapter_one_accepted = (
+        ready and _legacy_chapter_prose_status(root, "01") == "accepted"
+    )
 
     result: dict[str, Any] = {
-        "status": "chapter_draft_ready" if ready else "present",
+        "status": (
+            "chapter_accepted"
+            if chapter_one_accepted
+            else "chapter_draft_ready"
+            if ready
+            else "present"
+        ),
         "workspace_id": summary.workspace_id,
         "title": summary.title,
         "session_version": session.session_version,
@@ -545,6 +554,7 @@ def _beginner_workspace_progress(project_root: Path) -> dict[str, Any] | None:
     }
     if ready:
         result["chapter_index"] = 1
+    if ready and not chapter_one_accepted:
         result["suggested_command"] = (
             "python -m auteur.beginner.chapter_generation "
             f"--project {shlex.quote(str(root))} --chapter 1 "

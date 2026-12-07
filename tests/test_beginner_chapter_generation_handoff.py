@@ -11,6 +11,8 @@ import yaml
 from auteur.beginner.application import BeginnerWorkspaceApplication, BeginnerWorkspaceError
 from auteur.beginner.chapter_generation import main as chapter_generation_main
 from auteur.beginner.contracts import AcceptedMilestoneReference, RevisionRef
+from auteur.beginner.drafting import accept_beginner_chapter
+from auteur.beginner.post_draft import accept_latest_chapter
 from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.expression import BookExpressionStore, ChapterExpressionStore, ExpressionStore
 from auteur.narrative_realization.loader.scene_loader import SceneLoader
@@ -150,6 +152,47 @@ def test_status_does_not_choose_between_beginner_workspaces(tmp_path: Path) -> N
     }
     assert status["suggested_command"] is None
     assert "choose a workspace" in format_status(status)
+
+
+def test_accepted_beginner_chapter_suppresses_its_stale_generation_handoff(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    app = _workspace(root)
+    version = app.projection().session_version
+    prepared = app.prepare_host_agent_chapter_generation(
+        expected_session_version=version,
+        command_id="accepted-chapter-handoff",
+    )
+    request = load_host_agent_request(prepared.request_path)
+    response = build_host_agent_response(
+        request,
+        "Lysa recorded what the outer post showed without deciding what the chart meant.",
+    )
+    app.complete_host_agent_chapter_generation(
+        expected_session_version=version,
+        command_id="accepted-chapter-handoff",
+        response_payload=response.model_dump(),
+    )
+    accept_latest_chapter(
+        root,
+        1,
+        command_id="accept-beginner-chapter",
+        owner=accept_beginner_chapter,
+    )
+
+    status = gather_status(root)
+
+    workspace = status["beginner_workspace"]
+    assert workspace["status"] == "chapter_accepted"
+    assert workspace.get("suggested_command") is None
+    assert status["suggested_command"] is None
+
+    workflow = WorkflowEngine(root).analyze().to_dict()
+    assert not any(
+        item["label"] == "Prepare Chapter 1 from accepted Beginner plans"
+        for item in workflow["actions"]
+    )
 
 
 def test_accepted_discovery_plans_reach_real_chapter_request_without_fake_canon(tmp_path: Path) -> None:
