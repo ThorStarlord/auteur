@@ -1,0 +1,59 @@
+artifact_id: chapter_06:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_06
+  revision: 1
+  content_hash: sha256:57b0af297af5e147428408e8445f50c388b0da1fdfe28ce4631c7b0352bbab27
+source_scenes:
+- scene_id: the-entry-date
+  expression_candidate_id: the-entry-date:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:3dcc2cac966fa2945b74afe77f57e17ff34b61e7025e16cf5fc62ab0cc68a816
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:304bca39e99451ade298db1b0fb46db0accd1e2ee9cfe8c305adc07dea845e6b
+  freshness: fresh
+  review_state: none
+- scene_id: two-readings
+  expression_candidate_id: two-readings:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:4cca74803ea4d426fbc14b70f58a077e0abc4a10146f0368cf23f07ff7a4d5ff
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:b12221e77b2523f3c489360ce08e02d86c01893d807deb5dc43d1bb5334f1957
+  freshness: fresh
+  review_state: none
+- scene_id: the-next-bell
+  expression_candidate_id: the-next-bell:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:fc8a604549ab41f02165d2305b256ef1940b80db1b3b43e4feddb86c349e3716
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:681fc409b51356539fefd4f020343ce20fa7ad36c1a91c5ee5d21603464567bc
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- the-entry-date
+- two-readings
+- the-next-bell
+section_map:
+- section_id: the-entry-date
+  kind: scene
+  expression_revision: 1
+- section_id: two-readings
+  kind: scene
+  expression_revision: 1
+- section_id: the-next-bell
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:ec153679b8ae96001c485fdf9350bc0a8aba8ce42be8139efc7b564c53c2e544
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-07T23:42:10.718536+00:00'
+accepted_by: simulated-author

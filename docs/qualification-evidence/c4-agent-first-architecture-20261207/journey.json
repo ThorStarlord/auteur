@@ -300,7 +300,7 @@
       "qualification_ceiling": "Focused L1/L2 development evidence only; no L3 regression or release qualification."
     },
     "retained_tree_note": "The project tree is committed with disposable author and product artifacts. Its local Beginner workspace command logs contain capability owner tokens and temporary lock files; those paths are excluded from Git. The active local project remains intact.",
-    "claim_ceiling": "This demonstrates accepted Chapters 1-3 carried through existing planning, drafting, acceptance, Scene and Chapter Expression owners into a fresh proposed three-Chapter Book assembly and local export. It does not complete the project's 25-Chapter Book, establish Book reconciliation/completion, C7, M4/M6, provider-backed Chapter critics, human usability, independent creative effectiveness, L3, or release qualification.",
+    "claim_ceiling": "This is bounded actual-owner construction through six accepted Chapters, their accepted Scene Realizations and Scene/Chapter Expressions, and a fresh proposed six-Chapter Book export. It does not complete the planned 25-Chapter Book or establish Book reconciliation/completion, C7/M4, M6, configured-provider criticism, human usability, independent creative effectiveness, L3 regression, or release qualification.",
     "chapter_3": {
       "source_commit": "f905dd6a4643f666ff9db725ebcd64322e10d98f",
       "runtime": "Disposable Project through the source worktree; Python 3.12.8 venv console entry with PYTHONPATH resolving auteur inside this checkout.",
@@ -976,6 +976,245 @@
         ]
       },
       "claim_ceiling": "This is bounded actual-owner construction and source-focused status evidence through five accepted Chapters, their accepted Scene/Chapter Expressions, and a fresh proposed five-Chapter Book export. No provider-backed criticism, Book acceptance/reconciliation, complete 25-Chapter Book, Series-scale construction, human visual-browser usability, L3 regression, M1/M4/M5/M6, or release qualification is established."
+    },
+    "chapter_6": {
+      "source_commit": "bf30821ef3e66bd5eafd91e35cf3e2d23e7403a8",
+      "source_branch": "codex/series-book7-20261206",
+      "runtime": {
+        "python": "3.12.8",
+        "executable": "H:/Python/Python312/python.exe",
+        "source_import": "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206/src/auteur/__init__.py"
+      },
+      "disposable_project": "project-chapter2-artistic-revision-20261207/",
+      "planning": {
+        "owner": "Existing Chapter Planning proposal and explicit acceptance owners",
+        "command_id": "c4-chapter6-plan-arc-crosswalk-20261207",
+        "request_sha256": "552759c4fa3f89974bec2c5586cbc15961f821c9f7fba2c735688d3dd8a07ce3",
+        "source_fingerprint": "f28222b5baf1c1e4d6592312d116e4a52b84f278c305e993be1c5ee8f45fa024",
+        "accepted_plan_sha256": "cba519748177f7c6468baefa5eb0904dc82bebd965daeb62cfa4c0f87b74ac6f",
+        "scene_id_map": {
+          "the-entry-date": "scene_06_01",
+          "two-readings": "scene_06_02",
+          "the-next-bell": "scene_06_03"
+        },
+        "pov_character": "Lysa in all three Scenes",
+        "planning_only_arc_crosswalk": "The accepted Blueprint uses the generic protagonist archetype Detective; prior accepted Chapter POV evidence names Lysa and touched the same protagonist milestone in Chapter 3. Terminal punctuation is normalized for matching. The Blueprint label and percentage remain unchanged.",
+        "all_three_causal_readings_left_open": true,
+        "culprit_or_chart_safety_verdict_added": false
+      },
+      "chapter_generation": {
+        "response_authoring": "The active agent completed exact persisted host-agent requests through the existing Chapter Generation owner contract; provider is recorded as host-agent/UNAVAILABLE/UNAVAILABLE, and no external model call is claimed.",
+        "source_bound_revision_chain": [
+          {
+            "command_id": "c4-chapter6-draft-v1-20261207",
+            "request_sha256": "263b2c721cef35a5852d47c7b57cb2d2868086335310142f4dc41fbdb6b34d7f",
+            "response_sha256": "5b22d1702733be837bf228be2996541f5603a29c349a35b4b43f98e1b850774d",
+            "draft_version": 1,
+            "candidate_sha256": "eb1972a70325de9f44d8e498e01a1370280cd7696d150c054376100ec177a303",
+            "accepted": false,
+            "note": "Initial console pipeline changed typographic quote characters to question marks; this candidate was not accepted."
+          },
+          {
+            "command_id": "c4-chapter6-revision-v1-20261207",
+            "request_sha256": "44d46f55ebc617e8f89c6f170917ff3e75e9fd06f1200806fe7317b92090d827",
+            "response_sha256": "2c4281284922f7123a528aeb2c3d062b99e1fb10d2819c4f7a4b42d6acc5af28",
+            "revision_of_draft_version": 1,
+            "draft_version": 2,
+            "candidate_sha256": "a05f4a24bc106cfa3f985cdb52ac93e51dca331977398c826f2fd864ee7a4fdc",
+            "word_count": 2979,
+            "provider": "host-agent/UNAVAILABLE/UNAVAILABLE"
+          }
+        ],
+        "accepted_final_sha256": "a05f4a24bc106cfa3f985cdb52ac93e51dca331977398c826f2fd864ee7a4fdc",
+        "accepted_word_count": 2979,
+        "manual_review": {
+          "accepted_plan_locations_match": [
+            "records office",
+            "chart room",
+            "ferry gangplank"
+          ],
+          "three_causal_readings_remain_open": true,
+          "culprit_or_chart_safety_verdict_added": false,
+          "chapter_title_is_only_heading": true,
+          "provider_critic_review": "not performed; no configured provider was available"
+        }
+      },
+      "acceptance": {
+        "owner": "Existing Chapter acceptance owner via accept_latest_chapter",
+        "command_id": "c4-simulated-author-accept-chapter6-20261207",
+        "candidate": "draft_v2.md",
+        "candidate_sha256": "a05f4a24bc106cfa3f985cdb52ac93e51dca331977398c826f2fd864ee7a4fdc",
+        "receipt_status": "complete",
+        "authority_exit_code": 0,
+        "final_matches_candidate": true,
+        "reconciliation": "keep_intentional_divergence for one heuristic possible-place flag referring to the already established records office; zero proposals and no canonical new place added.",
+        "story_identity_and_blueprint_changed": false,
+        "architecture_canonicalized": false
+      },
+      "scene_and_chapter_expression": {
+        "scene_expression_inputs": {
+          "source_map": "project-chapter2-artistic-revision-20261207/agent-output/scene-expression-inputs/source-map.json",
+          "boundary_basis": "Exact contiguous accepted Chapter text partitioned by the accepted three-Scene order at records-office, chart-room, and ferry-gangplank transitions.",
+          "scenes": [
+            {
+              "scene_id": "the-entry-date",
+              "source_paragraphs": [
+                1,
+                41
+              ],
+              "words": 935,
+              "candidate_id": "the-entry-date:prose_v001",
+              "content_hash": "sha256:af2ec4d4a9f6862706dae00c15747b90e1d2ede374efc095e8fa6f8fc1ca4eaf",
+              "lifecycle": "accepted",
+              "health": "valid",
+              "freshness": "fresh",
+              "validation_findings": []
+            },
+            {
+              "scene_id": "two-readings",
+              "source_paragraphs": [
+                42,
+                96
+              ],
+              "words": 1069,
+              "candidate_id": "two-readings:prose_v001",
+              "content_hash": "sha256:5b44a1a20ee4f00b6a5f20253e8da5620059d45f993dced0fbe99914aa615d6b",
+              "lifecycle": "accepted",
+              "health": "valid",
+              "freshness": "fresh",
+              "validation_findings": []
+            },
+            {
+              "scene_id": "the-next-bell",
+              "source_paragraphs": [
+                97,
+                133
+              ],
+              "words": 975,
+              "candidate_id": "the-next-bell:prose_v001",
+              "content_hash": "sha256:b248585bb00d726e978a6aacd8e76bdebaceac36ee5799b6f7eea91960f92ef8",
+              "lifecycle": "accepted",
+              "health": "valid",
+              "freshness": "fresh",
+              "validation_findings": []
+            }
+          ],
+          "reconstructs_accepted_chapter_exactly": true,
+          "source_map_sha256": "2f9ebe68ba9eb890f7385bac9e1a24903e951df2f91266894f80e6332e6bec75",
+          "prose_changed_during_partition": false,
+          "reconstructed_exactly": true
+        },
+        "scene_realizations": [
+          {
+            "scene_id": "the-entry-date",
+            "revision": 2,
+            "content_hash": "sha256:304bca39e99451ade298db1b0fb46db0accd1e2ee9cfe8c305adc07dea845e6b",
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh"
+          },
+          {
+            "scene_id": "two-readings",
+            "revision": 2,
+            "content_hash": "sha256:b12221e77b2523f3c489360ce08e02d86c01893d807deb5dc43d1bb5334f1957",
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh"
+          },
+          {
+            "scene_id": "the-next-bell",
+            "revision": 2,
+            "content_hash": "sha256:681fc409b51356539fefd4f020343ce20fa7ad36c1a91c5ee5d21603464567bc",
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh"
+          }
+        ],
+        "chapter_expression": {
+          "artifact_id": "chapter_06:expression_v001",
+          "content_hash": "sha256:ec153679b8ae96001c485fdf9350bc0a8aba8ce42be8139efc7b564c53c2e544",
+          "source_order": [
+            "the-entry-date",
+            "two-readings",
+            "the-next-bell"
+          ],
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "clean_export_sha256": "a05f4a24bc106cfa3f985cdb52ac93e51dca331977398c826f2fd864ee7a4fdc",
+          "clean_export_matches_accepted_final": true
+        }
+      },
+      "book_expression": {
+        "artifact_id": "book_01:expression_v005",
+        "chapter_order": [
+          "chapter_01",
+          "chapter_02",
+          "chapter_03",
+          "chapter_04",
+          "chapter_05",
+          "chapter_06"
+        ],
+        "title": "The outward reckoning",
+        "lifecycle": "proposed",
+        "freshness": "fresh",
+        "accepted_book_record_created": false,
+        "local_export": "project-chapter2-artistic-revision-20261207/agent-output/partial-book-v005.md",
+        "export_sha256": "ddfe829f80f07149187ca4e4ab273bc3961c82619cc13e293f283bbcdffb98bc",
+        "word_count": 17943,
+        "matches_exact_accepted_chapters_with_title_and_separators": true,
+        "auteur_markers_remaining": false
+      },
+      "implementation_defects": [
+        {
+          "finding": "Accepted Chapter milestone text differed from prior accepted milestone text only by terminal punctuation, so the planning-only crosswalk was omitted.",
+          "repair": "Normalize whitespace and terminal punctuation for milestone matching while preserving author text."
+        },
+        {
+          "finding": "The accepted Chapter plan allowed descriptive Scene IDs, but projection rejected them when writing canonical Scene structure paths.",
+          "repair": "Map descriptive IDs by accepted plan position to canonical Chapter Scene paths and preserve the source IDs for owner workflows."
+        }
+      ],
+      "verification": {
+        "focused_tests": {
+          "command": "tests/test_beginner_chapter_n_planning.py::test_generic_protagonist_arc_recognizes_accepted_named_pov_milestone tests/test_beginner_chapter_n_planning.py::test_chapter_n_structure_projection_maps_descriptive_scene_ids_by_plan_order tests/test_beginner_chapter_n_planning.py::test_accepted_chapter_plan_projects_through_scene_chapter_and_book_expression_owners",
+          "collected": 3,
+          "passed": 3,
+          "exit_code": 0
+        },
+        "ruff": "passed for changed source and test files",
+        "git_diff_check": "passed",
+        "live_next_action": {
+          "workflow_owner": "auteur workflow next",
+          "result": "Continue with Chapter 7",
+          "command": "auteur plan render blueprint.yaml 7",
+          "authority": "read_only"
+        },
+        "pytest_environment_note": "Unique workspace-local pytest basetemp; no cleanup failure."
+      },
+      "responsibility_handoff": {
+        "local_continuation": "Continue the next Chapter through the accepted Blueprint and existing Chapter/Scene/Expression owners.",
+        "whole_architecture_research_comparison": "Whole-Architecture research could revisit unresolved causal possibilities, but the accepted plan explicitly leaves all three open and the live workflow supplies a read-only Chapter 7 next action. No architectural ambiguity blocks that bounded work, so the local continuation has the clearer immediate product value; the Architecture remains noncanonical and can be revisited if later evidence makes it material.",
+        "next_selected_responsibility": "Continue Chapter 7 through existing owners."
+      },
+      "unchanged_authorial_state": {
+        "story_identity_and_blueprint_changed": false,
+        "architecture_remains_noncanonical": true,
+        "three_causal_readings_preserved": [
+          "deliberate alteration",
+          "safety choice",
+          "recording mistake"
+        ],
+        "book_acceptance_created": false
+      },
+      "claim_ceiling": "This is bounded actual-owner construction through six accepted Chapters, their accepted Scene Realizations and Scene/Chapter Expressions, and a fresh proposed six-Chapter Book export. It does not complete the planned 25-Chapter Book or establish Book reconciliation/completion, C7/M4, M6, configured-provider criticism, human usability, independent creative effectiveness, L3 regression, or release qualification."
+    },
+    "live_next_action": {
+      "workflow_owner": "auteur workflow next",
+      "result": "Continue with Chapter 7",
+      "command": "auteur plan render blueprint.yaml 7",
+      "authority": "read_only",
+      "book_reconciliation": "after all 25 planned Chapters have accepted expressions"
     }
   },
   "chapter_review_action_verification": {

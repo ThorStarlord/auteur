@@ -1,0 +1,105 @@
+id: scene_06_01
+chapter_id: chapter_06
+status: ready
+narrative_position: 1
+story_time: During the final bounded interval, before the next bell
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+- keeper
+goal:
+  actor_id: lysa
+  objective: Determine whether the two dated entries establish a physical transfer
+    of the scale-key reference.
+  rationale: The ferry master will decide at the next bell.
+opposition:
+  source_id: external
+  pressure: The register headings name dates but do not identify the event or source
+    each date records.
+  rationale: The surviving documents do not record a transfer.
+turn:
+  type: discovery
+  event: The same scale-key reference appears in two records, but their source relationship
+    is unknown.
+  impact: The dates cannot be treated as independent witnesses to a physical transfer.
+decision:
+  actor_id: lysa
+  choice: Keep the dates in separate entries and mark the transfer as unproved.
+  rationale: The pages support their written headings and order, not a movement of
+    the key.
+outcome:
+  result: partial
+  knowledge_added:
+  - The matching reference appears in both records under different headings and dates.
+  - Neither record identifies a transfer, handler, or link to use on the chart.
+  knowledge_questioned:
+  - The apparent sequence of dates establishes one physical chronology.
+  emotional_shifts:
+    lysa: becomes more cautious about what the records can establish
+  consequences:
+  - Lysa carries a bounded comparison to the chart room before the final bell.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The index date follows the separate register date beside the same reference.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The ferry master granted one final interval and retains the sailing decision.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional:
+    lysa:
+      state: determined
+      intensity: moderate
+      rationale: The final comparison is still available before the bell.
+exit_state:
+  knowledge:
+  - what: The index date follows the separate register date beside the same reference.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The ferry master granted one final interval and retains the sailing decision.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The matching reference appears in both records under different headings
+      and dates.
+    how_known: inferred
+    degree: certain
+    source: document
+  - what: Neither record identifies a transfer, handler, or link to use on the chart.
+    how_known: inferred
+    degree: certain
+    source: document
+  emotional:
+    lysa:
+      state: wary
+      intensity: moderate
+      rationale: Lysa has removed an unsupported arrow from her comparison.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ the-entry-date\ncanonical_scene_id: scene_06_01\naccepted_plan_path: chapters/06/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_06\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:57b0af297af5e147428408e8445f50c388b0da1fdfe28ce4631c7b0352bbab27\nplan_request_id:\
+  \ chapter-06-plan-c4-chapter6-plan-arc-crosswalk-20261207:552759c4fa3f8997\nplan_request_sha256:\
+  \ 552759c4fa3f89974bec2c5586cbc15961f821c9f7fba2c735688d3dd8a07ce3\nscene_plan:\n\
+  \  scene_id: the-entry-date\n  pov_character: Lysa\n  location: harbor records office\n\
+  \  summary: Lysa asks the keeper to distinguish the act each date records, and he\
+  \ can\n    support only that each reference was entered in a different record, not\
+  \ that a\n    key moved or was used on either date. She replaces the single implied\
+  \ chronology\n    with two bounded entries and marks the transfer as unproved.\n\
+  \  key_events:\n  - The keeper reads the narrow heading as entered but cannot specify\
+  \ whether it dates\n    the reference or its entry into the volume.\n  - Lysa compares\
+  \ the index date and the separate register date without joining either\n    to the\
+  \ chart's transfer.\n  - She writes down what each record establishes and leaves\
+  \ the handler and the pale\n    line's cause unknown.\n  character_state_changes:\
+  \ []\n  arc_advancements: []\n  estimated_tension: 6\n  emotional_tone: wary\nprojection:\n\
+  \  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n  version:\
+  \ 1\n  authority: working_projection\n  unmodeled_fields_remain_open: true"
+tags: []

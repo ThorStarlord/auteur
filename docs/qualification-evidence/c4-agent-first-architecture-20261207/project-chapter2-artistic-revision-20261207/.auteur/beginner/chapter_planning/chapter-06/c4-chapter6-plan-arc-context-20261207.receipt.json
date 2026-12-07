@@ -1,0 +1,25 @@
+{
+  "status": "awaiting_host_agent",
+  "chapter_index": 6,
+  "command_id": "c4-chapter6-plan-arc-context-20261207",
+  "candidate_id": "c4-chapter6-plan-arc-context-20261207",
+  "request_id": "chapter-06-plan-c4-chapter6-plan-arc-context-20261207:404caa135f5babbf",
+  "request_sha256": "404caa135f5babbf81a1b0f1d95e277c3773b44cd0da073a7ff254760d2c3555",
+  "source_fingerprint": "14305c46f252b78408ff010ccdf7d346f225709a1d37c1cc94f4d5f160b3ff91",
+  "accepted_chapter_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md",
+    "chapters/03/final.md",
+    "chapters/04/final.md",
+    "chapters/05/final.md"
+  ],
+  "accepted_expression_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md",
+    "chapters/03/final.md",
+    "chapters/04/final.md",
+    "chapters/05/final.md"
+  ],
+  "request_path": ".auteur/beginner/chapter_planning/chapter-06/c4-chapter6-plan-arc-context-20261207.request.json",
+  "response_path": ".auteur/beginner/chapter_planning/chapter-06/c4-chapter6-plan-arc-context-20261207.response.json"
+}

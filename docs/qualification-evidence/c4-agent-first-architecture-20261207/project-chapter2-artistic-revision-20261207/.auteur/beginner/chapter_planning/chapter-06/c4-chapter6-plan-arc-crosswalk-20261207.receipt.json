@@ -1,0 +1,33 @@
+{
+  "status": "accepted",
+  "chapter_index": 6,
+  "command_id": "c4-chapter6-plan-arc-crosswalk-20261207",
+  "candidate_id": "c4-chapter6-plan-arc-crosswalk-20261207",
+  "request_id": "chapter-06-plan-c4-chapter6-plan-arc-crosswalk-20261207:552759c4fa3f8997",
+  "request_sha256": "552759c4fa3f89974bec2c5586cbc15961f821c9f7fba2c735688d3dd8a07ce3",
+  "source_fingerprint": "f28222b5baf1c1e4d6592312d116e4a52b84f278c305e993be1c5ee8f45fa024",
+  "accepted_chapter_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md",
+    "chapters/03/final.md",
+    "chapters/04/final.md",
+    "chapters/05/final.md"
+  ],
+  "accepted_expression_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md",
+    "chapters/03/final.md",
+    "chapters/04/final.md",
+    "chapters/05/final.md"
+  ],
+  "request_path": ".auteur/beginner/chapter_planning/chapter-06/c4-chapter6-plan-arc-crosswalk-20261207.request.json",
+  "response_path": ".auteur/beginner/chapter_planning/chapter-06/c4-chapter6-plan-arc-crosswalk-20261207.response.json",
+  "candidate_path": ".auteur/beginner/chapter_planning/chapter-06/c4-chapter6-plan-arc-crosswalk-20261207.candidate.yaml",
+  "candidate_sha256": "cba519748177f7c6468baefa5eb0904dc82bebd965daeb62cfa4c0f87b74ac6f",
+  "response_sha256": "766569345d8ca58eff0ebd685ecdc5b8a877f01e173ce4aeb7fd743d09f05f82",
+  "acceptance_command_id": "accept-c4-chapter6-plan-arc-crosswalk-20261207",
+  "accepted_artifact_id": "chapter_06",
+  "accepted_revision": 1,
+  "accepted_artifact_content_hash": "sha256:57b0af297af5e147428408e8445f50c388b0da1fdfe28ce4631c7b0352bbab27",
+  "accepted_content_sha256": "cba519748177f7c6468baefa5eb0904dc82bebd965daeb62cfa4c0f87b74ac6f"
+}

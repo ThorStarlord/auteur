@@ -272,6 +272,78 @@
       "scene_expression_freshness": "fresh",
       "scene_realization_revision": 1,
       "scene_realization_freshness": "fresh"
+    },
+    {
+      "scene_id": "the-entry-date",
+      "chapter_id": "chapter_06",
+      "source_ref": "chapters/06/final.md",
+      "source_sha256": "a05f4a24bc106cfa3f985cdb52ac93e51dca331977398c826f2fd864ee7a4fdc",
+      "source_authority": "accepted_beginner_chapter_expression",
+      "paragraph_range_inclusive": [
+        1,
+        41
+      ],
+      "paragraph_count": 41,
+      "word_count": 935,
+      "segment_sha256": "af2ec4d4a9f6862706dae00c15747b90e1d2ede374efc095e8fa6f8fc1ca4eaf",
+      "input_ref": "agent-output/scene-expression-inputs/chapter_06_the-entry-date.md",
+      "authority": "working_scene_expression_input",
+      "boundary_basis": "Accepted Chapter 6 Scene order; exact contiguous source segments split at the records-office, chart-room, and ferry-gangplank transitions.",
+      "selected_candidate_id": "the-entry-date:prose_v001",
+      "scene_expression_revision": 1,
+      "scene_expression_content_hash": "sha256:af2ec4d4a9f6862706dae00c15747b90e1d2ede374efc095e8fa6f8fc1ca4eaf",
+      "scene_expression_freshness": "fresh",
+      "scene_realization_revision": 2,
+      "scene_realization_content_hash": "sha256:304bca39e99451ade298db1b0fb46db0accd1e2ee9cfe8c305adc07dea845e6b",
+      "scene_realization_freshness": "fresh"
+    },
+    {
+      "scene_id": "two-readings",
+      "chapter_id": "chapter_06",
+      "source_ref": "chapters/06/final.md",
+      "source_sha256": "a05f4a24bc106cfa3f985cdb52ac93e51dca331977398c826f2fd864ee7a4fdc",
+      "source_authority": "accepted_beginner_chapter_expression",
+      "paragraph_range_inclusive": [
+        42,
+        96
+      ],
+      "paragraph_count": 55,
+      "word_count": 1069,
+      "segment_sha256": "5b44a1a20ee4f00b6a5f20253e8da5620059d45f993dced0fbe99914aa615d6b",
+      "input_ref": "agent-output/scene-expression-inputs/chapter_06_two-readings.md",
+      "authority": "working_scene_expression_input",
+      "boundary_basis": "Accepted Chapter 6 Scene order; exact contiguous source segments split at the records-office, chart-room, and ferry-gangplank transitions.",
+      "selected_candidate_id": "two-readings:prose_v001",
+      "scene_expression_revision": 1,
+      "scene_expression_content_hash": "sha256:5b44a1a20ee4f00b6a5f20253e8da5620059d45f993dced0fbe99914aa615d6b",
+      "scene_expression_freshness": "fresh",
+      "scene_realization_revision": 2,
+      "scene_realization_content_hash": "sha256:b12221e77b2523f3c489360ce08e02d86c01893d807deb5dc43d1bb5334f1957",
+      "scene_realization_freshness": "fresh"
+    },
+    {
+      "scene_id": "the-next-bell",
+      "chapter_id": "chapter_06",
+      "source_ref": "chapters/06/final.md",
+      "source_sha256": "a05f4a24bc106cfa3f985cdb52ac93e51dca331977398c826f2fd864ee7a4fdc",
+      "source_authority": "accepted_beginner_chapter_expression",
+      "paragraph_range_inclusive": [
+        97,
+        133
+      ],
+      "paragraph_count": 37,
+      "word_count": 975,
+      "segment_sha256": "b248585bb00d726e978a6aacd8e76bdebaceac36ee5799b6f7eea91960f92ef8",
+      "input_ref": "agent-output/scene-expression-inputs/chapter_06_the-next-bell.md",
+      "authority": "working_scene_expression_input",
+      "boundary_basis": "Accepted Chapter 6 Scene order; exact contiguous source segments split at the records-office, chart-room, and ferry-gangplank transitions.",
+      "selected_candidate_id": "the-next-bell:prose_v001",
+      "scene_expression_revision": 1,
+      "scene_expression_content_hash": "sha256:b248585bb00d726e978a6aacd8e76bdebaceac36ee5799b6f7eea91960f92ef8",
+      "scene_expression_freshness": "fresh",
+      "scene_realization_revision": 2,
+      "scene_realization_content_hash": "sha256:681fc409b51356539fefd4f020343ce20fa7ad36c1a91c5ee5d21603464567bc",
+      "scene_realization_freshness": "fresh"
     }
   ],
   "chapter_sources_exact": true
