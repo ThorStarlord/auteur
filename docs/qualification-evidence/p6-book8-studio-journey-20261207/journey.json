@@ -458,6 +458,61 @@
     },
     "evidence_limit": "This is substantive owner-mediated whole-Book working architecture and fresh-context resumption, not an accepted Book 9 Identity, Structure, realized Book, Series outcome, M5/C9 completion, or M6."
   },
+  "studio_book9_continuation": {
+    "source_commit_sha": "df3da518397b596539a0b54da33b29fc9d2815e1",
+    "working_book_resume": {
+      "execution": "isolated Python 3.12.8 environment with installed Auteur wheel",
+      "book_number": 9,
+      "title": "The Missing Cue",
+      "authority": "working_noncanonical",
+      "freshness": "ready",
+      "source_changed": false,
+      "series_changed": false,
+      "accepted_series_history_changed": false,
+      "revision": 0,
+      "unresolved_development_questions": [
+        "physical_mark_detail",
+        "stage_manager_identity",
+        "invitation_wording"
+      ],
+      "open_author_decisions": 0,
+      "request_sha256": "95155dbb6dcb6941ae2179dfd145a0d4a4e7ea2db3bf51729d79410516963e42",
+      "series_request_sha256": "e8fc228a92c22915fe054e53fdba6393a0a2107ea2fa65c9b28da5a3f02434f5",
+      "source_sha256": "2bd3f067648b75352b4c8a55fd289f562a9bd0104b1a8b011d66daa6b09095db",
+      "content_sha256": "71b75baedbfa979c63d649451f27bbd8101592a6a7eb28058c1672652459a02f",
+      "accepted_series_history_sha256": "491da270fede67b6fbc058bc3e07bd83dde0fde10feba3d19203d85fdd536b0b",
+      "accepted_book_direction_sha256": "sha256:08f8f43c8a72c7f7203d42f66b5e82eef48bc01112adb84af5a6a22a20e181ff"
+    },
+    "served_studio": {
+      "execution": "local source-served Studio in headless Chromium using Playwright",
+      "route": "/studio.html?canvas=rooms-in-common-series&atelier",
+      "entry": "Living Atlas -> Fair-play mystery concept -> Open Book 9",
+      "observed_state": "Book 9 card showed Working, agent proposal, not accepted; current Architecture; next action Develop this element",
+      "browser_errors": [],
+      "project_tree_files_before_and_after": 353,
+      "project_tree_differences": 0,
+      "observed_create_or_open_request": "The Studio made one idempotent create-or-open POST while opening the canvas; the retained disposable project tree was unchanged.",
+      "human_usability_claim": false
+    },
+    "projection_performance": {
+      "project": "same 353-file disposable Book 8/9 Series copy; same Python process and identical projected output",
+      "uncached_seconds": 21.249,
+      "request_scoped_cache_seconds": 12.976,
+      "approximate_reduction_percent": 39,
+      "projected_output_bytes": 99078,
+      "working_books": 3,
+      "planned_books": 6,
+      "cache_lifetime": "one Series context projection; each later projection reloads owner state",
+      "persisted_state_changed": false
+    },
+    "verification": {
+      "focused_tests": "tests/test_beginner_studio_series_context.py: 11 passed",
+      "served_book_browser_test": "tests/test_beginner_studio_atelier_book_browser.py::test_currently_planned_later_book_starts_in_the_studio_and_resumes: 1 passed",
+      "ruff": "passed on changed Python files",
+      "git_diff_check": "passed"
+    },
+    "evidence_limit": "This reaches a current, noncanonical Working Book proposal from the served Studio and confirms a read-only currentness path. It does not accept Book 9, realize its prose, establish C9/M5 or M6, or qualify human usability, L3 regression, or release readiness."
+  },
   "known_limits": [
     "The saved Book 8 Structure report is stale and still reflects pre-revision content; no current Structure diagnostic pass is claimed.",
     "The accepted generic Mystery contract snapshot contains suspect-pool and detective-danger/victim setup expectations that do not fit every quiet environmental or record-based puzzle; this did not reach Book 8 Chapter generation, and the accepted story meaning was preserved.",
