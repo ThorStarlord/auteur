@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import shlex
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -21,6 +22,8 @@ from auteur.host_agent import (
 from auteur.identity import compile_to_blueprint
 from auteur.project import Project
 from auteur.provenance import ArtifactStore, Lifecycle
+from auteur.status import format_status, gather_status
+from auteur.workflow.engine import WorkflowEngine, _normalize_windows_paths
 
 
 def _workspace(root: Path) -> BeginnerWorkspaceApplication:
@@ -67,6 +70,86 @@ def _workspace(root: Path) -> BeginnerWorkspaceApplication:
             command_id=command_id,
         )
     return app
+
+
+def test_status_and_workflow_continue_from_one_ready_beginner_workspace(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    root = tmp_path / "project with spaces"
+    app = _workspace(root)
+    version = app.session_store.load().session_version
+    session_path = app.session_store.session_path
+    session_bytes = session_path.read_bytes()
+    identity_bytes = (root / "story_identity.yaml").read_bytes()
+    blueprint_bytes = (root / "blueprint.yaml").read_bytes()
+
+    status = gather_status(root)
+
+    workspace = status["beginner_workspace"]
+    assert workspace["status"] == "chapter_draft_ready"
+    assert workspace["workspace_id"] == app.workspace_id
+    assert workspace["session_version"] == version
+    assert workspace["chapter_index"] == 1
+    assert status["suggested_command"] == workspace["suggested_command"]
+    assert "python -m auteur.beginner.chapter_generation" in workspace["suggested_command"]
+    assert "--workspace-id discovery-workspace" in workspace["suggested_command"]
+    assert f"--expected-session-version {version}" in workspace["suggested_command"]
+    rendered_status = format_status(status)
+    assert "Beginner workspace:" in rendered_status
+    assert workspace["suggested_command"] in rendered_status
+    assert session_path.read_bytes() == session_bytes
+
+    workflow = WorkflowEngine(root).analyze().to_dict()
+    action = next(
+        item
+        for item in workflow["actions"]
+        if item["label"] == "Prepare Chapter 1 from accepted Beginner plans"
+    )
+    assert action["command"] == workspace["suggested_command"]
+    assert action["authority"] == "candidate_generation"
+    assert action["auto_executable"] is False
+    assert not any(
+        item["label"] in {"Draft first chapter", "Compile chapter outlines"}
+        for item in workflow["actions"]
+    )
+    assert session_path.read_bytes() == session_bytes
+
+    command_parts = shlex.split(_normalize_windows_paths(workspace["suggested_command"]))
+    assert command_parts[:3] == [
+        "python",
+        "-m",
+        "auteur.beginner.chapter_generation",
+    ]
+    assert chapter_generation_main(command_parts[3:]) == 0
+    output = json.loads(capsys.readouterr().out)
+    request = load_host_agent_request(Path(output["request_path"]))
+    assert request.role == "chapter_generation"
+    assert (root / "story_identity.yaml").read_bytes() == identity_bytes
+    assert (root / "blueprint.yaml").read_bytes() == blueprint_bytes
+    assert session_path.read_bytes() == session_bytes
+    assert not (root / "chapters" / "01" / "final.md").exists()
+
+
+def test_status_does_not_choose_between_beginner_workspaces(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _workspace(root)
+    other = BeginnerWorkspaceApplication(root, "other-workspace")
+    other.create_workspace(
+        command_id="create-other-workspace",
+        project_id="other-project",
+        premise="A second story with a different premise.",
+    )
+    (root / "chapters" / "01").mkdir(parents=True)
+
+    status = gather_status(root)
+
+    assert status["beginner_workspace"]["status"] == "ambiguous"
+    assert set(status["beginner_workspace"]["workspace_ids"]) == {
+        "discovery-workspace",
+        "other-workspace",
+    }
+    assert status["suggested_command"] is None
+    assert "choose a workspace" in format_status(status)
 
 
 def test_accepted_discovery_plans_reach_real_chapter_request_without_fake_canon(tmp_path: Path) -> None:
