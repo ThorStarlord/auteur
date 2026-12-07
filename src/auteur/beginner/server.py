@@ -410,6 +410,7 @@ _COMMAND_HANDLERS: dict[str, str] = {
     "propose-scene-plans": "propose_scene_plans",
     "accept-scene-plans": "accept_scene_plans",
     "prepare-draft-handoff": "prepare_draft_handoff",
+    "seed-blueprint": "seed_blueprint",
     "draft-chapter-1": "draft_chapter_one",
 }
 
@@ -1291,6 +1292,7 @@ class _RequestHandler(BaseHTTPRequestHandler):
             "propose-scene-plans",
             "accept-scene-plans",
             "prepare-draft-handoff",
+            "seed-blueprint",
             "draft-chapter-1",
         }
         if slug in rich_commands:

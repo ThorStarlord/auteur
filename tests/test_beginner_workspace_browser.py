@@ -71,6 +71,15 @@ def test_chapter_continuation_uses_the_existing_host_agent_owner_path():
     assert 'data-testid="chapter-agent-handoff"' in js
 
 
+def test_browser_surfaces_explicit_blueprint_seed_before_chapter_work():
+    js = _read(APP)
+    assert 'available.indexOf("seed-blueprint") >= 0' in js
+    assert 'Create the working Blueprint' in js
+    assert 'data-continuation-action="seed-blueprint"' in js
+    assert 'sendAction("seed-blueprint"' in js
+    assert "accepted Story Identity" in js
+
+
 def test_browser_files_exist_and_nonempty():
     for path in (INDEX, APP, STYLES):
         assert path.is_file(), f"missing browser file: {path}"

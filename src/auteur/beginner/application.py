@@ -87,13 +87,15 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import subprocess
+import sys
 import tempfile
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Mapping, cast
 
 from ..acceptance import AcceptanceRegistry
-from ..blueprint import Genre
+from ..blueprint import Genre, StoryBlueprint
 from ..identity import StoryIdentity
 from ..llm import LLMClient
 from ..story_design_packs.registry import get_design_pack_registry
@@ -980,6 +982,11 @@ class BeginnerWorkspaceApplication:
     def _chapter_generation_inputs(
         self, session: SessionEnvelope
     ) -> tuple[int, dict[str, Any], dict[str, Any]]:
+        if not (self.session_store.workspace_root / "blueprint.yaml").is_file():
+            raise BeginnerWorkspaceError(
+                "create the Blueprint from accepted Story Identity before Chapter work; "
+                "run `auteur blueprint seed story_identity.yaml --output blueprint.yaml`"
+            )
         continuation = session.continuation
         if (
             continuation is None
@@ -1044,6 +1051,122 @@ class BeginnerWorkspaceApplication:
             ],
         }
         return handoff.chapter_index, outline, source
+
+    def seed_blueprint(
+        self, *, expected_session_version: int, command_id: str
+    ) -> WorkspaceProjection:
+        """Create the missing derived Blueprint through Auteur's existing CLI owner."""
+        session = self.session_store.load()
+        self._check_version(session, expected_session_version)
+        accepted = {item.milestone_id for item in session.accepted_milestones}
+        if not {"story_identity", "whole_story_structure"}.issubset(accepted):
+            raise BeginnerWorkspaceError(
+                "accept Story Identity and Whole-Story Structure before creating the Blueprint"
+            )
+
+        root = self.session_store.workspace_root
+        identity_path = root / "story_identity.yaml"
+        blueprint_path = root / "blueprint.yaml"
+        if blueprint_path.exists():
+            raise BeginnerWorkspaceError(
+                "blueprint.yaml already exists; the existing Blueprint was preserved"
+            )
+        if not identity_path.is_file():
+            raise BeginnerWorkspaceError("accepted Story Identity file is missing")
+
+        from ..provenance import ArtifactStore
+
+        artifacts = ArtifactStore(root)
+        identity_status = artifacts.status(identity_path, "story_identity")
+        if (
+            identity_status.lifecycle.value != "accepted"
+            or identity_status.content_hash != artifacts.content_hash(identity_path)
+        ):
+            raise BeginnerWorkspaceError(
+                "Story Identity is not current accepted content; review it before creating the Blueprint"
+            )
+
+        acquisition = self._begin_continuation(command_id)
+        if acquisition is None:
+            return self.projection()
+        temporary_path: Path | None = None
+        linked_by_us = False
+        try:
+            with tempfile.NamedTemporaryFile(
+                prefix=".blueprint-seed-",
+                suffix=".yaml",
+                dir=root,
+                delete=False,
+            ) as temporary:
+                temporary_path = Path(temporary.name)
+
+            source_hash = hashlib.sha256(identity_path.read_bytes()).hexdigest()
+            result = subprocess.run(
+                [
+                    sys.executable,
+                    "-m",
+                    "auteur.cli",
+                    "blueprint",
+                    "seed",
+                    str(identity_path),
+                    "--output",
+                    str(temporary_path),
+                ],
+                cwd=root,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                timeout=30,
+                check=False,
+            )
+            if result.returncode != 0 or not temporary_path.is_file():
+                detail = (result.stderr or result.stdout or "Blueprint seeding failed").strip()
+                raise BeginnerWorkspaceError(detail)
+            if hashlib.sha256(identity_path.read_bytes()).hexdigest() != source_hash:
+                raise BeginnerWorkspaceError(
+                    "accepted Story Identity changed during Blueprint creation; retry from current content"
+                )
+
+            try:
+                os.link(temporary_path, blueprint_path)
+                linked_by_us = True
+            except FileExistsError:
+                if blueprint_path.read_bytes() != temporary_path.read_bytes():
+                    raise BeginnerWorkspaceError(
+                        "blueprint.yaml was created concurrently with different content; existing Blueprint preserved"
+                    )
+            StoryBlueprint.from_yaml(blueprint_path)
+        except Exception as exc:
+            if linked_by_us:
+                blueprint_path.unlink(missing_ok=True)
+            self.receipt_store.complete(
+                acquisition,
+                cast(
+                    JsonValue,
+                    {"kind": "seed_blueprint", "data": {"error": str(exc)}},
+                ),
+            )
+            if isinstance(exc, BeginnerWorkspaceError):
+                raise
+            raise BeginnerWorkspaceError(f"could not create Blueprint: {exc}") from exc
+        finally:
+            if temporary_path is not None:
+                temporary_path.unlink(missing_ok=True)
+
+        self.receipt_store.complete(
+            acquisition,
+            cast(
+                JsonValue,
+                {
+                    "kind": "seed_blueprint",
+                    "data": {
+                        "identity_sha256": source_hash,
+                        "blueprint_sha256": hashlib.sha256(blueprint_path.read_bytes()).hexdigest(),
+                    },
+                },
+            ),
+        )
+        return self.projection()
 
     def prepare_host_agent_chapter_generation(
         self, *, expected_session_version: int, command_id: str
@@ -3729,6 +3852,7 @@ class BeginnerWorkspaceApplication:
             mapping_preview=mapping_preview,
             story_orientation=story_orientation,
             continuation=continuation,
+            blueprint_available=(self.session_store.workspace_root / "blueprint.yaml").is_file(),
         )
 
     # -- internals ---------------------------------------------------------------

@@ -1936,6 +1936,7 @@
     var foundationAccepted = !((projection.revision || {}).active_revision_id) &&
       acceptedIds.indexOf("whole_story_structure") >= 0;
     var stepByStepLabels = {
+      "seed-blueprint": "Create Blueprint from accepted Identity",
       "propose-outline": "Create outline proposal",
       "accept-outline": "Continue with this outline",
       "propose-chapter-plan": "Plan Chapter 1",
@@ -1946,6 +1947,22 @@
     };
     var projectedPrimary = projection.primary_action || null;
     var available = projection.available_actions || [];
+
+    if (foundationAccepted && available.indexOf("seed-blueprint") >= 0) {
+      body.innerHTML =
+        '<section class="phase-transition chapter-launch" role="status" aria-label="Prepare the Blueprint">' +
+        '<p class="phase-transition-kicker">One setup step remains</p>' +
+        '<h3>Create the working Blueprint</h3>' +
+        '<p>Auteur will derive this Blueprint from the accepted Story Identity. This keeps the accepted Identity and Structure unchanged.</p>' +
+        '<button type="button" class="continue-button primary-next-action" data-continuation-action="seed-blueprint">' +
+        escapeHtml(stepByStepLabels["seed-blueprint"]) + " â†’</button>" +
+        "</section>";
+      var seedButton = body.querySelector("[data-continuation-action]");
+      if (seedButton) seedButton.addEventListener("click", function () {
+        sendAction("seed-blueprint", {}, seedButton.textContent.trim());
+      });
+      return;
+    }
 
     if (!continuation && !foundationAccepted) {
       body.innerHTML = '<p class="muted">Finish the story shape to start Chapter 1.</p>';

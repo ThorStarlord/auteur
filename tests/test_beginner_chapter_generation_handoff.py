@@ -97,6 +97,99 @@ def test_accepted_discovery_plans_reach_real_chapter_request_without_fake_canon(
     assert (root / "blueprint.yaml").read_bytes() == blueprint_bytes
 
 
+def test_served_blueprint_seed_unlocks_chapter_planning_without_changing_identity(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    app = _workspace(root)
+    identity_path = root / "story_identity.yaml"
+    identity_bytes = identity_path.read_bytes()
+    ArtifactStore(root).accept(identity_path, "story_identity", accepted_by="simulated-author")
+    (root / "blueprint.yaml").unlink()
+
+    initial = app.projection()
+    assert "seed-blueprint" in initial.available_actions
+    assert "propose-outline" not in initial.available_actions
+
+    server = BeginnerWorkspaceServer(root, port=0)
+    thread = server.start_in_thread()
+    try:
+        payload = {
+            "workspace_id": app.workspace_id,
+            "expected_session_version": initial.session_version,
+            "command_id": "seed-blueprint-before-chapter",
+            "payload": {},
+        }
+        request = Request(
+            f"http://127.0.0.1:{server.port}/api/beginner/workspaces/{app.workspace_id}"
+            "/commands/seed-blueprint",
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json", "Accept": "application/json"},
+            method="POST",
+        )
+        with urlopen(request) as response:
+            projected = json.loads(response.read().decode("utf-8"))
+
+        assert (root / "blueprint.yaml").is_file()
+        assert "prepare-host-agent-chapter" in projected["available_actions"]
+        assert "seed-blueprint" not in projected["available_actions"]
+        assert identity_path.read_bytes() == identity_bytes
+        assert ArtifactStore(root).status(identity_path, "story_identity").lifecycle is Lifecycle.ACCEPTED
+
+        handoff_payload = {
+            "expected_session_version": projected["session_version"],
+            "command_id": "chapter-request-after-blueprint-seed",
+        }
+        handoff_request = Request(
+            f"http://127.0.0.1:{server.port}/api/beginner/workspaces/{app.workspace_id}"
+            "/chapter-generation/prepare",
+            data=json.dumps(handoff_payload).encode("utf-8"),
+            headers={"Content-Type": "application/json", "Accept": "application/json"},
+            method="POST",
+        )
+        with urlopen(handoff_request) as response:
+            chapter_handoff = json.loads(response.read().decode("utf-8"))
+        chapter_request = load_host_agent_request(root / chapter_handoff["request_path"])
+        assert chapter_request.request_sha256 == chapter_handoff["request_sha256"]
+        assert chapter_request.role == "chapter_generation"
+        assert (root / "chapters" / "01" / "outline.yaml").is_file()
+        assert (root / "chapters" / "01" / "scenes" / "scene_01_01.yaml").is_file()
+    finally:
+        server.stop()
+        thread.join(timeout=2)
+        assert not thread.is_alive()
+
+
+def test_missing_blueprint_blocks_chapter_projection_before_writing_files(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    app = _workspace(root)
+    (root / "blueprint.yaml").unlink()
+
+    with pytest.raises(BeginnerWorkspaceError, match="auteur blueprint seed story_identity.yaml"):
+        app.prepare_host_agent_chapter_drafting(
+            expected_session_version=app.projection().session_version,
+            command_id="missing-blueprint-chapter",
+        )
+
+    assert not (root / "chapters" / "01" / "outline.yaml").exists()
+    assert not (root / "chapters" / "01" / "scenes").exists()
+
+
+def test_blueprint_seed_never_overwrites_an_existing_blueprint(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    app = _workspace(root)
+    blueprint_path = root / "blueprint.yaml"
+    original = blueprint_path.read_bytes()
+
+    with pytest.raises(BeginnerWorkspaceError, match="already exists"):
+        app.seed_blueprint(
+            expected_session_version=app.projection().session_version,
+            command_id="preserve-existing-blueprint",
+        )
+
+    assert blueprint_path.read_bytes() == original
+
+
 def test_chapter_response_is_rejected_when_accepted_upstream_changes(tmp_path: Path) -> None:
     root = tmp_path / "project"
     app = _workspace(root)
