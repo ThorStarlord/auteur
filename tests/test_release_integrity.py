@@ -424,6 +424,10 @@ class TestStatusScenarios:
         status = gather_status(tmp_path)
         assert status["identity"]["status"] != "missing"
         assert status["blueprint"]["status"] == "missing"
+        assert status["suggested_command"] == (
+            f"auteur blueprint seed {tmp_path / 'story_identity.yaml'} "
+            f"--output {tmp_path / 'blueprint.yaml'}"
+        )
 
     def test_status_no_chapters(self, tmp_path: Path) -> None:
         """Project with blueprint but no chapter directories."""

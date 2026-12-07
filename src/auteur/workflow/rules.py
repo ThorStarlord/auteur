@@ -451,18 +451,24 @@ def recommend_actions(
                     ),
                 ))
         elif cs == WorkflowStage.STRUCTURE:
-            actions.append(WorkflowAction(
-                label="Diagnose structure",
-                command="auteur structure diagnose blueprint.yaml",
-                authority=AuthorityLevel.READ_ONLY,
-                description="Run structural diagnostics on the blueprint.",
-            ))
-            actions.append(WorkflowAction(
-                label="Seed blueprint from identity",
-                command="auteur blueprint seed story_identity.yaml --output blueprint.yaml",
-                authority=AuthorityLevel.DERIVED_ARTIFACT,
-                description="Compile identity into a blueprint skeleton.",
-            ))
+            blueprint_exists = (
+                project_root is None
+                or (Path(project_root) / "blueprint.yaml").is_file()
+            )
+            if blueprint_exists:
+                actions.append(WorkflowAction(
+                    label="Diagnose structure",
+                    command="auteur structure diagnose blueprint.yaml",
+                    authority=AuthorityLevel.READ_ONLY,
+                    description="Run structural diagnostics on the blueprint.",
+                ))
+            else:
+                actions.append(WorkflowAction(
+                    label="Seed blueprint from identity",
+                    command="auteur blueprint seed story_identity.yaml --output blueprint.yaml",
+                    authority=AuthorityLevel.DERIVED_ARTIFACT,
+                    description="Compile identity into a blueprint skeleton.",
+                ))
         elif cs == WorkflowStage.REALIZATION:
             actions.append(WorkflowAction(
                 label="Compile chapter outlines",
