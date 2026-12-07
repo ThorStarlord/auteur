@@ -1,0 +1,11 @@
+artifact_type: book_completion_transaction_manifest
+completion_id: book_completion_2513f1d26b7853d21d7d80cd7696b839
+source_acceptance_id: book_acceptance_afba1ae696c6d13e2f7a8059f64c45c9
+staged_artifacts:
+- completion_record.yaml
+targets:
+  completion_record: C:\Users\Admin\AppData\Local\Temp\auteur-m1-installed-journey-20261207-e0477a60\project\book\expression\reconciliation\completions\book_completion_2513f1d26b7853d21d7d80cd7696b839.yaml
+  manifest: C:\Users\Admin\AppData\Local\Temp\auteur-m1-installed-journey-20261207-e0477a60\project\book\expression\reconciliation\completions\manifests\book_completion_2513f1d26b7853d21d7d80cd7696b839.yaml
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

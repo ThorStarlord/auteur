@@ -1,0 +1,11 @@
+{
+  "fresh_server_process": true,
+  "session_version": 20,
+  "accepted_milestones": [
+    "whole_story_structure",
+    "story_identity",
+    "story_direction"
+  ],
+  "structure_constraints_recovered": true,
+  "scene_constraints_recovered": true
+}

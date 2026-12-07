@@ -1,0 +1,28 @@
+publication_id: book_publication_015c39b0ff7b541b
+artifact_type: book_reconciliation_publication
+authority: derived
+lifecycle: published
+source_plan_id: book_application_set_015c39b0ff7b541b
+source_inspection_id: inspection_20261207064901838673
+source_book_expression: book_01:expression_v001
+source_book_revision: 1
+source_book_hash: sha256:e5b5312ae8f99b4df7ba13e6c80338832d0a6ed2dcb76cda1e7a1b2d34f91539
+external_manuscript_hash: sha256:7df5a2403813b5a4fb4d0f1e897a4ddd4afab9bf4b078bea56480778ae43fed1
+published_candidates:
+- book_candidate_7739b55c46dfc2f9f90fa943e934380c
+preview:
+  book_expression_id: book_01:expression_v001:application_preview
+  revision: 1
+  content_hash: sha256:1b258f2eee52fc44072c789a7cfeabfb449bb0fa22ae8fe2b94fe553f5426342
+  authority: derived
+  lifecycle: proposed
+  role: application_preview
+acceptance_status: none
+accepted_book_pointer_changed: false
+transformation:
+  id: expression.publish_book_application
+  version: 1
+created_at: '2026-12-07T06:49:35.004718+00:00'
+freshness:
+  status: fresh
+  reasons: []

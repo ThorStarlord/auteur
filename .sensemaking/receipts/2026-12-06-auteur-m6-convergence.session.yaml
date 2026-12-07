@@ -3,7 +3,7 @@ schema_version: 1
 session_ref: 2026-12-06-auteur-m6-convergence
 state: in_progress
 created_at: "2026-12-06T13:14:15Z"
-updated_at: "2026-12-07T01:23:15Z"
+updated_at: "2026-12-07T08:40:54Z"
 target_repository: ThorStarlord/auteur
 source_identity:
   start_ref: 005e8edc132a70408d1cb81759a9ca1e3c50072a
@@ -567,6 +567,32 @@ responsibilities:
         result: PASS
       - command: git diff --check on changed source, test, and operational-status files
         result: PASS; exact captured outputs and retained project bytes were checked separately against recorded hashes
+  - id: R-28
+    responsibility: Exercise the installed Story Discovery path through accepted Structure and Chapter planning
+    capability: native product use
+    status: completed
+    reason: The 3c4a575e wheel carried Mystery guidance into accepted Identity and ran through owner-accepted Structure, Outline, Chapter plan, Scene plan, and a ready draft handoff. It exposed that accepted Structure answers were absent from the downstream planning constraints.
+    artifact_refs: [docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-guidance-20261207/journey.json, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-guidance-20261207/manifest.json]
+    validation:
+      - command: installed Python 3.12.8 default Beginner HTTP server, no provider
+        result: PASS through session version 20 and ready Chapter 1 draft handoff; accepted Structure choices were not propagated by that wheel
+      - command: fresh server-process read of accepted project
+        result: PASS; version 13 recovered Story Direction, Identity, and whole-story Structure
+  - id: R-29
+    responsibility: Carry accepted whole-story Structure choices through Chapter planning and drafting handoff
+    capability: ordinary_coding
+    status: completed
+    reason: OutlineProposal now projects the latest owner-accepted Structure answers; ScenePlan carries them as continuity constraints and the Chapter drafting outline receives them. The Browser planning details display the accepted choices. Canonical state remains owner-controlled.
+    artifact_refs: [src/auteur/beginner/continuation.py, src/auteur/beginner/continuation_workflow.py, src/auteur/beginner/drafting.py, src/auteur/beginner/browser/app.js, tests/test_beginner_workspace_server.py, docs/qualification-evidence/m1-core-journey-20261205/installed-structure-handoff-20261207/journey.json]
+    validation:
+      - command: focused source continuation, server, application, browser, contextual continuation, and JavaScript tests
+        result: PASS; 15 passed in 10.73 seconds, exit 0
+      - command: Ruff on changed Python files; Node syntax check on installed app.js; git diff --check
+        result: PASS
+      - command: installed wheel from 581c98307fa07fd02bb87552b546680d385eeaf4 in isolated Python 3.12.8
+        result: PASS; pip check clean; default HTTP journey reached ready draft handoff; fresh server process recovered exact Structure and Scene constraints at session version 20
+      - command: installed browser assets
+        result: PASS; /beginner.html and /app.js served; Structure-choice display marker present
 findings:
   - id: F-1
     statement: Public `auteur impact` subcommands previously returned success without output because the top-level dispatcher never called the existing handler.
@@ -598,14 +624,31 @@ findings:
     epistemic_status: OBSERVED
     evidence_refs: [src/auteur/workflow/rules.py, tests/test_workflow_rules.py, docs/qualification-evidence/p6-book7-chapter25-continuation-20261206/journey.json]
     disposition: resolved
+  - id: F-7
+    statement: "The default no-provider Discovery path returned no mapping preview for an accepted candidate when the working composition was genuinely empty, so the Identity owner rejected the transition."
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/beginner/application.py, tests/test_beginner_workspace_server.py, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-identity-20261207/journey.json]
+    disposition: resolved
+  - id: F-8
+    statement: "The no-provider Discovery candidate ignored supported Mystery guidance and proposed genre=other despite guidance_genre=mystery."
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/beginner/discovery.py, src/auteur/beginner/application.py, tests/test_beginner_discovery.py, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-guidance-20261207/journey.json]
+    disposition: resolved
+  - id: F-9
+    statement: "Accepted whole-story Structure answers were stored in the owner milestone but not propagated into OutlineProposal or ScenePlan continuity constraints for the subsequent Chapter draft."
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/beginner/continuation_workflow.py, tests/test_beginner_workspace_server.py, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-guidance-20261207/journey.json, docs/qualification-evidence/m1-core-journey-20261205/installed-structure-handoff-20261207/journey.json]
+    disposition: resolved
 open_questions: []
 stop:
   disposition: IN_PROGRESS
   reason: The mission remains in progress; C1-C12 have not been jointly reconciled on one exact integrated supported baseline, and C9/M5 remains open.
 next:
-  warranted_responsibility: C11/P3 - connect accepted Series history and explicit later-Book intent to the existing Series Working Book/Studio path; surface a usable next action, preserve exact source currentness and author acceptance boundaries, and verify fresh-process recovery. Repair only friction observed on that path.
+  warranted_responsibility: >-
+    C11/P3 - use the retained disposable Book 8/9 Series project and accepted Book 8 history to connect explicit later-Book intent to the existing Series Working Book/Studio path. Verify the next action, exact source currentness, noncanonical working construction, author acceptance boundaries, and fresh-process recovery. Repair only an observed integration gap.
   blocked_on: []
 persistence: pending
-claim_ceiling: One disposable Series Book 7, The Quiet Basin, reached accepted Book revision 2 through existing owners, completed exact no-change reconciliation, and exported as clean Markdown; its exact accepted source informed four accepted Series outcomes. Fresh-process continuity was fresh, clear, and warning-free, and the Book 8 accepted-facts view recovered Book 7. The focused structure revision regression passed 6 tests (exit code 0) with a post-completion Windows pytest temp cleanup PermissionError; Ruff and git diff checks passed. This advances P6/C9 but does not establish M5, C9 completion, M6, complete C1-C12, human usability, full application qualification, HTML/EPUB publication for this Book, or release qualification.
+claim_ceiling: >-
+  One bounded installed Mystery Discovery path reached accepted Story Direction, Identity, whole-story Structure, Outline, Chapter plan, and Scene plan, and a ready Chapter draft handoff. The exact 581c9830 wheel carried all accepted Structure choices into Chapter drafting constraints and recovered them after server restart. This is product integration evidence, not Chapter prose or M1 completion. Separately, disposable Book 7 reached accepted Book revision 2 and informed four accepted Series outcomes with fresh, warning-free continuity. These results advance M1/P2 and P6/C9 but do not establish full M1, C3, M5/C9, M6, joint C1-C12 completion, human usability, full application qualification, or release qualification.
 action_authorized_by_receipt: false
 immutable: false

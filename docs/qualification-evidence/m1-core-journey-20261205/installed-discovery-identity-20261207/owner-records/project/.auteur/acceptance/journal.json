@@ -1,0 +1,55 @@
+[
+  {
+    "operation_id": "801026625b0440d1b6fcdbc2a387741b",
+    "target_artifact_id": "beginner:workspace-c2-discovery-fixed-20261207:story_identity",
+    "candidate_id": "composed:e04c8977475df54c468ddd92c360bdd62dbffb9dca43d419385207f472feb965",
+    "status": "started",
+    "error": "",
+    "command_id": "http-accept-identity-5",
+    "result": null,
+    "recorded_at": "2026-12-07T07:36:13.725841+00:00"
+  },
+  {
+    "operation_id": "801026625b0440d1b6fcdbc2a387741b",
+    "target_artifact_id": "beginner:workspace-c2-discovery-fixed-20261207:story_identity",
+    "candidate_id": "composed:e04c8977475df54c468ddd92c360bdd62dbffb9dca43d419385207f472feb965",
+    "status": "completed",
+    "error": "",
+    "command_id": "http-accept-identity-5",
+    "result": {
+      "accepted": true,
+      "artifact_id": "beginner:workspace-c2-discovery-fixed-20261207:story_identity",
+      "canonical_artifact_id": "story_identity",
+      "fingerprint": "sha256:97cadce6b5245a22427e149a9cdbf7a654f065a208ce8cce30d236c8941c9cc2",
+      "milestone": "story_identity",
+      "revision": 1
+    },
+    "recorded_at": "2026-12-07T07:36:13.750976+00:00"
+  },
+  {
+    "operation_id": "19bccbd2e0f04495901471783eb13ec7",
+    "target_artifact_id": "beginner:workspace-c2-discovery-fixed-20261207:whole_story_structure",
+    "candidate_id": "workspace-c2-discovery-fixed-20261207:whole_story_structure:rev1:35c2fd974c07902a",
+    "status": "started",
+    "error": "",
+    "command_id": "http-accept-structure-13",
+    "result": null,
+    "recorded_at": "2026-12-07T07:43:43.350380+00:00"
+  },
+  {
+    "operation_id": "19bccbd2e0f04495901471783eb13ec7",
+    "target_artifact_id": "beginner:workspace-c2-discovery-fixed-20261207:whole_story_structure",
+    "candidate_id": "workspace-c2-discovery-fixed-20261207:whole_story_structure:rev1:35c2fd974c07902a",
+    "status": "completed",
+    "error": "",
+    "command_id": "http-accept-structure-13",
+    "result": {
+      "accepted": true,
+      "artifact_id": "beginner:workspace-c2-discovery-fixed-20261207:whole_story_structure",
+      "fingerprint": "35c2fd974c07902a",
+      "milestone": "whole_story_structure",
+      "revision": 1
+    },
+    "recorded_at": "2026-12-07T07:43:43.351377+00:00"
+  }
+]

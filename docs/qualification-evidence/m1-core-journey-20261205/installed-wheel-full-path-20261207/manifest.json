@@ -1,0 +1,481 @@
+{
+    "record":  "installed-wheel-full-path evidence files",
+    "source_head":  "b8c437a82b59bdb19c86019c900a7c1fa513ce14",
+    "files":  [
+                  {
+                      "path":  "journey.json",
+                      "bytes":  7366,
+                      "sha256":  "375e1341942606895f89a59b344a352820c4eb881ebcc1324c481cb13d8ac3fa"
+                  },
+                  {
+                      "path":  "commands/book-acceptance.json",
+                      "bytes":  16064,
+                      "sha256":  "bf52cd81701f9e20eba486479cd96354760689fd4dc7956a5a119f6214fd9e56"
+                  },
+                  {
+                      "path":  "commands/book-before-title-export.txt",
+                      "bytes":  744,
+                      "sha256":  "6383144ff1cd4b1af7d63da7ec7e56a90cc5db1ddd4f00c4e19e9b73a6039516"
+                  },
+                  {
+                      "path":  "commands/book-before-title-revision.md",
+                      "bytes":  4389,
+                      "sha256":  "822606f630b0feb1d81429b46b0d5c318dbf9867a46d76920b55c6b14cf43555"
+                  },
+                  {
+                      "path":  "commands/book-candidate-decision.json",
+                      "bytes":  3732,
+                      "sha256":  "5c2e3cfd699c4d480b5a73c0917d13d127692c10eb0d6897d4876f92e0b4007a"
+                  },
+                  {
+                      "path":  "commands/book-comparison.json",
+                      "bytes":  7268,
+                      "sha256":  "2519171a54a607661776b17d348a5b1ac9b0e0f32bbf41128897613aa8bfd4ec"
+                  },
+                  {
+                      "path":  "commands/book-completion.json",
+                      "bytes":  4472,
+                      "sha256":  "13aa06095abf4487591db785b3d5d8b08d9712f06dcd36b6267b09bb297635b2"
+                  },
+                  {
+                      "path":  "commands/book-expression-accept.txt",
+                      "bytes":  1723,
+                      "sha256":  "a00ffc666922bb18d481eeb85cbe7e7eae28e1433153b6668ac411480dcb59c7"
+                  },
+                  {
+                      "path":  "commands/book-expression-compose.txt",
+                      "bytes":  657,
+                      "sha256":  "201c256fae35b4b7fedf1ed72150ca72d0900b23aa21c5becd7c67c4f6d775db"
+                  },
+                  {
+                      "path":  "commands/book-inspection-marked.json",
+                      "bytes":  3584,
+                      "sha256":  "283e10d8ef4b5d5f89e535a5595e2000b431308fd057a0f6b3a8a6608471d1a2"
+                  },
+                  {
+                      "path":  "commands/book-inspection.json",
+                      "bytes":  1645,
+                      "sha256":  "c34ba6b41108ce2ff7f6e5d146c487f152b9b821672e0da3809277001ee9d2ed"
+                  },
+                  {
+                      "path":  "commands/book-plan.json",
+                      "bytes":  2920,
+                      "sha256":  "6887cd9ad9cc1a8b7c47a3b023806872b0dc6d3fb04e2cb6f64741e5a2028726"
+                  },
+                  {
+                      "path":  "commands/book-publication-inspection.json",
+                      "bytes":  2554,
+                      "sha256":  "1bf8c6ecfba2f00a8a7f06512e55e1397d4062bcae8dea5396fdd57c81c0963f"
+                  },
+                  {
+                      "path":  "commands/book-publish.json",
+                      "bytes":  2554,
+                      "sha256":  "1bf8c6ecfba2f00a8a7f06512e55e1397d4062bcae8dea5396fdd57c81c0963f"
+                  },
+                  {
+                      "path":  "commands/book-recomposition.json",
+                      "bytes":  3980,
+                      "sha256":  "52fa90da22d324649aeb8370ef0662aa61a38c15bb2a0b3739f9d4c1ae9552d1"
+                  },
+                  {
+                      "path":  "commands/book-route.json",
+                      "bytes":  986,
+                      "sha256":  "19405e3bdeaee7cf45043707381033e1070a41206e1f84aa4c7eda6d67f863ba"
+                  },
+                  {
+                      "path":  "commands/book-title-revised-marked.md",
+                      "bytes":  4495,
+                      "sha256":  "5ed4698dc10b1c71e254c2f84aa9c7888fe2c62904a5e8a5c2f32ba955d650fe"
+                  },
+                  {
+                      "path":  "commands/book-title-revised.md",
+                      "bytes":  4393,
+                      "sha256":  "27f675c33fe25a16d915ba0cf4f5e4128ef658f42b0c9e4b29bdaf75ebe483a7"
+                  },
+                  {
+                      "path":  "commands/chapter-expression-accept.txt",
+                      "bytes":  3247,
+                      "sha256":  "a6f4017490ea4d2dd1540d448ab8d31c797b0fd2965da36d1e1f7288d7443e80"
+                  },
+                  {
+                      "path":  "commands/chapter-expression-compose.txt",
+                      "bytes":  661,
+                      "sha256":  "a78266f8739c6169e8c9328fd8b57aef2c9d0b2c475a52c2f52658bfeb4d160f"
+                  },
+                  {
+                      "path":  "commands/final-status-b8c437a8.json",
+                      "bytes":  5314,
+                      "sha256":  "a33aa3d46bf6a64e2ea9f5615372446fbf8251f00eb8c06fa8c394ff75d6aecc"
+                  },
+                  {
+                      "path":  "commands/final-workflow-b8c437a8.json",
+                      "bytes":  888,
+                      "sha256":  "180aa58d53ed0da487c4550e6d47cbb90f2da4e81a6f4384c462644418a64cff"
+                  },
+                  {
+                      "path":  "commands/fresh-status.json",
+                      "bytes":  5274,
+                      "sha256":  "affe9909bc625bfcebff32e4f18976d0c514ea40974dc395f275cb5cd62b846b"
+                  },
+                  {
+                      "path":  "commands/fresh-workflow.json",
+                      "bytes":  888,
+                      "sha256":  "180aa58d53ed0da487c4550e6d47cbb90f2da4e81a6f4384c462644418a64cff"
+                  },
+                  {
+                      "path":  "commands/identity-compile.txt",
+                      "bytes":  941,
+                      "sha256":  "23951845b98b7a0123a4ab029f6be334613364c467f6f877a7d11487b8158f20"
+                  },
+                  {
+                      "path":  "commands/identity-validate.txt",
+                      "bytes":  1046,
+                      "sha256":  "ca6158381cda2228836f0de6a96497a0388f2e5e67031079a2e5dc9c22b2502e"
+                  },
+                  {
+                      "path":  "commands/owner-acceptance.json",
+                      "bytes":  14107,
+                      "sha256":  "2d6b857f0690281c581bb00a78e64d0901fddc5c1b4809867e5383f7069bc0e3"
+                  },
+                  {
+                      "path":  "commands/publish.txt",
+                      "bytes":  558,
+                      "sha256":  "13b8855bc7d2920c72009c3e8c6fc981c2466a4cb51d0836c68bc1023df100bf"
+                  },
+                  {
+                      "path":  "commands/scene-expression-acceptance.json",
+                      "bytes":  986,
+                      "sha256":  "dea6667a0e70a925f66cebb1a1552794c351663ebbe3be5e63fb42e7a730f380"
+                  },
+                  {
+                      "path":  "commands/structure-diagnose.txt",
+                      "bytes":  2913,
+                      "sha256":  "711f9ad2425ebd8974b319da874ba13fe251b099e5c5788ed6e0f4cf80719bfe"
+                  },
+                  {
+                      "path":  "exports/book.epub",
+                      "bytes":  8404,
+                      "sha256":  "4cefbc71fb66f8468fbea4a122b8f1b2d14e3a1d8a7662c36638e37113177195"
+                  },
+                  {
+                      "path":  "exports/book.html",
+                      "bytes":  6586,
+                      "sha256":  "0a8e946e85868c0049d92d7c272a77153ed1d4e0453c82f3cfd30681f92c1ab7"
+                  },
+                  {
+                      "path":  "project/bible.json",
+                      "bytes":  123,
+                      "sha256":  "9c21c14fc9a113ac520e6a364ebfaf3d8e5982f8e5d85c31112c13cc1b9da6ba"
+                  },
+                  {
+                      "path":  "project/blueprint.yaml",
+                      "bytes":  10913,
+                      "sha256":  "a20da954622b99a1b7a2acfdddcfdf3a6a2bce3486d3ede767f47fc6c6425bf2"
+                  },
+                  {
+                      "path":  "project/story_identity.yaml",
+                      "bytes":  5393,
+                      "sha256":  "fcdcb3b4fb353b5ddf564bcd7878e62a457ef96df57bf5578c0bfb4098f9c676"
+                  },
+                  {
+                      "path":  "project/.auteur/project.yaml",
+                      "bytes":  37,
+                      "sha256":  "8c216a7786a316c0b06db39f60ba75daa82196fda0a6e1906a9fc5436539b23b"
+                  },
+                  {
+                      "path":  "project/.auteur/publishing/latest.yaml",
+                      "bytes":  845,
+                      "sha256":  "6e30f3e9885a6823865c2cfb22d3f269c307d184dde2e60adad053a78a08babe"
+                  },
+                  {
+                      "path":  "project/.auteur/publishing/pub_16eea387bf3514f9.yaml",
+                      "bytes":  501,
+                      "sha256":  "6d1e964d8c8dd3d31306ced3aab56ba4515fd4dc69782ea02ae01c8259f49d7e"
+                  },
+                  {
+                      "path":  "project/.auteur/publishing/runs/run_20261207T065130574047_989519a1.yaml",
+                      "bytes":  845,
+                      "sha256":  "6e30f3e9885a6823865c2cfb22d3f269c307d184dde2e60adad053a78a08babe"
+                  },
+                  {
+                      "path":  "project/.auteur/state/artifacts/blueprint.yaml",
+                      "bytes":  1563,
+                      "sha256":  "ab99699eb09f53d75edb2d294ff4d5eeee862886657469fada9337808626b87f"
+                  },
+                  {
+                      "path":  "project/.auteur/state/artifacts/chapter_01.yaml",
+                      "bytes":  1986,
+                      "sha256":  "5b31d8b46bace64531ca49c54458cca6c67894771bf99b141b1c4eaf6832d9e0"
+                  },
+                  {
+                      "path":  "project/.auteur/state/artifacts/scene_01_01.yaml",
+                      "bytes":  1337,
+                      "sha256":  "81c53f62dc049273d2bbd261ff05d12485315d9cec9d3aa5aa4e47a784f66ad3"
+                  },
+                  {
+                      "path":  "project/.auteur/state/artifacts/scene_01_02.yaml",
+                      "bytes":  1762,
+                      "sha256":  "b36fc5eed1e06f26e93f2b1972a241c04e6146a52b231814f52db2eef8b88d34"
+                  },
+                  {
+                      "path":  "project/.auteur/state/artifacts/scene_01_03.yaml",
+                      "bytes":  1762,
+                      "sha256":  "a6c3804ddc6cef1aaa34305bcebf0d9fb3126b987fbf825bb6d0475097879902"
+                  },
+                  {
+                      "path":  "project/.auteur/state/artifacts/story_identity.yaml",
+                      "bytes":  524,
+                      "sha256":  "e5f6983321dc65a03366be5d2516ffbf0cda61b3272df1f34507f48c299e3fad"
+                  },
+                  {
+                      "path":  "project/.auteur/state/artifacts/revisions/blueprint/000001.yaml",
+                      "bytes":  1563,
+                      "sha256":  "ab99699eb09f53d75edb2d294ff4d5eeee862886657469fada9337808626b87f"
+                  },
+                  {
+                      "path":  "project/.auteur/state/artifacts/revisions/chapter_01/000001.yaml",
+                      "bytes":  1986,
+                      "sha256":  "5b31d8b46bace64531ca49c54458cca6c67894771bf99b141b1c4eaf6832d9e0"
+                  },
+                  {
+                      "path":  "project/.auteur/state/artifacts/revisions/scene_01_01/000001.yaml",
+                      "bytes":  1337,
+                      "sha256":  "81c53f62dc049273d2bbd261ff05d12485315d9cec9d3aa5aa4e47a784f66ad3"
+                  },
+                  {
+                      "path":  "project/.auteur/state/artifacts/revisions/scene_01_02/000001.yaml",
+                      "bytes":  1762,
+                      "sha256":  "b36fc5eed1e06f26e93f2b1972a241c04e6146a52b231814f52db2eef8b88d34"
+                  },
+                  {
+                      "path":  "project/.auteur/state/artifacts/revisions/scene_01_03/000001.yaml",
+                      "bytes":  1762,
+                      "sha256":  "a6c3804ddc6cef1aaa34305bcebf0d9fb3126b987fbf825bb6d0475097879902"
+                  },
+                  {
+                      "path":  "project/.auteur/state/artifacts/revisions/story_identity/000001.yaml",
+                      "bytes":  524,
+                      "sha256":  "e5f6983321dc65a03366be5d2516ffbf0cda61b3272df1f34507f48c299e3fad"
+                  },
+                  {
+                      "path":  "project/book/structure.yaml",
+                      "bytes":  43,
+                      "sha256":  "3e0a958259bd02c5a4ee4034313618f75edc5414e5dde097968160f164635f26"
+                  },
+                  {
+                      "path":  "project/book/expression/accepted-book-pointer.yaml",
+                      "bytes":  995,
+                      "sha256":  "d74d0d5567ddf85cd3d02d2a9149806e2b5575b32655c661898465e4ec5e6260"
+                  },
+                  {
+                      "path":  "project/book/expression/accepted.yaml",
+                      "bytes":  658,
+                      "sha256":  "3264b1b47caaffe62128a8483cc70fa6c3a5141aac1aef571e98e2e189842c1c"
+                  },
+                  {
+                      "path":  "project/book/expression/book_book_01_v002_accepted.yaml",
+                      "bytes":  6365,
+                      "sha256":  "2576ee625aec12f5fceaed4414484230898bd73d7ca70d4a0e1b3118d497b609"
+                  },
+                  {
+                      "path":  "project/book/expression/book_v001.md",
+                      "bytes":  4491,
+                      "sha256":  "4c4f5d218c86db2a1d7f6f3cee10481cdccdfafaff6e4595370e030638ad10c6"
+                  },
+                  {
+                      "path":  "project/book/expression/book_v001.yaml",
+                      "bytes":  658,
+                      "sha256":  "3264b1b47caaffe62128a8483cc70fa6c3a5141aac1aef571e98e2e189842c1c"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/acceptances/book_acceptance_afba1ae696c6d13e2f7a8059f64c45c9.yaml",
+                      "bytes":  1065,
+                      "sha256":  "99e42a2c1c20198fcdceb9101568a1a1f5bad441e5ee4316d60d2cf36e909033"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/acceptances/manifests/book_acceptance_afba1ae696c6d13e2f7a8059f64c45c9.yaml",
+                      "bytes":  1074,
+                      "sha256":  "2ee735b1da58ff5976486fd15c982a7d0d638459ebde598f376b76e3fef41993"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/accepted-sources/book_accepted_title_v001_c407257c8088342f.yaml",
+                      "bytes":  786,
+                      "sha256":  "a7215fb3aec05fb7f640ff3640f98f047819cf25dc43c08f36c7fbb57bfbd2f9"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/accepted-sources/pointers/book_pointer_title_87aa5a1a62206b6c.yaml",
+                      "bytes":  1191,
+                      "sha256":  "4893a5e8d8f3aced0e4dcbba646b6422a594b8b28f1bf990233d7a4acd36ecdc"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/candidates/book_candidate_7739b55c46dfc2f9f90fa943e934380c.yaml",
+                      "bytes":  783,
+                      "sha256":  "797b45bce380c73120b2f895394df623782c417f00a5e1ddc5a21b1a47ec7c72"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/comparisons/book_comparison_44d7b1b00def25ced31f48db88d9ac46.yaml",
+                      "bytes":  2837,
+                      "sha256":  "4d407514765885f463d91c2c6993227bb3bc2a476166df64ccf8b0100f471758"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/completions/book_completion_2513f1d26b7853d21d7d80cd7696b839.yaml",
+                      "bytes":  1757,
+                      "sha256":  "7bebe0a7a4d3ea85ac2b5796964dc4a9fff4b990b423d11be08f3405ad75f001"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/completions/manifests/book_completion_2513f1d26b7853d21d7d80cd7696b839.yaml",
+                      "bytes":  738,
+                      "sha256":  "0d32dc435a49cce2421f82a27ba22b5ea5bdcffb6fb231a4462c57c7c54214d8"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/decisions/book_candidate_decision_e338b1a1b7bee4b3138a99914fef5ab0.yaml",
+                      "bytes":  1595,
+                      "sha256":  "ac25ed6edf2dc86b6ffaf8fe7d1bb104e305d80bd67518d82c63278557d0ba87"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/inspections/inspection_20261207064612579193.yaml",
+                      "bytes":  1297,
+                      "sha256":  "c2def86af3f7d4b840a5f819deac93c5c91df71eaed82d8a9d5c03a74c27d73a"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/inspections/inspection_20261207064901838673.yaml",
+                      "bytes":  1427,
+                      "sha256":  "7c1eb7ed720a945d2901d75aef2e02efca23352997d0da3badfe6c2cf75e1e12"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/plans/book_application_set_015c39b0ff7b541b.yaml",
+                      "bytes":  1174,
+                      "sha256":  "60bbacc8620a10819bad698c1c9475ab3c3e06f93d94cf24dba2c6e95b58fe65"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/previews/book_publication_015c39b0ff7b541b.yaml",
+                      "bytes":  1408,
+                      "sha256":  "240075ba34bf676bf432d31bd4a1b91bc11b63cdf61c1463c46627e3a9b77294"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/proposals/proposal_inspection_20261207064901838673_001.yaml",
+                      "bytes":  1066,
+                      "sha256":  "3681acb6658b687177cb8d73f5e6371f956b8acd3e0719a0b97a05ed075dce93"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/publications/book_publication_015c39b0ff7b541b.yaml",
+                      "bytes":  1073,
+                      "sha256":  "30e63a38ac582760678d20b3fcca3f6afa38fe317e33e78c7b89e6ec71f50882"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/recompositions/book_publication_015c39b0ff7b541b_recomposed.yaml",
+                      "bytes":  1592,
+                      "sha256":  "74dad562286ca6ab1a3dcc6398f8f813a88b562b68090bc69042147bd6aa9689"
+                  },
+                  {
+                      "path":  "project/book/expression/reconciliation/routing/routing_inspection_20261207064901838673.yaml",
+                      "bytes":  421,
+                      "sha256":  "36c2b237cda2d7bdbdd73c6edf1fc2ec7b96c9116a68216a783ce98002b15d7f"
+                  },
+                  {
+                      "path":  "project/chapters/01/outline.yaml",
+                      "bytes":  335,
+                      "sha256":  "5331e29f76a840a7b799e9fa7b6094ced8670a7da938e2978f6450aa5bf584c2"
+                  },
+                  {
+                      "path":  "project/chapters/01/expression/accepted.yaml",
+                      "bytes":  2065,
+                      "sha256":  "f110d61a05bf85f83f54778dee533d5146d0ef87376042c7db03a1f24e7c6800"
+                  },
+                  {
+                      "path":  "project/chapters/01/expression/chapter_v001.md",
+                      "bytes":  4673,
+                      "sha256":  "00f40c0372387a99aeed0786c442c1c1f9e5b1ba3683537fc28657bafc2889ba"
+                  },
+                  {
+                      "path":  "project/chapters/01/expression/chapter_v001.yaml",
+                      "bytes":  2065,
+                      "sha256":  "f110d61a05bf85f83f54778dee533d5146d0ef87376042c7db03a1f24e7c6800"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_01.yaml",
+                      "bytes":  2008,
+                      "sha256":  "fefdef02ad4611ddcd46c0aa05cab77efd8a6be8013c02e21fe27dacd1b956ce"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_02.yaml",
+                      "bytes":  2741,
+                      "sha256":  "d5356eba8fc781d7113c08607feb078d5170eb97add173159e74ff276d1215a5"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_03.yaml",
+                      "bytes":  3289,
+                      "sha256":  "1474a93cd1f216455b876f7abf8a96fb29b2cd4cf3c24e1f66a0519c4a1b9828"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_01/accepted.yaml",
+                      "bytes":  1172,
+                      "sha256":  "a39547f7654c22222d21635fa436548997a35f27c47a3d31940d7bb428c89e3b"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_01/prose_v001.md",
+                      "bytes":  1318,
+                      "sha256":  "2bc7876adde49fe3c34bdab1739275344f590328579de41ee66347d3451bb61a"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_01/prose_v001.yaml",
+                      "bytes":  1172,
+                      "sha256":  "1936b9239dcf2e3c8c2eda5d745c4c6e4ab15ba36ca544c6c091a0a8099489a1"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_01/prose_v002.md",
+                      "bytes":  1318,
+                      "sha256":  "2bc7876adde49fe3c34bdab1739275344f590328579de41ee66347d3451bb61a"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_01/prose_v002.yaml",
+                      "bytes":  1172,
+                      "sha256":  "a39547f7654c22222d21635fa436548997a35f27c47a3d31940d7bb428c89e3b"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_02/accepted.yaml",
+                      "bytes":  1172,
+                      "sha256":  "650afccc0f460bc076b30a64f41c458dc624b0e8d3cbfdccf04e7bdef0ba7bdc"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_02/prose_v001.md",
+                      "bytes":  1487,
+                      "sha256":  "5986d3f2e70e1bc092091de67b198b607488eeeb49c9d837b7ecefc25b5719d5"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_02/prose_v001.yaml",
+                      "bytes":  1172,
+                      "sha256":  "650afccc0f460bc076b30a64f41c458dc624b0e8d3cbfdccf04e7bdef0ba7bdc"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_03/accepted.yaml",
+                      "bytes":  1172,
+                      "sha256":  "62dde349073e522c27f0952155672c3d15b377f3f1cb33e8bc8983dab9816bdc"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_03/prose_v001.md",
+                      "bytes":  1552,
+                      "sha256":  "2c7b235d4c40451bfdff1e7ae399e180ceede0dadc6b0eba93a14b5fed5ba7cc"
+                  },
+                  {
+                      "path":  "project/chapters/01/scenes/scene_01_03/prose_v001.yaml",
+                      "bytes":  1172,
+                      "sha256":  "62dde349073e522c27f0952155672c3d15b377f3f1cb33e8bc8983dab9816bdc"
+                  },
+                  {
+                      "path":  "project/structure/diagnostics/structure_report.json",
+                      "bytes":  6431,
+                      "sha256":  "e20d1e19fd1b155fae6bd11c2494ac550633b4604a9361243dbefbcb44322f59"
+                  },
+                  {
+                      "path":  "scripts/accept_owner_sources.py",
+                      "bytes":  1686,
+                      "sha256":  "4e2ba7d6493fb8babae17c141c4a23fb45bee0d806cd940a4703143fcd4da7d6"
+                  },
+                  {
+                      "path":  "scripts/accept_scene_expressions.py",
+                      "bytes":  1309,
+                      "sha256":  "c2fc90d7f044120d1716a38d8ff5231cd2481e1306a0179cc1a930cf4257a8bb"
+                  }
+              ]
+}

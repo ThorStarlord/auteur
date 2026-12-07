@@ -1,0 +1,97 @@
+{
+  "record": "installed-discovery-structure-chapter-handoff",
+  "date": "2026-12-07",
+  "source_commit": "581c98307fa07fd02bb87552b546680d385eeaf4",
+  "source_wheel": {
+    "filename": "auteur-1.0.0-py3-none-any.whl",
+    "sha256": "74dd54fd56617f9cdd812c24e1e26f6842d4f1bcb360c7cb89079c7597eab7c9"
+  },
+  "runtime": {
+    "python": "3.12.8",
+    "auteur_version": "1.0.0",
+    "import_path": "isolated venv Lib/site-packages/auteur/__init__.py",
+    "pip_check": "No broken requirements found",
+    "provider": "none",
+    "server": "installed BeginnerWorkspaceServer with the default deterministic runtime dependencies",
+    "browser": "installed HTTP server returned /beginner.html and /app.js; the served app contained the Structure-choice display; Node --check passed on installed app.js"
+  },
+  "journey": {
+    "premise": "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.",
+    "guidance_genre": "mystery",
+    "identity_genre": "mystery",
+    "accepted_by_existing_owners": [
+      "story_direction",
+      "story_identity",
+      "whole_story_structure",
+      "outline",
+      "chapter_plan",
+      "scene_plan"
+    ],
+    "author_selected_structure_choices": {
+      "structure.investigation-disruption": "Forward progress with setbacks",
+      "structure.clue-distribution": "Even clue distribution",
+      "structure.final-revelation": "Solution is one of several reasonable readings"
+    },
+    "structure_constraints_in_outline": [
+      "Clue distribution: Even clue distribution",
+      "Final revelation: Solution is one of several reasonable readings",
+      "Investigation disruption: Forward progress with setbacks"
+    ],
+    "structure_constraints_in_scene_plan": [
+      "Preserve accepted StoryIdentity and Structure commitments.",
+      "Clue distribution: Even clue distribution",
+      "Final revelation: Solution is one of several reasonable readings",
+      "Investigation disruption: Forward progress with setbacks"
+    ],
+    "fresh_process_read": {
+      "session_version": 20,
+      "accepted_milestones": [
+        "whole_story_structure",
+        "story_identity",
+        "story_direction"
+      ],
+      "structure_constraints_recovered": true,
+      "scene_constraints_recovered": true
+    },
+    "draft_handoff": {
+      "chapter_index": 1,
+      "accepted_inputs": [
+        "story_identity",
+        "whole_story_structure",
+        "outline",
+        "chapter_plan",
+        "scene_plan"
+      ],
+      "command": "auteur draft <project> 1",
+      "status": "ready",
+      "source_fingerprint": "2dd8cbd353d236ccd7721fc332faaddcdc3dd9570279acd25a361c709966b517"
+    },
+    "next_action": "draft Chapter 1",
+    "chapter_prose_created": false,
+    "book_acceptance_created": false
+  },
+  "observed_change": {
+    "prior_installed_source": "The 3c4a575e wheel accepted the same Structure answers but projected no Structure constraints into the outline or scene plan.",
+    "new_behavior": "The 581c9830 build projects the accepted Structure answers into the working outline, carries them into scene continuity constraints and the Chapter drafting outline, and preserves them through a fresh server process.",
+    "authority": "Story Direction, Identity, Structure, outline, Chapter plan, and scene plan remained explicit owner-mediated acceptances; the change adds no canon mutation."
+  },
+  "validation": {
+    "red_regression": "Before the fix, the default-server regression failed because outline_proposal had no structure_constraints field.",
+    "source_focused_suite": "15 passed in 10.73 seconds; exit 0.",
+    "installed_http_journey": "Passed through accepted Scene Plan and ready draft handoff; fresh server process recovered session version 20 and all accepted Structure constraints.",
+    "installed_browser": "Served Beginner entrypoint and app.js; expected rendering marker found.",
+    "node_installed_app": "node --check passed.",
+    "ruff": "All checks passed on changed Python files.",
+    "git_diff_check": "Passed for code and tests; the remaining STATUS.md CRLF normalization warning is recorded separately."
+  },
+  "artifacts": {
+    "commands": "commands/ contains captured local HTTP requests and responses.",
+    "owner_records": "owner-records/project/ contains Story Identity and the complete disposable project .auteur owner/session state.",
+    "harness": "harness/installed_structure_journey.py runs the journey and recovery in separate processes."
+  },
+  "limits": [
+    "No LLM provider or Genre Pack was used; this does not demonstrate C3 contextual knowledge use.",
+    "The run stopped at the ready Chapter 1 draft handoff; no Chapter prose, Chapter Expression, Book acceptance, reconciliation, or export occurred.",
+    "This is one installed deterministic path, not the complete V1.0 support envelope, M1 completion, C1-C12 reconciliation, M6, human-usability evidence, L3 regression, or release qualification."
+  ]
+}

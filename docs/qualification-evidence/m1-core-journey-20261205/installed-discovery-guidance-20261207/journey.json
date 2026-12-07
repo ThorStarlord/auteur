@@ -1,0 +1,95 @@
+{
+  "record": "installed-discovery-guidance",
+  "date": "2026-12-07",
+  "source_commit": "3c4a575e",
+  "source_wheel": {
+    "filename": "auteur-1.0.0-py3-none-any.whl",
+    "sha256": "c2180ff9827bae417b475f7e1a2eceea030b4a702774227e09652b4f0341641b"
+  },
+  "runtime": {
+    "python": "3.12.8",
+    "auteur_version": "1.0.0",
+    "import_path": "isolated venv Lib/site-packages/auteur/__init__.py",
+    "pip_check": "No broken requirements found",
+    "provider": "none",
+    "server": "installed package, local HTTP, legacy default deterministic architecture and Discovery"
+  },
+  "journey": {
+    "premise": "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.",
+    "guidance_genre": "mystery",
+    "selected_direction": "The outward reckoning",
+    "before_identity_acceptance": {
+      "canonical_identity_file_exists": false,
+      "identity_candidate_genre": "mystery"
+    },
+    "accepted_by_existing_owners": [
+      "story_direction",
+      "story_identity",
+      "whole_story_structure",
+      "outline",
+      "chapter_plan",
+      "scene_plan"
+    ],
+    "accepted_identity": {
+      "genre": "mystery",
+      "sha256": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1"
+    },
+    "fresh_process_read": {
+      "http_status": 200,
+      "session_version": 5,
+      "accepted_refs": [
+        "story_identity",
+        "story_direction"
+      ],
+      "identity_genre": "mystery"
+    },
+    "accepted_structure_choices": {
+      "structure.investigation-disruption": "Forward progress with setbacks",
+      "structure.clue-distribution": "Even clue distribution",
+      "structure.final-revelation": "Solution is one of several reasonable readings"
+    },
+    "fresh_process_after_structure": {
+      "http_status": 200,
+      "session_version": 13,
+      "accepted_refs": [
+        "story_identity",
+        "story_direction",
+        "whole_story_structure"
+      ],
+      "recovered": true
+    },
+    "chapter_continuation": {
+      "outline_accepted": true,
+      "chapter_plan_accepted": true,
+      "scene_plan_accepted": true,
+      "scene_constraints": [
+        "Preserve accepted StoryIdentity and Structure commitments."
+      ],
+      "draft_handoff": {
+        "status": "ready",
+        "next_action": "Draft Chapter 1"
+      },
+      "final_session_version": 20
+    }
+  },
+  "observed_change": {
+    "prior_installed_candidate_genre": "other despite mystery guidance",
+    "new_behavior": "With no explicit active genre component, the no-provider fallback carries supported author-supplied genre guidance into each proposed Identity. Rich Story Discovery receives the same guidance with explicit advisory / noncanonical status.",
+    "authority": "The candidate remained unaccepted until the existing Identity acceptance owner ran; the owner wrote story_identity.yaml.",
+    "observed_structure_handoff_gap": "The accepted Structure choices were present in accepted milestone content but were absent from the proposed Outline and Scene continuity constraints in this 3c4a575e wheel. The 581c9830 wheel retains them through the same handoff; see installed-structure-handoff-20261207."
+  },
+  "validation": {
+    "red_regression": "The actual default-server HTTP test failed before the source change because candidate genre was other.",
+    "focused_tests": "90 passed; 2 existing Pydantic serializer warnings; exit 0.",
+    "ruff": "All checks passed.",
+    "git_diff_check": "Passed for source and test changes; STATUS has a pre-existing CRLF normalization warning.",
+    "installed_journey": "The installed default server accepted Story Direction, Identity, Structure, Outline, Chapter Plan, and Scene Plan through their owners, then prepared the Chapter 1 draft handoff. The observed omission is the regression repaired in source commit 581c9830."
+  },
+  "limits": [
+    "This is a local HTTP installed-package path, not browser UI or human-usability evidence.",
+    "No provider/model request or Genre Pack source was consulted; the run demonstrates guidance propagation and a bounded Structure-to-Chapter handoff, not C3 contextual-knowledge completion.",
+    "The Chapter 1 draft handoff was ready, but no Chapter prose, Chapter Expression, Book acceptance, reconciliation, or export occurred.",
+    "The run used the 3c4a575e wheel that omitted accepted Structure decisions from continuation constraints; the repaired behavior is demonstrated by installed-structure-handoff-20261207.",
+    "This does not establish full 1.0 support-envelope qualification, M1, M6, browser/human usability, L3 regression, or release qualification."
+  ]
+}

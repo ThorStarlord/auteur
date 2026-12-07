@@ -1,0 +1,33 @@
+auteur.exe : C:\Users\Admin\AppData\Local\Temp\auteur-m1-wheel-env-20261207-e0477a60\Lib\site-packages\auteur\universe\
+constraints.py:27: UserWarning: Field name "schema" in "StructuredConstraint" shadows an attribute in parent 
+"BaseModel"
+No linha:2 caractere:1864
++ ... th 4; $diag=& $cli structure diagnose (Join-Path $project 'blueprint. ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Admin\...ent "BaseModel":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  class StructuredConstraint(BaseModel):
+[WARNING] character.identity.missing: Character 'Lysa' has no character identity defined.
+       character.name = Lysa
+       character.identity is absent
+[WARNING] character.identity.missing: Character 'Culprit' has no character identity defined.
+       character.name = Culprit
+       character.identity is absent
+[WARNING] genre.setup_contract.insufficient_runway: The 'Mystery' genre contract requires a 'medium' emotional runway, but the story container length is 'short_story'.
+       genre = Mystery
+       emotional_runway = medium
+       length_class = short_story
+[WARNING] theme.motifs_unrepresented: None of the declared motifs (clues, secrets, shadows) appear in the story engine or character data. Motifs that never surface in the narrative machinery may feel decorative.
+       theme.motifs = ['clues', 'secrets', 'shadows']
+       No motif terms found in story engine author_text, thematic functions, or character data.
+[INFO] theme.target_experience_disconnected: The primary target experience ('curiosity and earned relief') is not echoed in the theme thesis or the main thread conflict. The emotional promise may feel disconnected from the thematic argument.
+       target_experience.primary = curiosity and earned relief
+       theme.thesis = The pursuit of Find how the chart changed� leads to Lysa must protect the crews�, resulting in Lysa moves from relying on�.
+       main_thread.conflict = Lysa must protect the crews with limited time while investigating a change that may implicate someone she trusts.
+[WARNING] theme.thesis_looks_auto_generated: The theme thesis appears to be auto-generated from template fields (contains 'pursuit of' + 'leads to' + 'resulting in'). Auto-generated theses are structurally correct but read as filler. Replace with a purpose-written thesis that argues the story's actual stance.
+       theme.thesis = The pursuit of Find how the chart changed� leads to Lysa must protect the crews�, resulting in Lysa moves from relying on�.
+       thesis matches the auto-compile template pattern
+---
+6 total: 0 error(s), 5 warning(s), 1 info
+Diagnostics written to C:\Users\Admin\AppData\Local\Temp\auteur-m1-installed-journey-20261207-e0477a60\project\structure\diagnostics\structure_report.json

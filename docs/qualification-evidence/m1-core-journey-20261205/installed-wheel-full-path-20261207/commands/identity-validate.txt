@@ -1,0 +1,12 @@
+auteur.exe : C:\Users\Admin\AppData\Local\Temp\auteur-m1-wheel-env-20261207-e0477a60\Lib\site-packages\auteur\universe\
+constraints.py:27: UserWarning: Field name "schema" in "StructuredConstraint" shadows an attribute in parent 
+"BaseModel"
+No linha:2 caractere:577
++ ... rint.yaml'; $validate=& $cli identity validate $identity 2>&1 | Out-S ...
++                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Admin\...ent "BaseModel":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  class StructuredConstraint(BaseModel):
+Success: StoryIdentity H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\m1-core-journey-20261205\current-head-reentry-20261206\project\story_identity.yaml is valid.
+Validation report written to H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\m1-core-journey-20261205\current-head-reentry-20261206\project\identity\validation_report.json

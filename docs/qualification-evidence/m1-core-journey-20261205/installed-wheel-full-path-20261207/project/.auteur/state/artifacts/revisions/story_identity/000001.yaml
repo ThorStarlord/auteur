@@ -1,0 +1,16 @@
+artifact_id: story_identity
+artifact_type: story_identity
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:58b4cb3b906a1cc1fb0740d919f2604e044ff2c92303e2b9fd60cfd47485944c
+dependencies: []
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated-author/auteur-installed-m1
+rationale: Reuse the previously accepted finite Mystery Identity as the source for
+  this disposable installed-wheel replay.

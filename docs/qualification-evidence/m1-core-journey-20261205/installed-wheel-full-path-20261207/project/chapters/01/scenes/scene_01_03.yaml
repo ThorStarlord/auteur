@@ -1,0 +1,108 @@
+id: scene_01_03
+chapter_id: chapter_01
+status: ready
+narrative_position: 3
+story_time: winter_dawn_before_ferry
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_01_02
+pov_character_id: lysa
+participants:
+- lysa
+- noll
+- tavi
+goal:
+  actor_id: lysa
+  objective: establish who changed the chart and choose a safe departure plan
+  rationale: the ferry bell is near
+opposition:
+  source_id: external
+  pressure: the crew needs a decision before the weather window closes
+  rationale: delay also has a cost
+turn:
+  type: revelation
+  event: Noll fits his vellum to the pinholes and admits he shifted the calm window
+    to get medicine to his feverish wife
+  impact: the transfer, conflicting log, access, and motive form one testable explanation
+decision:
+  actor_id: lysa
+  choice: postpone the ferry, publish the crosswind evidence, and send the medicine
+    by the harbor skiff
+  rationale: the skiff can carry the medicine without exposing the full passenger
+    ferry to a falsified route
+outcome:
+  result: success
+  knowledge_added:
+  - Noll altered the chart by transferring a shifted wind window from vellum.
+  - The harbor can inspect both the original pilot log and the altered copy.
+  knowledge_questioned: []
+  emotional_shifts:
+    trust: earned relief
+  consequences:
+  - Noll accepts review by the harbor crew.
+  - Future chart changes will be checked against the public log.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The ferry will follow the posted wind chart.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The calm-wind arrow was transferred onto the chart.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The pilot log records a crosswind where the chart now shows calm.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: Noll had access to the chart and used the same tracing method.
+    how_known: inferred
+    degree: probable
+    source: inference
+  emotional:
+    trust:
+      state: uncertain
+      intensity: high
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The ferry will follow the posted wind chart.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The calm-wind arrow was transferred onto the chart.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The pilot log records a crosswind where the chart now shows calm.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: Noll had access to the chart and used the same tracing method.
+    how_known: inferred
+    degree: probable
+    source: inference
+  - what: Noll altered the chart by transferring a shifted wind window from vellum.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The harbor can inspect both the original pilot log and the altered copy.
+    how_known: learned
+    degree: certain
+    source: document
+  emotional:
+    trust:
+      state: earned_relief
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered:
+- public_chart_test
+notes: Lysa chooses a public safety procedure over personal authority; the larger
+  sky remains unexplained.
+tags:
+- revelation
+- decision
+- resolution

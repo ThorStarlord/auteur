@@ -1,0 +1,94 @@
+{
+    "record":  "installed-wheel-full-path",
+    "date":  "2026-12-07",
+    "claim_ceiling":  "bounded installed end-to-end path; not M1 completion, complete 1.0 support-envelope qualification, human usability, full L3 regression, or release qualification",
+    "execution":  {
+                      "full_path_source_head":  "e0477a60277f468002510a480f319c7242b2c590",
+                      "full_path_wheel_sha256":  "5e4d836164d7d964308d669eacf3129d870aa4801c562c674bc9b6abb71075f1",
+                      "final_status_source_head":  "b8c437a82b59bdb19c86019c900a7c1fa513ce14",
+                      "final_status_wheel_sha256":  "a2b158ade5e1f056e1407f8b83027533ac4bdf5e1119420776c463966c59ad53",
+                      "final_wheel_path":  "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-m1-wheel-build-20261207-b8c437a8\\auteur-1.0.0-py3-none-any.whl",
+                      "python":  "3.12.8",
+                      "installed_package":  "auteur 1.0.0",
+                      "import_path":  "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-m1-wheel-env-20261207-b8c437a8\\Lib\\site-packages\\auteur\\__init__.py",
+                      "fresh_environment":  "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-m1-wheel-env-20261207-b8c437a8"
+                  },
+    "journey":  {
+                    "source_identity_sha256":  "fcdcb3b4fb353b5ddf564bcd7878e62a457ef96df57bf5578c0bfb4098f9c676",
+                    "compiled_blueprint_sha256":  "a20da954622b99a1b7a2acfdddcfdf3a6a2bce3486d3ede767f47fc6c6425bf2",
+                    "initial_structure_diagnosis":  {
+                                                        "errors":  0,
+                                                        "warnings":  5,
+                                                        "information":  1
+                                                    },
+                    "accepted_artifacts":  [
+                                               "story_identity",
+                                               "blueprint",
+                                               "chapter_01 outline",
+                                               "scene_01_01 realization",
+                                               "scene_01_02 realization",
+                                               "scene_01_03 realization"
+                                           ],
+                    "accepted_scene_expressions":  3,
+                    "initial_accepted_book":  "book_01:expression_v001",
+                    "revised_accepted_book":  "book_01:accepted_v002",
+                    "accepted_book_content_sha256":  "7df5a2403813b5a4fb4d0f1e897a4ddd4afab9bf4b078bea56480778ae43fed1",
+                    "title":  "A Mark in the Wind",
+                    "reconciliation":  {
+                                           "status":  "completed",
+                                           "exact_match":  true,
+                                           "exact_matches":  3,
+                                           "residuals":  {
+                                                             "book_owned":  0,
+                                                             "chapter_owned":  0,
+                                                             "structural":  0,
+                                                             "marker":  0,
+                                                             "unresolved":  0
+                                                         },
+                                           "acceptance_id":  "book_acceptance_afba1ae696c6d13e2f7a8059f64c45c9",
+                                           "completion_id":  "book_completion_2513f1d26b7853d21d7d80cd7696b839"
+                                       },
+                    "exports":  [
+                                    {
+                                        "format":  "html",
+                                        "path":  "exports/book.html",
+                                        "sha256":  "0a8e946e85868c0049d92d7c272a77153ed1d4e0453c82f3cfd30681f92c1ab7"
+                                    },
+                                    {
+                                        "format":  "epub",
+                                        "path":  "exports/book.epub",
+                                        "sha256":  "4cefbc71fb66f8468fbea4a122b8f1b2d14e3a1d8a7662c36638e37113177195"
+                                    }
+                                ]
+                },
+    "fresh_process":  {
+                          "status_exit":  0,
+                          "workflow_next_exit":  0,
+                          "accepted_book":  true,
+                          "reconciliation":  "completed",
+                          "published_formats":  [
+                                                    "html",
+                                                    "epub"
+                                                ],
+                          "reasoning_stage_complete":  true,
+                          "reasoning_detail":  "1 of 1 planned Chapter accepted",
+                          "status_current_stage":  "publishing",
+                          "workflow_next":  "All stages complete"
+                      },
+    "authority_and_limits":  [
+                                 "Identity, Blueprint, Chapter Outline, Scene Realization, Scene prose, Chapter Expression, Book Expression, reconciliation, acceptance, and completion used their existing installed owners.",
+                                 "Chapter outline, Scene Realization, and Scene prose were existing human-authored artifacts copied from the retained source reference; no model request was made.",
+                                 "The Identity source was already accepted; this journey did not begin with Story Discovery.",
+                                 "Book ownership markers were preserved for the successful title reconciliation. A first clean-export edit was correctly recorded markerless and unresolved; its inspection is retained.",
+                                 "The original repository source reference remained clean; all mutations occurred in the disposable installed-wheel project.",
+                                 "Pydantic emitted the existing StructuredConstraint.schema shadow warning; commands returned exit 0.",
+                                 "The final exact-head wheel performed fresh-process status and workflow checks against the accepted project created by the prior wheel; status and workflow now agree that no stage work remains.",
+                                 "This demonstrates one bounded installed CLI path; it does not establish broad 1.0 compatibility, human usability, full product completeness, or release qualification."
+                             ],
+    "validation":  {
+                       "test_command":  "python -m pytest tests/test_status_publication_projection.py tests/test_workflow_rules.py tests/test_workflow_engine.py -q",
+                       "result":  "passed",
+                       "environment":  "PYTHONPATH set to this worktree src; temporary basetemp",
+                       "red_regression":  "The new complete-Chapter case failed before the status/workflow alignment change and passed afterward."
+                   }
+}

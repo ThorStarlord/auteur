@@ -1,0 +1,22 @@
+run_type: publishing_run
+snapshot_id: pub_16eea387bf3514f9
+source_book:
+  book_expression_id: book_01:accepted_v002
+  revision: 2
+  content_hash: sha256:7df5a2403813b5a4fb4d0f1e897a4ddd4afab9bf4b078bea56480778ae43fed1
+title: A Mark in the Wind
+author: Unknown Author
+formats:
+- html
+- epub
+renderers:
+- format: html
+  version: 1
+  output_path: C:\Users\Admin\AppData\Local\Temp\auteur-m1-installed-journey-20261207-e0477a60\exports\book.html
+  output_hash: sha256:4e41a29e6da19da204fc4333fce025a08910ac0c36dce88055e9b0316f0ed012
+- format: epub
+  version: 1
+  output_path: C:\Users\Admin\AppData\Local\Temp\auteur-m1-installed-journey-20261207-e0477a60\exports\book.epub
+  output_hash: sha256:4cefbc71fb66f8468fbea4a122b8f1b2d14e3a1d8a7662c36638e37113177195
+  chapter_count: 1
+created_at: '2026-12-07T06:51:30.574047+00:00'

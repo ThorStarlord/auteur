@@ -1,0 +1,1044 @@
+﻿{
+    "workspace":  {
+                      "workspace_id":  "workspace-c2-discovery-fixed-20261207",
+                      "session_version":  8
+                  },
+    "session_version":  8,
+    "navigator":  [
+                      {
+                          "stage":  "discover",
+                          "lifecycle":  "working",
+                          "availability":  "available",
+                          "total_cards":  0,
+                          "answered_cards":  0,
+                          "current_card_id":  null,
+                          "review_available":  true,
+                          "ready_to_accept":  true,
+                          "at_risk_if_accepted":  false,
+                          "stale":  false,
+                          "canonical_ref":  null
+                      },
+                      {
+                          "stage":  "story_identity",
+                          "lifecycle":  "working",
+                          "availability":  "available",
+                          "total_cards":  0,
+                          "answered_cards":  0,
+                          "current_card_id":  null,
+                          "review_available":  true,
+                          "ready_to_accept":  true,
+                          "at_risk_if_accepted":  false,
+                          "stale":  false,
+                          "canonical_ref":  null
+                      },
+                      {
+                          "stage":  "story_structure",
+                          "lifecycle":  "working",
+                          "availability":  "available",
+                          "total_cards":  3,
+                          "answered_cards":  1,
+                          "current_card_id":  "structure.reversal-placement",
+                          "review_available":  false,
+                          "ready_to_accept":  false,
+                          "at_risk_if_accepted":  false,
+                          "stale":  false,
+                          "canonical_ref":  null
+                      }
+                  ],
+    "decision_card":  {
+                          "card_id":  "structure.reversal-placement",
+                          "stage":  "story_structure",
+                          "question":  "Where should the story\u0027s major reversal land?",
+                          "options":  [
+                                          "Midpoint reversal",
+                                          "Reversal near the climax",
+                                          "Many small reversals"
+                                      ],
+                          "selected_option":  null,
+                          "recommendation":  "Midpoint reversal",
+                          "why_this_matters":  "Reversal placement decides when the story reframes what the protagonist believed.",
+                          "narrative_principle":  "Reversal placement decides when the story reframes what the protagonist believed.",
+                          "warnings_or_tensions":  [
+                                                       "A midpoint reversal reorients the second half.",
+                                                       "A late or distributed reversal changes the story\u0027s momentum differently."
+                                                   ],
+                          "downstream_consequences":  [
+                                                          "The reversal\u0027s placement determines when earlier assumptions are reframed."
+                                                      ],
+                          "evidence":  [
+                                           "generic.structure.reversal"
+                                       ],
+                          "option_impacts":  {
+                                                 "Midpoint reversal":  {
+                                                                           "audience_experience":  "The reader experiences a story governed by midpoint reversal.",
+                                                                           "aesthetic_framing":  "Reversal placement",
+                                                                           "expected_tropes":  [
+                                                                                                   "Reversal placement",
+                                                                                                   "structural choice"
+                                                                                               ],
+                                                                           "narrative_structure":  "Midpoint reversal governs how the story unfolds.",
+                                                                           "tradeoffs":  [
+                                                                                             "Reversal placement decides when the story reframes what the protagonist believed."
+                                                                                         ],
+                                                                           "narrative_consequences":  [
+                                                                                                          {
+                                                                                                              "semantic_area":  "Structure",
+                                                                                                              "summary":  "Midpoint reversal governs how the story unfolds.",
+                                                                                                              "implications":  [
+                                                                                                                                   "Later beats must make placement of the major reversal visible through the investigation\u0027s causal turns."
+                                                                                                                               ],
+                                                                                                              "what_becomes_easier":  [
+
+                                                                                                                                      ],
+                                                                                                              "what_becomes_harder":  [
+                                                                                                                                          "Changing Midpoint reversal later without reworking dependent beats"
+                                                                                                                                      ],
+                                                                                                              "risks":  [
+                                                                                                                            "Reversal placement decides when the story reframes what the protagonist believed."
+                                                                                                                        ],
+                                                                                                              "compensating_requirements":  [
+                                                                                                                                                "Make each reversal or reveal pay off the selected direction."
+                                                                                                                                            ]
+                                                                                                          }
+                                                                                                      ],
+                                                                           "authority_status":  "DERIVED / NOT CANON"
+                                                                       },
+                                                 "Reversal near the climax":  {
+                                                                                  "audience_experience":  "The reader experiences a story governed by reversal near the climax.",
+                                                                                  "aesthetic_framing":  "Reversal placement",
+                                                                                  "expected_tropes":  [
+                                                                                                          "Reversal placement",
+                                                                                                          "structural choice"
+                                                                                                      ],
+                                                                                  "narrative_structure":  "Reversal near the climax governs how the story unfolds.",
+                                                                                  "tradeoffs":  [
+                                                                                                    "Reversal placement decides when the story reframes what the protagonist believed."
+                                                                                                ],
+                                                                                  "narrative_consequences":  [
+                                                                                                                 {
+                                                                                                                     "semantic_area":  "Structure",
+                                                                                                                     "summary":  "Reversal near the climax governs how the story unfolds.",
+                                                                                                                     "implications":  [
+                                                                                                                                          "Later beats must make placement of the major reversal visible through the investigation\u0027s causal turns."
+                                                                                                                                      ],
+                                                                                                                     "what_becomes_easier":  [
+
+                                                                                                                                             ],
+                                                                                                                     "what_becomes_harder":  [
+                                                                                                                                                 "Changing Reversal near the climax later without reworking dependent beats"
+                                                                                                                                             ],
+                                                                                                                     "risks":  [
+                                                                                                                                   "Reversal placement decides when the story reframes what the protagonist believed."
+                                                                                                                               ],
+                                                                                                                     "compensating_requirements":  [
+                                                                                                                                                       "Make each reversal or reveal pay off the selected direction."
+                                                                                                                                                   ]
+                                                                                                                 }
+                                                                                                             ],
+                                                                                  "authority_status":  "DERIVED / NOT CANON"
+                                                                              },
+                                                 "Many small reversals":  {
+                                                                              "audience_experience":  "The reader experiences a story governed by many small reversals.",
+                                                                              "aesthetic_framing":  "Reversal placement",
+                                                                              "expected_tropes":  [
+                                                                                                      "Reversal placement",
+                                                                                                      "structural choice"
+                                                                                                  ],
+                                                                              "narrative_structure":  "Many small reversals governs how the story unfolds.",
+                                                                              "tradeoffs":  [
+                                                                                                "Reversal placement decides when the story reframes what the protagonist believed."
+                                                                                            ],
+                                                                              "narrative_consequences":  [
+                                                                                                             {
+                                                                                                                 "semantic_area":  "Structure",
+                                                                                                                 "summary":  "Many small reversals governs how the story unfolds.",
+                                                                                                                 "implications":  [
+                                                                                                                                      "Later beats must make placement of the major reversal visible through the investigation\u0027s causal turns."
+                                                                                                                                  ],
+                                                                                                                 "what_becomes_easier":  [
+
+                                                                                                                                         ],
+                                                                                                                 "what_becomes_harder":  [
+                                                                                                                                             "Changing Many small reversals later without reworking dependent beats"
+                                                                                                                                         ],
+                                                                                                                 "risks":  [
+                                                                                                                               "Reversal placement decides when the story reframes what the protagonist believed."
+                                                                                                                           ],
+                                                                                                                 "compensating_requirements":  [
+                                                                                                                                                   "Make each reversal or reveal pay off the selected direction."
+                                                                                                                                               ]
+                                                                                                             }
+                                                                                                         ],
+                                                                              "authority_status":  "DERIVED / NOT CANON"
+                                                                          }
+                                             },
+                          "is_exploratory":  false
+                      },
+    "decision_workspace":  {
+                               "current_focus":  {
+                                                     "stage":  "story_structure",
+                                                     "position":  "Decision 2 of 3",
+                                                     "question":  "Where should the story\u0027s major reversal land?",
+                                                     "why_this_matters_now":  "Reversal placement decides when the story reframes what the protagonist believed."
+                                                 },
+                               "options":  [
+                                               {
+                                                   "label":  "Midpoint reversal",
+                                                   "selected":  false,
+                                                   "recommended":  true
+                                               },
+                                               {
+                                                   "label":  "Reversal near the climax",
+                                                   "selected":  false,
+                                                   "recommended":  false
+                                               },
+                                               {
+                                                   "label":  "Many small reversals",
+                                                   "selected":  false,
+                                                   "recommended":  false
+                                               }
+                                           ],
+                               "immediate_consequence":  null,
+                               "working_state":  "Awaiting a choice",
+                               "active_issue_summary":  null,
+                               "next_action":  "Choose an option",
+                               "authority_status":  "DERIVED / NOT CANON"
+                           },
+    "guidance_inspector":  {
+                               "recommendation":  "Midpoint reversal",
+                               "recommendation_rationale":  "The midpoint reversal choice is intended to deliver this reader experience: The reader experiences a story governed by midpoint reversal. It is the curated default for the cited Howdunit domain option.",
+                               "selected_choice_relationship":  "No choice selected yet",
+                               "context_guidance":  {
+                                                        "reader_experience":  "The reader experiences a story governed by midpoint reversal.",
+                                                        "emotional_promise":  null,
+                                                        "narrative_promise":  "Midpoint reversal governs how the story unfolds.",
+                                                        "genre_conventions":  [
+                                                                                  "Reversal placement",
+                                                                                  "structural choice"
+                                                                              ],
+                                                        "patterns":  [
+
+                                                                     ],
+                                                        "craft_principle":  "Reversal placement decides when the story reframes what the protagonist believed.",
+                                                        "common_failure_mode":  "Reversal placement decides when the story reframes what the protagonist believed."
+                                                    },
+                               "narrative_consequences":  [
+
+                                                          ],
+                               "option_comparisons":  [
+                                                          {
+                                                              "label":  "Midpoint reversal",
+                                                              "reader_experience":  "The reader experiences a story governed by midpoint reversal.",
+                                                              "aesthetic_framing":  "Reversal placement",
+                                                              "expected_tropes":  [
+                                                                                      "Reversal placement",
+                                                                                      "structural choice"
+                                                                                  ],
+                                                              "narrative_structure":  "Midpoint reversal governs how the story unfolds.",
+                                                              "relationship_explanation":  "Reversal placement frames Reversal placement, structural choice within Midpoint reversal governs how the story unfolds.. Together, those choices aim for The reader experiences a story governed by midpoint reversal.",
+                                                              "narrative_promise":  "Midpoint reversal governs how the story unfolds.",
+                                                              "genre_conventions":  [
+                                                                                        "Reversal placement",
+                                                                                        "structural choice"
+                                                                                    ],
+                                                              "tradeoffs":  [
+                                                                                "Reversal placement decides when the story reframes what the protagonist believed."
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "label":  "Reversal near the climax",
+                                                              "reader_experience":  "The reader experiences a story governed by reversal near the climax.",
+                                                              "aesthetic_framing":  "Reversal placement",
+                                                              "expected_tropes":  [
+                                                                                      "Reversal placement",
+                                                                                      "structural choice"
+                                                                                  ],
+                                                              "narrative_structure":  "Reversal near the climax governs how the story unfolds.",
+                                                              "relationship_explanation":  "Reversal placement frames Reversal placement, structural choice within Reversal near the climax governs how the story unfolds.. Together, those choices aim for The reader experiences a story governed by reversal near the climax.",
+                                                              "narrative_promise":  "Reversal near the climax governs how the story unfolds.",
+                                                              "genre_conventions":  [
+                                                                                        "Reversal placement",
+                                                                                        "structural choice"
+                                                                                    ],
+                                                              "tradeoffs":  [
+                                                                                "Reversal placement decides when the story reframes what the protagonist believed."
+                                                                            ]
+                                                          },
+                                                          {
+                                                              "label":  "Many small reversals",
+                                                              "reader_experience":  "The reader experiences a story governed by many small reversals.",
+                                                              "aesthetic_framing":  "Reversal placement",
+                                                              "expected_tropes":  [
+                                                                                      "Reversal placement",
+                                                                                      "structural choice"
+                                                                                  ],
+                                                              "narrative_structure":  "Many small reversals governs how the story unfolds.",
+                                                              "relationship_explanation":  "Reversal placement frames Reversal placement, structural choice within Many small reversals governs how the story unfolds.. Together, those choices aim for The reader experiences a story governed by many small reversals.",
+                                                              "narrative_promise":  "Many small reversals governs how the story unfolds.",
+                                                              "genre_conventions":  [
+                                                                                        "Reversal placement",
+                                                                                        "structural choice"
+                                                                                    ],
+                                                              "tradeoffs":  [
+                                                                                "Reversal placement decides when the story reframes what the protagonist believed."
+                                                                            ]
+                                                          }
+                                                      ],
+                               "alternatives":  [
+                                                    "Reversal near the climax",
+                                                    "Many small reversals"
+                                                ],
+                               "tradeoffs":  [
+                                                 "A midpoint reversal reorients the second half.",
+                                                 "A late or distributed reversal changes the story\u0027s momentum differently."
+                                             ],
+                               "craft_principles":  [
+                                                        "Reversal placement decides when the story reframes what the protagonist believed."
+                                                    ],
+                               "evidence":  [
+                                                "generic.structure.reversal"
+                                            ],
+                               "freshness":  "current",
+                               "authority_status":  "DERIVED / NOT CANON"
+                           },
+    "stage_status":  {
+                         "discover":  {
+                                          "stage":  "discover",
+                                          "lifecycle":  "working",
+                                          "availability":  "available"
+                                      },
+                         "story_identity":  {
+                                                "stage":  "story_identity",
+                                                "lifecycle":  "working",
+                                                "availability":  "available"
+                                            },
+                         "story_structure":  {
+                                                 "stage":  "story_structure",
+                                                 "lifecycle":  "working",
+                                                 "availability":  "available"
+                                             }
+                     },
+    "warnings":  [
+
+                 ],
+    "tensions":  [
+
+                 ],
+    "reviews":  {
+                    "discover":  {
+                                     "stage":  "discover",
+                                     "opened":  true,
+                                     "review_available":  true,
+                                     "ready_to_accept":  true,
+                                     "blockers":  [
+
+                                                  ],
+                                     "synthesis":  "Discovery review is represented by the current Story Discovery direction selection.",
+                                     "card_summaries":  [
+
+                                                        ]
+                                 },
+                    "story_identity":  {
+                                           "stage":  "story_identity",
+                                           "opened":  false,
+                                           "review_available":  true,
+                                           "ready_to_accept":  true,
+                                           "blockers":  [
+
+                                                        ],
+                                           "synthesis":  "Story Identity review is represented by the selected direction and its promotion preview.",
+                                           "card_summaries":  [
+
+                                                              ]
+                                       },
+                    "story_structure":  {
+                                            "stage":  "story_structure",
+                                            "opened":  false,
+                                            "review_available":  false,
+                                            "ready_to_accept":  false,
+                                            "blockers":  [
+                                                             "2 unanswered decision(s) in whole-story structure"
+                                                         ],
+                                            "synthesis":  "Whole-Story Structure review: 1 of 3 decisions recorded. 1 of 1 follow guidance. 0 blocking tension(s). Assumptions current. Expand a card below for its evidence.",
+                                            "card_summaries":  [
+                                                                   {
+                                                                       "card_id":  "structure.escalation-pattern",
+                                                                       "label":  "Escalation pattern",
+                                                                       "question":  "How should the story\u0027s pressure escalate?",
+                                                                       "selected_option":  "Steadily rising pressure",
+                                                                       "recommendation":  "Steadily rising pressure",
+                                                                       "guidance_alignment":  "follows_guidance",
+                                                                       "evidence":  [
+                                                                                        "generic.structure.escalation"
+                                                                                    ]
+                                                                   },
+                                                                   {
+                                                                       "card_id":  "structure.reversal-placement",
+                                                                       "label":  "Reversal placement",
+                                                                       "question":  "Where should the story\u0027s major reversal land?",
+                                                                       "selected_option":  null,
+                                                                       "recommendation":  "Midpoint reversal",
+                                                                       "guidance_alignment":  "unanswered",
+                                                                       "evidence":  [
+                                                                                        "generic.structure.reversal"
+                                                                                    ]
+                                                                   },
+                                                                   {
+                                                                       "card_id":  "structure.resolution-shape",
+                                                                       "label":  "Resolution shape",
+                                                                       "question":  "What shape should the resolution take?",
+                                                                       "selected_option":  null,
+                                                                       "recommendation":  "Resolved with cost",
+                                                                       "guidance_alignment":  "unanswered",
+                                                                       "evidence":  [
+                                                                                        "generic.structure.resolution"
+                                                                                    ]
+                                                                   }
+                                                               ]
+                                        }
+                },
+    "canonical_refs":  [
+                           {
+                               "milestone_id":  "story_identity",
+                               "revision":  {
+                                                "artifact_id":  "beginner:workspace-c2-discovery-fixed-20261207:story_identity",
+                                                "revision":  1
+                                            },
+                               "accepted_content":  "{\"source\":\"selected_discovery_candidate\"}",
+                               "fingerprint":  "2202c4406300d2552224b6df8eb4161b45662a15ba4a15bf2b76624960df2fbb",
+                               "selected_option":  null
+                           },
+                           {
+                               "milestone_id":  "story_direction",
+                               "revision":  {
+                                                "artifact_id":  "beginner:workspace-c2-discovery-fixed-20261207:story_direction",
+                                                "revision":  1
+                                            },
+                               "accepted_content":  "{\"direction_id\":\"direction:1d017e06bd3dad99\",\"identity_candidate\":{\"alternatives\":[],\"architecture_preferences\":null,\"author_overrides\":[],\"best_basis\":\"genre_aligned\",\"central_engine\":{\"change\":\"The protagonist acts and accepts the consequences in the open.\",\"conflict\":\"The cost of acting against the cost of doing nothing.\",\"resistance\":\"The world pushes back harder with every move.\",\"stakes\":\"The protagonist\u0027s place in the world they are trying to change.\",\"want\":\"Change the situation that is closing in.\"},\"characters\":[],\"confidence\":null,\"core_answer\":\"Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.\\n\\nThe pressure must be answered in the world, not only inside the protagonist.\",\"genre_contract_snapshot\":{\"audience_product\":\"Engagement and narrative satisfaction.\",\"common_failure_modes\":[],\"core_truth\":\"Actions have consequences and characters have clear intent.\",\"default_engine_biases\":[],\"display_name\":\"Other\",\"forbidden_mismatches\":[],\"genre_id\":\"other\",\"optional_tropes\":[],\"primary_excitement_beats\":[\"inciting incident\",\"rising action\",\"climax\",\"resolution\"],\"psychology_budget\":{\"character_texture\":\"encouraged\",\"level\":\"functional\",\"motivation_clarity\":\"required\",\"psychological_depth\":\"optional\",\"reason\":\"Default functional psychology suitable for most genres.\"},\"recommended_subversions\":[],\"required_tropes\":[],\"scope_profile\":{\"cast_load\":\"medium\",\"compression_strategies\":[\"Prefer one main conflict and collapse optional threads into the main pressure.\"],\"default_length\":\"novel\",\"expansion_strategies\":[\"Increase length before adding ensemble POVs, factions, or parallel timelines.\"],\"mechanical_load\":\"medium\",\"minimum_viable_length\":\"short_story\",\"narrative_runway\":\"medium\",\"natural_lengths\":[\"novella\",\"novel\"],\"recommended_complexity\":\"standard\",\"scope_failure_modes\":[\"The selected container carries more cast, setting, or subplot machinery than it can pay off.\"],\"worldbuilding_load\":\"medium\"},\"setup_contract\":{\"baseline_world_establishment\":\"optional\",\"compression_strategies\":[\"Compress the setup by introducing the core conflict within the first scene\"],\"emotional_runway\":\"medium\",\"forbidden_shortcuts\":[\"Stating the relationships or stakes purely through exposition without scene work\"],\"minimum_setup_beats\":[\"Establish the protagonist\u0027s ordinary starting status quo\",\"Introduce the initial point of connection or threat trigger\"],\"relationship_establishment\":\"optional\"}},\"genre_profile\":null,\"hard_constraints\":[],\"not_this\":[],\"open_questions\":[],\"recommendation_mode\":\"open_ended\",\"rejected_directions\":[],\"story_type\":{\"genre\":\"other\",\"length_class\":null,\"medium\":\"novel\",\"mode\":\"other\",\"subgenres\":[],\"target_audience\":\"adult\"},\"target_experience\":{\"avoid\":[],\"avoided_experiences\":[],\"emotional_trajectory\":null,\"genre_emotion_stack\":null,\"pov_experience_contracts\":null,\"primary\":\"tension\",\"primary_emotional_promise\":\"tension\",\"progression\":\"rising\",\"secondary\":[],\"secondary_palette\":[]},\"title\":\"The outward reckoning\",\"why_this_is_best\":null},\"source_analysis_id\":\"analysis:fallback:ff7c005f657be296\"}",
+                               "fingerprint":  "e6b4bd27f32d29894d9fe87cb0566a01722dfd4073f776b915c0b53f9e62f0c1",
+                               "selected_option":  "direction:1d017e06bd3dad99"
+                           }
+                       ],
+    "revision":  {
+                     "active_revision_id":  null,
+                     "is_exploration":  false,
+                     "at_risk_stages":  [
+
+                                        ],
+                     "base_session_version":  null,
+                     "target_stage":  null
+                 },
+    "available_actions":  [
+                              "open-revision:discover",
+                              "open-review:story_identity",
+                              "open-revision:story_identity"
+                          ],
+    "primary_action":  {
+                           "action_id":  "open-review:story_identity",
+                           "label":  "Review Story Identity",
+                           "kind":  "review",
+                           "reason":  "Review the completed stage before crossing an authority-bearing acceptance boundary."
+                       },
+    "working_composition":  {
+                                "workspace_id":  "workspace-c2-discovery-fixed-20261207",
+                                "composition_id":  "composition:workspace-c2-discovery-fixed-20261207:1",
+                                "schema_version":  1,
+                                "revision_id":  null,
+                                "base_canonical_refs":  [
+
+                                                        ],
+                                "source_provenance":  [
+                                                          {
+                                                              "pack_id":  "mystery",
+                                                              "version":  "domain",
+                                                              "content_hash":  "ff7c005f657be2965814f2fb66bec3946c0b2e482e8adb15719675e2b4222f17"
+                                                          }
+                                                      ],
+                                "dimensions":  [
+
+                                               ],
+                                "tensions":  [
+
+                                             ],
+                                "mapping_records":  [
+
+                                                    ],
+                                "unmapped_remainders":  [
+
+                                                        ]
+                            },
+    "mapping_preview":  {
+                            "current_identity":  {
+                                                     "title":  "The outward reckoning",
+                                                     "core_answer":  "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.\n\nThe pressure must be answered in the world, not only inside the protagonist.",
+                                                     "target_experience":  {
+                                                                               "primary":  "tension",
+                                                                               "progression":  "rising",
+                                                                               "secondary":  [
+
+                                                                                             ],
+                                                                               "avoid":  [
+
+                                                                                         ],
+                                                                               "primary_emotional_promise":  "tension",
+                                                                               "secondary_palette":  [
+
+                                                                                                     ],
+                                                                               "avoided_experiences":  [
+
+                                                                                                       ],
+                                                                               "emotional_trajectory":  null,
+                                                                               "genre_emotion_stack":  null,
+                                                                               "pov_experience_contracts":  null
+                                                                           },
+                                                     "story_type":  {
+                                                                        "medium":  "novel",
+                                                                        "mode":  "other",
+                                                                        "genre":  "other",
+                                                                        "subgenres":  [
+
+                                                                                      ],
+                                                                        "target_audience":  "adult",
+                                                                        "length_class":  null
+                                                                    },
+                                                     "central_engine":  {
+                                                                            "want":  "Change the situation that is closing in.",
+                                                                            "resistance":  "The world pushes back harder with every move.",
+                                                                            "conflict":  "The cost of acting against the cost of doing nothing.",
+                                                                            "stakes":  "The protagonist\u0027s place in the world they are trying to change.",
+                                                                            "change":  "The protagonist acts and accepts the consequences in the open."
+                                                                        },
+                                                     "architecture_preferences":  null,
+                                                     "hard_constraints":  [
+
+                                                                          ],
+                                                     "not_this":  [
+
+                                                                  ],
+                                                     "open_questions":  [
+
+                                                                        ],
+                                                     "confidence":  null,
+                                                     "alternatives":  [
+
+                                                                      ],
+                                                     "recommendation_mode":  "open_ended",
+                                                     "best_basis":  "genre_aligned",
+                                                     "why_this_is_best":  null,
+                                                     "rejected_directions":  [
+
+                                                                             ],
+                                                     "author_overrides":  [
+
+                                                                          ],
+                                                     "characters":  [
+
+                                                                    ],
+                                                     "genre_contract_snapshot":  {
+                                                                                     "genre_id":  "other",
+                                                                                     "display_name":  "Other",
+                                                                                     "core_truth":  "Actions have consequences and characters have clear intent.",
+                                                                                     "audience_product":  "Engagement and narrative satisfaction.",
+                                                                                     "primary_excitement_beats":  [
+                                                                                                                      "inciting incident",
+                                                                                                                      "rising action",
+                                                                                                                      "climax",
+                                                                                                                      "resolution"
+                                                                                                                  ],
+                                                                                     "required_tropes":  [
+
+                                                                                                         ],
+                                                                                     "optional_tropes":  [
+
+                                                                                                         ],
+                                                                                     "forbidden_mismatches":  [
+
+                                                                                                              ],
+                                                                                     "common_failure_modes":  [
+
+                                                                                                              ],
+                                                                                     "psychology_budget":  {
+                                                                                                               "level":  "functional",
+                                                                                                               "reason":  "Default functional psychology suitable for most genres.",
+                                                                                                               "motivation_clarity":  "required",
+                                                                                                               "psychological_depth":  "optional",
+                                                                                                               "character_texture":  "encouraged"
+                                                                                                           },
+                                                                                     "scope_profile":  {
+                                                                                                           "natural_lengths":  [
+                                                                                                                                   "novella",
+                                                                                                                                   "novel"
+                                                                                                                               ],
+                                                                                                           "minimum_viable_length":  "short_story",
+                                                                                                           "default_length":  "novel",
+                                                                                                           "narrative_runway":  "medium",
+                                                                                                           "recommended_complexity":  "standard",
+                                                                                                           "mechanical_load":  "medium",
+                                                                                                           "worldbuilding_load":  "medium",
+                                                                                                           "cast_load":  "medium",
+                                                                                                           "compression_strategies":  [
+                                                                                                                                          "Prefer one main conflict and collapse optional threads into the main pressure."
+                                                                                                                                      ],
+                                                                                                           "expansion_strategies":  [
+                                                                                                                                        "Increase length before adding ensemble POVs, factions, or parallel timelines."
+                                                                                                                                    ],
+                                                                                                           "scope_failure_modes":  [
+                                                                                                                                       "The selected container carries more cast, setting, or subplot machinery than it can pay off."
+                                                                                                                                   ]
+                                                                                                       },
+                                                                                     "setup_contract":  {
+                                                                                                            "emotional_runway":  "medium",
+                                                                                                            "relationship_establishment":  "optional",
+                                                                                                            "baseline_world_establishment":  "optional",
+                                                                                                            "minimum_setup_beats":  [
+                                                                                                                                        "Establish the protagonist\u0027s ordinary starting status quo",
+                                                                                                                                        "Introduce the initial point of connection or threat trigger"
+                                                                                                                                    ],
+                                                                                                            "forbidden_shortcuts":  [
+                                                                                                                                        "Stating the relationships or stakes purely through exposition without scene work"
+                                                                                                                                    ],
+                                                                                                            "compression_strategies":  [
+                                                                                                                                           "Compress the setup by introducing the core conflict within the first scene"
+                                                                                                                                       ]
+                                                                                                        },
+                                                                                     "default_engine_biases":  [
+
+                                                                                                               ],
+                                                                                     "recommended_subversions":  [
+
+                                                                                                                 ]
+                                                                                 },
+                                                     "genre_profile":  null
+                                                 },
+                            "candidate_identity":  {
+                                                       "title":  "The outward reckoning",
+                                                       "core_answer":  "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.\n\nThe pressure must be answered in the world, not only inside the protagonist.",
+                                                       "target_experience":  {
+                                                                                 "primary":  "tension",
+                                                                                 "progression":  "rising",
+                                                                                 "secondary":  [
+
+                                                                                               ],
+                                                                                 "avoid":  [
+
+                                                                                           ],
+                                                                                 "primary_emotional_promise":  "tension",
+                                                                                 "secondary_palette":  [
+
+                                                                                                       ],
+                                                                                 "avoided_experiences":  [
+
+                                                                                                         ],
+                                                                                 "emotional_trajectory":  null,
+                                                                                 "genre_emotion_stack":  null,
+                                                                                 "pov_experience_contracts":  null
+                                                                             },
+                                                       "story_type":  {
+                                                                          "medium":  "novel",
+                                                                          "mode":  "other",
+                                                                          "genre":  "other",
+                                                                          "subgenres":  [
+
+                                                                                        ],
+                                                                          "target_audience":  "adult",
+                                                                          "length_class":  null
+                                                                      },
+                                                       "central_engine":  {
+                                                                              "want":  "Change the situation that is closing in.",
+                                                                              "resistance":  "The world pushes back harder with every move.",
+                                                                              "conflict":  "The cost of acting against the cost of doing nothing.",
+                                                                              "stakes":  "The protagonist\u0027s place in the world they are trying to change.",
+                                                                              "change":  "The protagonist acts and accepts the consequences in the open."
+                                                                          },
+                                                       "architecture_preferences":  null,
+                                                       "hard_constraints":  [
+
+                                                                            ],
+                                                       "not_this":  [
+
+                                                                    ],
+                                                       "open_questions":  [
+
+                                                                          ],
+                                                       "confidence":  null,
+                                                       "alternatives":  [
+
+                                                                        ],
+                                                       "recommendation_mode":  "open_ended",
+                                                       "best_basis":  "genre_aligned",
+                                                       "why_this_is_best":  null,
+                                                       "rejected_directions":  [
+
+                                                                               ],
+                                                       "author_overrides":  [
+
+                                                                            ],
+                                                       "characters":  [
+
+                                                                      ],
+                                                       "genre_contract_snapshot":  {
+                                                                                       "genre_id":  "other",
+                                                                                       "display_name":  "Other",
+                                                                                       "core_truth":  "Actions have consequences and characters have clear intent.",
+                                                                                       "audience_product":  "Engagement and narrative satisfaction.",
+                                                                                       "primary_excitement_beats":  [
+                                                                                                                        "inciting incident",
+                                                                                                                        "rising action",
+                                                                                                                        "climax",
+                                                                                                                        "resolution"
+                                                                                                                    ],
+                                                                                       "required_tropes":  [
+
+                                                                                                           ],
+                                                                                       "optional_tropes":  [
+
+                                                                                                           ],
+                                                                                       "forbidden_mismatches":  [
+
+                                                                                                                ],
+                                                                                       "common_failure_modes":  [
+
+                                                                                                                ],
+                                                                                       "psychology_budget":  {
+                                                                                                                 "level":  "functional",
+                                                                                                                 "reason":  "Default functional psychology suitable for most genres.",
+                                                                                                                 "motivation_clarity":  "required",
+                                                                                                                 "psychological_depth":  "optional",
+                                                                                                                 "character_texture":  "encouraged"
+                                                                                                             },
+                                                                                       "scope_profile":  {
+                                                                                                             "natural_lengths":  [
+                                                                                                                                     "novella",
+                                                                                                                                     "novel"
+                                                                                                                                 ],
+                                                                                                             "minimum_viable_length":  "short_story",
+                                                                                                             "default_length":  "novel",
+                                                                                                             "narrative_runway":  "medium",
+                                                                                                             "recommended_complexity":  "standard",
+                                                                                                             "mechanical_load":  "medium",
+                                                                                                             "worldbuilding_load":  "medium",
+                                                                                                             "cast_load":  "medium",
+                                                                                                             "compression_strategies":  [
+                                                                                                                                            "Prefer one main conflict and collapse optional threads into the main pressure."
+                                                                                                                                        ],
+                                                                                                             "expansion_strategies":  [
+                                                                                                                                          "Increase length before adding ensemble POVs, factions, or parallel timelines."
+                                                                                                                                      ],
+                                                                                                             "scope_failure_modes":  [
+                                                                                                                                         "The selected container carries more cast, setting, or subplot machinery than it can pay off."
+                                                                                                                                     ]
+                                                                                                         },
+                                                                                       "setup_contract":  {
+                                                                                                              "emotional_runway":  "medium",
+                                                                                                              "relationship_establishment":  "optional",
+                                                                                                              "baseline_world_establishment":  "optional",
+                                                                                                              "minimum_setup_beats":  [
+                                                                                                                                          "Establish the protagonist\u0027s ordinary starting status quo",
+                                                                                                                                          "Introduce the initial point of connection or threat trigger"
+                                                                                                                                      ],
+                                                                                                              "forbidden_shortcuts":  [
+                                                                                                                                          "Stating the relationships or stakes purely through exposition without scene work"
+                                                                                                                                      ],
+                                                                                                              "compression_strategies":  [
+                                                                                                                                             "Compress the setup by introducing the core conflict within the first scene"
+                                                                                                                                         ]
+                                                                                                          },
+                                                                                       "default_engine_biases":  [
+
+                                                                                                                 ],
+                                                                                       "recommended_subversions":  [
+
+                                                                                                                   ]
+                                                                                   },
+                                                       "genre_profile":  null
+                                                   },
+                            "semantic_changes":  [
+
+                                                 ],
+                            "mapping_records":  [
+
+                                                ],
+                            "tensions":  [
+
+                                         ],
+                            "unresolved_items":  [
+
+                                                 ],
+                            "blocking_items":  [
+
+                                               ],
+                            "downstream_impact":  [
+
+                                                  ],
+                            "ready_to_accept":  true,
+                            "becomes_canonical":  [
+
+                                                  ],
+                            "remains_downstream_guidance":  [
+
+                                                            ],
+                            "preserved_as_provenance":  [
+
+                                                        ],
+                            "unresolved_not_representable":  [
+
+                                                             ]
+                        },
+    "story_orientation":  {
+                              "heading":  "Here is what Auteur sees",
+                              "summary":  "No supported architecture signals detected.",
+                              "analysis_id":  "analysis:fallback:ff7c005f657be296",
+                              "analysis_stale":  false,
+                              "authority_status":  "DERIVED / NOT CANON",
+                              "navigator_facets":  [
+
+                                                   ],
+                              "story_map_facets":  [
+
+                                                   ],
+                              "composition":  {
+                                                  "synthesis":  "The main story machinery is not yet established. No major trope family is currently established. Aesthetic framing is not yet established; Auteur should not invent how the story is meant to feel. Narrative structure is not accepted yet; Structure is the next step that will decide when these pressures escalate, reverse, and resolve.",
+                                                  "main_story_machinery":  [
+
+                                                                           ],
+                                                  "genre_traditions":  [
+
+                                                                       ],
+                                                  "aesthetic_framing":  [
+
+                                                                        ],
+                                                  "trope_families":  [
+
+                                                                     ],
+                                                  "relationship_dynamics":  [
+
+                                                                            ],
+                                                  "structure_status":  "Narrative structure is not accepted yet; Structure is the next step that will decide when these pressures escalate, reverse, and resolve."
+                                              },
+                              "story_lenses":  [
+                                                   {
+                                                       "lens_id":  "story_engine",
+                                                       "lens_type":  "story_engine",
+                                                       "title":  "Main story engine",
+                                                       "eyebrow":  "What keeps generating story pressure",
+                                                       "summary":  "Not established yet",
+                                                       "detail":  "The premise does not yet support a bounded interpretation for this lens. Auteur should leave it open rather than manufacture certainty.",
+                                                       "state":  "unestablished",
+                                                       "authority_status":  "DERIVED / NOT CANON",
+                                                       "source_component_ids":  [
+
+                                                                                ],
+                                                       "items":  [
+
+                                                                 ],
+                                                       "related_lens_ids":  [
+                                                                                "structural_shape",
+                                                                                "reader_experience",
+                                                                                "common_tropes"
+                                                                            ],
+                                                       "refinement_mode":  "direct"
+                                                   },
+                                                   {
+                                                       "lens_id":  "aesthetic_framing",
+                                                       "lens_type":  "aesthetic_framing",
+                                                       "title":  "Emotional \u0026 aesthetic framing",
+                                                       "eyebrow":  "How the story is meant to feel",
+                                                       "summary":  "Not established yet",
+                                                       "detail":  "The premise does not yet support a bounded interpretation for this lens. Auteur should leave it open rather than manufacture certainty.",
+                                                       "state":  "unestablished",
+                                                       "authority_status":  "DERIVED / NOT CANON",
+                                                       "source_component_ids":  [
+
+                                                                                ],
+                                                       "items":  [
+
+                                                                 ],
+                                                       "related_lens_ids":  [
+                                                                                "reader_experience",
+                                                                                "common_tropes"
+                                                                            ],
+                                                       "refinement_mode":  "direct"
+                                                   },
+                                                   {
+                                                       "lens_id":  "common_tropes",
+                                                       "lens_type":  "common_tropes",
+                                                       "title":  "Common tropes",
+                                                       "eyebrow":  "Recurring situations and expectations",
+                                                       "summary":  "Not established yet",
+                                                       "detail":  "The premise does not yet support a bounded interpretation for this lens. Auteur should leave it open rather than manufacture certainty.",
+                                                       "state":  "unestablished",
+                                                       "authority_status":  "DERIVED / NOT CANON",
+                                                       "source_component_ids":  [
+
+                                                                                ],
+                                                       "items":  [
+
+                                                                 ],
+                                                       "related_lens_ids":  [
+                                                                                "story_engine",
+                                                                                "structural_shape",
+                                                                                "aesthetic_framing"
+                                                                            ],
+                                                       "refinement_mode":  "direct"
+                                                   },
+                                                   {
+                                                       "lens_id":  "structural_shape",
+                                                       "lens_type":  "structural_shape",
+                                                       "title":  "Structural shape",
+                                                       "eyebrow":  "A likely story pattern, not an outline",
+                                                       "summary":  "Not established yet",
+                                                       "detail":  "The current premise interpretation does not support one bounded structural shape. Story Discovery should preserve materially different possibilities.",
+                                                       "state":  "unestablished",
+                                                       "authority_status":  "DERIVED / NOT CANON",
+                                                       "source_component_ids":  [
+
+                                                                                ],
+                                                       "items":  [
+
+                                                                 ],
+                                                       "related_lens_ids":  [
+                                                                                "story_engine",
+                                                                                "common_tropes"
+                                                                            ],
+                                                       "refinement_mode":  "through_sources"
+                                                   },
+                                                   {
+                                                       "lens_id":  "reader_experience",
+                                                       "lens_type":  "reader_experience",
+                                                       "title":  "Reader experience",
+                                                       "eyebrow":  "The emotional progression Auteur currently expects",
+                                                       "summary":  "Not established yet",
+                                                       "detail":  "The premise does not yet support one bounded reader-experience progression. Auteur should keep this open until the engine or framing becomes clearer.",
+                                                       "state":  "unestablished",
+                                                       "authority_status":  "DERIVED / NOT CANON",
+                                                       "source_component_ids":  [
+
+                                                                                ],
+                                                       "items":  [
+
+                                                                 ],
+                                                       "related_lens_ids":  [
+                                                                                "story_engine",
+                                                                                "aesthetic_framing"
+                                                                            ],
+                                                       "refinement_mode":  "through_sources"
+                                                   }
+                                               ],
+                              "lens_diagnostics":  {
+                                                       "schema_version":  1,
+                                                       "analysis_id":  "analysis:fallback:ff7c005f657be296",
+                                                       "analyzer_id":  "beginner-architecture-fallback",
+                                                       "source_mode":  "deterministic_fallback",
+                                                       "stale":  false,
+                                                       "active_component_count":  0,
+                                                       "suppressed_component_count":  0,
+                                                       "author_adjustment_count":  0,
+                                                       "unestablished_lens_ids":  [
+                                                                                      "story_engine",
+                                                                                      "aesthetic_framing",
+                                                                                      "common_tropes",
+                                                                                      "structural_shape",
+                                                                                      "reader_experience"
+                                                                                  ],
+                                                       "needs_attention_lens_ids":  [
+                                                                                        "story_engine",
+                                                                                        "aesthetic_framing",
+                                                                                        "common_tropes",
+                                                                                        "structural_shape",
+                                                                                        "reader_experience"
+                                                                                    ]
+                                                   },
+                              "availability_note":  "Rich narrative interpretation was unavailable; showing the bounded explicit-signal fallback.",
+                              "next_action_label":  "Plan the story"
+                          },
+    "primary_surface":  "structure",
+    "discovery":  {
+                      "recommendation_id":  "discovery:db6a91e9b41be373",
+                      "status":  "needs_author_choice",
+                      "recommended_direction_id":  null,
+                      "selected_direction_id":  "direction:1d017e06bd3dad99",
+                      "rationale":  "Deterministic curated directions derived from the current working architecture and retaining the supplied premise; choose the direction this story should take.",
+                      "directions":  [
+                                         {
+                                             "direction_id":  "direction:f342b7f48f007339",
+                                             "title":  "The inward cost",
+                                             "summary":  "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.\n\nThe real battle is what the protagonist must become to see it through.",
+                                             "recommended":  false,
+                                             "selected":  false,
+                                             "tradeoffs":  [
+                                                               "The protagonist\u0027s own fear and self-protection."
+                                                           ],
+                                             "risks":  [
+                                                           "The need to act against the fear of what acting will cost."
+                                                       ],
+                                             "authority_status":  "DERIVED / NOT CANON"
+                                         },
+                                         {
+                                             "direction_id":  "direction:1d017e06bd3dad99",
+                                             "title":  "The outward reckoning",
+                                             "summary":  "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.\n\nThe pressure must be answered in the world, not only inside the protagonist.",
+                                             "recommended":  false,
+                                             "selected":  true,
+                                             "tradeoffs":  [
+                                                               "The world pushes back harder with every move."
+                                                           ],
+                                             "risks":  [
+                                                           "The cost of acting against the cost of doing nothing."
+                                                       ],
+                                             "authority_status":  "DERIVED / NOT CANON"
+                                         }
+                                     ],
+                      "blockers":  [
+
+                                   ],
+                      "supersedes_recommendation_id":  null,
+                      "authority_status":  "DERIVED / NOT CANON"
+                  },
+    "identity_candidate":  {
+                               "direction_id":  "direction:1d017e06bd3dad99",
+                               "title":  "The outward reckoning",
+                               "core_answer":  "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.\n\nThe pressure must be answered in the world, not only inside the protagonist.",
+                               "story_type":  {
+                                                  "medium":  "novel",
+                                                  "mode":  "other",
+                                                  "genre":  "other",
+                                                  "subgenres":  [
+
+                                                                ],
+                                                  "target_audience":  "adult",
+                                                  "length_class":  null
+                                              },
+                               "target_experience":  {
+                                                         "primary":  "tension",
+                                                         "progression":  "rising",
+                                                         "secondary":  [
+
+                                                                       ],
+                                                         "avoid":  [
+
+                                                                   ],
+                                                         "primary_emotional_promise":  "tension",
+                                                         "secondary_palette":  [
+
+                                                                               ],
+                                                         "avoided_experiences":  [
+
+                                                                                 ],
+                                                         "emotional_trajectory":  null,
+                                                         "genre_emotion_stack":  null,
+                                                         "pov_experience_contracts":  null
+                                                     },
+                               "central_engine":  {
+                                                      "want":  "Change the situation that is closing in.",
+                                                      "resistance":  "The world pushes back harder with every move.",
+                                                      "conflict":  "The cost of acting against the cost of doing nothing.",
+                                                      "stakes":  "The protagonist\u0027s place in the world they are trying to change.",
+                                                      "change":  "The protagonist acts and accepts the consequences in the open."
+                                                  },
+                               "source_component_ids":  [
+
+                                                        ],
+                               "authority_status":  "PROPOSED / NOT CANON"
+                           },
+    "continuation":  null
+}

@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/beginner.html",
+    "payload": null
+  },
+  "response": {
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "body": {
+      "length": 13362,
+      "sha256": "8965e9b3ee6f6408926225ba349f9b6266ad2ceb622dc9be4a1a596b4f930034",
+      "markers": {
+        "title": true,
+        "structure_choices_visible": false
+      }
+    }
+  }
+}

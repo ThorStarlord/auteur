@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/app.js",
+    "payload": null
+  },
+  "response": {
+    "status": 200,
+    "content_type": "text/javascript; charset=utf-8",
+    "body": {
+      "length": 107897,
+      "sha256": "353549a416ea3ea8afac477856235c527773c637783cd46fab0a7a5f1ed8e794",
+      "markers": {
+        "title": false,
+        "structure_choices_visible": true
+      }
+    }
+  }
+}

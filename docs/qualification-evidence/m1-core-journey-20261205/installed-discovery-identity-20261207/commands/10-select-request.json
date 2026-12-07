@@ -1,0 +1,9 @@
+﻿{
+    "workspace_id":  "workspace-c2-discovery-fixed-20261207",
+    "expected_session_version":  8,
+    "command_id":  "http-select-structure-10-8",
+    "payload":  {
+                    "card_id":  "structure.reversal-placement",
+                    "option":  "Midpoint reversal"
+                }
+}

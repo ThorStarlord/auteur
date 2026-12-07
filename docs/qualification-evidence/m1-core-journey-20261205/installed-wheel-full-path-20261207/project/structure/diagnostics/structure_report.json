@@ -1,0 +1,144 @@
+{
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.identity.missing",
+      "message": "Character 'Lysa' has no character identity defined.",
+      "evidence": [
+        "character.name = Lysa",
+        "character.identity is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Define a CharacterIdentity for 'Lysa' with archetype and psychology layers."
+        ],
+        "challenge_intent": [
+          "Skip identity for minor characters with no significant dramatic function."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.identity.missing",
+      "message": "Character 'Culprit' has no character identity defined.",
+      "evidence": [
+        "character.name = Culprit",
+        "character.identity is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Define a CharacterIdentity for 'Culprit' with archetype and psychology layers."
+        ],
+        "challenge_intent": [
+          "Skip identity for minor characters with no significant dramatic function."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "genre.setup_contract.insufficient_runway",
+      "message": "The 'Mystery' genre contract requires a 'medium' emotional runway, but the story container length is 'short_story'.",
+      "evidence": [
+        "genre = Mystery",
+        "emotional_runway = medium",
+        "length_class = short_story"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Increase story container length to a longer format (e.g., novel or novella) to give the emotional runway sufficient scene budget.",
+          "Use compressed setup strategies to deliver the required emotional foundation in fewer scenes."
+        ],
+        "challenge_intent": [
+          "Proceed with the short container but ensure maximum efficiency in establishing relationship/world baselines."
+        ]
+      },
+      "genre_recommendation_flow": {
+        "selected_genre": "mystery",
+        "load_bearing_expectation": "emotional_runway_before_betrayal",
+        "user_override": "remove_long_build_up",
+        "auteur_diagnosis": "genre_contract_risk",
+        "consequence": "Audience may not emotionally invest in the bond, weakening betrayal impact.",
+        "options": {
+          "preserve_genre": {
+            "recommendation": "Use compressed emotional runway instead of deleting setup."
+          },
+          "subvert_genre": {
+            "recommendation": "Make the suddenness itself the product: shock, destabilization, brutality."
+          },
+          "reclassify": {
+            "recommendation": "Treat this as betrayal vignette / dark transgression rather than full netorare."
+          },
+          "override_anyway": {
+            "recommendation": "Proceed, but mark genre confidence lower."
+          }
+        }
+      }
+    },
+    {
+      "severity": "warning",
+      "layer": "theme",
+      "rule": "theme.motifs_unrepresented",
+      "message": "None of the declared motifs (clues, secrets, shadows) appear in the story engine or character data. Motifs that never surface in the narrative machinery may feel decorative.",
+      "evidence": [
+        "theme.motifs = ['clues', 'secrets', 'shadows']",
+        "No motif terms found in story engine author_text, thematic functions, or character data."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Incorporate one or more motifs into thread thematic_functions or character milestones.",
+          "Revise the motif list to match the actual thematic levers of the story."
+        ],
+        "challenge_intent": [
+          "Keep motifs abstract if they function as author-guiding themes rather than explicit narrative signals."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "info",
+      "layer": "theme",
+      "rule": "theme.target_experience_disconnected",
+      "message": "The primary target experience ('curiosity and earned relief') is not echoed in the theme thesis or the main thread conflict. The emotional promise may feel disconnected from the thematic argument.",
+      "evidence": [
+        "target_experience.primary = curiosity and earned relief",
+        "theme.thesis = The pursuit of Find how the chart changed\u2026 leads to Lysa must protect the crews\u2026, resulting in Lysa moves from relying on\u2026.",
+        "main_thread.conflict = Lysa must protect the crews with limited time while investigating a change that may implicate someone she trusts."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Reference the target experience emotion in the theme thesis or main conflict.",
+          "Align the central question to interrogate the promised experience."
+        ],
+        "challenge_intent": [
+          "Keep disconnected if the thesis operates as a philosophical counterpoint to the emotional promise."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "theme",
+      "rule": "theme.thesis_looks_auto_generated",
+      "message": "The theme thesis appears to be auto-generated from template fields (contains 'pursuit of' + 'leads to' + 'resulting in'). Auto-generated theses are structurally correct but read as filler. Replace with a purpose-written thesis that argues the story's actual stance.",
+      "evidence": [
+        "theme.thesis = The pursuit of Find how the chart changed\u2026 leads to Lysa must protect the crews\u2026, resulting in Lysa moves from relying on\u2026.",
+        "thesis matches the auto-compile template pattern"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Rewrite the thesis as a direct, opinionated statement of the story's argument.",
+          "Use the central question and motifs as raw material for the thesis."
+        ],
+        "challenge_intent": [
+          "Keep the generated thesis if it genuinely captures the intended argument."
+        ]
+      },
+      "genre_recommendation_flow": null
+    }
+  ]
+}
