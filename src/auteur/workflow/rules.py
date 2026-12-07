@@ -51,11 +51,12 @@ def detect_stages(
 
     chapter_dirs = sorted(root.glob("chapters/*"))
     has_outlines = any((ch / "outline.yaml").exists() for ch in chapter_dirs if ch.is_dir())
-    has_drafts = bool(list(root.rglob("draft_v*.md")))
+    draft_files = list(root.rglob("draft_v*.md"))
     has_accepted = any(
         (ch / "expression" / "accepted.yaml").exists()
         for ch in chapter_dirs if ch.is_dir()
     )
+    has_drafts = bool(draft_files) or has_accepted
 
     planned_chapter_progress = _planned_chapter_progress(status)
     planned_chapters_complete = (
@@ -153,7 +154,7 @@ def detect_stages(
     stages.append(StageProgress(
         stage=WorkflowStage.DRAFTING,
         is_complete=has_drafts,
-        current_artifact="draft_v*.md" if has_drafts else None,
+        current_artifact=("draft_v*.md" if draft_files else "accepted Chapter Expression" if has_accepted else None),
         blockers=draft_blockers,
     ))
 
