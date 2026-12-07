@@ -244,7 +244,10 @@ def test_mystery_impacts_are_curated_for_each_qualification_card() -> None:
     session = SessionEnvelope.new(
         project_id="impact-test",
         guidance_genre="mystery",
-        premise="A sealed elevator murder mystery.",
+        premise=(
+            "A municipal flood archivist finds evidence that an evacuation record "
+            "was deliberately altered."
+        ),
     )
     session = session.model_copy(update={
         "stages": {
@@ -259,6 +262,13 @@ def test_mystery_impacts_are_curated_for_each_qualification_card() -> None:
             "Experience the story through" not in impact.audience_experience
             for impact in guidance.option_impacts.values()
         )
+        rendered_impacts = " ".join(
+            str(impact.model_dump(mode="json"))
+            for impact in guidance.option_impacts.values()
+        ).casefold()
+        assert "elevator" not in rendered_impacts
+        assert "passenger" not in rendered_impacts
+        assert "trapped group" not in rendered_impacts
 
 
 def test_fairness_confidence_evidence_has_beginner_label() -> None:
