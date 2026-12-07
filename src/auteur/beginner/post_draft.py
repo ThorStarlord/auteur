@@ -144,14 +144,29 @@ def _plan_alignment(chapter_dir: Path, draft: Path | None) -> dict[str, Any]:
     scenes = outline.get("scenes")
     if not isinstance(scenes, list):
         return {"status": "unknown", "reason": "planned scenes unavailable"}
-    observed = 0
-    if draft is not None:
-        observed = sum(1 for line in draft.read_text(encoding="utf-8").splitlines() if re.match(r"^\s*#{0,3}\s*scene\b", line, re.I))
+    planned_scene_count = len(scenes)
+    if draft is None:
+        return {
+            "status": "unobservable",
+            "planned_scene_count": planned_scene_count,
+            "reason": "Chapter prose is not available to compare.",
+        }
+    observed = sum(
+        1
+        for line in draft.read_text(encoding="utf-8").splitlines()
+        if re.match(r"^\s*#{0,3}\s*scene\b", line, re.I)
+    )
+    if observed == 0 and planned_scene_count:
+        return {
+            "status": "unobservable",
+            "planned_scene_count": planned_scene_count,
+            "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred.",
+        }
     return {
         "status": "observed",
-        "planned_scene_count": len(scenes),
+        "planned_scene_count": planned_scene_count,
         "observed_scene_count": observed,
-        "scene_count_matches": len(scenes) == observed,
+        "scene_count_matches": planned_scene_count == observed,
     }
 
 
