@@ -490,12 +490,16 @@ def _find_blocks(project_root: Path) -> list[dict[str, str]]:
 def _suggest_command(project_root: Path) -> str | None:
     """Suggest the next sensible CLI command based on project state."""
     bp_path = project_root / "blueprint.yaml"
-    identity_path = project_root / "story_identity.yaml"
+    identity_paths = [
+        project_root / "story_identity.yaml",
+        project_root / ".auteur" / "state" / "artifacts" / "story_identity.yaml",
+    ]
+    identity_path = next((path for path in identity_paths if _read_yaml(path)), None)
+    if identity_path is None:
+        return f"auteur story-discovery start --project {project_root}"
 
     if not bp_path.exists() or not bp_path.is_file():
-        if identity_path.exists():
-            return f"auteur blueprint seed {identity_path} --output {bp_path}"
-        return "auteur identity compile <story_identity.yaml> --output blueprint.yaml && auteur init <project_path> --from blueprint.yaml"
+        return f"auteur blueprint seed {identity_path} --output {bp_path}"
 
     chapter_dirs = sorted(project_root.glob("chapters/*"))
     has_accepted_chapters = False

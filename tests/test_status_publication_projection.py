@@ -37,11 +37,26 @@ def _make_proposed_book(tmp_path: Path) -> Path:
     return project
 
 
-def test_missing_blueprint_suggestion_uses_supported_init_syntax(tmp_path: Path) -> None:
+def test_missing_identity_suggestion_starts_story_discovery(tmp_path: Path) -> None:
     suggestion = _suggest_command(tmp_path)
 
-    assert suggestion is not None
-    assert "auteur init <project_path> --from blueprint.yaml" in suggestion
+    assert suggestion == f"auteur story-discovery start --project {tmp_path}"
+
+
+def test_missing_identity_suggestion_precedes_book_assembly(tmp_path: Path) -> None:
+    project = tmp_path / "project"
+    project.mkdir()
+    (project / "blueprint.yaml").write_text(
+        "chapters: [chapter_01, chapter_02]\n", encoding="utf-8"
+    )
+    for chapter in ("01", "02"):
+        accepted = project / "chapters" / chapter / "expression" / "accepted.yaml"
+        accepted.parent.mkdir(parents=True, exist_ok=True)
+        accepted.write_text("lifecycle: accepted\n", encoding="utf-8")
+
+    suggestion = _suggest_command(project)
+
+    assert suggestion == f"auteur story-discovery start --project {project}"
 
 
 def test_status_reports_proposed_book_expression_without_claiming_acceptance(
@@ -265,7 +280,9 @@ def test_status_reports_legacy_accepted_chapter_prose_without_claiming_expressio
     assert chapter["prose"] == "accepted"
     assert status["stages"]["realization"]["complete"] is False
     assert status["stages"]["drafting"]["complete"] is True
-    assert status["suggested_command"] is None
+    assert status["suggested_command"] == (
+        f"auteur story-discovery start --project {project_path}"
+    )
 
     output = format_status(status)
     assert "prose accepted" in output
