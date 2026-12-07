@@ -3930,6 +3930,20 @@
       return tagged(canvasId, fetch(url(n, "/" + action), {method: "POST", headers: {"Content-Type": "application/json"},
         body: JSON.stringify(body)}).then(apiJson));
     }
+    function postAfterCanvasSave(n, action, body) {
+      var canvasId = remote.canvasId;
+      if (!remote.ready || remote.failed) return Promise.reject(new Error("Save the working canvas before preparing a Book request."));
+      if (!(action === "develop" || action === "prepare")) return Promise.reject(new Error("unsupported Book action"));
+      if (!$("scene-panel").hidden) captureScene();
+      if (remote.timer !== null) { clearTimeout(remote.timer); remote.timer = null; queueSave(); }
+      else if (hasUnsavedChanges()) queueSave();
+      return tagged(canvasId, Promise.resolve(remote.queue).then(function () {
+        if (remote.failed) throw new Error("The working canvas did not save; no Book request was prepared.");
+        if (remote.canvasId !== canvasId) throw new Error("The working canvas changed; no Book request was prepared.");
+        return fetch(url(n, "/" + action), {method: "POST", headers: {"Content-Type": "application/json"},
+          body: JSON.stringify(body)}).then(apiJson);
+      }));
+    }
     return {
       read: function (n) {
         if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
@@ -3941,17 +3955,9 @@
       },
       // The Book's source and the Story Vision are canvas items: save them first, as an Architecture request does.
       prepare: function (n, body) {
-        var canvasId = remote.canvasId;
-        if (!remote.ready || remote.failed) return Promise.reject(new Error("Save the working canvas before preparing a Book request."));
-        if (!$("scene-panel").hidden) captureScene();
-        if (remote.timer !== null) { clearTimeout(remote.timer); remote.timer = null; queueSave(); }
-        else if (hasUnsavedChanges()) queueSave();
-        return Promise.resolve(remote.queue).then(function () {
-          if (remote.failed) throw new Error("The working canvas did not save; no Book request was prepared.");
-          if (remote.canvasId !== canvasId) throw new Error("The working canvas changed; no Book request was prepared.");
-          return post(n, "prepare", body);
-        });
+        return postAfterCanvasSave(n, "prepare", body);
       },
+      develop: function (n, body) { return postAfterCanvasSave(n, "develop", body); },
       complete: function (n, response) { return post(n, "host-agent-response", response); },
       apply: function (n, sha) { return post(n, "apply", {request_sha256: sha}); }
     };

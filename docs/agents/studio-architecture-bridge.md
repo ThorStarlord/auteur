@@ -205,6 +205,16 @@ A Working Book Architecture holds one Book's detailed function. It references th
 2. **Complete.** `book-complete-file --book <n> --candidate <file.json>` validates one schema-v1 JSON object against the pending request and stores it. Every reference must resolve against the Series revision the request was built on. An open-question reference carries the question's index and the SHA-256 of its text. The command never accepts anything.
 3. **Resume.** `book-resume --book <n>` is read-only. It returns the freshness status, the Series constraints the Book references, the exports (consequences, possibilities, assumptions with reversals, alternatives by title), the open author decisions, the unresolved items, and the stored artifact.
 
+In the served Studio, an explicitly planned later Book can also be started from
+its current accepted Book Direction and current Series context. The Studio
+shows the planning intent and its owner provenance, then calls the Working
+Book owner with the exact context fingerprints it displayed. The owner checks
+them again before opening the request. Starting creates only the initial
+agent request; the coding agent's valid response becomes a noncanonical
+working proposal. It is not reviewed-and-applied and does not accept anything.
+The Studio does not offer this action from an accepted Direction alone when
+there is no explicit later-Book planning intent.
+
 Refusals:
 
 | Message begins with | Meaning |

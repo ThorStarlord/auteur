@@ -2505,9 +2505,13 @@
       det.append(dd);
     }
     function renderLeafBooks(d,from,l){
-      var wb=d.sources.working_books;if(!wb||wb.state==='absent')return;
-      var sec=leafSection('Working Book architectures · this canvas',wb.authority_note);
-      if(wb.state==='unreadable'){sec.append(toneLine({tone:'bad',text:'The working Book architectures could not be read ('+wb.reason+'). Nothing from them is shown.'}));return;}
+      var wb=d.sources.working_books,planned=d.sources.planned_books&&d.sources.planned_books.books||[];
+      if((!wb||wb.state==='absent')&&!planned.length)return;
+      var sec=leafSection('Working Book architectures · this canvas',wb&&wb.authority_note||
+        'Book plans are proposals through the Working Book owner. Nothing here is accepted.');
+      if(!wb||wb.state==='absent'){renderPlannedBookContinuations(sec,planned,from,l);return;}
+      if(wb.state==='unreadable'){sec.append(toneLine({tone:'bad',text:'The working Book architectures could not be read ('+wb.reason+'). Nothing from them is shown.'}));
+        renderPlannedBookContinuations(sec,planned,from,l);return;}
       var list=wb.books.slice().sort(function(a,b){return (b.book_number===l.book)-(a.book_number===l.book)||a.book_number-b.book_number;});
       list.forEach(function(b){
         var det=el('details','atl-series-record');det.dataset.book=String(b.book_number);
@@ -2607,6 +2611,36 @@
           'reachable directly: '+wb.owner_route.replace('<n>',String(b.book_number))+'.'));
         det.append(how);sec.append(det);
       });
+      renderPlannedBookContinuations(sec,planned,from,l);
+    }
+    function renderPlannedBookContinuations(parent,planned,from,l){
+      if(!planned.length)return;
+      var existing={},wb=S.seriesCtx&&S.seriesCtx.data&&S.seriesCtx.data.sources.working_books;
+      (wb&&wb.books||[]).forEach(function(b){existing[b.book_number]=true;});
+      planned=planned.filter(function(p){return !existing[p.book_number];});
+      if(!planned.length)return;
+      var box=el('section','atl-planned-books');box.setAttribute('aria-label','Planned later Books');
+      box.append(el('h5','atl-series-subtitle','Explicitly planned later Books'));
+      planned.forEach(function(p){
+        var n=p.book_number,det=el('details','atl-series-record');det.dataset.book=String(n);
+        det.open=n===(l&&l.book)||p.state==='request_open'||p.state==='ready';
+        det.append(el('summary','','Book '+n+(p.title?' · '+p.title:'')));
+        var prov=el('p','atl-provenance');prov.append(chip('Explicit planning intent · not canon','proposal'));
+        if(p.direction_source)prov.append(sourceChip(p.direction_source));
+        det.append(prov,el('p','atl-series-line',p.intent));
+        if(p.state==='ready'&&binding.books&&binding.books.develop){
+          var start=actionButton(det,'Start a working Book '+n,function(){startInitialBook(p,from);},'book-start:'+n);
+          start.classList.add('atl-action-primary');start.disabled=!!busy(n);
+        }else if(p.state==='request_open'){
+          renderBookDevelopment(det,{book_number:n},from,true);
+        }else if(p.state==='already_started'){
+          det.append(el('p','atl-note','A working Book already exists; continue from its Working Book record above.'));
+        }else{
+          det.append(toneLine({tone:'warn',text:p.reason||'This planned Book is not ready to start from the current owner records.'}));
+        }
+        box.append(det);
+      });
+      parent.append(box);
     }
     /* Developing a working Book from the concept the author is reading. The Working Book Architecture owner
        runs the whole lifecycle: it prepares the request, validates the coding agent's response into a review,
@@ -2687,6 +2721,11 @@
       if(!data){box.append(el('p','atl-note',st&&st.status==='error'?'Could not read Book '+n+'’s revision state: '+st.error:'Reading Book '+n+'’s revision state…'));
         if(st&&st.status==='error')actionButton(box,'Try again',function(){readBook(n,true);},'book-retry:'+n);det.append(box);return;}
       if(data.state==='unreadable'){box.append(toneLine({tone:'bad',text:'Book '+n+' could not be read ('+data.reason+'). Nothing can be prepared for it here.'}));
+        renderBookSeriesHistory(box,n,data.accepted_series_history);renderAcceptedBookDirection(box,n,data.accepted_book_direction,null);det.append(box);return;}
+      if(data.state==='no_book'){
+        if(data.phase==='awaiting_coding_agent'&&data.pending&&data.pending.operation==='develop')renderAwaiting(box,n,data,from);
+        else if(data.phase==='stale'&&data.pending&&data.pending.operation==='develop')renderStale(box,n,data,from);
+        else box.append(el('p','atl-note','Book '+n+' has no working architecture yet. Starting it creates an agent proposal; it accepts nothing.'));
         renderBookSeriesHistory(box,n,data.accepted_series_history);renderAcceptedBookDirection(box,n,data.accepted_book_direction,null);det.append(box);return;}
       if(data.state!=='working'){box.append(el('p','atl-note','Book '+n+' has no working architecture to revise.'));
         renderBookSeriesHistory(box,n,data.accepted_series_history);renderAcceptedBookDirection(box,n,data.accepted_book_direction,null);det.append(box);return;}
@@ -2980,6 +3019,26 @@
         readBook(n,true);renderFolio();focusKey('book-note:'+n);
       });
     }
+    function startInitialBook(plan,from){
+      var n=plan.book_number,canvas=canvasKey();
+      if(busy(n)||!plan.expected_context||!binding.books.develop)return;
+      setBusy(n,'develop');renderFolio();
+      var call;try{call=Promise.resolve(binding.books.develop(n,{expected_context:plan.expected_context}));}
+      catch(error){call=Promise.reject(error);}
+      call.then(function(r){
+        setBusy(n,null);if(r.canvasId!==canvas||canvasKey()!==canvas)return;
+        if(S.leaf)S.leaf.book=n;
+        S.books=S.books||{};S.books[bookKey(n)]={status:'ready',data:r.data,readAt:new Date(),seq:S.bookSeq=(S.bookSeq||0)+1};
+        bookNote(n,'ok','Prepared a first Book request from the current accepted Direction and Series context. The Working Book owner checks the coding agent’s response; the result remains an agent proposal and is not accepted.','awaiting_coding_agent');
+        openOnce('book-agent:'+n);
+        readSeries(true,false,true);renderFolio();focusKey('book-copy:'+n);
+        announce('A first Book request is ready for your coding agent. Nothing was accepted.');
+      },function(error){
+        setBusy(n,null);if(error.canvasId&&error.canvasId!==canvasKey())return;
+        refusal(n,'Book '+n+' was not started: '+(error&&error.message||error)+'. No Book was created.');
+        readBook(n,true);readSeries(true,false,true);renderFolio();focusKey('book-note:'+n);
+      });
+    }
     // A partial request prepared elsewhere on an out-of-date Book: it cannot bring the Book up to date, and while
     // the Book cites a concept the Architecture no longer has, an answer outside those citing elements cannot pass.
     function partialOnStale(box,n,p,from){
@@ -2999,6 +3058,7 @@
       if(p.stale_response_kept)box.append(toneLine({tone:'warn',text:'A response arrived for an earlier state of this Book and was kept as evidence; it was not reviewed.'}));
       if(p.baseline_out_of_date&&p.mode!=='holistic')partialOnStale(box,n,p,from);
       var give=el('details','atl-series-how');give.dataset.key='book-agent:'+n;
+      give.open=p.operation==='develop';
       give.append(el('summary','','What to give your coding agent'));
       var msg=el('textarea','atl-book-text');msg.readOnly=true;msg.rows=7;msg.value=B.agentMessage(data.handoff,n,data.canvas_id,p);
       msg.setAttribute('aria-label','Message for your coding agent');give.append(msg);
@@ -3006,7 +3066,9 @@
         function selectIt(){msg.focus();msg.select();announce('The message is selected; copy it with your keyboard.');}
         try{global.navigator.clipboard.writeText(msg.value).then(function(){announce('Message copied. Give it to your coding agent.');},selectIt);}catch(_){selectIt();}
       },'book-copy:'+n);copy.classList.add('atl-action-quiet');
-      give.append(el('p','atl-note','The Studio does not run your coding agent. It fulfils the request with the Working Book owner’s own commands; submitting stores a review and changes nothing in the Book.'));
+      give.append(el('p','atl-note',p.operation==='develop'?
+        'The Studio does not run your coding agent. The Working Book owner checks its response and creates a noncanonical agent proposal. Nothing is accepted.':
+        'The Studio does not run your coding agent. It fulfils the request with the Working Book owner’s own commands; submitting stores a review and changes nothing in the Book.'));
       if(data.request){var exact=el('details','atl-series-how');exact.dataset.key='book-exact:'+n;
         exact.append(el('summary','','The exact request · '+B.shortSha(p.request_sha256)));
         var raw=el('textarea','atl-book-text');raw.readOnly=true;raw.rows=6;raw.value=JSON.stringify(data.request,null,2);
@@ -3020,7 +3082,7 @@
       manual.insertBefore(resp,v);give.append(manual);box.append(give);
       var row=el('div','atl-actions');
       var chk=actionButton(row,'Check for your coding agent’s response',function(){checkResponse(n);},'book-check:'+n);chk.classList.add('atl-action-primary');
-      actionButton(row,'Prepare a different request',function(){openDevelop(n,p.targets,p.mode==='holistic',from,{instruction:p.instruction,replace:true});},'book-redo:'+n);
+      if(p.operation!=='develop')actionButton(row,'Prepare a different request',function(){openDevelop(n,p.targets,p.mode==='holistic',from,{instruction:p.instruction,replace:true});},'book-redo:'+n);
       box.append(row);
     }
     function checkResponse(n){
@@ -3031,6 +3093,10 @@
         if(wasSha&&nowSha&&wasSha!==nowSha){
           bookNote(n,'warn','Another request replaced the one shown here before; what it asks is shown below. Your earlier request can no longer be completed.');
           announce('Another request replaced the one shown here before.');renderFolio();return;}
+        if(data.state==='working'&&data.phase==='none'&&was==='awaiting_coding_agent'){
+          bookNote(n,'ok','The Working Book owner created a noncanonical Book proposal from the response. It is not accepted.','none');
+          readSeries(true,false,true);renderFolio();focusKey('book-note:'+n);
+          announce('The first Working Book proposal is ready. Nothing was accepted.');return;}
         announce(now===was?(now==='awaiting_coding_agent'?'No response yet. Nothing in Book '+n+' has changed.':'Nothing changed.'):
           (B.phaseLine(now,n)||{text:'Book '+n+' was read again.'}).text);
         if(now!==was)focusKey(now==='review_ready'||now==='review_blocked'?'book-review:'+n:'book-check:'+n);
@@ -3044,8 +3110,14 @@
       Promise.resolve(binding.books.complete(n,payload)).then(function(r){
         setBusy(n,null);if(r.canvasId!==canvas||canvasKey()!==canvas)return;
         d.text='';S.books[k]={status:'ready',data:r.data,readAt:new Date(),seq:S.bookSeq=(S.bookSeq||0)+1};
-        bookNote(n,null);readSeries(true,false,true);renderFolio();focusKey('book-review:'+n);
-        announce((B.phaseLine(r.data.phase,n)||{text:'Response checked.'}).text);
+        if(r.data.state==='working'&&r.data.phase==='none'){
+          bookNote(n,'ok','The Working Book owner created a noncanonical Book proposal from the response. It is not accepted.','none');
+          readSeries(true,false,true);renderFolio();focusKey('book-note:'+n);
+          announce('The first Working Book proposal is ready. Nothing was accepted.');
+        }else{
+          bookNote(n,null);readSeries(true,false,true);renderFolio();focusKey('book-review:'+n);
+          announce((B.phaseLine(r.data.phase,n)||{text:'Response checked.'}).text);
+        }
       },function(error){
         setBusy(n,null);if(error.canvasId&&error.canvasId!==canvasKey())return;
         refusal(n,'The Working Book owner refused the response: '+String(error&&error.message||error).replace(/[.;\s]*$/,'')+'. Nothing was stored; the request is still open.');

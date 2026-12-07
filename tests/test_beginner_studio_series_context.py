@@ -139,7 +139,7 @@ def test_accepted_book_outcomes_are_projected_with_owner_provenance(context, tmp
     before = tree_digest(project)
     result = project_series_context(project, "atelier-small")
     assert tree_digest(project) == before
-    assert result["schema"] == "studio-series-context/2"
+    assert result["schema"] == "studio-series-context/3"
     outcomes = result["sources"]["series_outcomes"]
     assert outcomes["state"] == "available"
     (outcome,) = outcomes["outcomes"]
@@ -246,7 +246,7 @@ def test_a_project_without_plans_says_so(tmp_path):
     assert result["available"] is False
     assert {k: v["state"] for k, v in result["sources"].items()} == {
         "working_books": "absent", "series_plan": "absent", "series_direction": "absent",
-        "series_outcomes": "absent"}
+        "series_outcomes": "absent", "planned_books": "absent"}
 
 
 def test_route_is_read_only_and_canvas_scoped(context):
@@ -256,7 +256,7 @@ def test_route_is_read_only_and_canvas_scoped(context):
         base = f"http://127.0.0.1:{server.port}/api/beginner/studio/canvases"
         before = tree_digest(context)
         body = json.loads(urlopen(f"{base}/atelier-small/series-context").read())
-        assert body["schema"] == "studio-series-context/2" and body["canvas_id"] == "atelier-small"
+        assert body["schema"] == "studio-series-context/3" and body["canvas_id"] == "atelier-small"
         assert tree_digest(context) == before
         for bad, code in (("missing-canvas", 404), ("..%2F..", 400)):
             with pytest.raises(HTTPError) as raised:
