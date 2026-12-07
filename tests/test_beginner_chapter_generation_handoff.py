@@ -350,6 +350,12 @@ def test_served_host_agent_handoff_projects_accepted_plans_and_resumes_in_review
             projection = json.loads(response.read().decode("utf-8"))
         assert projection["continuation"]["draft_status"] == "drafted"
         assert "review-chapter-1" in projection["available_actions"]
+
+        with urlopen(f"http://127.0.0.1:{server.port}/api/beginner/chapters/1/review") as response:
+            review = json.loads(response.read().decode("utf-8"))
+        assert review["source_draft"] == "draft_v1.md"
+        assert review["review_available"] is False
+        assert review["review_error"] == "review artifact missing for draft_v1"
     finally:
         server.stop()
         thread.join(timeout=2)

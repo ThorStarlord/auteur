@@ -2280,6 +2280,13 @@
       );
     }
     var reviewNotes = [];
+    if (review.review_error) {
+      evidence.push(
+        '<p class="hint"><strong>Automated review unavailable.</strong> ' +
+        escapeHtml(review.review_error) +
+        ' Read the draft before deciding whether to keep it.</p>'
+      );
+    }
     if (review.blocking_findings && review.blocking_findings.length) {
       reviewNotes.push("<h4>Needs attention</h4>" + listHtml(review.blocking_findings));
     }
