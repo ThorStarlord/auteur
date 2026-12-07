@@ -22,6 +22,8 @@ from auteur.host_agent import (
     write_host_agent_response,
 )
 from auteur.expression.composition import ChapterExpressionStore
+from auteur.narrative_realization.schema.scene_action import Goal, Opposition, Outcome
+from auteur.narrative_realization.schema.scene_outline import SceneOutline, SceneStatus
 from auteur.project import Project, resolve_chapter_directory
 from auteur.provenance import ArtifactStore, Lifecycle
 
@@ -48,6 +50,15 @@ class CompletedChapterGeneration:
     candidate_sha256: str
     provider: str
     elapsed_seconds: float | None
+
+
+@dataclass(frozen=True)
+class PreparedChapterStructure:
+    chapter_index: int
+    chapter_outline_path: Path
+    scene_paths: tuple[Path, ...]
+    scene_id_map: dict[str, str]
+    continuation_fingerprint: str
 
 
 def _safe_command_id(command_id: str) -> str:
@@ -165,6 +176,204 @@ def _projected_outline(value: dict[str, Any], chapter_index: int) -> dict[str, A
         "scope": value.get("scope", "chapter"),
         "chapter_index": chapter_index,
     }
+
+
+def _canonical_scene_id(value: str, chapter_index: int) -> str:
+    match = re.fullmatch(r"scene[-_]([0-9]{2})[-_]([0-9]{2})", value.strip())
+    if match is None or int(match.group(1)) != chapter_index:
+        raise ValueError(
+            f"accepted Scene Plan ID {value!r} cannot be mapped to Chapter {chapter_index}"
+        )
+    return f"scene_{int(match.group(1)):02d}_{int(match.group(2)):02d}"
+
+
+def _scene_structure_projection(
+    raw: dict[str, Any],
+    *,
+    chapter_index: int,
+    position: int,
+    source_scene_id: str,
+    planning_source: dict[str, Any],
+) -> SceneOutline:
+    def required_text(name: str) -> str:
+        value = raw.get(name)
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError(f"accepted Scene Plan is missing {name}")
+        return value.strip()
+
+    pov = required_text("pov_character")
+    actor_id = re.sub(r"[^A-Za-z0-9_]+", "_", pov).strip("_").lower()
+    if not actor_id:
+        raise ValueError("accepted Scene Plan POV cannot be mapped to a Scene participant")
+    purpose = required_text("summary")
+    immediate_goal = required_text("immediate_goal")
+    conflict = required_text("conflict")
+    ending_state = required_text("emotional_tone")
+    continuity = raw.get("continuity_constraints", [])
+    events = raw.get("key_events", [])
+    plan_notes = {
+        "source_scene_id": source_scene_id,
+        "workspace_id": planning_source["workspace_id"],
+        "continuation_fingerprint": planning_source["continuation_fingerprint"],
+        "handoff_source_fingerprint": planning_source["handoff_source_fingerprint"],
+        "purpose": purpose,
+        "pov": pov,
+        "entry_state": raw.get("entry_state"),
+        "important_change": events,
+        "ending_state": ending_state,
+        "continuity_constraints": continuity,
+        "outcome_result_basis": (
+            "partial is a provisional projection: the accepted plan describes a changed immediate state "
+            "without claiming the whole-story question is resolved"
+        ),
+    }
+    return SceneOutline(
+        id=_canonical_scene_id(source_scene_id, chapter_index),
+        chapter_id=f"chapter_{chapter_index:02d}",
+        status=SceneStatus.INCOMPLETE,
+        narrative_position=position,
+        pov_character_id=actor_id,
+        participants=[actor_id],
+        goal=Goal(actor_id=actor_id, objective=immediate_goal, rationale=purpose),
+        opposition=Opposition(
+            source_id="external",
+            pressure=conflict,
+            rationale="Projected from the accepted Scene Plan conflict.",
+        ),
+        outcome=Outcome(result="partial", consequences=[ending_state]),
+        notes="Projected from the accepted Beginner Scene Plan:\n" + yaml.safe_dump(
+            plan_notes, sort_keys=False, allow_unicode=True
+        ).rstrip(),
+    )
+
+
+def prepare_chapter_structure_projection(
+    project_root: Path,
+    chapter_index: int,
+    *,
+    planning_outline: dict[str, Any],
+    planning_source: dict[str, Any],
+) -> PreparedChapterStructure:
+    """Write draft Chapter/Scene structure projections from accepted Beginner plans.
+
+    These artifacts remain unaccepted for the existing Story Structure owners.
+    The source Scene ID mapping and acceptance provenance are retained in the
+    projected Chapter outline and each Scene's notes.
+    """
+    root = Path(project_root).resolve()
+    if chapter_index != 1 or planning_outline.get("chapter_index") != chapter_index:
+        raise ValueError("the accepted Beginner continuation currently projects Chapter 1")
+    if (
+        planning_source.get("kind") != "beginner_accepted_continuation"
+        or not planning_source.get("workspace_id")
+        or not planning_source.get("continuation_fingerprint")
+        or not planning_source.get("handoff_source_fingerprint")
+    ):
+        raise ValueError("accepted Beginner continuation provenance is incomplete")
+    raw_scenes = planning_outline.get("scenes")
+    if not isinstance(raw_scenes, list) or not raw_scenes:
+        raise ValueError("accepted Chapter plan contains no Scene Plans")
+
+    projected_scenes: list[dict[str, Any]] = []
+    scene_models: list[SceneOutline] = []
+    scene_id_map: dict[str, str] = {}
+    for position, raw in enumerate(raw_scenes, start=1):
+        if not isinstance(raw, dict):
+            raise ValueError("accepted Scene Plan must be a mapping")
+        source_scene_id = raw.get("scene_id")
+        if not isinstance(source_scene_id, str) or not source_scene_id.strip():
+            raise ValueError("accepted Scene Plan has no Scene ID")
+        canonical_id = _canonical_scene_id(source_scene_id, chapter_index)
+        if canonical_id in scene_id_map.values():
+            raise ValueError("accepted Scene Plans map to duplicate canonical Scene IDs")
+        scene_id_map[source_scene_id] = canonical_id
+        scene_models.append(
+            _scene_structure_projection(
+                raw,
+                chapter_index=chapter_index,
+                position=position,
+                source_scene_id=source_scene_id,
+                planning_source=planning_source,
+            )
+        )
+        projected_scenes.append(
+            {
+                **raw,
+                "id": canonical_id,
+                "scene_id": canonical_id,
+                "source_scene_id": source_scene_id,
+            }
+        )
+
+    chapter_outline = {
+        **planning_outline,
+        "id": f"chapter_{chapter_index:02d}",
+        "chapter_id": f"chapter_{chapter_index:02d}",
+        "scenes": projected_scenes,
+        "source_provenance": {
+            "kind": planning_source["kind"],
+            "workspace_id": planning_source["workspace_id"],
+            "continuation_fingerprint": planning_source["continuation_fingerprint"],
+            "handoff_source_fingerprint": planning_source["handoff_source_fingerprint"],
+            "accepted_inputs": planning_source.get("accepted_inputs", []),
+            "accepted_milestones": planning_source.get("accepted_milestones", []),
+            "scene_id_map": scene_id_map,
+            "transformation": {
+                "id": "beginner.project_accepted_continuation_to_chapter_structure",
+                "version": 1,
+            },
+        },
+    }
+    outline_path = _chapter_dir(root, chapter_index) / "outline.yaml"
+    scene_paths = tuple(
+        _chapter_dir(root, chapter_index) / "scenes" / f"{scene.id}.yaml"
+        for scene in scene_models
+    )
+    outputs = [
+        (outline_path, yaml.safe_dump(chapter_outline, sort_keys=False, allow_unicode=True)),
+        *(
+            (
+                path,
+                yaml.safe_dump(
+                    scene.model_dump(mode="json", exclude_none=False),
+                    sort_keys=False,
+                    allow_unicode=True,
+                    default_flow_style=False,
+                ),
+            )
+            for path, scene in zip(scene_paths, scene_models, strict=True)
+        ),
+    ]
+    for path, content in outputs:
+        if path.exists() and path.read_text(encoding="utf-8") != content:
+            raise FileExistsError(f"Chapter Structure projection target already exists: {path}")
+
+    temporaries: list[Path] = []
+    try:
+        for path, content in outputs:
+            if path.exists():
+                continue
+            path.parent.mkdir(parents=True, exist_ok=True)
+            temporary = path.with_name(f".{path.name}.projection.tmp")
+            temporary.write_text(content, encoding="utf-8", newline="\n")
+            temporaries.append(temporary)
+        for (path, _), temporary in zip(
+            ((item for item in outputs if not item[0].exists())), temporaries, strict=True
+        ):
+            os.replace(temporary, path)
+    except Exception:
+        for temporary in temporaries:
+            if temporary.exists():
+                temporary.unlink()
+        raise
+
+    return PreparedChapterStructure(
+        chapter_index=chapter_index,
+        chapter_outline_path=outline_path,
+        scene_paths=scene_paths,
+        scene_id_map=scene_id_map,
+        continuation_fingerprint=planning_source["continuation_fingerprint"],
+    )
 
 
 def _revision_source(
@@ -544,8 +753,10 @@ def replay_completed_chapter_generation(
 
 __all__ = [
     "CompletedChapterGeneration",
+    "PreparedChapterStructure",
     "PreparedChapterGeneration",
     "complete_chapter_generation",
+    "prepare_chapter_structure_projection",
     "prepare_chapter_generation",
     "replay_completed_chapter_generation",
 ]
@@ -571,6 +782,10 @@ def main(argv: list[str] | None = None) -> int:
     )
     actions = parser.add_subparsers(dest="action", required=True)
     actions.add_parser("inspect", help="Read the current accepted Expression index.")
+    actions.add_parser(
+        "project-structure",
+        help="Write draft Chapter and Scene artifacts from accepted Beginner plans.",
+    )
     prepare = actions.add_parser("prepare", help="Prepare the existing host-agent request.")
     prepare.add_argument("--command-id", required=True)
     prepare.add_argument(
@@ -603,6 +818,17 @@ def main(argv: list[str] | None = None) -> int:
                 "evidence_index": context["evidence_index"],
                 "selection": context["selection"],
             }
+        elif args.action == "project-structure":
+            if args.workspace_id is None:
+                raise ValueError("project-structure requires --workspace-id")
+            from .application import BeginnerWorkspaceApplication
+
+            projected = BeginnerWorkspaceApplication(
+                args.project, args.workspace_id
+            ).prepare_host_agent_chapter_structure(
+                expected_session_version=args.expected_session_version,
+            )
+            result = asdict(projected)
         elif args.action == "prepare":
             if args.workspace_id is None:
                 prepared = prepare_chapter_generation(

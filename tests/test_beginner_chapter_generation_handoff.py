@@ -4,13 +4,17 @@ import json
 from pathlib import Path
 
 import pytest
+import yaml
 
 from auteur.beginner.application import BeginnerWorkspaceApplication, BeginnerWorkspaceError
 from auteur.beginner.chapter_generation import main as chapter_generation_main
 from auteur.beginner.contracts import AcceptedMilestoneReference, RevisionRef
+from auteur.expression import BookExpressionStore, ChapterExpressionStore, ExpressionStore
+from auteur.narrative_realization.loader.scene_loader import SceneLoader
 from auteur.host_agent import build_host_agent_response, load_host_agent_request
 from auteur.identity import compile_to_blueprint
 from auteur.project import Project
+from auteur.provenance import ArtifactStore, Lifecycle
 
 
 def _workspace(root: Path) -> BeginnerWorkspaceApplication:
@@ -181,3 +185,110 @@ def test_supported_chapter_owner_cli_prepares_from_beginner_workspace(
     assert output["request_path"].endswith("cli-discovery-chapter.request.json")
     request = load_host_agent_request(Path(output["request_path"]))
     assert request.role == "chapter_generation"
+
+
+def test_accepted_beginner_plans_project_as_unaccepted_chapter_and_scene_artifacts(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    app = _workspace(root)
+    accepted_before = app.session_store.load().model_dump(mode="json")
+
+    projected = app.prepare_host_agent_chapter_structure(
+        expected_session_version=app.projection().session_version,
+    )
+    replayed = app.prepare_host_agent_chapter_structure(
+        expected_session_version=app.projection().session_version,
+    )
+
+    outline_path = Path(projected.chapter_outline_path)
+    scene_path = Path(projected.scene_paths[0])
+    outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
+    scene = SceneLoader().load_scene(str(scene_path))
+    source_scene = app.session_store.load().continuation.scene_plans[0]
+    assert outline["chapter_summary"] == app.session_store.load().continuation.chapter_plan.what_changes
+    assert outline["source_provenance"]["workspace_id"] == app.workspace_id
+    assert outline["source_provenance"]["continuation_fingerprint"]
+    assert outline["scenes"][0]["scene_id"] == "scene_01_01"
+    assert outline["scenes"][0]["source_scene_id"] == source_scene.scene_id
+    assert scene.id == "scene_01_01"
+    assert scene.chapter_id == "chapter_01"
+    assert scene.status.value == "incomplete"
+    assert scene.goal.objective == source_scene.immediate_goal
+    assert scene.opposition.pressure == source_scene.conflict
+    assert scene.outcome.consequences == [source_scene.ending_state]
+    assert projected.continuation_fingerprint in scene.notes
+    assert ArtifactStore(root).status(outline_path, "chapter_outline").lifecycle is Lifecycle.DRAFT
+    assert ArtifactStore(root).status(scene_path, "scene_realization").lifecycle is Lifecycle.DRAFT
+    assert app.session_store.load().model_dump(mode="json") == accepted_before
+    assert replayed == projected
+
+
+def test_chapter_structure_projection_refuses_to_overwrite_an_existing_outline(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    app = _workspace(root)
+    outline_path = root / "chapters" / "01" / "outline.yaml"
+    outline_path.parent.mkdir(parents=True, exist_ok=True)
+    outline_path.write_text("chapter_summary: an unrelated outline\n", encoding="utf-8")
+
+    with pytest.raises(BeginnerWorkspaceError, match="already exists"):
+        app.prepare_host_agent_chapter_structure(
+            expected_session_version=app.projection().session_version,
+        )
+
+    assert list((outline_path.parent / "scenes").glob("*.yaml")) == []
+
+
+def test_projected_plans_reach_expression_and_local_book_export_through_owners(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    app = _workspace(root)
+    projected = app.prepare_host_agent_chapter_structure(
+        expected_session_version=app.projection().session_version,
+    )
+    outline_path = Path(projected.chapter_outline_path)
+    scene_path = Path(projected.scene_paths[0])
+
+    artifacts = ArtifactStore(root)
+    artifacts.accept(outline_path, "chapter_outline", accepted_by="simulated-author")
+    artifacts.accept(scene_path, "scene_realization", accepted_by="simulated-author")
+    prose = "The ferry held to its rope while the harbor chart remained disputed."
+    expressions = ExpressionStore(root)
+    candidate = expressions.generate(scene_path, prose)
+    expressions.accept(candidate.candidate_id, accepted_by="simulated-author")
+
+    chapters = ChapterExpressionStore(root)
+    chapter = chapters.compose("chapter_01")
+    chapters.accept(chapter.artifact_id, accepted_by="simulated-author")
+    books = BookExpressionStore(root)
+    book = books.compose(["chapter_01"], title="A Working Book")
+    export_path = books.export(book["book_expression_id"], tmp_path / "working-book.md")
+
+    assert chapter.source_order == ["scene_01_01"]
+    assert "The ferry held to its rope" in export_path.read_text(encoding="utf-8")
+    assert "auteur:scene" not in export_path.read_text(encoding="utf-8")
+    assert books.inspect(book["book_expression_id"])["freshness"] == "fresh"
+    assert not (root / "book" / "expression" / "accepted.yaml").exists()
+
+
+def test_structure_projection_cli_requires_and_uses_current_beginner_workspace(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    root = tmp_path / "project"
+    app = _workspace(root)
+
+    result = chapter_generation_main([
+        "--project", str(root),
+        "--chapter", "1",
+        "--workspace-id", app.workspace_id,
+        "--expected-session-version", str(app.projection().session_version),
+        "project-structure",
+    ])
+
+    output = json.loads(capsys.readouterr().out)
+    assert result == 0
+    assert output["scene_id_map"] == {"scene-01-01": "scene_01_01"}
+    assert Path(output["chapter_outline_path"]).is_file()

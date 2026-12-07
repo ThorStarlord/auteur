@@ -1066,6 +1066,25 @@ class BeginnerWorkspaceApplication:
         except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
             raise BeginnerWorkspaceError(str(exc)) from exc
 
+    def prepare_host_agent_chapter_structure(
+        self, *, expected_session_version: int
+    ) -> Any:
+        """Project current accepted Beginner plans as unaccepted owner artifacts."""
+        session = self.session_store.load()
+        self._check_version(session, expected_session_version)
+        chapter_index, outline, source = self._chapter_generation_inputs(session)
+        from .chapter_generation import prepare_chapter_structure_projection
+
+        try:
+            return prepare_chapter_structure_projection(
+                self.session_store.workspace_root,
+                chapter_index,
+                planning_outline=outline,
+                planning_source=source,
+            )
+        except (FileExistsError, OSError, RuntimeError, ValueError) as exc:
+            raise BeginnerWorkspaceError(str(exc)) from exc
+
     def complete_host_agent_chapter_generation(
         self,
         *,
