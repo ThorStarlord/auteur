@@ -178,6 +178,47 @@ def test_default_server_offers_deterministic_curated_discovery(tmp_path):
         assert not (tmp_path / "story_identity.yaml").exists()
 
 
+def test_default_curated_discovery_with_no_dimensions_can_promote_identity(tmp_path):
+    premise = (
+        "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered "
+        "and who changed it. I want the truth to matter, but I am not sure whether the story is about "
+        "a culprit, a dangerous choice, or a mistaken record."
+    )
+    with running_default_server(tmp_path) as server:
+        _, projection = post_json(
+            server,
+            "/api/beginner/workspaces",
+            {
+                **create_payload("create-empty-composition", "workspace-empty-composition"),
+                "premise": premise,
+            },
+        )
+        workspace_id = projection["workspace"]["workspace_id"]
+        projection = command_json(server, workspace_id, "continue-architecture", projection, {})
+        direction = projection["discovery"]["directions"][1]
+        projection = command_json(
+            server,
+            workspace_id,
+            "select-direction",
+            projection,
+            {"direction_id": direction["direction_id"]},
+        )
+        projection = command_json(server, workspace_id, "accept-direction", projection, {})
+
+        assert not (tmp_path / "story_identity.yaml").exists()
+        assert projection["mapping_preview"] is not None
+        assert projection["mapping_preview"]["ready_to_accept"] is True
+        assert projection["mapping_preview"]["candidate_identity"]["title"] == direction["title"]
+
+        projection = command_json(server, workspace_id, "accept-identity", projection, {})
+
+        assert {ref["milestone_id"] for ref in projection["canonical_refs"]} == {
+            "story_direction",
+            "story_identity",
+        }
+        assert (tmp_path / "story_identity.yaml").exists()
+
+
 def test_http_projection_exposes_composed_decision_and_inspector_views(tmp_path):
     with running_server(tmp_path) as server:
         _, created = create_degraded_workspace(server)

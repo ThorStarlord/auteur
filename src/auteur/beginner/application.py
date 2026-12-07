@@ -3782,7 +3782,11 @@ class BeginnerWorkspaceApplication:
             session,
             candidate_identity=candidate_identity,
         )
-        if not refreshed.mapping_records:
+        if not refreshed.mapping_records and (
+            composition.dimensions
+            or composition.unmapped_remainders
+            or composition.tensions
+        ):
             return refreshed, None
         resolution = reconcile_review_state(
             refreshed,
