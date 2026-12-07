@@ -21,6 +21,7 @@ from auteur.beginner.chapter_planning import (
     prepare_chapter_plan,
     project_chapter_planning,
 )
+from auteur.beginner.post_draft import accept_latest_chapter
 from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.expression import BookExpressionStore, ChapterExpressionStore, ExpressionStore
 from auteur.expression.pilot import build_scene_prompt
@@ -196,6 +197,19 @@ def test_chapter_n_plan_is_proposed_then_explicitly_accepted_before_drafting(tmp
     assert (root / "chapters" / "02" / "draft_v1.md").is_file()
     assert not (root / "chapters" / "02" / "final.md").exists()
 
+    acceptance = accept_latest_chapter(
+        root,
+        2,
+        command_id="accept-chapter-2-after-plan",
+    )
+    assert (root / "chapters" / "02" / "final.md").is_file()
+    assert acceptance.authority_result.is_success
+    projected = prepare_accepted_chapter_plan_structure_projection(root, 2)
+    assert projected.scene_id_map == {
+        "scene-02-01": "scene_02_01",
+        "scene-02-02": "scene_02_02",
+    }
+
 
 def test_accepted_chapter_plan_projects_through_scene_chapter_and_book_expression_owners(
     tmp_path: Path,
@@ -304,6 +318,32 @@ def test_chapter_n_plan_rejects_response_after_accepted_context_changes(tmp_path
             root,
             2,
             command_id="stale-chapter-2-plan",
+            response_payload=response.model_dump(),
+        )
+    assert not (root / "chapters" / "02" / "outline.yaml").exists()
+
+
+def test_chapter_n_plan_rejects_response_after_a_prior_accepted_event_changes(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _project(root)
+    bible_path = root / "bible.json"
+    bible = json.loads(bible_path.read_text(encoding="utf-8"))
+    bible["events"].append(
+        {"chapter_index": 1, "summary": "The first accepted event remains current.", "deltas": {"test": "before"}}
+    )
+    bible_path.write_text(json.dumps(bible, indent=2), encoding="utf-8")
+
+    prepared = prepare_chapter_plan(root, 2, command_id="stale-chapter-2-event-plan")
+    request = load_host_agent_request(prepared.request_path)
+    response = build_host_agent_response(request, _chapter_two_plan())
+    bible["events"][-1]["deltas"]["test"] = "changed"
+    bible_path.write_text(json.dumps(bible, indent=2), encoding="utf-8")
+
+    with pytest.raises(ValueError, match="stale"):
+        complete_chapter_plan(
+            root,
+            2,
+            command_id="stale-chapter-2-event-plan",
             response_payload=response.model_dump(),
         )
     assert not (root / "chapters" / "02" / "outline.yaml").exists()

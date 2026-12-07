@@ -117,7 +117,12 @@ def _fingerprint(system: str, user: str) -> str:
     ).hexdigest()
 
 
-def _accepted_source_manifest(root: Path, context: dict[str, Any]) -> dict[str, Any]:
+def _accepted_source_manifest(
+    root: Path,
+    context: dict[str, Any],
+    *,
+    chapter_index: int,
+) -> dict[str, Any]:
     evidence = context.get("evidence_index", {})
     if not isinstance(evidence, dict):
         raise ValueError("Chapter planning context has no accepted-source index")
@@ -138,10 +143,34 @@ def _accepted_source_manifest(root: Path, context: dict[str, Any]) -> dict[str, 
         raise ValueError("Chapter planning accepted-event index is invalid")
     manifest["accepted_event_refs"] = sorted(ref for ref in event_refs if isinstance(ref, str))
     bible_path = root / "bible.json"
-    file_hashes["bible.json"] = hashlib.sha256(bible_path.read_bytes()).hexdigest() if bible_path.is_file() else "missing"
+    if bible_path.is_file():
+        bible = json.loads(bible_path.read_text(encoding="utf-8"))
+        events = bible.get("events", []) if isinstance(bible, dict) else None
+        if not isinstance(events, list):
+            raise ValueError("Chapter planning Bible events are invalid")
+        manifest["accepted_events"] = [
+            event
+            for event in events
+            if isinstance(event, dict)
+            and type(event.get("chapter_index")) is int
+            and event["chapter_index"] < chapter_index
+        ]
+    else:
+        manifest["accepted_events"] = []
+    for key in ("pending_updates", "uncertainty"):
+        notices = context.get(key, [])
+        if not isinstance(notices, list):
+            raise ValueError(f"Chapter planning {key} are invalid")
+        manifest[key] = [
+            item
+            for item in notices
+            if isinstance(item, dict)
+            and (
+                type(item.get("chapter_index")) is not int
+                or item["chapter_index"] < chapter_index
+            )
+        ]
     manifest["file_hashes"] = file_hashes
-    manifest["pending_updates"] = context.get("pending_updates", [])
-    manifest["uncertainty"] = context.get("uncertainty", [])
     return manifest
 
 
@@ -184,7 +213,11 @@ def _current_plan(root: Path, chapter_index: int) -> tuple[str, str, str, dict[s
     source_user = (
         result.user_message
         + "\n\n# ACCEPTED SOURCE MANIFEST\n"
-        + json.dumps(_accepted_source_manifest(root, context), ensure_ascii=False, sort_keys=True)
+        + json.dumps(
+            _accepted_source_manifest(root, context, chapter_index=chapter_index),
+            ensure_ascii=False,
+            sort_keys=True,
+        )
     )
     return result.system_prompt, user, _fingerprint(result.system_prompt, source_user), context
 
