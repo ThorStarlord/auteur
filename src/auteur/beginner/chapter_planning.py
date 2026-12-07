@@ -30,6 +30,9 @@ from auteur.provenance import ArtifactStore, Lifecycle
 from .continuation import build_contextual_chapter_plan
 
 
+_GENERIC_POV_LABELS = {"protagonist", "antagonist", "detective", "culprit"}
+
+
 @dataclass(frozen=True)
 class PreparedChapterPlan:
     chapter_index: int
@@ -117,11 +120,59 @@ def _fingerprint(system: str, user: str) -> str:
     ).hexdigest()
 
 
+def _accepted_prior_pov_context(root: Path, chapter_index: int) -> list[dict[str, Any]]:
+    accepted_povs: list[dict[str, Any]] = []
+    store = ArtifactStore(root)
+    for prior_index in range(1, chapter_index):
+        outline_path = _chapter_outline_path(root, prior_index)
+        if not outline_path.is_file():
+            continue
+        metadata = store.status(outline_path, "chapter_outline")
+        if (
+            metadata.lifecycle is not Lifecycle.ACCEPTED
+            or metadata.health != "valid"
+            or metadata.freshness != "fresh"
+        ):
+            continue
+        outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
+        scenes = outline.get("scenes") if isinstance(outline, dict) else None
+        if not isinstance(scenes, list):
+            continue
+        provenance = outline.get("source_provenance", {})
+        if (
+            isinstance(provenance, dict)
+            and provenance.get("kind") == "accepted_prior_chapter_context"
+        ):
+            _, _, source_fingerprint, _ = _current_plan(root, prior_index)
+            if provenance.get("source_fingerprint") != source_fingerprint:
+                continue
+        names = list(
+            dict.fromkeys(
+                scene["pov_character"].strip()
+                for scene in scenes
+                if isinstance(scene, dict)
+                and isinstance(scene.get("pov_character"), str)
+                and scene["pov_character"].strip()
+                and scene["pov_character"].strip().casefold() not in _GENERIC_POV_LABELS
+            )
+        )
+        if names:
+            accepted_povs.append(
+                {
+                    "chapter_index": prior_index,
+                    "source_ref": outline_path.relative_to(root).as_posix(),
+                    "names": names,
+                }
+            )
+    return accepted_povs
+
+
 def _accepted_source_manifest(
     root: Path,
     context: dict[str, Any],
     *,
     chapter_index: int,
+    accepted_prior_pov_context: list[dict[str, Any]],
 ) -> dict[str, Any]:
     evidence = context.get("evidence_index", {})
     if not isinstance(evidence, dict):
@@ -142,6 +193,14 @@ def _accepted_source_manifest(
     if not isinstance(event_refs, list):
         raise ValueError("Chapter planning accepted-event index is invalid")
     manifest["accepted_event_refs"] = sorted(ref for ref in event_refs if isinstance(ref, str))
+    manifest["accepted_prior_pov_context"] = accepted_prior_pov_context
+    for item in accepted_prior_pov_context:
+        ref = item.get("source_ref")
+        if isinstance(ref, str):
+            path = (root / ref).resolve()
+            if not path.is_relative_to(root.resolve()):
+                raise ValueError("Accepted POV source must stay inside the project")
+            file_hashes[ref] = hashlib.sha256(path.read_bytes()).hexdigest() if path.is_file() else "missing"
     bible_path = root / "bible.json"
     if bible_path.is_file():
         bible = json.loads(bible_path.read_text(encoding="utf-8"))
@@ -202,6 +261,19 @@ def _current_plan(root: Path, chapter_index: int) -> tuple[str, str, str, dict[s
     prior_refs = context.get("evidence_index", {}).get("accepted_chapter_refs", [])
     if not prior_refs:
         raise ValueError(f"Chapter {chapter_index} needs an accepted earlier Chapter before continuation planning")
+    accepted_prior_pov_context = _accepted_prior_pov_context(root, chapter_index)
+    system = result.system_prompt + (
+        "\n\n# Chapter-N continuation character-name precedence\n"
+        "For Chapter-N planning, a specifically named POV in the accepted prior Chapter POV evidence "
+        "below may be used for continuity even when a generic Blueprint archetype label differs. "
+        "A generic label such as Detective or Culprit does not establish a personal identity or resolve "
+        "an open story question. Use an accepted name only when the accepted story and Chapter context "
+        "make the identity clear; do not invent or identify an unresolved character. If a needed POV "
+        "or role mapping is not established, return a conflict_report instead of guessing. When the "
+        "request says no tension target is specified and asks you to choose one, choose an estimate "
+        "consistent with the act tone; the target plus-or-minus-one check applies only when a numeric "
+        "target was supplied."
+    )
     context_yaml = yaml.safe_dump(context, sort_keys=False, allow_unicode=True).rstrip()
     user = (
         result.user_message
@@ -209,17 +281,28 @@ def _current_plan(root: Path, chapter_index: int) -> tuple[str, str, str, dict[s
         + "Use this bounded context from the accepted prior Chapters and state. "
         + "Do not treat uncertain details as accepted canon.\n"
         + context_yaml
+        + "\n\n# ACCEPTED PRIOR CHAPTER POV EVIDENCE\n"
+        + yaml.safe_dump(
+            accepted_prior_pov_context or [],
+            sort_keys=False,
+            allow_unicode=True,
+        ).rstrip()
     )
     source_user = (
         result.user_message
         + "\n\n# ACCEPTED SOURCE MANIFEST\n"
         + json.dumps(
-            _accepted_source_manifest(root, context, chapter_index=chapter_index),
+            _accepted_source_manifest(
+                root,
+                context,
+                chapter_index=chapter_index,
+                accepted_prior_pov_context=accepted_prior_pov_context,
+            ),
             ensure_ascii=False,
             sort_keys=True,
         )
     )
-    return result.system_prompt, user, _fingerprint(result.system_prompt, source_user), context
+    return system, user, _fingerprint(system, source_user), context
 
 
 def _outline_state(
