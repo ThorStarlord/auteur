@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from urllib.request import Request, urlopen
 
 import pytest
 import yaml
@@ -9,9 +10,14 @@ import yaml
 from auteur.beginner.application import BeginnerWorkspaceApplication, BeginnerWorkspaceError
 from auteur.beginner.chapter_generation import main as chapter_generation_main
 from auteur.beginner.contracts import AcceptedMilestoneReference, RevisionRef
+from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.expression import BookExpressionStore, ChapterExpressionStore, ExpressionStore
 from auteur.narrative_realization.loader.scene_loader import SceneLoader
-from auteur.host_agent import build_host_agent_response, load_host_agent_request
+from auteur.host_agent import (
+    build_host_agent_response,
+    load_host_agent_request,
+    write_host_agent_response,
+)
 from auteur.identity import compile_to_blueprint
 from auteur.project import Project
 from auteur.provenance import ArtifactStore, Lifecycle
@@ -224,6 +230,22 @@ def test_accepted_beginner_plans_project_as_unaccepted_chapter_and_scene_artifac
     assert replayed == projected
 
 
+def test_browser_chapter_handoff_rejects_an_unsafe_command_before_projection(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    app = _workspace(root)
+
+    with pytest.raises(BeginnerWorkspaceError, match="command_id"):
+        app.prepare_host_agent_chapter_drafting(
+            expected_session_version=app.projection().session_version,
+            command_id="../unsafe",
+        )
+
+    assert not (root / "chapters" / "01" / "outline.yaml").exists()
+    assert not (root / "chapters" / "01" / "scenes").exists()
+
+
 def test_chapter_structure_projection_refuses_to_overwrite_an_existing_outline(
     tmp_path: Path,
 ) -> None:
@@ -272,6 +294,66 @@ def test_projected_plans_reach_expression_and_local_book_export_through_owners(
     assert "auteur:scene" not in export_path.read_text(encoding="utf-8")
     assert books.inspect(book["book_expression_id"])["freshness"] == "fresh"
     assert not (root / "book" / "expression" / "accepted.yaml").exists()
+
+
+def test_served_host_agent_handoff_projects_accepted_plans_and_resumes_in_review(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    app = _workspace(root)
+    server = BeginnerWorkspaceServer(root, port=0)
+    thread = server.start_in_thread()
+    try:
+        payload = {
+            "expected_session_version": app.projection().session_version,
+            "command_id": "browser-chapter-agent-1",
+        }
+        request = Request(
+            f"http://127.0.0.1:{server.port}/api/beginner/workspaces/{app.workspace_id}/chapter-generation/prepare",
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json", "Accept": "application/json"},
+            method="POST",
+        )
+        with urlopen(request) as response:
+            prepared = json.loads(response.read().decode("utf-8"))
+
+        host_request = load_host_agent_request(root / prepared["request_path"])
+        assert host_request.request_sha256 == prepared["request_sha256"]
+        assert host_request.role == "chapter_generation"
+        assert "A locked room hides a kindness" in host_request.user
+        assert (root / "chapters" / "01" / "outline.yaml").is_file()
+        assert (root / "chapters" / "01" / "scenes" / "scene_01_01.yaml").is_file()
+        response_payload = build_host_agent_response(
+            host_request,
+            "The brass key warmed in Mara's hand as the locked room answered with a second knock.",
+            runtime="test-runtime",
+            model="test-model",
+        )
+        response_path = root / prepared["response_path"]
+        write_host_agent_response(response_path, response_payload)
+        assert chapter_generation_main(
+            [
+                "--project", str(root),
+                "--chapter", "1",
+                "--workspace-id", app.workspace_id,
+                "--expected-session-version", str(payload["expected_session_version"]),
+                "complete",
+                "--command-id", "browser-chapter-agent-1",
+                "--response-file", str(response_path),
+            ]
+        ) == 0
+        assert not (root / "chapters" / "01" / "final.md").exists()
+
+        with urlopen(
+            f"http://127.0.0.1:{server.port}/api/beginner/workspaces/{app.workspace_id}"
+        ) as response:
+            projection = json.loads(response.read().decode("utf-8"))
+        assert projection["continuation"]["draft_status"] == "drafted"
+        assert "review-chapter-1" in projection["available_actions"]
+    finally:
+        server.stop()
+        thread.join(timeout=2)
+        assert not thread.is_alive()
 
 
 def test_structure_projection_cli_requires_and_uses_current_beginner_workspace(

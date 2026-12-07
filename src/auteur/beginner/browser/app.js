@@ -37,6 +37,7 @@
     quickDraftPollTimer: null,
     quickDraftPollAttempts: 0,
     quickDraftPollGeneration: 0,
+    chapterAgentHandoff: null,
   };
 
   function $(id) {
@@ -141,6 +142,7 @@
   function openWorkspace(workspaceId, updateUrl) {
     if (!workspaceId) return;
     state.workspaceId = workspaceId;
+    state.chapterAgentHandoff = null;
     state.activeLensId = null;
     state.structureCustomize = false;
     state.continuationCustomize = false;
@@ -888,6 +890,86 @@
         if (panel) panel.scrollIntoView({ behavior: "smooth", block: "start" });
         return review;
       });
+    });
+  }
+
+  function chapterAgentInstructions(handoff) {
+    if (!handoff || !state.workspaceId) return "";
+    return "In the currently open Auteur project, complete the staged Chapter 1 host-agent request.\n" +
+      "Request file: " + handoff.request_path + "\n" +
+      "Expected request SHA-256: " + handoff.request_sha256 + "\n\n" +
+      "1. Load the exact request with auteur.host_agent.load_host_agent_request and verify its SHA-256.\n" +
+      "2. Write the Chapter using the request's system and user instructions. Keep it Working; do not accept story facts or edit final.md.\n" +
+      "3. Build a response with auteur.host_agent.build_host_agent_response and save it with write_host_agent_response to " + handoff.response_path + ". Record the actual backend, runtime, and model; use UNAVAILABLE when a value is unknown.\n" +
+      "4. Complete through the existing Chapter owner in this project:\n\n" +
+      "python -m auteur.beginner.chapter_generation --project . --chapter 1 --workspace-id " +
+      JSON.stringify(state.workspaceId) + " --expected-session-version " + handoff.expected_session_version +
+      " complete --command-id " + JSON.stringify(handoff.command_id) +
+      " --response-file " + JSON.stringify(handoff.response_path) + "\n\n" +
+      "When the command succeeds, return to Auteur and choose 'Check for Chapter'.";
+  }
+
+  function prepareChapterAgentDraft() {
+    if (!state.workspaceId || state.chapterAgentHandoff) return Promise.resolve(null);
+    var workspaceId = state.workspaceId;
+    var commandId = nextCommandId("chapter-agent-draft");
+    var expectedSessionVersion = state.sessionVersion;
+    setStatus("Preparing a Chapter request for your coding agent…");
+    return fetch(
+      "/api/beginner/workspaces/" + encodeURIComponent(workspaceId) + "/chapter-generation/prepare",
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          expected_session_version: expectedSessionVersion,
+          command_id: commandId,
+        }),
+      }
+    )
+      .then(readJson)
+      .then(function (handoff) {
+        if (state.workspaceId !== workspaceId) return null;
+        state.chapterAgentHandoff = Object.assign({}, handoff, {
+          expected_session_version: expectedSessionVersion,
+          workspace_id: workspaceId,
+        });
+        if (state.currentProjection) render(state.currentProjection);
+        setStatus("");
+        return handoff;
+      })
+      .catch(function (error) {
+        setStatus("Could not prepare the Chapter request: " + error.message);
+        return null;
+      });
+  }
+
+  function copyChapterAgentHandoff() {
+    var instructions = chapterAgentInstructions(state.chapterAgentHandoff);
+    if (!instructions) return;
+    if (!navigator.clipboard || !navigator.clipboard.writeText) {
+      setStatus("Clipboard unavailable. Select and copy the coding-agent instructions shown above.");
+      return;
+    }
+    navigator.clipboard.writeText(instructions).then(function () {
+      setStatus("Instructions copied. Give them to the coding agent working in this project.");
+    }).catch(function () {
+      setStatus("Clipboard unavailable. Select and copy the coding-agent instructions shown above.");
+    });
+  }
+
+  function checkChapterAgentDraft() {
+    if (!state.workspaceId) return Promise.resolve(null);
+    setStatus("Checking for the Chapter draft…");
+    return loadProjection().then(function (projection) {
+      if (!projection) return null;
+      if (((projection.continuation || {}).draft_status) === "drafted") {
+        state.chapterAgentHandoff = null;
+        render(projection);
+        setStatus("");
+        return openChapterReview(1);
+      }
+      setStatus("The Chapter is still waiting for your coding agent.");
+      return projection;
     });
   }
 
@@ -1972,9 +2054,34 @@
               }))
             : "")
         ) +
-        '<button type="button" class="continue-button primary-next-action" data-chapter-launch="draft">Draft Chapter 1 →</button>' +
+        '<div class="surface-actions">' +
+        (projectedPrimary && projectedPrimary.action_id === "prepare-host-agent-chapter"
+          ? '<button type="button" class="continue-button primary-next-action" data-chapter-launch="host-agent">' +
+            escapeHtml(projectedPrimary.label) + " →</button>"
+          : "") +
+        (available.indexOf("draft-chapter-1") >= 0
+          ? '<details><summary>Use a configured provider instead</summary>' +
+            '<button type="button" data-chapter-launch="draft">Draft with configured provider</button>' +
+            '</details>'
+          : "") +
+        '</div>' +
         "</section>"
       );
+      if (state.chapterAgentHandoff) {
+        var handoff = state.chapterAgentHandoff;
+        html.push(
+          '<section class="quick-draft-host-controls chapter-agent-handoff" data-testid="chapter-agent-handoff" aria-label="Pending Chapter coding-agent request">' +
+          '<p class="hint">Auteur prepared the exact request below. This browser cannot invoke the coding agent; give these instructions to the agent working in this project.</p>' +
+          '<p>Request file: <code>' + escapeHtml(handoff.request_path) + '</code></p>' +
+          '<p>Request SHA-256: <code>' + escapeHtml(handoff.request_sha256) + '</code></p>' +
+          '<pre data-chapter-agent-instructions aria-label="Instructions for your coding agent">' +
+          escapeHtml(chapterAgentInstructions(handoff)) + '</pre>' +
+          '<div class="surface-actions">' +
+          '<button type="button" data-chapter-agent-copy>Copy agent instructions</button>' +
+          '<button type="button" data-chapter-agent-check>Check for Chapter</button>' +
+          '</div></section>'
+        );
+      }
     }
 
     if (drafted) {
@@ -1998,6 +2105,12 @@
     if (planButton) planButton.addEventListener("click", prepareChapterLaunch);
     var draftButton = body.querySelector('[data-chapter-launch="draft"]');
     if (draftButton) draftButton.addEventListener("click", draftAndShowChapterOne);
+    var agentButton = body.querySelector('[data-chapter-launch="host-agent"]');
+    if (agentButton) agentButton.addEventListener("click", prepareChapterAgentDraft);
+    var copyAgentButton = body.querySelector("[data-chapter-agent-copy]");
+    if (copyAgentButton) copyAgentButton.addEventListener("click", copyChapterAgentHandoff);
+    var checkAgentButton = body.querySelector("[data-chapter-agent-check]");
+    if (checkAgentButton) checkAgentButton.addEventListener("click", checkChapterAgentDraft);
     var readButton = body.querySelector('[data-chapter-launch="read"]');
     if (readButton) readButton.addEventListener("click", function () { openChapterReview(1); });
 

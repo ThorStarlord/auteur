@@ -787,6 +787,42 @@ class _RequestHandler(BaseHTTPRequestHandler):
         path = urlparse(self.path).path.rstrip("/") or "/"
         try:
             parts = [part for part in path.split("/") if part]
+            if (
+                len(parts) == 6
+                and parts[:3] == ["api", "beginner", "workspaces"]
+                and parts[4:] == ["chapter-generation", "prepare"]
+            ):
+                payload = self._read_json()
+                expected_session_version = payload.get("expected_session_version")
+                command_id = payload.get("command_id")
+                if type(expected_session_version) is not int:
+                    raise BeginnerRequestError(400, "expected_session_version must be an integer")
+                if not isinstance(command_id, str):
+                    raise BeginnerRequestError(400, "command_id must be a string")
+                try:
+                    prepared = self._app_for(parts[3]).prepare_host_agent_chapter_drafting(
+                        expected_session_version=expected_session_version,
+                        command_id=command_id,
+                    )
+                except BeginnerPersistenceError as exc:
+                    raise BeginnerRequestError(404, str(exc)) from exc
+                project_root = self.project_root.resolve()
+                request_path = prepared.request_path.resolve().relative_to(project_root).as_posix()
+                response_path = (
+                    prepared.request_path.parent / f"{command_id}.response.json"
+                ).resolve().relative_to(project_root).as_posix()
+                self._send_json(
+                    202,
+                    {
+                        "chapter_index": prepared.chapter_index,
+                        "command_id": command_id,
+                        "request_id": prepared.request_id,
+                        "request_sha256": prepared.request_sha256,
+                        "request_path": request_path,
+                        "response_path": response_path,
+                    },
+                )
+                return
             if parts == ["api", "beginner", "studio", "canvases"]:
                 payload = self._read_json()
                 canvas_id = payload.get("canvas_id")

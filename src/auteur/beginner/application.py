@@ -1085,6 +1085,42 @@ class BeginnerWorkspaceApplication:
         except (FileExistsError, OSError, RuntimeError, ValueError) as exc:
             raise BeginnerWorkspaceError(str(exc)) from exc
 
+    def prepare_host_agent_chapter_drafting(
+        self, *, expected_session_version: int, command_id: str
+    ) -> Any:
+        """Prepare Chapter-owner inputs and its exact host-agent request together."""
+        from .chapter_generation import _safe_command_id
+
+        try:
+            command_id = _safe_command_id(command_id)
+        except ValueError as exc:
+            raise BeginnerWorkspaceError(str(exc)) from exc
+        session = self.session_store.load()
+        self._check_version(session, expected_session_version)
+        chapter_index, outline, source = self._chapter_generation_inputs(session)
+        from .chapter_generation import (
+            prepare_chapter_generation,
+            prepare_chapter_structure_projection,
+        )
+
+        try:
+            prepare_chapter_structure_projection(
+                self.session_store.workspace_root,
+                chapter_index,
+                planning_outline=outline,
+                planning_source=source,
+            )
+            return prepare_chapter_generation(
+                self.session_store.workspace_root,
+                chapter_index,
+                command_id=command_id,
+                planning_outline=outline,
+                planning_source=source,
+                allow_empty_initial_bible=True,
+            )
+        except (FileExistsError, FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+            raise BeginnerWorkspaceError(str(exc)) from exc
+
     def complete_host_agent_chapter_generation(
         self,
         *,

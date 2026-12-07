@@ -12,6 +12,7 @@ BROWSER_DIR = Path(__file__).resolve().parent.parent / "src" / "auteur" / "begin
 INDEX = BROWSER_DIR / "index.html"
 APP = BROWSER_DIR / "app.js"
 STYLES = BROWSER_DIR / "styles.css"
+PROJECTIONS = BROWSER_DIR.parent / "projections.py"
 
 FORBIDDEN_SEALED_STRINGS = ("six strangers", "killer never leaves")
 
@@ -50,6 +51,22 @@ def test_pending_quick_draft_exposes_safe_refresh_and_agent_handoff():
     assert "quickDraftPollGeneration" in js
     assert "document.hidden" in js
     assert ".quick-draft-host-controls" in css
+
+
+def test_chapter_continuation_uses_the_existing_host_agent_owner_path():
+    js = _read(APP)
+    assert 'data-chapter-launch="host-agent"' in js
+    assert 'projectedPrimary.action_id === "prepare-host-agent-chapter"' in js
+    assert "projectedPrimary.label" in js
+    assert "/chapter-generation/prepare" in js
+    assert "load_host_agent_request" in js
+    assert "build_host_agent_response" in js
+    assert "write_host_agent_response" in js
+    assert "--expected-session-version" in js
+    assert "data-chapter-agent-check" in js
+    assert 'Use a configured provider instead' in js
+    assert 'data-chapter-launch="draft"' in js
+    assert 'data-testid="chapter-agent-handoff"' in js
 
 
 def test_browser_files_exist_and_nonempty():
@@ -460,10 +477,10 @@ def test_beginner_default_premise_to_prose_path_targets_eight_visible_interactio
         "Yes, keep going",
         "Use recommended story shape",
         "Plan Chapter 1 →",
-        "Draft Chapter 1 →",
+        "Ask your coding agent to draft Chapter 1",
     )
     assert len(default_path) == 8
-    combined = html + js
+    combined = html + js + _read(PROJECTIONS)
     for interaction in default_path:
         assert interaction in combined
 

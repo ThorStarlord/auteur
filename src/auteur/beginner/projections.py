@@ -462,6 +462,7 @@ def _primary_action_projection(
         "accept-scene-plans": "Continue with these scene plans",
         "prepare-draft-handoff": "Prepare Chapter 1 draft",
         "review-chapter-1": "Review Chapter 1",
+        "prepare-host-agent-chapter": "Ask your coding agent to draft Chapter 1",
         "draft-chapter-1": "Draft Chapter 1",
     }
     authority_labels = {
@@ -503,11 +504,16 @@ def _primary_action_projection(
         if action_id not in action_set:
             continue
         if action_id in continuation_labels:
+            reason = (
+                "Carry accepted Chapter planning into a reviewable working draft."
+                if action_id in {"prepare-host-agent-chapter", "draft-chapter-1"}
+                else "Continue the current accepted story state through the next bounded planning step."
+            )
             return PrimaryActionProjection(
                 action_id=action_id,
                 label=continuation_labels[action_id],
                 kind="continuation",
-                reason="Continue the current accepted story state through the next bounded planning step.",
+                reason=reason,
             )
         if action_id in authority_labels:
             return PrimaryActionProjection(
@@ -719,25 +725,27 @@ def build_workspace_projection(
             actions.append("review-stale-continuation")
         elif not continuation.stale:
             continuation = continuation.model_copy(update={"stale": False, "stale_reason": None})
-        if continuation.outline_proposal is None and "whole_story_structure" in accepted_ids:
-            actions.append("propose-outline")
-        elif continuation.outline_proposal is not None and not continuation.outline_accepted:
-            actions.append("accept-outline")
-        elif continuation.outline_accepted and continuation.chapter_plan is None:
-            actions.append("propose-chapter-plan")
-        elif continuation.chapter_plan is not None and not continuation.chapter_plan_accepted:
-            actions.append("accept-chapter-plan")
-        elif continuation.chapter_plan_accepted and not continuation.scene_plans:
-            actions.append("propose-scene-plans")
-        elif continuation.scene_plans and not continuation.scene_plans_accepted:
-            actions.append("accept-scene-plans")
-        elif continuation.scene_plans_accepted and continuation.draft_handoff is None:
-            actions.append("prepare-draft-handoff")
-        elif continuation.draft_handoff is not None:
-            if continuation.draft_status == "drafted":
-                actions.append("review-chapter-1")
-            elif continuation.draft_status != "accepted":
-                actions.append("draft-chapter-1")
+        if not continuation.stale:
+            if continuation.outline_proposal is None and "whole_story_structure" in accepted_ids:
+                actions.append("propose-outline")
+            elif continuation.outline_proposal is not None and not continuation.outline_accepted:
+                actions.append("accept-outline")
+            elif continuation.outline_accepted and continuation.chapter_plan is None:
+                actions.append("propose-chapter-plan")
+            elif continuation.chapter_plan is not None and not continuation.chapter_plan_accepted:
+                actions.append("accept-chapter-plan")
+            elif continuation.chapter_plan_accepted and not continuation.scene_plans:
+                actions.append("propose-scene-plans")
+            elif continuation.scene_plans and not continuation.scene_plans_accepted:
+                actions.append("accept-scene-plans")
+            elif continuation.scene_plans_accepted and continuation.draft_handoff is None:
+                actions.append("prepare-draft-handoff")
+            elif continuation.draft_handoff is not None:
+                if continuation.draft_status == "drafted":
+                    actions.append("review-chapter-1")
+                elif continuation.draft_status != "accepted":
+                    actions.append("prepare-host-agent-chapter")
+                    actions.append("draft-chapter-1")
     primary_surface = _primary_surface(session)
     primary_action = _primary_action_projection(tuple(actions), primary_surface)
     decision_workspace = _decision_workspace_projection(
