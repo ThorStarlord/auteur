@@ -1,17 +1,19 @@
 {
   "evidence_type": "disposable_book8_studio_continuation",
-  "recorded_at": "2026-12-07T03:49:53.141142+00:00",
+  "recorded_at": "2026-12-07T06:30:55.119062+00:00",
   "source_identity": {
     "repository": "ThorStarlord/auteur",
     "workspace_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206",
     "common_git_dir": "H:/GithubRepositories/auteur/.git",
     "branch": "codex/series-book7-20261206",
-    "candidate_commit_sha": "e9200338d31eae54998b2aa639129a8c8ba704c5",
+    "candidate_commit_sha": "1728daab2c00016621886f39fe5b87f38e4d7f51",
     "base_main_sha": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
     "pull_request": 703,
     "pull_request_url": "https://github.com/ThorStarlord/auteur/pull/703",
-    "python": "C:\\Python314\\python.exe",
-    "auteur_import_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py"
+    "python": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book7-py312-20261207\\Scripts\\python.exe",
+    "auteur_import_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "python_version": "3.12.8",
+    "execution_mode": "editable source checkout at candidate_commit_sha"
   },
   "retained_book7_source": {
     "manifest": "p6-series-book7-continuation-20261206/retained-manifest.json",
@@ -290,16 +292,175 @@
       "Book 8 Direction was accepted through the Series owner",
       "a fresh-process Book 8 resume returned current working_noncanonical revision 0 with current accepted-history fingerprint",
       "the served Studio displayed the Book 8 working concept on the disposable project",
-      "owner history re-use reduced the measured Series-context projection time"
+      "owner history re-use reduced the measured Series-context projection time",
+      "Book 8 Chapter and Book Expressions were rebuilt from source-bound punctuation repair and accepted through their existing owners.",
+      "Book 8 exact Book recomposition matched accepted Chapter sources with zero residuals; accepted Book v3 was completed and locally exported as HTML and EPUB.",
+      "The accepted Book 8 Series outcome remains pinned to Book acceptance v2 while a separate Series receipt imports current Book acceptance v3.",
+      "Book 9 accepted planning intent and current Book Direction informed a substantive noncanonical Working Book proposal; a fresh process resumed it with current source fingerprints and explicit unresolved development questions."
     ],
     "not_established": [
-      "complete Book 8 narrative Identity or whole-story Structure",
-      "Book 8 Chapter/Scene/Expression or local publication",
-      "accepted Book 8 realization or Book outcome",
       "M5/C9 completion or M6 functional product completeness",
       "human usability or independent creative effectiveness",
-      "full L3 regression, source qualification, artifact qualification, or release qualification"
+      "full L3 regression, source qualification, artifact qualification, or release qualification",
+      "an accepted Book 9 Identity, Structure, prose, Book outcome or completed Book"
     ]
   },
-  "next_selected_responsibility": "Carry Book 8 from its accepted Series Direction and current Book 7-derived history into an owner-mediated whole-story Identity and Structure, then use one bounded cross-Book decision through actual later-Book product owners. Keep Book 7 accepted records unchanged and the Book 8 result in the disposable copy."
+  "next_selected_responsibility": "P2/M1: build and install a wheel from the current exact candidate head on a fresh disposable project, then replay the bounded 1.0 owner path through local export and fresh-process workflow/status; repair only any defect the installed path returns.",
+  "book8_completion": {
+    "authority": "actual Chapter, Expression, Book and Series owners in a disposable project",
+    "chapter": {
+      "accepted_final_path": "book8-project/chapters/01/final.md",
+      "source_bound_punctuation_candidate_sha256": "ec44a91bb9b4789c970244bd23e16ae231ebb2aca7f39d19094e2e068a2fd4eb",
+      "chapter_expression_id": "chapter_01:expression_v002",
+      "content_sha256": "1923149f55aa93eb0b637f72154b51361ca717658c1838a915f8f32a13ce862d",
+      "words": 4067
+    },
+    "accepted_scene_expressions": [
+      {
+        "id": "scene_01_01:prose_v002",
+        "content_sha256": "6660667c9fc0d4a5ed7f582b8ca630a32d7918c86330f43100c9c6255c3f9339"
+      },
+      {
+        "id": "scene_01_02:prose_v002",
+        "content_sha256": "d40c9789e29aecce458954a37e5afb38c692f07ea2d1cc6485d7caa94a286333"
+      },
+      {
+        "id": "scene_01_03:prose_v002",
+        "content_sha256": "3aea2a307fe34a111faa5fe46957f872c43fa4153c05f81768f127c7cebbe8b0"
+      },
+      {
+        "id": "scene_01_04:prose_v002",
+        "content_sha256": "5a20e25973183700cc25cc27af28bcdd14116bfda62cf1a3d5748a2aa9ebb523"
+      }
+    ],
+    "book_expression": {
+      "accepted_id": "book_01:accepted_v003",
+      "acceptance_id": "book_acceptance_a7cbdfc86644ce56adfd3c29ab2d1ba5",
+      "previous_accepted_id": "book_01:accepted_v002",
+      "content_sha256": "716be420eb889980966a7c2bde3c3174cf61af30f38f956377f38fd383f24c00",
+      "markdown_export": "book8-accepted-The-Extra-Turn.md",
+      "markdown_sha256": "dcbf80b3bb4840d3f4db14ffedefa231033c3dfb34df66c46bbd7d024cfcffb3",
+      "word_count": 4071
+    },
+    "reconciliation": {
+      "inspection_id": "inspection_20261207055346722027",
+      "inspection_result": "no_changes",
+      "routing_id": "routing_inspection_20261207055346722027",
+      "application_set_id": "book_application_set_5d89beb352643ce0",
+      "publication_id": "book_publication_5d89beb352643ce0",
+      "recomposition_id": "book_recomposition_book_publication_5d89beb352643ce0",
+      "comparison_id": "book_comparison_ea103d7249574d6450e3fa4942cb3dec",
+      "exact_match": true,
+      "matched_elements": 3,
+      "residual_counts": {
+        "missing": 0,
+        "conflicting": 0,
+        "unplaced": 0,
+        "unreviewed": 0
+      },
+      "completion_id": "book_completion_08df846314a7bd2233628a7f0a080ac1",
+      "completion_verification": "exact match; all residuals zero; no Chapter reconciliation or Book-owned resolutions needed"
+    },
+    "local_exports": {
+      "html": {
+        "path": "book8-project/exports-v2/book.html",
+        "bytes": 27142,
+        "sha256": "bf7cb70818ac4cbbea918d2dd4d2c47ded091d206fd35cf4450480e2e0a0721d"
+      },
+      "epub": {
+        "path": "book8-project/exports-v2/book.epub",
+        "bytes": 28845,
+        "sha256": "6c72f818f46f25d291698ba204f3302a5f079942b1137ba445aa3f50d9494616"
+      }
+    },
+    "series_outcome": {
+      "accepted_artifact_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3",
+      "accepted_revision": 1,
+      "accepted_content_sha256": "43405186c14c5e5ce7b4314c4565ffdb1e64e9ad77103063d6c8aa5cc7fc7575",
+      "source_book_acceptance_id": "book_acceptance_3b317367766a852f8672f1ba28dbe25c",
+      "source_book_expression": "book_01:accepted_v002",
+      "current_book_expression": "book_01:accepted_v003",
+      "current_book_acceptance_id": "book_acceptance_a7cbdfc86644ce56adfd3c29ab2d1ba5",
+      "current_expression_receipt_id": "book-expression-source-9f830c1c6bec91b6a38e039f1e69cf5a",
+      "lineage_note": "The existing accepted Series outcome stays historically pinned to Book acceptance v2; the Book owner accepted v3 after punctuation-only repair, and the Series owner imported v3 through a separate source receipt. No duplicate Series outcome acceptance was created."
+    },
+    "retained_artifacts": [
+      "book8-accepted-The-Extra-Turn.md",
+      "book8-accepted-pointer-v003.yaml",
+      "book8-book-acceptance-v003.yaml",
+      "book8-current-expression-source-receipt.yaml",
+      "book8-series-outcome-accepted-v3.yaml",
+      "book8-series-outcome-candidate.json",
+      "book8-series-outcome-candidate-v2.json",
+      "book8-series-outcome-candidate-v3.json"
+    ]
+  },
+  "book9_continuation": {
+    "accepted_planning_intent_path": "book9-accepted-planning-intent.yaml",
+    "selected_relevance_ref": {
+      "artifact_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3",
+      "revision": 1,
+      "fact_id": "book8-inez-tests-the-unit-before-attribution",
+      "disposition": "active"
+    },
+    "accepted_direction": {
+      "title": "The Missing Cue",
+      "proposal_id": "book-direction-982e1759e6874f4dae1dbd322d93e1d6",
+      "artifact_id": "book-9-direction",
+      "revision": 1,
+      "content_sha256": "08f8f43c8a72c7f7203d42f66b5e82eef48bc01112adb84af5a6a22a20e181ff",
+      "source_item_id": "series-book-direction-9-08f8f43c8a72",
+      "series_direction_current": true,
+      "accepted_through": "actual Series owner",
+      "artifact_path": "book9-accepted-direction.yaml"
+    },
+    "working_book": {
+      "authority": "working_noncanonical",
+      "accepted_as_canon": false,
+      "book_identity_or_structure_accepted": false,
+      "request_sha256": "95155dbb6dcb6941ae2179dfd145a0d4a4e7ea2db3bf51729d79410516963e42",
+      "source_sha256": "2bd3f067648b75352b4c8a55fd289f562a9bd0104b1a8b011d66daa6b09095db",
+      "accepted_series_history_sha256": "491da270fede67b6fbc058bc3e07bd83dde0fde10feba3d19203d85fdd536b0b",
+      "candidate_path": "book9-working-architecture.json",
+      "candidate_sha256": "8aea3a0f4479d9d09d442e30dd4dea39337a54de4c78c7b4f7a5573b6f709713",
+      "owner_record_path": "book9-working-book-record.json",
+      "owner_record_sha256": "ddbd8a1b90a9be54bc3ad345679701515ab360df1daa2379c6972270947a3c21",
+      "content_sha256": "71b75baedbfa979c63d649451f27bbd8101592a6a7eb28058c1672652459a02f",
+      "revision": 0,
+      "freshness": "ready",
+      "open_author_decisions": 0,
+      "unresolved_development_questions": [
+        "physical_mark_detail",
+        "stage_manager_identity",
+        "invitation_wording"
+      ],
+      "submitted_through_existing_owner": "python src/auteur/series/working_book_architecture.py --project <disposable-copy> --canvas rooms-in-common-series book-complete-file --book 9 --candidate <candidate.json>",
+      "fresh_process_resume": {
+        "command": "auteur series working-book resume --canvas rooms-in-common-series --book 9 <disposable-copy>",
+        "result_path": "book9-working-book-resume.json",
+        "result_sha256": "bcf9c9791c0ab100d5cc68c2e521629b58312bdcca21df009e38a5472c5b6d0e",
+        "freshness": "ready",
+        "series_changed": false,
+        "source_changed": false,
+        "accepted_series_history_changed": false,
+        "accepted_book_direction_freshness": "current",
+        "accepted_history_freshness": "current"
+      },
+      "retained_artifacts": [
+        "book9-accepted-direction.yaml",
+        "book9-accepted-planning-intent.yaml",
+        "book9-working-architecture.json",
+        "book9-working-book-request.json",
+        "book9-working-book-response.json",
+        "book9-working-book-record.json",
+        "book9-working-book-resume.json"
+      ]
+    },
+    "evidence_limit": "This is substantive owner-mediated whole-Book working architecture and fresh-context resumption, not an accepted Book 9 Identity, Structure, realized Book, Series outcome, M5/C9 completion, or M6."
+  },
+  "known_limits": [
+    "The saved Book 8 Structure report is stale and still reflects pre-revision content; no current Structure diagnostic pass is claimed.",
+    "The accepted generic Mystery contract snapshot contains suspect-pool and detective-danger/victim setup expectations that do not fit every quiet environmental or record-based puzzle; this did not reach Book 8 Chapter generation, and the accepted story meaning was preserved.",
+    "The Studio evidence is agent-run in a served browser; no human usability claim is made."
+  ]
 }
