@@ -91,6 +91,11 @@ from .studio_book_development import (
 from .workspace_index import list_workspace_summaries
 from .projections import WorkspaceProjection
 from .continuation import build_contextual_chapter_plan, build_contextual_scene_plans
+from .chapter_planning import (
+    accept_chapter_plan,
+    prepare_chapter_plan,
+    project_chapter_planning,
+)
 from .book_progress import project_book_progress
 from .post_draft import (
     accept_latest_chapter,
@@ -584,11 +589,16 @@ class _RequestHandler(BaseHTTPRequestHandler):
                         self._send_json(200, project_next_chapter_context(self.project_root, chapter_index))
                         return
                     if action == "plan":
+                        planning = (
+                            project_chapter_planning(self.project_root, chapter_index)
+                            if chapter_index > 1 else None
+                        )
                         self._send_json(
                             200,
                             {
                                 "plan": build_contextual_chapter_plan(self.project_root, chapter_index),
                                 "scenes": build_contextual_scene_plans(self.project_root, chapter_index),
+                                "planning": planning,
                             },
                         )
                         return
@@ -823,6 +833,103 @@ class _RequestHandler(BaseHTTPRequestHandler):
                         "response_path": response_path,
                     },
                 )
+                return
+            if (
+                len(parts) == 6
+                and parts[:3] == ["api", "beginner", "chapters"]
+                and parts[4:6] == ["plan", "prepare"]
+            ):
+                try:
+                    chapter_index = int(parts[3])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "chapter index must be an integer") from exc
+                payload = self._read_json()
+                command_id = payload.get("command_id")
+                if not isinstance(command_id, str) or not command_id:
+                    raise BeginnerRequestError(400, "command_id must be a non-empty string")
+                try:
+                    prepared = prepare_chapter_plan(
+                        self.project_root, chapter_index, command_id=command_id
+                    )
+                except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                project_root = self.project_root.resolve()
+                self._send_json(202, {
+                    "chapter_index": prepared.chapter_index,
+                    "command_id": prepared.command_id,
+                    "request_id": prepared.request_id,
+                    "request_sha256": prepared.request_sha256,
+                    "request_path": prepared.request_path.resolve().relative_to(project_root).as_posix(),
+                    "response_path": prepared.response_path.resolve().relative_to(project_root).as_posix(),
+                })
+                return
+            if (
+                len(parts) == 6
+                and parts[:3] == ["api", "beginner", "chapters"]
+                and parts[4:6] == ["plan", "accept"]
+            ):
+                try:
+                    chapter_index = int(parts[3])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "chapter index must be an integer") from exc
+                payload = self._read_json()
+                candidate_id = payload.get("candidate_id")
+                command_id = payload.get("command_id")
+                if not isinstance(candidate_id, str) or not candidate_id:
+                    raise BeginnerRequestError(400, "candidate_id must be a non-empty string")
+                if not isinstance(command_id, str) or not command_id:
+                    raise BeginnerRequestError(400, "command_id must be a non-empty string")
+                try:
+                    accepted = accept_chapter_plan(
+                        self.project_root,
+                        chapter_index,
+                        candidate_id=candidate_id,
+                        command_id=command_id,
+                    )
+                except (FileExistsError, FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                self._send_json(200, {
+                    "chapter_index": accepted.chapter_index,
+                    "command_id": accepted.command_id,
+                    "status": accepted.status,
+                    "accepted_snapshot_path": accepted.accepted_snapshot_path.resolve().relative_to(self.project_root.resolve()).as_posix(),
+                    "canonical_outline_path": accepted.canonical_outline_path.resolve().relative_to(self.project_root.resolve()).as_posix(),
+                    "content_hash": accepted.content_hash,
+                })
+                return
+            if (
+                len(parts) == 6
+                and parts[:3] == ["api", "beginner", "chapters"]
+                and parts[4:6] == ["generation", "prepare"]
+            ):
+                try:
+                    chapter_index = int(parts[3])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "chapter index must be an integer") from exc
+                payload = self._read_json()
+                command_id = payload.get("command_id")
+                if not isinstance(command_id, str) or not command_id:
+                    raise BeginnerRequestError(400, "command_id must be a non-empty string")
+                try:
+                    from .chapter_generation import prepare_chapter_generation
+
+                    planning = project_chapter_planning(self.project_root, chapter_index)
+                    if not planning["outline_ready"]:
+                        raise ValueError(f"Chapter {chapter_index} needs a current accepted Chapter plan first")
+                    prepared = prepare_chapter_generation(
+                        self.project_root, chapter_index, command_id=command_id
+                    )
+                except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                project_root = self.project_root.resolve()
+                self._send_json(202, {
+                    "chapter_index": prepared.chapter_index,
+                    "command_id": command_id,
+                    "request_id": prepared.request_id,
+                    "request_sha256": prepared.request_sha256,
+                    "request_path": prepared.request_path.resolve().relative_to(project_root).as_posix(),
+                    "response_path": (prepared.request_path.parent / f"{command_id}.response.json").resolve().relative_to(project_root).as_posix(),
+                })
                 return
             if parts == ["api", "beginner", "studio", "canvases"]:
                 payload = self._read_json()

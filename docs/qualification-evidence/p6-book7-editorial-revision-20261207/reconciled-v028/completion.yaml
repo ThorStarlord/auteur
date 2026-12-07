@@ -1,0 +1,110 @@
+artifact_type: book_reconciliation_completion
+completion_id: book_completion_75d691bb710d9649df7dd38b176a1b8f
+authority: derived
+lifecycle: completed
+canonical: false
+source_inspection_id: inspection_20261207134928255995
+source_plan_id: book_application_set_94884384f1d98723
+source_publication_id: book_publication_94884384f1d98723
+source_recomposition_id: book_recomposition_book_publication_94884384f1d98723
+source_comparison_id: book_comparison_fb0798d3d49b9b47273714b826a96c93
+source_acceptance_id: book_acceptance_f48db71be38c33d5a6d6cc35e05a9de8
+accepted_book:
+  expression_id: book_01:accepted_v028
+  revision: 28
+  content_hash: sha256:0ad9a10f7099b8f15a30e98b2122351c2aa7f2294f71b2e454828de2e3fce18b
+  pointer_id: accepted_book_pointer_6e38c3703271ccf3
+chapter_reconciliations:
+- chapter_id: chapter_01
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_02
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_03
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_04
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_05
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_06
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_07
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_08
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_09
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_10
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_11
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_12
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_13
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_14
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_15
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_16
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_17
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_18
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_19
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_20
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_21
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_22
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_23
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_24
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_25
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+book_owned_resolutions: []
+external_manuscript:
+  path: C:\Users\Admin\AppData\Local\Temp\auteur-book7-editorial-revision-20261207-c2a3a262\project\book\expression\book_v027.md
+  content_hash: sha256:0ad9a10f7099b8f15a30e98b2122351c2aa7f2294f71b2e454828de2e3fce18b
+verification:
+  exact_match: true
+  residual_counts:
+    exact_match: 27
+    book_owned_residual: 0
+    chapter_owned_residual: 0
+    structural_residual: 0
+    marker_residual: 0
+    unresolved_residual: 0
+completed_at: '2026-12-07T14:10:19.286566+00:00'
+reason: Complete exact reconciliation after accepted Book revision 28.
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

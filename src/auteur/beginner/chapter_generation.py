@@ -506,6 +506,10 @@ def prepare_chapter_generation(
             raise ValueError("accepted Chapter planning provenance requires its fingerprint")
     command_id = _safe_command_id(command_id)
     root = Path(project_root).resolve()
+    if chapter_index > 1:
+        from .chapter_planning import ensure_chapter_plan_current_for_drafting
+
+        ensure_chapter_plan_current_for_drafting(root, chapter_index)
     artifacts = _generation_dir(root, chapter_index)
     receipt_path = artifacts / f"{command_id}.receipt.json"
     request_path = artifacts / f"{command_id}.request.json"

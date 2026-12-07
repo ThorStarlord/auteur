@@ -1,0 +1,98 @@
+artifact_type: book_reconciliation_acceptance
+acceptance_id: book_acceptance_34d4bdf8d9a1bcb6b9aac401cadf49fe
+authority: decision
+lifecycle: decided
+source_comparison_id: book_comparison_9b3bf217a2df536d5bf3105eb729a87c
+source_recomposition_id: book_recomposition_book_publication_1b908531fa7bd355
+accepted_book_expression_id: book_01:accepted_v027
+accepted_book_revision: 27
+previous_book_expression_id: book_01:accepted_v026
+previous_book_revision: 26
+accepted_chapter_sources:
+- chapter_id: chapter_01
+  pointer_id: chapter_01:expression_v001
+  revision: 1
+- chapter_id: chapter_02
+  pointer_id: chapter_02:expression_v001
+  revision: 1
+- chapter_id: chapter_03
+  pointer_id: chapter_03:expression_v001
+  revision: 1
+- chapter_id: chapter_04
+  pointer_id: chapter_04:expression_v001
+  revision: 1
+- chapter_id: chapter_05
+  pointer_id: chapter_05:expression_v001
+  revision: 1
+- chapter_id: chapter_06
+  pointer_id: chapter_06:expression_v001
+  revision: 1
+- chapter_id: chapter_07
+  pointer_id: chapter_07:expression_v001
+  revision: 1
+- chapter_id: chapter_08
+  pointer_id: chapter_08:expression_v001
+  revision: 1
+- chapter_id: chapter_09
+  pointer_id: chapter_09:expression_v001
+  revision: 1
+- chapter_id: chapter_10
+  pointer_id: chapter_10:expression_v001
+  revision: 1
+- chapter_id: chapter_11
+  pointer_id: chapter_11:expression_v001
+  revision: 1
+- chapter_id: chapter_12
+  pointer_id: chapter_12:expression_v001
+  revision: 1
+- chapter_id: chapter_13
+  pointer_id: chapter_13:expression_v001
+  revision: 1
+- chapter_id: chapter_14
+  pointer_id: chapter_14:expression_v001
+  revision: 1
+- chapter_id: chapter_15
+  pointer_id: chapter_15:expression_v001
+  revision: 1
+- chapter_id: chapter_16
+  pointer_id: chapter_16:expression_v001
+  revision: 1
+- chapter_id: chapter_17
+  pointer_id: chapter_17:expression_v001
+  revision: 1
+- chapter_id: chapter_18
+  pointer_id: chapter_18:expression_v001
+  revision: 1
+- chapter_id: chapter_19
+  pointer_id: chapter_19:expression_v001
+  revision: 1
+- chapter_id: chapter_20
+  pointer_id: chapter_20:expression_v001
+  revision: 1
+- chapter_id: chapter_21
+  pointer_id: chapter_21:expression_v001
+  revision: 1
+- chapter_id: chapter_22
+  pointer_id: chapter_22:expression_v001
+  revision: 1
+- chapter_id: chapter_23
+  pointer_id: chapter_23:expression_v001
+  revision: 1
+- chapter_id: chapter_24
+  pointer_id: chapter_24:expression_v001
+  revision: 1
+- chapter_id: chapter_25
+  pointer_id: chapter_25:expression_v003
+  revision: 3
+accepted_book_owned_sources: []
+reason: Accepted the exact-match recomposition containing the explicitly accepted
+  Chapter 25 editorial revision.
+accepted_at: '2026-12-07T13:39:22.843115+00:00'
+pointer_transition:
+  previous_pointer_id: accepted_book_pointer_0a3e91718a7c675f
+  current_pointer_id: accepted_book_pointer_2ed71b5ae9b71c5d
+  previous_pointer_target: 26
+  current_pointer_target: 27
+transformation:
+  id: expression.accept_recomposed_book
+  version: 1

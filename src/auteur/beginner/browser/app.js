@@ -2478,15 +2478,209 @@
       .then(readJson)
       .then(function (payload) {
         var evidence = $("post-draft-evidence");
+        var planning = payload.planning || {};
+        var context = planning.context || {};
+        var author = context.author_context || {};
+        var history = author.accepted_history || [];
+        var expressions = author.accepted_expression || [];
+        var historyHtml = history.length
+          ? "<ul>" + history.map(function (item) {
+              var deltas = Object.keys(item.deltas || {}).map(function (key) {
+                return key + ": " + String(item.deltas[key]);
+              }).join(" · ");
+              return "<li><strong>Chapter " + escapeHtml(String(item.chapter_index)) + "</strong> " +
+                escapeHtml(item.summary || "Accepted story outcome") +
+                (deltas ? " <span class=\"muted\">(" + escapeHtml(deltas) + ")</span>" : "") +
+                "</li>";
+            }).join("") + "</ul>"
+          : '<p class="muted">No accepted outcome record is available for earlier Chapters.</p>';
+        var expressionHtml = expressions.length
+          ? expressions.map(function (item) {
+              var excerpt = String(item.text || "").trim();
+              if (excerpt.length > 540) excerpt = excerpt.slice(0, 540).trimEnd() + "…";
+              return '<details class="chapter-context-source"><summary>Accepted Chapter ' +
+                escapeHtml(String(item.chapter_index)) + " · " + escapeHtml(item.source_ref || "") +
+                "</summary><p>" + escapeHtml(excerpt) + "</p></details>";
+            }).join("")
+          : '<p class="muted">No accepted prose passage is selected for this Chapter yet.</p>';
+        var sceneHtml = (planning.candidate && planning.candidate.scenes || []).map(function (scene) {
+          return '<li><strong>' + escapeHtml(scene.scene_id || "Scene") + "</strong> — " +
+            escapeHtml(scene.summary || "") + "</li>";
+        }).join("");
+        var planHtml = "";
+        if (planning.outline_status === "accepted" && planning.outline_ready && planning.outline) {
+          planHtml = '<section class="chapter-plan-card"><h4>Accepted Chapter plan</h4><p>' +
+            escapeHtml(planning.outline.chapter_summary || "") +
+            (sceneHtml ? "<ol>" + sceneHtml + "</ol>" : "") +
+            '<button type="button" class="continue-button" data-next-chapter-action="prepare-draft" data-chapter="' + next + '">Prepare Chapter ' + next + ' draft</button></section>';
+        } else if (planning.outline_status === "accepted" && !(planning.latest_plan && planning.latest_plan.status === "proposed" && planning.candidate)) {
+          planHtml = '<section class="chapter-plan-card"><h4>Accepted Chapter plan needs review</h4>' +
+            '<p class="hint">Its recorded dependencies or accepted earlier-Chapter context have changed. Review the current plan before drafting.</p></section>';
+        } else if (planning.latest_plan && planning.latest_plan.status === "proposed" && planning.candidate) {
+          var candidateScenes = (planning.candidate.scenes || []).map(function (scene) {
+            return "<li><strong>" + escapeHtml(scene.scene_id || "Scene") + "</strong> — " +
+              escapeHtml(scene.summary || "") + "</li>";
+          }).join("");
+          var replacingPlan = planning.outline_status === "accepted";
+          planHtml = '<section class="chapter-plan-card"><h4>Chapter ' + next + (replacingPlan ? ' replacement plan proposal' : ' plan proposal') + '</h4><p>' +
+            escapeHtml(planning.candidate.chapter_summary || "") +
+            (candidateScenes ? "<ol>" + candidateScenes + "</ol>" : "") +
+            '<p class="hint">This is a proposal. ' + (replacingPlan ? 'Accept it to replace the stale current Chapter plan.' : 'Accept it to make it the current Chapter plan and unlock drafting.') + '</p>' +
+            '<button type="button" class="continue-button" data-next-chapter-action="accept-plan" data-chapter="' + next + '" data-candidate="' + escapeHtml(planning.latest_plan.candidate_id || "") + '">' + (replacingPlan ? 'Accept replacement Chapter ' : 'Accept Chapter ') + next + ' plan</button></section>';
+        } else if (planning.latest_plan && planning.latest_plan.status === "awaiting_host_agent") {
+          var planHandoff = {
+            chapter_index: next,
+            command_id: planning.latest_plan.command_id,
+            request_sha256: planning.latest_plan.request_sha256,
+            request_path: planning.latest_plan.request_path,
+            response_path: planning.latest_plan.response_path,
+          };
+          planHtml = nextChapterHandoffHtml(planHandoff, "plan");
+        } else if (planning.latest_plan && planning.latest_plan.status === "conflict") {
+          planHtml = '<p class="hint"><strong>Planning paused.</strong> ' +
+            escapeHtml(planning.latest_plan.conflict_report || "The current inputs conflict; review them before planning this Chapter.") +
+            "</p>";
+        } else if (planning.outline_status === "accepted") {
+          planHtml = '<section class="chapter-plan-card"><h4>Accepted Chapter plan needs review</h4>' +
+            '<p class="hint">Its recorded dependencies or accepted earlier-Chapter context have changed. Review it or propose a replacement before drafting.</p>' +
+            '<button type="button" class="continue-button" data-next-chapter-action="prepare-plan" data-chapter="' + next + '">Plan a replacement for Chapter ' + next + '</button></section>';
+        } else {
+          planHtml = '<button type="button" class="continue-button" data-next-chapter-action="prepare-plan" data-chapter="' + next + '">Ask your agent to plan Chapter ' + next + '</button>';
+        }
+        var sourceRefs = (planning.source_refs || []).map(function (ref) {
+          return "<li><code>" + escapeHtml(ref) + "</code></li>";
+        }).join("");
         evidence.innerHTML =
-          "<h4>Chapter " + next + " context</h4><pre>" +
-          escapeHtml(JSON.stringify(payload.plan, null, 2)) +
-          "</pre>";
+          '<section class="chapter-context-card"><h4>Chapter ' + next + ' context</h4>' +
+          '<p><strong>Working direction:</strong> ' +
+          escapeHtml(planning.intended_role || "Continue from the accepted whole-story Structure and prior Chapter outcomes.") +
+          '</p><h5>Accepted story outcomes</h5>' + historyHtml +
+          '<h5>Accepted prose to carry forward</h5>' + expressionHtml +
+          (planning.divergences && planning.divergences.length
+            ? "<h5>Changes from the earlier plan</h5>" + listHtml(planning.divergences.map(function (item) {
+                return { label: item.field, value: "Planned: " + String(item.planned) + " · Accepted: " + String(item.accepted) + " · " + String(item.recommendation || "Review") };
+              }))
+            : "") +
+          (sourceRefs ? '<details><summary>Context sources</summary><ul>' + sourceRefs + "</ul></details>" : "") +
+          planHtml + '</section>';
+        evidence.dataset.chapter = String(next);
         setStatus("");
       })
       .catch(function (error) {
         setStatus("Next-chapter planning failed: " + error.message);
       });
+  }
+
+  function nextChapterHandoffHtml(handoff, kind) {
+    var chapter = handoff.chapter_index;
+    var instructions = kind === "plan"
+      ? "In this Auteur project, plan Chapter " + chapter + " from the exact staged Cartographer request.\n" +
+        "Request file: " + handoff.request_path + "\nExpected request SHA-256: " + handoff.request_sha256 + "\n\n" +
+        "Load the exact request with auteur.host_agent.load_host_agent_request and follow its system and user prompts. Return only the Chapter-scoped YAML outline requested; do not edit chapters/" + String(chapter).padStart(2, "0") + "/outline.yaml. Build a response with auteur.host_agent.build_host_agent_response using the YAML text, then save it with write_host_agent_response to " + handoff.response_path + ". Record the actual backend, runtime, and model; use UNAVAILABLE when unknown.\n\n" +
+        "Complete the proposal through the existing planning owner:\npython -m auteur.beginner.chapter_planning --project . --chapter " + chapter + " complete --command-id " + JSON.stringify(handoff.command_id) + " --response-file " + JSON.stringify(handoff.response_path) + "\n\nReturn to Auteur and choose Check for Chapter plan. The proposal will remain Working until you explicitly accept it."
+      : "In this Auteur project, write a Working draft for Chapter " + chapter + " from the exact staged Chapter Generation request.\n" +
+        "Request file: " + handoff.request_path + "\nExpected request SHA-256: " + handoff.request_sha256 + "\n\n" +
+        "Load the exact request with auteur.host_agent.load_host_agent_request and follow its system and user prompts. Return prose only; do not accept story facts or edit final.md. Build a response with auteur.host_agent.build_host_agent_response and save it with write_host_agent_response to " + handoff.response_path + ". Record the actual backend, runtime, and model; use UNAVAILABLE when unknown.\n\n" +
+        "Complete through the existing Chapter owner:\npython -m auteur.beginner.chapter_generation --project . --chapter " + chapter + " complete --command-id " + JSON.stringify(handoff.command_id) + " --response-file " + JSON.stringify(handoff.response_path) + "\n\nReturn to Auteur and choose Check for Chapter. Review and acceptance remain separate.";
+    return '<section class="chapter-agent-handoff" data-chapter="' + chapter + '"><h4>' +
+      (kind === "plan" ? "Plan with your coding agent" : "Draft with your coding agent") +
+      '</h4><p>Request SHA-256: <code>' + escapeHtml(handoff.request_sha256 || "") +
+      '</code></p><textarea readonly rows="9" aria-label="Chapter agent instructions">' +
+      escapeHtml(instructions) + '</textarea><div class="surface-actions">' +
+      '<button type="button" data-next-chapter-action="copy-handoff">Copy instructions</button>' +
+      '<button type="button" class="continue-button" data-next-chapter-action="' +
+      (kind === "plan" ? "check-plan" : "check-draft") + '" data-chapter="' + chapter + '">' +
+      (kind === "plan" ? "Check for Chapter plan" : "Check for Chapter") + '</button>' +
+      '</div></section>';
+  }
+
+  function handleNextChapterAction(button) {
+    var chapter = Number(button.getAttribute("data-chapter") || $("post-draft-evidence").dataset.chapter);
+    var action = button.getAttribute("data-next-chapter-action");
+    if (!chapter || !action) return;
+    if (action === "prepare-plan") {
+      setStatus("Preparing Chapter " + chapter + " plan request…");
+      fetch("/api/beginner/chapters/" + chapter + "/plan/prepare", {
+        method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({ command_id: nextCommandId("chapter-plan") }),
+      }).then(readJson).then(function () { return refreshNextChapterPlan(chapter); })
+        .catch(function (error) { setStatus("Could not prepare Chapter plan: " + error.message); });
+    } else if (action === "check-plan") {
+      refreshNextChapterPlan(chapter);
+    } else if (action === "accept-plan") {
+      if (!window.confirm("Accept this Chapter " + chapter + " plan and use it for drafting?")) return;
+      setStatus("Accepting Chapter " + chapter + " plan…");
+      fetch("/api/beginner/chapters/" + chapter + "/plan/accept", {
+        method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          candidate_id: button.getAttribute("data-candidate"),
+          command_id: nextCommandId("accept-chapter-plan"),
+        }),
+      }).then(readJson).then(function () { return refreshNextChapterPlan(chapter); })
+        .catch(function (error) { setStatus("Chapter plan acceptance failed: " + error.message); });
+    } else if (action === "prepare-draft") {
+      setStatus("Preparing Chapter " + chapter + " draft request…");
+      fetch("/api/beginner/chapters/" + chapter + "/generation/prepare", {
+        method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({ command_id: nextCommandId("chapter-draft") }),
+      }).then(readJson).then(function (handoff) {
+        var evidence = $("post-draft-evidence");
+        evidence.insertAdjacentHTML("beforeend", nextChapterHandoffHtml(handoff, "draft"));
+        setStatus("");
+      }).catch(function (error) { setStatus("Could not prepare Chapter draft: " + error.message); });
+    } else if (action === "copy-handoff") {
+      var textarea = button.closest(".chapter-agent-handoff").querySelector("textarea");
+      var value = textarea ? textarea.value : "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(value).then(function () { setStatus("Instructions copied to your coding agent."); })
+          .catch(function () { textarea.focus(); textarea.select(); setStatus("Select and copy the Chapter agent instructions."); });
+      } else if (textarea) {
+        textarea.focus(); textarea.select(); setStatus("Select and copy the Chapter agent instructions.");
+      }
+    } else if (action === "check-draft") {
+      openChapterReview(chapter).then(function (review) {
+        if (!review || !review.source_draft) setStatus("No Chapter " + chapter + " draft is ready yet.");
+      });
+    }
+  }
+
+  function refreshNextChapterPlan(chapter) {
+    return fetch("/api/beginner/chapters/" + chapter + "/plan", {
+      headers: { Accept: "application/json" },
+    }).then(readJson).then(function (payload) {
+      var priorChapter = chapter - 1;
+      var evidence = $("post-draft-evidence");
+      evidence.dataset.chapter = String(priorChapter);
+      return fetch("/api/beginner/chapters/" + priorChapter + "/review", {
+        headers: { Accept: "application/json" },
+      }).then(readJson).then(function (review) {
+        renderPostDraftReview(priorChapter, review);
+        // Render the next-Chapter section without changing the current Chapter route.
+        var planning = payload.planning || {};
+        var context = planning.context || {};
+        var author = context.author_context || {};
+        var history = author.accepted_history || [];
+        var expressions = author.accepted_expression || [];
+        var html = '<section class="chapter-context-card"><h4>Chapter ' + chapter + ' context</h4>' +
+          '<p><strong>Working direction:</strong> ' + escapeHtml(planning.intended_role || "Continue from the accepted whole-story Structure and prior Chapter outcomes.") + '</p>' +
+          '<h5>Accepted outcomes</h5>' + (history.length ? "<ul>" + history.map(function(item){ return "<li><strong>Chapter " + escapeHtml(String(item.chapter_index)) + "</strong> " + escapeHtml(item.summary || "Accepted outcome") + "</li>"; }).join("") + "</ul>" : '<p class="muted">No accepted outcome record is available.</p>') +
+          '<h5>Accepted prose carried forward</h5>' + (expressions.length ? expressions.map(function(item){ var excerpt=String(item.text||"").trim(); if(excerpt.length>540) excerpt=excerpt.slice(0,540).trimEnd()+"…"; return '<details><summary>Chapter '+escapeHtml(String(item.chapter_index))+' · '+escapeHtml(item.source_ref||"")+'</summary><p>'+escapeHtml(excerpt)+'</p></details>'; }).join("") : '<p class="muted">No accepted prose passage is selected yet.</p>');
+        if (planning.outline_status === "accepted" && planning.outline_ready && planning.outline) {
+          html += '<h5>Accepted Chapter plan</h5><p>' + escapeHtml(planning.outline.chapter_summary || "") + '</p><button type="button" class="continue-button" data-next-chapter-action="prepare-draft" data-chapter="' + chapter + '">Prepare Chapter ' + chapter + ' draft</button>';
+        } else if (planning.outline_status === "accepted" && !(planning.latest_plan && planning.latest_plan.status === "proposed" && planning.candidate)) {
+          html += '<h5>Accepted Chapter plan needs review</h5><p class="hint">Its recorded dependencies or accepted earlier-Chapter context have changed. Review it or propose a replacement before drafting.</p><button type="button" class="continue-button" data-next-chapter-action="prepare-plan" data-chapter="'+chapter+'">Plan a replacement for Chapter '+chapter+'</button>';
+        } else if (planning.latest_plan && planning.latest_plan.status === "proposed" && planning.candidate) {
+          html += '<h5>Plan proposal</h5><p>' + escapeHtml(planning.candidate.chapter_summary || "") + '</p><ol>' + (planning.candidate.scenes || []).map(function(scene){ return '<li><strong>'+escapeHtml(scene.scene_id||"Scene")+'</strong> — '+escapeHtml(scene.summary||"")+'</li>'; }).join("") + '</ol><p class="hint">Review and explicitly accept this plan before drafting.</p><button type="button" class="continue-button" data-next-chapter-action="accept-plan" data-chapter="'+chapter+'" data-candidate="'+escapeHtml(planning.latest_plan.candidate_id||"")+'">Accept Chapter '+chapter+' plan</button>';
+        } else if (planning.latest_plan && planning.latest_plan.status === "awaiting_host_agent") {
+          html += nextChapterHandoffHtml({chapter_index:chapter,command_id:planning.latest_plan.command_id,request_sha256:planning.latest_plan.request_sha256,request_path:planning.latest_plan.request_path,response_path:planning.latest_plan.response_path}, "plan");
+        } else {
+          html += '<button type="button" class="continue-button" data-next-chapter-action="prepare-plan" data-chapter="'+chapter+'">Ask your agent to plan Chapter '+chapter+'</button>';
+        }
+        evidence.insertAdjacentHTML("beforeend", html + '</section>');
+        setStatus("");
+        return payload;
+      });
+    }).catch(function(error){ setStatus("Next-chapter planning failed: " + error.message); return null; });
   }
 
   function currentWorkspaceFromQuery() {
@@ -2556,6 +2750,10 @@
         syncInspector();
         $("open-inspector").focus();
       }
+    });
+    $("post-draft-evidence").addEventListener("click", function (event) {
+      var button = event.target.closest("[data-next-chapter-action]");
+      if (button) handleNextChapterAction(button);
     });
     var fromQuery = currentWorkspaceFromQuery();
     var quickDraftFromQuery = currentQuickDraftFromQuery();

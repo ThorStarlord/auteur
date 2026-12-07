@@ -3,7 +3,7 @@ schema_version: 1
 session_ref: 2026-12-06-auteur-m6-convergence
 state: in_progress
 created_at: "2026-12-06T13:14:15Z"
-updated_at: "2026-12-07T08:40:54Z"
+updated_at: "2026-12-07T15:34:34Z"
 target_repository: ThorStarlord/auteur
 source_identity:
   start_ref: 005e8edc132a70408d1cb81759a9ca1e3c50072a
@@ -593,6 +593,30 @@ responsibilities:
         result: PASS; pip check clean; default HTTP journey reached ready draft handoff; fresh server process recovered exact Structure and Scene constraints at session version 20
       - command: installed browser assets
         result: PASS; /beginner.html and /app.js served; Structure-choice display marker present
+  - id: R-30
+    responsibility: Complete the substantive disposable Book 7 Chapter 25 editorial revision through existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The provenance-correct Scene v003 and accepted Chapter Expression v004 informed Book revision 28; exact reconciliation had 27 matches and zero residuals, completion was recorded, and local Markdown/HTML/EPUB exports succeeded.
+    artifact_refs: [STATUS.md, docs/qualification-evidence/p6-book7-editorial-revision-20261207/journey.json, docs/qualification-evidence/p6-book7-editorial-revision-20261207/reconciled-v028/comparison.yaml, docs/qualification-evidence/p6-book7-editorial-revision-20261207/reconciled-v028/completion.yaml]
+    validation:
+      - command: Chapter 25 Scene Expression and Chapter Expression existing-owner acceptance
+        result: PASS; executor provenance is host-agent and Chapter Expression v004 is accepted
+      - command: Book recomposition, exact comparison, acceptance, completion, and local Markdown/HTML/EPUB export
+        result: PASS; 27 exact matches, zero residuals, Book revision 28 accepted and completed
+  - id: R-31
+    responsibility: Connect later Chapter planning, explicit plan acceptance, and Chapter drafting through the served Beginner path
+    capability: ordinary_coding and native product use
+    status: completed
+    reason: The Chapter N path uses Cartographer host-agent request/response, validates a proposal without canon mutation, accepts through ArtifactStore only after author action, and gates both served and CLI drafting on current accepted upstream source hashes. Acceptance retries verify the historical accepted revision and immutable proposal snapshot, separately from the current canonical outline; stale accepted plans can be replaced through a new proposal and explicit acceptance. Projection rejects an external outline symlink before contextual reads.
+    artifact_refs: [src/auteur/beginner/chapter_planning.py, src/auteur/beginner/server.py, src/auteur/beginner/browser/app.js, tests/test_beginner_chapter_n_planning.py, docs/qualification-evidence/p6-book7-editorial-revision-20261207/journey.json]
+    validation:
+      - command: PYTHONPATH=src python -m pytest -o addopts= -q tests/test_beginner_chapter_n_planning.py tests/test_beginner_chapter_generation_handoff.py tests/test_beginner_workspace_server.py tests/test_beginner_workspace_browser.py tests/test_chapter_generation.py
+        result: PASS; 121 passed, 1 skipped because Windows could not create a file symlink for the projection containment test, 1 existing Pydantic warning, exit code 0; Windows temp-pointer cleanup PermissionError printed after completion
+      - command: Ruff on changed Python source and tests; Node syntax check on Beginner app.js; git diff --check
+        result: PASS
+      - command: Served Chapter N plan, host-agent response, explicit acceptance, Chapter Generation prepare, stale-context server and CLI rejection, acceptance replay after context change, and stale-plan replacement
+        result: PASS through the real server and existing owners; live visual browser interaction not verified
 findings:
   - id: F-1
     statement: Public `auteur impact` subcommands previously returned success without output because the top-level dispatcher never called the existing handler.
@@ -645,10 +669,10 @@ stop:
   reason: The mission remains in progress; C1-C12 have not been jointly reconciled on one exact integrated supported baseline, and C9/M5 remains open.
 next:
   warranted_responsibility: >-
-    C11/P3 - use the retained disposable Book 8/9 Series project and accepted Book 8 history to connect explicit later-Book intent to the existing Series Working Book/Studio path. Verify the next action, exact source currentness, noncanonical working construction, author acceptance boundaries, and fresh-process recovery. Repair only an observed integration gap.
+    Build a wheel from the committed current PR #703 source and exercise the Chapter N plan proposal, explicit acceptance, stale-context guard, and existing Chapter Generation handoff in a fresh isolated install on a disposable copy. Record the exact wheel hash, import path, pip check, and local HTTP/owner outcomes. Then select the next product gap from M1/P2 and P5/M4 evidence.
   blocked_on: []
 persistence: pending
 claim_ceiling: >-
-  One bounded installed Mystery Discovery path reached accepted Story Direction, Identity, whole-story Structure, Outline, Chapter plan, and Scene plan, and a ready Chapter draft handoff. The exact 581c9830 wheel carried all accepted Structure choices into Chapter drafting constraints and recovered them after server restart. This is product integration evidence, not Chapter prose or M1 completion. Separately, disposable Book 7 reached accepted Book revision 2 and informed four accepted Series outcomes with fresh, warning-free continuity. These results advance M1/P2 and P6/C9 but do not establish full M1, C3, M5/C9, M6, joint C1-C12 completion, human usability, full application qualification, or release qualification.
+  Issue #673 is closed at its bounded P1 native-execution evidence ceiling. The disposable 25-Chapter Book 7 now has a provenance-correct accepted Chapter 25 revision, Book revision 28, exact reconciliation with zero residuals, completed reconciliation, and verified local exports. The source-tree Chapter N Beginner handoff passed 121 focused tests and a real served HTTP/owner-path journey, including stale-context blocking and explicit replacement acceptance. These are bounded product-use and integration observations; they do not establish the full M1 support envelope, complete C7/M4 or C9/M5, joint C1-C12 completion, M6, human usability, L3 regression, or release qualification.
 action_authorized_by_receipt: false
 immutable: false

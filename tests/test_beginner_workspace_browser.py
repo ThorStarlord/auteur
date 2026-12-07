@@ -71,6 +71,22 @@ def test_chapter_continuation_uses_the_existing_host_agent_owner_path():
     assert 'data-testid="chapter-agent-handoff"' in js
 
 
+def test_chapter_n_continuation_shows_accepted_context_and_requires_plan_acceptance():
+    js = _read(APP)
+    assert "Accepted story outcomes" in js
+    assert "Accepted prose to carry forward" in js
+    assert "/plan/prepare" in js
+    assert "/plan/accept" in js
+    assert "/generation/prepare" in js
+    assert 'data-next-chapter-action="accept-plan"' in js
+    assert 'planning.outline_ready' in js
+    assert "Accept it to make it the current Chapter plan" in js
+    assert "Accept it to replace the stale current Chapter plan" in js
+    assert "python -m auteur.beginner.chapter_planning --project . --chapter " in js
+    assert "Check for Chapter plan" in js
+    assert 'JSON.stringify(payload.plan, null, 2)' not in js
+
+
 def test_browser_surfaces_explicit_blueprint_seed_before_chapter_work():
     js = _read(APP)
     assert 'available.indexOf("seed-blueprint") >= 0' in js
