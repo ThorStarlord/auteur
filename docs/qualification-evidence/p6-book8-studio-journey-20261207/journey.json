@@ -1,0 +1,305 @@
+{
+  "evidence_type": "disposable_book8_studio_continuation",
+  "recorded_at": "2026-12-07T03:49:53.141142+00:00",
+  "source_identity": {
+    "repository": "ThorStarlord/auteur",
+    "workspace_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206",
+    "common_git_dir": "H:/GithubRepositories/auteur/.git",
+    "branch": "codex/series-book7-20261206",
+    "candidate_commit_sha": "e9200338d31eae54998b2aa639129a8c8ba704c5",
+    "base_main_sha": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pull_request": 703,
+    "pull_request_url": "https://github.com/ThorStarlord/auteur/pull/703",
+    "python": "C:\\Python314\\python.exe",
+    "auteur_import_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py"
+  },
+  "retained_book7_source": {
+    "manifest": "p6-series-book7-continuation-20261206/retained-manifest.json",
+    "source_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+    "manifest_file_count": 168,
+    "manifest_total_bytes": 2691600,
+    "manifest_tree_sha256": "771577ad19dae8cf56618b843dc22236f3c583a8034eff73f822648ae13429ad",
+    "source_file_count": 168,
+    "missing_files": [],
+    "extra_files": [],
+    "file_mismatches": [],
+    "verification": "all 168 manifest entries match by relative path, byte count, and SHA-256"
+  },
+  "disposable_book8_copy": {
+    "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book8-studio-5da84499e805478aaf96f0f0a7bb5acb",
+    "file_count": 184,
+    "added_since_retained_source": 16,
+    "removed_since_retained_source": 0,
+    "changed_since_retained_source": 3,
+    "exact_delta": {
+      "added": [
+        {
+          "path": ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/books/8/current.json",
+          "bytes": 85794,
+          "sha256": "21904c3f94f23b61f09a680bf05c3bfdf7b55ecd58304f0ba4de9de5e67b63ca"
+        },
+        {
+          "path": ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/books/8/latest_request.json",
+          "bytes": 94,
+          "sha256": "a4333c064fed0231cc0311e16d8a022d1667c354a3f7be8a76e8ee310ed284cd"
+        },
+        {
+          "path": ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/books/8/requests/3250105776090ce58a449fd6162c1c9157a86194bba073d296bed5d6ae0d3473/request.json",
+          "bytes": 133154,
+          "sha256": "4fa96def8e81f4f9952e9d2b13bf830c6461a55a587255ad3b153791fc5efb6b"
+        },
+        {
+          "path": ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/books/8/requests/3250105776090ce58a449fd6162c1c9157a86194bba073d296bed5d6ae0d3473/response.json",
+          "bytes": 16494,
+          "sha256": "b4b87292e4dbd4f6a15f6321c35053ea2fafb9630e2c97bbc24cc57523810ca5"
+        },
+        {
+          "path": ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/requests/e8fc228a92c22915fe054e53fdba6393a0a2107ea2fa65c9b28da5a3f02434f5/request.json",
+          "bytes": 68760,
+          "sha256": "7e6fb860a4b3ea80837f7e47e7ea68534344558753068c10a927194819f948e8"
+        },
+        {
+          "path": ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/requests/e8fc228a92c22915fe054e53fdba6393a0a2107ea2fa65c9b28da5a3f02434f5/response.json",
+          "bytes": 12901,
+          "sha256": "a201545590eeb15647c5d3c3544da8f725ce41ecdb14225c6632cc78ca134363"
+        },
+        {
+          "path": ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/requests/e8fc228a92c22915fe054e53fdba6393a0a2107ea2fa65c9b28da5a3f02434f5/review.json",
+          "bytes": 38845,
+          "sha256": "8536ad936dbf19ff8fc0af7621eb213d3fafc857029e91224b03d46e9a0f56c2"
+        },
+        {
+          "path": ".auteur/series/vertical-slice/accepted/book-8-direction.yaml",
+          "bytes": 8363,
+          "sha256": "f292514eb925c11d270f69291c6f4aba205cf8f057ca5e7d9ca8a4467eeb4c5b"
+        },
+        {
+          "path": ".auteur/series/vertical-slice/derived/repeated-book-8-context.yaml",
+          "bytes": 17498,
+          "sha256": "8ce543bdf7874920cb5c46a30873a8b7b3159a7e9fd2acaded8e45e309aec2ae"
+        },
+        {
+          "path": ".auteur/series/vertical-slice/proposals/book-direction/book-8/book-direction-3920a9428ae74835be3f5d936eea0ba6.yaml",
+          "bytes": 8407,
+          "sha256": "775376e390011a49d74b7c3f63e1253a1124e35fc5ae1caa8804410918a690fc"
+        },
+        {
+          "path": ".auteur/series/vertical-slice/proposals/book-direction/book-8/book-direction-63fb612af8d2426e9630abd39fe1fa12.yaml",
+          "bytes": 8407,
+          "sha256": "a6f618aa9ab7240396e9f3d33280d5a8de5bf1443b25308ac44bbc0539eafaba"
+        },
+        {
+          "path": ".auteur/series/vertical-slice/workflow/book-8-planning.yaml",
+          "bytes": 104,
+          "sha256": "e640b4d6ce4c0f214289d902b243816ce512930e98570ae00c4729ab74ff6ee1"
+        },
+        {
+          "path": ".auteur/series/vertical-slice/workflow/book-planning-intent/book-8.yaml",
+          "bytes": 1232,
+          "sha256": "210ea423d60999de0a6aa1d776cf4ce75636e05e0518bb99863dc1cafe92fe9f"
+        },
+        {
+          "path": ".auteur/state/artifacts/book-8-direction.yaml",
+          "bytes": 1098,
+          "sha256": "8c779e1a337b999df83774c0de395c506d46b42ddb39bd9b78479a412fc029b4"
+        },
+        {
+          "path": ".auteur/state/artifacts/revisions/book-8-direction/000001.yaml",
+          "bytes": 1086,
+          "sha256": "f9065a2226b6f73b4b562f09406c0181bb2775c0ce78f2b85fee0db67c3d9d45"
+        },
+        {
+          "path": ".auteur/state/artifacts/revisions/book-8-direction/000002.yaml",
+          "bytes": 1098,
+          "sha256": "8c779e1a337b999df83774c0de395c506d46b42ddb39bd9b78479a412fc029b4"
+        }
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "path": ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/current.json",
+          "before": {
+            "bytes": 13795,
+            "sha256": "61be08bc3fb58dfceec8f40c7144f4e339e13743cf06755410f26d325bd26e40"
+          },
+          "after": {
+            "bytes": 14739,
+            "sha256": "5fa3a25ff1d38817b25cbdf8675d1ff6e30e4a0388d4b79a13a5387026d6476f"
+          }
+        },
+        {
+          "path": ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/latest_request.json",
+          "before": {
+            "bytes": 91,
+            "sha256": "422df7639f25c4450c1262874ae250f597533be6166cb752e4b773f81d97c4c9"
+          },
+          "after": {
+            "bytes": 94,
+            "sha256": "03b3e396e1f3b02e29cc3aba6e92b0d820066ba4b55c59a22f33f6db706e56b7"
+          }
+        },
+        {
+          "path": ".auteur/beginner/studio/canvases/rooms-in-common-series/canvas.json",
+          "before": {
+            "bytes": 4605,
+            "sha256": "5a5a96848a42a9bd8713e36d13d92f2e993aa903da76628b3c4004d7219b1602"
+          },
+          "after": {
+            "bytes": 6536,
+            "sha256": "63a737d04181fb1b48602f20c2dd18bf9713a8ced729d8a00dc7d0ecc07e1bd9"
+          }
+        }
+      ]
+    }
+  },
+  "author_decisions_and_owners": {
+    "authority": "simulated author decisions were entered and accepted only through existing Series owners in a disposable copy",
+    "book8_direction": {
+      "accepted": true,
+      "artifact_id": "book-8-direction",
+      "revision": 2,
+      "content_hash": "sha256:89c94f67a00b56aff0bebca96a04acd6727a51e632913d6b7d8d56cc92d3f020",
+      "accepted_by": "simulated-author/auteur-session",
+      "title": "The Extra Turn"
+    },
+    "series_history_supplied_to_book8": {
+      "authority": "accepted_series_context_not_canon",
+      "planning_book_number": 8,
+      "accepted_fact_count": 16,
+      "accepted_source_count": 13,
+      "accepted_source_artifact_ids": [
+        "book-1-direction",
+        "book-2-direction",
+        "book-3-direction",
+        "book-4-direction",
+        "book-5-direction",
+        "book-6-direction",
+        "book-7-direction",
+        "realization-bundle-rooms-in-common-book-3-open-shift",
+        "realization-bundle-rooms-in-common-book-4-open-square-v2",
+        "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+        "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+        "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+        "series-direction"
+      ],
+      "snapshot_sha256": "71239979a6061345b8b8b7d07851221b2f755e0cee7064fdf5627c2c3d7ae9d5"
+    },
+    "book7_direction_preserved": {
+      "accepted": true,
+      "artifact_id": "book-7-direction",
+      "revision": 1,
+      "content_hash": "sha256:dbd97deee9152560383f1cdd30a4cd1f6fb062c852fd843af99b0c5cfec5ddd1"
+    },
+    "accepted_realization_outcome_books": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "book8_realization_accepted": false
+  },
+  "working_book8": {
+    "cli_command": "python -m auteur.series.working_book_architecture --project <disposable-copy> --canvas rooms-in-common-series book-resume --book 8",
+    "fresh_process_exit_code": 0,
+    "fresh_process_stdout_sha256": "4495d6029f1c96dffdc0cf1b9bdd38401f69b562ba6a91e05d27c8ae2957198b",
+    "authority": "working_noncanonical",
+    "freshness": "ready",
+    "revision": {
+      "number": 0,
+      "lineage": [],
+      "applied_review": null
+    },
+    "request_sha256": "3250105776090ce58a449fd6162c1c9157a86194bba073d296bed5d6ae0d3473",
+    "content_sha256": "0af957321d0dcb994f786bc11ae636d36b745532aaeed14f52a1167e44beea1c",
+    "title": "The Extra Turn",
+    "open_author_decisions": 0,
+    "projection_state": "already_started",
+    "projection_history_sha256": "71239979a6061345b8b8b7d07851221b2f755e0cee7064fdf5627c2c3d7ae9d5",
+    "canvas_revision": 7,
+    "canvas_sha256": "63a737d04181fb1b48602f20c2dd18bf9713a8ced729d8a00dc7d0ecc07e1bd9"
+  },
+  "live_served_studio": {
+    "surface": "actual BeginnerWorkspaceServer served Studio in headless Chromium on 127.0.0.1",
+    "path": "/studio.html?canvas=rooms-in-common-series&atelier",
+    "selected_working_architecture_node": "structure|structure-node:book8_machine_cycle",
+    "studio_open_seconds": 9.497,
+    "series_ready_seconds": 9.555,
+    "folio_showed_book_title": true,
+    "folio_excerpt": "STRUCTURE · ENGINE\n\nBook 8 machine-cycle discrepancy\n\nThe accepted Book 8 Direction selects a washer total one cycle above the wash sign-up. The scheduled tub-clean program advances the same machine counter; the discrepancy does not establish an unrecorded resident wash.\n\nExamine as constellation\nReveal deeper connections · 4\nDEVELOP WITH YOUR CODING AGENT\n\n",
+    "page_errors": [],
+    "request_failures": [],
+    "write_requests": [
+      {
+        "method": "POST",
+        "path": "beginner/studio/canvases"
+      }
+    ],
+    "write_responses": [
+      {
+        "status": 201,
+        "path": "beginner/studio/canvases"
+      }
+    ],
+    "canvas_before": {
+      "revision": 7,
+      "sha256": "63a737d04181fb1b48602f20c2dd18bf9713a8ced729d8a00dc7d0ecc07e1bd9"
+    },
+    "canvas_after": {
+      "revision": 7,
+      "sha256": "63a737d04181fb1b48602f20c2dd18bf9713a8ced729d8a00dc7d0ecc07e1bd9"
+    },
+    "canvas_content_unchanged": true,
+    "note": "Studio create-or-open returned the existing Canvas; selecting the concept sent no further write."
+  },
+  "performance": {
+    "projection_baseline_seconds": 15.866,
+    "baseline_condition": "after reusing ready Book context in planned-book projection, before reusing its accepted-history snapshot inside owner currentness reconstruction",
+    "projection_after_seconds": [
+      6.317,
+      6.504,
+      6.569
+    ],
+    "projection_after_median_seconds": 6.504,
+    "projection_planned_book_states": [
+      "ready",
+      "ready",
+      "already_started",
+      "ready",
+      "already_started"
+    ]
+  },
+  "validation": {
+    "pytest_command": "python -m pytest tests/test_series_working_book_architecture.py tests/test_series_vertical_slice_service.py tests/test_beginner_studio_book_development.py tests/test_beginner_studio_series_context.py tests/test_beginner_studio_atelier_book_browser.py::test_currently_planned_later_book_starts_in_the_studio_and_resumes -q -ra -o addopts=",
+    "pytest_collected_and_passed": 168,
+    "pytest_skipped": 0,
+    "pytest_xfailed": 0,
+    "pytest_xpassed": 0,
+    "pytest_failed": 0,
+    "pytest_errors": 0,
+    "pytest_warnings": 1,
+    "pytest_result": "168 passed, 1 warning in 82.67s; process exit code 0",
+    "warning": "Existing Pydantic StructuredConstraint.schema shadow warning; Windows pytest temp-pointer cleanup PermissionError printed at atexit after exit code 0.",
+    "ruff": "passed for all changed Python files",
+    "git_diff_check": "passed",
+    "regression_level": "focused owner/Studio validation with one served browser integration case; no L3 full regression or release qualification"
+  },
+  "claim_ceiling": {
+    "established": [
+      "accepted Book 7 history remained byte-identical to its retained manifest source",
+      "Book 8 Direction was accepted through the Series owner",
+      "a fresh-process Book 8 resume returned current working_noncanonical revision 0 with current accepted-history fingerprint",
+      "the served Studio displayed the Book 8 working concept on the disposable project",
+      "owner history re-use reduced the measured Series-context projection time"
+    ],
+    "not_established": [
+      "complete Book 8 narrative Identity or whole-story Structure",
+      "Book 8 Chapter/Scene/Expression or local publication",
+      "accepted Book 8 realization or Book outcome",
+      "M5/C9 completion or M6 functional product completeness",
+      "human usability or independent creative effectiveness",
+      "full L3 regression, source qualification, artifact qualification, or release qualification"
+    ]
+  },
+  "next_selected_responsibility": "Carry Book 8 from its accepted Series Direction and current Book 7-derived history into an owner-mediated whole-story Identity and Structure, then use one bounded cross-Book decision through actual later-Book product owners. Keep Book 7 accepted records unchanged and the Book 8 result in the disposable copy."
+}
