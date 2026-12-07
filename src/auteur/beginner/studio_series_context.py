@@ -516,8 +516,15 @@ def _planned_books(root: Path, store: CanvasStore, direction: dict) -> list[dict
                 continue
             path = vertical.book_planning_intent_path(number)
             raw_hash = hashlib.sha256(path.read_bytes()).hexdigest()
-            history = book_accepted_series_history(store, number)
             context = book_develop_context(store, number)
+            current_history = context.get("accepted_series_history")
+            if context.get("state") == "ready" and isinstance(current_history, dict):
+                # A ready context already carries the current owner-derived snapshot and its exact fingerprint.
+                # Project the same status shape without deriving accepted history a second time.
+                history = {**current_history, "state": "current"}
+            else:
+                # Open or already-started Books need the history owner's currentness projection.
+                history = book_accepted_series_history(store, number)
         except Exception as exc:  # noqa: BLE001 - an unreadable planning record cannot open a construction action
             rows.append({"book_number": number, "state": "blocked", "reason": _first_line(exc),
                          "title": book.get("title"), "direction_source": book.get("source")})

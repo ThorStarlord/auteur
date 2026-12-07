@@ -1208,9 +1208,15 @@ class SeriesVerticalSliceService:
         )
 
     def derive_current_state_evidence(
-        self, book_number: int
+        self,
+        book_number: int,
+        *,
+        history: AcceptedHistorySnapshot | None = None,
     ) -> dict[str, CurrentStateEvidence]:
-        history = self.load_repeated_history_for_book(book_number)
+        if history is None:
+            history = self.load_repeated_history_for_book(book_number)
+        elif history.planning_book_number != book_number:
+            raise ValueError("Accepted history snapshot does not match the requested Book")
         evidence: dict[str, CurrentStateEvidence] = {}
         for bundle, realization_ref in zip(
             history.realizations, history.realization_refs, strict=True
@@ -1611,7 +1617,10 @@ class SeriesVerticalSliceService:
         return context
 
     def build_repeated_book_context(
-        self, book_number: int
+        self,
+        book_number: int,
+        *,
+        history: AcceptedHistorySnapshot | None = None,
     ) -> RepeatedBookPlanningContext:
         """Build current repeated continuity in memory without persisting it."""
         planning_entry = self.store.load_planning_entry(book_number)
@@ -1622,7 +1631,10 @@ class SeriesVerticalSliceService:
                 "before repeated continuity can be derived"
             )
 
-        history = self.load_repeated_history_for_book(book_number)
+        if history is None:
+            history = self.load_repeated_history_for_book(book_number)
+        elif history.planning_book_number != book_number:
+            raise ValueError("Accepted history snapshot does not match the requested Book")
         unknown_refs = [
             ref
             for ref in planning_intent.relevance_refs
@@ -1636,11 +1648,16 @@ class SeriesVerticalSliceService:
         context = select_repeated_continuity(
             history,
             planning_intent,
-            self.derive_current_state_evidence(book_number),
+            self.derive_current_state_evidence(book_number, history=history),
         )
         return context
 
-    def repeated_book_context_is_current(self, book_number: int) -> bool:
+    def repeated_book_context_is_current(
+        self,
+        book_number: int,
+        *,
+        history: AcceptedHistorySnapshot | None = None,
+    ) -> bool:
         """Check a saved continuity context against current owner inputs without saving."""
         if self.store.load_planning_entry(book_number) is None:
             return False
@@ -1648,7 +1665,7 @@ class SeriesVerticalSliceService:
         if saved is None:
             return False
         try:
-            expected = self.build_repeated_book_context(book_number)
+            expected = self.build_repeated_book_context(book_number, history=history)
         except ValueError:
             return False
         return saved == expected
