@@ -152,7 +152,7 @@ from .discovery import (
     discovery_basis_fingerprint,
 )
 from .discovery_models import DiscoveryRecommendationStatus
-from .drafting import draft_candidate_chapter
+from .drafting import draft_candidate_chapter, outline_from_accepted_continuation
 from .decision_inventory import structure_inventory_for
 from .dimensions import (
     active_dimensions,
@@ -976,6 +976,131 @@ class BeginnerWorkspaceApplication:
             kind="prepare_draft_handoff",
             transition=lambda session: prepare_draft_handoff_transition(session.continuation),
         )
+
+    def _chapter_generation_inputs(
+        self, session: SessionEnvelope
+    ) -> tuple[int, dict[str, Any], dict[str, Any]]:
+        continuation = session.continuation
+        if (
+            continuation is None
+            or continuation.stale
+            or not continuation.outline_accepted
+            or not continuation.chapter_plan_accepted
+            or not continuation.scene_plans_accepted
+            or continuation.draft_handoff is None
+            or continuation.draft_handoff.status != "ready"
+        ):
+            raise BeginnerWorkspaceError(
+                "accept the Chapter and Scene plans and prepare a current draft handoff first"
+            )
+        handoff = continuation.draft_handoff
+        if handoff.chapter_index != 1:
+            raise BeginnerWorkspaceError("the Beginner continuation currently hands off Chapter 1")
+        if (
+            continuation.chapter_plan is None
+            or continuation.chapter_plan.chapter_index != handoff.chapter_index
+            or continuation.outline_proposal is None
+            or not continuation.outline_proposal.chapters
+            or continuation.outline_proposal.chapters[0].chapter_index != handoff.chapter_index
+        ):
+            raise BeginnerWorkspaceError("accepted Chapter planning does not match the draft handoff")
+        if handoff.source_fingerprint != accepted_milestone_fingerprint(session.accepted_milestones):
+            raise BeginnerWorkspaceError(
+                "Accepted upstream inputs changed after the drafting handoff; review continuation before drafting."
+            )
+        required_inputs = {
+            "story_identity",
+            "whole_story_structure",
+            "outline",
+            "chapter_plan",
+            "scene_plan",
+        }
+        if not required_inputs.issubset(handoff.accepted_inputs):
+            raise BeginnerWorkspaceError("the draft handoff is missing accepted Chapter planning inputs")
+        milestone_ids = {reference.milestone_id for reference in session.accepted_milestones}
+        if not {"story_identity", "whole_story_structure"}.issubset(milestone_ids):
+            raise BeginnerWorkspaceError(
+                "accepted Story Identity and whole-story Structure are required before Chapter drafting"
+            )
+        try:
+            outline = outline_from_accepted_continuation(continuation)
+        except ValueError as exc:
+            raise BeginnerWorkspaceError(str(exc)) from exc
+        source = {
+            "kind": "beginner_accepted_continuation",
+            "workspace_id": self.workspace_id,
+            "handoff_source_fingerprint": handoff.source_fingerprint,
+            "continuation_fingerprint": accepted_milestone_fingerprint(
+                [
+                    self.workspace_id,
+                    handoff.source_fingerprint,
+                    continuation.model_dump(mode="json"),
+                ]
+            ),
+            "accepted_inputs": list(handoff.accepted_inputs),
+            "accepted_milestones": [
+                reference.model_dump(mode="json")
+                for reference in session.accepted_milestones
+            ],
+        }
+        return handoff.chapter_index, outline, source
+
+    def prepare_host_agent_chapter_generation(
+        self, *, expected_session_version: int, command_id: str
+    ) -> Any:
+        """Prepare the existing Chapter owner's request from accepted continuation state."""
+        session = self.session_store.load()
+        self._check_version(session, expected_session_version)
+        chapter_index, outline, source = self._chapter_generation_inputs(session)
+        from .chapter_generation import prepare_chapter_generation
+
+        try:
+            return prepare_chapter_generation(
+                self.session_store.workspace_root,
+                chapter_index,
+                command_id=command_id,
+                planning_outline=outline,
+                planning_source=source,
+                allow_empty_initial_bible=True,
+            )
+        except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+            raise BeginnerWorkspaceError(str(exc)) from exc
+
+    def complete_host_agent_chapter_generation(
+        self,
+        *,
+        expected_session_version: int,
+        command_id: str,
+        response_payload: dict[str, Any],
+    ) -> Any:
+        """Submit the actual Chapter owner's response against current accepted planning."""
+        session = self.session_store.load()
+        self._check_version(session, expected_session_version)
+        from .chapter_generation import (
+            complete_chapter_generation,
+            replay_completed_chapter_generation,
+        )
+
+        try:
+            replay = replay_completed_chapter_generation(
+                self.session_store.workspace_root,
+                1,
+                command_id=command_id,
+                response_payload=response_payload,
+            )
+            if replay is not None:
+                return replay
+            chapter_index, outline, source = self._chapter_generation_inputs(session)
+            return complete_chapter_generation(
+                self.session_store.workspace_root,
+                chapter_index,
+                command_id=command_id,
+                response_payload=response_payload,
+                planning_outline=outline,
+                planning_source=source,
+            )
+        except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+            raise BeginnerWorkspaceError(str(exc)) from exc
 
     def draft_chapter_one(self, *, expected_session_version: int, command_id: str) -> WorkspaceProjection:
         """Generate one reviewable Chapter 1 candidate without accepting it."""
