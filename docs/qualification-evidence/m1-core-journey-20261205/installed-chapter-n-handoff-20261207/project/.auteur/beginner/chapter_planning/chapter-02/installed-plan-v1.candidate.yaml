@@ -1,0 +1,42 @@
+scope: chapter
+chapter_index: 2
+chapter_summary: Mara tests what the ledger can establish in Chapter 2.
+scenes:
+- scene_id: scene-02-01
+  pov_character: Mara
+  location: null
+  summary: Compare the copied mark with the fixed datum.
+  key_events:
+  - The references do not align.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: null
+  emotional_tone: concern
+- scene_id: scene-02-02
+  pov_character: Mara
+  location: null
+  summary: Record the uncertainty and ask for a controlled test.
+  key_events:
+  - The next step is a test, not an accusation.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: null
+  emotional_tone: resolve
+arc_pushes:
+- Evidence is useful only when its reference is known.
+contract_compliance: []
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 4
+thematic_reinforcement: A record should name what it proves and what it leaves open.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: installed-plan-v1
+  request_id: chapter-02-plan-installed-plan-v1:3aafed22eb001244
+  request_sha256: 3aafed22eb001244661ed8a638534d3b9b263f009e3bc13d0e12c9854c54f93c
+  source_fingerprint: 1dc3a8a76a8b0d7c6e35e88c8a088d365b078ec62e5cb7c85fc0f279722a8c67
+  accepted_chapter_refs:
+  - chapters/01/expression/chapter_v001.md
+  accepted_expression_refs:
+  - chapters/01/expression/chapter_v001.md

@@ -1,0 +1,35 @@
+artifact_id: chapter_01:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: replaced
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_01
+  revision: 1
+  content_hash: sha256:23999945f2ac7f046f6fd1728246864ae14e8817639d9c0a55f8b6b19b857aed
+source_scenes:
+- scene_id: scene_01_01
+  expression_candidate_id: scene_01_01:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:b32f5fcca1016d0e15cf6407914b07bf948e3a5063ea3fa6e303898accd6016f
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:a7dcb9d7611feb996eef0ced5a3bbad074d15b7443d2b2ff79fb242e448d163d
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- scene_01_01
+section_map:
+- section_id: scene_01_01
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:a31e4f564aef12f607b3ebcac4d0c7dd1628059f1cdee169bf27bcf9a2791bd9
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-07T15:40:49.391216+00:00'
+accepted_by: simulated-author

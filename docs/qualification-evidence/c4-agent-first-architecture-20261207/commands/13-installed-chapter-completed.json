@@ -1,0 +1,18 @@
+{
+  "source": {
+    "installed_import": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+    "request_sha256": "c2668621787d5b9ac0e549036df05cc3eb8ca00505aed80ff2229f89e8773224",
+    "request_role": "chapter_generation",
+    "response_envelope_sha256": "300c90dc109125d692844a81aecf09694f0ea622414d7b874ce64eb2c46965ae"
+  },
+  "result": {
+    "status": "working",
+    "chapter_index": 1,
+    "draft_version": 1,
+    "draft_path": "chapters/01/draft_v1.md",
+    "draft_sha256": "e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01",
+    "word_count": 2900,
+    "accepted": false,
+    "final_md_created": false
+  }
+}

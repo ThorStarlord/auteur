@@ -1,0 +1,47 @@
+{
+  "installed_import": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+  "review": {
+    "http_status": 200,
+    "chapter_index": 2,
+    "source_draft": "draft_v1.md",
+    "production_status": "candidate_draft",
+    "accepted": false,
+    "review_available": false,
+    "review_error": "review artifact missing for draft_v1",
+    "blocking_findings": [],
+    "warnings": [],
+    "plan_alignment": {
+      "status": "unobservable",
+      "planned_scene_count": 2,
+      "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+    },
+    "creative_discoveries": [
+      {
+        "kind": "place",
+        "classification": "additive_discovery",
+        "label": "Possible new place",
+        "value": "far side of the harbor",
+        "confidence": "heuristic"
+      },
+      {
+        "kind": "place",
+        "classification": "additive_discovery",
+        "label": "Possible new place",
+        "value": "table in the chart room",
+        "confidence": "heuristic"
+      }
+    ],
+    "revision_options": [
+      "keep_and_reconcile",
+      "accept_deliberate_divergence",
+      "revise"
+    ],
+    "reconciliation_available": true
+  },
+  "outcome": {
+    "http_status": 422,
+    "projection": {
+      "error": "accepted chapter not found: H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\c4-agent-first-architecture-20261207\\project-chapter-continuation\\chapters\\2\\final.md"
+    }
+  }
+}

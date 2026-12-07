@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Scripts\\python.exe",
+    "-m",
+    "auteur.cli",
+    "status",
+    "--project",
+    ".",
+    "--json"
+  ],
+  "cwd": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-discovery-chapter-continuation-20261207\\project",
+  "returncode": 0,
+  "stdout": "{\n  \"project\": \".\",\n  \"gathered_at\": \"2026-12-07T16:26:53.666949+00:00\",\n  \"identity\": {\n    \"status\": \"present\",\n    \"genre\": \"mystery\",\n    \"mode\": \"other\",\n    \"medium\": \"novel\",\n    \"title\": \"The outward reckoning\"\n  },\n  \"blueprint\": {\n    \"status\": \"missing\"\n  },\n  \"structure_diagnostics\": null,\n  \"scenes\": {},\n  \"stages\": {\n    \"identity\": {\n      \"complete\": true,\n      \"detail\": \"The outward reckoning\"\n    },\n    \"structure\": {\n      \"complete\": false,\n      \"detail\": \"not diagnosed\"\n    },\n    \"realization\": {\n      \"complete\": false,\n      \"detail\": \"no scenes\"\n    },\n    \"drafting\": {\n      \"complete\": false,\n      \"detail\": \"no drafts\"\n    },\n    \"reasoning\": {\n      \"complete\": false,\n      \"detail\": \"not started\"\n    },\n    \"reconciliation\": {\n      \"complete\": false,\n      \"detail\": \"not_started\"\n    },\n    \"acceptance\": {\n      \"complete\": false,\n      \"detail\": \"0 acceptances\"\n    },\n    \"assembly\": {\n      \"complete\": false,\n      \"detail\": \"missing\"\n    },\n    \"publishing\": {\n      \"complete\": false,\n      \"detail\": \"not published\"\n    }\n  },\n  \"current_stage\": \"structure\",\n  \"chapters\": null,\n  \"book\": {\n    \"expression\": \"missing\",\n    \"manuscript\": \"missing\",\n    \"acceptances\": 0,\n    \"completions\": 0,\n    \"latest_acceptance\": null,\n    \"latest_completion\": null,\n    \"accepted\": false,\n    \"proposal\": null,\n    \"publication\": {\n      \"status\": \"not_published\",\n      \"formats\": [],\n      \"created_at\": null\n    }\n  },\n  \"series\": null,\n  \"reconciliation\": {\n    \"status\": \"not_started\",\n    \"inspection\": null,\n    \"publication\": null,\n    \"acceptance\": null,\n    \"completion\": null\n  },\n  \"lifecycle\": {},\n  \"commitment\": {},\n  \"stale\": [],\n  \"blocks\": [\n    {\n      \"artifact\": \"blueprint\",\n      \"severity\": \"blocking\",\n      \"message\": \"no blueprint.yaml found\"\n    }\n  ],\n  \"suggested_command\": \"auteur blueprint seed story_identity.yaml --output blueprint.yaml\"\n}\n",
+  "stderr": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n"
+}

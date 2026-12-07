@@ -1,0 +1,31 @@
+artifact_id: chapter_02
+artifact_type: chapter_outline
+schema_version: 1
+revision: 2
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:dd0ba657f06670837e507ea2f4a0c5c7bc9b86a3fc4b4e79fe28c23d77abf2da
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_02
+  projected_hash: sha256:5f728795d3d280251f6fb8936f478b09aa6bc15231b223c153caca736338b687
+  full_content_hash: sha256:c0cb8925d2d76cefeb27492c02d47865ab61b213d67d73169206c3761d7faed2
+  fields:
+  - chapters.chapter_02
+  revision: null
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-07T15:43:02.179400+00:00'
+accepted_by: author
+rationale: Explicitly accepted Chapter planning proposal installed-plan-v2 (command
+  installed-accept-v2).

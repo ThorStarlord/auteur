@@ -1,0 +1,30 @@
+{
+  "installed_import": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+  "acceptance": {
+    "http_status": 200,
+    "result": {
+      "chapter_index": 2,
+      "command_id": "simulated-author-accept-c4-chapter2-plan",
+      "status": "accepted",
+      "accepted_snapshot_path": ".auteur/beginner/chapter_planning/chapter-02/c4-chapter2-after-accepted-chapter1.candidate.yaml",
+      "canonical_outline_path": "chapters/02/outline.yaml",
+      "content_hash": "51858b26b030c207405893f0b4dbdd4f21515409b7b32b9930a291ac623c8eeb"
+    }
+  },
+  "projection": {
+    "http_status": 200,
+    "outline_ready": true,
+    "outline_source_current": true,
+    "outline_status": "accepted",
+    "outline_freshness": "fresh",
+    "accepted_prior_chapter_refs": [
+      "chapters/01/final.md"
+    ]
+  },
+  "outline": {
+    "candidate_sha256": "51858b26b030c207405893f0b4dbdd4f21515409b7b32b9930a291ac623c8eeb",
+    "canonical_path": "chapters/02/outline.yaml",
+    "canonical_sha256": "51858b26b030c207405893f0b4dbdd4f21515409b7b32b9930a291ac623c8eeb",
+    "accepted": true
+  }
+}

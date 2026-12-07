@@ -1,0 +1,28 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "Turn the premise into an active problem: Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01"
+    },
+    {
+      "chapter_index": 2,
+      "summary": "Lysa receives an independent reading before the ferry's next bell. It gives her a new observation but cannot distinguish deliberate alteration, a dangerous choice, or a mistaken record. She commits to tracing how the chart and ledger were made and compared before naming a cause or a culprit.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:c13cd62eb76ff67c3f527ac7a92720f18e886a14b0b108ecfacdc20aa33316fa"
+    }
+  ],
+  "realized_tension": [
+    null,
+    6
+  ]
+}

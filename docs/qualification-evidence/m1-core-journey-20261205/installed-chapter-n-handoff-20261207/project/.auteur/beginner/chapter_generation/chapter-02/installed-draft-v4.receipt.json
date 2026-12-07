@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "command_id": "installed-draft-v4",
+  "chapter_index": 2,
+  "candidate_id": "chapter-02-installed-draft-v4",
+  "source_fingerprint": "11d1510c28e069912d8a380fa67943441aba3c53a4635ab62fb63b2aac1d6571",
+  "request_id": "chapter-02-installed-draft-v4:128c1bd617f6819d",
+  "request_sha256": "128c1bd617f6819d250390092ee18971e6ac0100559cb0fc4ddbc263efbc8219",
+  "artistic_goal": "For this disposable exercise, write a compact Chapter of about 900 words in exactly the two accepted scene movements. Preserve the mismatch, record the uncertainty, and ask for a controlled test without accusation. Do not add characters, new plot events, or resolve the cause. Use standard prose without Scene headings.",
+  "draft_version": 2,
+  "candidate_sha256": "971c53dcb9e0f3f70056e663d47e894aa26dccb88ed720bf3938a96011ea75be",
+  "response_sha256": "05a4ed66a532490d171e12e7a1b11e454aa34433d06eb1f528bcd788da1e1d76",
+  "response_file": "installed-draft-v4.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

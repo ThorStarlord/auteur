@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Scripts\\python.exe",
+    "-m",
+    "auteur.cli",
+    "blueprint",
+    "seed",
+    "story_identity.yaml",
+    "--output",
+    "blueprint.yaml"
+  ],
+  "cwd": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-discovery-chapter-continuation-20261207\\project",
+  "returncode": 0,
+  "stdout": "Success: compiled identity story_identity.yaml to blueprint blueprint.yaml\n",
+  "stderr": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n"
+}

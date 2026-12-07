@@ -1,0 +1,38 @@
+{
+  "responsibility": "Connect the installed Beginner workflow projection to the existing Chapter Generation owner",
+  "source": {
+    "commit": "475e40afbbe6bbad4f3250e3b32459dcf0febb39",
+    "wheel": "auteur-1.0.0-py3-none-any.whl",
+    "wheel_sha256": "a70146720255558c5f72186ae16197161685b902c3202ae5ec00fda2583c1976",
+    "python": "3.12.8",
+    "import_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+    "pip_check": "clean"
+  },
+  "project": {
+    "disposable_copy": "project/",
+    "workspace_id": "workspace-installed-structure",
+    "session_version": 20,
+    "accepted_milestones": ["story_direction", "story_identity", "whole_story_structure"]
+  },
+  "observations": {
+    "status": "chapter_draft_ready",
+    "workflow_stage": "drafting",
+    "workflow_action": "Prepare Chapter 1 from accepted Beginner plans",
+    "authority": "candidate_generation",
+    "auto_executable": false,
+    "chapter_owner_command_exit_code": 0,
+    "chapter_request_role": "chapter_generation",
+    "chapter_request_sha256": "5d9986fc328274ce118b85bcbca3864113251974aa6b0473cecdbad3888b3ed9",
+    "identity_sha256_before_after": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1",
+    "blueprint_sha256_before_after": "7d99f64ca6381c6d8794786ff2f32eefdf8ac6affa406a04e6adb187023a143d",
+    "workspace_session_sha256_before_after": "0409d2495592b173f819df9c2067abb273a5ec7d92ec7ec06f8ae12eb55de9cd",
+    "final_chapter_expression_created": false,
+    "chapter_response_or_acceptance_created": false
+  },
+  "evidence": {
+    "harness": "harness/verify_installed_workflow_projection.py",
+    "command_result": "commands/12-installed-workflow-projection.json",
+    "preparation": "commands/11-workspace-projection-after-blueprint.json"
+  },
+  "claim_ceiling": "A real installed Chapter handoff was prepared through the existing owner and agrees with status/workflow at this source. No Chapter prose, acceptance, complete Book, human usability, full M1 support-envelope, M4/M6, L3, or release qualification is established."
+}

@@ -1,0 +1,30 @@
+{
+  "installed_auteur": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+  "python": "3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]",
+  "workspace_id": "workspace-installed-structure",
+  "revision_id": "simulated-author-dangerous-choice",
+  "session_version_before": 20,
+  "session_version_after_prepare": 22,
+  "accepted_milestones_before": [
+    "whole_story_structure",
+    "story_identity",
+    "story_direction"
+  ],
+  "accepted_milestones_after": [
+    "whole_story_structure",
+    "story_identity",
+    "story_direction"
+  ],
+  "revision_active": "simulated-author-dangerous-choice",
+  "candidate_core_answer": "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.\n\nThe pressure must be answered in the world, not only inside the protagonist.",
+  "candidate_engine": {
+    "want": "Change the situation that is closing in.",
+    "resistance": "The world pushes back harder with every move.",
+    "conflict": "The cost of acting against the cost of doing nothing.",
+    "stakes": "The protagonist's place in the world they are trying to change.",
+    "change": "The protagonist acts and accepts the consequences in the open."
+  },
+  "mapping_preview_ready": true,
+  "mapping_preview_blockers": [],
+  "canonical_identity_unchanged_during_proposal": true
+}

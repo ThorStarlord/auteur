@@ -1,0 +1,19 @@
+{
+  "installed_import": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+  "accepted_plan": {
+    "outline_path": "chapters/02/outline.yaml",
+    "outline_sha256": "51858b26b030c207405893f0b4dbdd4f21515409b7b32b9930a291ac623c8eeb",
+    "source_fingerprint": "865f643d0062411a7dcbbb3127af8a2f0648e9057ffba6d7d8516c6d520e4faf"
+  },
+  "request": {
+    "http_status": 202,
+    "request_role": "chapter_generation",
+    "request_id": "chapter-02-c4-chapter2-draft-after-accepted-plan:50bab5f5ad0d4397",
+    "request_sha256": "50bab5f5ad0d4397ae46fbc08fb6fe02405bfbed6f09934099e674a18e23bc87",
+    "source_fingerprint": "aabb2cac3599c1013ecdef9e780a880342e8d9832a9526149562d4bd2b5b4958",
+    "request_path": ".auteur/beginner/chapter_generation/chapter-02/c4-chapter2-draft-after-accepted-plan.request.json",
+    "contains_accepted_chapter2_outline": true,
+    "contains_accepted_chapter1_expression": true,
+    "accepted_chapter1_expression_sha256": "e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01"
+  }
+}

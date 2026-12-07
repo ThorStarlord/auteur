@@ -1,0 +1,22 @@
+{
+  "installed_import": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+  "request": {
+    "role": "chapter_planning",
+    "request_id": "chapter-02-plan-c4-chapter2-after-accepted-chapter1:fe6e3d41ec7e9119",
+    "request_sha256": "fe6e3d41ec7e911980bdf6b980ef1b453fc69fd27ed021813bf9f1ddc4e75c19",
+    "source_fingerprint": "865f643d0062411a7dcbbb3127af8a2f0648e9057ffba6d7d8516c6d520e4faf"
+  },
+  "response": {
+    "response_sha256": "8025b6428ae14b542fd166f29d13c1526a798524aa621c2934093076233a1478",
+    "agent_envelope_sha256": "fec398851bea4feb78dcc3a4ac5d6a29322a4c960663caddfefd860997a93b7e"
+  },
+  "proposal": {
+    "status": "proposed",
+    "candidate_id": "c4-chapter2-after-accepted-chapter1",
+    "candidate_path": ".auteur/beginner/chapter_planning/chapter-02/c4-chapter2-after-accepted-chapter1.candidate.yaml",
+    "candidate_sha256": "51858b26b030c207405893f0b4dbdd4f21515409b7b32b9930a291ac623c8eeb",
+    "chapter_summary": "Lysa receives an independent reading before the ferry's next bell. It gives her a new observation but cannot distinguish deliberate alteration, a dangerous choice, or a mistaken record. She commits to tracing how the chart and ledger were made and compared before naming a cause or a culprit.",
+    "canonical_outline_created": false,
+    "accepted": false
+  }
+}

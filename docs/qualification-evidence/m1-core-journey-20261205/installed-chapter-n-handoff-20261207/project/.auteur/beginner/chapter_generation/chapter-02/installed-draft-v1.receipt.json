@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "command_id": "installed-draft-v1",
+  "chapter_index": 2,
+  "candidate_id": "chapter-02-installed-draft-v1",
+  "source_fingerprint": "18feec3aa352458657eafa767050cb768ca40b93b5798f9c12035416adaccf2e",
+  "request_id": "chapter-02-installed-draft-v1:3a8d010c8a27512a",
+  "request_sha256": "3a8d010c8a27512acf008f05c9655410b6850937b5afd3663576de5fcb914789",
+  "draft_version": 1,
+  "candidate_sha256": "0ddfdc1bf025ac950113a74dba618120b025d5fd3ecc8dcd7a65a50e90f4e585",
+  "response_sha256": "9ce8be550d945e40b11cd9c27dcc9bc77736faf3daf269e367d8b03315e72141",
+  "response_file": "installed-draft-v1.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

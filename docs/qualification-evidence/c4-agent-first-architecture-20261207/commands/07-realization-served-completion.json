@@ -1,0 +1,19 @@
+{
+  "status": 200,
+  "installed_auteur": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+  "python": "3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]",
+  "request_sha256": "be0a014fc2a8243635975e8b5078be00ddc6cbe33c8a802d802e5382890fe4d5",
+  "response_envelope_sha256": "c239c8a9dd5b88af5f76286600eb31b1e03651addf0a57d205b6b3f780b08014",
+  "candidate_sha256": "225eff5b7296840ae1643ec4f19d04a7e2d9744b0194da2abb728bb2f5e4dc5b",
+  "candidate_request_sha256": "be0a014fc2a8243635975e8b5078be00ddc6cbe33c8a802d802e5382890fe4d5",
+  "candidate_architecture_request_sha256": "0698fd1fb341666c0dce6e366ad56e0630c5a33a879aa9dc2e6a99e929bb4aa6",
+  "element_count": 8,
+  "link_count": 5,
+  "all_elements_source_linked": true,
+  "focused_nodes_covered": true,
+  "proposal_authority": "noncanonical_working_story_realization",
+  "accepted_identity_sha256": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1",
+  "accepted_blueprint_sha256": "7d99f64ca6381c6d8794786ff2f32eefdf8ac6affa406a04e6adb187023a143d",
+  "nonstudio_project_sha256_before": "5eb63c072529c176bb298c4a3248d9d49caeb2513b3f78c3d05ca6c0217fa882",
+  "nonstudio_project_sha256_after": "5eb63c072529c176bb298c4a3248d9d49caeb2513b3f78c3d05ca6c0217fa882"
+}

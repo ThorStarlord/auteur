@@ -3,7 +3,7 @@ schema_version: 1
 session_ref: 2026-12-06-auteur-m6-convergence
 state: in_progress
 created_at: "2026-12-06T13:14:15Z"
-updated_at: "2026-12-07T15:34:34Z"
+updated_at: "2026-12-07T18:40:39Z"
 target_repository: ThorStarlord/auteur
 source_identity:
   start_ref: 005e8edc132a70408d1cb81759a9ca1e3c50072a
@@ -617,6 +617,77 @@ responsibilities:
         result: PASS
       - command: Served Chapter N plan, host-agent response, explicit acceptance, Chapter Generation prepare, stale-context server and CLI rejection, acceptance replay after context change, and stale-plan replacement
         result: PASS through the real server and existing owners; live visual browser interaction not verified
+  - id: R-32
+    responsibility: Connect Beginner's current Chapter handoff to the existing status and workflow entry points
+    capability: ordinary_coding
+    status: completed
+    reason: A persisted single Beginner workspace with accepted Identity, whole-story Structure, and fresh Chapter plans now projects an explicit non-auto-executable Chapter Generation command through status and workflow. Multiple workspaces remain ambiguous rather than receiving a guessed command.
+    artifact_refs: [src/auteur/status.py, src/auteur/workflow/rules.py, tests/test_beginner_chapter_generation_handoff.py, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-chapter-continuation-20261207/journey.json]
+    validation:
+      - command: Focused status, workflow, and Beginner handoff pytest slice
+        result: PASS; 90 passed, exit code 0; Windows temp-pointer cleanup PermissionError printed after completion
+      - command: Ruff on changed source and test files; git diff --check
+        result: PASS
+      - command: Exact-head isolated wheel installed into Python 3.12.8 and pip check
+        result: PASS; wheel SHA-256 a70146720255558c5f72186ae16197161685b902c3202ae5ec00fda2583c1976; import resolved to site-packages; pip check clean
+  - id: R-33
+    responsibility: Exercise the installed status/workflow Chapter handoff through the existing Chapter Generation owner
+    capability: native product use
+    status: completed
+    reason: The exact installed wheel agreed with status/workflow projection, prepared a real Chapter request through the existing owner, and kept accepted Identity, Blueprint, and Beginner session hashes unchanged. The candidate remains pending with no response or prose.
+    artifact_refs: [docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-chapter-continuation-20261207/journey.json, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-chapter-continuation-20261207/commands/12-installed-workflow-projection.json]
+    validation:
+      - command: Installed status and workflow next on the disposable accepted workspace
+        result: PASS; both expose the same non-auto-executable Chapter 1 owner command
+      - command: Installed Chapter Generation owner command
+        result: PASS; request role chapter_generation, exit 0, request SHA 5d9986fc328274ce118b85bcbca3864113251974aa6b0473cecdbad3888b3ed9
+      - command: Before/after accepted-source and session fingerprint comparison
+        result: PASS; Identity, Blueprint, and workspace session hashes are byte-identical; no final Chapter Expression exists
+  - id: R-34
+    responsibility: Exercise the installed agent-first Story Vision to whole-story Architecture revision and Story Realization handoff
+    capability: native product use
+    status: completed
+    reason: One working Story Vision with no prebuilt graph produced a source-bound full working Architecture. A natural-language revision was staged, reviewed, explicitly applied only to working Architecture, and reopened; the separate Realization owner admitted concrete alternatives linked to the selected engine components. Accepted Identity, Blueprint, and all non-Studio project files stayed byte-identical.
+    artifact_refs: [docs/qualification-evidence/c4-agent-first-architecture-20261207/journey.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/01-initial-architecture-and-revision-request.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/03-revision-applied.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/05-fresh-process-reopen.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/07-realization-served-completion.json]
+    validation:
+      - command: Installed Architecture host-agent request/response and natural-language revision over served HTTP
+        result: PASS; initial 12 nodes/12 links/5 phases; applied 12 nodes/13 links/5 phases; fresh Python process and server recovered the applied candidate
+      - command: Installed Story Realization request/response over served HTTP
+        result: PASS; request be0a014fc2a8243635975e8b5078be00ddc6cbe33c8a802d802e5382890fe4d5; 8 source-linked elements and 5 links; both focused engine nodes covered; response accepted as noncanonical working material
+      - command: Canonical and non-Studio project fingerprint comparison
+        result: PASS; accepted Identity, Blueprint, and non-Studio project tree unchanged
+      - command: Human visual-browser walkthrough, independent creative assessment, and complete Book construction
+        result: NOT PERFORMED; remains outside this journey's claim ceiling
+  - id: R-35
+    responsibility: Exercise installed Chapter 1 and Chapter 2 planning, drafting, and acceptance with prior accepted prose in context
+    capability: native product use
+    status: completed
+    reason: On a disposable Mystery continuation, the actual Chapter Generation and Chapter Planning owners produced and accepted two Chapters. The full accepted Chapter 1 text reached Chapter 2 planning and drafting. Explicit keep-and-reconcile acceptance preserved the unresolved causal alternatives and left accepted Identity and Blueprint unchanged.
+    artifact_refs: [docs/qualification-evidence/c4-agent-first-architecture-20261207/journey.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/13-installed-chapter-completed.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/15-installed-chapter-accepted-and-reconciled.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/16-installed-chapter2-request-prepared.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/18-installed-chapter2-plan-accepted.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/20-installed-chapter2-draft-completed.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/21-installed-chapter2-accepted-and-reconciled.json]
+    validation:
+      - command: Installed Beginner Chapter Generation completion and explicit acceptance for Chapters 1 and 2
+        result: PASS through actual owners; Chapter 1 2,900 words and Chapter 2 2,935 words; both accepted final hashes match their Working drafts
+      - command: Installed Chapter 2 planning with accepted Chapter 1 text
+        result: PASS; full accepted prose present in the planning request and later drafting request; accepted two-Scene plan preserves all three unresolved causal alternatives
+      - command: Chapter review projection before acceptance
+        result: INCOMPLETE; review artifact missing for both drafts and Scene alignment unobservable without explicit Scene headings; simulated author made the explicit keep-and-reconcile decision through the existing acceptance route
+      - command: Accepted Identity and Blueprint comparison
+        result: PASS; both hashes unchanged
+  - id: R-36
+    responsibility: Suppress the Beginner Chapter 1 generation handoff after its prose is accepted
+    capability: ordinary_coding
+    status: completed
+    reason: The prior installed wheel still reported chapter_draft_ready and suggested Chapter 1 preparation after the existing acceptance owner wrote final.md. The status projection now recognizes accepted Chapter 1 prose and omits the stale command.
+    artifact_refs: [src/auteur/status.py, tests/test_beginner_chapter_generation_handoff.py, docs/qualification-evidence/m1-core-journey-20261205/installed-status-after-acceptance-20261207/journey.json, docs/qualification-evidence/m1-core-journey-20261205/installed-status-after-acceptance-20261207/commands/05-build-install-validation.json]
+    validation:
+      - command: Focused status, workflow, Beginner handoff, and status publication pytest slice
+        result: PASS, exit code 0; Windows pytest temp-pointer PermissionError printed during atexit cleanup after completion
+      - command: Ruff and git diff --check
+        result: PASS; Ruff clean; diff check clean with receipt CRLF normalization warning
+      - command: Build and install wheel from source commit ac32d04dbe8c1d981815d91652b9f7ab5768b558
+        result: PASS; wheel SHA-256 344d7d703ee50d15b596695ad3d69f53198404019d3ed0065046e72ed6b71a11; built using Python 3.14.3/hatchling 1.31.0 and installed under Python 3.12.8; import resolved to site-packages; pip check clean
+      - command: Compare status/workflow through the prior installed wheel and new exact-source wheel on the same accepted disposable project
+        result: PASS; old wheel showed chapter_draft_ready and a Chapter 1 command; new wheel showed chapter_accepted and null suggested_command; workflow action list stayed the same
 findings:
   - id: F-1
     statement: Public `auteur impact` subcommands previously returned success without output because the top-level dispatcher never called the existing handler.
@@ -663,16 +734,36 @@ findings:
     epistemic_status: OBSERVED
     evidence_refs: [src/auteur/beginner/continuation_workflow.py, tests/test_beginner_workspace_server.py, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-guidance-20261207/journey.json, docs/qualification-evidence/m1-core-journey-20261205/installed-structure-handoff-20261207/journey.json]
     disposition: resolved
+  - id: F-10
+    statement: Scene alignment inference treated unheaded prose as if sentence-position alignment were reliable, so ambiguity could be misrepresented as a scene match.
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/beginner/post_draft.py, tests/test_beginner_post_draft.py, "commit:8a8e3b92"]
+    disposition: resolved
+  - id: F-11
+    statement: When accepted Story Identity was absent, the status suggestion did not route the author back to Story Discovery before downstream structure work.
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/status.py, tests/test_status_publication_projection.py, "commit:ff9291e5"]
+    disposition: resolved
+  - id: F-12
+    statement: Installed `status` and `workflow next` omitted the ready Beginner-to-Chapter Generation owner handoff even when one workspace had fresh accepted Identity, whole-story Structure, and Chapter plans.
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/status.py, src/auteur/workflow/rules.py, tests/test_beginner_chapter_generation_handoff.py, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-chapter-continuation-20261207/journey.json]
+    disposition: resolved
+  - id: F-13
+    statement: After an accepted Beginner Chapter 1 had created final.md, installed status still projected chapter_draft_ready and repeated its Chapter Generation command.
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/status.py, tests/test_beginner_chapter_generation_handoff.py, docs/qualification-evidence/m1-core-journey-20261205/installed-status-after-acceptance-20261207/journey.json]
+    disposition: resolved
 open_questions: []
 stop:
   disposition: IN_PROGRESS
   reason: The mission remains in progress; C1-C12 have not been jointly reconciled on one exact integrated supported baseline, and C9/M5 remains open.
 next:
   warranted_responsibility: >-
-    Build a wheel from the committed current PR #703 source and exercise the Chapter N plan proposal, explicit acceptance, stale-context guard, and existing Chapter Generation handoff in a fresh isolated install on a disposable copy. Record the exact wheel hash, import path, pip check, and local HTTP/owner outcomes. Then select the next product gap from M1/P2 and P5/M4 evidence.
+    On the disposable Mystery project, continue from the two explicitly accepted Chapters by using the existing Chapter Structure, Scene Realization, Scene Expression, Chapter Expression, and Book Expression owners to establish the smallest coherent accepted Book candidate. Preserve the three unresolved causal readings and keep every Layer 1/2/3 acceptance through its existing owner. Investigate the missing post-draft review artifact at its lowest owning boundary if it prevents meaningful review or revision.
   blocked_on: []
 persistence: pending
 claim_ceiling: >-
-  Issue #673 is closed at its bounded P1 native-execution evidence ceiling. The disposable 25-Chapter Book 7 now has a provenance-correct accepted Chapter 25 revision, Book revision 28, exact reconciliation with zero residuals, completed reconciliation, and verified local exports. The source-tree Chapter N Beginner handoff passed 121 focused tests and a real served HTTP/owner-path journey, including stale-context blocking and explicit replacement acceptance. These are bounded product-use and integration observations; they do not establish the full M1 support envelope, complete C7/M4 or C9/M5, joint C1-C12 completion, M6, human usability, L3 regression, or release qualification.
+  Issue #673 is closed at its bounded P1 native-execution evidence ceiling. The disposable 25-Chapter Book 7 now has a provenance-correct accepted Chapter 25 revision, Book revision 28, exact reconciliation with zero residuals, completed reconciliation, and verified local exports. The current branch has an installed Chapter 1/2 authoring continuation with full prior accepted text reaching later planning/drafting, and the accepted-Chapter duplicate status command is corrected and verified from an exact-source installed wheel. Chapter review artifacts remain missing on this continuation, Scene/Chapter/Book Expression assembly is not completed here, and the evidence does not establish the full M1 support envelope, complete C4/C7/M4 or C9/M5, joint C1-C12 completion, M6, human usability, independent creative effectiveness, L3 regression, or release qualification.
 action_authorized_by_receipt: false
 immutable: false

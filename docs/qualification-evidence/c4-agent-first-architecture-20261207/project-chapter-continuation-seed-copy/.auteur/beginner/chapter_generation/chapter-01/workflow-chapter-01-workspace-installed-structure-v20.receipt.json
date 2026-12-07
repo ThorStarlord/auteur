@@ -1,0 +1,90 @@
+{
+  "status": "awaiting_host_agent",
+  "command_id": "workflow-chapter-01-workspace-installed-structure-v20",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-workflow-chapter-01-workspace-installed-structure-v20",
+  "source_fingerprint": "2ac1e0924c05b4394ece4bd07f40a6d29e05d41d17fed7f75d1b091da48dc11e",
+  "request_id": "chapter-01-workflow-chapter-01-workspace-installed-structure-v20:1dd55668fc8cc014",
+  "request_sha256": "1dd55668fc8cc014821ef1ee29f70c896b6ef386125ff7714b1a00fc2551a052",
+  "planning_source": {
+    "kind": "beginner_accepted_continuation",
+    "workspace_id": "workspace-installed-structure",
+    "handoff_source_fingerprint": "2dd8cbd353d236ccd7721fc332faaddcdc3dd9570279acd25a361c709966b517",
+    "continuation_fingerprint": "d835bab8607e02b26df4ce570a44000f00587bbcfa16ddfb2041e687bfbe9d73",
+    "accepted_inputs": [
+      "story_identity",
+      "whole_story_structure",
+      "outline",
+      "chapter_plan",
+      "scene_plan"
+    ],
+    "accepted_milestones": [
+      {
+        "milestone_id": "story_direction",
+        "revision": {
+          "artifact_id": "beginner:workspace-installed-structure:story_direction",
+          "revision": 1
+        },
+        "accepted_content": "{\"direction_id\":\"direction:0a88db4d7a848628\",\"identity_candidate\":{\"alternatives\":[],\"architecture_preferences\":null,\"author_overrides\":[],\"best_basis\":\"genre_aligned\",\"central_engine\":{\"change\":\"The protagonist acts and accepts the consequences in the open.\",\"conflict\":\"The cost of acting against the cost of doing nothing.\",\"resistance\":\"The world pushes back harder with every move.\",\"stakes\":\"The protagonist's place in the world they are trying to change.\",\"want\":\"Change the situation that is closing in.\"},\"characters\":[],\"confidence\":null,\"core_answer\":\"Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.\\n\\nThe pressure must be answered in the world, not only inside the protagonist.\",\"genre_contract_snapshot\":{\"audience_product\":\"Intellectual satisfaction, epistemic certainty, revelation.\",\"common_failure_modes\":[\"The detective spends more time in therapy than investigating clues\",\"The puzzle is resolved by a magic coincidence rather than deduction\"],\"core_truth\":\"The truth exists, can be discovered through logic, and has a cost.\",\"default_engine_biases\":[\"Deductive logic and plot progression are primary; interiority serves clue logic\"],\"display_name\":\"Mystery\",\"forbidden_mismatches\":[\"no logical explanation\",\"unsolvable puzzle\",\"the real mystery is forgiving oneself\",\"random culprit introduced at the last minute without clues\"],\"genre_id\":\"mystery\",\"optional_tropes\":[\"noir detective\",\"locked room puzzle\",\"unreliable witness\"],\"primary_excitement_beats\":[\"the crime or puzzle presented\",\"red herring or false lead\",\"key clue discovered\",\"the detective endangered or high stakes\",\"the final revelation or confrontation\"],\"psychology_budget\":{\"character_texture\":\"encouraged\",\"level\":\"functional\",\"motivation_clarity\":\"required\",\"psychological_depth\":\"optional\",\"reason\":\"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"},\"recommended_subversions\":[\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"],\"required_tropes\":[\"clue logic\",\"clever deduction\",\"suspect pool\"],\"scope_profile\":{\"cast_load\":\"medium\",\"compression_strategies\":[\"Use a compact suspect pool.\",\"Limit clue logic to one central chain.\",\"Avoid parallel timelines unless length expands.\"],\"default_length\":\"novel\",\"expansion_strategies\":[\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"],\"mechanical_load\":\"medium\",\"minimum_viable_length\":\"short_story\",\"narrative_runway\":\"medium\",\"natural_lengths\":[\"short_story\",\"novella\",\"novel\"],\"recommended_complexity\":\"standard\",\"scope_failure_modes\":[\"Too many suspects for the chosen length.\",\"Layered clue logic has no room for fair setup and payoff.\"],\"worldbuilding_load\":\"low\"},\"setup_contract\":{\"baseline_world_establishment\":\"required\",\"compression_strategies\":[\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"],\"emotional_runway\":\"medium\",\"forbidden_shortcuts\":[\"Stating the crime's significance without showing why the community/victim mattered\"],\"minimum_setup_beats\":[\"Establish the detective's context or state of the world\",\"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\",\"Establish the legitimacy of the investigation\"],\"relationship_establishment\":\"optional\"}},\"genre_profile\":null,\"hard_constraints\":[],\"not_this\":[],\"open_questions\":[],\"recommendation_mode\":\"open_ended\",\"rejected_directions\":[],\"story_type\":{\"genre\":\"mystery\",\"length_class\":null,\"medium\":\"novel\",\"mode\":\"other\",\"subgenres\":[],\"target_audience\":\"adult\"},\"target_experience\":{\"avoid\":[],\"avoided_experiences\":[],\"emotional_trajectory\":null,\"genre_emotion_stack\":null,\"pov_experience_contracts\":null,\"primary\":\"tension\",\"primary_emotional_promise\":\"tension\",\"progression\":\"rising\",\"secondary\":[],\"secondary_palette\":[]},\"title\":\"The outward reckoning\",\"why_this_is_best\":null},\"source_analysis_id\":\"analysis:fallback:ff7c005f657be296\"}",
+        "fingerprint": "d219ad5dfc9d4efbe4a70c7c1a3da13a95910638fe4d88dfc4a58b9e9d2d331c",
+        "selected_option": "direction:0a88db4d7a848628"
+      },
+      {
+        "milestone_id": "story_identity",
+        "revision": {
+          "artifact_id": "beginner:workspace-installed-structure:story_identity",
+          "revision": 1
+        },
+        "accepted_content": "{\"source\":\"selected_discovery_candidate\"}",
+        "fingerprint": "1714fda27c5077541d336253458880741d432eb40d2b01f53c412f411ea965f2",
+        "selected_option": null
+      },
+      {
+        "milestone_id": "whole_story_structure",
+        "revision": {
+          "artifact_id": "beginner:workspace-installed-structure:whole_story_structure",
+          "revision": 1
+        },
+        "accepted_content": "{\"structure.clue-distribution\":\"Even clue distribution\",\"structure.final-revelation\":\"Solution is one of several reasonable readings\",\"structure.investigation-disruption\":\"Forward progress with setbacks\"}",
+        "fingerprint": "7bc474a99e5bccd685b46050eb3de0dd5b4af70006a35d1beb2c6f2e36595938",
+        "selected_option": null
+      }
+    ]
+  },
+  "planning_outline": {
+    "scope": "chapter",
+    "chapter_index": 1,
+    "chapter_summary": "Turn the premise into an active problem: Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.",
+    "scenes": [
+      {
+        "scene_id": "scene-01-01",
+        "pov_character": "protagonist",
+        "location": "",
+        "summary": "Turn the premise into an active problem: Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.",
+        "key_events": [
+          "Turn the premise into an active problem: Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record."
+        ],
+        "character_state_changes": [],
+        "arc_advancements": [],
+        "estimated_tension": null,
+        "emotional_tone": "The protagonist leaves the scene with a changed immediate situation.",
+        "entry_state": "The protagonist is still operating under the prior story assumption.",
+        "immediate_goal": "Respond to the chapter's immediate pressure.",
+        "conflict": "The protagonist must respond to the first meaningful disruption.",
+        "continuity_constraints": [
+          "Preserve accepted StoryIdentity and Structure commitments.",
+          "Clue distribution: Even clue distribution",
+          "Final revelation: Solution is one of several reasonable readings",
+          "Investigation disruption: Forward progress with setbacks"
+        ]
+      }
+    ],
+    "arc_pushes": [],
+    "contract_compliance": [],
+    "expected_elements_touched": [],
+    "forbidden_tropes_avoided": [],
+    "estimated_chapter_tension": null,
+    "thematic_reinforcement": "The story's central pressure is now active.",
+    "conflict_report": null
+  }
+}

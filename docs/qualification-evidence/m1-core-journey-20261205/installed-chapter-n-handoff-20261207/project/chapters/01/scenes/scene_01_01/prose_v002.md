@@ -1,0 +1,1 @@
+Mara copied the ledger entry, then wrote the fixed datum and its date beside it.

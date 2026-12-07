@@ -1,0 +1,1 @@
+Mara copied the ledger entry before the ferry left.

@@ -1,0 +1,72 @@
+{
+  "installed_import": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+  "decision": "keep_and_reconcile",
+  "review_before_acceptance": {
+    "http_status": 200,
+    "accepted": false,
+    "review_available": false,
+    "review_error": "review artifact missing for draft_v1",
+    "plan_alignment": {
+      "status": "unobservable",
+      "planned_scene_count": 1,
+      "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+    },
+    "creative_discoveries": [
+      {
+        "kind": "place",
+        "classification": "additive_discovery",
+        "label": "Possible new place",
+        "value": "outside the harbor",
+        "confidence": "heuristic"
+      }
+    ]
+  },
+  "acceptance": {
+    "http_status": 200,
+    "result": {
+      "chapter_index": 1,
+      "decision": "keep_and_reconcile",
+      "source_draft": "draft_v1.md",
+      "accepted": true,
+      "path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\c4-agent-first-architecture-20261207\\project-chapter-continuation\\.auteur\\beginner\\reconciliation\\1-simulated-author-keep-reconcile-chapter1.json",
+      "proposal_count": 1
+    }
+  },
+  "accepted_outcome": {
+    "http_status": 200,
+    "result": {
+      "accepted_expression": "final.md",
+      "chapter_index": 1,
+      "events": [
+        {
+          "chapter_index": 1,
+          "summary": "Turn the premise into an active problem: Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.",
+          "deltas": {
+            "manually_accepted": true
+          },
+          "accepted_content_sha256": "sha256:e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01"
+        }
+      ],
+      "realization_delta": "review_required",
+      "source_refs": [
+        "chapters/01/final.md"
+      ]
+    }
+  },
+  "review_after_acceptance": {
+    "http_status": 200,
+    "accepted": true,
+    "production_status": "accepted"
+  },
+  "chapter": {
+    "draft_path": "chapters/01/draft_v1.md",
+    "final_path": "chapters/01/final.md",
+    "draft_and_final_sha256": "e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01",
+    "word_count": 2900
+  },
+  "unchanged_upstream": {
+    "story_identity_sha256": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1",
+    "blueprint_sha256": "7d99f64ca6381c6d8794786ff2f32eefdf8ac6affa406a04e6adb187023a143d",
+    "workspace_session_sha256": "f73e7b2f1d5e50cc38a76005712474ac7c1342b9eb086720d966f4c513bd4cf1"
+  }
+}

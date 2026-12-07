@@ -1,0 +1,68 @@
+{
+  "source_head": "475e40af",
+  "wheel": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-discovery-chapter-continuation-20261207\\wheel\\auteur-1.0.0-py3-none-any.whl",
+  "wheel_sha256": "a70146720255558c5f72186ae16197161685b902c3202ae5ec00fda2583c1976",
+  "python": "3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]",
+  "auteur_import_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+  "project": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-discovery-chapter-continuation-20261207\\project",
+  "workspace_id": "workspace-installed-structure",
+  "session_version": 20,
+  "status": {
+    "beginner_workspace": {
+      "status": "chapter_draft_ready",
+      "workspace_id": "workspace-installed-structure",
+      "title": "Before the winter ferry launches, Lysa must discover how the harbor…",
+      "session_version": 20,
+      "accepted_milestones": [
+        "story_direction",
+        "story_identity",
+        "whole_story_structure"
+      ],
+      "chapter_index": 1,
+      "suggested_command": "python -m auteur.beginner.chapter_generation --project 'H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-discovery-chapter-continuation-20261207\\project' --chapter 1 --workspace-id workspace-installed-structure --expected-session-version 20 prepare --command-id workflow-chapter-01-workspace-installed-structure-v20"
+    },
+    "suggested_command": "python -m auteur.beginner.chapter_generation --project 'H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-discovery-chapter-continuation-20261207\\project' --chapter 1 --workspace-id workspace-installed-structure --expected-session-version 20 prepare --command-id workflow-chapter-01-workspace-installed-structure-v20"
+  },
+  "workflow": {
+    "current_stage": "drafting",
+    "action": {
+      "label": "Prepare Chapter 1 from accepted Beginner plans",
+      "command": "python -m auteur.beginner.chapter_generation --project 'H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-discovery-chapter-continuation-20261207\\project' --chapter 1 --workspace-id workspace-installed-structure --expected-session-version 20 prepare --command-id workflow-chapter-01-workspace-installed-structure-v20",
+      "authority": "candidate_generation",
+      "description": "Prepare a noncanonical Chapter request from this workspace's fresh, accepted Outline, Chapter plan, and Scene plans. This does not draft or accept literary material.",
+      "auto_executable": false
+    }
+  },
+  "executed_argv": [
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Scripts\\python.exe",
+    "-m",
+    "auteur.beginner.chapter_generation",
+    "--project",
+    "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206/docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-chapter-continuation-20261207/project",
+    "--chapter",
+    "1",
+    "--workspace-id",
+    "workspace-installed-structure",
+    "--expected-session-version",
+    "20",
+    "prepare",
+    "--command-id",
+    "workflow-chapter-01-workspace-installed-structure-v20"
+  ],
+  "execution_returncode": 0,
+  "execution_stdout": "{\n  \"chapter_index\": 1,\n  \"request_id\": \"chapter-01-workflow-chapter-01-workspace-installed-structure-v20:1dd55668fc8cc014\",\n  \"request_sha256\": \"1dd55668fc8cc014821ef1ee29f70c896b6ef386125ff7714b1a00fc2551a052\",\n  \"source_fingerprint\": \"2ac1e0924c05b4394ece4bd07f40a6d29e05d41d17fed7f75d1b091da48dc11e\",\n  \"request_path\": \"H:\\\\GithubRepositories\\\\auteur\\\\.worktrees\\\\series-book7-20261206\\\\docs\\\\qualification-evidence\\\\m1-core-journey-20261205\\\\installed-discovery-chapter-continuation-20261207\\\\project\\\\.auteur\\\\beginner\\\\chapter_generation\\\\chapter-01\\\\workflow-chapter-01-workspace-installed-structure-v20.request.json\",\n  \"receipt_path\": \"H:\\\\GithubRepositories\\\\auteur\\\\.worktrees\\\\series-book7-20261206\\\\docs\\\\qualification-evidence\\\\m1-core-journey-20261205\\\\installed-discovery-chapter-continuation-20261207\\\\project\\\\.auteur\\\\beginner\\\\chapter_generation\\\\chapter-01\\\\workflow-chapter-01-workspace-installed-structure-v20.receipt.json\"\n}\n",
+  "request_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-discovery-chapter-continuation-20261207\\project\\.auteur\\beginner\\chapter_generation\\chapter-01\\workflow-chapter-01-workspace-installed-structure-v20.request.json",
+  "request_sha256": "5d9986fc328274ce118b85bcbca3864113251974aa6b0473cecdbad3888b3ed9",
+  "request_role": "chapter_generation",
+  "canonical_state_before": {
+    "identity_sha256": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1",
+    "blueprint_sha256": "7d99f64ca6381c6d8794786ff2f32eefdf8ac6affa406a04e6adb187023a143d",
+    "session_sha256": "0409d2495592b173f819df9c2067abb273a5ec7d92ec7ec06f8ae12eb55de9cd"
+  },
+  "canonical_state_after": {
+    "identity_sha256": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1",
+    "blueprint_sha256": "7d99f64ca6381c6d8794786ff2f32eefdf8ac6affa406a04e6adb187023a143d",
+    "session_sha256": "0409d2495592b173f819df9c2067abb273a5ec7d92ec7ec06f8ae12eb55de9cd"
+  },
+  "final_chapter_expression_exists": false
+}

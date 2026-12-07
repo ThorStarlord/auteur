@@ -1,0 +1,22 @@
+﻿{
+    "source_commit":  "ac32d04dbe8c1d981815d91652b9f7ab5768b558",
+    "build":  {
+                  "interpreter":  "Python 3.14.3",
+                  "backend":  "hatchling 1.31.0",
+                  "command":  "python -m pip wheel . --no-deps --no-build-isolation",
+                  "result":  "success",
+                  "wheel":  "wheel/auteur-1.0.0-py3-none-any.whl",
+                  "wheel_sha256":  "344d7d703ee50d15b596695ad3d69f53198404019d3ed0065046e72ed6b71a11"
+              },
+    "runtime":  {
+                    "python":  "3.12.8",
+                    "import_path":  "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+                    "pip_check":  "No broken requirements found."
+                },
+    "source_validation":  {
+                              "pytest":  "Focused status/workflow/Beginner handoff slice passed; exit code 0.",
+                              "ruff":  "ruff check src/auteur/status.py tests/test_beginner_chapter_generation_handoff.py passed.",
+                              "diff_check":  "git diff --check passed; receipt CRLF normalization warning only."
+                          },
+    "prior_build_attempt":  "Python 3.12.8 venv lacked hatchling; successful build used the available Python 3.14.3 hatchling installation."
+}

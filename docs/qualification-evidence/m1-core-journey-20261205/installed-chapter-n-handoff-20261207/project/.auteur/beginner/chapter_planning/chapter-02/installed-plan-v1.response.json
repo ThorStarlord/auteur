@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-02-plan-installed-plan-v1:3aafed22eb001244",
+  "candidate_id": "chapter-02-plan-installed-plan-v1",
+  "request_sha256": "3aafed22eb001244661ed8a638534d3b9b263f009e3bc13d0e12c9854c54f93c",
+  "text": "scope: chapter\nchapter_index: 2\nchapter_summary: Mara tests what the ledger can establish in Chapter 2.\nscenes:\n- scene_id: scene-02-01\n  pov_character: Mara\n  summary: Compare the copied mark with the fixed datum.\n  key_events:\n  - The references do not align.\n  emotional_tone: concern\n- scene_id: scene-02-02\n  pov_character: Mara\n  summary: Record the uncertainty and ask for a controlled test.\n  key_events:\n  - The next step is a test, not an accusation.\n  emotional_tone: resolve\narc_pushes:\n- Evidence is useful only when its reference is known.\ncontract_compliance: []\nexpected_elements_touched: []\nforbidden_tropes_avoided: []\nestimated_chapter_tension: 4\nthematic_reinforcement: A record should name what it proves and what it leaves open.\nconflict_report: null\n",
+  "backend": "host-agent",
+  "runtime": "UNAVAILABLE",
+  "model": "UNAVAILABLE",
+  "completed_at": "2026-12-07T15:42:42.598553+00:00",
+  "elapsed_seconds": null
+}
