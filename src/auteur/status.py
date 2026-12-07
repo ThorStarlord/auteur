@@ -568,6 +568,7 @@ def _beginner_workspace_progress(project_root: Path) -> dict[str, Any] | None:
 def _suggest_command(
     project_root: Path,
     beginner_workspace: dict[str, Any] | None = None,
+    book_status: dict[str, Any] | None = None,
 ) -> str | None:
     """Suggest the next sensible CLI command based on project state."""
     if (
@@ -612,6 +613,14 @@ def _suggest_command(
                 except ValueError:
                     return f"auteur draft {ch.name} --project {project_root}"
         return None
+
+    proposal = book_status.get("proposal") if isinstance(book_status, dict) else None
+    if (
+        isinstance(proposal, dict)
+        and proposal.get("freshness") == "fresh"
+        and not book_status.get("accepted")
+    ):
+        return f"auteur workflow next {project_root}"
 
     book_acc = project_root / "book" / "expression" / "accepted.yaml"
     if not book_acc.exists():
@@ -851,7 +860,7 @@ def gather_status(project_root: Path) -> dict[str, Any]:
 
     # Suggested command
     beginner_workspace = _beginner_workspace_progress(root)
-    suggested = _suggest_command(root, beginner_workspace)
+    suggested = _suggest_command(root, beginner_workspace, book)
     if series and series.get("next_command"):
         suggested = str(series["next_command"])
 

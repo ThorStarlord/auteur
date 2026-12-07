@@ -81,6 +81,16 @@ def test_status_reports_proposed_book_expression_without_claiming_acceptance(
     )
 
 
+def test_fresh_book_proposal_routes_status_to_workflow_next(
+    tmp_path: Path,
+) -> None:
+    project = _make_proposed_book(tmp_path)
+
+    status = gather_status(project)
+
+    assert status["suggested_command"] == f"auteur workflow next {project}"
+
+
 def test_status_preserves_accepted_book_while_reporting_new_proposal(
     tmp_path: Path,
 ) -> None:
