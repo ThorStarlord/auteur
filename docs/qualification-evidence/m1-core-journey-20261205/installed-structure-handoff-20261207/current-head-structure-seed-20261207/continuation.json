@@ -1,0 +1,76 @@
+{
+  "evidence_type": "installed_discovery_identity_to_blueprint_continuation",
+  "recorded_at": "2026-12-07",
+  "source_identity": {
+    "repository": "ThorStarlord/auteur",
+    "branch": "codex/series-book7-20261206",
+    "source_commit_sha": "4c5aa82ef135d3b4a3b78c546c978ece2bc10d39",
+    "base_main_sha": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pull_request": 703,
+    "python_version": "3.12.8",
+    "auteur_import_path": "C:/Users/Admin/AppData/Local/Temp/auteur-m1-wheel-env-20261207-b8c437a8/Lib/site-packages/auteur/__init__.py",
+    "wheel_sha256": "066987c7f093dc882fff52901fbc231bd9a21c53794b492889d5ac7a20b819f0",
+    "pip_check": "No broken requirements found"
+  },
+  "project": {
+    "base_evidence_path": "../owner-records/project",
+    "disposable_copy_path": "C:/Users/Admin/AppData/Local/Temp/auteur-p2-discovery-export-20261207/project",
+    "base_file_count": 48,
+    "result_file_count": 50,
+    "changed_existing_files": [],
+    "removed_files": [],
+    "added_files": [
+      "blueprint.yaml",
+      "structure/diagnostics/structure_report.json"
+    ],
+    "accepted_story_identity_sha256": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1",
+    "accepted_story_identity_length_class": "novel"
+  },
+  "commands": {
+    "initial_status_command": "auteur status --project <disposable-project> --json",
+    "initial_status_recommended": "auteur blueprint seed C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p2-discovery-export-20261207\\project\\story_identity.yaml --output C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p2-discovery-export-20261207\\project\\blueprint.yaml",
+    "initial_workflow_command": "auteur workflow next <disposable-project> --json",
+    "initial_workflow_action": "Seed blueprint from identity",
+    "blueprint_seed": "auteur blueprint seed story_identity.yaml --output blueprint.yaml",
+    "blueprint_seed_result": "Success: compiled story_identity.yaml to blueprint.yaml",
+    "structure_diagnose": "auteur structure diagnose blueprint.yaml",
+    "structure_diagnose_result": {
+      "errors": 0,
+      "warnings": 4,
+      "information": 1,
+      "diagnostic_codes": [
+        "character.identity.missing",
+        "theme.motifs_unrepresented",
+        "theme.target_experience_disconnected",
+        "theme.thesis_looks_auto_generated"
+      ]
+    },
+    "next_workflow_action": {
+      "label": "Compile chapter outlines",
+      "command": "auteur cartographer compile blueprint.yaml --output cartographer_outline.yaml",
+      "provider_requirement": "The installed workflow describes this command as requiring an LLM.",
+      "provider_called": false
+    }
+  },
+  "artifacts": [
+    {
+      "path": "project-delta/blueprint.yaml",
+      "bytes": 9313,
+      "sha256": "7d99f64ca6381c6d8794786ff2f32eefdf8ac6affa406a04e6adb187023a143d"
+    },
+    {
+      "path": "project-delta/structure/diagnostics/structure_report.json",
+      "bytes": 4490,
+      "sha256": "57d7d593990c747f5aca4e9ebd2c0993e2314c59300119815bff8265d4393ffb"
+    }
+  ],
+  "validation": {
+    "tests": {
+      "tests/test_workflow_story_discovery_front_door.py tests/test_release_integrity.py::TestStatusScenarios::test_status_identity_only": "17 passed",
+      "tests/test_workflow_rules.py tests/test_workflow_engine.py tests/test_author_golden_path.py": "76 passed"
+    },
+    "ruff": "passed on changed Python files",
+    "git_diff_check": "passed"
+  },
+  "evidence_limit": "This verifies the installed accepted-Identity-to-derived-Blueprint step and deterministic whole-story diagnosis. It does not produce an outline, Chapter prose, Book acceptance, reconciliation, or export; M1 and M6 remain open. Windows pytest emitted a pytest-current cleanup PermissionError after successful exit code 0."
+}
