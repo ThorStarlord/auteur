@@ -88,18 +88,29 @@ def build_scene_prompt(scene_path: Path, constraints: dict[str, Any] | Expressio
         "decision", "outcome", "knowledge", "emotional_changes", "arc_realizations",
     ]
     facts = {key: data.get(key) for key in canonical_keys if key in data}
-    return "\n".join([
+    sections = [
         "# CANONICAL FACTS",
         yaml.safe_dump(facts, sort_keys=False).rstrip(),
         "",
         "# EXPRESSION CONSTRAINTS",
         yaml.safe_dump(constraints_model.model_dump(exclude_none=True, mode="json"), sort_keys=False).rstrip(),
+    ]
+    notes = data.get("notes")
+    if isinstance(notes, str) and notes.strip():
+        sections.extend([
+            "",
+            "# SOURCE-BOUND DRAFTING NOTES",
+            "Use these notes as bounded scene-planning context. Preserve their authority labels and leave omitted or unresolved details open.",
+            notes.strip(),
+        ])
+    sections.extend([
         "",
         "# EXPRESSION FREEDOM",
         "You may choose wording, dialogue, imagery, rhythm, sensory rendering, interiority, paragraphing, and local pacing.",
         "Do not change the Scene Realization, Blueprint, Chapter Outline, Story Identity, or Bible.",
         "Return prose only.",
     ])
+    return "\n".join(sections)
 
 
 def render_scene_bard_prompt(scene_path: Path, constraints: dict[str, Any] | ExpressionConstraints | None = None) -> tuple[str, str]:

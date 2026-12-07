@@ -12,6 +12,7 @@ from urllib.error import HTTPError
 from auteur.beginner.chapter_generation import (
     complete_chapter_generation,
     main as chapter_generation_main,
+    prepare_accepted_chapter_plan_structure_projection,
     prepare_chapter_generation,
 )
 from auteur.beginner.chapter_planning import (
@@ -21,7 +22,8 @@ from auteur.beginner.chapter_planning import (
     project_chapter_planning,
 )
 from auteur.beginner.server import BeginnerWorkspaceServer
-from auteur.expression import ChapterExpressionStore, ExpressionStore
+from auteur.expression import BookExpressionStore, ChapterExpressionStore, ExpressionStore
+from auteur.expression.pilot import build_scene_prompt
 from auteur.host_agent import (
     build_host_agent_response,
     load_host_agent_request,
@@ -30,6 +32,7 @@ from auteur.host_agent import (
 from auteur.pipeline.runner import _accepted_prior_chapters
 from auteur.project import Project
 from auteur.provenance import ArtifactStore, Lifecycle
+from auteur.narrative_realization.schema.scene_outline import SceneOutline, SceneStatus
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -192,6 +195,87 @@ def test_chapter_n_plan_is_proposed_then_explicitly_accepted_before_drafting(tmp
     assert completed.draft_version == 1
     assert (root / "chapters" / "02" / "draft_v1.md").is_file()
     assert not (root / "chapters" / "02" / "final.md").exists()
+
+
+def test_accepted_chapter_plan_projects_through_scene_chapter_and_book_expression_owners(
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    root = tmp_path / "project"
+    _project(root)
+
+    prepared_plan = prepare_chapter_plan(root, 2, command_id="chapter-2-plan-for-expression")
+    request = load_host_agent_request(prepared_plan.request_path)
+    proposed = complete_chapter_plan(
+        root,
+        2,
+        command_id="chapter-2-plan-for-expression",
+        response_payload=build_host_agent_response(request, _chapter_two_plan()).model_dump(),
+    )
+    accept_chapter_plan(
+        root,
+        2,
+        candidate_id=proposed.candidate_id,
+        command_id="accept-chapter-2-plan-for-expression",
+    )
+    accepted_outline = root / "chapters" / "02" / "outline.yaml"
+    accepted_outline_bytes = accepted_outline.read_bytes()
+
+    projected = prepare_accepted_chapter_plan_structure_projection(root, 2)
+    cli_result = chapter_generation_main(
+        ["--project", str(root), "--chapter", "2", "project-structure"]
+    )
+    cli_projection = json.loads(capsys.readouterr().out)
+
+    assert cli_result == 0
+    assert Path(cli_projection["chapter_outline_path"]) == accepted_outline
+    assert cli_projection["scene_id_map"] == projected.scene_id_map
+    assert projected.chapter_outline_path == accepted_outline
+    assert accepted_outline.read_bytes() == accepted_outline_bytes
+    assert projected.scene_id_map == {
+        "scene-02-01": "scene_02_01",
+        "scene-02-02": "scene_02_02",
+    }
+    artifacts = ArtifactStore(root)
+    expressions = ExpressionStore(root)
+    prose_by_scene = {
+        "scene-02-01": "Mara compares the copied mark with the fixed datum before deciding what it can establish.",
+        "scene-02-02": "Mara records what remains uncertain and asks for a controlled test.",
+    }
+    summary_by_scene = {
+        "scene-02-01": "Mara compares the copied mark with the fixed datum.",
+        "scene-02-02": "Mara records what remains uncertain and asks for a controlled test.",
+    }
+    for source_scene_id, prose in prose_by_scene.items():
+        scene_path = root / "chapters" / "02" / "scenes" / f"{source_scene_id}.yaml"
+        scene = SceneOutline.model_validate(yaml.safe_load(scene_path.read_text(encoding="utf-8")))
+        assert scene.status is SceneStatus.DRAFT
+        assert scene.id == projected.scene_id_map[source_scene_id]
+        prompt = build_scene_prompt(scene_path)
+        assert source_scene_id in prompt
+        assert "Mara" in prompt
+        assert summary_by_scene[source_scene_id] in prompt
+        artifacts.accept(
+            scene_path,
+            "scene_realization",
+            accepted_by="simulated-author",
+            rationale="Accept the Working Scene projection of the accepted Chapter plan.",
+        )
+        candidate = expressions.generate(scene_path, prose)
+        expressions.accept(candidate.candidate_id, accepted_by="simulated-author")
+
+    chapters = ChapterExpressionStore(root)
+    chapter = chapters.compose("chapter_02")
+    assert chapter.source_order == ["scene-02-01", "scene-02-02"]
+    chapters.accept(chapter.artifact_id, accepted_by="simulated-author")
+
+    books = BookExpressionStore(root)
+    book = books.compose(["chapter_01", "chapter_02"], title="A Working Book")
+    export_path = books.export(book["book_expression_id"], tmp_path / "working-book.md")
+    exported = export_path.read_text(encoding="utf-8")
+    assert "Mara copied the ledger entry" in exported
+    assert "Mara compares the copied mark" in exported
+    assert books.inspect(book["book_expression_id"])["freshness"] == "fresh"
 
 
 def test_chapter_n_plan_rejects_response_after_accepted_context_changes(tmp_path: Path) -> None:

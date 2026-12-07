@@ -2,6 +2,7 @@ from pathlib import Path
 
 from auteur.canonical_story import CanonicalStoryBootstrap
 from auteur.expression.book import BookExpressionStore
+from auteur.expression.composition import ChapterExpressionStore
 
 
 def test_book_composes_accepts_stales_and_exports_from_accepted_chapters(tmp_path: Path) -> None:
@@ -27,4 +28,13 @@ def test_book_composes_accepts_stales_and_exports_from_accepted_chapters(tmp_pat
     accepted = store.accept(recomposed["book_expression_id"])
     assert accepted["lifecycle"] == "accepted"
     output = store.export(accepted["book_expression_id"], tmp_path / "export.md")
-    assert "auteur:scene" not in output.read_text(encoding="utf-8")
+    exported = output.read_text(encoding="utf-8")
+    expected = (
+        "# The Lantern at Low Water\n\n"
+        + ChapterExpressionStore(tmp_path).clean_export("chapter_01:expression_v001").strip()
+        + "\n\n---\n\n"
+        + ChapterExpressionStore(tmp_path).clean_export("chapter_02:expression_v001").strip()
+        + "\n"
+    )
+    assert exported == expected
+    assert "auteur:scene" not in exported
