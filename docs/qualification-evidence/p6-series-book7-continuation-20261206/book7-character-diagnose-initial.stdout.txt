@@ -1,0 +1,42 @@
+{
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.identity.missing",
+      "message": "Character 'Inez Vale' has no character identity defined.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "character.identity is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Define a CharacterIdentity for 'Inez Vale' with archetype and psychology layers."
+        ],
+        "challenge_intent": [
+          "Skip identity for minor characters with no significant dramatic function."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.identity.missing",
+      "message": "Character 'Culprit' has no character identity defined.",
+      "evidence": [
+        "character.name = Culprit",
+        "character.identity is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Define a CharacterIdentity for 'Culprit' with archetype and psychology layers."
+        ],
+        "challenge_intent": [
+          "Skip identity for minor characters with no significant dramatic function."
+        ]
+      },
+      "genre_recommendation_flow": null
+    }
+  ]
+}

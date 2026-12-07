@@ -1,0 +1,31 @@
+inspection_id: inspection_20261207010005968217
+artifact_type: book_edit_inspection
+authority: derived
+lifecycle: generated
+book_expression_id: book_01:expression_v001
+book_revision: 1
+book_content_hash: sha256:4f0b4ff3c46ee2ec24c6acb070d6a4809e4165a07b6c609672ecb927384677da
+external_manuscript:
+  path: book\expression\book_v001.md
+  content_hash: sha256:4f0b4ff3c46ee2ec24c6acb070d6a4809e4165a07b6c609672ecb927384677da
+marker_contract:
+  version: 1
+status: no_changes
+chapter_findings: []
+book_findings: []
+unresolved_findings: []
+provenance:
+  transformation:
+    id: expression.inspect_book_manuscript
+    version: 1
+  accepted_book: book_01:expression_v001
+  accepted_chapters:
+  - chapter_id: chapter_01
+    chapter_expression_id: chapter_01:expression_v001
+    accepted_revision: 1
+    content_hash: sha256:4ee52f0d051baba56b6016863f616d538729bf7cfc9bd360a1c68a2d87ce8e80
+    position: 1
+  created_at: '2026-12-07T01:00:05.968414+00:00'
+freshness:
+  status: fresh
+  reasons: []

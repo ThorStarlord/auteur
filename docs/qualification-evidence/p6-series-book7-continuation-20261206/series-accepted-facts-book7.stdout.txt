@@ -1,0 +1,25 @@
+Accepted facts through Book 6
+[B3-01~B9763E] resident volunteer offer.repair_interval is confirmed open.
+  Accepted in Book 3
+[B3-02~5E18D5] Ren witness role.scope is record checks when asked.
+  Accepted in Book 3
+[B3-03~75BF6E] shared-building rota.post_repair_renewal is unresolved.
+  Accepted in Book 3
+[B4-01~CD9CEC] post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.
+  Accepted in Book 4
+[B4-02~B705A3] public rota.coverage visibility is covered intervals are counted while names and reasons remain private.
+  Accepted in Book 4
+[B4-03~0F3E35] shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.
+  Accepted in Book 4
+[B5-01~E5F363] public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.
+  Accepted in Book 5
+[B5-02~59E923] anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.
+  Accepted in Book 5
+[B5-03~F99928] Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.
+  Accepted in Book 5
+[B6-01~D65A2B] public rota.coverage visibility is this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.
+  Accepted in Book 6
+[B6-02~B90D66] Ren witness role.verification limit is Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence.
+  Accepted in Book 6
+[B6-03~D31096] public count.necessary evidence is the dates establish which interval was covered; the resident's name and reason are not needed.
+  Accepted in Book 6

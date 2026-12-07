@@ -1,0 +1,21 @@
+usage: auteur structure [-h]
+                        {diagnose,propose-repairs,apply,propose,generate,publish,revision} ...
+
+positional arguments:
+  {diagnose,propose-repairs,apply,propose,generate,publish,revision}
+    diagnose            Run deterministic whole-story structure diagnostics.
+    propose-repairs     Run structure diagnostics and write repair proposal
+                        artifacts.
+    apply               Apply a selected structure proposal option to a
+                        blueprint.
+    propose             Generate chapter structure proposals from diagnostics.
+    generate            Generate a story engine from target experience (top-
+                        down synthesis), or diagnose structural issues from a
+                        symptom (bottom-up).
+    publish             Publish chapter structure artifacts as a standalone
+                        document.
+    revision            Scoped story-structure change — plan, check, apply,
+                        review downstream effects, and complete.
+
+options:
+  -h, --help            show this help message and exit

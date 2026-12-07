@@ -1,0 +1,13 @@
+usage: auteur realization generate-candidate [-h] [--project PROJECT]
+                                             --chapter CHAPTER [--scene SCENE]
+                                             [--strategy {minimal_repair,continuity_preserving,structural_alternative,full_regeneration}]
+                                             [--json]
+
+options:
+  -h, --help            show this help message and exit
+  --project PROJECT     Project root directory.
+  --chapter CHAPTER     Chapter index.
+  --scene SCENE         Scene ID.
+  --strategy {minimal_repair,continuity_preserving,structural_alternative,full_regeneration}
+                        Generation strategy.
+  --json                Output JSON.

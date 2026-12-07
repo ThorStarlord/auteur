@@ -840,7 +840,7 @@ def dispatch(args: argparse.Namespace) -> int:
             else:
                 print(f"Validation state: {state}")
                 for p in preconditions:
-                    mark = "✓" if p.met else "✗"
+                    mark = "OK" if p.met else "NOT MET"
                     print(f"  {mark} {p.target_id}: {p.message}")
             return 0 if state == "ready" else 1
         if cmd == "apply":
@@ -854,7 +854,7 @@ def dispatch(args: argparse.Namespace) -> int:
             else:
                 print(f"Application: {app_result.application_id}")
                 for tr in app_result.target_results:
-                    status = "✓" if tr.success else "✗"
+                    status = "OK" if tr.success else "FAILED"
                     print(f"  {status} {tr.target_id}: {tr.before_hash[:12]} -> {tr.after_hash[:12] if tr.after_hash else 'FAILED'}")
             return 0
         if cmd == "reconcile":

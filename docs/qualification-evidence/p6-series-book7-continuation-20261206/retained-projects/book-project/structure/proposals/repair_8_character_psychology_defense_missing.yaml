@@ -1,0 +1,23 @@
+proposal_id: repair_8_character_psychology_defense_missing
+type: repair
+source_rule: character.psychology.defense_missing
+source_domain: structure
+summary: 'warning diagnostic character.psychology.defense_missing in report context
+  structural_forces: Character ''Inez Vale'' has a psychology layer but no defense
+  mechanisms defined. Evidence: character.name = Inez Vale; psychology.defense_mechanisms
+  is empty'
+options:
+- id: preserve_intent_1
+  summary: Add defense mechanisms for 'Inez Vale' (e.g. 'compartmentalization', 'transactional_containment').
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: challenge_intent_1
+  summary: Omit if the character does not employ patterned stress responses.
+  tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint
+    before the author edits the proposal data.
+  data: {}
+selection:
+  selected_option_id: ''
+  custom_data: {}
+decision: null

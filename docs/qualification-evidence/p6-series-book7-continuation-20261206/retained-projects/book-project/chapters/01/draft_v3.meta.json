@@ -1,0 +1,14 @@
+{
+  "chapter_index": 1,
+  "draft_version": 3,
+  "status": "working",
+  "candidate_sha256": "58f732c716ad1f32383298feb96562147087c531a0300327736e8459228ff707",
+  "generation_request_id": "chapter-01-book7-ch1-ren-reading-test:cbe098a1723af7cf",
+  "generation_request_sha256": "cbe098a1723af7cf4440ae3db0b786316bc1a3083195c2bf4a4ced5d22317a6f",
+  "generation_response_sha256": "c8a417d6211025c250f28ca9095c3d404adb5ce9b611185b1af413bec8ae20f9",
+  "generation_source_fingerprint": "f7909d22968221a6dc6a3336916e74a9b1bfdbc538e32c9113f99fc67e56caa4",
+  "generation_backend": "host-agent",
+  "generation_runtime": "UNAVAILABLE",
+  "generation_model": "UNAVAILABLE",
+  "generation_revision_draft_version": 2
+}

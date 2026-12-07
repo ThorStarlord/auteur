@@ -1,0 +1,1 @@
+Success: outline chapters\01\outline.yaml is valid.

@@ -1,0 +1,10 @@
+{
+  "chapter_index": 1,
+  "draft_version": 2,
+  "draft_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\chapters\\01\\draft_v2.md",
+  "metadata_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\chapters\\01\\draft_v2.meta.json",
+  "response_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\.auteur\\beginner\\chapter_generation\\chapter-01\\book7-ch1-scene-boundaries.response.json",
+  "candidate_sha256": "46215cb1ddd7627040c512579d3b99f97b4f0910774b3e2070a59b8ba5482190",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

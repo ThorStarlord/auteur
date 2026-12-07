@@ -1,0 +1,30 @@
+{
+  "name": "book7-cast-plan-apply",
+  "captured_at": "2026-12-07T00:09:53.303422+00:00",
+  "source_head": "5d86a9d85cf07bf58f1a1fe12c8a6bcee8c1a9dd",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464",
+  "argv": [
+    "structure",
+    "revision",
+    "apply",
+    "plan_42595f183430051b9eac2bb9",
+    "--project",
+    ".",
+    "--confirm"
+  ],
+  "returncode": 1,
+  "stdout": {
+    "path": "book7-cast-plan-apply.stdout.txt",
+    "bytes": 35,
+    "sha256": "fb7480f23f8e6ba52bd9ffd37081500b3496c665121c1cfc8a7b9e80356cc8ba"
+  },
+  "stderr": {
+    "path": "book7-cast-plan-apply.stderr.txt",
+    "bytes": 1377,
+    "sha256": "8af785f75c44e4ef1fe8bcdcbc6b356a92d7ddd8a8034a6af2e53b99c7b4403b"
+  }
+}

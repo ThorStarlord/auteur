@@ -1,0 +1,85 @@
+{
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464",
+  "artifact_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\chapters\\01\\outline.yaml",
+  "artifact_id": "chapter_01",
+  "artifact_type": "chapter_outline",
+  "revision": 2,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "accepted_by": "Delegated simulated author",
+  "accepted_at": "2026-12-07T00:44:29.775332+00:00",
+  "dependencies": [
+    {
+      "artifact_id": "story_identity",
+      "artifact_type": "story_identity",
+      "path": "story_identity.yaml",
+      "kind": "semantic",
+      "source": "inferred",
+      "projection": {
+        "id": "story_identity.structural",
+        "version": 1,
+        "fields": [
+          "genre",
+          "emotional_core",
+          "target_experience",
+          "story_type",
+          "central_engine",
+          "core_answer",
+          "not_this",
+          "open_questions",
+          "recommendation_mode",
+          "best_basis",
+          "why_this_is_best",
+          "rejected_directions",
+          "author_overrides",
+          "characters",
+          "genre_contract_snapshot"
+        ]
+      },
+      "projected_hash": "sha256:3610382ca36792a7331feed26dd9c58ae63f4dba3e3276225b70288d32dc6bea",
+      "full_content_hash": "sha256:079607122245c2f162c588d69c1d6f0962a8d1b0dd728a7d88a0d0e2e9c45370",
+      "fields": [
+        "genre",
+        "emotional_core",
+        "target_experience",
+        "story_type",
+        "central_engine",
+        "core_answer",
+        "not_this",
+        "open_questions",
+        "recommendation_mode",
+        "best_basis",
+        "why_this_is_best",
+        "rejected_directions",
+        "author_overrides",
+        "characters",
+        "genre_contract_snapshot"
+      ],
+      "revision": null
+    },
+    {
+      "artifact_id": "blueprint",
+      "artifact_type": "blueprint",
+      "path": "blueprint.yaml",
+      "kind": "structural",
+      "source": "inferred",
+      "projection": {
+        "id": "blueprint.chapter",
+        "version": 1,
+        "fields": [
+          "chapters.chapter_01"
+        ]
+      },
+      "projected_hash": "sha256:1b4552fc072d0972a10f2feb3167858246609417c17894e7949a43cda5ac54d0",
+      "full_content_hash": "sha256:3f5b89558e51eb2159aa65fb92026913ec28940963e426b92077f9ec7ea3fadf",
+      "fields": [
+        "chapters.chapter_01"
+      ],
+      "revision": null
+    }
+  ],
+  "health": "valid",
+  "freshness": "fresh",
+  "prior_lifecycle": "accepted"
+}

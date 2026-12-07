@@ -1,0 +1,4 @@
+Application: app_c4dd23780de01797
+  OK blueprint: sha256:23344 -> sha256:23344
+  OK blueprint: sha256:23344 -> sha256:55d11
+  OK blueprint: sha256:55d11 -> sha256:3f5b8

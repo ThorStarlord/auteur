@@ -1,0 +1,131 @@
+id: scene_01_03
+chapter_id: chapter_01
+status: ready
+narrative_position: 3
+story_time: day_1_afternoon
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_01_02
+pov_character_id: Inez Vale
+participants:
+- Inez Vale
+- Nessa Flores
+goal:
+  actor_id: Inez Vale
+  objective: Find whether the measured water leaves through a visible physical route.
+  rationale: null
+opposition:
+  source_id: external
+  pressure: Warm air can cause evaporation, and a small drop alone cannot establish
+    where water went.
+  rationale: null
+turn:
+  type: discovery
+  event: A paper wick darkens at the fracture beneath the overflow before the surrounding
+    gravel changes.
+  impact: The test identifies a local seep while leaving the earlier interval and
+    any human activity unresolved.
+decision:
+  actor_id: Inez Vale
+  choice: Record the physical path and stop the conclusion at what the test can establish.
+  rationale: null
+outcome:
+  result: success
+  knowledge_added:
+  - The measured waterline falls during the observation without rain.
+  - The paper wick dampens first at a hairline fracture beneath the overflow.
+  - Moisture follows the fracture beneath the overflow into the gravel.
+  knowledge_questioned: []
+  emotional_shifts:
+    Inez Vale: confidence in the local finding settles beside caution about everything
+      beyond it
+  consequences:
+  - The notice can explain the observed seep without assigning cause to the earlier
+    interval.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The earlier Book 6 invitation does not grant permission for this inspection.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current waterline is below the previous dated chalk mark.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A fresh one-day offer permits this inspection and ends when the inspection
+      is done.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: Ren confirms only the one posted date Inez asked him to check.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The inspection records a measured refill and a marked starting level.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Ren declines ongoing checks and repeated date verification.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional:
+    attention:
+      state: patient and attentive
+      intensity: moderate
+      rationale: A measured refill and starting mark allow a limited comparison.
+exit_state:
+  knowledge:
+  - what: The earlier Book 6 invitation does not grant permission for this inspection.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current waterline is below the previous dated chalk mark.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A fresh one-day offer permits this inspection and ends when the inspection
+      is done.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: Ren confirms only the one posted date Inez asked him to check.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The inspection records a measured refill and a marked starting level.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Ren declines ongoing checks and repeated date verification.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The measured waterline falls during the observation without rain.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The paper wick dampens first at a hairline fracture beneath the overflow.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Moisture follows the fracture beneath the overflow into the gravel.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    attention:
+      state: confident about the seep, cautious about inference
+      intensity: high
+      rationale: The wick and gravel show a route beneath the overflow, not a person
+        or past act.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: Keep the physical finding distinct from the unexplained earlier interval; no
+  culprit or motive is supported.
+tags:
+- physical-evidence
+- bounded-inference
+- reveal

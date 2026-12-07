@@ -1,0 +1,21 @@
+Proposal: repair_9_theme_thesis_looks_auto_generated
+Status: NONCANONICAL PROPOSAL / NOT APPLIED
+Summary: warning diagnostic theme.thesis_looks_auto_generated in report context theme: The theme thesis appears to be auto-generated from template fields (contains 'pursuit of' + 'leads to' + 'resulting in'). Auto-generated theses are structurally correct but read as filler. Replace with a purpose-written thesis that argues the story's actual stance. Evidence: theme.thesis = The pursuit of Inez wants to find why the… leads to Nessa wants the garden to…, resulting in Inez learns to follow water….; thesis matches the auto-compile template pattern
+Options:
+  * preserve_intent_1: Rewrite the thesis as a direct, opinionated statement of the story's argument.
+    Tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints unless the author edits the proposal data.
+  - preserve_intent_2: Use the central question and motifs as raw material for the thesis.
+    Tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints unless the author edits the proposal data.
+  - challenge_intent_1: Keep the generated thesis if it genuinely captures the intended argument.
+    Tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint before the author edits the proposal data.
+Author-authored Blueprint overrides:
+theme:
+  central_question: What visible physical clue makes the water's route fair to infer?
+  thesis: Curiosity serves trust when each inference stays answerable to visible evidence
+    and leaves a neighbor's privacy and future labor unclaimed.
+  motifs:
+  - waterline
+  - dates
+  - invitation
+Next authoritative workflow: auteur structure revision plan --proposal structure/proposals/repair_9_theme_thesis_looks_auto_generated.yaml --project .
+No accepted story artifact was changed by this review/selection step.

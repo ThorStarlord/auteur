@@ -1,0 +1,113 @@
+Series Map: Book 7
+
+Current constraints
+- Every Book resolves its central local mystery through evidence available in the story, without making consensual care a villainous act.
+  Why it matters now: Accepted Series commitment fair_local_mystery is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6 direction history, so it remains a constraint on Book 7 planning.
+  Entry ID: fair_local_mystery
+  Disposition: active
+  Source references:
+    - series-direction (revision 1)
+    - book-1-direction (revision 1)
+    - book-2-direction (revision 1)
+    - book-3-direction (revision 1)
+    - book-4-direction (revision 2)
+    - book-5-direction (revision 1)
+    - book-6-direction (revision 1)
+- Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.
+  Why it matters now: Accepted Series commitment permission_current_only is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6 direction history, so it remains a constraint on Book 7 planning.
+  Entry ID: permission_current_only
+  Disposition: active
+  Source references:
+    - series-direction (revision 1)
+    - book-1-direction (revision 1)
+    - book-2-direction (revision 1)
+    - book-3-direction (revision 1)
+    - book-4-direction (revision 2)
+    - book-5-direction (revision 1)
+    - book-6-direction (revision 1)
+- Shared practices preserve the affected resident's choice and keep private details out of public display.
+  Why it matters now: Accepted Series commitment resident_controlled_practice is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6 direction history, so it remains a constraint on Book 7 planning.
+  Entry ID: resident_controlled_practice
+  Disposition: active
+  Source references:
+    - series-direction (revision 1)
+    - book-1-direction (revision 1)
+    - book-2-direction (revision 1)
+    - book-3-direction (revision 1)
+    - book-4-direction (revision 2)
+    - book-5-direction (revision 1)
+    - book-6-direction (revision 1)
+- anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.
+  Why it matters now: Book 7 planning explicitly references accepted fact book5-anonymous-offer-window; its current anonymous resident offer.interval choice state is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open, so this older fact is relevant again now.
+  Entry ID: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window
+  Disposition: reactivated
+  Source references:
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-anonymous-offer-window)
+- Ren witness role.verification limit is Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence.
+  Why it matters now: Book 7 planning explicitly references accepted fact book6-ren-check-is-not-standing; its current Ren witness role.verification limit state is Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence, so this current fact constrains Book 7.
+  Entry ID: realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-ren-check-is-not-standing
+  Disposition: active
+  Source references:
+    - realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1, fact book6-ren-check-is-not-standing)
+- public count.necessary evidence is the dates establish which interval was covered; the resident's name and reason are not needed.
+  Why it matters now: Book 7 planning explicitly references accepted fact book6-dates-suffice-without-a-name; its current public count.necessary evidence state is the dates establish which interval was covered; the resident's name and reason are not needed, so this current fact constrains Book 7.
+  Entry ID: realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-dates-suffice-without-a-name
+  Disposition: active
+  Source references:
+    - realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1, fact book6-dates-suffice-without-a-name)
+
+Historical continuity
+- resident volunteer offer.repair_interval is confirmed open.
+  Why it matters now: Accepted fact book3-offer-remains sets current resident volunteer offer.repair_interval to confirmed open, but Book 7 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-3-open-shift (revision 1, fact book3-offer-remains)
+- Ren witness role.scope is record checks when asked.
+  Why it matters now: Accepted fact book3-witness-bounded sets current Ren witness role.scope to record checks when asked, but Book 7 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-3-open-shift (revision 1, fact book3-witness-bounded)
+- shared-building rota.post_repair_renewal is unresolved.
+  Why it matters now: Accepted fact book3-post-repair-renewal-open is superseded for Book 7 by current fact book4-renewal-by-asking, which sets shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves.
+  Entry ID: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open
+  Disposition: superseded
+  Source references:
+    - realization-bundle-rooms-in-common-book-3-open-shift (revision 1, fact book3-post-repair-renewal-open)
+- post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.
+  Why it matters now: Accepted fact book4-rota-copy-source sets current post-repair rota.apparent assignments to marks copied from the temporary lift-repair rota; current offers are not established by those marks, but Book 7 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-rota-copy-source)
+- public rota.coverage visibility is covered intervals are counted while names and reasons remain private.
+  Why it matters now: Accepted fact book4-resident-controlled-grid is superseded for Book 7 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.
+  Entry ID: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid
+  Disposition: superseded
+  Source references:
+    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-resident-controlled-grid)
+- shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.
+  Why it matters now: Accepted fact book4-renewal-by-asking sets current shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves, but Book 7 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-renewal-by-asking)
+- public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.
+  Why it matters now: Accepted fact book5-window-labeled-count is superseded for Book 7 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.
+  Entry ID: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count
+  Disposition: superseded
+  Source references:
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-window-labeled-count)
+- Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.
+  Why it matters now: Accepted fact book5-ren-date-check-boundary is superseded for Book 7 by current fact book6-ren-check-is-not-standing, which sets Ren witness role.verification limit to Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence.
+  Entry ID: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary
+  Disposition: superseded
+  Source references:
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-ren-date-check-boundary)
+- public rota.coverage visibility is this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.
+  Why it matters now: Accepted fact book6-uncovered-interval-is-not-an-offer sets current public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval, but Book 7 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-uncovered-interval-is-not-an-offer
+  Disposition: irrelevant
+  Source references:
+    - realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1, fact book6-uncovered-interval-is-not-an-offer)

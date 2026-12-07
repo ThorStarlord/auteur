@@ -1,0 +1,28 @@
+artifact_id: book-3-direction
+artifact_type: book_direction
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:7d836a952e9d4664b182db3f4d54b5d8cb319465e80de50057953aabb9eadf28
+dependencies:
+- artifact_id: series-direction
+  artifact_type: series_direction
+  path: .auteur\series\vertical-slice\accepted\series-direction.yaml
+  kind: semantic
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483
+  full_content_hash: sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-06T05:24:01.625007+00:00'
+accepted_by: author
+rationale: null

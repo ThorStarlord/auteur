@@ -1,0 +1,12 @@
+{
+  "action": "WorkflowAction(label='Compile chapter outlines', command='auteur cartographer compile blueprint.yaml --output cartographer_outline.yaml', authority=<AuthorityLevel.DERIVED_ARTIFACT: 'derived_artifact'>, description='Generate chapter outlines from the blueprint (requires LLM).', auto_executable=False)",
+  "executed": false,
+  "alerts": [],
+  "action_details": {
+    "label": "Compile chapter outlines",
+    "command": "auteur cartographer compile blueprint.yaml --output cartographer_outline.yaml",
+    "authority": "derived_artifact",
+    "description": "Generate chapter outlines from the blueprint (requires LLM).",
+    "auto_executable": false
+  }
+}

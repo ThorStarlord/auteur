@@ -1,0 +1,235 @@
+Proposal: repair_3_character_identity_missing
+Status: NONCANONICAL PROPOSAL / NOT APPLIED
+Summary: warning diagnostic character.identity.missing in report context structural_forces: Character 'Inez Vale' has no character identity defined. Evidence: character.name = Inez Vale; character.identity is absent
+Options:
+  * preserve_intent_1: Define a CharacterIdentity for 'Inez Vale' with archetype and psychology layers.
+    Tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints unless the author edits the proposal data.
+  - challenge_intent_1: Skip identity for minor characters with no significant dramatic function.
+    Tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint before the author edits the proposal data.
+Author-authored Blueprint overrides:
+characters:
+- name: Inez Vale
+  role: protagonist
+  arc_type: growth
+  arc_start_percentage: 0
+  arc_end_percentage: 100
+  current_arc_percentage: 0
+  key_milestones:
+  - at_percentage: 25
+    description: Keeps seep, evaporation, rain and unrecorded use as distinct explanations.
+  - at_percentage: 50
+    description: Requests fresh, one-day permission before inspecting the overflow.
+  - at_percentage: 75
+    description: Uses a measured refill to trace water beneath the stone lip.
+  - at_percentage: 100
+    description: Records the seep and the observed interval without naming a resident
+      or claiming more.
+  current_state:
+    location: courtyard rain garden
+    physical: uninjured
+    emotional: curious, careful with evidence
+    inventory: []
+    relationships:
+    - other: Nessa Flores
+      kind: careful collaboration
+      intensity: 0.45
+    - other: Ren Ito
+      kind: bounded trust
+      intensity: 0.5
+    secrets_known: []
+  identity:
+    narrative_role: null
+    archetype: null
+    psychology:
+      wound: null
+      fear: That a public explanation based on a gap will damage the trust the garden
+        needs.
+      desire: Find the basin's physical water path without assigning an unexplained
+        interval to a neighbor.
+      contradictions:
+      - She wants exact evidence but is tempted to treat a missing date as evidence
+        about a person.
+      vulnerability_family: null
+      defense_mechanisms: []
+      validation_dependency: []
+      intimacy: null
+    texture:
+      voice:
+        cadence: precise, observant, economical
+        vocabulary: null
+      habits:
+      - Marks the basin level before naming a cause.
+      aesthetic: []
+      gestures: []
+      rituals: []
+      social_habits: []
+      behavioral_tells: []
+      social_aura: []
+    ideology:
+      worldview: A date bounds a claim; it does not name a cause.
+      solution: null
+      philosophy_tags: []
+    essence: null
+    motifs: null
+    arc:
+      positive_change:
+        from_: A dated absence is enough to ask who might have acted.
+        to: The interval is only a boundary; the physical path must carry the explanation.
+    relationship_mesh: null
+    moral_alignment: null
+    personality_traits: []
+    trope_tags: []
+    custom_tags: []
+  categorization: null
+- name: Ren Ito
+  role: ally
+  arc_type: growth
+  arc_start_percentage: 0
+  arc_end_percentage: 100
+  current_arc_percentage: 0
+  key_milestones:
+  - at_percentage: 25
+    description: Confirms only the one requested posted date.
+  - at_percentage: 50
+    description: Declines an ongoing watch or repeated verification.
+  - at_percentage: 75
+    description: Sees the physical test distinguish seep from the interval's other
+      possibilities.
+  - at_percentage: 100
+    description: Leaves the dated card with Inez and Nessa without claiming responsibility
+      for future checks.
+  current_state:
+    location: courtyard notice board
+    physical: uninjured
+    emotional: precise, willing to help within a clear boundary
+    inventory: []
+    relationships:
+    - other: Inez Vale
+      kind: bounded trust
+      intensity: 0.5
+    - other: Nessa Flores
+      kind: neighborly confidence
+      intensity: 0.4
+    secrets_known: []
+  identity:
+    narrative_role: null
+    archetype: null
+    psychology:
+      wound: null
+      fear: That one helpful check will be treated as a standing responsibility.
+      desire: Confirm one requested posted date and avoid becoming the record's continuing
+        verifier.
+      contradictions:
+      - He values accurate shared information but resists being made its permanent
+        source.
+      vulnerability_family: null
+      defense_mechanisms: []
+      validation_dependency: []
+      intimacy: null
+    texture:
+      voice:
+        cadence: brief, exact, unembellished
+        vocabulary: null
+      habits:
+      - Repeats the date he can confirm, then states what he cannot infer from it.
+      aesthetic: []
+      gestures: []
+      rituals: []
+      social_habits: []
+      behavioral_tells: []
+      social_aura: []
+    ideology:
+      worldview: A bounded answer can help when the record carries its own evidence
+        and limits.
+      solution: null
+      philosophy_tags: []
+    essence: null
+    motifs: null
+    arc:
+      positive_change:
+        from_: A useful date check risks making me responsible for the next one.
+        to: One requested confirmation can be a complete contribution when the physical
+          evidence stands on its own.
+    relationship_mesh: null
+    moral_alignment: null
+    personality_traits: []
+    trope_tags: []
+    custom_tags: []
+  categorization: null
+- name: Nessa Flores
+  role: supporting
+  arc_type: growth
+  arc_start_percentage: 0
+  arc_end_percentage: 100
+  current_arc_percentage: 0
+  key_milestones:
+  - at_percentage: 25
+    description: States what the garden needs without identifying the resident.
+  - at_percentage: 50
+    description: Seeks a fresh one-day offer instead of relying on an earlier open
+      invitation.
+  - at_percentage: 75
+    description: Keeps the inspection within the resident's stated scope.
+  - at_percentage: 100
+    description: Posts only the measured seep and interval, then lets the offer end.
+  current_state:
+    location: courtyard rain garden
+    physical: uninjured
+    emotional: protective, practical, attentive to the garden
+    inventory: []
+    relationships:
+    - other: Inez Vale
+      kind: working trust
+      intensity: 0.45
+    - other: Ren Ito
+      kind: neighborly confidence
+      intensity: 0.4
+    secrets_known: []
+  identity:
+    narrative_role: null
+    archetype: null
+    psychology:
+      wound: null
+      fear: That a useful shared record will turn a private offer into public access
+        or a permanent duty.
+      desire: Keep the garden useful while protecting the unnamed resident's choice.
+      contradictions:
+      - She protects privacy while refusing to let the garden become unusable through
+        silence.
+      vulnerability_family: null
+      defense_mechanisms: []
+      validation_dependency: []
+      intimacy: null
+    texture:
+      voice:
+        cadence: direct, concrete, gently exact
+        vocabulary: null
+      habits:
+      - Leaves the resident-name field blank and checks the garden's usable water
+        first.
+      aesthetic: []
+      gestures: []
+      rituals: []
+      social_habits: []
+      behavioral_tells: []
+      social_aura: []
+    ideology:
+      worldview: A useful invitation can be narrow, fresh and complete without becoming
+        ongoing access.
+      solution: null
+      philosophy_tags: []
+    essence: null
+    motifs: null
+    arc:
+      positive_change:
+        from_: Keeping people safe means keeping the garden closed to inspection.
+        to: A one-day offer can allow a fair observation while preserving privacy
+          and an ending boundary.
+    relationship_mesh: null
+    moral_alignment: null
+    personality_traits: []
+    trope_tags: []
+    custom_tags: []
+  categorization: null
+Next authoritative workflow: auteur structure revision plan --proposal structure/proposals/repair_3_character_identity_missing.yaml --project .
+No accepted story artifact was changed by this review/selection step.

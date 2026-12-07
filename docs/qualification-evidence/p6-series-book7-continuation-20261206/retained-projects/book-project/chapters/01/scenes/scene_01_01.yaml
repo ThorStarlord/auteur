@@ -1,0 +1,88 @@
+id: scene_01_01
+chapter_id: chapter_01
+status: ready
+narrative_position: 1
+story_time: day_1_morning
+temporal_relation: null
+pov_character_id: Inez Vale
+participants:
+- Inez Vale
+- Nessa Flores
+- Ren Ito
+goal:
+  actor_id: Inez Vale
+  objective: Understand the low waterline without turning an interval into an accusation.
+  rationale: null
+opposition:
+  source_id: external
+  pressure: Seep, evaporation, rain, and unrecorded use remain plausible explanations,
+    while the earlier invitation does not grant present access.
+  rationale: null
+turn:
+  type: discovery
+  event: Nessa brings a fresh one-day offer and Ren confirms only the one posted date
+    Inez asked about.
+  impact: The inspection has current, bounded permission and a narrow date fact, but
+    no evidence about who used water.
+decision:
+  actor_id: Inez Vale
+  choice: Keep the resident unnamed and begin a measured inspection only within the
+    new offer.
+  rationale: null
+outcome:
+  result: partial
+  knowledge_added:
+  - The current waterline is below the previous dated chalk mark.
+  - A fresh one-day offer permits this inspection and ends when the inspection is
+    done.
+  - Ren confirms only the one posted date Inez asked him to check.
+  knowledge_questioned: []
+  emotional_shifts:
+    Inez Vale: curiosity narrows into careful attention
+  consequences:
+  - The inspection can proceed within its stated one-day limit.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The earlier Book 6 invitation does not grant permission for this inspection.
+    how_known: external_source
+    degree: certain
+    source: document
+  emotional:
+    attention:
+      state: curious but guarded
+      intensity: moderate
+      rationale: The earlier open invitation cannot substitute for current permission.
+exit_state:
+  knowledge:
+  - what: The earlier Book 6 invitation does not grant permission for this inspection.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current waterline is below the previous dated chalk mark.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A fresh one-day offer permits this inspection and ends when the inspection
+      is done.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: Ren confirms only the one posted date Inez asked him to check.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional:
+    attention:
+      state: focused on bounded observation
+      intensity: high
+      rationale: Permission and the single date are clear; the cause is not.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: Do not infer intent, identify the resident, or treat the Book 6 invitation
+  as current access.
+tags:
+- bounded-permission
+- privacy
+- setup

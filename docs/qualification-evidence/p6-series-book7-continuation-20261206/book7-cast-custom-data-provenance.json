@@ -1,0 +1,13 @@
+{
+  "authority": "author-authored custom data / not applied",
+  "identity_candidate_sha256": "b63c914ec8a56a1976201d999bae423a8ccf8cde37df127a05594e54d2cd1063",
+  "blueprint_before_sha256": "81652b56456b7278ada6cba8b752e9e3dbcb1985afc8495036edf01402002a6d",
+  "custom_data_sha256": "702349181a3493b6cd7fff99ba4f334ed8ce927df3b98e61a3dbc0c40b2ceb04",
+  "character_names": [
+    "Inez Vale",
+    "Ren Ito",
+    "Nessa Flores"
+  ],
+  "excluded_compiler_placeholder": "Culprit (not declared in the accepted StoryIdentity and inconsistent with the no-culprit constraint)",
+  "schema_validation": "StoryBlueprint.model_validate passed after applying the custom-data patch in memory; no project artifact was changed by this validation."
+}

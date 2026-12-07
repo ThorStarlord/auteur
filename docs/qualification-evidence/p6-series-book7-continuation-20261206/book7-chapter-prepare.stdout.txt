@@ -1,0 +1,8 @@
+{
+  "chapter_index": 1,
+  "request_id": "chapter-01-book7-ch1:e4b034d7e69ee2c1",
+  "request_sha256": "e4b034d7e69ee2c122216e58d87bcc4f5506380d4f2a027505cb258e6ef3514d",
+  "source_fingerprint": "c58c1c5f6ce48e43d0f65d34a4b39cd3f864967a8c8329810987ff0d301743ce",
+  "request_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\.auteur\\beginner\\chapter_generation\\chapter-01\\book7-ch1.request.json",
+  "receipt_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\.auteur\\beginner\\chapter_generation\\chapter-01\\book7-ch1.receipt.json"
+}

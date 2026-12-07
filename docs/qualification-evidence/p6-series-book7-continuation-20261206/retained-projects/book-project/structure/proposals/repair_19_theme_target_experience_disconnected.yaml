@@ -1,0 +1,34 @@
+proposal_id: repair_19_theme_target_experience_disconnected
+type: repair
+source_rule: theme.target_experience_disconnected
+source_domain: structure
+summary: "info diagnostic theme.target_experience_disconnected in report context theme:\
+  \ The primary target experience ('curiosity') is not echoed in the theme thesis\
+  \ or the main thread conflict. The emotional promise may feel disconnected from\
+  \ the thematic argument. Evidence: target_experience.primary = curiosity; theme.thesis\
+  \ = The pursuit of Inez wants to find why the\u2026 leads to Nessa wants the garden\
+  \ to\u2026, resulting in Inez learns to follow water\u2026.; main_thread.conflict\
+  \ = Nessa wants the garden to remain useful while protecting the unnamed resident's\
+  \ choice. Inez needs observations that distinguish a physical seep from use. Ren\
+  \ can confirm one posted date when asked, but he will not become an ongoing verifier."
+options:
+- id: preserve_intent_1
+  summary: Reference the target experience emotion in the theme thesis or main conflict.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: preserve_intent_2
+  summary: Align the central question to interrogate the promised experience.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: challenge_intent_1
+  summary: Keep disconnected if the thesis operates as a philosophical counterpoint
+    to the emotional promise.
+  tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint
+    before the author edits the proposal data.
+  data: {}
+selection:
+  selected_option_id: ''
+  custom_data: {}
+decision: null

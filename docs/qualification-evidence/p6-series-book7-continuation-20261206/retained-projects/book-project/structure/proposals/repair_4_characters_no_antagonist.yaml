@@ -1,0 +1,22 @@
+proposal_id: repair_4_characters_no_antagonist
+type: repair
+source_rule: characters.no_antagonist
+source_domain: structure
+summary: 'warning diagnostic characters.no_antagonist in report context structural_forces:
+  No antagonist character declared. Evidence: No character with role=antagonist in
+  characters list.'
+options:
+- id: preserve_intent_1
+  summary: Add an antagonist character to personify the central resistance.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: challenge_intent_1
+  summary: Keep antagonist-free if conflict is entirely internal or environmental.
+  tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint
+    before the author edits the proposal data.
+  data: {}
+selection:
+  selected_option_id: ''
+  custom_data: {}
+decision: null

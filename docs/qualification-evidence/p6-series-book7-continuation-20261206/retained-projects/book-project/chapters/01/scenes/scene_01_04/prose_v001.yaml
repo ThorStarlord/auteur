@@ -1,0 +1,44 @@
+candidate_id: scene_01_04:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: scene_01_04
+  revision: 1
+  content_hash: sha256:0b898910fcbc807eda858edd1f905034945ebe1b4dba6e28f1ac00d8d6bed821
+  path: chapters\01\scenes\scene_01_04.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:8f9d3e3b7008c5fe893c5f34b22dd685e36d2ebc5febca9bd9ebc8466fdbec9c
+expression_constraints:
+  pov: Inez Vale
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries:
+  - Do not identify the unnamed resident or assign them responsibility for earlier
+    water loss.
+  - Do not treat the earlier Book 6 invitation as current permission.
+  - The fresh offer covers one inspection only; do not imply repair or future access.
+  - Ren confirms one date and takes no future checking duty.
+content_hash: sha256:312e81096dbe0796408afbe0fbf3589eff485ac634b317741da8d9a06887bd16
+generated_at: '2026-12-07T00:53:50.085401+00:00'
+accepted_at: '2026-12-07T00:53:50.947330+00:00'
+accepted_by: Delegated simulated author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

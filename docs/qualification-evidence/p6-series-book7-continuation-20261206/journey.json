@@ -1,0 +1,2681 @@
+{
+  "artifact_id": "p6-series-book7-continuation",
+  "responsibility": "Construct a subsequent Series Book from accepted Series history through existing owners, preserve its Book lifecycle and exports, and inspect fresh-process Series continuity.",
+  "captured_at": "2026-12-07T01:23:02.808679+00:00",
+  "source": {
+    "repository": "ThorStarlord/auteur",
+    "remote": "https://github.com/ThorStarlord/auteur.git",
+    "branch": "codex/series-book7-20261206",
+    "captured_head": "5d86a9d85cf07bf58f1a1fe12c8a6bcee8c1a9dd",
+    "worktree_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206",
+    "worktree_dirty_during_capture": true,
+    "pull_request": "https://github.com/ThorStarlord/auteur/pull/703",
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Python314\\python.exe",
+    "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+    "focused_test_ran_against_working_tree_bytes": true,
+    "changed_source_and_test_hashes": {
+      "src/auteur/cli_dispatch.py": "ce443f5caceafc16e9dabdb4a210eea9b669ff3937e301db42f248cd2d4553b0",
+      "src/auteur/structure/revision_preapply_cli.py": "0cfd8a6c80641a12e77d6bc3d83aceb0452453092920c35da83bf565b2e7cab2",
+      "tests/test_structure_revision_plan_fail_closed.py": "dab5d0805582f3f271fb40d8ab7223d8e7bcaaf6e5610e13fc834eb5bfdf9e2f"
+    }
+  },
+  "construction": {
+    "disposable_projects": {
+      "book": "retained-projects/book-project/",
+      "series": "retained-projects/series-project/",
+      "manifest": "retained-manifest.json",
+      "unchanged_while_retained": true
+    },
+    "book": {
+      "title": "The Quiet Basin",
+      "expression_id": "book_01:accepted_v002",
+      "source_expression_id": "book_01:expression_v001",
+      "revision": 2,
+      "acceptance_id": "book_acceptance_73eaded22d2e60b38930daf27a5f5c42",
+      "content_hash": "sha256:4f0b4ff3c46ee2ec24c6acb070d6a4809e4165a07b6c609672ecb927384677da",
+      "chapter_expression_id": "chapter_01:expression_v001",
+      "chapter_lifecycle": "accepted",
+      "chapter_health": "valid",
+      "chapter_freshness": "fresh",
+      "scene_count": 4,
+      "scene_word_counts": [
+        878,
+        684,
+        1072,
+        1448
+      ],
+      "word_count": 4085,
+      "source_final_sha256": "58f732c716ad1f32383298feb96562147087c531a0300327736e8459228ff707",
+      "chapter_export_sha256": "611f2668dfe20d000b9611804fce0dc13eb4a32245c6e04079752e2095274e0e",
+      "clean_export_sha256": "8f386d547a7a05f6a45e26e9510395eb687a27304469ee8ce72a40786a7f00a3",
+      "chapter_export_preserves_all_accepted_scene_prose": true,
+      "book_export_preserves_all_accepted_scene_prose": true,
+      "chapter_and_book_exports_preserve_all_three_scene_breaks": true,
+      "clean_export_contains_no_internal_markers": true,
+      "ren_reads_the_physical_test_record": true,
+      "local_html_or_epub_publication": false
+    },
+    "book_reconciliation": {
+      "inspection_status": "no_changes",
+      "routing_proposals": 0,
+      "recomposition_id": "book_recomposition_book_publication_f96c52a6169c3a95",
+      "comparison_id": "book_comparison_2e0321422fb332fa9ca06ab4c947c8e5",
+      "exact_match": true,
+      "residual_counts": {
+        "exact_match": 3,
+        "book_owned_residual": 0,
+        "chapter_owned_residual": 0,
+        "structural_residual": 0,
+        "marker_residual": 0,
+        "unresolved_residual": 0
+      },
+      "completion_id": "book_completion_ebd4443eb903db9c3a45b6a0248d0466"
+    },
+    "series_handoff": {
+      "receipt_id": "book-expression-source-07a77450cc2eae0b855789d785fb5a1b",
+      "source_expression_id": "book_01:accepted_v002",
+      "source_revision": 2,
+      "source_acceptance_id": "book_acceptance_73eaded22d2e60b38930daf27a5f5c42",
+      "source_content_hash": "sha256:4f0b4ff3c46ee2ec24c6acb070d6a4809e4165a07b6c609672ecb927384677da",
+      "accepted_outcome_bundle": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+      "accepted_outcome_revision": 1,
+      "accepted_outcome_transition_ids": [
+        "book7-rain-garden-seep-identified",
+        "book7-fresh-inspection-permission-ends",
+        "book7-ren-date-check-is-sufficient",
+        "book7-physical-record-needs-no-resident-name"
+      ],
+      "fresh_process_review": "fresh, clear, zero continuity warnings",
+      "book8_accepted_facts_view_includes_book7_source_and_outcome": true
+    }
+  },
+  "verification": {
+    "actual_owner_cli_runs": {
+      "metadata_count": 113,
+      "records": [
+        {
+          "metadata": "book7-accept-book.json",
+          "name": "book7-accept-book",
+          "argv": [
+            "expression",
+            "accept-book",
+            "book_01:expression_v001",
+            "--project",
+            ".",
+            "--by",
+            "Delegated simulated author"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-accept-book.stdout.txt",
+            "bytes": 1082,
+            "sha256": "f2549393e504dc6899ffd5f3f0c99e24ebcb4bd17667a93061b245de1834e0fc"
+          },
+          "stderr": {
+            "path": "book7-accept-book.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-accept-chapter.json",
+          "name": "book7-accept-chapter",
+          "argv": [
+            "expression",
+            "accept-chapter",
+            "chapter_01:expression_v001",
+            "--project",
+            ".",
+            "--by",
+            "Delegated simulated author"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-accept-chapter.stdout.txt",
+            "bytes": 4751,
+            "sha256": "76ec9fe82750df77a7a4cdcb18fbe4ff8a2ce165a20016c5b9d81a3bf696e79f"
+          },
+          "stderr": {
+            "path": "book7-accept-chapter.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-book-help.json",
+          "name": "book7-book-help",
+          "argv": [
+            "book",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-book-help.stdout.txt",
+            "bytes": 177,
+            "sha256": "3c4d0b49f4b6949dbae4be1b20504e63145a5a961b76e133deee6062080ebe21"
+          },
+          "stderr": {
+            "path": "book7-book-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-book-reconcile-accept.json",
+          "name": "book7-book-reconcile-accept",
+          "argv": [
+            "expression",
+            "accept-recomposed-book",
+            "book_comparison_2e0321422fb332fa9ca06ab4c947c8e5",
+            "--project",
+            ".",
+            "--reason",
+            "Delegated simulated author accepts the exact-match recomposition as the current Book source.",
+            "--json",
+            "--verbose"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-book-reconcile-accept.stdout.txt",
+            "bytes": 27152,
+            "sha256": "1e73c7b818587d850c5bb7769ea0a1b9b7f4a394eba51f2dbefceea510799c1f"
+          },
+          "stderr": {
+            "path": "book7-book-reconcile-accept.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-book-reconcile-compare.json",
+          "name": "book7-book-reconcile-compare",
+          "argv": [
+            "expression",
+            "compare-book-recomposition",
+            "book_recomposition_book_publication_f96c52a6169c3a95",
+            "--external-manuscript",
+            "book\\expression\\book_v001.md",
+            "--project",
+            ".",
+            "--json",
+            "--verbose"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-book-reconcile-compare.stdout.txt",
+            "bytes": 3269,
+            "sha256": "366dfb5ae8e2c0030af487a151fadb4f59f35c7f1e1074cc760cd3e3918b3362"
+          },
+          "stderr": {
+            "path": "book7-book-reconcile-compare.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-book-reconcile-complete.json",
+          "name": "book7-book-reconcile-complete",
+          "argv": [
+            "expression",
+            "complete-book-reconciliation",
+            "book_acceptance_73eaded22d2e60b38930daf27a5f5c42",
+            "--project",
+            ".",
+            "--reason",
+            "Exact-match no-change review completed; accepted Book source retained.",
+            "--json",
+            "--verbose"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-book-reconcile-complete.stdout.txt",
+            "bytes": 1940,
+            "sha256": "b6f8a057429b901d982399633e69634c2f93acb4e1662d11718d06d86d16888b"
+          },
+          "stderr": {
+            "path": "book7-book-reconcile-complete.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-book-reconcile-inspect-acceptance.json",
+          "name": "book7-book-reconcile-inspect-acceptance",
+          "argv": [
+            "expression",
+            "inspect-book-acceptance",
+            "book_acceptance_73eaded22d2e60b38930daf27a5f5c42",
+            "--project",
+            ".",
+            "--json",
+            "--verbose"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-book-reconcile-inspect-acceptance.stdout.txt",
+            "bytes": 1195,
+            "sha256": "70952e84fa0bfd9952e8b3b14b9cf5766a0020bf6b85df0d0efbb969c82725dc"
+          },
+          "stderr": {
+            "path": "book7-book-reconcile-inspect-acceptance.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-book-reconcile-inspect.json",
+          "name": "book7-book-reconcile-inspect",
+          "argv": [
+            "expression",
+            "inspect-book-manuscript",
+            "book\\expression\\book_v001.md",
+            "--against",
+            "book_01:expression_v001",
+            "--project",
+            ".",
+            "--json",
+            "--verbose"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-book-reconcile-inspect.stdout.txt",
+            "bytes": 1276,
+            "sha256": "af092bf074a285b86e71b68d5f0dafa93641183dd7f4a2f4a0eb75bf22e2d6da"
+          },
+          "stderr": {
+            "path": "book7-book-reconcile-inspect.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-book-reconcile-plan.json",
+          "name": "book7-book-reconcile-plan",
+          "argv": [
+            "expression",
+            "plan-book-reconciliation",
+            "inspection_20261207010005968217",
+            "--project",
+            ".",
+            "--json",
+            "--verbose"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-book-reconcile-plan.stdout.txt",
+            "bytes": 834,
+            "sha256": "e22cdd88d24645651dfe4e32cbfdb8eafd932cd816a4a3f09304d4bc891ac06a"
+          },
+          "stderr": {
+            "path": "book7-book-reconcile-plan.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-book-reconcile-publish.json",
+          "name": "book7-book-reconcile-publish",
+          "argv": [
+            "expression",
+            "publish-book-reconciliation",
+            "book_application_set_f96c52a6169c3a95",
+            "--project",
+            ".",
+            "--json",
+            "--verbose"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-book-reconcile-publish.stdout.txt",
+            "bytes": 1217,
+            "sha256": "220bf6c7194765cefe55afcd769e97227cd1636c573a98ff416d3f255d645d5b"
+          },
+          "stderr": {
+            "path": "book7-book-reconcile-publish.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-book-reconcile-recompose.json",
+          "name": "book7-book-reconcile-recompose",
+          "argv": [
+            "expression",
+            "recompose-book-from-accepted",
+            "book_publication_f96c52a6169c3a95",
+            "--require-book-revision",
+            "1",
+            "--project",
+            ".",
+            "--json",
+            "--verbose"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-book-reconcile-recompose.stdout.txt",
+            "bytes": 1715,
+            "sha256": "5f3d11d3513cfb5c3b11039a68d12a4a94f57c1f3811dc3d0c54d0ce25ca6c99"
+          },
+          "stderr": {
+            "path": "book7-book-reconcile-recompose.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-book-reconcile-route.json",
+          "name": "book7-book-reconcile-route",
+          "argv": [
+            "expression",
+            "route-book-inspection",
+            "inspection_20261207010005968217",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-book-reconcile-route.stdout.txt",
+            "bytes": 436,
+            "sha256": "8ba3b20a01cc8c781427a38bb0f33eab603a0f8975011c7dbced66ea4658cde6"
+          },
+          "stderr": {
+            "path": "book7-book-reconcile-route.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-cartographer-help-final.json",
+          "name": "book7-cartographer-help-final",
+          "argv": [
+            "cartographer",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-cartographer-help-final.stdout.txt",
+            "bytes": 363,
+            "sha256": "72c6a04dc936546c0fff82ea1cc25f61ec881eb60f8b82a8e10c07aa191c9a29"
+          },
+          "stderr": {
+            "path": "book7-cartographer-help-final.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-cartographer-help.json",
+          "name": "book7-cartographer-help",
+          "argv": [
+            "cartographer",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-cartographer-help.stdout.txt",
+            "bytes": 363,
+            "sha256": "72c6a04dc936546c0fff82ea1cc25f61ec881eb60f8b82a8e10c07aa191c9a29"
+          },
+          "stderr": {
+            "path": "book7-cartographer-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-cartographer-validate-final-v2.json",
+          "name": "book7-cartographer-validate-final-v2",
+          "argv": [
+            "cartographer",
+            "validate",
+            "chapters/01/outline.yaml",
+            "--blueprint",
+            "blueprint.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-cartographer-validate-final-v2.stdout.txt",
+            "bytes": 53,
+            "sha256": "53f89c95e32fdd17cf30bae67ff08b1412463dcda8fa450115e57d81d3ced5f8"
+          },
+          "stderr": {
+            "path": "book7-cartographer-validate-final-v2.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-cartographer-validate-final.json",
+          "name": "book7-cartographer-validate-final",
+          "argv": [
+            "cartographer",
+            "validate",
+            "chapters/01/outline.yaml",
+            "--blueprint",
+            "blueprint.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-cartographer-validate-final.stdout.txt",
+            "bytes": 53,
+            "sha256": "53f89c95e32fdd17cf30bae67ff08b1412463dcda8fa450115e57d81d3ced5f8"
+          },
+          "stderr": {
+            "path": "book7-cartographer-validate-final.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-cartographer-validate-help.json",
+          "name": "book7-cartographer-validate-help",
+          "argv": [
+            "cartographer",
+            "validate",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-cartographer-validate-help.stdout.txt",
+            "bytes": 274,
+            "sha256": "9865348bcdd1399b586fca493fe85e1761904b1107da80bedb564bf0d1da37f5"
+          },
+          "stderr": {
+            "path": "book7-cartographer-validate-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-cartographer-validate.json",
+          "name": "book7-cartographer-validate",
+          "argv": [
+            "cartographer",
+            "validate",
+            "chapters/01/outline.yaml",
+            "--blueprint",
+            "blueprint.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-cartographer-validate.stdout.txt",
+            "bytes": 53,
+            "sha256": "53f89c95e32fdd17cf30bae67ff08b1412463dcda8fa450115e57d81d3ced5f8"
+          },
+          "stderr": {
+            "path": "book7-cartographer-validate.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-cast-application-status.json",
+          "name": "book7-cast-application-status",
+          "argv": [
+            "structure",
+            "revision",
+            "status",
+            "app_c4a0648031074cde",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-cast-application-status.stdout.txt",
+            "bytes": 63,
+            "sha256": "fed3f1a53002baf26cd90ce90e1b51385af40de69f9a22af02837fa1a18c3a1b"
+          },
+          "stderr": {
+            "path": "book7-cast-application-status.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-cast-plan-apply.json",
+          "name": "book7-cast-plan-apply",
+          "argv": [
+            "structure",
+            "revision",
+            "apply",
+            "plan_42595f183430051b9eac2bb9",
+            "--project",
+            ".",
+            "--confirm"
+          ],
+          "returncode": 1,
+          "stdout": {
+            "path": "book7-cast-plan-apply.stdout.txt",
+            "bytes": 35,
+            "sha256": "fb7480f23f8e6ba52bd9ffd37081500b3496c665121c1cfc8a7b9e80356cc8ba"
+          },
+          "stderr": {
+            "path": "book7-cast-plan-apply.stderr.txt",
+            "bytes": 1377,
+            "sha256": "8af785f75c44e4ef1fe8bcdcbc6b356a92d7ddd8a8034a6af2e53b99c7b4403b"
+          }
+        },
+        {
+          "metadata": "book7-cast-plan-preview.json",
+          "name": "book7-cast-plan-preview",
+          "argv": [
+            "structure",
+            "revision",
+            "preview",
+            "plan_42595f183430051b9eac2bb9",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-cast-plan-preview.stdout.txt",
+            "bytes": 4487,
+            "sha256": "5d8eb2ccea032bf77230f16c2300e55b6beb6b87e7a8c2f5b125d62772e3a1a9"
+          },
+          "stderr": {
+            "path": "book7-cast-plan-preview.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-cast-plan-validate.json",
+          "name": "book7-cast-plan-validate",
+          "argv": [
+            "structure",
+            "revision",
+            "validate",
+            "plan_42595f183430051b9eac2bb9",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-cast-plan-validate.stdout.txt",
+            "bytes": 607,
+            "sha256": "30a78efea323a78b8e2bf9c067a031b3dfda32acb908ab4a2e3750b471a6547d"
+          },
+          "stderr": {
+            "path": "book7-cast-plan-validate.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-cast-revision-history.json",
+          "name": "book7-cast-revision-history",
+          "argv": [
+            "structure",
+            "revision",
+            "history",
+            "plan_42595f183430051b9eac2bb9",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-cast-revision-history.stdout.txt",
+            "bytes": 843,
+            "sha256": "a2b9aea4121aa2728a1400ffa5bbbfd7be5a41aa2b9732faf1ee9c80dc227d8d"
+          },
+          "stderr": {
+            "path": "book7-cast-revision-history.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-chapter-accept-help.json",
+          "name": "book7-chapter-accept-help",
+          "argv": [
+            "accept",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-chapter-accept-help.stdout.txt",
+            "bytes": 149,
+            "sha256": "d0f5cb46e6f3d4e4cd9d2c8b83ef13e9068b2296d89c98b04f76566ead9b7c3e"
+          },
+          "stderr": {
+            "path": "book7-chapter-accept-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-chapter-accept.json",
+          "name": "book7-chapter-accept",
+          "argv": [
+            "accept",
+            ".",
+            "1"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-chapter-accept.stdout.txt",
+            "bytes": 49,
+            "sha256": "305ded8ea4291b2cec634540c92e5e626f3b09e11c516d6b75e48ab02bf21294"
+          },
+          "stderr": {
+            "path": "book7-chapter-accept.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-chapter-complete.json",
+          "name": "book7-chapter-complete",
+          "argv": [
+            "--project",
+            ".",
+            "--chapter",
+            "1",
+            "complete",
+            "--command-id",
+            "book7-ch1",
+            "--response-file",
+            ".auteur/beginner/chapter_generation/chapter-01/book7-ch1.response.json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-chapter-complete.stdout.txt",
+            "bytes": 741,
+            "sha256": "d3fb60a588bd18a51cd6e473378cf27bd820b781590eb3a400fd172131bddea7"
+          },
+          "stderr": {
+            "path": "book7-chapter-complete.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-chapter-help.json",
+          "name": "book7-chapter-help",
+          "argv": [
+            "chapter",
+            "--help"
+          ],
+          "returncode": 2,
+          "stdout": {
+            "path": "book7-chapter-help.stdout.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stderr": {
+            "path": "book7-chapter-help.stderr.txt",
+            "bytes": 1159,
+            "sha256": "8daa771da4b4d2dff991c94d794f88cdd0e4b51c939083c835f0406379298f93"
+          }
+        },
+        {
+          "metadata": "book7-chapter-prepare.json",
+          "name": "book7-chapter-prepare",
+          "argv": [
+            "--project",
+            ".",
+            "--chapter",
+            "1",
+            "prepare",
+            "--command-id",
+            "book7-ch1",
+            "--artistic-goal",
+            "Let the physical leak resolve the central question; keep the unnamed neighbor private, show Nessa's boundary as care, and make Ren's one check complete."
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-chapter-prepare.stdout.txt",
+            "bytes": 672,
+            "sha256": "03db050c47081fcea5007378a5e9e031c8012615f099bcf595638b929db60094"
+          },
+          "stderr": {
+            "path": "book7-chapter-prepare.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-chapter-ren-accept.json",
+          "name": "book7-chapter-ren-accept",
+          "argv": [
+            "accept",
+            ".",
+            "1"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-chapter-ren-accept.stdout.txt",
+            "bytes": 49,
+            "sha256": "bd1fd37346aee2b342f972964bed8830241bbeff6f5872cc8fb779c00e55fc42"
+          },
+          "stderr": {
+            "path": "book7-chapter-ren-accept.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-chapter-ren-revision-complete.json",
+          "name": "book7-chapter-ren-revision-complete",
+          "argv": [
+            "--project",
+            ".",
+            "--chapter",
+            "1",
+            "complete",
+            "--command-id",
+            "book7-ch1-ren-reading-test",
+            "--response-file",
+            ".auteur/beginner/chapter_generation/chapter-01/book7-ch1-ren-reading-test.response.json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-chapter-ren-revision-complete.stdout.txt",
+            "bytes": 758,
+            "sha256": "ce8d2ea8c346973776b23c069aee62e21e79221904c3a5c7b9fb53a274ada2c4"
+          },
+          "stderr": {
+            "path": "book7-chapter-ren-revision-complete.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-chapter-ren-revision-prepare.json",
+          "name": "book7-chapter-ren-revision-prepare",
+          "argv": [
+            "--project",
+            ".",
+            "--chapter",
+            "1",
+            "prepare",
+            "--command-id",
+            "book7-ch1-ren-reading-test",
+            "--revision-draft-version",
+            "2",
+            "--artistic-goal",
+            "When Ren returns to read the posted card, let him inspect the physical evidence recorded there and understand what the test separates from the interval, without repeating a date check or accepting future duty."
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-chapter-ren-revision-prepare.stdout.txt",
+            "bytes": 723,
+            "sha256": "8fa0c218e06769322ac665d94f0975b765a7b90dff83599bcce95574739ea245"
+          },
+          "stderr": {
+            "path": "book7-chapter-ren-revision-prepare.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-chapter-revision-complete.json",
+          "name": "book7-chapter-revision-complete",
+          "argv": [
+            "--project",
+            ".",
+            "--chapter",
+            "1",
+            "complete",
+            "--command-id",
+            "book7-ch1-scene-boundaries",
+            "--response-file",
+            ".auteur/beginner/chapter_generation/chapter-01/book7-ch1-scene-boundaries.response.json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-chapter-revision-complete.stdout.txt",
+            "bytes": 758,
+            "sha256": "727d628489544b728eb7a772005923e791f0231cdf52fe90669378f45a9bc470"
+          },
+          "stderr": {
+            "path": "book7-chapter-revision-complete.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-chapter-revision-prepare.json",
+          "name": "book7-chapter-revision-prepare",
+          "argv": [
+            "--project",
+            ".",
+            "--chapter",
+            "1",
+            "prepare",
+            "--command-id",
+            "book7-ch1-scene-boundaries",
+            "--revision-draft-version",
+            "1",
+            "--artistic-goal",
+            "Separate the four accepted outline scenes visibly with a scene break before the timed paper-wick test. Preserve all existing prose, events, POV, and authority boundaries."
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-chapter-revision-prepare.stdout.txt",
+            "bytes": 723,
+            "sha256": "37b50b81b86f78cdaaff32d3f811635a6225cb8f3a6990af2e3e95b15f88170a"
+          },
+          "stderr": {
+            "path": "book7-chapter-revision-prepare.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-character-diagnose-initial.json",
+          "name": "book7-character-diagnose-initial",
+          "argv": [
+            "character",
+            "diagnose",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\blueprint.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-character-diagnose-initial.stdout.txt",
+            "bytes": 1340,
+            "sha256": "a3e78e88fdb64ec86340701ab3ef67def6c4e6c9a370b84ba72040a806c0cca3"
+          },
+          "stderr": {
+            "path": "book7-character-diagnose-initial.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-character-help.json",
+          "name": "book7-character-help",
+          "argv": [
+            "character",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-character-help.stdout.txt",
+            "bytes": 512,
+            "sha256": "cf2eade0c4c53390941c2758813d18180b8078ec48862eadc91006fb22354df6"
+          },
+          "stderr": {
+            "path": "book7-character-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-compose-book.json",
+          "name": "book7-compose-book",
+          "argv": [
+            "expression",
+            "compose-book",
+            ".",
+            "--chapter",
+            "chapter_01",
+            "--title",
+            "The Quiet Basin"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-compose-book.stdout.txt",
+            "bytes": 25,
+            "sha256": "a4952d7ce4e6ac81d8c2cf3ecc4b3254cd371b5f999f80b815c6cf8e0e31f92f"
+          },
+          "stderr": {
+            "path": "book7-compose-book.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-compose-chapter.json",
+          "name": "book7-compose-chapter",
+          "argv": [
+            "expression",
+            "compose-chapter",
+            "chapter_01",
+            "--project",
+            "."
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-compose-chapter.stdout.txt",
+            "bytes": 28,
+            "sha256": "6ac0f8e795f641ba60614df8907d1c5dfb3de1f00b497f3b928ceeaca4e91ec4"
+          },
+          "stderr": {
+            "path": "book7-compose-chapter.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-deephelp-1.json",
+          "name": "book7-deephelp-1",
+          "argv": [
+            "realization",
+            "register-candidate",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-deephelp-1.stdout.txt",
+            "bytes": 496,
+            "sha256": "1902389f0c61b04a97e7cecdd022e5a913ed2de767ebe075fcbde1ca298a066d"
+          },
+          "stderr": {
+            "path": "book7-deephelp-1.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-deephelp-2.json",
+          "name": "book7-deephelp-2",
+          "argv": [
+            "realization",
+            "generate-candidate",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-deephelp-2.stdout.txt",
+            "bytes": 716,
+            "sha256": "18b57d24e18d304bbf80d77dda48c82bef82774b6430df270227b82cd63168e5"
+          },
+          "stderr": {
+            "path": "book7-deephelp-2.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-deephelp-3.json",
+          "name": "book7-deephelp-3",
+          "argv": [
+            "expression",
+            "accept",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-deephelp-3.stdout.txt",
+            "bytes": 322,
+            "sha256": "3ccd741f041726ea5d14fbee117512de91c94ce4de842c8460d23b49d2473b68"
+          },
+          "stderr": {
+            "path": "book7-deephelp-3.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-deephelp-4.json",
+          "name": "book7-deephelp-4",
+          "argv": [
+            "expression",
+            "compose-chapter",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-deephelp-4.stdout.txt",
+            "bytes": 366,
+            "sha256": "8dc8b05dfe931006de942381b35e2f4a423e827ed74ff91996d1245f4f109437"
+          },
+          "stderr": {
+            "path": "book7-deephelp-4.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-deephelp-5.json",
+          "name": "book7-deephelp-5",
+          "argv": [
+            "expression",
+            "accept-chapter",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-deephelp-5.stdout.txt",
+            "bytes": 356,
+            "sha256": "341f4031c86f002b7459e5cd1af72003cdb8c3412790bd6f92f90a02a033a20b"
+          },
+          "stderr": {
+            "path": "book7-deephelp-5.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-deephelp-6.json",
+          "name": "book7-deephelp-6",
+          "argv": [
+            "structure",
+            "publish",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-deephelp-6.stdout.txt",
+            "bytes": 365,
+            "sha256": "28eef94ce089bdba7f01c9aba3de043f374f552bd52b5af9d9e22158e1e8556a"
+          },
+          "stderr": {
+            "path": "book7-deephelp-6.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-direction-accept.json",
+          "name": "book7-direction-accept",
+          "argv": [
+            "series",
+            "journey",
+            "accept-book",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "book-direction-4cc8aaa6a14a432fab2b98e3b0339bd5"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-direction-accept.stdout.txt",
+            "bytes": 44,
+            "sha256": "5539e00b7504ce2923869c6f94a127af01e417668a59342516b6535e7d2735b2"
+          },
+          "stderr": {
+            "path": "book7-direction-accept.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-direction-propose-corrected.json",
+          "name": "book7-direction-propose-corrected",
+          "argv": [
+            "series",
+            "journey",
+            "propose-book",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "--input",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-direction.yaml"
+          ],
+          "returncode": 1,
+          "stdout": {
+            "path": "book7-direction-propose-corrected.stdout.txt",
+            "bytes": 325,
+            "sha256": "f55dfaa2d0e43a29df35518fa584bca0823f83a150309b5199d0a7da83164572"
+          },
+          "stderr": {
+            "path": "book7-direction-propose-corrected.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-direction-propose-final.json",
+          "name": "book7-direction-propose-final",
+          "argv": [
+            "series",
+            "journey",
+            "propose-book",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "--input",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-direction.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-direction-propose-final.stdout.txt",
+            "bytes": 96,
+            "sha256": "d2d4a40ba053f3a8a290db07a4fa3810cfad0425c3e02ef7ce50d379e311625d"
+          },
+          "stderr": {
+            "path": "book7-direction-propose-final.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-direction-propose.json",
+          "name": "book7-direction-propose",
+          "argv": [
+            "series",
+            "journey",
+            "propose-book",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "--input",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-direction.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-direction-propose.stdout.txt",
+            "bytes": 96,
+            "sha256": "c35d3e1945cdf413cec9899a149e6daa4a1a523ff44485eba473fb53fc70c9ac"
+          },
+          "stderr": {
+            "path": "book7-direction-propose.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-export-book.json",
+          "name": "book7-export-book",
+          "argv": [
+            "expression",
+            "export-book",
+            "book_01:expression_v001",
+            "--project",
+            ".",
+            "--output",
+            "exports\\the-quiet-basin.md"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-export-book.stdout.txt",
+            "bytes": 28,
+            "sha256": "ab2cfc4bf858ee17d0f2cf0a02fa23d171d2b4eab01605d25057e3554270219f"
+          },
+          "stderr": {
+            "path": "book7-export-book.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-export-chapter.json",
+          "name": "book7-export-chapter",
+          "argv": [
+            "expression",
+            "export-chapter",
+            "chapter_01:expression_v001",
+            "--project",
+            ".",
+            "--output",
+            "exports\\the-quiet-basin-chapter.md",
+            "--clean"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-export-chapter.stdout.txt",
+            "bytes": 36,
+            "sha256": "54b0a85a2cbdc85904fac0784e604b04a89ad21b48e2aa6de798e2f11427fcd2"
+          },
+          "stderr": {
+            "path": "book7-export-chapter.stderr.txt",
+            "bytes": 326,
+            "sha256": "6654edb0f84b227e7c6d1c2c6059b57933a9ce6f4fb9642a000c2c03f0d4515d"
+          }
+        },
+        {
+          "metadata": "book7-help-1.json",
+          "name": "book7-help-1",
+          "argv": [
+            "scene",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-help-1.stdout.txt",
+            "bytes": 214,
+            "sha256": "23241e17e6f657bc9b6482e25d3f21524b0aa615927adc30b0ee152e75e03e75"
+          },
+          "stderr": {
+            "path": "book7-help-1.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-help-2.json",
+          "name": "book7-help-2",
+          "argv": [
+            "realization",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-help-2.stdout.txt",
+            "bytes": 794,
+            "sha256": "408db2108989620f45ab825a24270618e27dd724d83e19043dde4b897d22c7bf"
+          },
+          "stderr": {
+            "path": "book7-help-2.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-help-3.json",
+          "name": "book7-help-3",
+          "argv": [
+            "expression",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-help-3.stdout.txt",
+            "bytes": 5777,
+            "sha256": "482a1441e9da88fd7300fd413c1bad6d93334cf0bb2e034b889a2b8dcf97476f"
+          },
+          "stderr": {
+            "path": "book7-help-3.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-help-4.json",
+          "name": "book7-help-4",
+          "argv": [
+            "book",
+            "build",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-help-4.stdout.txt",
+            "bytes": 178,
+            "sha256": "ffc25b8c4564fd261f74434a5f494ba1dca86a9b0f62fafeeb525aa3f4e9d9cb"
+          },
+          "stderr": {
+            "path": "book7-help-4.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-help-5.json",
+          "name": "book7-help-5",
+          "argv": [
+            "export",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-help-5.stdout.txt",
+            "bytes": 177,
+            "sha256": "8281d427ceb212402831bb99afa2d03c7c7847b7e48728851640bfb986b708e3"
+          },
+          "stderr": {
+            "path": "book7-help-5.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-identity-accept.json",
+          "name": "book7-identity-accept",
+          "argv": [
+            "identity",
+            "accept-candidate",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-identity-candidate.yaml",
+            "--output",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\story_identity.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-identity-accept.stdout.txt",
+            "bytes": 312,
+            "sha256": "e8e6cf8aa37338384e48f4b9ff019cef6b8dd8380e372589bd92edc2a08f9aa7"
+          },
+          "stderr": {
+            "path": "book7-identity-accept.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-identity-candidate.json",
+          "name": "book7-identity-candidate",
+          "argv": [
+            "series",
+            "identity-candidate",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "--book",
+            "7",
+            "--output",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-identity-candidate.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-identity-candidate.stdout.txt",
+            "bytes": 451,
+            "sha256": "27ffc26059ad692e4a1cf1d0c157d3957b2492d26630fdb4e2a2fda90f96d1b6"
+          },
+          "stderr": {
+            "path": "book7-identity-candidate.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-identity-compile.json",
+          "name": "book7-identity-compile",
+          "argv": [
+            "identity",
+            "compile",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-identity-candidate.yaml",
+            "--output",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-blueprint.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-identity-compile.stdout.txt",
+            "bytes": 692,
+            "sha256": "bf48d96beeda741932063c4fe31561b517431a5c836159149badd6fb96d75a5d"
+          },
+          "stderr": {
+            "path": "book7-identity-compile.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-identity-validate.json",
+          "name": "book7-identity-validate",
+          "argv": [
+            "identity",
+            "validate",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-identity-candidate.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-identity-validate.stdout.txt",
+            "bytes": 382,
+            "sha256": "0bbd516b2717c2a825d90a048ff0470ecad00b93e8152361d5f362b3fe7af2d5"
+          },
+          "stderr": {
+            "path": "book7-identity-validate.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-inspect-book.json",
+          "name": "book7-inspect-book",
+          "argv": [
+            "expression",
+            "inspect-book",
+            "book_01:expression_v001",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-inspect-book.stdout.txt",
+            "bytes": 1150,
+            "sha256": "66b523b81adf8f6aebfe73881afb74effea1e72233465bfaee4edf6da6b88b10"
+          },
+          "stderr": {
+            "path": "book7-inspect-book.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-inspect-chapter.json",
+          "name": "book7-inspect-chapter",
+          "argv": [
+            "expression",
+            "inspect-chapter",
+            "chapter_01:expression_v001",
+            "--project",
+            ".",
+            "--json",
+            "--verbose"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-inspect-chapter.stdout.txt",
+            "bytes": 5201,
+            "sha256": "35a2a5edc1b434421849bee848a53d9a52e74332566e79d85c35ca94ea44edf8"
+          },
+          "stderr": {
+            "path": "book7-inspect-chapter.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-plan-next-book.json",
+          "name": "book7-plan-next-book",
+          "argv": [
+            "series",
+            "journey",
+            "plan-next-book",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "--book",
+            "7",
+            "--intent",
+            "Continue the accepted ongoing Series with a distinct courtyard rain-garden mystery: the barrel loses water after a repair. Inez wants to trace the physical path, Nessa wants keep the garden useful without naming a resident, and Ren may give one requested date check without becoming the continuing verifier. Carry forward the earlier open invitation and one-date evidence rule, but preserve the ended Book 5 offer and require a fresh one-day offer for any access.",
+            "--relevance",
+            "B5-02~59E923",
+            "--relevance",
+            "B6-02~B90D66",
+            "--relevance",
+            "B6-03~D31096"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-plan-next-book.stdout.txt",
+            "bytes": 37,
+            "sha256": "c5db22751dcb3c38a80e3730ef4ad40c9a5502f2a5c25e368efb951a8648f6d5"
+          },
+          "stderr": {
+            "path": "book7-plan-next-book.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-project-init.json",
+          "name": "book7-project-init",
+          "argv": [
+            "init",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464",
+            "--from",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-blueprint.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-project-init.stdout.txt",
+            "bytes": 123,
+            "sha256": "825b22e28add8e8144c810014babafa474469091bbfe1b0869020870524ec097"
+          },
+          "stderr": {
+            "path": "book7-project-init.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-project-status-initial.json",
+          "name": "book7-project-status-initial",
+          "argv": [
+            "status",
+            "--project",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464",
+            "--verbose"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-project-status-initial.stdout.txt",
+            "bytes": 416,
+            "sha256": "dc7fb935fbcfccec9ebc7e4dff10692c2c76cb67192f34d14f3a8904da6e577f"
+          },
+          "stderr": {
+            "path": "book7-project-status-initial.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-project-status.json",
+          "name": "book7-project-status",
+          "argv": [
+            "status",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464"
+          ],
+          "returncode": 2,
+          "stdout": {
+            "path": "book7-project-status.stdout.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stderr": {
+            "path": "book7-project-status.stderr.txt",
+            "bytes": 803,
+            "sha256": "9bfb07ccebdb3efc6aa81eefcd99b0976907fc0b4001bb43e4147b83dff570d2"
+          }
+        },
+        {
+          "metadata": "book7-proposal-inspect-cast-selected.json",
+          "name": "book7-proposal-inspect-cast-selected",
+          "argv": [
+            "structure",
+            "proposal",
+            "inspect",
+            "structure/proposals/repair_3_character_identity_missing.yaml",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-proposal-inspect-cast-selected.stdout.txt",
+            "bytes": 22808,
+            "sha256": "84b053082bce25f00338ae6924763823901405df36373f419a4b76e1ac37aa43"
+          },
+          "stderr": {
+            "path": "book7-proposal-inspect-cast-selected.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-proposal-inspect-roster.json",
+          "name": "book7-proposal-inspect-roster",
+          "argv": [
+            "structure",
+            "proposal",
+            "inspect",
+            "structure/proposals/repair_1_identity_propagation_role_rule_ambiguous_subject.yaml",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-proposal-inspect-roster.stdout.txt",
+            "bytes": 1667,
+            "sha256": "90ff6402c101b79c7de39b034a5b1b458afc3b742ab72709b7efa6d90466c144"
+          },
+          "stderr": {
+            "path": "book7-proposal-inspect-roster.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-proposal-inspect-theme.json",
+          "name": "book7-proposal-inspect-theme",
+          "argv": [
+            "structure",
+            "proposal",
+            "inspect",
+            "structure/proposals/repair_9_theme_thesis_looks_auto_generated.yaml",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-proposal-inspect-theme.stdout.txt",
+            "bytes": 2149,
+            "sha256": "04659b3e08c677edff2e1a397b333464bc0cbfbe485d14b445c9ea1b004a8669"
+          },
+          "stderr": {
+            "path": "book7-proposal-inspect-theme.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-proposal-select-cast.json",
+          "name": "book7-proposal-select-cast",
+          "argv": [
+            "structure",
+            "proposal",
+            "select",
+            "structure/proposals/repair_3_character_identity_missing.yaml",
+            "--option",
+            "preserve_intent_1",
+            "--author",
+            "Simulated Author",
+            "--custom-data",
+            "structure/book7-cast-custom-data.yaml",
+            "--project",
+            "."
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-proposal-select-cast.stdout.txt",
+            "bytes": 8310,
+            "sha256": "00b68fa54bb04f9384c49aa03482712ac888305099d2eb51500aa7c83d53295d"
+          },
+          "stderr": {
+            "path": "book7-proposal-select-cast.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-series-accept-outcome-final.json",
+          "name": "book7-series-accept-outcome-final",
+          "argv": [
+            "series",
+            "journey",
+            "accept-outcome",
+            ".",
+            "rooms-in-common-book-7-quiet-basin-v1"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-series-accept-outcome-final.stdout.txt",
+            "bytes": 26,
+            "sha256": "17020fe2d0b50cd0229fbd95dea0ea2e37fde912508bf5922f4adfe6304c4c3f"
+          },
+          "stderr": {
+            "path": "book7-series-accept-outcome-final.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-series-accept-outcome.json",
+          "name": "book7-series-accept-outcome",
+          "argv": [
+            "series",
+            "journey",
+            "accept-outcome",
+            ".",
+            "rooms-in-common-book-7-quiet-basin-v1"
+          ],
+          "returncode": 1,
+          "stdout": {
+            "path": "book7-series-accept-outcome.stdout.txt",
+            "bytes": 133,
+            "sha256": "eafcf7d176efc2fc607caebcdb9fc2f291e179e03bd93f8eb1720e7255075f44"
+          },
+          "stderr": {
+            "path": "book7-series-accept-outcome.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-series-accepted-facts-before-outcome.json",
+          "name": "book7-series-accepted-facts-before-outcome",
+          "argv": [
+            "series",
+            "journey",
+            "accepted-facts",
+            ".",
+            "--book",
+            "7",
+            "--detail"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-series-accepted-facts-before-outcome.stdout.txt",
+            "bytes": 4662,
+            "sha256": "58a37eca4f89cff067f8f4031939d10a2144d6297bc24876627e4a2e40310a29"
+          },
+          "stderr": {
+            "path": "book7-series-accepted-facts-before-outcome.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-series-decision.json",
+          "name": "book7-series-decision",
+          "argv": [
+            "series",
+            "journey",
+            "decide",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "book-7-next-decision-b55b6bdb211841b49b822ba17612519d",
+            "--choice",
+            "recommended",
+            "--repeated"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-series-decision.stdout.txt",
+            "bytes": 46,
+            "sha256": "064cde12dbc608d8e89c32b04532dc24eed5979d6c24cf7797c867a591363d2b"
+          },
+          "stderr": {
+            "path": "book7-series-decision.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-series-focus.json",
+          "name": "book7-series-focus",
+          "argv": [
+            "series",
+            "journey",
+            "focus",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "--book",
+            "7",
+            "--input",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-focus-seed.yaml",
+            "--detail"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-series-focus.stdout.txt",
+            "bytes": 2373,
+            "sha256": "8d2a6186b21fc5f19a0c46dfe9905309866091cbc0d110f5001de04f59c0f5f1"
+          },
+          "stderr": {
+            "path": "book7-series-focus.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-series-import-source.json",
+          "name": "book7-series-import-source",
+          "argv": [
+            "series",
+            "import-book-expression-source",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "--book",
+            "7",
+            "--book-project",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464",
+            "--identity-candidate",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-identity-candidate.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-series-import-source.stdout.txt",
+            "bytes": 241,
+            "sha256": "f51a63e9280d41bcc26978eb4c42d7f0b4bcc9f95b2d4b03992cadbdc6b7341f"
+          },
+          "stderr": {
+            "path": "book7-series-import-source.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-series-map-before-outcome.json",
+          "name": "book7-series-map-before-outcome",
+          "argv": [
+            "series",
+            "journey",
+            "map",
+            ".",
+            "--book",
+            "7",
+            "--detail",
+            "--repeated"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-series-map-before-outcome.stdout.txt",
+            "bytes": 10174,
+            "sha256": "15fbc4ca58edc04a4e4cfc1db8d4e1eca489d32a6a079335d53748e1cdb0c41d"
+          },
+          "stderr": {
+            "path": "book7-series-map-before-outcome.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-series-map.json",
+          "name": "book7-series-map",
+          "argv": [
+            "series",
+            "journey",
+            "map",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "--book",
+            "7",
+            "--detail"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-series-map.stdout.txt",
+            "bytes": 10174,
+            "sha256": "15fbc4ca58edc04a4e4cfc1db8d4e1eca489d32a6a079335d53748e1cdb0c41d"
+          },
+          "stderr": {
+            "path": "book7-series-map.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-series-propose-outcome-final.json",
+          "name": "book7-series-propose-outcome-final",
+          "argv": [
+            "series",
+            "journey",
+            "propose-outcome",
+            ".",
+            "--input",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-outcome-candidate.json",
+            "--use-current-book-expression"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-series-propose-outcome-final.stdout.txt",
+            "bytes": 324,
+            "sha256": "6b77ed71abf25a68dc42328205036a8e403b0349cee18c46b9a5fe78e06b6e20"
+          },
+          "stderr": {
+            "path": "book7-series-propose-outcome-final.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-series-propose-outcome-revised.json",
+          "name": "book7-series-propose-outcome-revised",
+          "argv": [
+            "series",
+            "journey",
+            "propose-outcome",
+            ".",
+            "--input",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-outcome-candidate.json",
+            "--use-current-book-expression"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-series-propose-outcome-revised.stdout.txt",
+            "bytes": 324,
+            "sha256": "6b77ed71abf25a68dc42328205036a8e403b0349cee18c46b9a5fe78e06b6e20"
+          },
+          "stderr": {
+            "path": "book7-series-propose-outcome-revised.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-series-propose-outcome.json",
+          "name": "book7-series-propose-outcome",
+          "argv": [
+            "series",
+            "journey",
+            "propose-outcome",
+            ".",
+            "--input",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-outcome-candidate.json",
+            "--use-current-book-expression"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-series-propose-outcome.stdout.txt",
+            "bytes": 324,
+            "sha256": "6b77ed71abf25a68dc42328205036a8e403b0349cee18c46b9a5fe78e06b6e20"
+          },
+          "stderr": {
+            "path": "book7-series-propose-outcome.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-series-review-after-intent.json",
+          "name": "book7-series-review-after-intent",
+          "argv": [
+            "series",
+            "review",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "--book",
+            "7",
+            "--detail"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-series-review-after-intent.stdout.txt",
+            "bytes": 12724,
+            "sha256": "f3f1a38c264d11230174791b4dd872871ddd0476f21c63e865d9a2fa7707736c"
+          },
+          "stderr": {
+            "path": "book7-series-review-after-intent.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-series-review-after-outcome.json",
+          "name": "book7-series-review-after-outcome",
+          "argv": [
+            "series",
+            "review",
+            ".",
+            "--book",
+            "7",
+            "--detail"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-series-review-after-outcome.stdout.txt",
+            "bytes": 12770,
+            "sha256": "3a9ca0e163e3946eb275a0432409ead144a7691f571b15181b5b30b83cc8acbd"
+          },
+          "stderr": {
+            "path": "book7-series-review-after-outcome.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-state-check-after-cast.json",
+          "name": "book7-state-check-after-cast",
+          "argv": [
+            "state",
+            "check",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-state-check-after-cast.stdout.txt",
+            "bytes": 6596,
+            "sha256": "ca80655dd791824864b366a02ac5f3a86bb4456224475d96eb644475be0a27cf"
+          },
+          "stderr": {
+            "path": "book7-state-check-after-cast.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-state-check-initial.json",
+          "name": "book7-state-check-initial",
+          "argv": [
+            "state",
+            "check",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-state-check-initial.stdout.txt",
+            "bytes": 3932,
+            "sha256": "668d6419a81053a548fb3091bae6d39e72ef02fbf320ee312a51c04e3e60f2d6"
+          },
+          "stderr": {
+            "path": "book7-state-check-initial.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-status-help.json",
+          "name": "book7-status-help",
+          "argv": [
+            "status",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-status-help.stdout.txt",
+            "bytes": 324,
+            "sha256": "fcbade1980c91d80cb5bc9a8cc57584ad3999e508cda100d044a2a3ff1a60af6"
+          },
+          "stderr": {
+            "path": "book7-status-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-structure-diagnose-after-cast.json",
+          "name": "book7-structure-diagnose-after-cast",
+          "argv": [
+            "structure",
+            "diagnose",
+            "blueprint.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-structure-diagnose-after-cast.stdout.txt",
+            "bytes": 6357,
+            "sha256": "006bb0eefdf69c2100002719dc3b5b77e9bb095a4d2f0d20baf7054146655fbf"
+          },
+          "stderr": {
+            "path": "book7-structure-diagnose-after-cast.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-structure-diagnose-after-theme.json",
+          "name": "book7-structure-diagnose-after-theme",
+          "argv": [
+            "structure",
+            "diagnose",
+            "blueprint.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-structure-diagnose-after-theme.stdout.txt",
+            "bytes": 4786,
+            "sha256": "0dda4b68205cd7a9823fb44c326493eaf79379e81666b589653520ba84822c5b"
+          },
+          "stderr": {
+            "path": "book7-structure-diagnose-after-theme.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-structure-diagnose-initial.json",
+          "name": "book7-structure-diagnose-initial",
+          "argv": [
+            "structure",
+            "diagnose",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\blueprint.yaml",
+            "--output",
+            "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-structure-diagnostics.json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-structure-diagnose-initial.stdout.txt",
+            "bytes": 3636,
+            "sha256": "158c28942e03bcb9ece38412d59a9d5b9e9f6454d062fe22f52302b001856076"
+          },
+          "stderr": {
+            "path": "book7-structure-diagnose-initial.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-structure-generate-help.json",
+          "name": "book7-structure-generate-help",
+          "argv": [
+            "structure",
+            "generate",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-structure-generate-help.stdout.txt",
+            "bytes": 560,
+            "sha256": "7ac1f037094eee0f86a7a28eba84a316a8e532d1b590a82a3226d700b4bfc740"
+          },
+          "stderr": {
+            "path": "book7-structure-generate-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-structure-help.json",
+          "name": "book7-structure-help",
+          "argv": [
+            "structure",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-structure-help.stdout.txt",
+            "bytes": 1128,
+            "sha256": "44a2d80b6fe530e658a560c09fc7cb53a810b3eaae544b46e342ce6e88e67a86"
+          },
+          "stderr": {
+            "path": "book7-structure-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-structure-proposals-after-cast.json",
+          "name": "book7-structure-proposals-after-cast",
+          "argv": [
+            "structure",
+            "propose-repairs",
+            "blueprint.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-structure-proposals-after-cast.stdout.txt",
+            "bytes": 1738,
+            "sha256": "1ce382e8abdb9cbdeff44b5f249cabc579e3af4507c6bf2c843a7dfa6f5891cf"
+          },
+          "stderr": {
+            "path": "book7-structure-proposals-after-cast.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-structure-propose-repairs-help.json",
+          "name": "book7-structure-propose-repairs-help",
+          "argv": [
+            "structure",
+            "propose-repairs",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-structure-propose-repairs-help.stdout.txt",
+            "bytes": 153,
+            "sha256": "7bcbc29c1161d523c1c266fb1aa576583e41097a37577aacd9594dd6b15e4c4d"
+          },
+          "stderr": {
+            "path": "book7-structure-propose-repairs-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-structure-propose-repairs.json",
+          "name": "book7-structure-propose-repairs",
+          "argv": [
+            "structure",
+            "propose-repairs",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\blueprint.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-structure-propose-repairs.stdout.txt",
+            "bytes": 1933,
+            "sha256": "2d9a4b3485a69640755a9a4491f1edd0b3acd1d78c4a347d5dafeac43a013811"
+          },
+          "stderr": {
+            "path": "book7-structure-propose-repairs.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-structure-revision-plan-cast.json",
+          "name": "book7-structure-revision-plan-cast",
+          "argv": [
+            "structure",
+            "revision",
+            "plan",
+            "--proposal",
+            "structure/proposals/repair_3_character_identity_missing.yaml",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-structure-revision-plan-cast.stdout.txt",
+            "bytes": 12764,
+            "sha256": "381fc5cf4755c2f72bbccfd3f13ddb30481ec27ef84a347de2b662d37ea37c05"
+          },
+          "stderr": {
+            "path": "book7-structure-revision-plan-cast.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-theme-plan-apply.json",
+          "name": "book7-theme-plan-apply",
+          "argv": [
+            "structure",
+            "revision",
+            "apply",
+            "plan_2e7c5c13147b5d9448ea4afe",
+            "--project",
+            ".",
+            "--confirm"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-theme-plan-apply.stdout.txt",
+            "bytes": 173,
+            "sha256": "eb0c5587bf6206338f30a3044822c9a2828e8a1e9666ef6f708590d45167d779"
+          },
+          "stderr": {
+            "path": "book7-theme-plan-apply.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-theme-plan-preview.json",
+          "name": "book7-theme-plan-preview",
+          "argv": [
+            "structure",
+            "revision",
+            "preview",
+            "plan_2e7c5c13147b5d9448ea4afe",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-theme-plan-preview.stdout.txt",
+            "bytes": 4476,
+            "sha256": "25b8bc530ec78e94333c7e574ab23fb0d106530152e90e075a389f1f72f28109"
+          },
+          "stderr": {
+            "path": "book7-theme-plan-preview.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-theme-plan-validate.json",
+          "name": "book7-theme-plan-validate",
+          "argv": [
+            "structure",
+            "revision",
+            "validate",
+            "plan_2e7c5c13147b5d9448ea4afe",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-theme-plan-validate.stdout.txt",
+            "bytes": 607,
+            "sha256": "8471a24fa549cf85dd6f934153db9d1660f8e5a19a4a87b490478f0aee0d9aa1"
+          },
+          "stderr": {
+            "path": "book7-theme-plan-validate.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-theme-plan.json",
+          "name": "book7-theme-plan",
+          "argv": [
+            "structure",
+            "revision",
+            "plan",
+            "--proposal",
+            "structure/proposals/repair_9_theme_thesis_looks_auto_generated.yaml",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-theme-plan.stdout.txt",
+            "bytes": 1897,
+            "sha256": "68c456bc175e29d75d0af7251801dcc2ee8d05eb55464eae45bc190ee726a7b6"
+          },
+          "stderr": {
+            "path": "book7-theme-plan.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-theme-proposal-select.json",
+          "name": "book7-theme-proposal-select",
+          "argv": [
+            "structure",
+            "proposal",
+            "select",
+            "structure/proposals/repair_9_theme_thesis_looks_auto_generated.yaml",
+            "--option",
+            "preserve_intent_1",
+            "--author",
+            "Simulated Author",
+            "--custom-data",
+            "structure/book7-theme-custom-data.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-theme-proposal-select.stdout.txt",
+            "bytes": 1924,
+            "sha256": "e381595999e3c5a8b6c110ce553b16294cf81745ce40f3e03ab661329c8e5819"
+          },
+          "stderr": {
+            "path": "book7-theme-proposal-select.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-theme-reassess.json",
+          "name": "book7-theme-reassess",
+          "argv": [
+            "structure",
+            "revision",
+            "reassess",
+            "app_c4dd23780de01797",
+            "--project",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-theme-reassess.stdout.txt",
+            "bytes": 590,
+            "sha256": "36b596604f58dee7f0db4bcefd9330fbd4b78d5d81ce257996898a7ff08cdd24"
+          },
+          "stderr": {
+            "path": "book7-theme-reassess.stderr.txt",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        {
+          "metadata": "book7-workflow-help.json",
+          "name": "book7-workflow-help",
+          "argv": [
+            "workflow",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-workflow-help.stdout.txt",
+            "bytes": 429,
+            "sha256": "80079594a460176635a2a30e92d1249940af99f3366f367db5e428dbf39c6127"
+          },
+          "stderr": {
+            "path": "book7-workflow-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-workflow-next-after-theme.json",
+          "name": "book7-workflow-next-after-theme",
+          "argv": [
+            "workflow",
+            "next",
+            ".",
+            "--json"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-workflow-next-after-theme.stdout.txt",
+            "bytes": 682,
+            "sha256": "447bb1f317113fcebd73b920da74a149aded5f699824520548e9262f187c7f92"
+          },
+          "stderr": {
+            "path": "book7-workflow-next-after-theme.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "book7-workflow-next-initial.json",
+          "name": "book7-workflow-next-initial",
+          "argv": [
+            "workflow",
+            "next",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "book7-workflow-next-initial.stdout.txt",
+            "bytes": 217,
+            "sha256": "b3bd7f9a225a172a82a790694b04c81a48f1a374ffbadfa0f6385c22380bc5c4"
+          },
+          "stderr": {
+            "path": "book7-workflow-next-initial.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "series-accepted-facts-book7.json",
+          "name": "series-accepted-facts-book7",
+          "argv": [
+            "series",
+            "journey",
+            "accepted-facts",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "--book",
+            "7"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "series-accepted-facts-book7.stdout.txt",
+            "bytes": 1904,
+            "sha256": "2f816ee8757a5e12dcefb2c38ad054c10ade2e72c01ce684b0d9131fdd7a11a3"
+          },
+          "stderr": {
+            "path": "series-accepted-facts-book7.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "series-accepted-facts-help.json",
+          "name": "series-accepted-facts-help",
+          "argv": [
+            "series",
+            "journey",
+            "accepted-facts",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "series-accepted-facts-help.stdout.txt",
+            "bytes": 335,
+            "sha256": "2f3024d091981d508f2e31d978a9de7e1a2bf24feaf562eec3cdfb3fba35338d"
+          },
+          "stderr": {
+            "path": "series-accepted-facts-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "series-book8-accepted-facts.json",
+          "name": "series-book8-accepted-facts",
+          "argv": [
+            "series",
+            "journey",
+            "accepted-facts",
+            ".",
+            "--book",
+            "8",
+            "--detail"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "series-book8-accepted-facts.stdout.txt",
+            "bytes": 6458,
+            "sha256": "b422ae633e8de8a0e25e0b02ff631818f28e976ab1b606cfdbc3a7719576e65f"
+          },
+          "stderr": {
+            "path": "series-book8-accepted-facts.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "series-focus-book7.json",
+          "name": "series-focus-book7",
+          "argv": [
+            "series",
+            "focus",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "--book",
+            "7",
+            "--detail"
+          ],
+          "returncode": 1,
+          "stdout": {
+            "path": "series-focus-book7.stdout.txt",
+            "bytes": 56,
+            "sha256": "2235219aeb13d2666188d7793b9f1be1edd0f460376ff710a1222f941e204283"
+          },
+          "stderr": {
+            "path": "series-focus-book7.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "series-focus-help.json",
+          "name": "series-focus-help",
+          "argv": [
+            "series",
+            "focus",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "series-focus-help.stdout.txt",
+            "bytes": 224,
+            "sha256": "fdb6496567f68e8eebd284a148e5211b3d4164c1c90cc5cacf3ca773d5cc6e3f"
+          },
+          "stderr": {
+            "path": "series-focus-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "series-journey-help.json",
+          "name": "series-journey-help",
+          "argv": [
+            "series",
+            "journey",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "series-journey-help.stdout.txt",
+            "bytes": 1643,
+            "sha256": "f75a5f918337dbf223cd79917ec1e467851e7009705dcdefebf2a0c3d3d2cdb2"
+          },
+          "stderr": {
+            "path": "series-journey-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "series-map-book7.json",
+          "name": "series-map-book7",
+          "argv": [
+            "series",
+            "journey",
+            "map",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "--book",
+            "7"
+          ],
+          "returncode": 1,
+          "stdout": {
+            "path": "series-map-book7.stdout.txt",
+            "bytes": 97,
+            "sha256": "6ae07c43e14bb070c1f1276c7b07000c6d70e235c1f645410ea5b89844b52cdb"
+          },
+          "stderr": {
+            "path": "series-map-book7.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "series-map-help.json",
+          "name": "series-map-help",
+          "argv": [
+            "series",
+            "journey",
+            "map",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "series-map-help.stdout.txt",
+            "bytes": 357,
+            "sha256": "49a3fdaa4e57db40a91d8bd7b5cf3a878a48ab9a61277321492eb2a048cf5865"
+          },
+          "stderr": {
+            "path": "series-map-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "series-plan-next-book-help.json",
+          "name": "series-plan-next-book-help",
+          "argv": [
+            "series",
+            "journey",
+            "plan-next-book",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "series-plan-next-book-help.stdout.txt",
+            "bytes": 620,
+            "sha256": "0bb31a53dc43d29ab60fe75fd49cfde4f2b46943749566658971a90e75395b76"
+          },
+          "stderr": {
+            "path": "series-plan-next-book-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "series-review-book7.json",
+          "name": "series-review-book7",
+          "argv": [
+            "series",
+            "review",
+            "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+            "--book",
+            "7",
+            "--detail"
+          ],
+          "returncode": 1,
+          "stdout": {
+            "path": "series-review-book7.stdout.txt",
+            "bytes": 80,
+            "sha256": "9bf9a6b8f134389fe21a57d9d4d475e667edc14ff9890753dcc29b56e2f8261a"
+          },
+          "stderr": {
+            "path": "series-review-book7.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        },
+        {
+          "metadata": "series-review-help.json",
+          "name": "series-review-help",
+          "argv": [
+            "series",
+            "review",
+            "--help"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "series-review-help.stdout.txt",
+            "bytes": 225,
+            "sha256": "cf86b2b65ce758767fbd9a2cb0b4f26d0931d84606389dcc9387dbae00492fc8"
+          },
+          "stderr": {
+            "path": "series-review-help.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          }
+        }
+      ],
+      "note": "Each record retains its actual return code and stdout/stderr hashes. Nonzero exploratory or rejected attempts remain visible and are not counted as successful owner transitions."
+    },
+    "focused_regression": {
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "pytest",
+        "-o",
+        "addopts=",
+        "tests/test_structure_revision_plan_fail_closed.py",
+        "-q"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "focused-structure-revision-tests-captured.stdout.txt",
+        "bytes": 101,
+        "sha256": "0dca227d7ca150ac76d9c678d5770f9508ed6361326a7e2b762d56f26ba43dc7"
+      },
+      "stderr": {
+        "path": "focused-structure-revision-tests-captured.stderr.txt",
+        "bytes": 648,
+        "sha256": "fc6b0ab4b2fd0c83151c46674bcc483e817366e81fda05c375a72ec691614c05"
+      },
+      "result": "6 passed in 10.73s; pytest emitted a Windows temp-pointer cleanup PermissionError after test completion while returning exit code 0."
+    },
+    "ruff": "All checks passed for both changed source files, the focused regression test, and retained evidence scripts.",
+    "git_diff_check": "PASS"
+  },
+  "limits": [
+    "This is one compact Book and one Series Book continuation, not an M5 or M6 completeness claim.",
+    "The Book exported locally as clean Markdown; no HTML or EPUB publication was performed in this journey.",
+    "No full L3 suite, human usability qualification, independent creative-effectiveness assessment, or release qualification is claimed.",
+    "This journey advances P6/C9 but does not establish M5, C9 completion, M6, the full C1-C12 obligation set, or human usability.",
+    "The focused test is L1 evidence only; no full regression, integrated application qualification, or release qualification is claimed."
+  ],
+  "next_selected_responsibility": "C11/P3: connect accepted Series history and explicit later-Book intent to the existing Series Working Book/Studio path, surface a usable next action, and verify source currentness and fresh-process resume."
+}

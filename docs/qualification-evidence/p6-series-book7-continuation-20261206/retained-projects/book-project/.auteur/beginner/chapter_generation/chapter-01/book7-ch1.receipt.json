@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "command_id": "book7-ch1",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-book7-ch1",
+  "source_fingerprint": "c58c1c5f6ce48e43d0f65d34a4b39cd3f864967a8c8329810987ff0d301743ce",
+  "request_id": "chapter-01-book7-ch1:e4b034d7e69ee2c1",
+  "request_sha256": "e4b034d7e69ee2c122216e58d87bcc4f5506380d4f2a027505cb258e6ef3514d",
+  "artistic_goal": "Let the physical leak resolve the central question; keep the unnamed neighbor private, show Nessa's boundary as care, and make Ren's one check complete.",
+  "draft_version": 1,
+  "candidate_sha256": "721c34f7b9b1bb6767b6fc9a1ba4cabb7424ab389e4b285cbadc745cfbd35f28",
+  "response_sha256": "91a6be5e7ac5f53752686dcdf066ffe3133127254d85acff141764c8ac311e0e",
+  "response_file": "book7-ch1.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

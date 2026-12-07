@@ -1,0 +1,1 @@
+Error: State transition book7-fresh-inspection-permission-ends before value does not match anonymous resident offer.interval choice

@@ -1,0 +1,10 @@
+usage: auteur cartographer [-h] {compile,validate} ...
+
+positional arguments:
+  {compile,validate}
+    compile           Compile a blueprint into a unified cartographer outline.
+    validate          Deterministic, local validator for compiled cartographer
+                      outlines.
+
+options:
+  -h, --help          show this help message and exit

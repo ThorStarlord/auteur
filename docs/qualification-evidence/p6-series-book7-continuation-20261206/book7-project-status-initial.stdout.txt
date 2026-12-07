@@ -1,0 +1,19 @@
+Project: The Quiet Basin
+  Path:    C:\Users\Admin\AppData\Local\Temp\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464
+
+Identity:  present
+  Title:    The Quiet Basin
+  Genre:    mystery
+  Mode:     intimate
+  Medium:   short_story
+
+Blueprint: published (1 chapters planned)
+
+Structure: not yet diagnosed
+
+Book:
+  Expression: missing
+  Acceptances: 0
+
+Reconciliation: not_started
+

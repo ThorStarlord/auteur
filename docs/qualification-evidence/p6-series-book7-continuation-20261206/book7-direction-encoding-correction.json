@@ -1,0 +1,14 @@
+{
+  "captured_at": "2026-12-06T23:50:10.6981621Z",
+  "prior_proposal_id": "book-direction-13c59759f07f46be92d358606d6610bc",
+  "superseded_input_sha256": "165322f65c7804ae920bd4e61fa90abc14a58c3298ef34b8b8da0bcfcc3d262e",
+  "corrected_input_sha256": "69e5e2901c38e0a8a287fa321e784116b51eb35a49c5d95af32a8e5d820b9544",
+  "correction": "Restored apostrophes lost as '?' during shell-to-file text transport by loading the original YAML structure and safely re-serializing it; narrative values otherwise unchanged.",
+  "source_head": "5d86a9d85cf07bf58f1a1fe12c8a6bcee8c1a9dd",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+  "intermediate_restore_attempt": {
+    "capture": "book7-direction-propose-corrected",
+    "returncode": 1,
+    "cause": "YAML single-quoted scalar apostrophes were not escaped in the first repair attempt; no proposal was accepted."
+  }
+}

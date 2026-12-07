@@ -1,0 +1,8 @@
+usage: auteur structure publish [-h] [--project PROJECT] [--output OUTPUT]
+                                [--format {yaml,md}]
+
+options:
+  -h, --help          show this help message and exit
+  --project PROJECT   Project root directory.
+  --output OUTPUT     Output path for the published document.
+  --format {yaml,md}  Output format (default: markdown).

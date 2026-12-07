@@ -1,0 +1,3 @@
+Success: compiled identity H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-series-book7-continuation-20261206\book7-identity-candidate.yaml to blueprint H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-series-book7-continuation-20261206\book7-blueprint.yaml
+warning: [identity.propagation.role_rule.ambiguous_subject] Multiple declared transformation subjects; no single unambiguous correspondence exists (BLOCKED, no mutation).
+warning: [identity.propagation.role_rule.ambiguous_subject] Multiple declared transformation subjects; no single unambiguous correspondence exists (BLOCKED, no mutation).

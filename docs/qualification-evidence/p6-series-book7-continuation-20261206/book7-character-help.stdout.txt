@@ -1,0 +1,12 @@
+usage: auteur character [-h] {categorize,diagnose,show} ...
+
+positional arguments:
+  {categorize,diagnose,show}
+    categorize          Automatically propose character identity and
+                        categorization from existing blueprint data.
+    diagnose            Run character categorization diagnostics on a
+                        blueprint.
+    show                Show character categorization summary for a blueprint.
+
+options:
+  -h, --help            show this help message and exit

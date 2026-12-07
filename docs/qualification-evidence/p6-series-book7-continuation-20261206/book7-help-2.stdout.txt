@@ -1,0 +1,15 @@
+usage: auteur realization [-h]
+                          {status,revise,candidates,generate-candidate,register-candidate,compare,reconcile} ...
+
+positional arguments:
+  {status,revise,candidates,generate-candidate,register-candidate,compare,reconcile}
+    status              Show convergence status for a chapter/scene.
+    revise              Inspect or initialize a revision workflow.
+    candidates          List working scene versions for a chapter or scene.
+    generate-candidate  Generate a working scene version.
+    register-candidate  Register an externally authored working scene version.
+    compare             Compare working scene versions.
+    reconcile           Create a story-update proposal.
+
+options:
+  -h, --help            show this help message and exit

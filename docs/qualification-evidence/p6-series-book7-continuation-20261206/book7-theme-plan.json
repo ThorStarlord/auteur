@@ -1,0 +1,31 @@
+{
+  "name": "book7-theme-plan",
+  "captured_at": "2026-12-07T00:18:43.102629+00:00",
+  "source_head": "5d86a9d85cf07bf58f1a1fe12c8a6bcee8c1a9dd",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464",
+  "argv": [
+    "structure",
+    "revision",
+    "plan",
+    "--proposal",
+    "structure/proposals/repair_9_theme_thesis_looks_auto_generated.yaml",
+    "--project",
+    ".",
+    "--json"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "book7-theme-plan.stdout.txt",
+    "bytes": 1897,
+    "sha256": "68c456bc175e29d75d0af7251801dcc2ee8d05eb55464eae45bc190ee726a7b6"
+  },
+  "stderr": {
+    "path": "book7-theme-plan.stderr.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

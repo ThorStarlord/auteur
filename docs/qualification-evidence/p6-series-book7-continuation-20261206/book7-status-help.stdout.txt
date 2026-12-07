@@ -1,0 +1,7 @@
+usage: auteur status [-h] [--project PROJECT] [--json] [--verbose]
+
+options:
+  -h, --help         show this help message and exit
+  --project PROJECT  Project root directory (default: current directory).
+  --json             Output raw JSON instead of formatted text.
+  --verbose          Show detailed artifact IDs.

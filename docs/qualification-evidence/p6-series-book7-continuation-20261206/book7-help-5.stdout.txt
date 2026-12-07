@@ -1,0 +1,8 @@
+usage: auteur export [-h] {chapter} ...
+
+positional arguments:
+  {chapter}
+    chapter   Export a chapter draft.
+
+options:
+  -h, --help  show this help message and exit

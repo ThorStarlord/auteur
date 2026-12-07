@@ -1,0 +1,18 @@
+{
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "request_id": "chapter-01-book7-ch1-scene-boundaries:481e894f1e095b48",
+  "request_sha256": "481e894f1e095b489ce19a3929c661895687045f589845cdfbdb35f5ef53dde8",
+  "candidate_id": "chapter-01-book7-ch1-scene-boundaries",
+  "prior_draft_sha256": "721c34f7b9b1bb6767b6fc9a1ba4cabb7424ab389e4b285cbadc745cfbd35f28",
+  "prior_draft_equals_first_host_response": true,
+  "response_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\.auteur\\beginner\\chapter_generation\\chapter-01\\book7-ch1-scene-boundaries.response.json",
+  "response_sha256": "cc9f03162d61a10bcc19258d77debcd07730d8560ceb5c066c2216da691e93a0",
+  "prose_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-chapter-response-v2.md",
+  "prose_sha256": "46215cb1ddd7627040c512579d3b99f97b4f0910774b3e2070a59b8ba5482190",
+  "word_count": 4043,
+  "change": "inserted one scene separator before the timed paper-wick test; all other draft bytes preserved",
+  "backend": "host-agent",
+  "runtime": "UNAVAILABLE",
+  "model": "UNAVAILABLE",
+  "claim": "host-authored revision submitted through the existing Chapter owner; no model-provider call"
+}

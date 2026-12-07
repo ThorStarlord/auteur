@@ -1,0 +1,9 @@
+event_id: evt_18ad82a5185fdba1
+plan_id: plan_42595f183430051b9eac2bb9
+event_type: applied
+timestamp: '2026-12-07T00:09:53.130258+00:00'
+data:
+  application_id: app_c4a0648031074cde
+  state: applied
+  success_count: 1
+  failure_count: 0

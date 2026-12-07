@@ -1,0 +1,30 @@
+{
+  "name": "book7-book-reconcile-plan",
+  "captured_at": "2026-12-07T01:00:46.338115+00:00",
+  "source_head": "5d86a9d85cf07bf58f1a1fe12c8a6bcee8c1a9dd",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464",
+  "argv": [
+    "expression",
+    "plan-book-reconciliation",
+    "inspection_20261207010005968217",
+    "--project",
+    ".",
+    "--json",
+    "--verbose"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "book7-book-reconcile-plan.stdout.txt",
+    "bytes": 834,
+    "sha256": "e22cdd88d24645651dfe4e32cbfdb8eafd932cd816a4a3f09304d4bc891ac06a"
+  },
+  "stderr": {
+    "path": "book7-book-reconcile-plan.stderr.txt",
+    "bytes": 246,
+    "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+  }
+}

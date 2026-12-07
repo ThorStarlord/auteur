@@ -1,0 +1,11 @@
+usage: auteur series journey accepted-facts [-h] --book BOOK [--detail]
+                                            project
+
+positional arguments:
+  project
+
+options:
+  -h, --help   show this help message and exit
+  --book BOOK
+  --detail     Show internal artifact, revision, and fact IDs hidden by
+               default.

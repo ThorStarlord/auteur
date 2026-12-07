@@ -1,0 +1,62 @@
+{
+  "plan_id": "plan_2e7c5c13147b5d9448ea4afe",
+  "state": "draft",
+  "targets": [
+    "blueprint"
+  ],
+  "operation_count": 3,
+  "operations": [
+    {
+      "operation_id": "op_0",
+      "target_id": "blueprint",
+      "target_type": "blueprint",
+      "operation_type": "update_outline_field",
+      "before_expectation": {},
+      "requested_change": {
+        "field": "theme.central_question",
+        "value": "What visible physical clue makes the water's route fair to infer?"
+      },
+      "preconditions": [],
+      "authority_level": "authority_bearing",
+      "predicted_consequences": [],
+      "order": 0
+    },
+    {
+      "operation_id": "op_1",
+      "target_id": "blueprint",
+      "target_type": "blueprint",
+      "operation_type": "update_outline_field",
+      "before_expectation": {},
+      "requested_change": {
+        "field": "theme.thesis",
+        "value": "Curiosity serves trust when each inference stays answerable to visible evidence and leaves a neighbor's privacy and future labor unclaimed."
+      },
+      "preconditions": [],
+      "authority_level": "authority_bearing",
+      "predicted_consequences": [],
+      "order": 1
+    },
+    {
+      "operation_id": "op_2",
+      "target_id": "blueprint",
+      "target_type": "blueprint",
+      "operation_type": "update_outline_field",
+      "before_expectation": {},
+      "requested_change": {
+        "field": "theme.motifs",
+        "value": [
+          "waterline",
+          "dates",
+          "invitation"
+        ]
+      },
+      "preconditions": [],
+      "authority_level": "authority_bearing",
+      "predicted_consequences": [],
+      "order": 2
+    }
+  ],
+  "authority_status": "REVISION PLAN / NOT APPLIED",
+  "mutates_story": false,
+  "validate_command": "auteur structure revision validate plan_2e7c5c13147b5d9448ea4afe --project ."
+}

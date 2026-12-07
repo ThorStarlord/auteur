@@ -1,0 +1,15 @@
+{
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "request_id": "chapter-01-book7-ch1:e4b034d7e69ee2c1",
+  "request_sha256": "e4b034d7e69ee2c122216e58d87bcc4f5506380d4f2a027505cb258e6ef3514d",
+  "candidate_id": "chapter-01-book7-ch1",
+  "response_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\.auteur\\beginner\\chapter_generation\\chapter-01\\book7-ch1.response.json",
+  "response_sha256": "0e72ccec32015a6e4d70049dc82ebce92710398aa0ff2bbf3851de3374576120",
+  "prose_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-chapter-response.md",
+  "prose_sha256": "721c34f7b9b1bb6767b6fc9a1ba4cabb7424ab389e4b285cbadc745cfbd35f28",
+  "word_count": 4040,
+  "backend": "host-agent",
+  "runtime": "UNAVAILABLE",
+  "model": "UNAVAILABLE",
+  "claim": "host-authored working response submitted through the existing Chapter owner; no model-provider call"
+}

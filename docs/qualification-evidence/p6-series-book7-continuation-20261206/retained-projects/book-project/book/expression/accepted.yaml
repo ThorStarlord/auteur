@@ -1,0 +1,22 @@
+book_expression_id: book_01:expression_v001
+book_id: book_01
+revision: 1
+authority: derived
+lifecycle: accepted
+freshness: fresh
+chapters: &id001
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:4ee52f0d051baba56b6016863f616d538729bf7cfc9bd360a1c68a2d87ce8e80
+  position: 1
+book_owned_content:
+  title: The Quiet Basin
+  separator: '---'
+transformation:
+  id: expression.compose_book
+  version: 1
+dependencies: *id001
+created_at: '2026-12-07T00:55:21.165513+00:00'
+accepted_by: Delegated simulated author
+accepted_at: '2026-12-07T00:56:05.898283+00:00'

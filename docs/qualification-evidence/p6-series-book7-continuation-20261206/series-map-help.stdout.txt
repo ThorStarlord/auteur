@@ -1,0 +1,11 @@
+usage: auteur series journey map [-h] --book BOOK [--detail] [--repeated]
+                                 project
+
+positional arguments:
+  project
+
+options:
+  -h, --help   show this help message and exit
+  --book BOOK
+  --detail     Show artifact and revision IDs hidden by default.
+  --repeated   Use the repeated continuity Map for this Book.

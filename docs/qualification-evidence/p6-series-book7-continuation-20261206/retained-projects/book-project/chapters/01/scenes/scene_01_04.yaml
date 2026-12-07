@@ -1,0 +1,156 @@
+id: scene_01_04
+chapter_id: chapter_01
+status: ready
+narrative_position: 4
+story_time: day_1_late_afternoon
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_01_03
+pov_character_id: Inez Vale
+participants:
+- Inez Vale
+- Nessa Flores
+- Ren Ito
+goal:
+  actor_id: Inez Vale
+  objective: Leave a useful public record without exposing a resident or promising
+    future work.
+  rationale: null
+opposition:
+  source_id: external
+  pressure: A complete explanation of the earlier interval is unavailable, and the
+    record could turn uncertainty into accusation.
+  rationale: null
+turn:
+  type: discovery
+  event: Ren reads the posted physical-test note and sees what it distinguishes from
+    the open interval.
+  impact: The garden has a bounded finding that no longer depends on Ren's continued
+    verification.
+decision:
+  actor_id: Inez Vale
+  choice: Post the measured seep and covered dates, keep the name field blank, and
+    let the one-day offer end.
+  rationale: null
+outcome:
+  result: success
+  knowledge_added:
+  - The posted record names the observed seep and covered interval but does not identify
+    a person or claim the cause of earlier water loss.
+  - The one-day inspection offer has ended; repair or later inspection would require
+    fresh permission.
+  knowledge_questioned: []
+  emotional_shifts:
+    Inez Vale: a useful answer is possible without closing the part that remains unknown
+  consequences:
+  - Any repair or later inspection must begin with a new request.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The earlier Book 6 invitation does not grant permission for this inspection.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current waterline is below the previous dated chalk mark.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A fresh one-day offer permits this inspection and ends when the inspection
+      is done.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: Ren confirms only the one posted date Inez asked him to check.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The inspection records a measured refill and a marked starting level.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Ren declines ongoing checks and repeated date verification.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The measured waterline falls during the observation without rain.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The paper wick dampens first at a hairline fracture beneath the overflow.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Moisture follows the fracture beneath the overflow into the gravel.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    attention:
+      state: confident about the seep, cautious about inference
+      intensity: high
+      rationale: The physical test explains the observed water path but not earlier
+        human activity.
+exit_state:
+  knowledge:
+  - what: The earlier Book 6 invitation does not grant permission for this inspection.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current waterline is below the previous dated chalk mark.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A fresh one-day offer permits this inspection and ends when the inspection
+      is done.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: Ren confirms only the one posted date Inez asked him to check.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The inspection records a measured refill and a marked starting level.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Ren declines ongoing checks and repeated date verification.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The measured waterline falls during the observation without rain.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The paper wick dampens first at a hairline fracture beneath the overflow.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Moisture follows the fracture beneath the overflow into the gravel.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The posted record names the observed seep and covered interval but does
+      not identify a person or claim the cause of earlier water loss.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The one-day inspection offer has ended; repair or later inspection would
+      require fresh permission.
+    how_known: external_source
+    degree: certain
+    source: document
+  emotional:
+    attention:
+      state: settled and willing to leave the interval open
+      intensity: moderate
+      rationale: The public note preserves the finding, privacy, and the end of permission.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: Ren reads the record; do not add another date check, resident identity, repair,
+  future duty, or ongoing access.
+tags:
+- record
+- privacy
+- permission-closed
+- resolution

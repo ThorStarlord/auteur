@@ -1,0 +1,36 @@
+{
+  "proposal_id": "repair_9_theme_thesis_looks_auto_generated",
+  "proposal_path": "structure/proposals/repair_9_theme_thesis_looks_auto_generated.yaml",
+  "summary": "warning diagnostic theme.thesis_looks_auto_generated in report context theme: The theme thesis appears to be auto-generated from template fields (contains 'pursuit of' + 'leads to' + 'resulting in'). Auto-generated theses are structurally correct but read as filler. Replace with a purpose-written thesis that argues the story's actual stance. Evidence: theme.thesis = The pursuit of Inez wants to find why the… leads to Nessa wants the garden to…, resulting in Inez learns to follow water….; thesis matches the auto-compile template pattern",
+  "source_rule": "theme.thesis_looks_auto_generated",
+  "source_domain": "structure",
+  "options": [
+    {
+      "id": "preserve_intent_1",
+      "summary": "Rewrite the thesis as a direct, opinionated statement of the story's argument.",
+      "tradeoffs": "Preserve-intent repair. Keeps the declared target experience and constraints unless the author edits the proposal data.",
+      "data": {}
+    },
+    {
+      "id": "preserve_intent_2",
+      "summary": "Use the central question and motifs as raw material for the thesis.",
+      "tradeoffs": "Preserve-intent repair. Keeps the declared target experience and constraints unless the author edits the proposal data.",
+      "data": {}
+    },
+    {
+      "id": "challenge_intent_1",
+      "summary": "Keep the generated thesis if it genuinely captures the intended argument.",
+      "tradeoffs": "Challenge-intent repair. Reconsiders a higher-level intent or constraint before the author edits the proposal data.",
+      "data": {}
+    }
+  ],
+  "selected_option_id": null,
+  "custom_data": {},
+  "decision": null,
+  "source_current": null,
+  "authority_status": "NONCANONICAL PROPOSAL / NOT APPLIED",
+  "mutates_story": false,
+  "ready_for_revision_plan": false,
+  "select_command": "auteur structure proposal select structure/proposals/repair_9_theme_thesis_looks_auto_generated.yaml --option <OPTION_ID> --project .",
+  "next_command": null
+}

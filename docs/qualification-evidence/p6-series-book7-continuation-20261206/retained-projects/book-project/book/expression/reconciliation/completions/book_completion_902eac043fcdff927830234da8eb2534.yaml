@@ -1,0 +1,38 @@
+artifact_type: book_reconciliation_completion
+completion_id: book_completion_902eac043fcdff927830234da8eb2534
+authority: derived
+lifecycle: completed
+canonical: false
+source_inspection_id: inspection_20261207010005968217
+source_plan_id: book_application_set_f96c52a6169c3a95
+source_publication_id: book_publication_f96c52a6169c3a95
+source_recomposition_id: book_recomposition_book_publication_f96c52a6169c3a95
+source_comparison_id: book_comparison_2e0321422fb332fa9ca06ab4c947c8e5
+source_acceptance_id: book_acceptance_73eaded22d2e60b38930daf27a5f5c42
+accepted_book:
+  expression_id: book_01:accepted_v002
+  revision: 2
+  content_hash: sha256:4f0b4ff3c46ee2ec24c6acb070d6a4809e4165a07b6c609672ecb927384677da
+  pointer_id: accepted_book_pointer_0c44da2cc91c0fa7
+chapter_reconciliations:
+- chapter_id: chapter_01
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+book_owned_resolutions: []
+external_manuscript:
+  path: book\expression\book_v001.md
+  content_hash: sha256:4f0b4ff3c46ee2ec24c6acb070d6a4809e4165a07b6c609672ecb927384677da
+verification:
+  exact_match: true
+  residual_counts:
+    exact_match: 3
+    book_owned_residual: 0
+    chapter_owned_residual: 0
+    structural_residual: 0
+    marker_residual: 0
+    unresolved_residual: 0
+completed_at: '2026-12-07T01:02:48.089289+00:00'
+reason: Exact-match no-change review completed; accepted Book source retained.
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

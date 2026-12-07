@@ -1,0 +1,10 @@
+{
+  "chapter_index": 1,
+  "draft_version": 3,
+  "draft_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\chapters\\01\\draft_v3.md",
+  "metadata_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\chapters\\01\\draft_v3.meta.json",
+  "response_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\.auteur\\beginner\\chapter_generation\\chapter-01\\book7-ch1-ren-reading-test.response.json",
+  "candidate_sha256": "58f732c716ad1f32383298feb96562147087c531a0300327736e8459228ff707",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

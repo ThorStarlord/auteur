@@ -1,0 +1,11 @@
+usage: auteur realization register-candidate [-h] [--project PROJECT]
+                                             --chapter CHAPTER [--scene SCENE]
+                                             --file FILE [--json]
+
+options:
+  -h, --help         show this help message and exit
+  --project PROJECT  Project root directory.
+  --chapter CHAPTER  Chapter index.
+  --scene SCENE      Scene ID.
+  --file FILE        Path to the working scene version file.
+  --json             Output JSON.

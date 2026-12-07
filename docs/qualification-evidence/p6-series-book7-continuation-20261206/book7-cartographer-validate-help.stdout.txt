@@ -1,0 +1,9 @@
+usage: auteur cartographer validate [-h] [--blueprint BLUEPRINT] outline
+
+positional arguments:
+  outline
+
+options:
+  -h, --help            show this help message and exit
+  --blueprint BLUEPRINT
+                        Blueprint to compare tension target against.

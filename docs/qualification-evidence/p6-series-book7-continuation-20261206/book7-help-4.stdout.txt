@@ -1,0 +1,8 @@
+usage: auteur book build [-h] --output OUTPUT book_plan
+
+positional arguments:
+  book_plan
+
+options:
+  -h, --help       show this help message and exit
+  --output OUTPUT
