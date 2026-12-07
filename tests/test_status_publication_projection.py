@@ -11,6 +11,7 @@ from auteur.cli_handlers import handle_accept
 from auteur.publish import publish
 from auteur.project import Project
 from auteur.status import _suggest_command, format_status, gather_status
+from auteur.workflow.rules import detect_stages
 from conftest import copy_bootstrap_template
 
 
@@ -140,6 +141,31 @@ def test_status_reports_a_current_local_publication(tmp_path: Path) -> None:
     assert status["stages"]["publishing"]["complete"] is True
     assert "html" in status["stages"]["publishing"]["detail"]
     assert "epub" in status["stages"]["publishing"]["detail"]
+
+
+def test_status_reasoning_stage_matches_workflow_after_accepted_chapters(
+    tmp_path: Path,
+) -> None:
+    project = _make_accepted_book(tmp_path)
+    (project / "blueprint.yaml").write_text(
+        yaml.safe_dump(
+            {
+                "project_identity": {"title": "Test", "genre": "mystery"},
+                "chapters": [{"index": 1}, {"index": 2}],
+                "structure": {"estimated_chapters": 2},
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    status = gather_status(project)
+    workflow_reasoning = next(
+        stage for stage in detect_stages(project, status=status)
+        if stage.stage.value == "reasoning"
+    )
+
+    assert workflow_reasoning.is_complete is True
+    assert status["stages"]["reasoning"]["complete"] is True
 
 
 def test_status_marks_publication_stale_after_book_changes(tmp_path: Path) -> None:

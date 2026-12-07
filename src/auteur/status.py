@@ -41,6 +41,35 @@ def _read_json(path: Path) -> dict[str, Any] | None:
         return None
 
 
+def _reasoning_stage_complete(status: dict[str, Any]) -> bool:
+    """Return whether accepted Chapters cover the current planned work."""
+    blueprint = status.get("blueprint")
+    planned = blueprint.get("planned_chapters") if isinstance(blueprint, dict) else None
+    rows = status.get("chapters")
+    accepted: set[int] = set()
+    has_accepted = False
+    if isinstance(rows, list):
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            expression = row.get("expression")
+            chapter_id = row.get("chapter_id")
+            if not isinstance(expression, str) or not expression.lower().startswith("accepted"):
+                continue
+            has_accepted = True
+            if not isinstance(chapter_id, str):
+                continue
+            number = chapter_id.removeprefix("chapter_")
+            if number.isdigit():
+                accepted.add(int(number))
+
+    if not has_accepted:
+        return False
+    if type(planned) is not int or planned < 1:
+        return True
+    return all(number in accepted for number in range(1, planned + 1))
+
+
 def _publication_status(
     project_root: Path,
     snapshot: PublishingSnapshot | None,
@@ -662,9 +691,22 @@ def gather_status(project_root: Path) -> dict[str, Any]:
         "complete": chapters_with_content > 0,
         "detail": f"{chapters_with_content} chapters with content" if chapters_with_content > 0 else "no drafts",
     }
+    reasoning_complete = _reasoning_stage_complete(
+        {"blueprint": blueprint_status, "chapters": chapters}
+    )
+    if planned_chapters > 0:
+        reasoning_detail = (
+            f"{ch_accepted} of {planned_chapters} planned Chapter"
+            f"{'s' if planned_chapters != 1 else ''} accepted"
+        )
+    elif ch_accepted > 0:
+        reasoning_detail = f"{ch_accepted} accepted Chapter{'s' if ch_accepted != 1 else ''}"
+    else:
+        total_decisions = lifecycle_data.get("total_decisions", 0)
+        reasoning_detail = f"{total_decisions} decisions tracked" if total_decisions > 0 else "not started"
     stages["reasoning"] = {
-        "complete": False,
-        "detail": f"{lifecycle_data.get('total_decisions', 0)} decisions tracked" if lifecycle_data.get("total_decisions", 0) > 0 else "not started",
+        "complete": reasoning_complete,
+        "detail": reasoning_detail,
     }
     stages["reconciliation"] = {
         "complete": reconciliation.get("status") == "completed",

@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from auteur.status import gather_status
+from auteur.status import _reasoning_stage_complete, gather_status
 from auteur.workflow.models import (
     AuthorityLevel,
     BlockerCategory,
@@ -57,15 +57,6 @@ def detect_stages(
         for ch in chapter_dirs if ch.is_dir()
     )
     has_drafts = bool(draft_files) or has_accepted
-
-    planned_chapter_progress = _planned_chapter_progress(status)
-    planned_chapters_complete = (
-        planned_chapter_progress is None
-        or all(
-            number in planned_chapter_progress[1]
-            for number in range(1, planned_chapter_progress[0] + 1)
-        )
-    )
 
     book_acc = root / "book" / "expression" / "accepted.yaml"
     book_status = status.get("book") if isinstance(status, dict) else None
@@ -159,7 +150,7 @@ def detect_stages(
     ))
 
     # Reasoning
-    reasoning_complete = has_accepted and planned_chapters_complete
+    reasoning_complete = _reasoning_stage_complete(status)
     reasoning_blockers = []
     if has_drafts and not has_accepted:
         stale = any(
