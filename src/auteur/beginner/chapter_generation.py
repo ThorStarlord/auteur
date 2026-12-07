@@ -178,13 +178,24 @@ def _projected_outline(value: dict[str, Any], chapter_index: int) -> dict[str, A
     }
 
 
-def _canonical_scene_id(value: str, chapter_index: int) -> str:
+def _canonical_scene_id(
+    value: str,
+    chapter_index: int,
+    *,
+    position: int | None = None,
+) -> str:
     match = re.fullmatch(r"scene[-_]([0-9]{2})[-_]([0-9]{2})", value.strip())
-    if match is None or int(match.group(1)) != chapter_index:
+    if match is not None and int(match.group(1)) != chapter_index:
         raise ValueError(
             f"accepted Scene Plan ID {value!r} cannot be mapped to Chapter {chapter_index}"
         )
-    return f"scene_{int(match.group(1)):02d}_{int(match.group(2)):02d}"
+    if match is not None:
+        return f"scene_{int(match.group(1)):02d}_{int(match.group(2)):02d}"
+    if position is not None and 1 <= position <= 99:
+        return f"scene_{chapter_index:02d}_{position:02d}"
+    raise ValueError(
+        f"accepted Scene Plan ID {value!r} cannot be mapped to Chapter {chapter_index}"
+    )
 
 
 def _scene_structure_projection(
@@ -427,7 +438,7 @@ def prepare_accepted_chapter_plan_structure_projection(
             r"[A-Za-z0-9][A-Za-z0-9._-]*", source_scene_id
         ):
             raise ValueError("accepted Chapter Scene Plan has an invalid Scene ID")
-        canonical_id = _canonical_scene_id(source_scene_id, chapter_index)
+        canonical_id = _canonical_scene_id(source_scene_id, chapter_index, position=position)
         if source_scene_id in scene_id_map or canonical_id in scene_id_map.values():
             raise ValueError("accepted Chapter Scene Plans contain duplicate Scene IDs")
         scene_id_map[source_scene_id] = canonical_id

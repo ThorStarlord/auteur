@@ -202,13 +202,13 @@ def _accepted_protagonist_arc_crosswalk(
     if directive is None or not directive.next_milestone:
         return ""
 
-    milestone_key = " ".join(directive.next_milestone.casefold().split())
+    milestone_key = _milestone_match_key(directive.next_milestone)
     touched_in = [
         chapter.chapter_index
         for chapter in planning_call.accepted_prior_chapters
         if any(
             item.character.strip().casefold() == accepted_pov.casefold()
-            and " ".join(item.milestone.casefold().split()) == milestone_key
+            and _milestone_match_key(item.milestone) == milestone_key
             for item in chapter.milestones_touched
         )
     ]
@@ -232,6 +232,10 @@ def _accepted_protagonist_arc_crosswalk(
         "Blueprint label and percentage. This does not rename the Blueprint or identify "
         "the Culprit, a personal identity, or a mystery cause."
     )
+
+
+def _milestone_match_key(value: str) -> str:
+    return " ".join(value.casefold().split()).rstrip(".!?")
 
 
 def _accepted_source_manifest(

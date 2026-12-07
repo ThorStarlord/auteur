@@ -118,7 +118,7 @@ def _project(
             if character.role.value == "protagonist":
                 character.name = "Detective"
                 if accepted_arc_milestone and character.key_milestones:
-                    character.key_milestones[0].description = accepted_arc_milestone
+                    character.key_milestones[0].description = f"{accepted_arc_milestone}."
                     character.current_arc_percentage = 0
             elif character.role.value == "antagonist":
                 character.name = "Culprit"
@@ -446,6 +446,41 @@ def test_accepted_chapter_plan_projects_through_scene_chapter_and_book_expressio
     assert "Mara copied the ledger entry" in exported
     assert "Mara compares the copied mark" in exported
     assert books.inspect(book["book_expression_id"])["freshness"] == "fresh"
+
+
+def test_chapter_n_structure_projection_maps_descriptive_scene_ids_by_plan_order(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    _project(root)
+    prepared = prepare_chapter_plan(root, 2, command_id="descriptive-scene-plan")
+    request = load_host_agent_request(prepared.request_path)
+    outline = yaml.safe_load(_chapter_two_plan())
+    outline["scenes"][0]["scene_id"] = "records-check"
+    outline["scenes"][1]["scene_id"] = "charted-test"
+    proposed = complete_chapter_plan(
+        root,
+        2,
+        command_id="descriptive-scene-plan",
+        response_payload=build_host_agent_response(
+            request,
+            yaml.safe_dump(outline, sort_keys=False),
+        ).model_dump(),
+    )
+    accept_chapter_plan(
+        root,
+        2,
+        candidate_id=proposed.candidate_id,
+        command_id="accept-descriptive-scene-plan",
+    )
+
+    projected = prepare_accepted_chapter_plan_structure_projection(root, 2)
+
+    assert projected.scene_id_map == {
+        "records-check": "scene_02_01",
+        "charted-test": "scene_02_02",
+    }
+    assert all(path.is_file() for path in projected.scene_paths)
 
 
 def test_chapter_n_plan_rejects_response_after_accepted_context_changes(tmp_path: Path) -> None:
