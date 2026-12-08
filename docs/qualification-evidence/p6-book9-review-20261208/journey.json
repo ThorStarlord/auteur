@@ -1,0 +1,171 @@
+{
+    "evidence_type":  "disposable_book9_cross_horizon_working_revision",
+    "recorded_at":  "2026-12-08T15:20:32.6858344Z",
+    "source_identity":  {
+                            "repository":  "ThorStarlord/auteur",
+                            "workspace_root":  "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206",
+                            "git_common_dir":  "H:/GithubRepositories/auteur/.git",
+                            "branch":  "codex/series-book7-20261206",
+                            "candidate_sha":  "3fba9910e8ec33c8a533b5aee4424bf5245f9fc3",
+                            "base_main_sha":  "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+                            "pull_request":  "https://github.com/ThorStarlord/auteur/pull/703",
+                            "pull_request_state":  "OPEN",
+                            "pull_request_draft":  true,
+                            "pull_request_mergeable":  "MERGEABLE",
+                            "remote_head_sha":  "3fba9910e8ec33c8a533b5aee4424bf5245f9fc3",
+                            "python":  "3.14.3",
+                            "auteur_import_path":  "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py"
+                        },
+    "retained_inputs":  {
+                            "prior_journey":  "docs/qualification-evidence/p6-book8-studio-journey-20261207/journey.json",
+                            "accepted_book8_fact":  "book8-inez-tests-the-unit-before-attribution",
+                            "book9_baseline_request_sha256":  "95155dbb6dcb6941ae2179dfd145a0d4a4e7ea2db3bf51729d79410516963e42",
+                            "book9_accepted_direction_sha256":  "08f8f43c8a72c7f7203d42f66b5e82eef48bc01112adb84af5a6f22a20e181ff"
+                        },
+    "disposable_project":  {
+                               "source_copy":  "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book8-studio-5da84499e805478aaf96f0f0a7bb5acb",
+                               "execution_copy":  "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book9-review-20261208",
+                               "initial_copy_file_count":  353,
+                               "initial_copy_verification":  "exact relative-path and per-file SHA-256 comparison passed",
+                               "source_current_request_sha256":  "95155dbb6dcb6941ae2179dfd145a0d4a4e7ea2db3bf51729d79410516963e42",
+                               "source_pending_review":  false,
+                               "post_execution_copy_file_count":  356,
+                               "source_file_count":  353,
+                               "differing_relative_paths":  [
+                                                                ".auteur\\beginner\\studio\\canvases\\rooms-in-common-series\\architecture\\books\\9\\current.json",
+                                                                ".auteur\\beginner\\studio\\canvases\\rooms-in-common-series\\architecture\\books\\9\\latest_request.json",
+                                                                ".auteur\\beginner\\studio\\canvases\\rooms-in-common-series\\architecture\\books\\9\\requests\\035a8e36af6ad8a502cf020018a3bb70e67bbda14b24efe25fb0e885adfc5e31\\request.json",
+                                                                ".auteur\\beginner\\studio\\canvases\\rooms-in-common-series\\architecture\\books\\9\\requests\\035a8e36af6ad8a502cf020018a3bb70e67bbda14b24efe25fb0e885adfc5e31\\response.json",
+                                                                ".auteur\\beginner\\studio\\canvases\\rooms-in-common-series\\architecture\\books\\9\\requests\\035a8e36af6ad8a502cf020018a3bb70e67bbda14b24efe25fb0e885adfc5e31\\review.json"
+                                                            ]
+                           },
+    "request":  {
+                    "surface":  "served Studio",
+                    "endpoint":  "/api/beginner/studio/canvases/rooms-in-common-series/books/9/prepare",
+                    "baseline_request_sha256":  "95155dbb6dcb6941ae2179dfd145a0d4a4e7ea2db3bf51729d79410516963e42",
+                    "request_sha256":  "035a8e36af6ad8a502cf020018a3bb70e67bbda14b24efe25fb0e885adfc5e31",
+                    "target_ids":  [
+                                       "direct_ask_engine"
+                                   ],
+                    "holistic":  false,
+                    "complete_endpoint":  "/api/beginner/studio/canvases/rooms-in-common-series/books/9/host-agent-response",
+                    "runtime":  "codex",
+                    "model":  "gpt-6"
+                },
+    "review":  {
+                   "authority":  "working_revision_review_not_acceptance",
+                   "mode":  "targeted",
+                   "applicable":  true,
+                   "permitted_ids":  [
+                                         "direct_ask_engine",
+                                         "inherited_habit_pressures_ask"
+                                     ],
+                   "changed_ids":  [
+                                       "direct_ask_engine"
+                                   ],
+                   "added_ids":  [
+
+                                 ],
+                   "removed_ids":  [
+
+                                   ],
+                   "unexpected_changes":  [
+
+                                          ],
+                   "preserved_count":  24,
+                   "consequence_candidates":  [
+                                                  {
+                                                      "id":  "inherited_habit_pressures_ask",
+                                                      "via":  [
+                                                                  "direct_ask_engine"
+                                                              ],
+                                                      "classification":  "mechanical_link",
+                                                      "basis":  "explicit_book_reference",
+                                                      "reason":  "unchanged element references an element this revision changed; inspect whether it still holds"
+                                                  }
+                                              ],
+                   "authority_changes":  [
+
+                                         ]
+               },
+    "author_decision":  {
+                            "decision":  "apply the targeted Working Book revision",
+                            "endpoint":  "/api/beginner/studio/canvases/rooms-in-common-series/books/9/apply",
+                            "result":  "applied",
+                            "applied_request_sha256":  "035a8e36af6ad8a502cf020018a3bb70e67bbda14b24efe25fb0e885adfc5e31",
+                            "currentness":  "current",
+                            "accepted_as_canon":  false,
+                            "accepted_identity_or_structure":  false,
+                            "invitation_wording_remains_open":  true,
+                            "stage_manager_identity_remains_open":  true,
+                            "physical_mark_detail_remains_open":  true
+                        },
+    "fresh_process_resume":  {
+                                 "command":  "python -m auteur.series.working_book_architecture --project \u003cdisposable-copy\u003e --canvas rooms-in-common-series book-resume --book 9",
+                                 "book_number":  9,
+                                 "authority":  "working_noncanonical",
+                                 "freshness":  "ready",
+                                 "series_changed":  false,
+                                 "source_changed":  false,
+                                 "accepted_series_history_changed":  false,
+                                 "book_request_sha256":  "035a8e36af6ad8a502cf020018a3bb70e67bbda14b24efe25fb0e885adfc5e31",
+                                 "content_sha256":  "7a86c9ee72f460df0fdbb39837d89bfb5f6278916776740881d773949651951a",
+                                 "revision_number":  1,
+                                 "applied_review":  {
+                                                        "mode":  "targeted",
+                                                        "decision_versions":  [
+
+                                                                              ],
+                                                        "added":  [
+
+                                                                  ],
+                                                        "changed":  [
+                                                                        "direct_ask_engine"
+                                                                    ],
+                                                        "removed":  [
+
+                                                                    ],
+                                                        "preserved_count":  24,
+                                                        "representation_only":  [
+
+                                                                                ],
+                                                        "consequence_candidates":  [
+                                                                                       "inherited_habit_pressures_ask"
+                                                                                   ],
+                                                        "author_decisions":  [
+
+                                                                             ],
+                                                        "question_associations":  {
+                                                                                      "added":  [
+
+                                                                                                ],
+                                                                                      "removed":  [
+
+                                                                                                  ],
+                                                                                      "retained":  [
+
+                                                                                                   ],
+                                                                                      "authority":  "association_only",
+                                                                                      "note":  "An association records that an element engages a question. It does not establish that the element answers, settles, develops or inherits from the question, and it changes no element\u0027s authority."
+                                                                                  },
+                                                        "requested_question_associations":  null,
+                                                        "withdrawal":  null,
+                                                        "currentness":  "current"
+                                                    },
+                                 "accepted_direction_freshness":  "stale"
+                             },
+    "retained_artifact_hashes":  {
+                                     "book9-review-request.json":  "d8026f332c7eee93536dd4762c137ae3d684f841f651c0d421d2266186ffdef9",
+                                     "book9-review-response.json":  "85331f643f8ba7e88acbc1394ec4b4e81c539cdb2223196ebf73cbb26f0db6a2",
+                                     "book9-review.json":  "977e9f6a107eb6da0bac0f323d6793d347a9d7176ea1e203661f9b0de82692db",
+                                     "book9-current-record.json":  "c148d9d1c5dde0f1fd18a13694a476eccc5713aa60c1f0298046810fe18779a4",
+                                     "book9-working-book-resume.json":  "9235d089dd4a61d77befce69248d705e1c1219acfda52ea4635c4a817c3aa2ab"
+                                 },
+    "claim_ceiling":  "This advances one bounded C9/P6 cross-Book review, Working proposal decision and fresh-context resume. It does not establish an accepted Book 9, completed Book 9, full C9/M5, M6, human usability, independent creative effectiveness, full L3 regression or release qualification.",
+    "evidence_correction":  {
+                                "reason":  "The first journey formatter read revision hashes from the wrong JSON property path; exact hashes were present in the retained owner record and fresh-resume packet.revision_identity.",
+                                "book_request_sha256":  "035a8e36af6ad8a502cf020018a3bb70e67bbda14b24efe25fb0e885adfc5e31",
+                                "content_sha256":  "7a86c9ee72f460df0fdbb39837d89bfb5f6278916776740881d773949651951a",
+                                "observed_issue":  "This first application dropped the accepted direction; first fresh resume reported accepted_direction_freshness=stale. See repaired-run/journey.json for the follow-up after the owner fix."
+                            }
+}

@@ -1,0 +1,135 @@
+{
+    "evidence_type":  "disposable_book9_cross_horizon_working_revision",
+    "recorded_at":  "2026-12-08",
+    "source_identity":  {
+                            "repository":  "ThorStarlord/auteur",
+                            "workspace_root":  "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206",
+                            "git_common_dir":  "H:/GithubRepositories/auteur/.git",
+                            "branch":  "codex/series-book7-20261206",
+                            "implementation_commit":  "709fdf5e",
+                            "base_main_sha":  "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+                            "pull_request":  "https://github.com/ThorStarlord/auteur/pull/703",
+                            "python":  "3.14.3",
+                            "import_path":  "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206/src/auteur/__init__.py",
+                            "execution":  "Served Studio API from this source worktree; Python CLI resume with PYTHONPATH=src in a fresh process."
+                        },
+    "retained_inputs":  {
+                            "prior_journey":  "docs/qualification-evidence/p6-book8-studio-journey-20261207/journey.json",
+                            "accepted_book8_fact":  "book8-inez-tests-the-unit-before-attribution",
+                            "accepted_book9_direction_sha256":  "08f8f43c8a72c7f7203d42f66b5e82eef48bc01112adb84af5a6f22a20e181ff",
+                            "book9_baseline_request_sha256":  "95155dbb6dcb6941ae2179dfd145a0d4a4e7ea2db3bf51729d79410516963e42"
+                        },
+    "disposable_project":  {
+                               "source_copy":  "C:/Users/Admin/AppData/Local/Temp/auteur-book8-studio-5da84499e805478aaf96f0f0a7bb5acb",
+                               "execution_copy":  "C:/Users/Admin/AppData/Local/Temp/auteur-book9-review-repaired-20261208",
+                               "initial_file_count":  353,
+                               "initial_copy_verification":  "Exact relative paths and SHA-256 for all files matched before execution.",
+                               "original_source_request_after_run":  "95155dbb6dcb6941ae2179dfd145a0d4a4e7ea2db3bf51729d79410516963e42",
+                               "original_source_direction_after_run":  "current",
+                               "execution_copy_file_count_after_apply":  356,
+                               "changed_project_records":  [
+                                                               ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/books/9/current.json",
+                                                               ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/books/9/latest_request.json",
+                                                               ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/books/9/requests/035a8e36af6ad8a502cf020018a3bb70e67bbda14b24efe25fb0e885adfc5e31/request.json",
+                                                               ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/books/9/requests/035a8e36af6ad8a502cf020018a3bb70e67bbda14b24efe25fb0e885adfc5e31/response.json",
+                                                               ".auteur/beginner/studio/canvases/rooms-in-common-series/architecture/books/9/requests/035a8e36af6ad8a502cf020018a3bb70e67bbda14b24efe25fb0e885adfc5e31/review.json"
+                                                           ]
+                           },
+    "served_studio_revision":  {
+                                   "prepare_endpoint":  "/api/beginner/studio/canvases/rooms-in-common-series/books/9/prepare",
+                                   "response_endpoint":  "/api/beginner/studio/canvases/rooms-in-common-series/books/9/host-agent-response",
+                                   "apply_endpoint":  "/api/beginner/studio/canvases/rooms-in-common-series/books/9/apply",
+                                   "request_sha256":  "035a8e36af6ad8a502cf020018a3bb70e67bbda14b24efe25fb0e885adfc5e31",
+                                   "target_ids":  [
+                                                      "direct_ask_engine"
+                                                  ],
+                                   "review_applicable":  true,
+                                   "changed_ids":  [
+                                                       "direct_ask_engine"
+                                                   ],
+                                   "added_ids":  [
+
+                                                 ],
+                                   "removed_ids":  [
+
+                                                   ],
+                                   "unexpected_changes":  [
+
+                                                          ],
+                                   "preserved_count":  24,
+                                   "consequence_candidate_ids":  [
+                                                                     "inherited_habit_pressures_ask"
+                                                                 ],
+                                   "author_decision":  "Applied the reviewed targeted Working Book revision through the Studio Apply endpoint.",
+                                   "result":  "applied",
+                                   "currentness":  "current",
+                                   "authority_after_apply":  "working_noncanonical",
+                                   "accepted_identity_structure_or_prose":  false,
+                                   "unresolved_invitation_wording":  true,
+                                   "unresolved_stage_manager_identity":  true,
+                                   "unresolved_physical_mark_detail":  true
+                               },
+    "fresh_process_resume":  {
+                                 "command":  "python -m auteur.series.working_book_architecture --project \u003cdisposable-copy\u003e --canvas rooms-in-common-series book-resume --book 9",
+                                 "freshness":  "ready",
+                                 "series_changed":  false,
+                                 "source_changed":  false,
+                                 "accepted_series_history_changed":  false,
+                                 "revision_number":  1,
+                                 "book_request_sha256":  "035a8e36af6ad8a502cf020018a3bb70e67bbda14b24efe25fb0e885adfc5e31",
+                                 "content_sha256":  "7a86c9ee72f460df0fdbb39837d89bfb5f6278916776740881d773949651951a",
+                                 "accepted_book_direction_freshness":  "current",
+                                 "accepted_series_history_freshness":  "current",
+                                 "applied_review_changed_ids":  [
+                                                                    "direct_ask_engine"
+                                                                ],
+                                 "preserved_count":  24
+                             },
+    "defect_repair":  {
+                          "first_observation":  "A targeted revision applied, but the apply record dropped accepted_book_direction; fresh resume marked that source stale while the source project remained current.",
+                          "owning_boundary":  "Working Book apply-record construction and persistence.",
+                          "repair":  "On non-withdraw, non-partial application, retain a direction present on the revision packet or author_source, falling back to the current record when a targeted packet omits it.",
+                          "regression_test":  "tests/test_series_working_book_architecture.py::test_targeted_revision_preserves_accepted_book_direction_for_fresh_resume"
+                      },
+    "validation":  {
+                       "python_suites":  [
+                                             "tests/test_series_working_book_architecture.py",
+                                             "tests/test_working_book_revision.py"
+                                         ],
+                       "passed":  75,
+                       "failed":  0,
+                       "skipped":  0,
+                       "xfailed":  0,
+                       "xpassed":  0,
+                       "errors":  0,
+                       "exit_code":  0,
+                       "windows_cleanup":  "After the passing summary, pytest printed a shared pytest-current pointer PermissionError during atexit cleanup.",
+                       "ruff":  "python -m ruff check on the two changed Python files: passed.",
+                       "diff_check":  "git diff --check: passed.",
+                       "live_integration":  "Served Studio prepare/response/apply API journey and fresh Python process book-resume passed; the regression-focused served Book browser suite also passed 12 tests. Accepted Book 9 Direction and accepted Series history report current.",
+                       "browser_suite":  {
+                                             "test_file":  "tests/test_beginner_studio_atelier_book_browser.py",
+                                             "passed":  12,
+                                             "failed":  0,
+                                             "skipped":  0,
+                                             "xfailed":  0,
+                                             "xpassed":  0,
+                                             "errors":  0,
+                                             "exit_code":  0,
+                                             "duration_seconds":  71.24,
+                                             "windows_cleanup":  "After the passing summary, pytest printed a shared pytest-current pointer PermissionError during atexit cleanup."
+                                         }
+                   },
+    "claim_ceiling":  "One bounded coding-agent-run P6/C9 continuation and Working Book owner defect repair. Does not complete C9, M5, M6, C1-C12, human usability, independent creative effectiveness, full L3 regression, release qualification, or Book 9 identity, structure or prose acceptance.",
+    "retained_artifact_sha256":  {
+                                     "book9-working-book-resume.json":  "f286d7c6d78310b261cc8cdf868a0cb887f049c38d8e6b065b255b770a681e58",
+                                     "book9-current-record.json":  "9ec481e267c32cec992ca51dfb16c6a06176da9e1e5c24b98ccf3b45f9d73dea",
+                                     "original-source-book9-resume.json":  "bcf9c9791c0ab100d5cc68c2e521629b58312bdcca21df009e38a5472c5b6d0e",
+                                     "book9-owner-response.json":  "85331f643f8ba7e88acbc1394ec4b4e81c539cdb2223196ebf73cbb26f0db6a2",
+                                     "book9-studio-review.json":  "64902ad155322fb164b6d690c426e1175c26dfaddfac7e286013c90d387f3922",
+                                     "book9-owner-request.json":  "68d5bc730884d1d963f3f2d6462dca28273fa9d50370ea52c459a20c2e65381c",
+                                     "book9-studio-prepare.json":  "6ef0a8b5e568b326e4146e7d94e2ca2dba7f1951c1a918a72831d80e099e5e17",
+                                     "book9-owner-review.json":  "977e9f6a107eb6da0bac0f323d6793d347a9d7176ea1e203661f9b0de82692db",
+                                     "book9-studio-apply.json":  "e55b616be5dbc56cce18b97d3df693bfa919d6bb91e0cf009d6df0d4f7b8b14c"
+                                 }
+}
