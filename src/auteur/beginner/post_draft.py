@@ -162,15 +162,39 @@ def _findings(report: Any) -> tuple[list[str], list[str]]:
     return blocking, warnings
 
 
-def _outline_baseline_text(chapter_dir: Path) -> str:
-    outline_path = chapter_dir / "outline.yaml"
-    if not outline_path.is_file():
-        return ""
-    try:
-        value = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
-    except yaml.YAMLError:
-        return ""
-    return yaml.safe_dump(value, sort_keys=False) if isinstance(value, dict) else ""
+def _creative_discovery_baseline_text(
+    project_root: Path,
+    chapter_index: int,
+    chapter_dir: Path,
+) -> str:
+    """Compare draft hints with accepted story context, not only this outline."""
+    paths = [
+        project_root / "story_identity.yaml",
+        project_root / "blueprint.yaml",
+        project_root / "outline.yaml",
+        project_root / "bible.json",
+        chapter_dir / "outline.yaml",
+    ]
+    from .book_orientation import project_book_orientation
+
+    for source_ref in project_book_orientation(project_root).accepted_chapter_refs:
+        match = re.match(r"chapters/([0-9]+)/", source_ref)
+        if match and 0 < int(match.group(1)) < chapter_index:
+            accepted_path = project_root / Path(source_ref)
+            paths.extend(
+                [
+                    accepted_path,
+                    project_root / "chapters" / match.group(1) / "outline.yaml",
+                ]
+            )
+
+    sections: list[str] = []
+    for path in paths:
+        try:
+            sections.append(path.read_text(encoding="utf-8"))
+        except (OSError, UnicodeError):
+            continue
+    return "\n".join(sections)
 
 
 def _plan_alignment(chapter_dir: Path, draft: Path | None) -> dict[str, Any]:
@@ -308,7 +332,9 @@ def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewP
     alignment = _plan_alignment(chapter_dir, expression)
     discoveries = infer_creative_discoveries(
         draft_text or "",
-        baseline_text=_outline_baseline_text(chapter_dir),
+        baseline_text=_creative_discovery_baseline_text(
+            project_root, chapter_index, chapter_dir
+        ),
         plan_alignment=alignment,
         blocking_findings=blocking,
     ) if latest else []

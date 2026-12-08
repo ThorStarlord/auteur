@@ -273,6 +273,30 @@ At the abandoned seaside convent, Sister Beatrice unlocked a salt-stained chapel
     ]
 
 
+def test_review_does_not_call_a_prior_accepted_place_new(tmp_path: Path) -> None:
+    prior_chapter = _chapter(tmp_path, 1)
+    (prior_chapter / "final.md").write_text(
+        "Mara returned to the records room to compare the ledger.",
+        encoding="utf-8",
+    )
+    chapter = _chapter(tmp_path, 2)
+    (chapter / "outline.yaml").write_text(
+        "scope: chapter\nscenes:\n  - scene_id: scene_02_01\n",
+        encoding="utf-8",
+    )
+    (chapter / "draft_v1.md").write_text(
+        "Mara went back to the records room and checked the ledger.",
+        encoding="utf-8",
+    )
+
+    review = project_draft_review(tmp_path, 2)
+
+    assert not any(
+        item["kind"] == "place" and item["value"] == "records room"
+        for item in review.creative_discoveries
+    )
+
+
 def test_keep_and_reconcile_accepts_prose_but_only_proposes_upstream_changes(tmp_path: Path) -> None:
     chapter = _chapter(tmp_path)
     (chapter / "outline.yaml").write_text(
