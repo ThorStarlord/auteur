@@ -1,0 +1,109 @@
+{
+  "scene_expression_revalidation": {
+    "chapter-02-town-account:prose_v001": {
+      "source_scene_revision": 2,
+      "source_scene_content_hash": "sha256:1be35da50255e8cdc6c026149f34c4683bca59fea5c68a87093d8fd8e7daeac4",
+      "freshness": "fresh",
+      "health": "valid",
+      "review_state": "none",
+      "lifecycle": "accepted"
+    },
+    "chapter-02-investigation-commitment:prose_v001": {
+      "source_scene_revision": 2,
+      "source_scene_content_hash": "sha256:33068df0286882cf00ab29bc804b8bbb16997533c753ae38c07e8669fde1c91c",
+      "freshness": "fresh",
+      "health": "valid",
+      "review_state": "none",
+      "lifecycle": "accepted"
+    }
+  },
+  "prior_chapter_expression": {
+    "artifact_id": "chapter_02:expression_v001",
+    "freshness": "stale",
+    "review_state": "none",
+    "lifecycle": "accepted",
+    "stale_reasons": [
+      {
+        "code": "chapter_structure_changed",
+        "previous_order": [
+          "chapter-02-town-account",
+          "chapter-02-investigation-commitment"
+        ],
+        "current_order": [
+          "chapter-02-town-account",
+          "chapter-02-investigation-commitment"
+        ],
+        "message": "Chapter Structure or Scene order changed"
+      },
+      {
+        "code": "scene_realization_changed",
+        "scene_id": "chapter-02-town-account",
+        "message": "Scene Realization changed for chapter-02-town-account"
+      },
+      {
+        "code": "scene_realization_changed",
+        "scene_id": "chapter-02-investigation-commitment",
+        "message": "Scene Realization changed for chapter-02-investigation-commitment"
+      }
+    ],
+    "health": "valid"
+  },
+  "chapter_expression": {
+    "proposal_id": "chapter_02:expression_v002",
+    "proposal_hash": "sha256:8314d1c5a7e0960335f3a76eff86c12bb3b95e1d82441dca124bace5f80abd7b",
+    "accepted_id": "chapter_02:expression_v002",
+    "accepted_status": {
+      "artifact_id": "chapter_02:expression_v002",
+      "freshness": "fresh",
+      "review_state": "none",
+      "lifecycle": "accepted",
+      "stale_reasons": [],
+      "health": "valid"
+    }
+  },
+  "book_expression": {
+    "id": "book_01:expression_v002",
+    "lifecycle": "proposed",
+    "authority": "derived",
+    "freshness": "fresh",
+    "stale_sources": [],
+    "chapter_refs": [
+      {
+        "chapter_id": "chapter_01",
+        "chapter_expression_id": "chapter_01:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:c3799cf7a0ebc9bc1332888d34b7c189090905eb7dbd5c4b331fbedd0fb871c3",
+        "position": 1
+      },
+      {
+        "chapter_id": "chapter_02",
+        "chapter_expression_id": "chapter_02:expression_v002",
+        "accepted_revision": 2,
+        "content_hash": "sha256:8314d1c5a7e0960335f3a76eff86c12bb3b95e1d82441dca124bace5f80abd7b",
+        "position": 2
+      }
+    ],
+    "export_path": "docs\\qualification-evidence\\p7-agent-first-entry-20261208\\export\\two-inlets-working-book-v002.md",
+    "export_sha256": "e249959465669d62d439563f0ea3abe2ad21e8edd75e9501b4bd60c094aef559",
+    "word_count": 8765,
+    "accepted": false
+  },
+  "chapter_02_scene_expression_current": {
+    "chapter-02-town-account:prose_v001": {
+      "source_scene_revision": 2,
+      "source_scene_content_hash": "sha256:1be35da50255e8cdc6c026149f34c4683bca59fea5c68a87093d8fd8e7daeac4",
+      "freshness": "fresh",
+      "health": "valid",
+      "review_state": "none",
+      "lifecycle": "accepted"
+    },
+    "chapter-02-investigation-commitment:prose_v001": {
+      "source_scene_revision": 2,
+      "source_scene_content_hash": "sha256:33068df0286882cf00ab29bc804b8bbb16997533c753ae38c07e8669fde1c91c",
+      "freshness": "fresh",
+      "health": "valid",
+      "review_state": "none",
+      "lifecycle": "accepted"
+    }
+  }
+}

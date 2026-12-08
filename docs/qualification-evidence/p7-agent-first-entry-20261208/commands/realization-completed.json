@@ -1,0 +1,198 @@
+{
+  "status": "ready",
+  "request": null,
+  "handoff": {
+    "show": "python -m auteur.beginner.studio_realization --project \"C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc\" --canvas story-vision-mystery show",
+    "guide": "docs/agents/studio-architecture-bridge.md"
+  },
+  "changed_sources": [],
+  "candidate": {
+    "schema_version": 1,
+    "summary": "A noncanonical realization proposal for the supplied harbor Mystery. It keeps the named watchkeeper, chart discrepancy, launch window, rescue skiff, stranded school, and family communication pressure from accepted Identity. It proposes a fair-evidence inquiry and one possible pre-launch account decision as development material; the chart's mechanics, who is responsible, what is told, and the outcome remain open.",
+    "elements": [
+      {
+        "id": "character_iri",
+        "kind": "character",
+        "title": "Iri, apprentice watchkeeper",
+        "description": "The supplied watchkeeper finds that the wind chart gives two neighboring inlets the same safe crossing window. She wants to learn whether she copied an old tide marker, misread the chart, or someone used her name to alter it. The unresolved explanation can change her judgment of someone she trusted; no culprit, motive, or relationship history is assigned.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "engine_investigation",
+          "engine_trust_exposure"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "character_harbor_master",
+        "kind": "character",
+        "title": "Harbor master",
+        "description": "The supplied harbor master relies on the chart to send a rescue skiff toward a stranded school. This establishes a concrete dependence on the record, but does not say what the harbor master knows, believes, or wants beyond that supplied role.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "engine_investigation",
+          "engine_shared_coordination"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "location_two_inlets",
+        "kind": "location",
+        "title": "The neighboring inlets",
+        "description": "The two inlets named in the Vision provide the comparison that makes the duplicated safe-crossing window visible. Their geography, approach, weather, and route differences remain unspecified.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "evidence_chart",
+          "engine_investigation",
+          "engine_launch_window"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "world_system_wind_chart",
+        "kind": "world_system",
+        "title": "Harbor wind chart",
+        "description": "A shared record on which the harbor master relies; in the supplied discrepancy it gives neighboring inlets the same safe crossing window. This proposal does not assign a chart-making process, technical rules, or a cause for the duplicated entry.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "evidence_chart",
+          "engine_investigation",
+          "engine_shared_coordination"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "plot_arc_fair_inquiry",
+        "kind": "plot_arc",
+        "title": "Testing the chart's competing explanations",
+        "description": "A possible investigative arc in which Iri follows fair clues that distinguish a copied old marker, a misreading, and deliberate use of her name. Each clue should change which account the evidence supports; this proposal leaves exact clues and cause unset.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "engine_investigation",
+          "trope_fair_clues",
+          "trope_competing_explanations"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "plot_arc_trust_exposure",
+        "kind": "plot_arc",
+        "title": "Certainty and the cost of exposure",
+        "description": "A subordinate pressure in which gaining certainty may affect Iri's judgment of someone trusted, while exposing an account before evidence settles may carry its own cost. The trusted person, response, and outcome remain unassigned.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "engine_trust_exposure",
+          "engine_investigation"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "plot_arc_town_account",
+        "kind": "plot_arc",
+        "title": "A town account before certainty",
+        "description": "A shared decision thread: uncertainty about the chart changes whether people can act together, and the town must decide what to tell families before the truth is settled. A provisional account may test trust or change what can be learned, but that feedback is only a working possibility.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "engine_shared_coordination",
+          "engine_trust_exposure",
+          "engine_launch_window",
+          "reader_dread"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "event_duplicate_window_found",
+        "kind": "event",
+        "title": "The duplicated crossing window is found",
+        "description": "The supplied initiating discovery: Iri finds that the chart assigns the same safe crossing window to two neighboring inlets. The event does not explain whether a marker was copied, misread, or deliberately altered.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "evidence_chart",
+          "engine_investigation"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "event_dusk_launch_approaches",
+        "kind": "event",
+        "title": "The winter-ferry launch approaches",
+        "description": "The Vision's stated dusk launch gives the inquiry a finite window and makes the timing of a shared account matter. This is not a proposed accident or specific danger, and it does not decide whether intervention remains possible afterward.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "engine_launch_window",
+          "engine_shared_coordination",
+          "reader_dread"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "scene_prelaunch_account",
+        "kind": "scene",
+        "title": "A provisional account before the launch",
+        "description": "One possible scene for later development, not an accepted event: before the launch, Iri can state only what the current clues establish about the chart while the town weighs what to tell families. The scene's dramatic question is whether people can coordinate without pretending the cause is settled. No exact statement, vote, action, or outcome is selected.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "engine_shared_coordination",
+          "engine_trust_exposure",
+          "engine_launch_window",
+          "structure_evidence_to_shared_account",
+          "reader_dread"
+        ],
+        "anchor_refs": []
+      }
+    ],
+    "links": [
+      {
+        "id": "chart_discrepancy_starts_inquiry",
+        "source": "event_duplicate_window_found",
+        "target": "plot_arc_fair_inquiry",
+        "function": "The duplicated entry gives the evidence inquiry its answerable question."
+      },
+      {
+        "id": "inquiry_changes_account",
+        "source": "plot_arc_fair_inquiry",
+        "target": "plot_arc_town_account",
+        "function": "Changing evidence changes what the town can responsibly say."
+      },
+      {
+        "id": "account_tests_trust",
+        "source": "plot_arc_town_account",
+        "target": "plot_arc_trust_exposure",
+        "function": "What is shared before certainty may test trust and exposure."
+      },
+      {
+        "id": "trust_shapes_inquiry",
+        "source": "plot_arc_trust_exposure",
+        "target": "plot_arc_fair_inquiry",
+        "function": "Trust can affect how the investigator weighs available evidence."
+      },
+      {
+        "id": "launch_bounds_account",
+        "source": "event_dusk_launch_approaches",
+        "target": "scene_prelaunch_account",
+        "function": "The stated launch makes the timing of the account consequential."
+      },
+      {
+        "id": "inquiry_grounded_scene",
+        "source": "plot_arc_fair_inquiry",
+        "target": "scene_prelaunch_account",
+        "function": "The scene's account is limited by what the clues establish."
+      },
+      {
+        "id": "town_decision_scene",
+        "source": "plot_arc_town_account",
+        "target": "scene_prelaunch_account",
+        "function": "The scene makes the family communication choice visible."
+      }
+    ],
+    "architecture_feedback": [],
+    "open_questions": [
+      "Which clue can distinguish a copied marker from a misreading or deliberate alteration without revealing the answer too early?",
+      "What does the town decide to tell families before the cause is settled?",
+      "Who is the trusted person whose judgment becomes consequential, and what does the evidence support about them?",
+      "What action follows once Iri accepts the unwelcome truth, and what happens after the launch window?"
+    ]
+  },
+  "candidate_request_sha256": "3245ff648a918a35408c85212189a5a61a9903e667f34aa26c3cced2cfe97833",
+  "candidate_architecture_request_sha256": "78df5827ec30b01d511ab464f1eb0bb63dadf4fd551198e0bbe6e7a5aea7de28",
+  "review": null
+}

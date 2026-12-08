@@ -1,0 +1,14 @@
+{
+  "result": "accepted through the Beginner Scene Realization owner after manual review",
+  "checks": {
+    "exact_contiguous_passage_from_accepted_chapter_2": true,
+    "matches_accepted_investigation_scene_plan": true,
+    "uses_accepted_scene_01_exit_as_scene_02_entry": true,
+    "investigation_questions_remain_open": true,
+    "no_cause_or_skiff_outcome_selected": true,
+    "candidate_passes_knowledge_validator": true,
+    "expression_generated_and_accepted_from_accepted_scene": true
+  },
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "automation": "No external model provider was configured or called."
+}

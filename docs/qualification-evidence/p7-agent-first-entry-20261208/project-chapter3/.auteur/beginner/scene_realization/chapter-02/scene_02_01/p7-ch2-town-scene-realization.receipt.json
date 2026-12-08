@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "workspace-p7-vision",
+  "chapter_index": 2,
+  "scene_id": "scene_02_01",
+  "command_id": "p7-ch2-town-scene-realization",
+  "request_id": "scene_02_01-p7-ch2-town-scene-realization:a5f3ec7ea3e7829d",
+  "request_sha256": "a5f3ec7ea3e7829dda9e611dc4fc13613aea85e89de2d44506c9bec637bae8c6",
+  "outline_sha256": "sha256:c96abccbc55e3abb56273cd8cd513c0343b4d173648c12f96807bced78e0052d",
+  "chapter_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+  "excerpt_sha256": "a4ff37e0e936200bec13cc7695db1cddb0d966496510b44136d8bcaab8f56648",
+  "source_excerpt": "The harbor master stopped where the group could hear him. He did not open the notebook. He told them that the chart gave the same safe crossing window for two neighboring inlets. He told them the cause was not established. He did not call the chart wrong or right. Then he looked at Iri.\n\nShe read the note exactly as she had written it. The two names matched the chart. The window beside each name matched too. No correction had been made. No cause had been found. She stopped there. The temptation to add a sentence that made the facts feel more useful came so quickly that she had to wait for it to pass.\n\nA voice from the middle of the group asked whether that meant the skiff could cross through either inlet. The harbor master turned toward Iri, but she did not answer before he did.\n\n\"The chart does not distinguish them,\" he said. \"It also does not prove that either crossing is safe.\"\n\n\"Then what does it tell us?\" someone asked.\n\nIri felt the old urge to make the answer larger than the evidence. It tells us what was written. It tells us that the two entries are the same. Those sentences seemed too small for people who needed to decide what to tell their families. She could make them sound stronger by saying the chart had failed, or safer by saying the entries might be right. Neither would become more accurate just because the group needed a direction.\n\n\"It tells us that the entries match,\" she said.",
+  "request_file": "p7-ch2-town-scene-realization.request.json",
+  "response_file": "p7-ch2-town-scene-realization.response.json",
+  "candidate_file": "p7-ch2-town-scene-realization.candidate.yaml",
+  "response_sha256": "e38fea4f2e3058cbde5c906e035a77c57b80a8242d9ff5f9596ab81d298f351c",
+  "candidate_sha256": "52b5366e129cd0d2ea58ee4fec001569d11e687e3db9d3584fda62f10977e22a",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:1be35da50255e8cdc6c026149f34c4683bca59fea5c68a87093d8fd8e7daeac4",
+  "accepted_revision": 1
+}

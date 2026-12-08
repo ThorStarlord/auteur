@@ -1,0 +1,12 @@
+{
+  "chapter_index": 3,
+  "command_id": "p7-chapter-3-draft",
+  "request_id": "chapter-03-p7-chapter-3-draft:f88721ef7ff9c262",
+  "request_sha256": "f88721ef7ff9c262db090e6ddec9ca7ef62b97cb9867f4929970e8dd0759141b",
+  "candidate_sha256": "27b9a84dd5687d5ce8b5e96f0c966d746da1460cd5f92735a06147db0633de74",
+  "draft_version": 1,
+  "draft_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc\\chapters\\03\\draft_v1.md",
+  "word_count": 1188,
+  "provider": "host-agent/current-authoring-session/host-authored-working-draft",
+  "reused_accepted_prose": false
+}

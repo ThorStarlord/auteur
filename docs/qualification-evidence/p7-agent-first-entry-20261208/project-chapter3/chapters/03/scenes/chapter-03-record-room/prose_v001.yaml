@@ -1,0 +1,39 @@
+candidate_id: chapter-03-record-room:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: chapter-03-record-room
+  revision: 1
+  content_hash: sha256:5363c00130f6a2cba0f51d955a137f9c42043c7fb44b93e1144f0db4e4246862
+  path: chapters\03\scenes\chapter-03-record-room.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: current-authoring-session
+  model: accepted-chapter-source-excerpt
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:c98205adb44e35651c90a415d898516b7d6af54f4d3e8adc08b2882f15741028
+generated_at: '2026-12-08T22:11:02.034285+00:00'
+accepted_at: '2026-12-08T22:11:02.238845+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

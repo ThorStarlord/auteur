@@ -1,0 +1,226 @@
+{
+  "title": "P7 agent-first Architecture through a fresh three-Chapter working Book proposal",
+  "captured_at": "2026-12-08",
+  "repository": {
+    "root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206",
+    "git_common_dir": "H:/GithubRepositories/auteur/.git",
+    "branch": "codex/series-book7-20261206",
+    "source_commit": "a34e2bdd36bcd6b09fa33267ec8e93f4dd7698ae",
+    "integrated_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pr": 703,
+    "pr_state": "open_draft"
+  },
+  "execution": {
+    "python": "C:\\Python314\\python.exe",
+    "imported_source": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "disposable_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+    "workspace_id": "workspace-p7-vision",
+    "project_snapshot": "project/ retains the two-Chapter snapshot; project-chapter3/ captures the current accepted three-Chapter project; *.lock excluded."
+  },
+  "journey": {
+    "entry": "one Story Vision, no manual graph construction required",
+    "architecture": "accepted Story Direction and Identity with a working whole-work Architecture candidate/revision retained in the evidence folder; no claim that the Architecture was accepted.",
+    "accepted_work": {
+      "story_identity_sha256": "b5e2747be072af53de707942d7eb805ec14954e24b95de3d2564e35fd6040f65",
+      "blueprint_sha256": "894d07746fc7e4ba1bb0ae1b7d4b526efc773e133fee7cb02eeb556a5c3ea26a",
+      "chapter_01": {
+        "prose": "accepted",
+        "scene_count": 1,
+        "chapter_expression": "accepted v001"
+      },
+      "chapter_02": {
+        "plan_lifecycle": "accepted",
+        "plan_freshness": "fresh",
+        "plan_sha256": "sha256:9efa9214e1597bcfc9fb0a7201fe95d4a99365b300dabe4a04425eeba6a015e3",
+        "draft_version": 2,
+        "prose_lifecycle": "accepted",
+        "prose_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+        "scene_realizations": [
+          {
+            "scene_id": "scene_02_01",
+            "source_scene_id": "chapter-02-town-account",
+            "status": "accepted",
+            "scene_status": "ready",
+            "health": "valid",
+            "freshness": "fresh",
+            "candidate_status": "accepted",
+            "candidate_request_sha256": "7488af0d55cc12f1f89deb8a0063448ce5e7bbe87a1d2150c8b877deedcdd285"
+          },
+          {
+            "scene_id": "scene_02_02",
+            "source_scene_id": "chapter-02-investigation-commitment",
+            "status": "accepted",
+            "scene_status": "ready",
+            "health": "valid",
+            "freshness": "fresh",
+            "candidate_status": "accepted",
+            "candidate_request_sha256": "d9d63ec262eaf09430b678d3bb3a12baca690366ac9edbb07f38f7d8ce1ba341"
+          }
+        ],
+        "chapter_expression": {
+          "id": "chapter_02:expression_v002",
+          "lifecycle": "accepted",
+          "freshness": "fresh",
+          "content_hash": "sha256:8314d1c5a7e0960335f3a76eff86c12bb3b95e1d82441dca124bace5f80abd7b"
+        }
+      }
+    },
+    "book_expression": {
+      "id": "book_01:expression_v003",
+      "lifecycle": "proposed",
+      "authority": "derived",
+      "freshness": "fresh",
+      "chapters": [
+        "chapter_01",
+        "chapter_02",
+        "chapter_03"
+      ],
+      "export": "export/three-chapter-working-book-v003.md",
+      "export_sha256": "db6f57d03c8f307262d4bb6cd932061e558f7366e576978ec9e554aacf88a54c",
+      "export_word_count": 9948,
+      "accepted": false,
+      "completed": false
+    },
+    "authorial_limits": [
+      "The working horizon is a novel with 25 planned Chapters; this three-Chapter continuation is not a completed Book.",
+      "The chart cause, chart mechanics, culprit, and skiff outcome remain open.",
+      "No Story Identity or Blueprint mutation was made; Chapter, Scene, and Book lifecycle changes used their existing owners.",
+      "The Book proposal remains derived and unaccepted; no Book completion or publication occurred."
+    ],
+    "chapter_03": {
+      "plan_lifecycle": "accepted",
+      "plan_freshness": "fresh at acceptance",
+      "plan_sha256": "sha256:e941bb6b14f14b68f26e1c6e689a88795d808435fe5ad8c18c4895d469df1543",
+      "draft_version": 4,
+      "prose_lifecycle": "accepted",
+      "prose_freshness": "fresh",
+      "prose_sha256": "a20820ee9590ccc1b7981ace4ce6c740bbef4ee9d87235858bffa869711faf77",
+      "unsupported_page_detail_removed_via_generation_owner": true,
+      "scene_realizations": [
+        {
+          "scene_id": "scene_03_01",
+          "source_scene_id": "chapter-03-record-room",
+          "status": "accepted",
+          "scene_status": "ready",
+          "health": "valid",
+          "freshness": "fresh",
+          "candidate_request_sha256": "fe60cfd85c7f649b9db9dc6a150118acf91128b56ebdf74f053e6eca4295b7b2"
+        },
+        {
+          "scene_id": "scene_03_02",
+          "source_scene_id": "chapter-03-comparison-request",
+          "status": "accepted",
+          "scene_status": "ready",
+          "health": "valid",
+          "freshness": "fresh",
+          "candidate_request_sha256": "8c4ded85f245c77a41da1a94d0e9f7810bad6977b41e0bdb7cee699705c3771b"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "source_scene_id": "chapter-03-record-room",
+          "candidate_id": "chapter-03-record-room:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:c98205adb44e35651c90a415d898516b7d6af54f4d3e8adc08b2882f15741028"
+        },
+        {
+          "source_scene_id": "chapter-03-comparison-request",
+          "candidate_id": "chapter-03-comparison-request:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:d2924a07ec5e1b09eed534490a2d7861a927c7211a643db3aa9f92e8f2efaa0a"
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_03:expression_v001",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "content_hash": "sha256:7fbfcfef92481d32d819fb30df4ebbf671053adda4da86c9408d08aa5379d449"
+      },
+      "review_limit": "Draft metadata is fresh and accepted; no formal critic artifact exists for draft_v4."
+    }
+  },
+  "fresh_process_recovery": {
+    "processes": 3,
+    "all_exit_codes_zero": true,
+    "current_stage": "reasoning",
+    "accepted_chapters": 3,
+    "planned_chapters": 25,
+    "accepted_scenes": 5,
+    "proposed_book": "book_01:expression_v003",
+    "book_freshness": "fresh",
+    "workflow_blockers": [],
+    "workflow_errors": [],
+    "next_action": {
+      "label": "Continue with Chapter 4",
+      "command": "auteur plan render blueprint.yaml 4",
+      "authority": "read_only",
+      "auto_executable": false
+    },
+    "warning": "Project schema v0 is older than v1; no migration was applied.",
+    "evidence": "commands/fresh-process-product-recovery-chapter3.json"
+  },
+  "validation": {
+    "source_commit": "a34e2bdd36bcd6b09fa33267ec8e93f4dd7698ae",
+    "l1_command": "python -m pytest -q tests/test_beginner_post_draft.py tests/test_beginner_drafting_review.py tests/test_beginner_post_draft_server.py tests/test_beginner_scene_realization_handoff.py tests/test_beginner_chapter_n_planning.py tests/test_chapter_generation.py",
+    "l1_collected": 95,
+    "l1_passed": 94,
+    "l1_skipped": 1,
+    "l1_xfailed": 0,
+    "l1_xpassed": 0,
+    "l1_failed": 0,
+    "l1_errors": 0,
+    "followup_regression": "tests/test_beginner_post_draft.py::test_prior_chapter_bible_event_stales_current_draft",
+    "followup_passed": 1,
+    "followup_failed": 0,
+    "ruff": "passed",
+    "node_check": "passed",
+    "git_diff_check": "passed with CRLF normalization warning",
+    "environment_note": "Pytest exited 0, then Windows emitted a PermissionError while deleting its shared pytest-current temp pointer."
+  },
+  "obligations_advanced": [
+    "C1",
+    "C2",
+    "C4",
+    "C6",
+    "C8",
+    "C10",
+    "C11"
+  ],
+  "claim_ceiling": [
+    "Candidate-branch implementation only; PR #703 is not merged.",
+    "This journey supports an integrated two-Chapter continuation slice; it does not complete the 25-Chapter working horizon or establish C7/M4, M6, human usability, independent creative effectiveness, full L3 regression, or release qualification.",
+    "Project schema version 0 is older than v1; no migration was applied."
+  ],
+  "next_responsibility": "Resume from the fresh-process workflow action Continue with Chapter 3; preserve author-owned Story Identity and Blueprint, and keep the central mystery and crossing outcome open until an explicit author decision.",
+  "implementation": {
+    "change": "Chapter-N Scene Realization now follows the current accepted Chapter plan through the live route; freshness compares current plans and Scenes while excluding the Chapter?s own acceptance event/final from its draft upstream fingerprint.",
+    "regression": "The first Chapter acceptance no longer makes its own accepted draft stale; a prior-Chapter Story Bible event still stales a later draft.",
+    "code_commit": "a34e2bdd36bcd6b09fa33267ec8e93f4dd7698ae",
+    "files": [
+      "src/auteur/beginner/post_draft.py",
+      "tests/test_beginner_post_draft.py",
+      "src/auteur/beginner/scene_realization_handoff.py",
+      "src/auteur/beginner/chapter_planning.py",
+      "src/auteur/beginner/server.py",
+      "src/auteur/beginner/browser/app.js",
+      "tests/test_beginner_scene_realization_handoff.py"
+    ]
+  },
+  "snapshot": {
+    "path": "project-chapter3/",
+    "files": 199,
+    "lock_files": 0,
+    "key_artifact_hashes": {
+      "story_identity.yaml": "b5e2747be072af53de707942d7eb805ec14954e24b95de3d2564e35fd6040f65",
+      "blueprint.yaml": "894d07746fc7e4ba1bb0ae1b7d4b526efc773e133fee7cb02eeb556a5c3ea26a",
+      "chapters/03/outline.yaml": "e941bb6b14f14b68f26e1c6e689a88795d808435fe5ad8c18c4895d469df1543",
+      "chapters/03/final.md": "a20820ee9590ccc1b7981ace4ce6c740bbef4ee9d87235858bffa869711faf77",
+      "chapters/03/expression/accepted.yaml": "f2185e53275021d6ffb036ae33f4c79017da8bafce1795cc464147186f4b193f",
+      "book/expression/book_v003.yaml": "e73db5dd1857fb3e48ac41299de61fd8a8cafaa0b14cd6aed7fcdbfceeecb0ac"
+    }
+  }
+}

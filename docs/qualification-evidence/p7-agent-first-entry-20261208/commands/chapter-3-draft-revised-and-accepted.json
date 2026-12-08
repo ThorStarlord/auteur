@@ -1,0 +1,35 @@
+{
+  "chapter_index": 3,
+  "request_id": "chapter-03-p7-chapter-3-draft-revision:7755f6a4cf04ae0f",
+  "request_sha256": "7755f6a4cf04ae0f36780f6297d0a1e6504e95ba225256138880e023679a91d5",
+  "draft_version": 2,
+  "draft_sha256": "006e03b77a7ed5e1ea8de0e44448e5cd1b5fc15ad368c0e322d5edf99c43c2a8",
+  "word_count": 1181,
+  "revision_operation": "completed through Chapter generation owner",
+  "explicit_review_replacements": {
+    "The oldest copy I can reach without the keeper's key is in here": "The earlier tide register is in here",
+    "This is the last one before the chart was revised": "This entry predates the later chart revision",
+    "He would carry the current record to the station. Iri would carry the older date to the keeper.": "He would ask whether a current observation was possible at the station. Iri would request the missing update note.",
+    "missing page": "missing update note"
+  },
+  "manual_review_checks": {
+    "removed_unsupported_oldest_or_last_record_claim": true,
+    "uses_plan_grounded_missing_update_note": true,
+    "keeps_cause_and_crossing_decision_open": true
+  },
+  "acceptance": "AcceptanceReconciliation(chapter_index=3, command_id='p7-accept-chapter-3', reconciled=False, authority_result=HandlerResult(exit_code=0, data=AcceptResultData(chapter_index=3, latest_draft_name='draft_v2.md', summary='Iri compares the harbor chart with an earlier tide record. The older record distinguishes the inlets, but it predates the latest chart and cannot establish which window is safe. She records the discrepancy and asks for a direct comparison before anyone treats it as an explanation.', tension=5), error=None, suggestion=None))",
+  "final_sha256": "006e03b77a7ed5e1ea8de0e44448e5cd1b5fc15ad368c0e322d5edf99c43c2a8",
+  "review_projection": {
+    "accepted": true,
+    "stale": true,
+    "review_stale": false,
+    "review_error": "The draft was prepared against an older story plan.",
+    "blocking_findings": [],
+    "warnings": [],
+    "plan_alignment": {
+      "status": "unobservable",
+      "planned_scene_count": 2,
+      "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+    }
+  }
+}

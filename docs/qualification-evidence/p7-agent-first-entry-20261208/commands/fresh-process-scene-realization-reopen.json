@@ -1,0 +1,168 @@
+﻿{
+    "chapter_index":  1,
+    "chapter_accepted":  true,
+    "outline_sha256":  "sha256:a55259a886d4b8dbb55fe0374bfcc56e525381fc6cf5b5f1e07b5d1f0355be05",
+    "chapter_sha256":  "f0c21b26565d0010b34b39e25b51cb1704ddfea1f9742d03546f1ad53dc2395e",
+    "scenes":  [
+                   {
+                       "scene_id":  "scene_01_01",
+                       "source_scene_id":  "scene-01-01",
+                       "plan":  {
+                                    "scene_id":  "scene-01-01",
+                                    "pov_character":  "protagonist",
+                                    "location":  "",
+                                    "summary":  "Turn the premise into an active problem: Before the winter ferry launches at dusk, apprentice watchkeeper Iri finds that the harbor wind chart gives two neighboring inlets the same safe crossing window. The harbor master relies on it to send a rescue skiff toward a stranded school; Iri wants to learn whether she copied an old tide marker, misread the chart, or someone used her name to alter it. I want a fair-clue mystery where uncertainty changes whether people can act together, and where the town must decide what to tell families before the truth is settled. Keep the culprit, exact chart mechanics, and outcome open.",
+                                    "key_events":  [
+                                                       "Turn the premise into an active problem: Before the winter ferry launches at dusk, apprentice watchkeeper Iri finds that the harbor wind chart gives two neighboring inlets the same safe crossing window. The harbor master relies on it to send a rescue skiff toward a stranded school; Iri wants to learn whether she copied an old tide marker, misread the chart, or someone used her name to alter it. I want a fair-clue mystery where uncertainty changes whether people can act together, and where the town must decide what to tell families before the truth is settled. Keep the culprit, exact chart mechanics, and outcome open."
+                                                   ],
+                                    "character_state_changes":  [
+
+                                                                ],
+                                    "arc_advancements":  [
+
+                                                         ],
+                                    "estimated_tension":  null,
+                                    "emotional_tone":  "The protagonist leaves the scene with a changed immediate situation.",
+                                    "entry_state":  "The protagonist is still operating under the prior story assumption.",
+                                    "immediate_goal":  "Respond to the chapter\u0027s immediate pressure.",
+                                    "conflict":  "The protagonist must respond to the first meaningful disruption.",
+                                    "continuity_constraints":  [
+                                                                   "Preserve accepted StoryIdentity and Structure commitments.",
+                                                                   "Clue distribution: Even clue distribution",
+                                                                   "Final revelation: Solution is one of several reasonable readings",
+                                                                   "Investigation disruption: Steady rhythm of discovery"
+                                                               ]
+                                },
+                       "status":  "accepted",
+                       "scene_status":  "ready",
+                       "health":  "valid",
+                       "freshness":  "fresh",
+                       "candidate":  {
+                                         "command_id":  "p7-scene-01",
+                                         "candidate":  {
+                                                           "id":  "scene_01_01",
+                                                           "chapter_id":  "chapter_01",
+                                                           "status":  "ready",
+                                                           "narrative_position":  1,
+                                                           "story_time":  "Before the winter ferry launch at dusk; exact time unspecified",
+                                                           "temporal_relation":  null,
+                                                           "pov_character_id":  "protagonist",
+                                                           "participants":  [
+                                                                                "protagonist",
+                                                                                "harbor_master"
+                                                                            ],
+                                                           "goal":  {
+                                                                        "actor_id":  "protagonist",
+                                                                        "objective":  "Establish what can be concluded from the matching chart entries before they are used as support for the rescue skiff crossing.",
+                                                                        "rationale":  "The harbor master plans to rely on the chart, while Iri cannot yet distinguish a copied marker, a misreading, or an intentional change."
+                                                                    },
+                                                           "opposition":  {
+                                                                              "source_id":  "external",
+                                                                              "pressure":  "The chart repeats the same safe crossing window for two inlets without explaining the cause or distinguishing their safety, while the skiff and town communication decisions are approaching.",
+                                                                              "rationale":  "The evidence does not supply the certainty the decision-makers want."
+                                                                          },
+                                                           "turn":  {
+                                                                        "type":  "discovery",
+                                                                        "event":  "Iri recognizes that the account relayed to the town can also overstate what the chart establishes, so she records the matching entries and the unestablished cause without choosing an explanation.",
+                                                                        "impact":  "The immediate task becomes preserving the limits of the evidence in the message; the cause, crossing choice, and outcome remain open."
+                                                                    },
+                                                           "decision":  {
+                                                                            "actor_id":  "protagonist",
+                                                                            "choice":  "Tell the harbor master to report that the entries match and their cause is not established, without claiming either crossing is safe or unsafe.",
+                                                                            "rationale":  "This is what Iri can stand behind; the harbor master retains the skiff decision."
+                                                                        },
+                                                           "outcome":  {
+                                                                           "result":  "partial",
+                                                                           "knowledge_added":  [
+                                                                                                   "The chart lists the same safe crossing window for two neighboring inlets, but the chart does not establish why the entries match or whether either crossing is safe."
+                                                                                               ],
+                                                                           "knowledge_questioned":  [
+
+                                                                                                    ],
+                                                                           "emotional_shifts":  {
+
+                                                                                                },
+                                                                           "consequences":  [
+                                                                                                "The harbor master takes Iri\u0027s note and asks her to accompany him when he speaks to the town; the skiff decision and the cause of the duplicate entries remain unresolved."
+                                                                                            ],
+                                                                           "arc_beats_realized":  [
+
+                                                                                                  ]
+                                                                       },
+                                                           "entry_state":  {
+                                                                               "knowledge":  [
+                                                                                                 {
+                                                                                                     "what":  "The chart lists the same safe crossing window for two neighboring inlets.",
+                                                                                                     "how_known":  "perceived",
+                                                                                                     "degree":  "certain",
+                                                                                                     "source":  "document"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "what":  "The harbor master plans to use the chart to send the rescue skiff toward the stranded school before the ferry launch.",
+                                                                                                     "how_known":  "external_source",
+                                                                                                     "degree":  "certain",
+                                                                                                     "source":  "character_id"
+                                                                                                 }
+                                                                                             ],
+                                                                               "emotional":  {
+                                                                                                 "uncertainty":  {
+                                                                                                                     "state":  "unsettled",
+                                                                                                                     "intensity":  "moderate",
+                                                                                                                     "rationale":  "Iri can see the duplicate but does not know what caused it."
+                                                                                                                 }
+                                                                                             }
+                                                                           },
+                                                           "exit_state":  {
+                                                                              "knowledge":  [
+                                                                                                {
+                                                                                                    "what":  "The chart lists the same safe crossing window for two neighboring inlets.",
+                                                                                                    "how_known":  "perceived",
+                                                                                                    "degree":  "certain",
+                                                                                                    "source":  "document"
+                                                                                                },
+                                                                                                {
+                                                                                                    "what":  "The harbor master plans to use the chart to send the rescue skiff toward the stranded school before the ferry launch.",
+                                                                                                    "how_known":  "external_source",
+                                                                                                    "degree":  "certain",
+                                                                                                    "source":  "character_id"
+                                                                                                },
+                                                                                                {
+                                                                                                    "what":  "The chart lists the same safe crossing window for two neighboring inlets, but the chart does not establish why the entries match or whether either crossing is safe.",
+                                                                                                    "how_known":  "inferred",
+                                                                                                    "degree":  "certain",
+                                                                                                    "source":  "inference"
+                                                                                                }
+                                                                                            ],
+                                                                              "emotional":  {
+                                                                                                "uncertainty":  {
+                                                                                                                    "state":  "unsettled",
+                                                                                                                    "intensity":  "moderate",
+                                                                                                                    "rationale":  "Iri remains uncertain about the cause and the skiff decision, but chooses to communicate the limit of what she knows."
+                                                                                                                }
+                                                                                            }
+                                                                          },
+                                                           "realizes_arc_beats":  [
+
+                                                                                  ],
+                                                           "setups_created":  [
+
+                                                                              ],
+                                                           "payoffs_triggered":  [
+
+                                                                                 ],
+                                                           "notes":  "The accepted prose leaves the Harbor Master unnamed and the accepted Story Identity has no canonical character record. harbor_master is only a role-based Layer 3 reference to the person present in this scene; no Layer 1 identity facts or traits are established. The prose does not decide the cause of the duplicate entries, chart mechanics, skiff action, or final outcome.",
+                                                           "tags":  [
+
+                                                                    ]
+                                                       },
+                                         "candidate_status":  "accepted",
+                                         "request_id":  "scene_01_01-p7-scene-01:014e844ee65942f1",
+                                         "request_sha256":  "014e844ee65942f123dde429395a96795ed966476be9dfd6403da508efdb2c38",
+                                         "outline_sha256":  "sha256:a55259a886d4b8dbb55fe0374bfcc56e525381fc6cf5b5f1e07b5d1f0355be05",
+                                         "chapter_sha256":  "f0c21b26565d0010b34b39e25b51cb1704ddfea1f9742d03546f1ad53dc2395e",
+                                         "excerpt_sha256":  "f0c21b26565d0010b34b39e25b51cb1704ddfea1f9742d03546f1ad53dc2395e"
+                                     }
+                   }
+               ],
+    "author_acceptance_required":  true
+}

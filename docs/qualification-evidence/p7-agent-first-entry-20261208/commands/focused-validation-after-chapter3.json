@@ -1,0 +1,33 @@
+{
+  "source_commit": "a34e2bdd36bcd6b09fa33267ec8e93f4dd7698ae",
+  "commands": [
+    {
+      "command": "python -m pytest -q tests/test_beginner_post_draft.py tests/test_beginner_drafting_review.py tests/test_beginner_post_draft_server.py tests/test_beginner_scene_realization_handoff.py tests/test_beginner_chapter_n_planning.py tests/test_chapter_generation.py",
+      "collected": 95,
+      "passed": 94,
+      "skipped": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "failed": 0,
+      "errors": 0,
+      "exit_code": 0
+    },
+    {
+      "command": "python -m pytest -q tests/test_beginner_post_draft.py::test_prior_chapter_bible_event_stales_current_draft",
+      "collected": 1,
+      "passed": 1,
+      "skipped": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "failed": 0,
+      "errors": 0,
+      "exit_code": 0
+    }
+  ],
+  "static_checks": {
+    "ruff": "passed",
+    "node_check_src_auteur_beginner_browser_app_js": "passed",
+    "git_diff_check": "passed; warning only notes STATUS.md CRLF normalization"
+  },
+  "environment_note": "Pytest exited 0 and then Windows emitted PermissionError while cleaning the shared pytest-current temp pointer. The six-module slice includes served Chromium handoff coverage. No L3 full regression or release qualification was run."
+}

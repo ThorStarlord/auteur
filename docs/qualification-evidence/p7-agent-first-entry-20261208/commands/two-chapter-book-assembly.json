@@ -1,0 +1,31 @@
+{
+  "chapter_expressions": [
+    {
+      "chapter_id": "chapter_01",
+      "expression_id": "chapter_01:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh"
+    },
+    {
+      "chapter_id": "chapter_02",
+      "expression_id": "chapter_02:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh"
+    }
+  ],
+  "book_expression_id": "book_01:expression_v001",
+  "book_lifecycle": "proposed",
+  "book_freshness": "fresh",
+  "export_path": "docs/qualification-evidence/p7-agent-first-entry-20261208/export/two-inlets-working-book.md",
+  "export_bytes": 48924,
+  "export_sha256": "sha256:9494163b31d90bd76d3423dddf6551eae82ed81baf4a0a0fb63ec2c90e875f31",
+  "chapter_order": [
+    "chapter_01",
+    "chapter_02"
+  ],
+  "book_completion_claim": "not complete: this is a working two-Chapter assembly of an unresolved Novel direction"
+}

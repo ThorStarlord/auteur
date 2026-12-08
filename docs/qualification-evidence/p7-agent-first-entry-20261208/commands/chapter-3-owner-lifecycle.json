@@ -1,0 +1,132 @@
+{
+  "source_commit": "a34e2bdd36bcd6b09fa33267ec8e93f4dd7698ae",
+  "project_snapshot": "project-chapter3/",
+  "chapter_plan": {
+    "owner": "Chapter plan acceptance owner",
+    "command_id": "p7-accept-chapter-3-plan",
+    "status": "accepted",
+    "content_hash": "sha256:e941bb6b14f14b68f26e1c6e689a88795d808435fe5ad8c18c4895d469df1543",
+    "plan": "chapters/03/outline.yaml"
+  },
+  "factual_revision": {
+    "owner": "Chapter generation and acceptance owners",
+    "command_id": "p7-chapter-3-factual-revision",
+    "request_sha256": "e04a7358ac3e9394773e4e2038518d67bc9ba26f0fae896a3a92e53b704c4881",
+    "candidate_sha256": "a20820ee9590ccc1b7981ace4ce6c740bbef4ee9d87235858bffa869711faf77",
+    "acceptance_command_id": "p7-accept-chapter-3-factual-revision",
+    "owner_acceptance_replayed": true,
+    "removed_unsupported_detail": "An unsupported absent-page claim was replaced with the plan-grounded missing update note."
+  },
+  "scene_realizations": [
+    {
+      "scene_id": "scene_03_01",
+      "source_scene_id": "chapter-03-record-room",
+      "command_id": "p7-ch3-record-room-scene",
+      "request_sha256": "fe60cfd85c7f649b9db9dc6a150118acf91128b56ebdf74f053e6eca4295b7b2",
+      "response_sha256": "ac4eaf4ec24243f832c51e3b62bca196606499e7f707d9abd4a21ec77d0ca43d",
+      "candidate_sha256": "f39f1daa6b56a147a3839e9372210b884fb3f63c760f7460b1188e2ec13e2268",
+      "status": "accepted",
+      "health": "valid",
+      "freshness": "fresh"
+    },
+    {
+      "scene_id": "scene_03_02",
+      "source_scene_id": "chapter-03-comparison-request",
+      "command_id": "p7-ch3-comparison-request-scene",
+      "request_sha256": "8c4ded85f245c77a41da1a94d0e9f7810bad6977b41e0bdb7cee699705c3771b",
+      "response_sha256": "6cd28262f5321b054b834db6ae3b33588f5a2d5ced10aa24b20cfce9447d9ce6",
+      "candidate_sha256": "9ed79788aecadb13fb80c6e3b4524e30a5d9e18c90b096efec124341804b05d8",
+      "status": "accepted",
+      "health": "valid",
+      "freshness": "fresh"
+    }
+  ],
+  "scene_bound_chapter_reconciliation": {
+    "owner": "Chapter generation and acceptance owners",
+    "command_id": "p7-chapter-3-scene-bound-revision",
+    "request_sha256": "b5ff6aac4446d169469242390bca5826502cdae0bf645d9714829be4d1256274",
+    "candidate_sha256": "a20820ee9590ccc1b7981ace4ce6c740bbef4ee9d87235858bffa869711faf77",
+    "acceptance_command_id": "p7-accept-chapter-3-scene-bound-revision",
+    "reconciled_from_existing_authority": true,
+    "draft_review": {
+      "accepted": true,
+      "stale": false,
+      "formal_review_artifact": "not present for draft_v4"
+    }
+  },
+  "scene_expressions": [
+    {
+      "candidate_id": "chapter-03-record-room:prose_v001",
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "content_hash": "sha256:c98205adb44e35651c90a415d898516b7d6af54f4d3e8adc08b2882f15741028"
+    },
+    {
+      "candidate_id": "chapter-03-comparison-request:prose_v001",
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "content_hash": "sha256:d2924a07ec5e1b09eed534490a2d7861a927c7211a643db3aa9f92e8f2efaa0a"
+    }
+  ],
+  "chapter_expression": {
+    "artifact_id": "chapter_03:expression_v001",
+    "lifecycle": "accepted",
+    "freshness": "fresh",
+    "content_hash": "sha256:7fbfcfef92481d32d819fb30df4ebbf671053adda4da86c9408d08aa5379d449"
+  },
+  "book_expression": {
+    "book_expression_id": "book_01:expression_v003",
+    "lifecycle": "proposed",
+    "freshness": "fresh",
+    "chapters": [
+      "chapter_01",
+      "chapter_02",
+      "chapter_03"
+    ],
+    "accepted": false,
+    "completed": false,
+    "export": "export/three-chapter-working-book-v003.md",
+    "word_count": 9948,
+    "export_sha256": "db6f57d03c8f307262d4bb6cd932061e558f7366e576978ec9e554aacf88a54c"
+  },
+  "current_state": {
+    "accepted_chapters": 3,
+    "planned_chapters": 25,
+    "accepted_scenes": 5,
+    "workflow_blockers": [],
+    "next_action": {
+      "label": "Continue with Chapter 4",
+      "command": "auteur plan render blueprint.yaml 4",
+      "authority": "read_only"
+    }
+  },
+  "key_artifacts": [
+    {
+      "path": "chapters/03/outline.yaml",
+      "sha256": "e941bb6b14f14b68f26e1c6e689a88795d808435fe5ad8c18c4895d469df1543",
+      "bytes": 3238
+    },
+    {
+      "path": "chapters/03/final.md",
+      "sha256": "a20820ee9590ccc1b7981ace4ce6c740bbef4ee9d87235858bffa869711faf77",
+      "bytes": 6375
+    },
+    {
+      "path": "chapters/03/expression/accepted.yaml",
+      "sha256": "f2185e53275021d6ffb036ae33f4c79017da8bafce1795cc464147186f4b193f",
+      "bytes": 1704
+    },
+    {
+      "path": "book/expression/book_v003.yaml",
+      "sha256": "e73db5dd1857fb3e48ac41299de61fd8a8cafaa0b14cd6aed7fcdbfceeecb0ac",
+      "bytes": 987
+    },
+    {
+      "path": "book/expression/book_v003.md",
+      "sha256": "11fd6e46af7df4064f57d64cc3489cd4981231d9f20bbbac4411770bdda7e01a",
+      "bytes": 55939
+    }
+  ]
+}

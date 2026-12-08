@@ -1,0 +1,38 @@
+{
+  "completed_at": "2026-12-08T19:56:53.881486+00:00",
+  "source_commit": "1238b36c7a42cd545855163329e31fce2393cf7e",
+  "request_sha256": "e5a37c6a2daec45e6a53c83accc7f860cc3653d2586b131512b3fe3f7370ebc1",
+  "response_sha256": "400256f776982da6b9917769229dd5de516bdb290c83419da384f30fee3b3d46",
+  "candidate_sha256": "8ae6b475e0fb7c2139446503077082a5d076f6b9371b5ae12e706eef3e0a81e8",
+  "http_status": 200,
+  "served_assets": {
+    "/studio.html": {
+      "status": 200,
+      "bytes": 36291,
+      "sha256": "b0abf33b3a0ea34b7432d5b63d25ea349d7f72e238472cf9f61e620e3e0a7ab3"
+    },
+    "/studio.js": {
+      "status": 200,
+      "bytes": 262001,
+      "sha256": "09fcdb34900ab84da1f66f508a7d3d9442966b0346829c69a22d9b575f3972f9"
+    },
+    "/studio_full_architecture.js": {
+      "status": 200,
+      "bytes": 22701,
+      "sha256": "cd347e480688ff4748ff7e8a5b0d8bddbeb2fd1bc6dc01c1519122246c503413"
+    },
+    "/studio_architecture_agent_bridge.js": {
+      "status": 200,
+      "bytes": 5058,
+      "sha256": "d486233faca1fb28d7387741a6611ee58f215d5a7637c17baf9ca691ceda6075"
+    }
+  },
+  "projection": {
+    "status": "ready",
+    "node_count": 12,
+    "link_count": 16,
+    "phase_count": 5,
+    "request_sha256": "e5a37c6a2daec45e6a53c83accc7f860cc3653d2586b131512b3fe3f7370ebc1"
+  },
+  "agent_identity": "Active coding-agent response authored against the persisted request; provider/runtime/model are not independently identified."
+}
