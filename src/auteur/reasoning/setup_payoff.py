@@ -41,7 +41,7 @@ def run_setup_payoff(*, series: Any, scope: str = "series", **_: Any) -> list[di
             continue
         setup_id = obligation.setup_id
         deadline = obligation.deadline
-        within_scope = deadline <= total_books
+        within_scope = deadline <= obligation.planned_through_book
         if not within_scope and scope == "series":
             continue
         findings.append({
@@ -55,6 +55,7 @@ def run_setup_payoff(*, series: Any, scope: str = "series", **_: Any) -> list[di
                 "standing": "declared_plan_only",
                 "expected_payoff_by_book": deadline,
                 "available_books": total_books,
+                "planned_through_book": obligation.planned_through_book,
                 "scope": scope,
             },
             "hypotheses": [
