@@ -1,0 +1,87 @@
+{
+    "record_type":  "installed same-project author journey",
+    "date":  "2026-12-08",
+    "source_commit":  "b802b310f9f15e10bebda05615314082b3e4ddc0",
+    "wheel_sha256":  "fce2da325c5eb5bcc88fb5c3fb401c2e835d8639085cd6819ea8a1ad51833b8c",
+    "runtime":  {
+                    "python":  "3.12.8",
+                    "auteur":  "1.0.0",
+                    "import_path":  "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-m1-installed-reentry-b802b310-20261208\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+                    "pip_check":  "No broken requirements found."
+                },
+    "project":  {
+                    "identity_title":  "The unraveling case",
+                    "genre":  "mystery",
+                    "medium":  "novel",
+                    "planned_chapters":  25,
+                    "accepted_chapters":  1,
+                    "workspace_id":  "workspace-m1-same-project",
+                    "workspace_session_version":  19,
+                    "vision":  "Before the river gates open at dawn, apprentice watchmaker Iri finds that the harbor clock stopped one minute early. The maintenance book bears her signature, though she remembers setting it correctly. As the town prepares to evacuate from a flood crest that may already have passed, she wants to learn whether she made a mistake or someone used her name. I want the mystery to turn on a public record and a choice between keeping the town moving and correcting what everyone has been told."
+                },
+    "discovery":  {
+                      "selection":  "direction:8c025aa26de3e70f",
+                      "title":  "The unraveling case",
+                      "selection_rationale":  "Keep the external investigation and public-record conflict from the Vision; do not convert the engine to an inward-only mystery.",
+                      "architecture_analysis":  "beginner-architecture-fallback v2; deterministic explicit-signal fallback; no model provider; Mystery pack provenance recorded",
+                      "accepted_milestones":  [
+                                                  "story_direction",
+                                                  "story_identity",
+                                                  "whole_story_structure"
+                                              ],
+                      "accepted_structure_decisions":  {
+                                                           "clue_distribution":  "Even clue distribution",
+                                                           "final_revelation":  "Solution is one of several reasonable readings",
+                                                           "investigation_disruption":  "Steady rhythm of discovery"
+                                                       }
+                  },
+    "path":  {
+                 "chapter_outline":  "chapter_01; accepted through Beginner continuation and ArtifactStore lifecycle",
+                 "scene_plan":  "scene-01-01 accepted through Beginner continuation",
+                 "draft_request_id":  "chapter-01-m1-installed-story-chapter-1-v2:ff862fe299217517",
+                 "host_agent":  "Codex / GPT-6; response bound to the exact request; no external provider",
+                 "chapter_prose":  "Chapter 1 draft accepted through the Chapter owner",
+                 "scene_realization":  "Ready Scene Realization developed from the accepted plan and Chapter prose, then explicitly accepted through `auteur state accept --type scene_realization`; unresolved culprit/cause/flood outcome retained",
+                 "scene_expression":  "scene_01_01:prose_v001 accepted; no validation findings; content hash sha256:0287168ab71ed0c6726b433ab6c8dddea7c780c696c8de16f9e9ed03aff1d50b",
+                 "chapter_expression":  "chapter_01:expression_v001 accepted; fresh and valid; no validation findings",
+                 "book_expression":  "book_01:expression_v001 accepted; fresh; title The unraveling case; includes only chapter_01",
+                 "publication":  "local HTML and EPUB generated from the accepted Book Expression"
+             },
+    "hashes":  {
+                   "chapter_final_raw_sha256":  "0287168ab71ed0c6726b433ab6c8dddea7c780c696c8de16f9e9ed03aff1d50b",
+                   "scene_realization_file_sha256":  "4ed7b97c4c6b8b84220d361f32b6a3ee632fbaf7637a8260da713ab205aa5ed1",
+                   "chapter_expression_file_sha256":  "064c84d666f7afc002aea85491cb251210f06b20160bf0e53cabd652c693c751",
+                   "book_expression_file_sha256":  "fe2bfe5e6eafcb60ee4154ad99e1fc0505d75a93ce56494ccd3aae4bbaddf4b7",
+                   "clean_export_sha256":  "a6f31e24eecaa2f5931868e820f3a08e4ee47ca2b0fc2c2e651e78a58dbbb624",
+                   "html_sha256":  "bae0d6608b8b131383b79fdd5fa2f243d3c3458ee975ebe1ba67a6239e5f82c4",
+                   "epub_sha256":  "5fadadb82ea8b0d3252b934a92c8b1a4196b52daf15505e1b05611d519e28d69"
+               },
+    "fresh_process":  {
+                          "status":  "Book Expression accepted and publication present; current stage reasoning",
+                          "workflow_next":  "Continue with Chapter 2",
+                          "remaining":  "1 of 25 planned Chapters accepted; reconciliation not_started; no Book completion record",
+                          "status_json":  "project-status.json",
+                          "next_action_text":  "workflow-next.txt"
+                      },
+    "claim_ceiling":  {
+                          "demonstrates":  "One installed, disposable same-project path from Story Vision through accepted Identity and whole-story Structure, one accepted Chapter and Book Expression, and local HTML/EPUB",
+                          "does_not_establish":  [
+                                                     "complete multi-Chapter Book or C7 completion",
+                                                     "M1 completion across the full support envelope",
+                                                     "C3 situated creative intelligence",
+                                                     "C11 integrated human author experience",
+                                                     "human usability or independent creative effectiveness",
+                                                     "L3 full regression or release qualification"
+                                                 ],
+                          "manual_integration":  "The projected Scene from Beginner was incomplete; an authored Layer-3 realization was manually prepared from accepted Chapter material and accepted through the existing state owner. This is evidence of supported boundary use and a remaining integrated-experience gap.",
+                          "diagnostics":  "Structure: 0 errors, 5 warnings, 1 information finding. Existing Pydantic StructuredConstraint.schema warning appears when importing the installed package."
+                      },
+    "evidence_files":  {
+                           "beginner_session":  "beginner-session-summary.json",
+                           "beginner_acceptance_log":  "beginner-journey.json",
+                           "accepted_sources":  "project/",
+                           "exports":  "exports/",
+                           "project_status":  "project-status.json",
+                           "workflow_next":  "workflow-next.txt"
+                       }
+}

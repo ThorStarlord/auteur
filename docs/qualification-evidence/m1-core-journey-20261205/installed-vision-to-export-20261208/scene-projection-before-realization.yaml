@@ -1,0 +1,64 @@
+id: scene_01_01
+chapter_id: chapter_01
+status: incomplete
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: protagonist
+participants:
+- protagonist
+goal:
+  actor_id: protagonist
+  objective: Respond to the chapter's immediate pressure.
+  rationale: 'Turn the premise into an active problem: Before the river gates open
+    at dawn, apprentice watchmaker Iri finds that the harbor clock stopped one minute
+    early. The maintenance book bears her signature, though she remembers setting
+    it correctly. As the town prepares to evacuate from a flood crest that may already
+    have passed, she wants to learn whether she made a mistake or someone used her
+    name. I want the mystery to turn on a public record and a choice between keeping
+    the town moving and correcting what everyone has been told.'
+opposition:
+  source_id: external
+  pressure: The protagonist must respond to the first meaningful disruption.
+  rationale: Projected from the accepted Scene Plan conflict.
+turn: null
+decision: null
+outcome:
+  result: partial
+  knowledge_added: []
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The protagonist leaves the scene with a changed immediate situation.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Projected from the accepted Beginner Scene Plan:\nsource_scene_id: scene-01-01\n\
+  workspace_id: workspace-m1-same-project\ncontinuation_fingerprint: 2bae86c451bc93787a07d244f3f3b72b5d2b7b2858d8a9fcc4f02cbf0a1de181\n\
+  handoff_source_fingerprint: c05513a5fcca3afda12b73ea7b90e215abd5c4c0b0d5a1400f3eec255218f24b\n\
+  purpose: 'Turn the premise into an active problem: Before the river gates open at\n\
+  \  dawn, apprentice watchmaker Iri finds that the harbor clock stopped one minute\
+  \ early.\n  The maintenance book bears her signature, though she remembers setting\
+  \ it correctly.\n  As the town prepares to evacuate from a flood crest that may\
+  \ already have passed,\n  she wants to learn whether she made a mistake or someone\
+  \ used her name. I want the\n  mystery to turn on a public record and a choice between\
+  \ keeping the town moving\n  and correcting what everyone has been told.'\npov:\
+  \ protagonist\nentry_state: The protagonist is still operating under the prior story\
+  \ assumption.\nimportant_change:\n- 'Turn the premise into an active problem: Before\
+  \ the river gates open at dawn, apprentice\n  watchmaker Iri finds that the harbor\
+  \ clock stopped one minute early. The maintenance\n  book bears her signature, though\
+  \ she remembers setting it correctly. As the town\n  prepares to evacuate from a\
+  \ flood crest that may already have passed, she wants\n  to learn whether she made\
+  \ a mistake or someone used her name. I want the mystery\n  to turn on a public\
+  \ record and a choice between keeping the town moving and correcting\n  what everyone\
+  \ has been told.'\nending_state: The protagonist leaves the scene with a changed\
+  \ immediate situation.\ncontinuity_constraints:\n- Preserve accepted StoryIdentity\
+  \ and Structure commitments.\n- 'Clue distribution: Even clue distribution'\n- 'Final\
+  \ revelation: Solution is one of several reasonable readings'\n- 'Investigation\
+  \ disruption: Steady rhythm of discovery'\noutcome_result_basis: 'partial is a provisional\
+  \ projection: the accepted plan describes\n  a changed immediate state without claiming\
+  \ the whole-story question is resolved'"
+tags: []

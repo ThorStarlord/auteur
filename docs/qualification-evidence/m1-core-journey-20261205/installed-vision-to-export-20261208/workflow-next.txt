@@ -1,0 +1,4 @@
+﻿Next: Continue with Chapter 2
+  Command: auteur plan render blueprint.yaml 2
+  Authority: read_only
+  Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.
