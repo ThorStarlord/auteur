@@ -1,0 +1,103 @@
+scope: chapter
+chapter_index: 8
+chapter_summary: Lysa and the survey clerk compare the pale line across the earlier
+  chart sheet and later copy using the recovered scale key. The comparison confirms
+  the line is present on both sheets but still fits either border reference; when
+  the next departure window arrives without a unique reading, the master records another
+  held crossing without declaring the chart safe or dangerous.
+scenes:
+- scene_id: paired-sheets
+  pov_character: Lysa
+  location: harbor chart room
+  summary: Lysa returns the earlier sheet and later copy to the chart room for a paired
+    comparison with the recovered scale key. The pale line is present on both sheets,
+    but each still fits either border reference, so the comparison narrows the source
+    trail without identifying the intended scale or who made the mark.
+  key_events:
+  - The survey clerk compares the two known chart sheets with the same recovered scale
+    key.
+  - The pale line remains visible on both sheets and can be aligned using either of
+    two borders on each.
+  - The clerk records that the paired comparison cannot identify which border was
+    intended when either sheet was read or copied.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: concentration
+- scene_id: separate-record
+  pov_character: Lysa
+  location: harbor records office
+  summary: Lysa and the keeper record the paired comparison beside, but separate from,
+    the conflicting dates and the blank checkout fields. Lysa chooses wording that
+    preserves what the sheets establish without turning present custody into evidence
+    of past handling.
+  key_events:
+  - Lysa asks the keeper to keep the two source dates and the no-checkout entry distinct
+    from the new comparison.
+  - The keeper records the comparison as a present observation tied to both sheets
+    and the scale key.
+  - Lysa refuses wording that assigns an earlier handler, chart assignment, border
+    choice, or cause not found in the records.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: careful
+- scene_id: another-window
+  pov_character: Lysa
+  location: winter ferry gangplank
+  summary: At the next departure window, the master asks whether the paired comparison
+    changes what can be decided about the chart. Lysa reports that the line appears
+    on both sheets but still has two possible references; the master lets the window
+    pass, keeps the ferry at its inner berth, and records the additional crossing
+    lost without making a safety verdict.
+  key_events:
+  - The master asks whether comparing the earlier sheet and later copy resolves the
+    chart enough to support departure.
+  - Lysa reports the shared visible line and the two remaining border references without
+    recommending a cause or calling the chart safe or dangerous.
+  - The master keeps the ferry at its inner berth for another tide and records that
+    another crossing was lost while the chart remains unverified.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: resolve
+arc_pushes:
+- Lysa uses the recovered scale key to extend the established source trail across
+  the earlier sheet and later copy without replaying the commitment to search.
+- The repeated held crossing makes the cost of incomplete evidence harder to defer
+  while preserving the distinction between a record and a cause.
+contract_compliance:
+- rule: Preserve the three open causal readings.
+  how_honored: The paired sheets establish where the pale line is visible, but neither
+    border reference, author, motive, nor cause is selected.
+- rule: Keep the ferry decision consequential without claiming unsupported danger.
+  how_honored: The master records the additional missed crossing and keeps the ferry
+    held; no safety verdict is made.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 7
+thematic_reinforcement: A second comparison can make the limits more exact while the
+  cost of keeping the ferry held becomes another public fact.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter8-plan-20261207
+  request_id: chapter-08-plan-c4-chapter8-plan-20261207:550d79372dd0dcee
+  request_sha256: 550d79372dd0dceee0db749507c97be377dcd29d7f9150d19b13fb12815002c1
+  source_fingerprint: 350c9777d9eb0b681c52ee9dce00c1a59400b5a441d885c6aa05038ca871729e
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md

@@ -1,0 +1,40 @@
+id: scene_08_02
+chapter_id: chapter_08
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ separate-record\ncanonical_scene_id: scene_08_02\naccepted_plan_path: chapters/08/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_08\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:8c367e358efe6ec8e8abf01095b7b25b572299c6ad86999b5d9fc54b3b2ae5a1\nplan_request_id:\
+  \ chapter-08-plan-c4-chapter8-plan-20261207:550d79372dd0dcee\nplan_request_sha256:\
+  \ 550d79372dd0dceee0db749507c97be377dcd29d7f9150d19b13fb12815002c1\nscene_plan:\n\
+  \  scene_id: separate-record\n  pov_character: Lysa\n  location: harbor records\
+  \ office\n  summary: Lysa and the keeper record the paired comparison beside, but\
+  \ separate from,\n    the conflicting dates and the blank checkout fields. Lysa\
+  \ chooses wording that\n    preserves what the sheets establish without turning\
+  \ present custody into evidence\n    of past handling.\n  key_events:\n  - Lysa\
+  \ asks the keeper to keep the two source dates and the no-checkout entry distinct\n\
+  \    from the new comparison.\n  - The keeper records the comparison as a present\
+  \ observation tied to both sheets\n    and the scale key.\n  - Lysa refuses wording\
+  \ that assigns an earlier handler, chart assignment, border\n    choice, or cause\
+  \ not found in the records.\n  character_state_changes: []\n  arc_advancements:\
+  \ []\n  estimated_tension: 6\n  emotional_tone: careful\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

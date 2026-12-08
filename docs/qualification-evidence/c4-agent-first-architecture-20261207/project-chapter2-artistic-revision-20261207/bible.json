@@ -59,6 +59,14 @@
         "manually_accepted": true
       },
       "accepted_content_sha256": "sha256:c8d5c58973d0f6afbd135d7e16c2b4f1bdf878cd8b5e131f2891c6b4f6e7f116"
+    },
+    {
+      "chapter_index": 8,
+      "summary": "Lysa and the survey clerk compare the pale line across the earlier chart sheet and later copy using the recovered scale key. The comparison confirms the line is present on both sheets but still fits either border reference; when the next departure window arrives without a unique reading, the master records another held crossing without declaring the chart safe or dangerous.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:222221d773137e3e3fac122b8aba64953b0e021b46b54e8d6d5ad4f652e39b7f"
     }
   ],
   "realized_tension": [
@@ -67,6 +75,7 @@
     5,
     6,
     6,
+    7,
     7,
     7
   ]

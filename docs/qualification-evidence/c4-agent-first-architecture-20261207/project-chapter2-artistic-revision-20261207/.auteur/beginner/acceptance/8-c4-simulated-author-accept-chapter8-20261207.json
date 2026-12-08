@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 8,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Lysa and the survey clerk compare the pale line across the earlier chart sheet and later copy using the recovered scale key. The comparison confirms the line is present on both sheets but still fits either border reference; when the next departure window arrives without a unique reading, the master records another held crossing without declaring the chart safe or dangerous.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "222221d773137e3e3fac122b8aba64953b0e021b46b54e8d6d5ad4f652e39b7f",
+  "chapter_index": 8,
+  "command_id": "c4-simulated-author-accept-chapter8-20261207",
+  "status": "complete"
+}

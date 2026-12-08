@@ -1,0 +1,44 @@
+candidate_id: separate-record:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: separate-record
+  revision: 2
+  content_hash: sha256:1a2c254244b8ac7be830be45d40a44b9128ca75ec64c6884c57c2361bbccd8c8
+  path: chapters\08\scenes\separate-record.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:4558a69a1e2073bbdd94cd5f6c75b0dca3fb892c0e904f10d0e59c0fef81cae6
+generated_at: '2026-12-08T01:09:18.816169+00:00'
+accepted_at: '2026-12-08T01:16:49.637468+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 2
+review_history:
+- state: revalidated
+  by: simulated-author
+  at: '2026-12-08T01:16:48.554448+00:00'
+  source_revision: 2
+  source_hash: sha256:1a2c254244b8ac7be830be45d40a44b9128ca75ec64c6884c57c2361bbccd8c8
+realization_evidence: {}
+rejection: null
+reviewed_source: null
