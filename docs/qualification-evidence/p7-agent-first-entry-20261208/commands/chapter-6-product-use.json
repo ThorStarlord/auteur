@@ -1,0 +1,210 @@
+{
+  "source_commit": "a16bb162351c56885758e572516bb83395affc4f",
+  "workspace_id": "workspace-p7-vision",
+  "accepted_story_identity_and_blueprint_unchanged": true,
+  "chapter_05": {
+    "plan": {
+      "status": "accepted",
+      "request_id": "chapter-05-plan-p7-chapter-5-plan:cdccfc48c5993d32",
+      "request_sha256": "cdccfc48c5993d32bc0af892817db1f050d4a86c3d4b882fd6f38a170688d2d4",
+      "accepted_candidate_sha256": "5031a14efd7d749a175a3c0335fba63ad1d23336114720e4cfa84d734e22357c"
+    },
+    "draft": {
+      "request_id": "chapter-05-p7-chapter-5-draft-v1:6be4a35e52b19d37",
+      "request_sha256": "6be4a35e52b19d37866353ebc6ef99f237b9222effed0d5c279865a513a71ecf",
+      "accepted": true,
+      "candidate_sha256": "126e2d6479862f712ae9b4fbe51340786138bae8a4fcd33b6c466b0a9135dc94",
+      "word_count": 3084
+    },
+    "scene_realizations": [
+      {
+        "scene_id": "scene_05_01",
+        "status": "accepted",
+        "request_id": "scene_05_01-p7-ch5-scene-01-v1:d10b08223505ebbd",
+        "request_sha256": "d10b08223505ebbd8cd9c429d52cb28e23b7d3764fc7cac4039f25bfe09cc1d6",
+        "candidate_sha256": "49ec2723e5b5ad99b28ff91721bc3906bf3e431eebd6a64e5f3f5fb8a4012469"
+      },
+      {
+        "scene_id": "scene_05_02",
+        "status": "accepted",
+        "request_id": "scene_05_02-p7-ch5-scene-02-v1:dc051ae8d2585e91",
+        "request_sha256": "dc051ae8d2585e9164487b8a21573c899f8b0d04fc4a65b808a28bd43e20e403",
+        "candidate_sha256": "340a10290aa9995365aed31f26fad69478fec6ca62b008c9ca3b8f1f9790c8cc"
+      },
+      {
+        "scene_id": "scene_05_03",
+        "status": "accepted",
+        "request_id": "scene_05_03-p7-ch5-scene-03-v1:8772af5d73b36b7d",
+        "request_sha256": "8772af5d73b36b7dd969f68aae96307b127f681b106624c1e60fab51dfd3aa54",
+        "candidate_sha256": "4d62fc58bc31c4bad238a8677102b0bca92dd5e836982173457c524392a9dab7"
+      }
+    ],
+    "book_v005": {
+      "path": "export/five-chapter-working-book-v005.md",
+      "sha256": "33fb54c53a8081ad13bd2b76b8812d19ce765452305d11b5f0bbd62334fbb24e",
+      "word_count": 16269,
+      "lifecycle": "proposed",
+      "accepted": false,
+      "completed": false
+    },
+    "draft_provider_identity": "The retained Chapter 5 generation receipt reports host-agent/UNAVAILABLE/UNAVAILABLE; provider/model is not claimed."
+  },
+  "chapter_06": {
+    "plan": {
+      "status": "accepted",
+      "request_id": "chapter-06-plan-p7-chapter-6-plan:46b0a50ecfc5dce0",
+      "request_sha256": "46b0a50ecfc5dce02635072f44cbfda8a913a655b1307e461b8ffe1476c6c430",
+      "source_fingerprint": "55f6ec5acb7449912ca107036547e654aac62f869894dec9e146fcb2ed602be4",
+      "candidate_sha256": "ed2d1f5c656fea5c50a7e7f7724d1bd1f63bb7caa8beca261e117e4a98858d67",
+      "accepted_artifact_id": "chapter_06",
+      "accepted_artifact_content_hash": "sha256:a75148132df774146ff9bdfb1749fcf5e085db2411f39d255631189faf4e87e2"
+    },
+    "draft": {
+      "draft_sha256": "fbaabd11cc0b6529bbb4f48f1ef30223455ad1e28a359429a5f15fae873a0351",
+      "word_count": 3017,
+      "provider": "host-agent",
+      "runtime": "Codex",
+      "model": "GPT-6",
+      "accepted": true,
+      "acceptance_command_id": "p7-chapter-6-accept-v1",
+      "blocking_findings": [],
+      "warnings": [],
+      "formal_critic_artifact": null,
+      "scene_count_from_prose": "unobservable; prose has no explicit Scene headings",
+      "manual_review": "Checked the draft against accepted Chapter 6 plan and unresolved story constraints before owner-mediated acceptance."
+    },
+    "scene_realizations": [
+      {
+        "scene_id": "scene_06_01",
+        "status": "accepted",
+        "freshness": "fresh",
+        "health": "valid",
+        "request_id": "scene_06_01-p7-ch6-scene-01-v1:3325d88b6e86438a",
+        "request_sha256": "3325d88b6e86438ab4b96339df914e53f85d9466ef7be4045fd0efe93066dd8f",
+        "candidate_sha256": "b40772051f048c044ac84af4f896b5f9aa7a83bfd652e34d18a3c40dcc052e3f",
+        "accepted_content_hash": "sha256:ad04c2f6c796837beebf0f6d1a21212f2a8ee87b1a9bd3c54f80b97fc66ef4ae"
+      },
+      {
+        "scene_id": "scene_06_02",
+        "status": "accepted",
+        "freshness": "fresh",
+        "health": "valid",
+        "request_id": "scene_06_02-p7-ch6-scene-02-v1:88c21f6757520c56",
+        "request_sha256": "88c21f6757520c56dcdcc953a6d9c3b003441d89df21ef3f386d7ca52f6e331a",
+        "candidate_sha256": "db7ffc58feeb28feec0e740e5f7b1ed9e69a17f4289f4084064244c64ebef490",
+        "accepted_content_hash": "sha256:fad3dc2be7f6737ffe4216beb796d739b3c8433b0ea019e9092e6abf86da1aaa"
+      },
+      {
+        "scene_id": "scene_06_03",
+        "status": "accepted",
+        "freshness": "fresh",
+        "health": "valid",
+        "request_id": "scene_06_03-p7-ch6-scene-03-v1:9efe7ac9c5318580",
+        "request_sha256": "9efe7ac9c53185802f8d377ce52be57cff186fb4d3f70cb040f07875ababd900",
+        "candidate_sha256": "7b4f6fdd74d53bd7faf59a41b5ed00fcec5625651d1d1a2e922e3664b8cf6e56",
+        "accepted_content_hash": "sha256:f7e07d8f1a36ec633ff0d995cd89757a95f9d6c9396ce61853cae3e1fe751a75"
+      }
+    ],
+    "served_api_evidence": "commands/chapter6-scene-realization-served-api.json",
+    "expressions": {
+      "scene_expressions": [
+        {
+          "source_scene_id": "chapter-06-receiving-book",
+          "candidate_id": "chapter-06-receiving-book:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "validation_findings": []
+        },
+        {
+          "source_scene_id": "chapter-06-receipt-and-review",
+          "candidate_id": "chapter-06-receipt-and-review:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "validation_findings": [
+            {
+              "code": "private_knowledge_exposure",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "source_scene_id": "chapter-06-routing-reference",
+          "candidate_id": "chapter-06-routing-reference:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "validation_findings": [
+            {
+              "code": "private_knowledge_exposure",
+              "severity": "warning"
+            }
+          ]
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_06:expression_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:1efb9954b1575f29cbc257a3934a2e9daca5d2909188c1707e4f0b7faa2c0b39"
+      }
+    },
+    "book_v006": {
+      "id": "book_01:expression_v006",
+      "path": "export/six-chapter-working-book-v006.md",
+      "sha256": "4b31b5ae5983cda6dfd2183eda1ca8a95278add0e7ccf8d43f16715cd44adeb1",
+      "word_count": 19287,
+      "lifecycle": "proposed",
+      "freshness": "fresh",
+      "chapters": [
+        "chapter_01",
+        "chapter_02",
+        "chapter_03",
+        "chapter_04",
+        "chapter_05",
+        "chapter_06"
+      ],
+      "accepted": false,
+      "completed": false
+    },
+    "authorial_limits": [
+      "The chart cause, mechanics, safe crossing window, culprit, and skiff outcome remain open.",
+      "No Story Identity or Blueprint mutation occurred.",
+      "The 25-Chapter novel horizon remains; Book v006 is not accepted, reconciled, completed, or published."
+    ]
+  },
+  "snapshot": {
+    "snapshot": "docs/qualification-evidence/p7-agent-first-entry-20261208/project-chapter6/",
+    "files": 361,
+    "excluded_lock_files": 25,
+    "manifest_sha256": "daf167fda46be5517f8ca37408e7684aad205aea3fd6f973ae8da887e253d77a",
+    "byte_identical_non_lock_files": true
+  },
+  "fresh_process_recovery": {
+    "evidence": "commands/fresh-process-product-recovery-chapter6.json",
+    "processes": 4,
+    "cli_processes": 3,
+    "all_exit_codes_zero": true,
+    "source_commit": "a16bb162351c56885758e572516bb83395affc4f",
+    "imported_source": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "accepted_chapters": 6,
+    "planned_chapters": 25,
+    "accepted_scenes": 13,
+    "proposed_book": "book_01:expression_v006",
+    "book_freshness": "fresh",
+    "structure_errors": 0,
+    "structure_warnings": 4,
+    "workflow_blockers": [],
+    "workflow_errors": [],
+    "next_action": {
+      "label": "Continue with Chapter 7",
+      "command": "auteur plan render blueprint.yaml 7",
+      "authority": "read_only",
+      "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+      "auto_executable": false
+    },
+    "schema_warning": "Project schema v0 is older than current v1; no migration was applied."
+  }
+}\n

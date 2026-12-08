@@ -1,0 +1,647 @@
+﻿{
+    "request_uri":  "http://127.0.0.1:8777/api/beginner/workspaces/workspace-p7-vision/chapters/6/scene-realization",
+    "method":  "GET",
+    "workspace_id":  "workspace-p7-vision",
+    "observed_response":  {
+                              "chapter_index":  6,
+                              "chapter_accepted":  true,
+                              "outline_sha256":  "sha256:a75148132df774146ff9bdfb1749fcf5e085db2411f39d255631189faf4e87e2",
+                              "chapter_sha256":  "fbaabd11cc0b6529bbb4f48f1ef30223455ad1e28a359429a5f15fae873a0351",
+                              "scenes":  [
+                                             {
+                                                 "scene_id":  "scene_06_01",
+                                                 "source_scene_id":  "chapter-06-receiving-book",
+                                                 "projection_scene_id":  "chapter-06-receiving-book",
+                                                 "plan":  {
+                                                              "scene_id":  "chapter-06-receiving-book",
+                                                              "pov_character":  "Iri",
+                                                              "location":  "harbor office",
+                                                              "summary":  "The harbor master opens the receiving book and finds the winter revision packet entered on the date from the records-room index. The entry bears his initials but does not list the packet\u0027s contents.",
+                                                              "key_events":  [
+                                                                                 "Iri and the harbor master compare the records-room index date with the harbor office receiving book.",
+                                                                                 "The receiving book lists a winter revision packet on the matching date.",
+                                                                                 "The entry bears the harbor master\u0027s initials but contains no inventory of the packet.",
+                                                                                 "The harbor master recognizes the initials as his handwriting."
+                                                                             ],
+                                                              "character_state_changes":  [
+                                                                                              {
+                                                                                                  "character":  "Iri",
+                                                                                                  "field":  "evidence practice",
+                                                                                                  "before":  "Has a records-room index entry naming a packet sent to the harbor office.",
+                                                                                                  "after":  "Adds a matching receiving entry and distinguishes its initials from any proof of contents or review."
+                                                                                              }
+                                                                                          ],
+                                                              "arc_advancements":  [
+
+                                                                                   ],
+                                                              "estimated_tension":  6,
+                                                              "emotional_tone":  "alert restraint"
+                                                          },
+                                                 "status":  "accepted",
+                                                 "scene_status":  "ready",
+                                                 "health":  "valid",
+                                                 "freshness":  "fresh",
+                                                 "candidate":  {
+                                                                   "command_id":  "p7-ch6-scene-01-v1",
+                                                                   "candidate":  {
+                                                                                     "id":  "scene_06_01",
+                                                                                     "chapter_id":  "chapter_06",
+                                                                                     "status":  "ready",
+                                                                                     "narrative_position":  1,
+                                                                                     "story_time":  "during the office receiving-book search",
+                                                                                     "temporal_relation":  null,
+                                                                                     "pov_character_id":  "iri",
+                                                                                     "participants":  [
+                                                                                                          "iri",
+                                                                                                          "harbor_master"
+                                                                                                      ],
+                                                                                     "goal":  {
+                                                                                                  "actor_id":  "iri",
+                                                                                                  "objective":  "verify the receiving-book entry against the records-room index",
+                                                                                                  "rationale":  "trace the packet without inferring its contents"
+                                                                                              },
+                                                                                     "opposition":  {
+                                                                                                        "source_id":  "external",
+                                                                                                        "pressure":  "the receiving entry records a packet and signature but no contents or review",
+                                                                                                        "rationale":  "the matching date establishes a connection between records, not what the packet contained"
+                                                                                                    },
+                                                                                     "turn":  {
+                                                                                                  "type":  "discovery",
+                                                                                                  "event":  "The harbor master recognizes the signature on the matching receiving entry as his.",
+                                                                                                  "impact":  "The office receipt is linked to a person, while the packet\u0027s contents remain unknown."
+                                                                                              },
+                                                                                     "decision":  {
+                                                                                                      "actor_id":  "iri",
+                                                                                                      "choice":  "treat the entry and signature as evidence of receipt without inferring contents or approval",
+                                                                                                      "rationale":  "the ledger records no inventory or review"
+                                                                                                  },
+                                                                                     "outcome":  {
+                                                                                                     "result":  "partial",
+                                                                                                     "knowledge_added":  [
+                                                                                                                             "The receiving book lists the winter revision packet on the matching date with the harbor master\u0027s initials, but gives no contents or review."
+                                                                                                                         ],
+                                                                                                     "knowledge_questioned":  [
+
+                                                                                                                              ],
+                                                                                                     "emotional_shifts":  {
+
+                                                                                                                          },
+                                                                                                     "consequences":  [
+                                                                                                                          "The inquiry now has a matching office receipt, but not evidence of what the packet contained or whether it was reviewed."
+                                                                                                                      ],
+                                                                                                     "arc_beats_realized":  [
+
+                                                                                                                            ]
+                                                                                                 },
+                                                                                     "entry_state":  {
+                                                                                                         "knowledge":  [
+                                                                                                                           {
+                                                                                                                               "what":  "The chart gives both inlets the same crossing window.",
+                                                                                                                               "how_known":  "perceived",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "document"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The older tide record lists different inlet windows and predates the chart revision.",
+                                                                                                                               "how_known":  "perceived",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "document"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The present observation records conditions at both inlets but does not establish which window is safe.",
+                                                                                                                               "how_known":  "perceived",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "chapter_position"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "A winter revision packet is listed as sent to the harbor office; its contents are not specified.",
+                                                                                                                               "how_known":  "external_source",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "document"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The register entry has no table or receipt attached as reviewed, and it does not establish whether one was ever attached.",
+                                                                                                                               "how_known":  "inferred",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "inference"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The harbor master agreed to check the receiving record before connecting the packet to the chart.",
+                                                                                                                               "how_known":  "external_source",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "character_id"
+                                                                                                                           }
+                                                                                                                       ],
+                                                                                                         "emotional":  {
+
+                                                                                                                       }
+                                                                                                     },
+                                                                                     "exit_state":  {
+                                                                                                        "knowledge":  [
+                                                                                                                          {
+                                                                                                                              "what":  "The chart gives both inlets the same crossing window.",
+                                                                                                                              "how_known":  "perceived",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "document"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The older tide record lists different inlet windows and predates the chart revision.",
+                                                                                                                              "how_known":  "perceived",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "document"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The present observation records conditions at both inlets but does not establish which window is safe.",
+                                                                                                                              "how_known":  "perceived",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "chapter_position"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "A winter revision packet is listed as sent to the harbor office; its contents are not specified.",
+                                                                                                                              "how_known":  "external_source",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "document"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The register entry has no table or receipt attached as reviewed, and it does not establish whether one was ever attached.",
+                                                                                                                              "how_known":  "inferred",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "inference"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The harbor master agreed to check the receiving record before connecting the packet to the chart.",
+                                                                                                                              "how_known":  "external_source",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "character_id"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The receiving book lists the winter revision packet on the matching date with the harbor master\u0027s initials, but gives no contents or review.",
+                                                                                                                              "how_known":  "perceived",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "document"
+                                                                                                                          }
+                                                                                                                      ],
+                                                                                                        "emotional":  {
+
+                                                                                                                      }
+                                                                                                    },
+                                                                                     "realizes_arc_beats":  [
+
+                                                                                                            ],
+                                                                                     "setups_created":  [
+
+                                                                                                        ],
+                                                                                     "payoffs_triggered":  [
+
+                                                                                                           ],
+                                                                                     "notes":  "The passage does not establish packet contents, chart cause, approval, the safe crossing window, or the skiff outcome.",
+                                                                                     "tags":  [
+
+                                                                                              ]
+                                                                                 },
+                                                                   "candidate_status":  "accepted",
+                                                                   "request_id":  "scene_06_01-p7-ch6-scene-01-v1:3325d88b6e86438a",
+                                                                   "request_sha256":  "3325d88b6e86438ab4b96339df914e53f85d9466ef7be4045fd0efe93066dd8f",
+                                                                   "outline_sha256":  "sha256:a75148132df774146ff9bdfb1749fcf5e085db2411f39d255631189faf4e87e2",
+                                                                   "chapter_sha256":  "fbaabd11cc0b6529bbb4f48f1ef30223455ad1e28a359429a5f15fae873a0351",
+                                                                   "excerpt_sha256":  "8eee69751adc0e0f4aed4b2d93bd739edcd8ff34212ca40d6f477a810ad9d05e"
+                                                               }
+                                             },
+                                             {
+                                                 "scene_id":  "scene_06_02",
+                                                 "source_scene_id":  "chapter-06-receipt-and-review",
+                                                 "projection_scene_id":  "chapter-06-receipt-and-review",
+                                                 "plan":  {
+                                                              "scene_id":  "chapter-06-receipt-and-review",
+                                                              "pov_character":  "Iri",
+                                                              "location":  "harbor office records table",
+                                                              "summary":  "The harbor master recalls receiving routine packets but cannot identify this one\u0027s contents or say whether he inspected its table. Iri asks him to separate the act of receipt from approval, and he resists wording that could make his initials sound like a safety decision.",
+                                                              "key_events":  [
+                                                                                 "The harbor master says he does not remember the packet\u0027s contents or reviewing a chart table.",
+                                                                                 "Iri asks whether his initials record receipt, review, or both; he says he cannot establish more than receipt from memory.",
+                                                                                 "The harbor master worries that readers will treat his initials as proof he approved the duplicated windows.",
+                                                                                 "Iri proposes recording his recollection separately from what the receiving book itself says."
+                                                                             ],
+                                                              "character_state_changes":  [
+                                                                                              {
+                                                                                                  "character":  "Iri",
+                                                                                                  "field":  "response to trusted authority",
+                                                                                                  "before":  "Keeps the harbor master\u0027s crossing authority distinct from her evidence work.",
+                                                                                                  "after":  "Records evidence that may implicate a trusted decision-maker without converting uncertainty into blame."
+                                                                                              }
+                                                                                          ],
+                                                              "arc_advancements":  [
+
+                                                                                   ],
+                                                              "estimated_tension":  6,
+                                                              "emotional_tone":  "guarded concern"
+                                                          },
+                                                 "status":  "accepted",
+                                                 "scene_status":  "ready",
+                                                 "health":  "valid",
+                                                 "freshness":  "fresh",
+                                                 "candidate":  {
+                                                                   "command_id":  "p7-ch6-scene-02-v1",
+                                                                   "candidate":  {
+                                                                                     "id":  "scene_06_02",
+                                                                                     "chapter_id":  "chapter_06",
+                                                                                     "status":  "ready",
+                                                                                     "narrative_position":  2,
+                                                                                     "story_time":  "immediately after the signature is identified",
+                                                                                     "temporal_relation":  null,
+                                                                                     "pov_character_id":  "iri",
+                                                                                     "participants":  [
+                                                                                                          "iri",
+                                                                                                          "harbor_master"
+                                                                                                      ],
+                                                                                     "goal":  {
+                                                                                                  "actor_id":  "iri",
+                                                                                                  "objective":  "establish what the harbor master remembers without replacing the ledger with memory",
+                                                                                                  "rationale":  "preserve the source and limit of each claim"
+                                                                                              },
+                                                                                     "opposition":  {
+                                                                                                        "source_id":  "harbor_master",
+                                                                                                        "pressure":  "he fears readers will treat his initials as approval, but cannot remember this packet or its review",
+                                                                                                        "rationale":  "a receipt may be read as a decision the record does not describe"
+                                                                                                    },
+                                                                                     "turn":  {
+                                                                                                  "type":  "complication",
+                                                                                                  "event":  "The harbor master recognizes his initials but cannot recall the packet or whether he inspected its contents.",
+                                                                                                  "impact":  "Iri must preserve a potentially implicating record without turning uncertainty into blame or exoneration."
+                                                                                              },
+                                                                                     "decision":  {
+                                                                                                      "actor_id":  "iri",
+                                                                                                      "choice":  "keep the receiving entry distinct from the harbor master\u0027s recollection",
+                                                                                                      "rationale":  "neither source establishes the packet\u0027s contents or approval"
+                                                                                                  },
+                                                                                     "outcome":  {
+                                                                                                     "result":  "partial",
+                                                                                                     "knowledge_added":  [
+                                                                                                                             "The harbor master recognizes the initials as his but does not remember the packet or whether he inspected its contents."
+                                                                                                                         ],
+                                                                                                     "knowledge_questioned":  [
+
+                                                                                                                              ],
+                                                                                                     "emotional_shifts":  {
+
+                                                                                                                          },
+                                                                                                     "consequences":  [
+                                                                                                                          "The evidence and memory remain separate, and the question of review stays open."
+                                                                                                                      ],
+                                                                                                     "arc_beats_realized":  [
+
+                                                                                                                            ]
+                                                                                                 },
+                                                                                     "entry_state":  {
+                                                                                                         "knowledge":  [
+                                                                                                                           {
+                                                                                                                               "what":  "The chart gives both inlets the same crossing window.",
+                                                                                                                               "how_known":  "perceived",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "document"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The older tide record lists different inlet windows and predates the chart revision.",
+                                                                                                                               "how_known":  "perceived",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "document"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The present observation records conditions at both inlets but does not establish which window is safe.",
+                                                                                                                               "how_known":  "perceived",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "chapter_position"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "A winter revision packet is listed as sent to the harbor office; its contents are not specified.",
+                                                                                                                               "how_known":  "external_source",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "document"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The register entry has no table or receipt attached as reviewed, and it does not establish whether one was ever attached.",
+                                                                                                                               "how_known":  "inferred",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "inference"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The harbor master agreed to check the receiving record before connecting the packet to the chart.",
+                                                                                                                               "how_known":  "external_source",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "character_id"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The receiving book lists the winter revision packet on the matching date with the harbor master\u0027s initials, but gives no contents or review.",
+                                                                                                                               "how_known":  "perceived",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "document"
+                                                                                                                           }
+                                                                                                                       ],
+                                                                                                         "emotional":  {
+
+                                                                                                                       }
+                                                                                                     },
+                                                                                     "exit_state":  {
+                                                                                                        "knowledge":  [
+                                                                                                                          {
+                                                                                                                              "what":  "The chart gives both inlets the same crossing window.",
+                                                                                                                              "how_known":  "perceived",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "document"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The older tide record lists different inlet windows and predates the chart revision.",
+                                                                                                                              "how_known":  "perceived",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "document"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The present observation records conditions at both inlets but does not establish which window is safe.",
+                                                                                                                              "how_known":  "perceived",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "chapter_position"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "A winter revision packet is listed as sent to the harbor office; its contents are not specified.",
+                                                                                                                              "how_known":  "external_source",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "document"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The register entry has no table or receipt attached as reviewed, and it does not establish whether one was ever attached.",
+                                                                                                                              "how_known":  "inferred",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "inference"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The harbor master agreed to check the receiving record before connecting the packet to the chart.",
+                                                                                                                              "how_known":  "external_source",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "character_id"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The receiving book lists the winter revision packet on the matching date with the harbor master\u0027s initials, but gives no contents or review.",
+                                                                                                                              "how_known":  "perceived",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "document"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The harbor master recognizes the initials as his but does not remember the packet or whether he inspected its contents.",
+                                                                                                                              "how_known":  "external_source",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "character_id"
+                                                                                                                          }
+                                                                                                                      ],
+                                                                                                        "emotional":  {
+
+                                                                                                                      }
+                                                                                                    },
+                                                                                     "realizes_arc_beats":  [
+
+                                                                                                            ],
+                                                                                     "setups_created":  [
+
+                                                                                                        ],
+                                                                                     "payoffs_triggered":  [
+
+                                                                                                           ],
+                                                                                     "notes":  "The passage does not establish packet contents, chart cause, approval, the safe crossing window, or the skiff outcome.",
+                                                                                     "tags":  [
+
+                                                                                              ]
+                                                                                 },
+                                                                   "candidate_status":  "accepted",
+                                                                   "request_id":  "scene_06_02-p7-ch6-scene-02-v1:88c21f6757520c56",
+                                                                   "request_sha256":  "88c21f6757520c56dcdcc953a6d9c3b003441d89df21ef3f386d7ca52f6e331a",
+                                                                   "outline_sha256":  "sha256:a75148132df774146ff9bdfb1749fcf5e085db2411f39d255631189faf4e87e2",
+                                                                   "chapter_sha256":  "fbaabd11cc0b6529bbb4f48f1ef30223455ad1e28a359429a5f15fae873a0351",
+                                                                   "excerpt_sha256":  "50ea5b2f9c8bff0242a8fec8d14fb5d103d6c7a7947da81516cc1e1cdbc1fafc"
+                                                               }
+                                             },
+                                             {
+                                                 "scene_id":  "scene_06_03",
+                                                 "source_scene_id":  "chapter-06-routing-reference",
+                                                 "projection_scene_id":  "chapter-06-routing-reference",
+                                                 "plan":  {
+                                                              "scene_id":  "chapter-06-routing-reference",
+                                                              "pov_character":  "Iri",
+                                                              "location":  "harbor office",
+                                                              "summary":  "Iri records the matching entry, the harbor master\u0027s initials, and the limits of his recollection. They agree to trace the routing reference before treating receipt as evidence of approval, while the crossing decision remains with him.",
+                                                              "key_events":  [
+                                                                                 "Iri writes the ledger entry and the harbor master\u0027s recollection as separate sources.",
+                                                                                 "The harbor master checks the wording and confirms that it does not claim he reviewed the packet.",
+                                                                                 "A routing reference in the receiving book gives them another record to inspect.",
+                                                                                 "They agree to check that reference before making a claim about who reviewed the chart or what it contained."
+                                                                             ],
+                                                              "character_state_changes":  [
+                                                                                              {
+                                                                                                  "character":  "Iri",
+                                                                                                  "field":  "investigative commitment",
+                                                                                                  "before":  "Traces the packet from the records-room index to the harbor office.",
+                                                                                                  "after":  "Continues from a documented receipt while preserving the difference between delivery, review, and approval."
+                                                                                              }
+                                                                                          ],
+                                                              "arc_advancements":  [
+
+                                                                                   ],
+                                                              "estimated_tension":  6,
+                                                              "emotional_tone":  "resolve under strain"
+                                                          },
+                                                 "status":  "accepted",
+                                                 "scene_status":  "ready",
+                                                 "health":  "valid",
+                                                 "freshness":  "fresh",
+                                                 "candidate":  {
+                                                                   "command_id":  "p7-ch6-scene-03-v1",
+                                                                   "candidate":  {
+                                                                                     "id":  "scene_06_03",
+                                                                                     "chapter_id":  "chapter_06",
+                                                                                     "status":  "ready",
+                                                                                     "narrative_position":  3,
+                                                                                     "story_time":  "after Iri records the ledger entry and the harbor master\u0027s recollection",
+                                                                                     "temporal_relation":  null,
+                                                                                     "pov_character_id":  "iri",
+                                                                                     "participants":  [
+                                                                                                          "iri",
+                                                                                                          "harbor_master"
+                                                                                                      ],
+                                                                                     "goal":  {
+                                                                                                  "actor_id":  "iri",
+                                                                                                  "objective":  "record the entry and recollection separately and follow the routing reference",
+                                                                                                  "rationale":  "keep a checkable account while continuing from a documented source"
+                                                                                              },
+                                                                                     "opposition":  {
+                                                                                                        "source_id":  "external",
+                                                                                                        "pressure":  "the receiving entry and recollection still do not reveal the packet contents or whether it was reviewed",
+                                                                                                        "rationale":  "the route reference offers another source but not an answer"
+                                                                                                    },
+                                                                                     "turn":  {
+                                                                                                  "type":  "decision",
+                                                                                                  "event":  "Iri copies the entry and recollection separately, and the harbor master agrees to check the winter-series routing index.",
+                                                                                                  "impact":  "The inquiry has a next source while approval and the crossing decision remain unresolved."
+                                                                                              },
+                                                                                     "decision":  {
+                                                                                                      "actor_id":  "iri",
+                                                                                                      "choice":  "record each source\u0027s limits and continue to the referenced index",
+                                                                                                      "rationale":  "a routing reference can guide the search without proving the packet\u0027s contents"
+                                                                                                  },
+                                                                                     "outcome":  {
+                                                                                                     "result":  "partial",
+                                                                                                     "knowledge_added":  [
+                                                                                                                             "The receiving book\u0027s routing mark points to a winter-series route index kept in the office cabinet."
+                                                                                                                         ],
+                                                                                                     "knowledge_questioned":  [
+
+                                                                                                                              ],
+                                                                                                     "emotional_shifts":  {
+
+                                                                                                                          },
+                                                                                                     "consequences":  [
+                                                                                                                          "The winter-series routing index becomes the next source to inspect; no conclusion is drawn about cause, approval, or the safe crossing window."
+                                                                                                                      ],
+                                                                                                     "arc_beats_realized":  [
+
+                                                                                                                            ]
+                                                                                                 },
+                                                                                     "entry_state":  {
+                                                                                                         "knowledge":  [
+                                                                                                                           {
+                                                                                                                               "what":  "The chart gives both inlets the same crossing window.",
+                                                                                                                               "how_known":  "perceived",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "document"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The older tide record lists different inlet windows and predates the chart revision.",
+                                                                                                                               "how_known":  "perceived",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "document"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The present observation records conditions at both inlets but does not establish which window is safe.",
+                                                                                                                               "how_known":  "perceived",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "chapter_position"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "A winter revision packet is listed as sent to the harbor office; its contents are not specified.",
+                                                                                                                               "how_known":  "external_source",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "document"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The register entry has no table or receipt attached as reviewed, and it does not establish whether one was ever attached.",
+                                                                                                                               "how_known":  "inferred",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "inference"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The harbor master agreed to check the receiving record before connecting the packet to the chart.",
+                                                                                                                               "how_known":  "external_source",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "character_id"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The receiving book lists the winter revision packet on the matching date with the harbor master\u0027s initials, but gives no contents or review.",
+                                                                                                                               "how_known":  "perceived",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "document"
+                                                                                                                           },
+                                                                                                                           {
+                                                                                                                               "what":  "The harbor master recognizes the initials as his but does not remember the packet or whether he inspected its contents.",
+                                                                                                                               "how_known":  "external_source",
+                                                                                                                               "degree":  "certain",
+                                                                                                                               "source":  "character_id"
+                                                                                                                           }
+                                                                                                                       ],
+                                                                                                         "emotional":  {
+
+                                                                                                                       }
+                                                                                                     },
+                                                                                     "exit_state":  {
+                                                                                                        "knowledge":  [
+                                                                                                                          {
+                                                                                                                              "what":  "The chart gives both inlets the same crossing window.",
+                                                                                                                              "how_known":  "perceived",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "document"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The older tide record lists different inlet windows and predates the chart revision.",
+                                                                                                                              "how_known":  "perceived",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "document"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The present observation records conditions at both inlets but does not establish which window is safe.",
+                                                                                                                              "how_known":  "perceived",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "chapter_position"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "A winter revision packet is listed as sent to the harbor office; its contents are not specified.",
+                                                                                                                              "how_known":  "external_source",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "document"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The register entry has no table or receipt attached as reviewed, and it does not establish whether one was ever attached.",
+                                                                                                                              "how_known":  "inferred",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "inference"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The harbor master agreed to check the receiving record before connecting the packet to the chart.",
+                                                                                                                              "how_known":  "external_source",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "character_id"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The receiving book lists the winter revision packet on the matching date with the harbor master\u0027s initials, but gives no contents or review.",
+                                                                                                                              "how_known":  "perceived",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "document"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The harbor master recognizes the initials as his but does not remember the packet or whether he inspected its contents.",
+                                                                                                                              "how_known":  "external_source",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "character_id"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                              "what":  "The receiving book\u0027s routing mark points to a winter-series route index kept in the office cabinet.",
+                                                                                                                              "how_known":  "perceived",
+                                                                                                                              "degree":  "certain",
+                                                                                                                              "source":  "document"
+                                                                                                                          }
+                                                                                                                      ],
+                                                                                                        "emotional":  {
+
+                                                                                                                      }
+                                                                                                    },
+                                                                                     "realizes_arc_beats":  [
+
+                                                                                                            ],
+                                                                                     "setups_created":  [
+
+                                                                                                        ],
+                                                                                     "payoffs_triggered":  [
+
+                                                                                                           ],
+                                                                                     "notes":  "The passage does not establish packet contents, chart cause, approval, the safe crossing window, or the skiff outcome.",
+                                                                                     "tags":  [
+
+                                                                                              ]
+                                                                                 },
+                                                                   "candidate_status":  "accepted",
+                                                                   "request_id":  "scene_06_03-p7-ch6-scene-03-v1:9efe7ac9c5318580",
+                                                                   "request_sha256":  "9efe7ac9c53185802f8d377ce52be57cff186fb4d3f70cb040f07875ababd900",
+                                                                   "outline_sha256":  "sha256:a75148132df774146ff9bdfb1749fcf5e085db2411f39d255631189faf4e87e2",
+                                                                   "chapter_sha256":  "fbaabd11cc0b6529bbb4f48f1ef30223455ad1e28a359429a5f15fae873a0351",
+                                                                   "excerpt_sha256":  "2df28ec40541db0eaa729ec6ac002643ce331e67cd4abd1ba17185da7841f520"
+                                                               }
+                                             }
+                                         ],
+                              "author_acceptance_required":  true
+                          }
+}
