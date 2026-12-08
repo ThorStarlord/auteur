@@ -179,6 +179,36 @@
           <p id="post-draft-status" class="hint"></p>
           <p><strong>Recommended next step:</strong> <span id="post-draft-next-action"></span></p>
           <div id="post-draft-evidence"></div>
+          <section id="scene-realization-handoff" class="review-panel" hidden aria-label="Scene Realization handoff">
+            <h4>Make what happened in the Scene explicit</h4>
+            <p class="hint">Your accepted Chapter plan describes intent. Your accepted Chapter prose records what happened. Ask your agent to reconcile one planned Scene, review the proposed facts, and accept them here.</p>
+            <div id="scene-realization-scenes"></div>
+            <label for="scene-realization-scene">Planned Scene</label>
+            <select id="scene-realization-scene"></select>
+            <label id="scene-realization-passage-label" for="scene-realization-passage" hidden>Exact passage from the accepted Chapter</label>
+            <textarea id="scene-realization-passage" rows="5" hidden aria-describedby="scene-realization-passage-help"></textarea>
+            <p id="scene-realization-passage-help" class="hint" hidden>For a Chapter with multiple planned Scenes, select or paste the exact contiguous passage this Scene realizes.</p>
+            <label for="scene-realization-instruction">Clarification for your agent (optional)</label>
+            <textarea id="scene-realization-instruction" rows="2" maxlength="4000"></textarea>
+            <div class="surface-actions">
+              <button id="scene-realization-prepare" type="button" class="continue-button">Prepare a Scene Realization request</button>
+            </div>
+            <p id="scene-realization-status" class="hint" role="status" aria-live="polite"></p>
+            <section id="scene-realization-agent-handoff" hidden>
+              <p><strong>Give this request to your agent.</strong> The request is source-bound and does not accept story facts.</p>
+              <textarea id="scene-realization-agent-message" rows="3" readonly aria-label="Message for your agent"></textarea>
+              <button id="scene-realization-copy-message" type="button">Copy agent message</button>
+              <label for="scene-realization-response">Host-agent response JSON</label>
+              <textarea id="scene-realization-response" rows="5" spellcheck="false"></textarea>
+              <button id="scene-realization-review-response" type="button">Review proposal</button>
+            </section>
+            <section id="scene-realization-candidate" hidden aria-label="Proposed Scene Realization">
+              <h5>Proposed Scene facts</h5>
+              <p id="scene-realization-candidate-status" class="hint"></p>
+              <pre id="scene-realization-candidate-body"></pre>
+              <button id="scene-realization-accept" type="button" class="continue-button">Accept this Scene Realization</button>
+            </section>
+          </section>
           <p id="post-draft-review-provider-note" class="hint" hidden>Sends this Working draft, its Chapter outline, Blueprint, and Bible to your configured provider to run Auteur's Chapter critics.</p>
           <div class="surface-actions">
             <button id="post-draft-run-review" type="button" hidden>Run Chapter critics</button>

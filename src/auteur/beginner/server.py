@@ -105,6 +105,12 @@ from .post_draft import (
     project_draft_review,
     project_next_chapter_context,
 )
+from .scene_realization_handoff import (
+    accept_scene_realization_handoff,
+    complete_scene_realization_handoff,
+    prepare_scene_realization_handoff,
+    project_scene_realization_handoff,
+)
 from auteur.quick_draft import (
     complete_quick_draft_host_agent_response,
     prepare_quick_draft_host_agent_request,
@@ -786,6 +792,21 @@ class _RequestHandler(BaseHTTPRequestHandler):
                     raise BeginnerRequestError(404, "working canvas not found") from exc
                 self._send_json(200, canvas.model_dump(mode="json"))
                 return
+            if (
+                len(parts) == 7
+                and parts[:3] == ["api", "beginner", "workspaces"]
+                and parts[4:] == ["chapters", "1", "scene-realization"]
+            ):
+                try:
+                    self._send_json(
+                        200,
+                        project_scene_realization_handoff(
+                            self._app_for(parts[3]), chapter_index=1
+                        ),
+                    )
+                except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                return
             # GET /api/beginner/workspaces/<workspace_id>
             if len(parts) == 4 and parts[:3] == ["api", "beginner", "workspaces"]:
                 workspace_id = parts[3]
@@ -838,6 +859,60 @@ class _RequestHandler(BaseHTTPRequestHandler):
                         "response_path": response_path,
                     },
                 )
+                return
+            if (
+                len(parts) == 8
+                and parts[:3] == ["api", "beginner", "workspaces"]
+                and parts[4:7] == ["chapters", "1", "scene-realization"]
+                and parts[7] in {"prepare", "complete", "accept"}
+            ):
+                payload = self._read_json()
+                command_id = payload.get("command_id")
+                scene_id = payload.get("scene_id")
+                if not isinstance(command_id, str) or not command_id:
+                    raise BeginnerRequestError(400, "command_id must be a non-empty string")
+                if not isinstance(scene_id, str) or not scene_id:
+                    raise BeginnerRequestError(400, "scene_id must be a non-empty string")
+                try:
+                    app = self._app_for(parts[3])
+                    if parts[7] == "prepare":
+                        result = prepare_scene_realization_handoff(
+                            app,
+                            chapter_index=1,
+                            scene_id=scene_id,
+                            command_id=command_id,
+                            source_excerpt=payload.get("source_excerpt"),
+                            instruction=payload.get("instruction", ""),
+                        )
+                        self._send_json(202, result)
+                    elif parts[7] == "complete":
+                        response = payload.get("response")
+                        if not isinstance(response, dict):
+                            raise BeginnerRequestError(400, "response must be a HostAgentResponse object")
+                        self._send_json(
+                            200,
+                            complete_scene_realization_handoff(
+                                app,
+                                chapter_index=1,
+                                scene_id=scene_id,
+                                command_id=command_id,
+                                response_payload=response,
+                            ),
+                        )
+                    else:
+                        self._send_json(
+                            200,
+                            accept_scene_realization_handoff(
+                                app,
+                                chapter_index=1,
+                                scene_id=scene_id,
+                                command_id=command_id,
+                            ),
+                        )
+                except BeginnerRequestError:
+                    raise
+                except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
                 return
             if (
                 len(parts) == 6

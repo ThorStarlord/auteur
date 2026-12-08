@@ -159,6 +159,8 @@ class ExpressionStore:
             raise ValueError("source Scene Realization must be accepted")
         if status.health != "valid":
             raise ValueError("source Scene Realization is invalid")
+        if status.freshness != "fresh":
+            raise ValueError("source Scene Realization must be fresh")
         return status, scene_path
 
     def _next_revision(self, scene_path: Path) -> int:
