@@ -8,7 +8,7 @@
 - Verification on the code content committed as `709fdf5e`: 75 Working Book lifecycle/revision tests passed; 12 served Studio Book-browser tests passed; Ruff and `git diff --check` passed. Both pytest processes exited 0 and printed the known shared Windows `pytest-current` cleanup permission error after their passing summaries. No L3 regression or release qualification ran.
 - Exact API request/response/review/apply records, current Book record, fresh resume output, original-project resume, hashes, and limitations are in [the repaired Book 9 journey](docs/qualification-evidence/p6-book9-review-20261208/repaired-run/journey.json). The initial stale resume is retained at the parent evidence directory to preserve the observed defect.
 
-This advances C6/P5 and bounded C9/P6 evidence. It does not establish full C6 or C9, M4/M5, C1-C12/M6, human usability, independent creative effectiveness, or release readiness. PR #703 remains a draft; the code commit is on its head, and the evidence/status-only update is being added separately.
+This advances C6/P5 and bounded C9/P6 evidence. It does not establish full C6 or C9, M4/M5, C1-C12/M6, human usability, independent creative effectiveness, or release readiness. PR #703 remains a draft; the code change and retained evidence are on its branch.
 
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
 **Main reviewed for this reconciliation:** `005e8edc132a70408d1cb81759a9ca1e3c50072a` (PR #698 merge; current development baseline, not release qualification)
