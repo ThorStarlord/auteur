@@ -4,13 +4,15 @@ from __future__ import annotations
 
 from typing import Any
 
+from auteur.narrative_obligations import review_setup_payoffs
+
 from .runtime import CriticRegistry, CriticSpec
 
 
 def register_setup_payoff_critic(registry: CriticRegistry) -> None:
     registry.register(CriticSpec(
         critic_id="structure.setup_payoff",
-        version="1.0.0",
+        version="1.1.0",
         input_keys=("series", "scope"),
         run=run_setup_payoff,
     ))
@@ -18,20 +20,27 @@ def register_setup_payoff_critic(registry: CriticRegistry) -> None:
 
 def run_setup_payoff(*, series: Any, scope: str = "series", **_: Any) -> list[dict[str, Any]]:
     """Return explainable findings without changing the supplied series."""
-    setups = getattr(series, "narrative_setups", None)
-    if setups is None and isinstance(series, dict):
-        setups = series.get("narrative_setups", [])
-    total_books = len(getattr(series, "book_plans", []) or series.get("book_plans", [])) if isinstance(series, dict) else len(series.book_plans)
+    obligations = review_setup_payoffs(series)
+    total_books = len(series.get("book_plans", [])) if isinstance(series, dict) else len(series.book_plans)
     findings: list[dict[str, Any]] = []
-    for setup in setups or []:
-        get = setup.get if isinstance(setup, dict) else lambda key, default=None: getattr(setup, key, default)
-        if get("status", "unresolved") != "unresolved":
+    for obligation in obligations:
+        for code, message in obligation.problems:
+            findings.append({
+                "rule": f"setup_payoff.{code.lower()}",
+                "message": message,
+                "severity": "warning",
+                "evidence": {**obligation.evidence(), "scope": scope},
+                "recommendations": [
+                    "inspect the recorded setup and payoff identities and Book coordinates",
+                    "review eligible recorded payoffs or candidate Book positions",
+                    "revise the declared plan only with author approval",
+                ],
+                "requested_change": "Review the declared narrative obligation; no change has been accepted.",
+            })
+        if obligation.status != "unresolved" or obligation.payoff_id or obligation.problems:
             continue
-        setup_id = get("id")
-        payoff_id = get("payoff_id")
-        if payoff_id:
-            continue
-        deadline = get("expected_payoff_by_book")
+        setup_id = obligation.setup_id
+        deadline = obligation.deadline
         within_scope = deadline <= total_books
         if not within_scope and scope == "series":
             continue
@@ -40,7 +49,10 @@ def run_setup_payoff(*, series: Any, scope: str = "series", **_: Any) -> list[di
             "message": f"Setup '{setup_id}' has no linked payoff within the {scope} scope.",
             "evidence": {
                 "setup_id": setup_id,
-                "introduced_book": get("book_introduced"),
+                "introduced_book": obligation.introduced_book,
+                "candidate_books": list(obligation.candidate_books),
+                "eligible_payoff_ids": list(obligation.eligible_payoff_ids),
+                "standing": "declared_plan_only",
                 "expected_payoff_by_book": deadline,
                 "available_books": total_books,
                 "scope": scope,
