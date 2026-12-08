@@ -1,0 +1,54 @@
+id: scene_24_03
+chapter_id: chapter_24
+status: incomplete
+narrative_position: 3
+story_time: at_the_next_departure_window
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+- survey_clerk
+- master
+- keeper
+- passengers
+goal:
+  actor_id: lysa
+  objective: Sign and keep the bounded note with both chart sheets despite public
+    pressure to call it an excuse.
+  rationale: The clerk?s account and its limits must remain visible together.
+opposition:
+  source_id: external
+  pressure: A waiting passenger says the note protects the clerk, while the room still
+    needs a present departure decision.
+  rationale: Public frustration treats an unresolved record as an inadequate answer.
+turn:
+  type: decision
+  event: The master receives a separate present observation for the next window and
+    makes his own decision to take one crossing.
+  impact: The operational decision proceeds from current evidence without resolving
+    the old chart or becoming a general safety claim.
+decision:
+  actor_id: lysa
+  choice: Sign the note and leave it visible beside both sheets, accepting that some
+    readers may take its limits as an excuse.
+  rationale: The record should preserve what is known and what remains open under
+    her name.
+outcome:
+  result: partial
+  knowledge_added:
+  - The master makes the next departure call from a separate current observation.
+  - The clerk?s account and its limits remain filed with both chart sheets.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The undated handoff and later interpretation remain open for further inquiry.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: 'Source scene: note-that-stays in the accepted Chapter 24 plan. One current
+  departure decision is not proof of general safety and does not resolve the historical
+  transfer.'
+tags: []

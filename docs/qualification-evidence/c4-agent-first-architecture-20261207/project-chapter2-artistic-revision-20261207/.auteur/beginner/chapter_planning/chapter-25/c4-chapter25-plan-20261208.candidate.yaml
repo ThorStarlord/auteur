@@ -1,0 +1,142 @@
+scope: chapter
+chapter_index: 25
+chapter_summary: 'Lysa closes the bounded public account of the chart search: the
+  clerk has named herself as the hand that drew the pale line for provisional comparison,
+  while the date and later handoff remain undocumented. She records that result without
+  turning it into a verdict about the lost crossings, and accepts that an honest ending
+  cannot restore what the delays cost or answer what the records do not show.'
+scenes:
+- scene_id: sheets-at-rest
+  pov_character: Lysa
+  location: chart room
+  summary: Lysa, the clerk, and the keeper check that the account and its limits remain
+    with both chart sheets. The clerk confirms the wording still represents her statement,
+    while the papers leave the date and handoff open.
+  key_events:
+  - The earlier sheet, later copy, use slip, and signed note remain distinct on the
+    table.
+  - The clerk confirms that she drew the pale line as a provisional comparison while
+    using the recovered key.
+  - The undated slip still has no receiving mark linking it to the later copy.
+  - Lysa recognizes that the search has established the hand that drew the line but
+    not when or how its stated purpose separated from the later copy.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 4
+  emotional_tone: quiet reckoning
+- scene_id: account-with-limits
+  pov_character: Lysa
+  location: ferry office
+  summary: Lysa prepares a closing public account that separates the established authorship
+    of the line, the unresolved handoff, and the master's independent departure decisions.
+    She signs it and places it beside the earlier note, naming the current result
+    without implying that the underlying loss has been repaired.
+  key_events:
+  - Lysa writes that the clerk's account establishes who drew the pale line and its
+    stated provisional purpose.
+  - She records that the available papers do not establish the drawing's date or the
+    handoff to the later copy.
+  - She keeps the master's departure records outside the historical chart account.
+  - Lysa signs the summary and leaves the original bounded note visible beside it.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: measured resolve
+- scene_id: no-verdict
+  pov_character: Lysa
+  location: ferry office
+  summary: A waiting passenger asks whether the record clears the clerk or explains
+    the lost crossings. Lysa says the account answers only who drew the line and what
+    the clerk says she meant; she accepts that the remaining uncertainty will not
+    satisfy the people who waited, while the master retains each sailing decision.
+  key_events:
+  - The passenger asks for a verdict that the records cannot supply.
+  - Lysa distinguishes the clerk's stated authorship from the undated transfer and
+    from any cause of the lost crossings.
+  - The master confirms that the public account does not make or replace his departure
+    decisions.
+  - Lysa leaves the signed account posted with its open questions visible.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: bittersweet steadiness
+arc_pushes:
+- 'The search reaches a defensible documentary result: the clerk says she drew the
+  line for a provisional comparison, but the date and later handoff remain unestablished.'
+- Lysa makes the limits part of the public result and accepts that accuracy cannot
+  restore the lost time or give waiting passengers a complete verdict.
+- The story closes its current inquiry without converting the master's operational
+  decisions into an answer about the chart's history or general safety.
+contract_compliance:
+- rule: Do not convert one crossing or a pale chart line into a general safety conclusion.
+  how_honored: The closing account concerns authorship and documentary limits; the
+    master retains operational decisions.
+- rule: Do not invent a date, receiving handoff, motive, or copyist.
+  how_honored: The date and transfer remain explicitly unresolved.
+- rule: Keep sailing authority with the master.
+  how_honored: The public account does not determine any departure decision.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- No culprit is invented to close the documentary gap.
+- No crossing is treated as proof of general safety.
+estimated_chapter_tension: 5
+thematic_reinforcement: A record can give a name to one act and still leave a public
+  debt unpaid; Lysa accepts responsibility for the boundary instead of disguising
+  it as a verdict.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter25-plan-20261208
+  request_id: chapter-25-plan-c4-chapter25-plan-20261208:669ca70403f3c125
+  request_sha256: 669ca70403f3c1257e09e450c172329e0c2786f944c852124d1c55accb321a3e
+  source_fingerprint: 2d12f4bbe7d6f7a0649ff7ab64695f71e27fe1f98e42c8cac40c391a9dda86e2
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md
+  - chapters/21/final.md
+  - chapters/22/final.md
+  - chapters/23/final.md
+  - chapters/24/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md
+  - chapters/21/final.md
+  - chapters/22/final.md
+  - chapters/23/final.md
+  - chapters/24/final.md

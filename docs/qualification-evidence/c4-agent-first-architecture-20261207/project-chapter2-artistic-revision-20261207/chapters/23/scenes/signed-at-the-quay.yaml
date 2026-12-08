@@ -1,0 +1,59 @@
+id: scene_23_03
+chapter_id: chapter_23
+status: incomplete
+narrative_position: 3
+story_time: before_the_next_departure_window
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_23_02
+pov_character_id: lysa
+participants:
+- lysa
+- master
+- keeper
+- survey_clerk
+- passengers
+goal:
+  actor_id: lysa
+  objective: Publish the clerk?s admission with its evidentiary limits while preserving
+    the master?s decision authority.
+  rationale: The rumor already circulates, and silence would leave the earlier misreading
+    uncorrected.
+opposition:
+  source_id: external
+  pressure: Passengers demand either a guilt verdict or a clearance and may treat
+    any naming as an accusation.
+  rationale: The admission identifies authorship but does not establish the line?s
+    later use, its date, or a general safety conclusion.
+turn:
+  type: decision
+  event: Lysa signs and posts an account that names the clerk as the person who says
+    she drew the line and records the limits of the admission.
+  impact: The partial answer becomes public under Lysa?s name while the master retains
+    authority over departures.
+decision:
+  actor_id: lysa
+  choice: Leave the full limited account visible beside the source reference.
+  rationale: Withholding the clerk?s name would remove a material first-hand account;
+    enlarging it into guilt or safety would exceed the evidence.
+outcome:
+  result: partial
+  knowledge_added:
+  - The public record now attributes the line to the clerk?s own account of a provisional
+    comparison.
+  knowledge_questioned:
+  - The act?s date, the missing handoff, and how the later copy lost the mark?s context.
+  emotional_shifts: {}
+  consequences:
+  - Passengers may treat Lysa?s account as blame despite its limits.
+  - The master?s departure decisions remain his and must rest on current observations.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: 'Source scene: signed-at-the-quay in the accepted Chapter 23 plan. Preserve
+  the distinction between the clerk''s direct account and undocumented date, handoff,
+  and later use.'
+tags: []

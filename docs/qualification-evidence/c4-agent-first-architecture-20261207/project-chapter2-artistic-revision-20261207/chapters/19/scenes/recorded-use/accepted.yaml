@@ -1,0 +1,39 @@
+candidate_id: recorded-use:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: recorded-use
+  revision: 1
+  content_hash: sha256:13fe330ce2889eb3c344d993b44c2d83b075cc3e193caad40efa6097069cc94d
+  path: chapters\19\scenes\recorded-use.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:b130d97e606e563e40b0e0a60e27a61ed983cfe42a19df2736f2ecede8902d21
+generated_at: '2026-12-08T07:19:03.963370+00:00'
+accepted_at: '2026-12-08T07:19:30.755654+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

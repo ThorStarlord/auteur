@@ -1,0 +1,39 @@
+candidate_id: note-that-stays:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: replaced
+authority: canonical
+source_scene:
+  artifact_id: note-that-stays
+  revision: 1
+  content_hash: sha256:587deb91187df42600c9eeeb32a211987c9f981e03472c6eeee1df72f9418a10
+  path: chapters\24\scenes\note-that-stays.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:8b9c7884f961aac5ea5490e93e7cf4140d905ee1a2e73deb36353960b8f65dac
+generated_at: '2026-12-08T10:57:43.827328+00:00'
+accepted_at: '2026-12-08T10:57:46.411800+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -147,6 +147,78 @@
         "manually_accepted": true
       },
       "accepted_content_sha256": "sha256:70a8e7fbc2f5b0bae370b25796635613850f3ce8784fe2f5e26ce14f2fd6a502"
+    },
+    {
+      "chapter_index": 19,
+      "summary": "Using the earlier sheet's catalog mark, Lysa and the survey clerk find a use slip that describes the pale line as a provisional reference to compare with a current outer-post observation. The slip has no date, receiving mark, or link showing whether its instruction traveled with the later copy. Lysa records the stated use and the missing handoff separately, leaving the chart's origin, cause, and safety open.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:e6212b980b9dbfa4407016ff487fb3509222277043c9f1adad66d0a3e7049568"
+    },
+    {
+      "chapter_index": 20,
+      "summary": "Lysa and the survey clerk place the Chapter 12 comparison record beside the undated use slip. Their procedure is compatible with the slip's instruction, but neither record links the two; Lysa signs a public supplement that keeps the comparison and the missing handoff separate.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:959739563804c539cee74d13d8f603b0d9216c8fdf354407078a326e621cc951"
+    },
+    {
+      "chapter_index": 21,
+      "summary": "After the signed addendum is excerpted in the ferry office, waiting passengers treat the survey clerk's limited confirmation of the Chapter 12 comparison as proof that she followed the undated use slip. Lysa corrects that inference in public, then gives the master a usable present-tense recommendation without turning the missing handoff into a culprit or safety verdict. The master records the source of his next departure decision, while Lysa accepts being named as the person who would not certify the old line.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:fac03c0905846670f36c8c4908c88711401a6236a9ce337f3acd0e4d21f53511"
+    },
+    {
+      "chapter_index": 22,
+      "summary": "At the next departure window, a fresh present observation gives the master a basis for one crossing while the disputed historical chart still explains neither the pale line nor its handling. Under public pressure to turn Lysa's signed account into a verdict, she keeps those questions separate, records the limit under her own name, and chooses to travel on the master's current decision. The master makes and records the operational call himself; the crossing proceeds without resolving the historical mystery.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:211e0debb6d6dc17d93f1339deb434e3939598607ce3e01757f23b69ae3783b1"
+    },
+    {
+      "chapter_index": 22,
+      "summary": "At the next departure window, a fresh present observation gives the master a basis for one crossing while the disputed historical chart still explains neither the pale line nor its handling. Under public pressure to turn Lysa's signed account into a verdict, she keeps those questions separate, records the limit under her own name, and chooses to travel on the master's current decision. The master makes and records the operational call himself; the crossing proceeds without resolving the historical mystery.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:250cf129d1a351d5ddd944d93022316a1d1640974a35b991cefe9c658ada53d4"
+    },
+    {
+      "chapter_index": 23,
+      "summary": "After the first crossing, Lysa asks the survey clerk directly who placed the pale line on the earlier sheet. The clerk admits she drew it as a provisional comparison mark while using the recovered scale key, but cannot date the act or establish whether the mark's purpose traveled with the later copy. Lysa publishes the admission beside the surviving records; passengers treat it as a verdict, and she accepts the cost of naming what the clerk said without claiming more.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:262d14db52802844535aa36167fe39f25c39bfba10d3651f404695f6c09047df"
+    },
+    {
+      "chapter_index": 23,
+      "summary": "After the first crossing, Lysa asks the survey clerk directly who placed the pale line on the earlier sheet. The clerk admits she drew it as a provisional comparison mark while using the recovered scale key, but cannot date the act or establish whether the mark's purpose traveled with the later copy. Lysa publishes the admission beside the surviving records; passengers treat it as a verdict, and she accepts the cost of naming what the clerk said without claiming more.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:1e7ceed7bb63ec1cecaecf500d3f38a2c46e29527cd8fec99be1f9d672ce3654"
+    },
+    {
+      "chapter_index": 24,
+      "summary": "After the clerk's admission, waiting passengers treat her as responsible for every delay and demand a definitive judgment. Lysa, the master, the clerk, and the keeper separate the clerk's account of drawing the provisional line from the undated transfer and the master's independent sailing decisions, then prepare a note that will remain with both chart sheets. Lysa signs it publicly, accepting that its limits may be read as an excuse while the missing handoff remains open.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:28ea6761664d98571eebc3e67255c33918f27c1842a72dee844796a18853c3df"
+    },
+    {
+      "chapter_index": 25,
+      "summary": "Lysa closes the bounded public account of the chart search: the clerk has named herself as the hand that drew the pale line for provisional comparison, while the date and later handoff remain undocumented. She records that result without turning it into a verdict about the lost crossings, and accepts that an honest ending cannot restore what the delays cost or answer what the records do not show.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:3a3a5469947205e0e8d4621b37d162bb7f7d9237d40c5cfc49ea9f771265e89c"
     }
   ],
   "realized_tension": [
@@ -167,6 +239,13 @@
     8,
     6,
     7,
-    7
+    7,
+    7,
+    7,
+    7,
+    9,
+    8,
+    8,
+    5
   ]
 }

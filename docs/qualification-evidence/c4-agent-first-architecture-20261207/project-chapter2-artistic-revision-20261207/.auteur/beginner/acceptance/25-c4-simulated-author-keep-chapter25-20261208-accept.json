@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 25,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "Lysa closes the bounded public account of the chart search: the clerk has named herself as the hand that drew the pale line for provisional comparison, while the date and later handoff remain undocumented. She records that result without turning it into a verdict about the lost crossings, and accepts that an honest ending cannot restore what the delays cost or answer what the records do not show.",
+      "tension": 5
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "3a3a5469947205e0e8d4621b37d162bb7f7d9237d40c5cfc49ea9f771265e89c",
+  "chapter_index": 25,
+  "command_id": "c4-simulated-author-keep-chapter25-20261208-accept",
+  "status": "complete"
+}

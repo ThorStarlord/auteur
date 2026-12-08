@@ -1,0 +1,39 @@
+candidate_id: signed-at-the-quay:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: signed-at-the-quay
+  revision: 1
+  content_hash: sha256:3079e5f0c6dd6610bad011098b91a0d3568af089a652ab3b878685a223942bb6
+  path: chapters\23\scenes\signed-at-the-quay.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:4406ad649d6f1d546b36e888ee22c466610f9eaa289491136de074cae5f824bb
+expression_constraints:
+  pov: third_person_limited:Lysa
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:ed9f47a6f5fe9b7ad9f9ffc4d54b519a710cba7e8124defd75314f253e5ee4b2
+generated_at: '2026-12-08T10:00:38.621174+00:00'
+accepted_at: '2026-12-08T10:01:00.946285+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

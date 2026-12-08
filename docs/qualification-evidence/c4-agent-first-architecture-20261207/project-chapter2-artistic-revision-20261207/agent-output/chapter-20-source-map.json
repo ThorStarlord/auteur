@@ -1,0 +1,32 @@
+{
+  "chapter_index": 20,
+  "chapter_expression_id": "chapter_20:expression_v001",
+  "chapter_expression_revision": 1,
+  "chapter_expression_status": {
+    "artifact_id": "chapter_20:expression_v001",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "accepted",
+    "stale_reasons": [],
+    "health": "valid"
+  },
+  "accepted_final_sha256": "959739563804c539cee74d13d8f603b0d9216c8fdf354407078a326e621cc951",
+  "clean_export_sha256": "959739563804c539cee74d13d8f603b0d9216c8fdf354407078a326e621cc951",
+  "clean_export_matches_accepted_final": true,
+  "segments": [
+    {
+      "scene_id": "compare-records",
+      "candidate_id": "compare-records:prose_v001",
+      "accepted_revision": 1,
+      "content_hash": "sha256:6ea1ade004c643f9c6d28e91dbbba4b83b5a308540959d028447c7160badf00f",
+      "word_count": 1566
+    },
+    {
+      "scene_id": "signed-separation",
+      "candidate_id": "signed-separation:prose_v001",
+      "accepted_revision": 1,
+      "content_hash": "sha256:e3c8fa0d28afc5762ab53d8ef14cf847414ea0285716e48c76f2cb46cbb47b57",
+      "word_count": 1412
+    }
+  ]
+}

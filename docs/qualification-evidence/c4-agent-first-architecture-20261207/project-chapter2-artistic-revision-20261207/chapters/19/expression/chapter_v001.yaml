@@ -1,0 +1,47 @@
+artifact_id: chapter_19:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_19
+  revision: 1
+  content_hash: sha256:082571cd42f9f6d2269bce64e25145c9c6c23459f6c694858877df8761b69375
+source_scenes:
+- scene_id: recorded-use
+  expression_candidate_id: recorded-use:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:b130d97e606e563e40b0e0a60e27a61ed983cfe42a19df2736f2ecede8902d21
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:13fe330ce2889eb3c344d993b44c2d83b075cc3e193caad40efa6097069cc94d
+  freshness: fresh
+  review_state: none
+- scene_id: missing-handoff
+  expression_candidate_id: missing-handoff:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:2dbd402901e0b3e51e4d269d99f0d0207909091f0bba8d633f63ab26eb729d34
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:851ebe6298d28f79090452959caeba541e8f4aa8ef7abcde6c140361bfdeb00c
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- recorded-use
+- missing-handoff
+section_map:
+- section_id: recorded-use
+  kind: scene
+  expression_revision: 1
+- section_id: missing-handoff
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:78d92e6854bbfdfd7605760cb49d8924de8d5c8fc5a5d57ea349f7a133d55781
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T07:21:43.305319+00:00'
+accepted_by: simulated-author

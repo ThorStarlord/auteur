@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 20,
+      "latest_draft_name": "draft_v4.md",
+      "summary": "Lysa and the survey clerk place the Chapter 12 comparison record beside the undated use slip. Their procedure is compatible with the slip's instruction, but neither record links the two; Lysa signs a public supplement that keeps the comparison and the missing handoff separate.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v4.md",
+  "candidate_sha256": "959739563804c539cee74d13d8f603b0d9216c8fdf354407078a326e621cc951",
+  "chapter_index": 20,
+  "command_id": "c4-simulated-author-accept-chapter20-20261208",
+  "status": "complete"
+}

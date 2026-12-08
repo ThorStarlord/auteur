@@ -1,0 +1,42 @@
+id: scene_19_01
+chapter_id: chapter_19
+status: draft
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ recorded-use\ncanonical_scene_id: scene_19_01\naccepted_plan_path: chapters/19/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_19\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:082571cd42f9f6d2269bce64e25145c9c6c23459f6c694858877df8761b69375\nplan_request_id:\
+  \ chapter-19-plan-c4-chapter19-plan-20261208:dcaecc80f8fd4a11\nplan_request_sha256:\
+  \ dcaecc80f8fd4a114902bf3b6189a004784b46a75ae315bd2d9acc31e8c6f370\nscene_plan:\n\
+  \  scene_id: recorded-use\n  pov_character: Lysa\n  location: chart room\n  summary:\
+  \ Lysa and the survey clerk follow the earlier sheet's catalog mark to a\n    filed\
+  \ use slip. It calls the pale line a provisional reference and says it should\n\
+  \    be compared with a current outer-post observation before use. The slip has\
+  \ no\n    date or receiving mark, so its wording states a declared use without establishing\n\
+  \    when or by whom it was applied.\n  key_events:\n  - Lysa asks what the chart's\
+  \ own papers say the pale line was for.\n  - The survey clerk locates a use slip\
+  \ through the earlier sheet's catalog mark.\n  - The slip describes the line as\
+  \ a provisional reference to compare with a current\n    outer-post observation.\n\
+  \  - Lysa records the slip's wording as documentary evidence, separate from the\
+  \ master's\n    Chapter 18 account and her own observations.\n  character_state_changes:\
+  \ []\n  arc_advancements: []\n  estimated_tension: 6\n  emotional_tone: careful\
+  \ recognition\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

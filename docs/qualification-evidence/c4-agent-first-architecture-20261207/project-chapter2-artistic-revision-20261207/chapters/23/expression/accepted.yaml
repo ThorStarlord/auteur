@@ -1,0 +1,59 @@
+artifact_id: chapter_23:expression_v002
+artifact_type: expression_chapter
+revision: 2
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_23
+  revision: 1
+  content_hash: sha256:43e2e7ce5ded21430cb993579b5278aacd1d12dbf1848a552b73a3b9fae41432
+source_scenes:
+- scene_id: separate-the-mark
+  expression_candidate_id: separate-the-mark:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:f68f9aab4287775a715c1a24bb7e30f22fdfc4a09d3ddc704fb6bc685260400a
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:4a1dd69bdaf6417a012ef6098fab0c5d5d412bcfe0cf1e63f19c71b4eb58fbd6
+  freshness: fresh
+  review_state: none
+- scene_id: admit-the-reference
+  expression_candidate_id: admit-the-reference:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:13809d0ded9226c0efbb4a821934693b7b550e6c0801ab815f27691344d4be38
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:d4c3cb6e5edf94ccf7a81137ddcbb886831de08d71a14031bca005e48109075f
+  freshness: fresh
+  review_state: none
+- scene_id: signed-at-the-quay
+  expression_candidate_id: signed-at-the-quay:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:ed9f47a6f5fe9b7ad9f9ffc4d54b519a710cba7e8124defd75314f253e5ee4b2
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:3079e5f0c6dd6610bad011098b91a0d3568af089a652ab3b878685a223942bb6
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- separate-the-mark
+- admit-the-reference
+- signed-at-the-quay
+section_map:
+- section_id: separate-the-mark
+  kind: scene
+  expression_revision: 2
+- section_id: admit-the-reference
+  kind: scene
+  expression_revision: 1
+- section_id: signed-at-the-quay
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:f193166a71d3378783ae273f3815c6d98364c404ea2f8b4dc466b11390167d37
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T10:26:30.150812+00:00'
+accepted_by: simulated-author

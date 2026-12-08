@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 23,
+      "latest_draft_name": "draft_v3.md",
+      "summary": "After the first crossing, Lysa asks the survey clerk directly who placed the pale line on the earlier sheet. The clerk admits she drew it as a provisional comparison mark while using the recovered scale key, but cannot date the act or establish whether the mark's purpose traveled with the later copy. Lysa publishes the admission beside the surviving records; passengers treat it as a verdict, and she accepts the cost of naming what the clerk said without claiming more.",
+      "tension": 8
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v3.md",
+  "candidate_sha256": "1e7ceed7bb63ec1cecaecf500d3f38a2c46e29527cd8fec99be1f9d672ce3654",
+  "chapter_index": 23,
+  "command_id": "c4-simulated-author-keep-chapter23-continuity-20261208-accept",
+  "status": "complete"
+}

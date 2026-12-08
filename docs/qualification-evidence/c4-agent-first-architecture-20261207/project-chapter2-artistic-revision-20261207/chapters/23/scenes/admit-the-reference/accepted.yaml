@@ -1,0 +1,39 @@
+candidate_id: admit-the-reference:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: admit-the-reference
+  revision: 1
+  content_hash: sha256:d4c3cb6e5edf94ccf7a81137ddcbb886831de08d71a14031bca005e48109075f
+  path: chapters\23\scenes\admit-the-reference.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:4406ad649d6f1d546b36e888ee22c466610f9eaa289491136de074cae5f824bb
+expression_constraints:
+  pov: third_person_limited:Lysa
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:13809d0ded9226c0efbb4a821934693b7b550e6c0801ab815f27691344d4be38
+generated_at: '2026-12-08T10:00:37.468790+00:00'
+accepted_at: '2026-12-08T10:00:57.853610+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

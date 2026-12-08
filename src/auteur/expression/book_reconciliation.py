@@ -1719,7 +1719,12 @@ class BookReconciliationStore:
     # -- Source resolution layer ------------------------------------------------
 
     def _resolve_chapter_for_recomposition(
-        self, chapter_id: str, publication_id: str
+        self,
+        chapter_id: str,
+        publication_id: str,
+        *,
+        manifest: dict[str, Any] | None = None,
+        metadata: dict[str, Any] | None = None,
     ) -> tuple[bool, dict[str, Any] | RecompositionBlockedError]:
         """Resolve a Chapter from its current Chapter Expression pointer and validate freshness.
 
@@ -1729,11 +1734,13 @@ class BookReconciliationStore:
         Expression) and must be fresh (its current content hash must match).
         """
         book = BookExpressionStore(self.project)
-        manifest = self.inspect_book_publication(publication_id)
-        try:
-            metadata = book.inspect(manifest["source_book_expression"])["metadata"]
-        except FileNotFoundError:
-            return False, self._block("blocked_missing_target", publication_id, "recomposition blocked: accepted Book missing", [{"code": "BOOK_MISSING", "expected": manifest.get("source_book_expression"), "current": None, "recommended_action": "restore the accepted Book and recompose again"}])
+        if manifest is None:
+            manifest = self.inspect_book_publication(publication_id)
+        if metadata is None:
+            try:
+                metadata = book.inspect(manifest["source_book_expression"])["metadata"]
+            except FileNotFoundError:
+                return False, self._block("blocked_missing_target", publication_id, "recomposition blocked: accepted Book missing", [{"code": "BOOK_MISSING", "expected": manifest.get("source_book_expression"), "current": None, "recommended_action": "restore the accepted Book and recompose again"}])
         reference = next((item for item in metadata["chapters"] if item["chapter_id"] == chapter_id), None)
         if reference is None:
             return False, self._block("blocked_missing_target", publication_id, "recomposition blocked: Chapter pointer missing", [{"code": "MISSING_CHAPTER_POINTER", "expected": chapter_id, "current": None, "recommended_action": "recompose the accepted Book so the Chapter pointer is restored"}])
@@ -1805,7 +1812,9 @@ class BookReconciliationStore:
         #      (blocked_stale_chapter) so the author fixes the harder failure first.
         order = self._current_order(metadata)
         for chapter_id in order:
-            ok, result = self._resolve_chapter_for_recomposition(chapter_id, publication_id)
+            ok, result = self._resolve_chapter_for_recomposition(
+                chapter_id, publication_id, manifest=manifest, metadata=metadata
+            )
             if not ok:
                 return False, result
 
@@ -1884,7 +1893,9 @@ class BookReconciliationStore:
         chapters = []
         chapter_pointers = []
         for chapter_id in order:
-            ok, resolved = self._resolve_chapter_for_recomposition(chapter_id, publication_id)
+            ok, resolved = self._resolve_chapter_for_recomposition(
+                chapter_id, publication_id, manifest=manifest, metadata=metadata
+            )
             # Freshness already validated; resolution here cannot fail. Guard anyway.
             reference = resolved if ok else by_id.get(chapter_id, {})
             chapters.append({

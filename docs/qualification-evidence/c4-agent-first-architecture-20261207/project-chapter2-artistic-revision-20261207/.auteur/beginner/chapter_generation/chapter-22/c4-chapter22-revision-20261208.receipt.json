@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter22-revision-20261208",
+  "chapter_index": 22,
+  "candidate_id": "chapter-22-c4-chapter22-revision-20261208",
+  "source_fingerprint": "5e58886777961740980a18e9115356f0502d1d20388130c1811996052918baa5",
+  "request_id": "chapter-22-c4-chapter22-revision-20261208:6c283e81cc345486",
+  "request_sha256": "6c283e81cc34548686ccdbb790f24d257b209ab2e27c2c5fea234397fddb3602",
+  "artistic_goal": "Align the two accepted scene plans: finish Lysa's separate signed, time-limited note before the master makes the departure call; put the master's recorded call and Lysa's boarding in the second scene. Preserve accepted story facts, POV, voice, length, and all other prose as closely as possible. Do not claim the old chart is safe or identify its maker.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "250cf129d1a351d5ddd944d93022316a1d1640974a35b991cefe9c658ada53d4",
+  "response_sha256": "8643a2a87377e26c45da3b2a44547a5db6ae8b05566f50f573ba46f61d06f5b2",
+  "response_file": "c4-chapter22-revision-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

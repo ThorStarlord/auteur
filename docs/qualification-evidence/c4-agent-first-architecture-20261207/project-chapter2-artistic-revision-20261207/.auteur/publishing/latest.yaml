@@ -1,0 +1,22 @@
+run_type: publishing_run
+snapshot_id: pub_02a59d9cfb6cf131
+source_book:
+  book_expression_id: book_01:accepted_v026
+  revision: 26
+  content_hash: sha256:43490f1b563570bf181d14c3177b6a81ff02fbbc1f0b7d72278b9a0980fe5578
+title: The Line Without a Date
+author: Unknown Author
+formats:
+- html
+- epub
+renderers:
+- format: html
+  version: 1
+  output_path: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\c4-agent-first-architecture-20261207\project-chapter2-artistic-revision-20261207\agent-output\book-v026-local-exports\book.html
+  output_hash: sha256:5eb36d369ce3d7fab4d42bf5b0456ef02be64c91d690bd1375500ae1a8154771
+- format: epub
+  version: 1
+  output_path: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\c4-agent-first-architecture-20261207\project-chapter2-artistic-revision-20261207\agent-output\book-v026-local-exports\book.epub
+  output_hash: sha256:89a215cf828bbf1f26d77fa8f29be24b92d943453be5a3f5c02b598a0235c253
+  chapter_count: 25
+created_at: '2026-12-08T12:04:29.507944+00:00'

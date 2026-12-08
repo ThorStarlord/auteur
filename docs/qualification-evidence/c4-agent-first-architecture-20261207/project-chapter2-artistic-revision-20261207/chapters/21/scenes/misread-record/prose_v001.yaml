@@ -1,0 +1,39 @@
+candidate_id: misread-record:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: misread-record
+  revision: 1
+  content_hash: sha256:6afc8748830350820ae80d8dbe7a9f0a369707814a73eec20402a6d504ac1cd4
+  path: chapters\21\scenes\misread-record.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:e019269a23d00bfd1b7817a8ac2dd0ca063bede8728525e06b00a8be603cf45e
+generated_at: '2026-12-08T08:22:56.784513+00:00'
+accepted_at: '2026-12-08T08:22:57.916644+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

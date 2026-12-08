@@ -1,0 +1,55 @@
+id: scene_23_01
+chapter_id: chapter_23
+status: incomplete
+narrative_position: 1
+story_time: after_the_first_crossing
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+- master
+- keeper
+- survey_clerk
+- passengers
+goal:
+  actor_id: lysa
+  objective: Keep the current crossing record separate from the historical chart while
+    asking who placed the pale line.
+  rationale: Passengers treat one completed crossing as proof and direct suspicion
+    toward the clerk.
+opposition:
+  source_id: external
+  pressure: The public wants one verdict from the arrival, the earlier line, and the
+    clerk?s known comparison.
+  rationale: Those records answer different questions, but the waiting passengers
+    want a single account.
+turn:
+  type: discovery
+  event: Lysa asks the clerk directly whether she drew the pale line on the earlier
+    sheet, and the clerk pauses before answering.
+  impact: The question shifts from whether the clerk followed the slip to who placed
+    the mark.
+decision:
+  actor_id: lysa
+  choice: Ask a direct authorship question and leave the answer to the clerk.
+  rationale: Indirect questions have preserved the gap around the clerk?s own handling.
+outcome:
+  result: partial
+  knowledge_added:
+  - The master recorded the arrival after the current crossing.
+  - Lysa directly asked the clerk about authorship of the earlier line.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The clerk?s answer will be heard as a public verdict even though the crossing
+    and the historical chart remain separate.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: 'Source scene: separate-the-mark in the accepted Chapter 23 plan. Preserve
+  the distinction between the clerk''s direct account and undocumented date, handoff,
+  and later use.'
+tags: []

@@ -93,6 +93,30 @@ def _recompose_with_separator(store: BookReconciliationStore, book_id: str, proj
     return recomposed, publication["publication_id"]
 
 
+def test_recomposition_reuses_book_snapshot_for_each_chapter(
+    tmp_path: Path, monkeypatch
+) -> None:
+    project, book_id = _make_book(tmp_path)
+    store = BookReconciliationStore(project)
+    publication, _candidate = _publish_separator(store, book_id, project)
+
+    original_inspect = BookExpressionStore.inspect
+    inspected: list[str] = []
+
+    def count_inspections(book_store: BookExpressionStore, expression_id: str):
+        inspected.append(expression_id)
+        return original_inspect(book_store, expression_id)
+
+    monkeypatch.setattr(BookExpressionStore, "inspect", count_inspections)
+    ok, recomposed = store.recompose_book_from_accepted_sources(
+        publication["publication_id"]
+    )
+
+    assert ok
+    assert recomposed["lifecycle"] == "proposed"
+    assert inspected.count(book_id) <= 3
+
+
 # -- external manuscript builders --------------------------------------------
 
 def _faithful_manuscript(project: Path) -> Path:

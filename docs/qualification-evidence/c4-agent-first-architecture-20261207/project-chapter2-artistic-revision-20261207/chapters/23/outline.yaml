@@ -1,0 +1,149 @@
+scope: chapter
+chapter_index: 23
+chapter_summary: After the first crossing, Lysa asks the survey clerk directly who
+  placed the pale line on the earlier sheet. The clerk admits she drew it as a provisional
+  comparison mark while using the recovered scale key, but cannot date the act or
+  establish whether the mark's purpose traveled with the later copy. Lysa publishes
+  the admission beside the surviving records; passengers treat it as a verdict, and
+  she accepts the cost of naming what the clerk said without claiming more.
+scenes:
+- scene_id: separate-the-mark
+  pov_character: Lysa
+  location: chart room
+  summary: After the crossing, passengers repeat that the old chart has been proved
+    safe and direct their suspicion toward the survey clerk. Lysa asks the clerk to
+    separate the mark's maker, its intended use, and the later comparison from what
+    the records establish.
+  key_events:
+  - Lysa places the earlier sheet, later copy, undated use slip, and current crossing
+    record side by side.
+  - A passenger says the uneventful crossing proves the chart was trustworthy and
+    the clerk's comparison caused the delay.
+  - Lysa asks the clerk directly whether she first placed the pale line on the earlier
+    sheet.
+  - The clerk pauses before answering, with the old sheet open between them.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: exposed resolve
+- scene_id: admit-the-reference
+  pov_character: Lysa
+  location: chart room
+  summary: The survey clerk says she drew the pale line on the earlier sheet as a
+    provisional comparison mark while using the recovered scale key. She cannot date
+    the act from the surviving register or establish whether its provisional purpose
+    traveled with the later copy, leaving the missing handoff and later use unresolved.
+  key_events:
+  - The clerk says the line was hers and describes it as a provisional comparison,
+    not a route or safety mark.
+  - She distinguishes her act of drawing it from her later comparison and from the
+    copying of the earlier sheet.
+  - Lysa checks that the line is present on both sheets, while the use slip still
+    lacks a date or receipt linking its instruction to the copy.
+  - The clerk refuses to add a date or motive she cannot support, knowing her admission
+    will be repeated publicly.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 8
+  emotional_tone: uneasy recognition
+- scene_id: signed-at-the-quay
+  pov_character: Lysa
+  location: ferry office
+  summary: Lysa records the clerk's admission alongside the surviving chain of documents,
+    distinguishing the clerk's first-hand account from what the records independently
+    prove. Waiting passengers demand that she declare the clerk guilty or clear her;
+    Lysa signs and posts the limited account, accepting the reputational cost of making
+    a partial answer public.
+  key_events:
+  - The master states that the clerk's admission does not transfer his authority over
+    any departure decision.
+  - Lysa's written account names the clerk as the person who says she drew the line
+    and records her stated provisional purpose.
+  - The account leaves the act's date, the missing handoff, and the later copy's loss
+    of context unresolved.
+  - A passenger calls the posted account an accusation; Lysa leaves it visible with
+    the source distinctions intact.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 9
+  emotional_tone: costly candor
+arc_pushes:
+- The inquiry moves from a disputed public inference to a first-hand admission about
+  who placed the pale line and what she says it was for.
+- Lysa acts openly by publishing the admission with its limits and accepts the reputational
+  cost of a partial answer.
+- The distinction between authorship of the line, its provisional purpose, and its
+  later handling remains visible for the final inquiry.
+contract_compliance:
+- rule: Do not turn one uneventful crossing or one comparison into proof of general
+    safety.
+  how_honored: Lysa records the crossing as one bounded event and keeps it separate
+    from the historical line's reliability.
+- rule: Preserve the master's authority over sailing decisions.
+  how_honored: The master explicitly retains departure authority; Lysa's record neither
+    orders nor certifies a crossing.
+- rule: Separate the clerk's direct admission from what the surviving records establish
+    about date, handoff, and later use.
+  how_honored: The public account attributes the line and intended provisional use
+    to the clerk's statement while leaving the undocumented chain and motive unresolved.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- No claim of general safety is drawn from a single crossing.
+- No unsupported motive, date, or missing handoff is invented.
+estimated_chapter_tension: 8
+thematic_reinforcement: Pursuing change can expose a partial truth that harms trust,
+  so Lysa accepts the cost of making a precise admission public without enlarging
+  it into a verdict.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter23-plan-20261208
+  request_id: chapter-23-plan-c4-chapter23-plan-20261208:69981cc3127fbf8e
+  request_sha256: 69981cc3127fbf8e77bfe8089324726f9beacf0328ffa1d3156d993f962d032f
+  source_fingerprint: c803f5f603e90f4280d457ac25e19b15bb8c75c0d314cc04b5c6389c6de60b80
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md
+  - chapters/21/final.md
+  - chapters/22/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md
+  - chapters/21/final.md
+  - chapters/22/final.md

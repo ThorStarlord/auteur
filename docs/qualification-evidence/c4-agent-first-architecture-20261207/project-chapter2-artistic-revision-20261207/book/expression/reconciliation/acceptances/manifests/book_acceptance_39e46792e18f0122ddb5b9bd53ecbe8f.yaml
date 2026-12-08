@@ -1,0 +1,16 @@
+artifact_type: book_acceptance_transaction_manifest
+acceptance_id: book_acceptance_39e46792e18f0122ddb5b9bd53ecbe8f
+accepted_book_expression_id: book_01:accepted_v026
+accepted_book_revision: 26
+staged_artifacts:
+- book_revision.yaml
+- acceptance_record.yaml
+- pointer.yaml
+targets:
+  book_revision: docs\qualification-evidence\c4-agent-first-architecture-20261207\project-chapter2-artistic-revision-20261207\book\expression\book_book_01_v026_accepted.yaml
+  acceptance_record: docs\qualification-evidence\c4-agent-first-architecture-20261207\project-chapter2-artistic-revision-20261207\book\expression\reconciliation\acceptances\book_acceptance_39e46792e18f0122ddb5b9bd53ecbe8f.yaml
+  manifest: docs\qualification-evidence\c4-agent-first-architecture-20261207\project-chapter2-artistic-revision-20261207\book\expression\reconciliation\acceptances\manifests\book_acceptance_39e46792e18f0122ddb5b9bd53ecbe8f.yaml
+  pointer: docs\qualification-evidence\c4-agent-first-architecture-20261207\project-chapter2-artistic-revision-20261207\book\expression\accepted-book-pointer.yaml
+transformation:
+  id: expression.accept_recomposed_book
+  version: 1

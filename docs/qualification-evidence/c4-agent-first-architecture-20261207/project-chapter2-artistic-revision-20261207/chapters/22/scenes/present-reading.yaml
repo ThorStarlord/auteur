@@ -1,0 +1,59 @@
+id: scene_22_01
+chapter_id: chapter_22
+status: incomplete
+narrative_position: 1
+story_time: before_the_next_departure_bell
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+- master
+- outer_post_runner
+- keeper
+- survey_clerk
+- passengers
+goal:
+  actor_id: lysa
+  objective: Keep the present outer-post observation distinct from the unresolved
+    historical chart and correct public conflation.
+  rationale: Passengers demand a verdict while the master assesses whether one current
+    crossing can proceed.
+opposition:
+  source_id: external
+  pressure: Public pressure collapses a time-bounded current reading, the old pale
+    line, and the clerk's responsibility into one answer as the departure window closes.
+  rationale: The records support separate claims and the passengers want a single
+    usable conclusion.
+turn:
+  type: discovery
+  event: The runner brings the outer-post reading for the current departure window;
+    it can inform this crossing but does not link the historical records.
+  impact: Lysa can answer the immediate question without claiming the past has been
+    resolved.
+decision:
+  actor_id: lysa
+  choice: Sign a separate time-limited note that identifies the scope of her account
+    and leaves the master's departure decision with him.
+  rationale: She will not let her historical account be used as the current observation
+    or as a safety verdict.
+outcome:
+  result: partial
+  knowledge_added:
+  - The outer-post reading is a present observation for this departure window.
+  - The reading does not identify who placed the historical pale line or establish
+    its general reliability.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - Lysa's separate signed note can be read beside the source record without being
+    treated as the reading itself.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: 'Location: ferry quay. Source scene: present-reading in the accepted Chapter
+  22 plan. The observation is time-bounded; historical cause and responsibility remain
+  open.'
+tags: []

@@ -1,0 +1,57 @@
+artifact_id: scene_22_02
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:95f74fd91e8858f9769c6c118ac1ab262aab601a684ee6049b292eb9d087902c
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_22
+  projected_hash: sha256:0666a407fd17677706ccae91ce20c0a1fbcc299e40f8cf52540c526df3ba77f0
+  full_content_hash: sha256:2abfc6fe79ff96d981d95b9b7e8377d622525fde904231244526a65b21c9cafb
+  fields:
+  - chapters.chapter_22
+  revision: null
+- artifact_id: chapter_22
+  artifact_type: chapter_outline
+  path: chapters\22\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:4b172e2a63a9deea2028ec08529c524de186c6066c3bbe0a6836dedf64ef2b68
+  full_content_hash: sha256:4b172e2a63a9deea2028ec08529c524de186c6066c3bbe0a6836dedf64ef2b68
+  fields: []
+  revision: 1
+- artifact_id: scene_22_01
+  artifact_type: scene_realization
+  path: chapters\22\scenes\scene_22_01.yaml
+  kind: state_order
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:8c83474da2001cddcc81d29c73c39f801b1704092b89b05f0bf83b6b493c57d5
+  full_content_hash: sha256:8c83474da2001cddcc81d29c73c39f801b1704092b89b05f0bf83b6b493c57d5
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated-author
+rationale: Explicitly accepted as the bounded realized outcome of the accepted Chapter
+  22 plan and accepted draft v2.

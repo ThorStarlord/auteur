@@ -1,0 +1,113 @@
+scope: chapter
+chapter_index: 19
+chapter_summary: Using the earlier sheet's catalog mark, Lysa and the survey clerk
+  find a use slip that describes the pale line as a provisional reference to compare
+  with a current outer-post observation. The slip has no date, receiving mark, or
+  link showing whether its instruction traveled with the later copy. Lysa records
+  the stated use and the missing handoff separately, leaving the chart's origin, cause,
+  and safety open.
+scenes:
+- scene_id: recorded-use
+  pov_character: Lysa
+  location: chart room
+  summary: Lysa and the survey clerk follow the earlier sheet's catalog mark to a
+    filed use slip. It calls the pale line a provisional reference and says it should
+    be compared with a current outer-post observation before use. The slip has no
+    date or receiving mark, so its wording states a declared use without establishing
+    when or by whom it was applied.
+  key_events:
+  - Lysa asks what the chart's own papers say the pale line was for.
+  - The survey clerk locates a use slip through the earlier sheet's catalog mark.
+  - The slip describes the line as a provisional reference to compare with a current
+    outer-post observation.
+  - Lysa records the slip's wording as documentary evidence, separate from the master's
+    Chapter 18 account and her own observations.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: careful recognition
+- scene_id: missing-handoff
+  pov_character: Lysa
+  location: chart room
+  summary: Lysa and the survey clerk follow the use slip's filing reference into the
+    copy and transfer records. They find no receipt linking the slip to the later
+    chart copy. The clerk distinguishes a missing receipt from proof that no instruction
+    traveled; Lysa carries forward the handoff question without assigning a cause
+    or a safety verdict.
+  key_events:
+  - Lysa asks whether the use slip was attached to or delivered with the later copy.
+  - The copy and transfer records contain no receipt linking the slip to that copy.
+  - The survey clerk says the absent receipt does not establish that no transfer occurred.
+  - Lysa notes the declared purpose, missing linkage, and the still-open question
+    as separate facts.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: unresolved focus
+arc_pushes:
+- Lysa moves from confirming the chart copy's listed source to checking what the file
+  says the disputed line was meant to do.
+- The missing receipt narrows what the documents can establish about delivery without
+  repeating the prior commitment-to-search milestone.
+contract_compliance:
+- rule: Preserve the open causal readings.
+  how_honored: The use slip states a provisional purpose but does not identify who
+    made the line, why it appeared, or whether a record was mistaken.
+- rule: Do not infer future or route-wide safety from one crossing or one document.
+  how_honored: The use slip's comparison instruction is not treated as proof that
+    a reading occurred or that any crossing is safe.
+- rule: Keep ferry command and operational decisions with the master.
+  how_honored: Chapter 19 remains a bounded records inquiry and makes no departure
+    decision.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- No culprit or historical cause is identified.
+- The missing receipt is not treated as proof that the instruction was omitted.
+estimated_chapter_tension: 7
+thematic_reinforcement: A document can state a use without proving that its instruction
+  traveled with a later copy or governed a particular decision.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter19-plan-20261208
+  request_id: chapter-19-plan-c4-chapter19-plan-20261208:dcaecc80f8fd4a11
+  request_sha256: dcaecc80f8fd4a114902bf3b6189a004784b46a75ae315bd2d9acc31e8c6f370
+  source_fingerprint: 81153176dd2ffb4148a959abb7d984b7510e9039a3e86ae20d35f851de579795
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md

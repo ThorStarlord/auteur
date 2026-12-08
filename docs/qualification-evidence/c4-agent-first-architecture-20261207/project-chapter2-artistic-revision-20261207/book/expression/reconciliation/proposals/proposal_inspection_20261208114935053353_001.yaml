@@ -1,0 +1,29 @@
+proposal_id: proposal_inspection_20261208114935053353_001
+artifact_type: book_expression_proposal
+authority: derived
+lifecycle: proposed
+book_expression_id: book_01:expression_v025
+source_book_revision: 25
+source_book_hash: sha256:29881bd12777f30bff4af218916f94eabfe011029dece490ad3492214cbafb30
+source_inspection_id: inspection_20261208114935053353
+proposal_type: book_title_change_proposal
+target: book_01
+expected_revision: 25
+expected_hash: sha256:29881bd12777f30bff4af218916f94eabfe011029dece490ad3492214cbafb30
+original: The outward reckoning
+proposed: The Line Without a Date
+evidence:
+  finding_id: book:title
+  owner: book_expression
+  target_id: book_01
+  classification: title_changed
+  source_revision: 25
+  source_hash: sha256:29881bd12777f30bff4af218916f94eabfe011029dece490ad3492214cbafb30
+  original_text: The outward reckoning
+  edited_text: The Line Without a Date
+  recommended_proposal: book_title_change_proposal
+transformation:
+  id: expression.propose_book_change
+  version: 1
+created_at: '2026-12-08T11:49:38.617066+00:00'
+freshness: fresh

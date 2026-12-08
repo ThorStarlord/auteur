@@ -1,0 +1,39 @@
+candidate_id: blamed-in-the-office:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: replaced
+authority: canonical
+source_scene:
+  artifact_id: blamed-in-the-office
+  revision: 1
+  content_hash: sha256:7557f96b4c7bf0d5ba08eac294ff3d94e495ec3a1333600a0742c29ab7cd493f
+  path: chapters\24\scenes\blamed-in-the-office.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:c78d00468987908883a2f5a7b46c70fe518d61a0d89bb58f837300f4e224af9f
+generated_at: '2026-12-08T10:57:34.130596+00:00'
+accepted_at: '2026-12-08T10:57:36.444606+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

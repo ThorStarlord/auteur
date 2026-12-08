@@ -371,6 +371,18 @@ class ImpactAnalyzer:
                     meta = store.current(sidecar_file.stem)
                     if not meta:
                         continue
+                    artifact_ref = artifact_refs.get(meta.artifact_id)
+                    if (
+                        artifact_ref is None
+                        or (
+                            artifact_ref.file_path
+                            and not (self.project_root / artifact_ref.file_path).is_file()
+                        )
+                    ):
+                        # Keep removed artifacts as graph nodes so their deletion
+                        # remains detectable, but don't retain their outgoing
+                        # dependency edges as current impact targets.
+                        continue
                     for dep in meta.dependencies:
                         if dep.artifact_id in artifact_refs:
                             graph.add_edge(

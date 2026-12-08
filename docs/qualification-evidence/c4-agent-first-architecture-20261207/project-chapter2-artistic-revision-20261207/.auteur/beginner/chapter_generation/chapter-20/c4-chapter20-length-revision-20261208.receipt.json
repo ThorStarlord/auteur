@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter20-length-revision-20261208",
+  "chapter_index": 20,
+  "candidate_id": "chapter-20-c4-chapter20-length-revision-20261208",
+  "source_fingerprint": "4590c3a0b8fac7be4a70389bb239c28ee7b376405be4d4aaa74d489ed38f899d",
+  "request_id": "chapter-20-c4-chapter20-length-revision-20261208:2861549c956491d1",
+  "request_sha256": "2861549c956491d11a0694fa6fb614743053ed9260e6ec7f2e58b4e38cd5dcde",
+  "artistic_goal": "Expand the current draft from 2390 words to at least 2880 while preserving the accepted two-scene outline, all evidence limits, and the existing plot. Deepen concrete document comparison and the public supplement process; do not add scenes, new characters, causal conclusions, or repetitive restatement.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "c7da158e887b11047f49d198d4fe4e03bf28066d3bb117e86d551efa12314574",
+  "response_sha256": "88bf8623bc830d199b2626d2b24d5e23a42a588056aec18b71de552eee34ac2e",
+  "response_file": "c4-chapter20-length-revision-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

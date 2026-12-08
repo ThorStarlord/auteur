@@ -1,0 +1,39 @@
+candidate_id: no-verdict:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: replaced
+authority: canonical
+source_scene:
+  artifact_id: no-verdict
+  revision: 1
+  content_hash: sha256:69e69bffb305992cab4dc50ae9386c9d267607b766ecf7fa113f41be39dc0c9e
+  path: chapters\25\scenes\no-verdict.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:421af72eebe0841ad89c559030c0f3cbdf8c3cd12d1737386b46b62fa834fc7c
+generated_at: '2026-12-08T11:27:53.102764+00:00'
+accepted_at: '2026-12-08T11:27:55.932987+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

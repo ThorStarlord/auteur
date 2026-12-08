@@ -1,0 +1,42 @@
+id: scene_20_02
+chapter_id: chapter_20
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ signed-separation\ncanonical_scene_id: scene_20_02\naccepted_plan_path: chapters/20/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_20\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:eb5ceff60e9996e12d3febbf1150935f1057c1212c008ad3a0c23c971d928d6b\nplan_request_id:\
+  \ chapter-20-plan-c4-chapter20-plan-20261208:b10003e6f48a3016\nplan_request_sha256:\
+  \ b10003e6f48a3016eb393137b82eb6d9019bc607aa8fec2467a2e16f9ad0f0f7\nscene_plan:\n\
+  \  scene_id: signed-separation\n  pov_character: Lysa\n  location: harbor records\
+  \ office\n  summary: Lysa prepares a public supplement that places the two records\
+  \ in the same\n    account while preserving their separate sources and limits. The\
+  \ clerk confirms\n    only her own comparison; Lysa signs the narrower statement\
+  \ under her name, accepting\n    that it leaves the cause and handoff unresolved.\n\
+  \  key_events:\n  - Lysa drafts an addendum that records the use slip's instruction\
+  \ separately from\n    the Chapter 12 comparison.\n  - The clerk reviews the account\
+  \ and declines to certify any link the records do\n    not show.\n  - Lysa signs\
+  \ the supplement under her own name and preserves the clerk's limited\n    statement\
+  \ as attributed testimony.\n  - The supplement makes the evidence easier to compare\
+  \ while leaving the chart's\n    origin, cause, and safety open.\n  character_state_changes:\
+  \ []\n  arc_advancements: []\n  estimated_tension: 7\n  emotional_tone: exposed\
+  \ resolve\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

@@ -1,0 +1,46 @@
+id: scene_21_02
+chapter_id: chapter_21
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ account-at-bell\ncanonical_scene_id: scene_21_02\naccepted_plan_path: chapters/21/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_21\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:e5d9fc6e5523d4d6abebb7067c89af83e2f59655a83e205e39e0f45e9b1169ce\nplan_request_id:\
+  \ chapter-21-plan-c4-chapter21-plan-20261208:598ea2ea15ac5d3e\nplan_request_sha256:\
+  \ 598ea2ea15ac5d3e956174618520993713d707f790839a76da663cdafa8e79fa\nscene_plan:\n\
+  \  scene_id: account-at-bell\n  pov_character: Lysa\n  location: ferry quay\n  summary:\
+  \ 'Before the departure bell, Lysa reads a signed clarification into the\n    public\
+  \ record: the access mark, later comparison, and undated instruction are\n    separate\
+  \ evidence, and none identifies a culprit or establishes present safety.\n    She\
+  \ recommends that the master base this crossing on a fresh independent reading\n\
+  \    rather than the disputed line; he records that basis and retains the sailing\
+  \ decision,\n    while Lysa accepts the public cost of her refusal to overstate\
+  \ the evidence.'\n  key_events:\n  - Lysa publicly corrects the inference that the\
+  \ clerk's confirmation links her to\n    the undated instruction.\n  - She states\
+  \ that the records do not establish who placed the pale line, why it\n    was placed,\
+  \ or whether the line is safe now.\n  - Lysa recommends a current independent reading\
+  \ for the approaching crossing and\n    signs the recommendation under her own name.\n\
+  \  - The master records that the crossing decision will rest on his present observation,\n\
+  \    not the disputed historical line, and makes the operational call himself.\n\
+  \  - Waiting passengers object to the delay and associate it with Lysa's signed\
+  \ account.\n  character_state_changes: []\n  arc_advancements: []\n  estimated_tension:\
+  \ 7\n  emotional_tone: costly resolve\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

@@ -1,0 +1,114 @@
+artifact_type: book_reconciliation_completion
+completion_id: book_completion_7c4ef4df749af9f2c7bfa4d41b7347f5
+authority: derived
+lifecycle: completed
+canonical: false
+source_inspection_id: inspection_20261208114935053353
+source_plan_id: book_application_set_521b960566230778
+source_publication_id: book_publication_521b960566230778
+source_recomposition_id: book_recomposition_book_publication_521b960566230778
+source_comparison_id: book_comparison_d5b09da20755d228be1eb269af0eaed0
+source_acceptance_id: book_acceptance_39e46792e18f0122ddb5b9bd53ecbe8f
+accepted_book:
+  expression_id: book_01:accepted_v026
+  revision: 26
+  content_hash: sha256:43490f1b563570bf181d14c3177b6a81ff02fbbc1f0b7d72278b9a0980fe5578
+  pointer_id: accepted_book_pointer_172cdf6f34da1060
+chapter_reconciliations:
+- chapter_id: chapter_01
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_02
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_03
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_04
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_05
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_06
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_07
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_08
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_09
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_10
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_11
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_12
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_13
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_14
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_15
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_16
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_17
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_18
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_19
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_20
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_21
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_22
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_23
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_24
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_25
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+book_owned_resolutions:
+- resolution: applied
+  candidate_id: book_candidate_bd3554410c25556babc9aa23a1acc520
+  accepted_source_id: book_accepted_title_v001_701040a8b62c164a
+external_manuscript:
+  path: docs\qualification-evidence\c4-agent-first-architecture-20261207\project-chapter2-artistic-revision-20261207\agent-output\simulated-author-book-edit-v025.md
+  content_hash: sha256:43490f1b563570bf181d14c3177b6a81ff02fbbc1f0b7d72278b9a0980fe5578
+verification:
+  exact_match: true
+  residual_counts:
+    exact_match: 27
+    book_owned_residual: 0
+    chapter_owned_residual: 0
+    structural_residual: 0
+    marker_residual: 0
+    unresolved_residual: 0
+completed_at: '2026-12-08T12:04:05.363134+00:00'
+reason: Completed the Book review after exact comparison and explicit acceptance of
+  the title change.
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1
