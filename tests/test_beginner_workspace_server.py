@@ -174,7 +174,7 @@ def test_default_server_offers_deterministic_curated_discovery(tmp_path):
         assert selected["canonical_refs"] == []
         accepted = command_json(server, workspace_id, "accept-direction", selected, {})
         assert [item["milestone_id"] for item in accepted["canonical_refs"]] == ["story_direction"]
-        assert premise in accepted["identity_candidate"]["core_answer"]
+        assert accepted["identity_candidate"]["core_answer"] == premise
         assert not (tmp_path / "story_identity.yaml").exists()
 
 

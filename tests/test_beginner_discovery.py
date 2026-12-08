@@ -96,8 +96,8 @@ def test_deterministic_discovery_preserves_the_supplied_premise_in_each_directio
     from auteur.beginner.discovery import DeterministicDiscoveryRecommender
 
     premise = (
-        "Before the winter ferry launches, Lysa must discover how the harbor wind "
-        "chart was altered and who changed it."
+        "Before the winter ferry launches, Lysa must discover who altered the harbor "
+        "wind chart; keep the culprit, chart mechanism, and ending open."
     )
     analysis = DeterministicArchitectureAnalyzer().analyze(
         premise=premise,
@@ -110,11 +110,10 @@ def test_deterministic_discovery_preserves_the_supplied_premise_in_each_directio
     )
 
     assert len(result.directions) >= 2
-    assert all(premise in direction.summary for direction in result.directions)
-    assert all(
-        premise in direction.identity_candidate.core_answer
-        for direction in result.directions
-    )
+    assert all(direction.summary.startswith(premise) for direction in result.directions)
+    assert all("\n\nPossible focus: " in direction.summary for direction in result.directions)
+    assert len({direction.summary for direction in result.directions}) == len(result.directions)
+    assert all(direction.identity_candidate.core_answer == premise for direction in result.directions)
     proposed_actions = {
         direction.identity_candidate.central_engine.want
         for direction in result.directions
