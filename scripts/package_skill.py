@@ -8,6 +8,8 @@ from zipfile import ZIP_DEFLATED
 
 import yaml
 
+# Vendored MIT resource: ThorStarlord/astrofinancial-sensemaking at 624a37b0c1d1b8a36c90220b2136da2f37713bab.
+# Update the core deliberately with its license and tests; keep source selection local.
 from portable_skill_archive import write_verified_zip
 
 
