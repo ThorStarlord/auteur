@@ -3385,8 +3385,13 @@ def book_apply_review(store: CanvasStore, book_number: int, request_sha256: str)
             source_items = current.get("source_items", [])
             accepted_direction = current.get("accepted_book_direction")
         else:
-            source_items = packet.get("author_source", {}).get("book_source", current.get("source_items", []))
-            accepted_direction = packet.get("author_source", {}).get("accepted_book_direction")
+            author_source = packet.get("author_source") or {}
+            source_items = author_source.get("book_source", current.get("source_items", []))
+            accepted_direction = (
+                packet.get("accepted_book_direction")
+                or author_source.get("accepted_book_direction")
+                or current.get("accepted_book_direction")
+            )
         changed_ids = [entry["id"] for entry in review["changes"]["changed"]]
         _atomic_json_write(base / "current.json", {
             "book_number": book_number,

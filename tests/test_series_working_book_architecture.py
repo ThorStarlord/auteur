@@ -358,6 +358,43 @@ def test_book_develop_uses_verified_accepted_direction_without_duplicate_canvas_
     assert resumed["packet"]["accepted_book_direction"]["freshness"] == "current"
 
 
+def test_targeted_revision_preserves_accepted_book_direction_for_fresh_resume(tmp_path):
+    store = make_store(tmp_path, book_source=False)
+    service, _ = accepted_book1_history(tmp_path)
+    accepted = accept_book2_direction(service)
+
+    initial_status = book_prepare(store, 2)
+    accepted_direction = json.loads(initial_status["request"]["user"])["author_source"]["accepted_book_direction"]
+    candidate = book_artifact()
+    candidate["function"]["refs"][1]["id"] = accepted_direction["source_item_id"]
+    initial = book_complete(store, 2, respond(initial_status, candidate))
+
+    revision_status = book_prepare(
+        store, 2, instruction="Clarify the Book's pressure without changing its accepted direction.",
+        targets=("fn-question",),
+        expect=wba.RevisionExpectation(
+            baseline_request_sha256=initial["request_sha256"],
+            pending_request_sha256=None,
+            pending_reviewed=False,
+            current_only=True,
+        ),
+    )
+    revised_candidate = copy.deepcopy(candidate)
+    revised_candidate["function"].pop("provenance")
+    revised_candidate["function"]["attribution"] = "agent_proposed"
+    revised_candidate["function"]["epistemic_status"] = "asserted"
+    revised_candidate["function"]["pressure"] = "The council's reading rule risks confusing evidence with attribution."
+    completed = book_complete(store, 2, respond(revision_status, revised_candidate))
+    applied = book_apply_review(store, 2, completed["review"]["request_sha256"])
+
+    assert applied["result"] == "applied"
+    record = json.loads((store.directory / "architecture" / "books" / "2" / "current.json").read_text())
+    assert record["accepted_book_direction"] == accepted_direction
+    resumed = book_resume(store, 2)
+    assert resumed["packet"]["accepted_book_direction"]["freshness"] == "current"
+    assert record["accepted_book_direction"]["artifact_id"] == accepted.artifact_id
+
+
 def test_changing_accepted_book_direction_after_prepare_refuses_candidate(tmp_path):
     store = make_store(tmp_path)
     service, _ = accepted_book1_history(tmp_path)
