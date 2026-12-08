@@ -245,12 +245,20 @@ def test_chapter_plan_reuses_prior_freshness_within_single_operation(
 
     real_build = chapter_planning.build_contextual_chapter_plan
     calls: dict[int, int] = {}
+    real_status = ArtifactStore.status
+    direct_status_calls = 0
 
     def count_context_builds(project_root: Path, chapter_index: int, **kwargs: object):
         calls[chapter_index] = calls.get(chapter_index, 0) + 1
         return real_build(project_root, chapter_index, **kwargs)
 
+    def count_status(store: ArtifactStore, path: Path, artifact_type: str):
+        nonlocal direct_status_calls
+        direct_status_calls += 1
+        return real_status(store, path, artifact_type)
+
     monkeypatch.setattr(chapter_planning, "build_contextual_chapter_plan", count_context_builds)
+    monkeypatch.setattr(ArtifactStore, "status", count_status)
 
     prepared = chapter_planning.prepare_chapter_plan(
         root,
@@ -260,6 +268,7 @@ def test_chapter_plan_reuses_prior_freshness_within_single_operation(
 
     assert prepared.request_path.is_file()
     assert calls == {2: 1, 3: 1, 4: 1}
+    assert direct_status_calls == 0
 
 
 def test_chapter_plan_response_is_stale_after_accepted_prior_pov_changes(tmp_path: Path) -> None:

@@ -268,6 +268,39 @@ def test_duplicate_artifact_ids_are_invalid(tmp_path: Path) -> None:
     assert store.status(identity, "story_identity").health == "invalid"
 
 
+def test_status_many_scans_project_once_and_matches_individual_status(
+    tmp_path: Path,
+    monkeypatch,
+) -> None:
+    store, identity, blueprint, _, _ = make_pilot(tmp_path)
+    original_rglob = Path.rglob
+    scans = 0
+
+    def count_project_yaml_scans(path: Path, pattern: str):
+        nonlocal scans
+        if path == store.project and pattern == "*.yaml":
+            scans += 1
+        return original_rglob(path, pattern)
+
+    monkeypatch.setattr(Path, "rglob", count_project_yaml_scans)
+    statuses = store.status_many(
+        [(identity, "story_identity"), (blueprint, "blueprint")]
+    )
+
+    assert scans == 1
+    assert statuses[identity].health == store.status(identity, "story_identity").health
+    assert statuses[blueprint].freshness == store.status(blueprint, "blueprint").freshness
+
+
+def test_status_many_rechecks_duplicate_ids_on_each_call(tmp_path: Path) -> None:
+    store, identity, _, _, _ = make_pilot(tmp_path)
+
+    assert store.status_many([(identity, "story_identity")])[identity].health == "valid"
+    write_yaml(identity.parent / "duplicate.yaml", {"id": "story_identity"})
+
+    assert store.status_many([(identity, "story_identity")])[identity].health == "invalid"
+
+
 def test_projection_metadata_and_emotional_core_projection(tmp_path: Path) -> None:
     store, identity, blueprint, _, _ = make_pilot(tmp_path)
     store.accept(identity, "story_identity")

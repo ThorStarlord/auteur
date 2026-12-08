@@ -112,6 +112,40 @@ def test_acceptance_preserves_versions_and_staleness_is_dependency_specific(tmp_
     assert any(item["scene_id"] == "scene_07_01" for item in status["stale_reasons"])
 
 
+def test_chapter_expression_status_many_batches_artifact_checks_and_preserves_staleness(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    project, scenes, _ = make_project(tmp_path)
+    store = ChapterExpressionStore(project)
+    assembly = store.compose("07")
+    store.accept(assembly.artifact_id)
+
+    real_status_many = ArtifactStore.status_many
+    calls = 0
+
+    def count_status_many(artifact_store, artifacts):
+        nonlocal calls
+        calls += 1
+        return real_status_many(artifact_store, artifacts)
+
+    monkeypatch.setattr(ArtifactStore, "status_many", count_status_many)
+    fresh = store.status_many([assembly.artifact_id])[assembly.artifact_id]
+    assert calls == 1
+    assert fresh["lifecycle"] == Lifecycle.ACCEPTED.value
+    assert fresh["health"] == "valid"
+    assert fresh["freshness"] == "fresh"
+
+    scenes[0].write_text(
+        scenes[0].read_text(encoding="utf-8").replace("outcome for scene_07_01", "changed outcome"),
+        encoding="utf-8",
+    )
+    stale = store.status_many([assembly.artifact_id])[assembly.artifact_id]
+    assert calls == 2
+    assert stale["freshness"] == "stale"
+    assert any(item["scene_id"] == "scene_07_01" for item in stale["stale_reasons"])
+
+
 def test_clean_export_removes_markers_but_internal_manuscript_keeps_them(tmp_path: Path) -> None:
     project, _, _ = make_project(tmp_path)
     store = ChapterExpressionStore(project)
