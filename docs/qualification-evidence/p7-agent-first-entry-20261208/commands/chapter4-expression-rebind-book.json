@@ -1,0 +1,120 @@
+{
+  "chapter_index": 4,
+  "original_final_sha256": "62c64913a198ce570aac673aa46094855f0fd438d6be4f5b57bd8423a2e67c6f",
+  "chapter_rebind": {
+    "receipt_path": ".auteur/beginner/chapter_generation/chapter-04/p7-chapter-4-scene-rebind.receipt.json",
+    "request_id": "chapter-04-p7-chapter-4-scene-rebind:ef4a81d9cc299884",
+    "request_sha256": "ef4a81d9cc2998847d6c129038982b60b978ec8ccb612928e41ec666f45ebf9d",
+    "source_fingerprint": "ca7904d3368f0ab192d427bba48c1a3ba40ee3007a6cb0a25dfe233236c8619c",
+    "draft_version": 3,
+    "candidate_sha256": "62c64913a198ce570aac673aa46094855f0fd438d6be4f5b57bd8423a2e67c6f",
+    "final_bytes_unchanged": true,
+    "acceptance_receipt": {
+      "authority_result": {
+        "accepted": true,
+        "reconciled_from_authority": true
+      },
+      "candidate": "draft_v3.md",
+      "candidate_sha256": "62c64913a198ce570aac673aa46094855f0fd438d6be4f5b57bd8423a2e67c6f",
+      "chapter_index": 4,
+      "command_id": "p7-accept-chapter-4-scene-rebind",
+      "status": "complete"
+    },
+    "review": {
+      "accepted": true,
+      "stale": false,
+      "review_stale": false,
+      "production_status": "accepted",
+      "review_error": "review artifact missing for draft_v3"
+    }
+  },
+  "scene_expressions": [
+    {
+      "scene_file_id": "chapter-04-current-observation",
+      "candidate_id": "chapter-04-current-observation:prose_v001",
+      "content_hash": "sha256:f70028e9dd60f592af309cc91651feb9a84847f4dc54e00632a44f0b3606f1e3",
+      "source_scene_hash": "sha256:2a31ad6e1550ff0dc78ec33b4f9afa806b9158e20e0bb0de7faa501d7c8e3658",
+      "lifecycle": "accepted",
+      "accepted_by": "simulated-author",
+      "accepted_revision": 1,
+      "status": {
+        "candidate_id": "chapter-04-current-observation:prose_v001",
+        "health": "valid",
+        "freshness": "fresh",
+        "lifecycle": "accepted",
+        "review_state": "none",
+        "review_required": false,
+        "findings": [],
+        "recommended_actions": [
+          "accept the candidate",
+          "reject the candidate"
+        ]
+      }
+    },
+    {
+      "scene_file_id": "chapter-04-recording-limits",
+      "candidate_id": "chapter-04-recording-limits:prose_v001",
+      "content_hash": "sha256:80180dad709ed5a80fb41427d4817f35f204bd4f33ae25b589c4b9ce6f1e6c2d",
+      "source_scene_hash": "sha256:9d1eb395b3060be40fa570bc4f0f4a30e599b96fe2ef22e5b9a9dd36038512ab",
+      "lifecycle": "accepted",
+      "accepted_by": "simulated-author",
+      "accepted_revision": 1,
+      "status": {
+        "candidate_id": "chapter-04-recording-limits:prose_v001",
+        "health": "valid",
+        "freshness": "fresh",
+        "lifecycle": "accepted",
+        "review_state": "none",
+        "review_required": false,
+        "findings": [],
+        "recommended_actions": [
+          "accept the candidate",
+          "reject the candidate"
+        ]
+      }
+    }
+  ],
+  "chapter_expression": {
+    "artifact_id": "chapter_04:expression_v001",
+    "content_hash": "sha256:0bf6f673b70c07661dacd107b809e6b0d78163bd7c24329676133651e77a1328",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "accepted",
+    "accepted_by": "simulated-author",
+    "accepted_revision": 1,
+    "export_path": "chapters/04/expression/chapter_v001.md",
+    "export_sha256": "99904ca51d5e8c65f0050d0013b4e86310674d2f88f7e1ecbba519cb4c0841ec"
+  },
+  "book_expression": {
+    "book_expression_id": "book_01:expression_v004",
+    "chapter_ids": [
+      "chapter_01",
+      "chapter_02",
+      "chapter_03",
+      "chapter_04"
+    ],
+    "freshness": "fresh",
+    "lifecycle": "proposed",
+    "accepted": false,
+    "export_path": "docs/qualification-evidence/p7-agent-first-entry-20261208/export/four-chapter-working-book-v004.md",
+    "export_sha256": "90acd85c57101169f194e09c5c71efae5529222c8cd6156583f20166d14adba4",
+    "word_count": 13191
+  },
+  "review_attempts": [
+    {
+      "command_id": "p7-chapter-4-scene-01",
+      "result": "candidate not accepted",
+      "reason": "Layer 3 knowledge validation found two outcome.knowledge_added facts absent verbatim from exit_state.knowledge; a corrected candidate was prepared and accepted."
+    },
+    {
+      "command_id": "p7-chapter-4-scene-01-v1",
+      "result": "response rejected by Pydantic",
+      "reason": "knowledge entries must be KnowledgeFact objects; corrected candidate used schema objects."
+    },
+    {
+      "command_id": "p7-chapter-4-scene-02",
+      "result": "response rejected by Pydantic",
+      "reason": "turn.type must be discovery, reversal, decision, revelation, or complication; corrected response used revelation."
+    }
+  ]
+}

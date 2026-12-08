@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "command_id": "p7-chapter-3-draft",
+  "chapter_index": 3,
+  "candidate_id": "chapter-03-p7-chapter-3-draft",
+  "source_fingerprint": "c3b4d75987bd6ed0f6c5a673ccec1f1b6f945a0c5dd3d9506368bc435061a0c9",
+  "request_id": "chapter-03-p7-chapter-3-draft:f88721ef7ff9c262",
+  "request_sha256": "f88721ef7ff9c262db090e6ddec9ca7ef62b97cb9867f4929970e8dd0759141b",
+  "selected_expression_refs": [
+    "chapters/02/final.md"
+  ],
+  "artistic_goal": "Keep the dated earlier record distinct from the current chart. Let the discrepancy guide a next comparison without resolving why the chart changed or whether either crossing is safe.",
+  "draft_version": 1,
+  "candidate_sha256": "27b9a84dd5687d5ce8b5e96f0c966d746da1460cd5f92735a06147db0633de74",
+  "response_sha256": "2f53a2d9eab2564672f195b7741eac04773617e7d2771eb1a9f8ec2805873f42",
+  "response_file": "p7-chapter-3-draft.response.json",
+  "provider": "host-agent/current-authoring-session/host-authored-working-draft",
+  "elapsed_seconds": null
+}

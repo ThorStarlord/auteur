@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "workspace-p7-vision",
+  "chapter_index": 3,
+  "scene_id": "scene_03_02",
+  "command_id": "p7-ch3-comparison-request-scene",
+  "request_id": "scene_03_02-p7-ch3-comparison-request-scene:8c4ded85f245c77a",
+  "request_sha256": "8c4ded85f245c77a41da1a94d0e9f7810bad6977b41e0bdb7cee699705c3771b",
+  "outline_sha256": "sha256:a29db7fc193b6d62d109da74b1666f5e2fb0824f2b29bae381e7d97852b4106d",
+  "chapter_sha256": "a20820ee9590ccc1b7981ace4ce6c740bbef4ee9d87235858bffa869711faf77",
+  "excerpt_sha256": "d2924a07ec5e1b09eed534490a2d7861a927c7211a643db3aa9f92e8f2efaa0a",
+  "source_excerpt": "The workroom was warmer. The harbor master moved the chart away from the lamp so its surface would not curl. Iri placed her notebook beside it and read the two entries aloud. The older record belonged to a time before the revision. The chart belonged to a time after it. The update note was not in the ledger.\n\n\"If the chart was corrected, the different windows may no longer apply,\" he said.\n\n\"Or the chart may have copied something incorrectly.\"\n\n\"Or the revision may have had a reason we have not found.\"\n\n\"Yes.\"\n\nThe three sentences did not cancel one another. Iri wrote them in the margin as possibilities, not findings. Beside them she added a fourth line: a current observation is needed before either record can be used as a safety claim.\n\nThe harbor master rested both hands on the table. \"The families will hear that there are two records. They will ask why one says one thing and the chart another.\"\n\n\"We can tell them what each record says and when it was made.\"\n\n\"That leaves them with the same question.\"\n\n\"It leaves the question where it belongs.\"\n\nHe looked toward the closed door. On the other side, the town was still waiting for a decision. \"If I ask for a current observation, it will cost time.\"\n\n\"If we do not ask, we will not know whether either entry describes today.\"\n\n\"You want the observation before the launch?\"\n\nIri almost answered yes. The word arrived with the comfort of a clean instruction. She let it wait. The harbor master had the route to choose, the crew to consider, and a time he could not move. Her job was to say what the record could support, not to take his decision from him.\n\n\"I want one if there is time to get it safely,\" she said. \"I cannot tell you that it will settle the choice.\"\n\nHe nodded, but did not write anything. \"I will see what can be observed from the station.\"\n\n\"And I will ask the keeper for the update sheet.\"\n\n\"If there is one.\"\n\n\"If there is one.\"\n\nIri turned her notebook so he could read the two columns. The dates were clear. The windows were different. The reason for the later chart was not. She left space below the missing update note for whatever evidence came next.\n\nThe harbor master picked up the chart but not the ledger. He would ask whether a current observation was possible at the station. Iri would request the missing update note. Neither could promise the other what they would find.\n\nFor the first time, the gap between the records felt like a place they could work in. It was not an explanation, and it was not safe ground. But it had a date, a source, and a missing update note they could ask for by name.\n",
+  "request_file": "p7-ch3-comparison-request-scene.request.json",
+  "response_file": "p7-ch3-comparison-request-scene.response.json",
+  "candidate_file": "p7-ch3-comparison-request-scene.candidate.yaml",
+  "response_sha256": "6cd28262f5321b054b834db6ae3b33588f5a2d5ced10aa24b20cfce9447d9ce6",
+  "candidate_sha256": "9ed79788aecadb13fb80c6e3b4524e30a5d9e18c90b096efec124341804b05d8",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:7f3739c28f02de745ff2cefeb3fc7884be054880a8bb7f0a626012420c0522b2",
+  "accepted_revision": 1
+}

@@ -1,21 +1,22 @@
 {
   "title": "P7 agent-first Architecture through a fresh three-Chapter working Book proposal",
-  "captured_at": "2026-12-08",
+  "captured_at": "2026-12-08T23:03:58Z",
   "repository": {
     "root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206",
     "git_common_dir": "H:/GithubRepositories/auteur/.git",
     "branch": "codex/series-book7-20261206",
-    "source_commit": "a34e2bdd36bcd6b09fa33267ec8e93f4dd7698ae",
+    "source_commit": "b84b63fe7d4315b415d11f691830cdee63589dd5",
     "integrated_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
     "pr": 703,
-    "pr_state": "open_draft"
+    "pr_state": "open_draft",
+    "local_code_head": "b84b63fe7d4315b415d11f691830cdee63589dd5"
   },
   "execution": {
     "python": "C:\\Python314\\python.exe",
     "imported_source": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
     "disposable_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
     "workspace_id": "workspace-p7-vision",
-    "project_snapshot": "project/ retains the two-Chapter snapshot; project-chapter3/ captures the current accepted three-Chapter project; *.lock excluded."
+    "project_snapshot": "project-chapter4/ is the post-Chapter-4 state (257 non-lock files); project-chapter3/ remains the prior checkpoint. Snapshot manifest: commands/project-chapter4-snapshot.json."
   },
   "journey": {
     "entry": "one Story Vision, no manual graph construction required",
@@ -66,26 +67,27 @@
       }
     },
     "book_expression": {
-      "id": "book_01:expression_v003",
+      "id": "book_01:expression_v004",
       "lifecycle": "proposed",
       "authority": "derived",
       "freshness": "fresh",
       "chapters": [
         "chapter_01",
         "chapter_02",
-        "chapter_03"
+        "chapter_03",
+        "chapter_04"
       ],
-      "export": "export/three-chapter-working-book-v003.md",
-      "export_sha256": "db6f57d03c8f307262d4bb6cd932061e558f7366e576978ec9e554aacf88a54c",
-      "export_word_count": 9948,
+      "export": "export/four-chapter-working-book-v004.md",
+      "export_sha256": "90acd85c57101169f194e09c5c71efae5529222c8cd6156583f20166d14adba4",
+      "export_word_count": 13191,
       "accepted": false,
       "completed": false
     },
     "authorial_limits": [
-      "The working horizon is a novel with 25 planned Chapters; this three-Chapter continuation is not a completed Book.",
-      "The chart cause, chart mechanics, culprit, and skiff outcome remain open.",
+      "The working horizon is a novel with 25 planned Chapters; this four-Chapter continuation is not a completed Book.",
+      "The chart cause, chart mechanics, safe crossing window, culprit, and skiff outcome remain open.",
       "No Story Identity or Blueprint mutation was made; Chapter, Scene, and Book lifecycle changes used their existing owners.",
-      "The Book proposal remains derived and unaccepted; no Book completion or publication occurred."
+      "Book v004 is derived and proposed; no Book acceptance, completion, or publication occurred."
     ],
     "chapter_03": {
       "plan_lifecycle": "accepted",
@@ -141,27 +143,99 @@
         "content_hash": "sha256:7fbfcfef92481d32d819fb30df4ebbf671053adda4da86c9408d08aa5379d449"
       },
       "review_limit": "Draft metadata is fresh and accepted; no formal critic artifact exists for draft_v4."
+    },
+    "chapter_04": {
+      "plan_lifecycle": "accepted",
+      "plan_freshness": "fresh",
+      "plan_request_sha256": "65c05b81b1a3bc1abe4bf26b0f277ec040011a3d2b4d264a9512367556e57ace",
+      "plan_content_hash": "sha256:c87745766527e4be442d2ddc2dde0c12b1d1cdd38defd10008b589db3b6c995e",
+      "draft_version": 3,
+      "prose_lifecycle": "accepted",
+      "prose_sha256": "62c64913a198ce570aac673aa46094855f0fd438d6be4f5b57bd8423a2e67c6f",
+      "prose_rebound_byte_identical": true,
+      "scene_realizations": [
+        {
+          "scene_id": "scene_04_01",
+          "source_scene_id": "chapter-04-current-observation",
+          "status": "accepted",
+          "scene_status": "ready",
+          "health": "valid",
+          "freshness": "fresh",
+          "command_id": "p7-chapter-4-scene-01-v2",
+          "request_id": "scene_04_01-p7-chapter-4-scene-01-v2:bc96458ce55d202b",
+          "request_sha256": "bc96458ce55d202b0666f6696c20e140199e6b6efe7621c77b70bddd136fcb04",
+          "response_sha256": "0e3f1a2cd55b6b274717656bcc99202060d9bae371825b903a4c76136a7d9058",
+          "candidate_sha256": "330534c02340adbf48384513f6d092b2c935251df2f013cfd83e29c9dd840da6",
+          "accepted_content_hash": "sha256:2a31ad6e1550ff0dc78ec33b4f9afa806b9158e20e0bb0de7faa501d7c8e3658",
+          "scene_expression": {
+            "candidate_id": "chapter-04-current-observation:prose_v001",
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh",
+            "content_hash": "sha256:f70028e9dd60f592af309cc91651feb9a84847f4dc54e00632a44f0b3606f1e3"
+          }
+        },
+        {
+          "scene_id": "scene_04_02",
+          "source_scene_id": "chapter-04-recording-limits",
+          "status": "accepted",
+          "scene_status": "ready",
+          "health": "valid",
+          "freshness": "fresh",
+          "command_id": "p7-chapter-4-scene-02",
+          "request_id": "scene_04_02-p7-chapter-4-scene-02:c398324f0a64d30e",
+          "request_sha256": "c398324f0a64d30eb69d507f9c102afa862c6ff48a8ac74f743c8902f80cfbb5",
+          "response_sha256": "bf98716ae464b2c352bcb906a9ea58d7670acf302a90d115c1bbec1c1d69a004",
+          "candidate_sha256": "1f3610ef41be5151241bd29edb4d14ff899a76cfd7b8b7613eb33edea27ec49c",
+          "accepted_content_hash": "sha256:9d1eb395b3060be40fa570bc4f0f4a30e599b96fe2ef22e5b9a9dd36038512ab",
+          "scene_expression": {
+            "candidate_id": "chapter-04-recording-limits:prose_v001",
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh",
+            "content_hash": "sha256:80180dad709ed5a80fb41427d4817f35f204bd4f33ae25b589c4b9ce6f1e6c2d"
+          }
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_04:expression_v001",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "health": "valid",
+        "content_hash": "sha256:0bf6f673b70c07661dacd107b809e6b0d78163bd7c24329676133651e77a1328"
+      },
+      "review_limit": "Draft v3 has no formal critic artifact."
+    },
+    "chapter_04_projection_route": {
+      "observed_gap": "After accepting Chapter 4 plan and prose, served Scene Realization GET required an explicit Chapter Structure projection helper.",
+      "repair_commit": "b84b63fe7d4315b415d11f691830cdee63589dd5",
+      "repair": "Added POST /api/beginner/workspaces/<workspace>/chapters/<n>/scene-realization/project; the Studio calls it before reading later-Chapter Scene state. It only creates unaccepted derived Scene drafts from a current accepted plan.",
+      "evidence": "tests/test_beginner_scene_realization_handoff.py::test_served_scene_realization_handoff_supports_accepted_chapter_n"
     }
   },
   "fresh_process_recovery": {
-    "processes": 3,
+    "processes": 4,
+    "cli_processes": 3,
     "all_exit_codes_zero": true,
+    "source_commit": "b84b63fe7d4315b415d11f691830cdee63589dd5",
     "current_stage": "reasoning",
-    "accepted_chapters": 3,
+    "accepted_chapters": 4,
     "planned_chapters": 25,
-    "accepted_scenes": 5,
-    "proposed_book": "book_01:expression_v003",
+    "accepted_scenes": 7,
+    "proposed_book": "book_01:expression_v004",
     "book_freshness": "fresh",
+    "structure_errors": 0,
+    "structure_warnings": 4,
     "workflow_blockers": [],
     "workflow_errors": [],
     "next_action": {
-      "label": "Continue with Chapter 4",
-      "command": "auteur plan render blueprint.yaml 4",
+      "label": "Continue with Chapter 5",
+      "command": "auteur plan render blueprint.yaml 5",
       "authority": "read_only",
       "auto_executable": false
     },
     "warning": "Project schema v0 is older than v1; no migration was applied.",
-    "evidence": "commands/fresh-process-product-recovery-chapter3.json"
+    "evidence": "commands/fresh-process-product-recovery-chapter4.json"
   },
   "validation": {
     "source_commit": "a34e2bdd36bcd6b09fa33267ec8e93f4dd7698ae",
@@ -179,7 +253,29 @@
     "ruff": "passed",
     "node_check": "passed",
     "git_diff_check": "passed with CRLF normalization warning",
-    "environment_note": "Pytest exited 0, then Windows emitted a PermissionError while deleting its shared pytest-current temp pointer."
+    "environment_note": "Pytest exited 0, then Windows emitted a PermissionError while deleting its shared pytest-current temp pointer.",
+    "latest_studio_projection_fix": {
+      "source_commit": "b84b63fe7d4315b415d11f691830cdee63589dd5",
+      "scene_realization_module": {
+        "collected": 7,
+        "passed": 7,
+        "skipped": 0,
+        "failed": 0,
+        "errors": 0
+      },
+      "chapter_planning_module": {
+        "collected": 16,
+        "passed": 15,
+        "skipped": 1,
+        "failed": 0,
+        "errors": 0
+      },
+      "ruff": "passed",
+      "node_syntax": "passed",
+      "git_diff_check": "passed with CRLF normalization warning",
+      "environment_note": "Both pytest processes exited 0; Windows emitted the shared pytest-current cleanup PermissionError afterward.",
+      "test_scope": "L1 focused modules, including the served Chromium Chapter-N route; no L3/full regression or release qualification."
+    }
   },
   "obligations_advanced": [
     "C1",
@@ -192,14 +288,15 @@
   ],
   "claim_ceiling": [
     "Candidate-branch implementation only; PR #703 is not merged.",
-    "This journey supports an integrated two-Chapter continuation slice; it does not complete the 25-Chapter working horizon or establish C7/M4, M6, human usability, independent creative effectiveness, full L3 regression, or release qualification.",
+    "This disposable journey has four of 25 planned Chapters, seven accepted Scene Realizations, and a fresh proposed but unaccepted Book v004; it does not establish Book completion or C7/M4.",
+    "C1-C12/M6 are not jointly reconciled. Human usability, independent creative effectiveness, full L3 regression, and release qualification are not established.",
     "Project schema version 0 is older than v1; no migration was applied."
   ],
-  "next_responsibility": "Resume from the fresh-process workflow action Continue with Chapter 3; preserve author-owned Story Identity and Blueprint, and keep the central mystery and crossing outcome open until an explicit author decision.",
+  "next_responsibility": "Continue from the fresh-process workflow action Continue with Chapter 5; preserve the accepted Story Identity and Blueprint and keep the chart cause, safe crossing window, culprit, and skiff outcome open.",
   "implementation": {
-    "change": "Chapter-N Scene Realization now follows the current accepted Chapter plan through the live route; freshness compares current plans and Scenes while excluding the Chapter?s own acceptance event/final from its draft upstream fingerprint.",
-    "regression": "The first Chapter acceptance no longer makes its own accepted draft stale; a prior-Chapter Story Bible event still stales a later draft.",
-    "code_commit": "a34e2bdd36bcd6b09fa33267ec8e93f4dd7698ae",
+    "change": "Chapter-N Scene Realization uses current accepted Chapter plans and prose; the Studio now explicitly projects unaccepted Scene drafts before loading later-Chapter Scene state. Chapter draft freshness excludes the Chapter?s own acceptance event/final while retaining prior-Chapter evidence.",
+    "regression": "First Chapter acceptance no longer stales its own draft; prior-Chapter Bible events still stale a later draft; served Chromium creates a Chapter-N projection without a manual helper call.",
+    "code_commit": "b84b63fe7d4315b415d11f691830cdee63589dd5",
     "files": [
       "src/auteur/beginner/post_draft.py",
       "tests/test_beginner_post_draft.py",
@@ -211,16 +308,12 @@
     ]
   },
   "snapshot": {
-    "path": "project-chapter3/",
-    "files": 199,
-    "lock_files": 0,
-    "key_artifact_hashes": {
-      "story_identity.yaml": "b5e2747be072af53de707942d7eb805ec14954e24b95de3d2564e35fd6040f65",
-      "blueprint.yaml": "894d07746fc7e4ba1bb0ae1b7d4b526efc773e133fee7cb02eeb556a5c3ea26a",
-      "chapters/03/outline.yaml": "e941bb6b14f14b68f26e1c6e689a88795d808435fe5ad8c18c4895d469df1543",
-      "chapters/03/final.md": "a20820ee9590ccc1b7981ace4ce6c740bbef4ee9d87235858bffa869711faf77",
-      "chapters/03/expression/accepted.yaml": "f2185e53275021d6ffb036ae33f4c79017da8bafce1795cc464147186f4b193f",
-      "book/expression/book_v003.yaml": "e73db5dd1857fb3e48ac41299de61fd8a8cafaa0b14cd6aed7fcdbfceeecb0ac"
-    }
+    "path": "project-chapter4/",
+    "files": 257,
+    "lock_files_excluded": 25,
+    "manifest": "commands/project-chapter4-snapshot.json",
+    "manifest_sha256": "edaa2b1e5d31d28e6b1aaaacecb9360ca11ea0ff27499118924af0064172a5c5",
+    "byte_identical_non_lock_files": true,
+    "prior_snapshot": "project-chapter3/ (199 files; retained)"
   }
 }

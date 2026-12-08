@@ -1,0 +1,39 @@
+candidate_id: chapter-02-town-account:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: chapter-02-town-account
+  revision: 1
+  content_hash: sha256:1be35da50255e8cdc6c026149f34c4683bca59fea5c68a87093d8fd8e7daeac4
+  path: chapters\02\scenes\chapter-02-town-account.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f
+generated_at: '2026-12-08T21:13:00.964417+00:00'
+accepted_at: '2026-12-08T21:13:01.098773+00:00'
+accepted_by: author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null
