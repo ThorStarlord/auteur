@@ -98,3 +98,39 @@ def test_abandonment_and_resolved_without_link_are_distinct():
     resolved, = review_setup_payoffs(plan(link=None))
     assert codes(resolved) == {"SETUP_RESOLVED_NO_PAYOFF_ID"}
     assert resolved.eligible_payoff_ids == ("payoff",)
+
+
+def test_both_consumers_expose_same_declared_link_problem():
+    from auteur.reasoning.setup_payoff import run_setup_payoff
+    from auteur.series.continuity_validators import SetupPayoffValidator
+    from auteur.series.models import SeriesIdentity
+
+    path = Path(__file__).parent / "fixtures/studio_series_context/series_identity.yaml"
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    data["narrative_setups"][0]["payoff_id"] = "missing-ledger"
+    before = deepcopy(data)
+    typed = SeriesIdentity.model_validate(data)
+    typed_before = typed.model_dump(mode="json")
+    diagnostics = SetupPayoffValidator().validate(typed)
+    findings = run_setup_payoff(series=data)
+    diag = next(d for d in diagnostics if d.id == "SETUP_PAYOFF_LINK_MISSING")
+    finding = next(f for f in findings if f["rule"] == "setup_payoff.setup_payoff_link_missing")
+    assert diag.severity == "WARNING"
+    assert "payoff_ledger_read_aloud" in diag.explanation
+    assert finding["evidence"]["eligible_payoff_ids"] == ["payoff_ledger_read_aloud"]
+    assert finding["evidence"]["candidate_books"] == [1, 2, 3]
+    assert data == before and typed.model_dump(mode="json") == typed_before
+
+
+def test_validator_legacy_compile_gate_is_not_strengthened():
+    from auteur.reasoning.setup_payoff import run_setup_payoff
+    from auteur.series.continuity_validators import SetupPayoffValidator
+    from auteur.series.models import SeriesIdentity
+
+    path = Path(__file__).parent / "fixtures/studio_series_context/series_identity.yaml"
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    assert SetupPayoffValidator().validate(SeriesIdentity.model_validate(data)) == []
+    assert [f["rule"] for f in run_setup_payoff(series=data)] == ["setup_payoff.unresolved"]
+    data["narrative_setups"][0]["payoff_id"] = None
+    diagnostics = SetupPayoffValidator().validate(SeriesIdentity.model_validate(data))
+    assert [(d.id, d.severity) for d in diagnostics] == [("SETUP_RESOLVED_NO_PAYOFF_ID", "ERROR")]
