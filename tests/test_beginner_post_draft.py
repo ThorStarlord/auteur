@@ -4,13 +4,16 @@ from pathlib import Path
 
 import pytest
 
+from auteur.blueprint import StoryBlueprint
 from auteur.beginner.post_draft import (
     ChapterProductionStatus,
     accept_latest_chapter,
+    chapter_review_upstream_fingerprint,
     prepare_creative_divergence_resolution,
     prepare_revision_handoff,
     project_draft_review,
 )
+from auteur.project import Project
 
 
 def _chapter(root: Path, index: int = 1) -> Path:
@@ -107,6 +110,52 @@ def test_acceptance_delegates_once_and_reconciles_replay(tmp_path: Path) -> None
     assert first.reconciled is False
     assert replay.reconciled is True
     assert calls == [1]
+
+
+def test_first_acceptance_keeps_accepted_draft_fresh_after_bible_event(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    blueprint_path = Path(__file__).resolve().parents[1] / "examples" / "sample_blueprint.yaml"
+    project = Project.init(root, StoryBlueprint.from_yaml(blueprint_path))
+    prose = "The watchkeeper records what the chart proves and what remains open."
+    draft = project.write_draft(1, 1, prose)
+    draft.with_suffix(".meta.json").write_text(
+        json.dumps({
+            "chapter_index": 1,
+            "draft_version": 1,
+            "candidate_sha256": hashlib.sha256(draft.read_bytes()).hexdigest(),
+            "upstream_fingerprint": chapter_review_upstream_fingerprint(root, 1),
+        }),
+        encoding="utf-8",
+    )
+
+    accept_latest_chapter(root, 1, command_id="keep-first-draft")
+
+    review = project_draft_review(root, 1)
+    metadata = json.loads(draft.with_suffix(".meta.json").read_text(encoding="utf-8"))
+    assert review.accepted is True
+    assert review.stale is False
+    assert metadata["upstream_fingerprint"] == chapter_review_upstream_fingerprint(root, 1)
+
+
+def test_prior_chapter_bible_event_stales_current_draft(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    blueprint_path = Path(__file__).resolve().parents[1] / "examples" / "sample_blueprint.yaml"
+    project = Project.init(root, StoryBlueprint.from_yaml(blueprint_path))
+    draft = project.write_draft(2, 1, "The record remains unresolved.")
+    draft.with_suffix(".meta.json").write_text(
+        json.dumps({
+            "chapter_index": 2,
+            "draft_version": 1,
+            "candidate_sha256": hashlib.sha256(draft.read_bytes()).hexdigest(),
+            "upstream_fingerprint": chapter_review_upstream_fingerprint(root, 2),
+        }),
+        encoding="utf-8",
+    )
+
+    project.bible.record_event(1, "The earlier chapter adds accepted story context.")
+    project.bible.save()
+
+    assert project_draft_review(root, 2).stale is True
 
 
 def test_acceptance_reconciles_owner_crash_without_replaying_authority(tmp_path: Path) -> None:

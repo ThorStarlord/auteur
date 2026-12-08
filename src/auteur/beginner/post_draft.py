@@ -96,8 +96,35 @@ def chapter_review_upstream_fingerprint(project_root: Path, chapter_index: int) 
         project_root / "story_identity.yaml",
         project_root / "blueprint.yaml",
         project_root / "outline.yaml",
-        project_root / "bible.json",
     ]
+    bible_path = project_root / "bible.json"
+    if bible_path.is_file():
+        try:
+            bible = json.loads(bible_path.read_text(encoding="utf-8"))
+            if isinstance(bible, dict):
+                # Acceptance records the current Chapter in the Story Bible.
+                # That is an effect of accepting this draft, not an upstream
+                # change that should immediately stale it.
+                events = bible.get("events")
+                if isinstance(events, list):
+                    bible["events"] = [
+                        event
+                        for event in events
+                        if not isinstance(event, dict)
+                        or not isinstance(event.get("chapter_index"), int)
+                        or event["chapter_index"] < chapter_index
+                    ]
+                tension = bible.get("realized_tension")
+                if isinstance(tension, list):
+                    bible["realized_tension"] = tension[: max(chapter_index - 1, 0)]
+                digest.update(bible_path.relative_to(project_root).as_posix().encode())
+                digest.update(json.dumps(bible, indent=2, ensure_ascii=False).encode())
+            else:
+                digest.update(bible_path.relative_to(project_root).as_posix().encode())
+                digest.update(bible_path.read_bytes())
+        except (OSError, json.JSONDecodeError):
+            digest.update(bible_path.relative_to(project_root).as_posix().encode())
+            digest.update(bible_path.read_bytes())
     chapter_root = project_root / "chapters"
     if chapter_root.is_dir():
         for directory in chapter_root.iterdir():
@@ -107,7 +134,9 @@ def chapter_review_upstream_fingerprint(project_root: Path, chapter_index: int) 
                 continue
             if not directory.is_dir() or index > chapter_index:
                 continue
-            paths.extend((directory / "outline.yaml", directory / "final.md"))
+            paths.append(directory / "outline.yaml")
+            if index < chapter_index:
+                paths.append(directory / "final.md")
             paths.extend(directory.glob("scene*.yaml"))
             paths.extend((directory / "scenes").glob("*.yaml"))
     for path in sorted(paths):
