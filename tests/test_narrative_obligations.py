@@ -90,6 +90,7 @@ def test_attribute_records_match_mappings_and_actual_plan_horizon():
     actual, = review_setup_payoffs(attributes)
     assert expected == actual
     assert actual.candidate_books == (3,)
+    assert actual.planned_through_book == 3
 
 
 def test_abandonment_and_resolved_without_link_are_distinct():
@@ -134,3 +135,14 @@ def test_validator_legacy_compile_gate_is_not_strengthened():
     data["narrative_setups"][0]["payoff_id"] = None
     diagnostics = SetupPayoffValidator().validate(SeriesIdentity.model_validate(data))
     assert [(d.id, d.severity) for d in diagnostics] == [("SETUP_RESOLVED_NO_PAYOFF_ID", "ERROR")]
+
+
+def test_reasoning_scope_uses_book_coordinate_not_count():
+    from auteur.reasoning.setup_payoff import run_setup_payoff
+
+    data = plan(link=None, status="unresolved")
+    data["book_plans"] = [{"book_number": 1}, {"book_number": 3}]
+    finding, = run_setup_payoff(series=data)
+    assert finding["evidence"]["available_books"] == 2
+    assert finding["evidence"]["planned_through_book"] == 3
+    assert finding["evidence"]["candidate_books"] == [3]
