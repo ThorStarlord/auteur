@@ -32,6 +32,7 @@ class NarrativeObligation:
     status: str
     introduced_book: int
     deadline: int
+    planned_through_book: int
     payoff_id: str | None
     linked_payoff_book: int | None
     candidate_books: tuple[int, ...]
@@ -44,6 +45,7 @@ class NarrativeObligation:
             "setup_index": self.setup_index,
             "introduced_book": self.introduced_book,
             "expected_payoff_by_book": self.deadline,
+            "planned_through_book": self.planned_through_book,
             "payoff_id": self.payoff_id,
             "linked_payoff_book": self.linked_payoff_book,
             "candidate_books": list(self.candidate_books),
@@ -108,7 +110,7 @@ def review_setup_payoffs(series: Any) -> tuple[NarrativeObligation, ...]:
                     if linked_book > deadline:
                         problems.append(("SETUP_PAYOFF_AFTER_DEADLINE", f"Payoff '{link}' is in Book {linked_book}, after the declared deadline of Book {deadline}."))
         results.append(NarrativeObligation(
-            index, sid, status, introduced, deadline, link, linked_book,
+            index, sid, status, introduced, deadline, max(books, default=0), link, linked_book,
             window, tuple(sorted(candidates)), tuple(problems),
         ))
     return tuple(results)
