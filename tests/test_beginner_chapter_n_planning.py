@@ -9,6 +9,7 @@ import yaml
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 
+import auteur.beginner.chapter_planning as chapter_planning
 from auteur.beginner.chapter_generation import (
     complete_chapter_generation,
     main as chapter_generation_main,
@@ -209,6 +210,56 @@ def test_generic_protagonist_arc_recognizes_accepted_named_pov_milestone(
     assert "touched in chapter 1" in request.user.lower()
     assert "preserve the authored blueprint label and percentage" in request.user.lower()
     assert "does not rename the blueprint or identify the culprit" in request.user.lower()
+
+
+def test_chapter_plan_reuses_prior_freshness_within_single_operation(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    root = tmp_path / "project"
+    _project(root)
+
+    for chapter_index in (2, 3):
+        command_id = f"accepted-chapter-{chapter_index}-plan"
+        prepared = prepare_chapter_plan(root, chapter_index, command_id=command_id)
+        request = load_host_agent_request(prepared.request_path)
+        outline = yaml.safe_load(_chapter_two_plan())
+        outline["chapter_index"] = chapter_index
+        for scene_index, scene in enumerate(outline["scenes"], start=1):
+            scene["scene_id"] = f"scene-{chapter_index:02d}-{scene_index:02d}"
+        proposed = complete_chapter_plan(
+            root,
+            chapter_index,
+            command_id=command_id,
+            response_payload=build_host_agent_response(
+                request,
+                yaml.safe_dump(outline, sort_keys=False),
+            ).model_dump(),
+        )
+        accept_chapter_plan(
+            root,
+            chapter_index,
+            candidate_id=proposed.candidate_id,
+            command_id=f"accept-chapter-{chapter_index}-plan",
+        )
+
+    real_build = chapter_planning.build_contextual_chapter_plan
+    calls: dict[int, int] = {}
+
+    def count_context_builds(project_root: Path, chapter_index: int, **kwargs: object):
+        calls[chapter_index] = calls.get(chapter_index, 0) + 1
+        return real_build(project_root, chapter_index, **kwargs)
+
+    monkeypatch.setattr(chapter_planning, "build_contextual_chapter_plan", count_context_builds)
+
+    prepared = chapter_planning.prepare_chapter_plan(
+        root,
+        4,
+        command_id="chapter-4-context-cache",
+    )
+
+    assert prepared.request_path.is_file()
+    assert calls == {2: 1, 3: 1, 4: 1}
 
 
 def test_chapter_plan_response_is_stale_after_accepted_prior_pov_changes(tmp_path: Path) -> None:

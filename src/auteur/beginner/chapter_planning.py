@@ -120,7 +120,14 @@ def _fingerprint(system: str, user: str) -> str:
     ).hexdigest()
 
 
-def _accepted_prior_pov_context(root: Path, chapter_index: int) -> list[dict[str, Any]]:
+def _accepted_prior_pov_context(
+    root: Path,
+    chapter_index: int,
+    *,
+    plan_cache: dict[int, tuple[str, str, str, dict[str, Any]]] | None = None,
+) -> list[dict[str, Any]]:
+    if plan_cache is None:
+        plan_cache = {}
     accepted_povs: list[dict[str, Any]] = []
     store = ArtifactStore(root)
     for prior_index in range(1, chapter_index):
@@ -143,7 +150,11 @@ def _accepted_prior_pov_context(root: Path, chapter_index: int) -> list[dict[str
             isinstance(provenance, dict)
             and provenance.get("kind") == "accepted_prior_chapter_context"
         ):
-            _, _, source_fingerprint, _ = _current_plan(root, prior_index)
+            _, _, source_fingerprint, _ = _current_plan(
+                root,
+                prior_index,
+                _plan_cache=plan_cache,
+            )
             if provenance.get("source_fingerprint") != source_fingerprint:
                 continue
         names = list(
@@ -321,7 +332,18 @@ def _read_json(path: Path) -> dict[str, Any]:
     return value
 
 
-def _current_plan(root: Path, chapter_index: int) -> tuple[str, str, str, dict[str, Any]]:
+def _current_plan(
+    root: Path,
+    chapter_index: int,
+    *,
+    _plan_cache: dict[int, tuple[str, str, str, dict[str, Any]]] | None = None,
+) -> tuple[str, str, str, dict[str, Any]]:
+    if _plan_cache is None:
+        _plan_cache = {}
+    cached = _plan_cache.get(chapter_index)
+    if cached is not None:
+        return cached
+
     _chapter_outline_path(root, chapter_index)
     project = Project.load(root)
     result = PipelineRunner(project.blueprint).plan_chapter(chapter_index, project=project)
@@ -332,7 +354,11 @@ def _current_plan(root: Path, chapter_index: int) -> tuple[str, str, str, dict[s
     prior_refs = context.get("evidence_index", {}).get("accepted_chapter_refs", [])
     if not prior_refs:
         raise ValueError(f"Chapter {chapter_index} needs an accepted earlier Chapter before continuation planning")
-    accepted_prior_pov_context = _accepted_prior_pov_context(root, chapter_index)
+    accepted_prior_pov_context = _accepted_prior_pov_context(
+        root,
+        chapter_index,
+        plan_cache=_plan_cache,
+    )
     arc_crosswalk = _accepted_protagonist_arc_crosswalk(
         project.blueprint,
         result.call,
@@ -387,7 +413,9 @@ def _current_plan(root: Path, chapter_index: int) -> tuple[str, str, str, dict[s
             sort_keys=True,
         )
     )
-    return system, user, _fingerprint(system, source_user), context
+    result = system, user, _fingerprint(system, source_user), context
+    _plan_cache[chapter_index] = result
+    return result
 
 
 def _outline_state(
