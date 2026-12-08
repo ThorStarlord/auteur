@@ -1,0 +1,94 @@
+{
+  "evidence_type": "disposable_book9_realization_book_acceptance_and_local_markdown_export",
+  "recorded_at": "2026-12-08",
+  "source_identity": {
+    "repository": "ThorStarlord/auteur",
+    "branch": "codex/series-book7-20261206",
+    "head": "67c77416bafd255852f0cb148c712767f863cc24",
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "python": "3.14.3",
+    "import_path": "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206/src/auteur/__init__.py",
+    "execution": "Chapter, Scene, Expression and local export owners ran with PYTHONPATH pinned to this worktree. Fresh status and workflow re-entry ran in new processes against the retained copy."
+  },
+  "project": {
+    "retained_copy": "docs/qualification-evidence/p6-book9-review-20261208/book9-integrated-book-20261208/project",
+    "copied_from": "C:/Users/Admin/AppData/Local/Temp/auteur-book9-project-20261208/book9-project",
+    "original_modified": false,
+    "retained_snapshot_files": 93,
+    "retained_snapshot_bytes": 443936,
+    "accepted_title": "The Missing Cue",
+    "genre": "mystery",
+    "medium": "short_story",
+    "planned_chapters": 1,
+    "accepted_chapters": 1,
+    "accepted_scenes": 5
+  },
+  "construction": {
+    "chapter_outline": "Accepted through the current owner; five scene IDs were aligned to canonical internal IDs without changing authored scene meaning or order.",
+    "original_outline": "book9-original-accepted-chapter-outline.yaml",
+    "chapter_final": "project/chapters/01/final.md",
+    "chapter_final_sha256": "04e22258532dd39a3726e7ff5896f0379c90d898d80f1c0cb719cfec9a4e0f72",
+    "scene_sources": "Five exact contiguous excerpts from the accepted Chapter final were retained under project/.auteur/host-inputs/book9-scenes.",
+    "scene_realizations": "Five accepted, valid, fresh Scene Realizations; each later Scene enters from the preceding accepted exit state, and the sequence records follows-scene temporal relations.",
+    "scene_expressions": "Five accepted Scene Expressions generated from the exact accepted prose; current owner snapshots are under project/chapters/01/scenes.",
+    "chapter_expression": "chapter_01:expression_v001 accepted, fresh, and sourced from the five current Scene Expressions.",
+    "book_expression": "book_01:expression_v001 accepted by delegated-simulated-author at 2026-12-08T16:40:54.423343+00:00; sourced from the accepted Chapter Expression.",
+    "book_reconciliation_and_acceptance": {
+      "inspection_id": "inspection_20261208173505775490",
+      "routing_id": "routing_inspection_2",
+      "routing_result": "zero Chapter routes, proposals, or unresolved items",
+      "plan_id": "book_application_set_f6ed616645d0011d",
+      "publication_id": "book_publication_f6ed616645d0011d",
+      "recomposition_id": "book_recomposition_book_publication_f6ed616645d0011d",
+      "recomposition_content_sha256": "d41f12349c47a7fa10681c69cb5f02c4d3e75c4484aba088c8986828e8280239",
+      "comparison_id": "book_comparison_bc27d3356a38a7e02dcf1a31cd438591",
+      "comparison_exact_match": true,
+      "residual_counts": {"exact_match": 3, "book_owned": 0, "chapter_owned": 0, "structural": 0, "marker": 0, "unresolved": 0},
+      "accepted_expression": "book_01:accepted_v002",
+      "accepted_revision": 2,
+      "accepted_content_sha256": "1646fa147218c2d33a4fb8ce5f1ec8497526cc14090ed39eac46b43f0663c2e4",
+      "acceptance_id": "book_acceptance_b5136ea8157a1f2a04738050197d6c44",
+      "completion_id": "book_completion_624b671b5368a6c8d7e26f9c17d5b833",
+      "completion_at": "2026-12-08T17:37:37.410679+00:00",
+      "reason": "The exact internal marked manuscript was reconciled with zero residuals; no prose or Story Identity changed."
+    }
+  },
+  "exports_and_reconciliation": {
+    "local_markdown_export": {
+      "path": "project/exports/The-Missing-Cue.md",
+      "bytes": 24244,
+      "sha256": "110ac49246f50602fe68046ed91a7523ea3068d0036a486576f721b73508ec92"
+    },
+    "book_expression_markdown": {
+      "path": "project/book/expression/book_v001.md",
+      "bytes": 24348,
+      "sha256": "b4ee73eb870cbf02519e1b5500d27b86c7379881ab1da526246fe9ff0a766446"
+    },
+    "reconciliation_inspection": "project/book/expression/reconciliation/inspections/inspection_20261208164220417732.yaml",
+    "inspection_result": "unresolved markerless manuscript; no ownership markers were present, so the external manuscript could not be mapped back to accepted Book content",
+    "book_acceptance_or_completion": true,
+    "book_acceptance_scope": "Internal marked manuscript reconciled and accepted as Book v002, then completion recorded. The earlier clean export remains a separate markerless unresolved external manuscript.",
+    "html_or_epub": false,
+    "external_publication": false
+  },
+  "fresh_process_reentry": {
+    "status_command_exit": 0,
+    "workflow_status_command_exit": 0,
+    "workflow_next_command_exit": 0,
+    "status_gathered_at": "2026-12-08T17:38:17.839120+00:00",
+    "current_stage": "publishing",
+    "reconciliation_status": "completed",
+    "accepted_book": "book_01:accepted_v002",
+    "completion_id": "book_completion_624b671b5368a6c8d7e26f9c17d5b833",
+    "workflow_status": "Current stage: publishing; no errors or blockers",
+    "workflow_next": "Export accepted Book locally (not executed)",
+    "outputs": ["status-after-book-acceptance.json", "workflow-status-after-book-acceptance.json", "workflow-next-after-book-acceptance.json"]
+  },
+  "relationship_to_series_evidence": {
+    "prior_book8_and_book9_working_revision": "../repaired-run/journey.json",
+    "prior_record": "The served Series Working Book owner applied a reviewed Book 9 revision carrying an accepted Book 8 evidence-before-attribution fact into a different relationship context; fresh Working Book resume reported accepted Series history and Book Direction current.",
+    "current_integration": "The exact accepted Book v002 pointer is now imported into a retained disposable Series project through the current Book 9 identity candidate and accepted as a source-bound Series outcome. See ../book9-series-integration-20261208/journey.json.",
+    "integration_limit": "The earlier Working Book revision and this Book project remain separate owners/projects. Their Series connection is established by exact Book Direction/Identity provenance, the Book acceptance pointer, the Series import receipt, and accepted outcome; it is not one canonical Book/Series project."
+  },
+  "claim_ceiling": "This records a one-Chapter Book 9 with five accepted Scene/Scene Expression transitions, an accepted Chapter Expression, Book v002 acceptance after exact zero-residual internal reconciliation, Book completion, and fresh-process recovery. The earlier clean Markdown export remains markerless unresolved and no HTML/EPUB export was made after Book v002. The linked Series integration advances C9 evidence but does not establish a multi-Chapter Book 9, joint C1-C12/M6, full human usability, independent creative effectiveness, L3 regression, or release qualification."
+}

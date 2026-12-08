@@ -3872,6 +3872,27 @@
           return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series-context",
             {cache: "no-store"}).then(apiJson);
         },
+        // Completed Book continuation is explicit and routed through the Series import/proposal/acceptance owners.
+        seriesLifecycle: {
+          importBookSource: function(bookNumber, bookProject){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/source", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify({book_project:bookProject||null})}).then(apiJson);
+          },
+          proposeOutcome: function(bookNumber, outcome){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/outcome", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify(outcome)}).then(apiJson);
+          },
+          acceptOutcome: function(candidateId){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/outcomes/" +
+              encodeURIComponent(candidateId) + "/accept", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify({})}).then(apiJson);
+          }
+        },
         // The working Architecture's open questions as its owner records them (read-only, from the same canvas).
         getArchitectureQuestions: function(){
           if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));

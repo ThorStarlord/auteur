@@ -1,0 +1,71 @@
+artifact_id: chapter_01:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: replaced
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_01
+  revision: 2
+  content_hash: sha256:875052a8f9f7b549f5e474e4e03bbeb65e62b360068d16b0c94435cbe74ff251
+source_scenes:
+- scene_id: scene_01_01
+  expression_candidate_id: scene_01_01:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:1494c0e4ec01e8a5299f63112b638bd599b40c48bd1c0e555e7c5da49faf7537
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:6043ecd763ec5013be6242f2f16d6c98e3df2fd5190e44c57a5c2cd06cfb8377
+  freshness: fresh
+  review_state: none
+- scene_id: scene_01_02
+  expression_candidate_id: scene_01_02:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:bcde20d665647c5e34200a2f34d131810cbe555b072971da7541adfb07815732
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:71287ce9d223c8f4dc344c40c3489e9e78e4dc83d9ec2711dd35b337b9cf329f
+  freshness: fresh
+  review_state: none
+- scene_id: scene_01_03
+  expression_candidate_id: scene_01_03:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:12af06fcd2b5e887db16f0e3bb684e07d26e11f022a99f60a048b9a573a0e5f3
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:586188be48f5f818a6be7da99719609fa1a10aecc1b2d56a2dca29fdea66ad98
+  freshness: fresh
+  review_state: none
+- scene_id: scene_01_04
+  expression_candidate_id: scene_01_04:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:e47b34cceafd9e03b2d2f8f9fe16233fa457630222ca33d7d1dfdf623d592b23
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:7ba44495b97aef456d682694f53db512b2dbd1b193164245296c7fd536780ef0
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- scene_01_01
+- scene_01_02
+- scene_01_03
+- scene_01_04
+section_map:
+- section_id: scene_01_01
+  kind: scene
+  expression_revision: 1
+- section_id: scene_01_02
+  kind: scene
+  expression_revision: 1
+- section_id: scene_01_03
+  kind: scene
+  expression_revision: 1
+- section_id: scene_01_04
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:57273fb8ad6e0f9db717e5d981e981d502cda4064b24fb3614800c79140d2302
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-07T05:23:55.482771+00:00'
+accepted_by: simulated-author/auteur-session

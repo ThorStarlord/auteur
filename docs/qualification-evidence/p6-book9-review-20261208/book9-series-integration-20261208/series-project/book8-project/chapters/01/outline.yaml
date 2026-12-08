@@ -1,0 +1,164 @@
+scope: chapter
+chapter_index: 1
+chapter_summary: Inez begins with a one-cycle mismatch between a washer's display
+  and the resident wash sign-up. She tests the machine's visible Tub Clean indicator
+  against a dated maintenance notice, then helps Nessa label what the counter measures
+  without naming or monitoring residents. Ren remains a neighbor, not a recurring
+  verifier.
+scenes:
+- scene_id: scene_01_01
+  pov_character: Inez Vale
+  location: Shared laundry room
+  summary: Inez notices the washer total is one above the resident wash sign-up. A
+    vague suspicion of an unlogged wash surfaces, but she asks what the two records
+    count before asking who acted. Nessa worries that a public note could turn the
+    mismatch into a judgment about neighbors.
+  key_events:
+  - Inez compares the displayed machine total with the resident wash sign-up.
+  - The sign-up counts resident loads while the washer total counts completed programs.
+  - Inez keeps the question on the unit of each count rather than on a person's identity.
+  character_state_changes:
+  - character: Inez Vale
+    field: count_interpretation
+    before: A one-cycle difference could be taken as an unrecorded resident wash.
+    after: The records may measure different things; the machine's program count needs
+      checking.
+  arc_advancements:
+  - character: Inez Vale
+    milestone_touched: Compare the washer's program display with the resident wash
+      sign-up while keeping their different units visible.
+    delta_pct: 25
+  - character: Nessa Flores
+    milestone_touched: Notice that a machine total can be mistaken for a count of
+      residents' washes.
+    delta_pct: 25
+  estimated_tension: 5
+  emotional_tone: Curiosity shading into suspicion without accusation.
+- scene_id: scene_01_02
+  pov_character: Inez Vale
+  location: Washer control panel and maintenance notice
+  summary: Inez and Ren compare the panel's visible TUB CLEAN indicator with the dated
+    maintenance notice. The scheduled cleaning program falls inside the counter's
+    interval and explains the extra machine cycle; neither record identifies a resident
+    wash.
+  key_events:
+  - The washer's control panel displays TUB CLEAN during its scheduled maintenance
+    program.
+  - A dated notice records the scheduled cleaning cycle within the interval represented
+    by the machine total.
+  - The two records account for the count without a resident list, name, camera, or
+    new sign-in.
+  character_state_changes:
+  - character: Inez Vale
+    field: evidence_basis
+    before: The extra cycle could fit more than one explanation.
+    after: The machine's own maintenance cycle accounts for the extra program.
+  arc_advancements:
+  - character: Inez Vale
+    milestone_touched: Match the visible Tub Clean indicator to the dated maintenance
+      notice.
+    delta_pct: 25
+  - character: Ren Ito
+    milestone_touched: Recognize that the Tub Clean indicator and dated maintenance
+      notice carry the explanation.
+    delta_pct: 25
+  estimated_tension: 6
+  emotional_tone: Testing and recognition.
+- scene_id: scene_01_03
+  pov_character: Inez Vale
+  location: Laundry room notice board
+  summary: Nessa drafts a concise label that says the display counts machine programs,
+    including tub-clean, while the sign-up records resident washes. Inez checks that
+    the words explain the discrepancy without making private use public; the exact
+    line is a one-time notice, not a new coordination duty.
+  key_events:
+  - 'Nessa proposes the wording: ''Washer total counts machine programs, including
+    tub-clean. The sign-up counts resident washes.'''
+  - Inez and Nessa remove any wording that could imply a person-count or invite residents
+    to identify themselves.
+  - Nessa posts the bounded explanation without taking responsibility for future verification.
+  character_state_changes:
+  - character: Nessa Flores
+    field: notice_scope
+    before: A vague mismatch note could invite a people-shaped interpretation.
+    after: The posted label names the machine unit and leaves individual use private.
+  arc_advancements:
+  - character: Inez Vale
+    milestone_touched: Treat that match as an explanation for one machine cycle without
+      claiming it identifies every resident wash.
+    delta_pct: 25
+  - character: Nessa Flores
+    milestone_touched: Draft public wording that distinguishes a scheduled maintenance
+      cycle from resident use.
+    delta_pct: 25
+  - character: Nessa Flores
+    milestone_touched: Keep names, private reasons, and a continuing coordinator role
+      out of the notice.
+    delta_pct: 25
+  - character: Ren Ito
+    milestone_touched: Leave the machine record to answer the bounded question without
+      becoming its recurring verifier.
+    delta_pct: 25
+  estimated_tension: 4
+  emotional_tone: Recognition and earned trust.
+- scene_id: scene_01_04
+  pov_character: Inez Vale
+  location: Shared laundry room
+  summary: With the notice in place, Inez sees the counter as useful machine information
+    rather than a proxy for residents. Ren's one-date help ends with the evidence
+    already on the wall; Nessa returns to her own laundry. Their brief, ordinary exchange
+    leaves the shared room easier to use.
+  key_events:
+  - Inez states that the test explained one program, not every resident's choices.
+  - Ren leaves without accepting a standing verification task.
+  - Nessa returns to her wash, and Inez lets the posted unit carry the explanation.
+  character_state_changes:
+  - character: Inez Vale
+    field: inference_habit
+    before: The mismatch invited an inference about who acted.
+    after: Inez asks what a count measures before inferring who acted.
+  arc_advancements:
+  - character: Inez Vale
+    milestone_touched: Support a short notice that names machine cycles, not residents,
+      and leaves private use private.
+    delta_pct: 25
+  - character: Nessa Flores
+    milestone_touched: Post the clear machine-cycle label and leave the shared practice
+      resident-controlled.
+    delta_pct: 25
+  - character: Ren Ito
+    milestone_touched: Support the clear notice and keep future shared use outside
+      a standing personal check.
+    delta_pct: 25
+  estimated_tension: 3
+  emotional_tone: Tenderness after the answer.
+arc_pushes:
+- Inez moves from noticing a discrepancy to testing the scope of a count before inferring
+  a person.
+- Nessa makes the notice useful without acquiring a permanent coordinator role.
+- Ren's help stays bounded to the question already asked.
+contract_compliance:
+- rule: The washer display counts machine programs, not residents.
+  how_honored: The dated maintenance notice and visible Tub Clean marker account for
+    the extra machine program; no resident is identified.
+- rule: Keep private use private and do not create a people-count.
+  how_honored: The notice compares units of measure and collects no names or reasons.
+- rule: Do not repeat Book 7's rain-basin seep mystery.
+  how_honored: This Book uses the washer's scheduled maintenance cycle and counter,
+    not a water-level test or physical seep.
+- rule: Do not give Nessa or Ren a standing personal duty.
+  how_honored: Nessa posts one explanation and Ren's one-date help ends with it.
+expected_elements_touched:
+- machine-cycle discrepancy
+- visible Tub Clean indicator
+- dated maintenance notice
+- resident-controlled privacy
+- Inez's changed inference habit
+forbidden_tropes_avoided:
+- unsupported culprit reveal
+- resident surveillance or sign-in requirement
+- repeat of Book 7's rain-basin seep mystery
+thematic_reinforcement: Curiosity becomes care when a shared count names its unit
+  before anyone infers who acted; machine evidence can clarify its purpose without
+  turning private use into public evidence.
+conflict_report: null

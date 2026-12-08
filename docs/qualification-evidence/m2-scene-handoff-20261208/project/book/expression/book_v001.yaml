@@ -1,0 +1,22 @@
+book_expression_id: book_01:expression_v001
+book_id: book_01
+revision: 1
+authority: derived
+lifecycle: replaced
+freshness: fresh
+chapters: &id001
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:83a72a7fc45506917b4624fd79581ed199429e962221dba0564d51df61c9cc8a
+  position: 1
+book_owned_content:
+  title: The unraveling case
+  separator: '---'
+transformation:
+  id: expression.compose_book
+  version: 1
+dependencies: *id001
+created_at: '2026-12-08T13:34:45.023964+00:00'
+accepted_by: delegated-simulated-author
+accepted_at: '2026-12-08T13:37:18.752622+00:00'

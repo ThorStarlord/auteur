@@ -1,0 +1,177 @@
+id: scene_01_05
+chapter_id: chapter_01
+status: ready
+narrative_position: 5
+story_time: after the reading, outside the theatre
+temporal_relation:
+  follows_scene: scene_01_04
+  parallel_with: []
+pov_character_id: inez_vale
+participants:
+- inez_vale
+- nessa
+goal:
+  actor_id: inez_vale
+  objective: Ask Nessa directly whether she is considering a job move and tell her
+    what the friendship means to Inez.
+  rationale: From the accepted Chapter outline and exact corresponding passage of
+    final.md.
+opposition:
+  source_id: external
+  pressure: Inez must not infer Nessa?s plans or make affection into pressure to stay.
+  rationale: Keeps the mystery and relationship stakes within the accepted Book 9
+    Identity.
+turn:
+  type: decision
+  event: Nessa says an interview is pending and she has not decided whether she will
+    move.
+  impact: Inez gets the answer Nessa chooses to share and leaves the decision hers.
+decision:
+  actor_id: inez_vale
+  choice: Say she values the friendship, then agree to one specific dinner.
+  rationale: The decision follows what the source-bound evidence establishes.
+outcome:
+  result: partial
+  knowledge_added:
+  - Nessa is considering a job move and has an interview but has not decided.
+  - Inez and Nessa value seeing one another.
+  - They choose one dinner with no recurring obligation.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - Nessa?s career decision remains open; one dinner is planned.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The current script for the reading is R3.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The reader spoke a line absent from the R3 script.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The prompt sheet carries a penciled R2 mark while the current script says
+      R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The director, reader and stage manager had access to the prompt book.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The marked page layout matches the earlier R2 version, not R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: A dated archive reference points to the rehearsal copy.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The line was cut for R3 at the performer?s request while the pause remained.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The performer?s identity and private reason are not recorded or needed.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The stage manager carried the R2 sheet forward after R3 arrived.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The stage manager believed the prompt pages had been updated with R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The corrected cue retains the pause and omits the cut line.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The staged reading resumes.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional:
+    relief:
+      state: earned
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The current script for the reading is R3.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The reader spoke a line absent from the R3 script.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The prompt sheet carries a penciled R2 mark while the current script says
+      R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The director, reader and stage manager had access to the prompt book.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The marked page layout matches the earlier R2 version, not R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: A dated archive reference points to the rehearsal copy.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The line was cut for R3 at the performer?s request while the pause remained.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The performer?s identity and private reason are not recorded or needed.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The stage manager carried the R2 sheet forward after R3 arrived.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The stage manager believed the prompt pages had been updated with R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The corrected cue retains the pause and omits the cut line.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The staged reading resumes.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: Nessa is considering a job move and has an interview but has not decided.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: Inez and Nessa value seeing one another.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: They choose one dinner with no recurring obligation.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional:
+    tenderness:
+      state: reciprocal with uncertainty
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered:
+- Inez asks directly rather than inferring intent
+notes: Working Layer-3 realization from accepted Cartographer scene 5; exact contiguous
+  excerpt from chapters/01/final.md is in .auteur/host-inputs/book9-scenes/scene_01_05.md;
+  chapter sha256:04e22258532dd39a3726e7ff5896f0379c90d898d80f1c0cb719cfec9a4e0f72;
+  excerpt sha256:94dd5d948bdbfced023f44ca8039135efe63daa91dccab8808de7ec74665677b.
+  Performer identity/reason and Nessa?s decision remain author-controlled.
+tags: []

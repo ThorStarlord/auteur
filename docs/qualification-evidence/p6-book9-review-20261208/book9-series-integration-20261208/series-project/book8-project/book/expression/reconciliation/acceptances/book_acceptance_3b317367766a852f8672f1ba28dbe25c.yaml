@@ -1,0 +1,26 @@
+artifact_type: book_reconciliation_acceptance
+acceptance_id: book_acceptance_3b317367766a852f8672f1ba28dbe25c
+authority: decision
+lifecycle: decided
+source_comparison_id: book_comparison_01cc358d66b546404871dbf914ff7b66
+source_recomposition_id: book_recomposition_book_publication_eeb3707c3ee11344
+accepted_book_expression_id: book_01:accepted_v002
+accepted_book_revision: 2
+previous_book_expression_id: book_01:expression_v001
+previous_book_revision: 1
+accepted_chapter_sources:
+- chapter_id: chapter_01
+  pointer_id: chapter_01:expression_v001
+  revision: 1
+accepted_book_owned_sources: []
+reason: Accept the exact-match recomposition of the current accepted Chapter and Book
+  into the Book-owned manuscript.
+accepted_at: '2026-12-07T05:27:13.143461+00:00'
+pointer_transition:
+  previous_pointer_id: null
+  current_pointer_id: accepted_book_pointer_94103ac4016a97ea
+  previous_pointer_target: 1
+  current_pointer_target: 2
+transformation:
+  id: expression.accept_recomposed_book
+  version: 1

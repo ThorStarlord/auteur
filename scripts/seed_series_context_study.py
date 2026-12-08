@@ -96,7 +96,7 @@ def remove_node(store: CanvasStore, node_id: str) -> None:
     apply_architecture_review(store, sha)
 
 
-def seed_sparse(project: Path) -> None:
+def seed_sparse(project: Path, *, accepted_outcome: bool = False) -> None:
     service = SeriesVerticalSliceService(project)
     load = lambda name: yaml.safe_load((SPARSE / name).read_text(encoding="utf-8"))  # noqa: E731
     series = SeriesDirection.model_validate(load("series_direction.yaml"))
@@ -105,6 +105,27 @@ def seed_sparse(project: Path) -> None:
                                     rationale="Representative sparse Series planning fixture.")
     book = service.propose_book_direction(BookDirection.model_validate(load("book_1_direction.yaml")))
     service.accept_book_direction(book.proposal_id, accepted_by="author (study seed)")
+    if accepted_outcome:
+        metadata = service.load_book_direction_metadata(1)
+        assert metadata is not None
+        outcome = RealizationCandidate(
+            candidate_id="studio-browser-book-1-outcome",
+            book_number=1,
+            summary="A resident chooses a bounded interval.",
+            transitions=[StateTransition(
+                transition_id="resident-choice",
+                subject="resident",
+                attribute="access interval",
+                before=None,
+                after="one week, chosen by the resident",
+                explanation="The resident makes the current choice privately.",
+            )],
+            source_refs=[ArtifactRef(artifact_id=metadata.artifact_id, revision=metadata.revision)],
+        )
+        service.accept_realization(
+            service.propose_realization(outcome).candidate_id,
+            accepted_by="author (study seed)",
+        )
     # The author later revises the Series Direction; Book 1 stays accepted against revision 1.
     revised = series.model_copy(update={
         "pressure": series.pressure + " Each erased witness also erases a family's claim to its own history."})

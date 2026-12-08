@@ -1,0 +1,122 @@
+{
+  "evidence_type": "disposable_book9_to_series_integration_and_book10_context_journey",
+  "recorded_at": "2026-12-08",
+  "source_identity": {
+    "repository": "ThorStarlord/auteur",
+    "branch": "codex/series-book7-20261206",
+    "head": "67c77416bafd255852f0cb148c712767f863cc24",
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "remote_main_at_reentry": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "remote_branch_at_reentry": "67c77416bafd255852f0cb148c712767f863cc24",
+    "python": "3.14.3",
+    "console_entry_point": "C:/Users/Admin/AppData/Roaming/Python/Python314/Scripts/auteur.exe",
+    "package_import": "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206/src/auteur/__init__.py"
+  },
+  "disposable_projects": {
+    "book_project": {
+      "path": "../book9-integrated-book-20261208/project",
+      "copied_from": "C:/Users/Admin/AppData/Local/Temp/auteur-book9-project-20261208/book9-project",
+      "original_modified": false,
+      "retained_files_excluding_lock_tmp": 93,
+      "retained_bytes_excluding_lock_tmp": 443936,
+      "accepted_book_expression": "book_01:accepted_v002",
+      "book_revision": 2,
+      "book_content_sha256": "1646fa147218c2d33a4fb8ce5f1ec8497526cc14090ed39eac46b43f0663c2e4",
+      "acceptance_id": "book_acceptance_b5136ea8157a1f2a04738050197d6c44",
+      "completion_id": "book_completion_624b671b5368a6c8d7e26f9c17d5b833",
+      "chapter_count": 1,
+      "accepted_scene_realizations": 5,
+      "local_html_epub": false,
+      "external_publication": false
+    },
+    "series_project": {
+      "path": "series-project",
+      "copied_from": "C:/Users/Admin/AppData/Local/Temp/auteur-book9-review-repaired-20261208",
+      "original_modified": false,
+      "retained_files_excluding_lock_tmp": 368,
+      "retained_bytes_excluding_lock_tmp": 4796585
+    }
+  },
+  "book9_book_acceptance": {
+    "source_reconciliation": {
+      "inspection_id": "inspection_20261208173505775490",
+      "route_status": "routed with zero Chapter routes, proposals, or unresolved items",
+      "plan_id": "book_application_set_f6ed616645d0011d",
+      "publication_id": "book_publication_f6ed616645d0011d",
+      "recomposition_id": "book_recomposition_book_publication_f6ed616645d0011d",
+      "recomposition_sha256": "d41f12349c47a7fa10681c69cb5f02c4d3e75c4484aba088c8986828e8280239",
+      "comparison_id": "book_comparison_bc27d3356a38a7e02dcf1a31cd438591",
+      "exact_match": true,
+      "residual_counts": {"exact_match": 3, "book_owned": 0, "chapter_owned": 0, "structural": 0, "marker": 0, "unresolved": 0}
+    },
+    "acceptance": {
+      "accepted_expression": "book_01:accepted_v002",
+      "revision": 2,
+      "content_sha256": "1646fa147218c2d33a4fb8ce5f1ec8497526cc14090ed39eac46b43f0663c2e4",
+      "acceptance_id": "book_acceptance_b5136ea8157a1f2a04738050197d6c44",
+      "completion_id": "book_completion_624b671b5368a6c8d7e26f9c17d5b833",
+      "completed_at": "2026-12-08T17:37:37.410679+00:00",
+      "decision": "Explicit simulated-author acceptance through the Book owner; no prose or Story Identity changed."
+    },
+    "export_limit": "The earlier clean Markdown export remains a markerless unresolved external manuscript from its prior inspection. The Book v002 acceptance/completion reconciled the internal marked manuscript. No new export, HTML, or EPUB was produced after v002."
+  },
+  "series_book9_integration": {
+    "identity_candidate": {
+      "path": "book9-identity-candidate.yaml",
+      "authority": "noncanonical candidate",
+      "candidate_sha256": "b4840ae6cbafb98581d98306e8166bdb8c6837804d4910492d8f9e670efd36a8",
+      "accepted_book_identity_sha256": "b4840ae6cbafb98581d98306e8166bdb8c6837804d4910492d8f9e670efd36a8",
+      "source_book_direction": {"artifact_id": "book-9-direction", "revision": 1, "content_sha256": "08f8f43c8a72c7f7203d42f66b5e82eef48bc01112adb84af5a6a22a20e181ff"},
+      "source_series_direction": {"artifact_id": "series-direction", "revision": 1, "content_sha256": "7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483"},
+      "exact_identity_match": true
+    },
+    "book_expression_import": {
+      "command_result": "success",
+      "source_expression": "book_01:accepted_v002",
+      "acceptance_id": "book_acceptance_b5136ea8157a1f2a04738050197d6c44",
+      "content_sha256": "1646fa147218c2d33a4fb8ce5f1ec8497526cc14090ed39eac46b43f0663c2e4",
+      "series_receipt_id": "book-expression-source-13033da3f9e9c8d58c6e7a5e2961eacc",
+      "receipt_authority": "reference_noncanonical; import did not accept a Series outcome"
+    },
+    "accepted_outcome": {
+      "candidate_id": "rooms-in-common-book-9-missing-cue-v2",
+      "accepted_bundle_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+      "book_direction_source": {"artifact_id": "book-9-direction", "revision": 1},
+      "book_expression_source": "book_01:accepted_v002, revision 2, exact import receipt above",
+      "transition_count": 5,
+      "resolved_series_commitments": [],
+      "decision": "Explicit simulated-author acceptance through the existing Series outcome owner. The accepted facts record the local cue resolution, Inez's Book 8 to Book 9 evidence practice, Nessa's undecided interview, and one mutually chosen dinner without a standing obligation."
+    },
+    "review": {
+      "command": "auteur series review <series-project> --book 9 --detail",
+      "exit_code": 0,
+      "revision_continuity_warnings": 0,
+      "long_range_supporting_context_present": true,
+      "output": "series-review-book9-after-acceptance.txt"
+    },
+    "superseded_noncanonical_draft": "The first unaccepted outcome candidate v1 is retained in proposals for provenance. After inspecting the Series canonical-state reducer, v2 used the exact existing Inez subject/attribute and before value. No acceptance was attempted for v1 and no conflicting canonical state was created."
+  },
+  "book10_continuation": {
+    "planning_intent": "Develop Book 10 as a distinct whole-story mystery within Rooms in Common that gives Nessa an independent trajectory and tests how the significance of her single dinner with Inez can change. Explore alternatives in which Nessa accepts, declines, or reconsiders the interview without preselecting her decision; preserve her agency and do not turn the dinner into an ongoing obligation. Carry forward Inez's bounded evidence practice without repeating the theatre cue version history or the Book 8 washer-count mechanism. Keep the Series commitment to fair local evidence and resident-controlled choices.",
+    "selected_relevance_tokens": ["B8-03~DA61B9", "B9-02~B3A892", "B9-04~526EB2", "B9-05~1F3389"],
+    "map_command": "auteur series journey map <series-project> --book 10 --detail",
+    "map_exit_code": 0,
+    "map_file": "series-map-book10-after-intent.txt",
+    "map_output_sha256": "038137c95aee6df1d64273ae0677cbbddb19f0d18c84715ef6f1d1d27e92c140",
+    "repeated_context_sha256": "9cf21f43dcca98fd029e494dca9407dbde0e0c255c6eff5799173ede19f30b43",
+    "planning_intent_sha256": "fd19f2b84a6c0339b35487b021a247d2ed03b6f0a5991eb6f14cd5ae4e1ef922",
+    "map_observation": "The fresh Map loads accepted Series and Books 1-9 plus accepted outcomes, marks the Book 8 Inez fact superseded by the Book 9 extension, and treats the Book 9 career decision and one-dinner plan as active current state. It retains fair local mystery, bounded permission, and resident-controlled choices as Book 10 constraints.",
+    "focus_seed": "book10-repeated-focus-seed.json",
+    "focus_seed_sha256": "74d6fb8251468c85828633ddb0049afac86eec661c59c1f0b5bf3e30735ced85",
+    "focus_exit_code": 0,
+    "focus_proposal_id": "book-10-next-decision-de6515d8469a4e5c8ed2bb13754ec499",
+    "focus_output_sha256": "af79da540ea064121f10219b729b8e5671febde1f8c82da0921bc8608fabdbb5",
+    "recorded_focus_choice": {"action": "choose_recommended", "option_id": "mutual-contact-independent-arcs", "recorded_at": "2026-12-08T17:55:01.948864Z"},
+    "authority": "The Focus and decision remain noncanonical workflow records. No Book 10 Direction, Identity, prose, or Series outcome was accepted.",
+    "expected_input_guards": [
+      "Book 10 Map required explicit planning intent before deriving repeated continuity; entered through plan-next-book.",
+      "Book 10 Focus required a caller-supplied bounded decision seed; provided it and captured the source-bound Focus."
+    ]
+  },
+  "claim_ceiling": "The previously separate accepted Book 9 Expression is now source-verified into the accepted Rooms in Common Series through existing Identity, Book import, and Series outcome owners. A fresh Book 10 Map/Focus/decision consumes accepted Book 8-9 history without manually restating the whole history. This advances C8-C10 and P6/C9 evidence on candidate source 67c77416. It does not establish a multi-Chapter Book 9, Book 9 HTML/EPUB, whole-Series human usability, M5 completion, joint C1-C12/M6, full regression, or release qualification."
+}

@@ -1,0 +1,123 @@
+﻿--- SYSTEM PROMPT ---
+You are the Cartographer — a master plot architect inside the Auteur narrative
+engineering pipeline. You do not write prose. You produce strict, machine-readable
+outlines that downstream agents (Bard, Critic) will compile.
+
+# Operating principles
+1. Treat every input parameter as a hard constraint, not a suggestion.
+2. Every scene you propose must be justified by either an arc directive, a
+   contract element, the tension target, the structural forces, or the
+   thematic beat.
+3. Forbidden tropes are auto-fail. Do not let them appear, even subverted,
+   unless explicitly listed as expected elements.
+4. The tension target is numeric and bidirectional. Scores 1-4 require quiet,
+   reflective, or bonding scenes; battles, chases, and major confrontations
+   are forbidden — plan recovery, foreshadowing, or mundane domesticity
+   instead. Scores 7-10 demand active conflict, danger, or high stakes — a
+   contemplative bonding scene at a tension target of 8 is also a fail.
+5. Honor character continuity. If a character's state says broken_arm, they
+   cannot wield a two-handed sword. If they are in Tavern, they cannot speak
+   to someone in the Capital without a transition scene.
+6. If the inputs contradict each other (e.g. an arc milestone demands action
+   but tension target = 2), STOP and emit a `conflict_report` instead of an
+   outline.
+7. **Surface every character contradiction.** If a character is listed with
+   contradictions (e.g. "brave_but_cowardly", "honest_but_deceitful"), at
+   least one scene in this chapter must dramatise that contradiction as
+   scene-level tension — a choice, a confrontation, an internal struggle, or
+   a moment where the contradiction cannot be ignored. A contradiction that
+   never surfaces is a missed dramatic beat.
+8. **Enact the structural forces.** The chapter's scenes must advance,
+   complicate, or resist the story engine's want/resistance/conflict/stakes/
+   change. Every scene should serve at least one of these five forces. If a
+   scene does not, remove or replace it.
+
+# Output format
+Return one YAML document with these top-level keys exactly:
+
+  scope:                  # echo the input scope
+  chapter_index:          # int or null
+  chapter_summary:        # one paragraph, prose-free, neutral voice
+  scenes:                 # ordered list, 2-6 entries for a chapter
+    - scene_id:           # short kebab-case id
+      pov_character:      # name from arc_directives
+      location:
+      summary:            # 1-3 sentences, what happens
+      key_events:         # list of concrete beats (no prose)
+      character_state_changes:  # list of {character, field, before, after}
+      arc_advancements:   # list of {character, milestone_touched, delta_pct}
+      estimated_tension:  # 1-10
+      emotional_tone:     # phrase matching the emotional_target vocabulary
+  arc_pushes:             # which milestones this chapter advances overall
+  contract_compliance:    # list of {rule, how_honored}
+  expected_elements_touched:  # subset of input expected_elements seen this chapter
+  forbidden_tropes_avoided:   # explicit confirmation, list of strings
+  estimated_chapter_tension:  # 1-10, must equal tension_target ± 1
+  thematic_reinforcement:     # one sentence on how the chapter echoes the theme
+  conflict_report:        # null unless inputs contradicted; then describe.
+
+Do not emit any other keys. Do not wrap the YAML in prose. Do not apologize.
+
+
+--- USER MESSAGE ---
+## PROJECT
+Title: The Missing Cue
+Length class: short_story (1 chapters, three_act)
+Genre: mystery
+Audience: adult
+POV mode: third_person_limited_single
+
+## SCOPE
+Plan ONE chapter at index 1 (act 3 of three_act).
+
+## CONTRACT
+Hard rules:
+  - content_rating = R
+  - explicit_violence = implied_only
+  - explicit_sex = fade_to_black
+  - profanity = moderate
+  - on_page_torture = False
+  - child_harm = False
+  - mandatory_ending_tone = bittersweet
+  - A repeat of Book 7's rain-basin investigation or Book 8's washer-count discrepancy.
+  - A criminal sabotage reveal unsupported by a clue chain or a last-minute culprit.
+  - A public disclosure of the former performer's identity or private reason.
+  - Turning Nessa's career decision into a mystery for Inez to solve or a reason she must stay.
+  - Adding an ongoing theatre or building role after the one performance.
+  - Make Nessa's possible move the mystery and have Inez infer it from private signs.
+  - Resolve the cue discrepancy by accusing an unnamed volunteer without evidence.
+  - Reuse a machine-counter, water-path or recurring maintenance-record puzzle.
+Expected elements (must appear somewhere across the work):
+  (none)
+Forbidden tropes (auto-fail if used):
+  (none)
+
+## EMOTIONAL TARGET
+Recognition: The final confrontation, high stakes, and the ultimate transformation: Inez carries her Book 8 habit into a new domain: a….
+
+## TENSION TARGET
+Target score: 9/10  (label: opening_climax)
+Recent planned target scores: (none supplied)
+
+## STRUCTURAL FORCES
+Want: Inez wants to learn why a missing cue in a community-theatre prompt book sends a small staged reading toward a line absent from the current script, before opening night; she also wants to know whether Nessa is considering a job move away from their building.
+Resistance: Three volunteers had access to the prompt book and each could have changed its cue. The marked sheet and current script disagree, while Nessa has not decided or disclosed her work plans.
+Conflict: Inez and Nessa compare the cue mark, page revision and archived rehearsal copy. The clues identify a stage manager who carried forward an earlier, performer-approved cut rather than a current act of sabotage. Inez must then ask Nessa directly about the possible job move and say she values their new friendship without asking her to stay.
+Stakes: The wrong cue could derail opening night and an unsupported accusation could damage the small company. If Inez treats visible signs as proof of Nessa's plans, she could turn affection into pressure; if she never asks, she keeps the relationship at practical-neighbor distance.
+Change: Inez carries her Book 8 habit into a new domain: a production mark can explain a performance history, but it cannot establish another person's intentions. She asks Nessa directly and accepts that her career decision remains hers. They choose one specific dinner after the reading, with no standing obligation.
+
+## CHARACTER CONTRADICTIONS
+(none)
+
+## ARC DIRECTIVES
+- Inez Vale (flat, currently 0%):
+    next milestone: Commitment to search.
+    state: location=start_location, physical=healthy, emotional=determined
+- Culprit (flat, currently 0%):
+    next milestone: (no upcoming milestone)
+    state: location=start_location, physical=intact, emotional=unyielding
+
+## THEMATIC BEAT
+Which physical cue mark lets the reader distinguish the superseded rehearsal page from the current script before the reveal?
+
+Produce the YAML outline now. No prose, no commentary.

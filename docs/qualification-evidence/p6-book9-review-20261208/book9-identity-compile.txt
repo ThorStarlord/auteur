@@ -1,0 +1,7 @@
+﻿H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\universe\constraints.py:27: UserWarning: Field name "schema" in "StructuredConstraint" shadows an attribute in parent "BaseModel"
+  class StructuredConstraint(BaseModel):
+Success: compiled identity C:\Users\Admin\AppData\Local\Temp\auteur-book9-project-20261208\book9-identity-candidate.yaml to blueprint C:\Users\Admin\AppData\Local\Temp\auteur-book9-project-20261208\book9-blueprint.yaml
+warning: [identity.propagation.naming.ambiguous] Multiple declared entries claim structural_role=supporting; no naming applied (AUTHOR_DECISION_REQUIRED).
+warning: [identity.propagation.naming.ambiguous] Multiple declared entries claim structural_role=supporting; no naming applied (AUTHOR_DECISION_REQUIRED).
+warning: [identity.propagation.naming.ambiguous] Multiple declared entries claim structural_role=supporting; no naming applied (AUTHOR_DECISION_REQUIRED).
+warning: [identity.propagation.naming.ambiguous] Multiple declared entries claim structural_role=supporting; no naming applied (AUTHOR_DECISION_REQUIRED).

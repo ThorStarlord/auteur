@@ -1,0 +1,112 @@
+id: scene_01_02
+chapter_id: chapter_01
+status: ready
+narrative_position: 2
+story_time: immediately after the reading is held
+temporal_relation:
+  follows_scene: scene_01_01
+  parallel_with: []
+pov_character_id: inez_vale
+participants:
+- inez_vale
+- nessa
+- director
+- reader
+- stage_manager
+goal:
+  actor_id: inez_vale
+  objective: Compare the current script and marked page to learn which version supplied
+    the cue.
+  rationale: From the accepted Chapter outline and exact corresponding passage of
+    final.md.
+opposition:
+  source_id: external
+  pressure: The pages are similar and access alone cannot determine motive.
+  rationale: Keeps the mystery and relationship stakes within the accepted Book 9
+    Identity.
+turn:
+  type: discovery
+  event: The R2 layout matches an earlier page and a dated archive reference points
+    to the rehearsal copy.
+  impact: The inquiry can follow version evidence without accusing a volunteer.
+decision:
+  actor_id: inez_vale
+  choice: Compare page layout and revision marks before questioning anyone.
+  rationale: The decision follows what the source-bound evidence establishes.
+outcome:
+  result: partial
+  knowledge_added:
+  - The marked page layout matches the earlier R2 version, not R3.
+  - A dated archive reference points to the rehearsal copy.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The archive reference gives Inez and Nessa a specific next source to check.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The current script for the reading is R3.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The reader spoke a line absent from the R3 script.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The prompt sheet carries a penciled R2 mark while the current script says
+      R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The director, reader and stage manager had access to the prompt book.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: alert
+      intensity: high
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The current script for the reading is R3.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The reader spoke a line absent from the R3 script.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The prompt sheet carries a penciled R2 mark while the current script says
+      R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The director, reader and stage manager had access to the prompt book.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The marked page layout matches the earlier R2 version, not R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: A dated archive reference points to the rehearsal copy.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional:
+    suspicion:
+      state: disciplined by evidence
+      intensity: high
+      rationale: null
+realizes_arc_beats: []
+setups_created:
+- older page layout
+- dated archive reference
+payoffs_triggered: []
+notes: Working Layer-3 realization from accepted Cartographer scene 2; exact contiguous
+  excerpt from chapters/01/final.md is in .auteur/host-inputs/book9-scenes/scene_01_02.md;
+  chapter sha256:04e22258532dd39a3726e7ff5896f0379c90d898d80f1c0cb719cfec9a4e0f72;
+  excerpt sha256:6ef6bcbccb74069ebb929db8154ae3b78c57241fc3eef5d9c1e90f4e6e13d2e3.
+  Performer identity/reason and Nessa?s decision remain author-controlled.
+tags: []

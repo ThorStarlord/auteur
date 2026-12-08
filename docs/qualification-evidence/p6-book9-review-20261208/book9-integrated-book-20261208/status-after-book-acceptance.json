@@ -1,0 +1,101 @@
+{
+  "project": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book9-review-20261208\\book9-integrated-book-20261208\\project",
+  "gathered_at": "2026-12-08T17:38:17.839120+00:00",
+  "identity": {
+    "status": "present",
+    "genre": "mystery",
+    "mode": "intimate",
+    "medium": "short_story",
+    "title": "The Missing Cue"
+  },
+  "blueprint": {
+    "status": "present",
+    "chapters": 0,
+    "planned_chapters": 1
+  },
+  "structure_diagnostics": null,
+  "scenes": {
+    "total": 5,
+    "accepted": 5
+  },
+  "stages": {
+    "identity": {
+      "complete": true,
+      "detail": "The Missing Cue"
+    },
+    "structure": {
+      "complete": true,
+      "detail": "not diagnosed"
+    },
+    "realization": {
+      "complete": true,
+      "detail": "5 of 5 scenes accepted"
+    },
+    "drafting": {
+      "complete": true,
+      "detail": "1 chapters with content"
+    },
+    "reasoning": {
+      "complete": true,
+      "detail": "1 of 1 planned Chapter accepted"
+    },
+    "reconciliation": {
+      "complete": true,
+      "detail": "completed"
+    },
+    "acceptance": {
+      "complete": true,
+      "detail": "1 acceptances"
+    },
+    "assembly": {
+      "complete": true,
+      "detail": "accepted (rev 2)"
+    },
+    "publishing": {
+      "complete": false,
+      "detail": "not published"
+    }
+  },
+  "current_stage": "publishing",
+  "chapters": [
+    {
+      "chapter_id": "01",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 5
+    }
+  ],
+  "book": {
+    "expression": "accepted (rev 2)",
+    "manuscript": "exists (book_book_01_v002_accepted.yaml)",
+    "acceptances": 1,
+    "completions": 1,
+    "latest_acceptance": "2026-12-08T17:37:12.537077+00:00",
+    "latest_completion": "2026-12-08T17:37:37.410679+00:00",
+    "accepted": true,
+    "proposal": null,
+    "accepted_at": "2026-12-08T17:37:12.536894+00:00",
+    "publication": {
+      "status": "not_published",
+      "formats": [],
+      "created_at": null
+    }
+  },
+  "series": null,
+  "beginner_workspace": null,
+  "reconciliation": {
+    "status": "completed",
+    "inspection": "inspection_202612081",
+    "publication": null,
+    "acceptance": "book_acceptance_b5136ea8157a1f2a",
+    "completion": "book_completion_624b671b5368a6c8",
+    "routing": "routing_inspection_2",
+    "plan": "book_application_set"
+  },
+  "lifecycle": {},
+  "commitment": {},
+  "stale": [],
+  "blocks": [],
+  "suggested_command": null
+}

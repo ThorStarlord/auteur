@@ -1,0 +1,19 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "At a community-theatre staged reading before opening night, Inez investigates why the prompt book calls a line absent from the current script, follows the R2 mark on the cue sheet to an archived rehearsal copy and a stage-manager handoff, corrects the outdated cue without accusing anyone of sabotage, then asks Nessa directly about a possible job move and accepts her answer without pressure.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:04e22258532dd39a3726e7ff5896f0379c90d898d80f1c0cb719cfec9a4e0f72"
+    }
+  ],
+  "realized_tension": [
+    9
+  ]
+}

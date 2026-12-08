@@ -1,0 +1,17 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "Turn the premise into an active problem: Before the river gates open at dawn, apprentice watchmaker Iri finds that the harbor clock stopped one minute early. The maintenance book bears her signature, though she remembers setting it correctly. As the town prepares to evacuate from a flood crest that may already have passed, she wants to learn whether she made a mistake or someone used her name. I want the mystery to turn on a public record and a choice between keeping the town moving and correcting what everyone has been told.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:0287168ab71ed0c6726b433ab6c8dddea7c780c696c8de16f9e9ed03aff1d50b"
+    }
+  ],
+  "realized_tension": []
+}

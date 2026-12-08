@@ -1,0 +1,1 @@
+Error: An explicit Book 10 planning intent is required before repeated continuity can be derived

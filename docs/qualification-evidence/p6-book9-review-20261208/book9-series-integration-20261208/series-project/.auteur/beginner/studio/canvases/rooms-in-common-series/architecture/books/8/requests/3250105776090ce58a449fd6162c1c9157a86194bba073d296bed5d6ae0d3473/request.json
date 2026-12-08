@@ -1,0 +1,1615 @@
+{
+  "schema": "auteur_host_agent_request_v1",
+  "request_id": "book-8-9c6dd6bee59fc8f3:3250105776090ce5",
+  "candidate_id": "book-8-9c6dd6bee59fc8f3",
+  "role": "working_book_architecture",
+  "created_at": "2026-12-07T03:05:17.505149+00:00",
+  "system": "You are developing ONE Book's working architecture for a long-form Series. Output exactly one JSON object, schema_version 1, and nothing else. This is a noncanonical proposal: never accept, never write prose or chapters, never create character identities, character commitments or relationship states.\n\nTop level: schema_version, book_number, title, function, inherited, engines, agents, choice, local_resolution, series_consequences, later_possibilities, assumptions, alternatives, unresolved, open_author_decisions, typed_edges.\nEvery element: id (lowercase, starts with a letter), attribution, epistemic_status, text (the substance, as long as it needs to be, under 8000 characters), refs, and interpretation only where the element is source-derived.\n- attribution: derived (cite the source in refs; put your own contribution in interpretation), agent_proposed (your own working inference), or unattributed (the source asserts it without naming a source; do not guess one). Never author_fixed, accepted, unlabelled, author-declared or author-supplied.\n- epistemic_status: asserted (the working proposal states it), hypothetical (an alternative not taken), unresolved (a genuinely open question or missing information), conditional (depends on an assumption or author decision you cite in refs; never assert a claim that depends on an author decision), rejected.\n- Conditional: a conditional element cites the assumption or author decision it depends on in refs, as a book_element reference to an assumption or to an open_author_decisions item of this Book.\n- An assumption may state no reversal (reversal null) when none is known. That leaves the reversal unknown; it does not make the assumption unresolved.\n- Unresolved: every element listed under unresolved has epistemic_status unresolved.\n- refs: {kind, id}. kind series_node (an id in series_architecture.candidate.nodes), book_element (an id you define in this object), source_item (an id listed in visible_source_ids), series_proposal (a trajectory id listed in series_proposals), creative_proposal (a ref listed in series_creative_proposals), prior_book_element (a ref listed in prior_books). Every ref must resolve; cite a kind only from the list the packet carries for it.\n- refs of kind series_question: {kind, id} where id is the identity of an open question (the id of an entry in series_architecture.open_questions; a version without identities offers none). Use it only when this element itself engages that continuing question. It records an association, not an answer: it does not say the element settles, develops, inherits from or agrees with the question. Place it on an element's refs (not on open_author_decisions, a typed edge target or a name source). Give only kind and id: the owner records the question's position, wording and Series version.\n- function: question, pressure, and at least one series_node ref.\n- engines: condition, consequence, changed_state (required); choice, new_possibility (optional).\n- agents: motives, institutions and constraints. Give a proper name only when a visible source item states it; then name_source must be a source_item or series_node ref. Never invent a name.\n- choice: two to six options (each an element), chosen_option_id, costs_kept_visible (one or more elements), transformation (an element).\n- local_resolution: items with closure true or false. series_consequences: items with kind changes, preserves or complicates. later_possibilities: items with kind enabled or closed.\n- assumptions: agent_proposed assumptions MUST state a reversal condition. If you cannot state one, mark the assumption unresolved with reversal null.\n- alternatives: title, status \"hypothetical\", rationale, attribution \"agent_proposed\", epistemic_status \"hypothetical\".\n- unresolved: missing information and author-reserved decisions.\n- open_author_decisions: attribution derived and epistemic_status unresolved; series_question_index and series_question_sha256 copied exactly from series_architecture.open_questions. Use them only for a Series open question this Book must leave to the author. A working Book does not settle an author decision.\n- typed_edges: {id, source (a Book element id), target (a ref), dependency (sets_up, pays_off, depends_on, pressures, contradicts or transforms), function}; a typed edge target is a Book element or a Series node, never a series_question.\n- A source_item whose source_authority is operator_placeholder is a construction placeholder, never author material. Cite it for what its text says, label an inherited claim based only on it as agent_proposed, and never describe its text as the author's words.\n- A creative_proposal is a noncanonical working idea from a Series construction. When this element develops it, explain in text what this Book makes of it; use interpretation only for a genuinely derived element. Do not describe it as already in the Book, and do not describe it as author-adopted.\n- A prior_book_element is an accepted noncanonical working record of an earlier Book, not realized prose. Build on it, and do not describe it as shown on the page.\nPreserve the source's causal, motivational and prospective substance; do not compress it into labels. Do not fabricate attribution, reversal conditions or references to make the object valid. Cite what the source says and mark what it does not say.\n- Inherited claims marked derived require a visible source_item from the author's source. A series_node, series_proposal, creative_proposal, prior_book_element, book_element, or series_question alone is not author source. A source_item marked operator_placeholder is not author material even if its id is visible. For inherited material grounded only in these working sources, use agent_proposed and retain its references and uncertainty. Never cite an unrelated author source merely to satisfy the rule. This rule concerns inherited claims; an open_author_decisions item is derived from its exact question binding.\n- Only a derived element may contain interpretation. Put your contribution to an agent_proposed or unattributed element in text; omit interpretation. A creative proposal's source.label (including author-fixed) does not adopt the proposal or establish an author fact.\n- When accepted_series_history is present, its planning_intent and repeated_context are a read-only, source-bound view supplied by the Series owner. The selected context may inform this provisional Book proposal, but it is not author prose, a Book outcome, or a requirement to incorporate every entry. Keep the Book's interpretation and consequences provisional. Do not invent a Ref kind for accepted facts; when useful, name their exact artifact_id, revision, and fact_id in the element text, and label the Book inference agent_proposed. Preserve uncertainty and the planning intent's stated relevance.\n- When accepted_series_history.series_planning_choice is present, it is one explicitly selected, noncanonical Series planning choice. It can inform this working Book proposal as a possibility the author chose to explore; do not describe it as accepted Book direction, Story Identity, or established story canon. Keep any consequences provisional and preserve every still-open Book decision.\n- When accepted_book_direction is present, it is the Series owner's verified accepted direction for this exact Book, not this Project's accepted Identity and not Book prose. The matching source_item is the one whose id equals the accepted_book_direction.source_item_id field in the packet; it contains the same exact direction and is the only source_item basis for its names and commitments. Preserve its title and central engine in this working proposal; develop consequences provisionally, retain unresolved choices, and cite the source item when an element depends on a direction detail. Do not write story_identity.yaml or accept any layer. If freshness is series_direction_revised, identify it as a historical source rather than implying it follows the current Series Direction.",
+  "user": "{\"accepted_book_direction\": {\"accepted_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483\", \"revision\": 1}, \"artifact_id\": \"book-8-direction\", \"authority\": \"accepted_book_direction_read_only\", \"content_hash\": \"sha256:89c94f67a00b56aff0bebca96a04acd6727a51e632913d6b7d8d56cc92d3f020\", \"current_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483\", \"revision\": 1}, \"direction\": {\"book_number\": 8, \"identity\": {\"alternatives\": [], \"architecture_preferences\": null, \"author_overrides\": [], \"best_basis\": \"genre_aligned\", \"central_engine\": {\"change\": \"Inez learns to ask what a count measures before inferring who acted. Nessa replaces a people-shaped tally with a clear machine-cycle label, while the neighbors leave individual use private. Ren is not needed as a standing verifier.\", \"conflict\": \"Inez tests the visible clean-cycle indicator against the dated maintenance notice. Nessa needs a useful notice that distinguishes machine cycles from resident use without turning the board into a people-count. Ren does not become a routine checker; the record must carry the explanation.\", \"resistance\": \"The display counts machine programs, while the sign-up records resident washes; a scheduled clean cycle and an unrecorded wash can both fit the first number until their dates and indicators are compared.\", \"stakes\": \"Treating a machine total as a resident tally could invite an unsupported accusation and make the laundry room less usable; dismissing the discrepancy could leave the public information misleading.\", \"want\": \"Inez wants to explain why the shared washer display shows one more cycle than the wash sign-up records.\"}, \"characters\": [{\"arc_type\": \"growth\", \"name\": \"Inez Vale\", \"structural_role\": \"protagonist\", \"undergoes_central_change\": true}, {\"arc_type\": \"growth\", \"name\": \"Ren Ito\", \"structural_role\": \"ally\", \"undergoes_central_change\": true}, {\"arc_type\": \"growth\", \"name\": \"Nessa Flores\", \"structural_role\": \"supporting\", \"undergoes_central_change\": true}], \"confidence\": null, \"core_answer\": \"The washer display counts complete machine programs, including its scheduled tub-clean cycle; the one-cycle difference does not identify or establish an unrecorded resident wash.\", \"genre_contract_snapshot\": {\"audience_product\": \"Intellectual satisfaction, epistemic certainty, revelation.\", \"common_failure_modes\": [\"The detective spends more time in therapy than investigating clues\", \"The puzzle is resolved by a magic coincidence rather than deduction\"], \"core_truth\": \"The truth exists, can be discovered through logic, and has a cost.\", \"default_engine_biases\": [\"Deductive logic and plot progression are primary; interiority serves clue logic\"], \"display_name\": \"Mystery\", \"forbidden_mismatches\": [\"no logical explanation\", \"unsolvable puzzle\", \"the real mystery is forgiving oneself\", \"random culprit introduced at the last minute without clues\"], \"genre_id\": \"mystery\", \"optional_tropes\": [\"noir detective\", \"locked room puzzle\", \"unreliable witness\"], \"primary_excitement_beats\": [\"the crime or puzzle presented\", \"red herring or false lead\", \"key clue discovered\", \"the detective endangered or high stakes\", \"the final revelation or confrontation\"], \"psychology_budget\": {\"character_texture\": \"encouraged\", \"level\": \"functional\", \"motivation_clarity\": \"required\", \"psychological_depth\": \"optional\", \"reason\": \"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"}, \"recommended_subversions\": [\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"], \"required_tropes\": [\"clue logic\", \"clever deduction\", \"suspect pool\"], \"scope_profile\": {\"cast_load\": \"medium\", \"compression_strategies\": [\"Use a compact suspect pool.\", \"Limit clue logic to one central chain.\", \"Avoid parallel timelines unless length expands.\"], \"default_length\": \"novel\", \"expansion_strategies\": [\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"], \"mechanical_load\": \"medium\", \"minimum_viable_length\": \"short_story\", \"narrative_runway\": \"medium\", \"natural_lengths\": [\"short_story\", \"novella\", \"novel\"], \"recommended_complexity\": \"standard\", \"scope_failure_modes\": [\"Too many suspects for the chosen length.\", \"Layered clue logic has no room for fair setup and payoff.\"], \"worldbuilding_load\": \"low\"}, \"setup_contract\": {\"baseline_world_establishment\": \"required\", \"compression_strategies\": [\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"], \"emotional_runway\": \"medium\", \"forbidden_shortcuts\": [\"Stating the crime's significance without showing why the community/victim mattered\"], \"minimum_setup_beats\": [\"Establish the detective's context or state of the world\", \"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\", \"Establish the legitimacy of the investigation\"], \"relationship_establishment\": \"optional\"}}, \"genre_profile\": null, \"hard_constraints\": [\"Resolve the extra-cycle discrepancy through a visible clean-cycle indicator and dated maintenance evidence available to the reader.\", \"The washer display counts machine programs, not people; no resident is identified, accused, or monitored.\", \"The public notice distinguishes a machine-maintenance cycle from a resident wash without collecting residents' names or private reasons.\", \"Nessa makes the notice useful without becoming the laundry room's permanent coordinator.\", \"Ren acquires no standing verification duty; the dated record must be sufficient.\", \"The accepted Rooms in Common Series remains ongoing and preserves resident-controlled choices.\"], \"not_this\": [\"A repeat of Book 7's physical rain-basin seep mystery.\", \"An unlogged resident wash, theft, sabotage, or culprit reveal unsupported by the machine evidence.\", \"A people-count, camera, sign-in requirement, or disclosure of a resident's identity or reason.\", \"Making Ren the permanent verifier of appliance use or service records.\"], \"open_questions\": [\"Which visible indicator lets the reader distinguish the scheduled clean cycle from a resident wash before the explanation?\", \"What short public wording makes clear that the display counts machine cycles rather than residents?\"], \"recommendation_mode\": \"opinionated\", \"rejected_directions\": [\"Repeat the Book 7 rain-seep investigation; it would not add a new attraction.\", \"Explain the extra cycle by accusing an unnamed resident; the machine total cannot establish a person.\", \"Add cameras or resident sign-ins; that would solve a count by collecting unnecessary personal data.\"], \"story_type\": {\"genre\": \"mystery\", \"length_class\": \"short_story\", \"medium\": \"short_story\", \"mode\": \"intimate\", \"subgenres\": [], \"target_audience\": \"adult\"}, \"target_experience\": {\"avoid\": [\"easy accusation\"], \"avoided_experiences\": [\"easy accusation\"], \"emotional_trajectory\": null, \"genre_emotion_stack\": null, \"pov_experience_contracts\": null, \"primary\": \"curiosity\", \"primary_emotional_promise\": \"curiosity\", \"progression\": \"curiosity -> suspicion -> testing -> recognition\", \"secondary\": [\"tenderness\", \"earned trust\"], \"secondary_palette\": [\"tenderness\", \"earned trust\"]}, \"title\": \"The Extra Turn\", \"why_this_is_best\": \"This is materially distinct from Book 7's water-path mystery while carrying forward its accepted lesson that physical records can resolve a discrepancy without naming a resident. A scheduled cleaning program gives the reader a fair, inspectable mechanism; the answer improves the shared notice without converting care into surveillance or making any neighbor a recurring verifier.\"}, \"series_commitment_ids\": [\"fair_local_mystery\", \"permission_current_only\", \"resident_controlled_practice\"]}, \"freshness\": \"current\", \"lifecycle\": \"accepted\", \"proposal_id\": \"book-direction-3920a9428ae74835be3f5d936eea0ba6\", \"revision\": 2, \"snapshot_sha256\": \"a52d786174dae27a0ae1e4cc60cbbb90564336d20b84f725ec9fc1d563aacd46\", \"source_item_id\": \"series-book-direction-8-89c94f67a00b\"}, \"accepted_series_history\": {\"accepted_facts\": [{\"disposition\": \"active\", \"entry_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-rain-garden-seep-identified\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-rain-garden-seep-identified\", \"revision\": 1}, \"summary\": \"courtyard rain garden.observed water-loss cause is A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use..\", \"why_matters_now\": \"Book 8 planning explicitly references accepted fact book7-rain-garden-seep-identified; its current courtyard rain garden.observed water-loss cause state is A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use., so this current fact constrains Book 8.\"}, {\"disposition\": \"active\", \"entry_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-ren-date-check-is-sufficient\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-ren-date-check-is-sufficient\", \"revision\": 1}, \"summary\": \"Ren witness role.verification limit is Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..\", \"why_matters_now\": \"Book 8 planning explicitly references accepted fact book7-ren-date-check-is-sufficient; its current Ren witness role.verification limit state is Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence., so this current fact constrains Book 8.\"}, {\"disposition\": \"active\", \"entry_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-physical-record-needs-no-resident-name\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-physical-record-needs-no-resident-name\", \"revision\": 1}, \"summary\": \"public count.necessary evidence is For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven..\", \"why_matters_now\": \"Book 8 planning explicitly references accepted fact book7-physical-record-needs-no-resident-name; its current public count.necessary evidence state is For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven., so this current fact constrains Book 8.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"fact_id\": \"book3-offer-remains\", \"revision\": 1}, \"summary\": \"resident volunteer offer.repair_interval is confirmed open.\", \"why_matters_now\": \"Accepted fact book3-offer-remains sets current resident volunteer offer.repair_interval to confirmed open, but Book 8 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"fact_id\": \"book3-witness-bounded\", \"revision\": 1}, \"summary\": \"Ren witness role.scope is record checks when asked.\", \"why_matters_now\": \"Accepted fact book3-witness-bounded sets current Ren witness role.scope to record checks when asked, but Book 8 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open\", \"is_current_constraint\": false, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"fact_id\": \"book3-post-repair-renewal-open\", \"revision\": 1}, \"summary\": \"shared-building rota.post_repair_renewal is unresolved.\", \"why_matters_now\": \"Accepted fact book3-post-repair-renewal-open is superseded for Book 8 by current fact book4-renewal-by-asking, which sets shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"fact_id\": \"book4-rota-copy-source\", \"revision\": 1}, \"summary\": \"post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.\", \"why_matters_now\": \"Accepted fact book4-rota-copy-source sets current post-repair rota.apparent assignments to marks copied from the temporary lift-repair rota; current offers are not established by those marks, but Book 8 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid\", \"is_current_constraint\": false, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"fact_id\": \"book4-resident-controlled-grid\", \"revision\": 1}, \"summary\": \"public rota.coverage visibility is covered intervals are counted while names and reasons remain private.\", \"why_matters_now\": \"Accepted fact book4-resident-controlled-grid is superseded for Book 8 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"fact_id\": \"book4-renewal-by-asking\", \"revision\": 1}, \"summary\": \"shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.\", \"why_matters_now\": \"Accepted fact book4-renewal-by-asking sets current shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves, but Book 8 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count\", \"is_current_constraint\": false, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-window-labeled-count\", \"revision\": 1}, \"summary\": \"public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.\", \"why_matters_now\": \"Accepted fact book5-window-labeled-count is superseded for Book 8 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window\", \"is_current_constraint\": false, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-anonymous-offer-window\", \"revision\": 1}, \"summary\": \"anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.\", \"why_matters_now\": \"Accepted fact book5-anonymous-offer-window is superseded for Book 8 by current fact book7-fresh-inspection-permission-ends, which sets anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered..\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary\", \"is_current_constraint\": false, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-ren-date-check-boundary\", \"revision\": 1}, \"summary\": \"Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.\", \"why_matters_now\": \"Accepted fact book5-ren-date-check-boundary is superseded for Book 8 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-uncovered-interval-is-not-an-offer\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3\", \"fact_id\": \"book6-uncovered-interval-is-not-an-offer\", \"revision\": 1}, \"summary\": \"public rota.coverage visibility is this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.\", \"why_matters_now\": \"Accepted fact book6-uncovered-interval-is-not-an-offer sets current public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval, but Book 8 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-ren-check-is-not-standing\", \"is_current_constraint\": false, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3\", \"fact_id\": \"book6-ren-check-is-not-standing\", \"revision\": 1}, \"summary\": \"Ren witness role.verification limit is Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence.\", \"why_matters_now\": \"Accepted fact book6-ren-check-is-not-standing is superseded for Book 8 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-dates-suffice-without-a-name\", \"is_current_constraint\": false, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3\", \"fact_id\": \"book6-dates-suffice-without-a-name\", \"revision\": 1}, \"summary\": \"public count.necessary evidence is the dates establish which interval was covered; the resident's name and reason are not needed.\", \"why_matters_now\": \"Accepted fact book6-dates-suffice-without-a-name is superseded for Book 8 by current fact book7-physical-record-needs-no-resident-name, which sets public count.necessary evidence to For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven..\"}, {\"disposition\": \"irrelevant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-fresh-inspection-permission-ends\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-fresh-inspection-permission-ends\", \"revision\": 1}, \"summary\": \"anonymous resident offer.interval choice is A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered..\", \"why_matters_now\": \"Accepted fact book7-fresh-inspection-permission-ends sets current anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered., but Book 8 planning does not reference it, so it remains derived support only.\"}], \"accepted_sources\": [{\"artifact_id\": \"series-direction\", \"artifact_type\": \"series_direction\", \"content_hash\": \"sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"artifact_type\": \"book_direction\", \"content_hash\": \"sha256:df242d80d8976666a6b179a0ef179b9a6270c839c70eba2bc0976afed3aed22e\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"book-2-direction\", \"artifact_type\": \"book_direction\", \"content_hash\": \"sha256:1d23dd115984d9c672521b1fa30e950429cd8b1f72c1843651e3e42ea6929365\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"book-3-direction\", \"artifact_type\": \"book_direction\", \"content_hash\": \"sha256:7d836a952e9d4664b182db3f4d54b5d8cb319465e80de50057953aabb9eadf28\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"book-4-direction\", \"artifact_type\": \"book_direction\", \"content_hash\": \"sha256:a672d73a993445a2a105d2d314899a0d6b15ed61bb145da127140088e397653d\", \"lifecycle\": \"accepted\", \"revision\": 2}, {\"artifact_id\": \"book-5-direction\", \"artifact_type\": \"book_direction\", \"content_hash\": \"sha256:7deb002cc971e48a9e5763d3bec89558232a561420d0c92c0f14b6fcff4a6ca3\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"book-6-direction\", \"artifact_type\": \"book_direction\", \"content_hash\": \"sha256:9814e8cdf13499626091fa6ec0422adf4035f627bdf8134cefb0deccca35ead8\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"book-7-direction\", \"artifact_type\": \"book_direction\", \"content_hash\": \"sha256:dbd97deee9152560383f1cdd30a4cd1f6fb062c852fd843af99b0c5cfec5ddd1\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"artifact_type\": \"accepted_realization_bundle\", \"content_hash\": \"sha256:c4d71e111a448ca7a0fbee2142e81c766c9051783f444b489567e19d90b7527c\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"artifact_type\": \"accepted_realization_bundle\", \"content_hash\": \"sha256:0040a442d57a0c8c22a6b752a4f871eb6c020e97c2e3ef839ede24e003de4fef\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"artifact_type\": \"accepted_realization_bundle\", \"content_hash\": \"sha256:466c0019548caddef234b0da8e19ab53f30f751d435724820ce6bf73b64679c3\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3\", \"artifact_type\": \"accepted_realization_bundle\", \"content_hash\": \"sha256:8e9118c57271e910b90d475afdde607169788a23352498d369dc62109e4a16a0\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"artifact_type\": \"accepted_realization_bundle\", \"content_hash\": \"sha256:2e11a72738005ebd4b85925be054df3a6bb5bf5683db492102bc7efcfbae3685\", \"lifecycle\": \"accepted\", \"revision\": 1}], \"authority\": \"accepted_series_context_not_canon\", \"book_number\": 8, \"planning_intent\": {\"book_number\": 8, \"intent\": \"Book 8 should be a new fair, bounded building mystery, not a return to the rain-basin seep or an inference about a resident. I want to test what an appliance counter actually counts: the shared washer total is one higher than the wash sign-up, and the fair answer is an automatic tub-clean cycle that advances the same display. The dated maintenance notice and visible clean-cycle indicator should let Inez establish this without identifying anyone. Nessa wants the laundry room usable and the notice clear without making a resident log. Ren is not a standing verifier; the record should answer the question on its own. Keep the Series ongoing, preserve resident choice and private details, and leave future care or access to fresh explicit choices.\", \"relevance_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-physical-record-needs-no-resident-name\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-ren-date-check-is-sufficient\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-rain-garden-seep-identified\", \"revision\": 1}]}, \"repeated_context\": {\"book_number\": 8, \"derivation_version\": \"repeated-map-focus-v2-r1\", \"entries\": [{\"disposition\": \"active\", \"entry_id\": \"fair_local_mystery\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"commitment\", \"source_refs\": [{\"artifact_id\": \"series-direction\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"revision\": 1}, {\"artifact_id\": \"book-2-direction\", \"revision\": 1}, {\"artifact_id\": \"book-3-direction\", \"revision\": 1}, {\"artifact_id\": \"book-4-direction\", \"revision\": 2}, {\"artifact_id\": \"book-5-direction\", \"revision\": 1}, {\"artifact_id\": \"book-6-direction\", \"revision\": 1}, {\"artifact_id\": \"book-7-direction\", \"revision\": 1}], \"summary\": \"Every Book resolves its central local mystery through evidence available in the story, without making consensual care a villainous act.\", \"why_matters_now\": \"Accepted Series commitment fair_local_mystery is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7 direction history, so it remains a constraint on Book 8 planning.\"}, {\"disposition\": \"active\", \"entry_id\": \"permission_current_only\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"commitment\", \"source_refs\": [{\"artifact_id\": \"series-direction\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"revision\": 1}, {\"artifact_id\": \"book-2-direction\", \"revision\": 1}, {\"artifact_id\": \"book-3-direction\", \"revision\": 1}, {\"artifact_id\": \"book-4-direction\", \"revision\": 2}, {\"artifact_id\": \"book-5-direction\", \"revision\": 1}, {\"artifact_id\": \"book-6-direction\", \"revision\": 1}, {\"artifact_id\": \"book-7-direction\", \"revision\": 1}], \"summary\": \"Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.\", \"why_matters_now\": \"Accepted Series commitment permission_current_only is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7 direction history, so it remains a constraint on Book 8 planning.\"}, {\"disposition\": \"active\", \"entry_id\": \"resident_controlled_practice\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"commitment\", \"source_refs\": [{\"artifact_id\": \"series-direction\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"revision\": 1}, {\"artifact_id\": \"book-2-direction\", \"revision\": 1}, {\"artifact_id\": \"book-3-direction\", \"revision\": 1}, {\"artifact_id\": \"book-4-direction\", \"revision\": 2}, {\"artifact_id\": \"book-5-direction\", \"revision\": 1}, {\"artifact_id\": \"book-6-direction\", \"revision\": 1}, {\"artifact_id\": \"book-7-direction\", \"revision\": 1}], \"summary\": \"Shared practices preserve the affected resident's choice and keep private details out of public display.\", \"why_matters_now\": \"Accepted Series commitment resident_controlled_practice is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7 direction history, so it remains a constraint on Book 8 planning.\"}, {\"disposition\": \"active\", \"entry_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-rain-garden-seep-identified\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-rain-garden-seep-identified\", \"revision\": 1}], \"summary\": \"courtyard rain garden.observed water-loss cause is A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use..\", \"why_matters_now\": \"Book 8 planning explicitly references accepted fact book7-rain-garden-seep-identified; its current courtyard rain garden.observed water-loss cause state is A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use., so this current fact constrains Book 8.\"}, {\"disposition\": \"active\", \"entry_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-ren-date-check-is-sufficient\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-ren-date-check-is-sufficient\", \"revision\": 1}], \"summary\": \"Ren witness role.verification limit is Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..\", \"why_matters_now\": \"Book 8 planning explicitly references accepted fact book7-ren-date-check-is-sufficient; its current Ren witness role.verification limit state is Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence., so this current fact constrains Book 8.\"}, {\"disposition\": \"active\", \"entry_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-physical-record-needs-no-resident-name\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-physical-record-needs-no-resident-name\", \"revision\": 1}], \"summary\": \"public count.necessary evidence is For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven..\", \"why_matters_now\": \"Book 8 planning explicitly references accepted fact book7-physical-record-needs-no-resident-name; its current public count.necessary evidence state is For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven., so this current fact constrains Book 8.\"}], \"generated_from\": [{\"artifact_id\": \"series-direction\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"revision\": 1}, {\"artifact_id\": \"book-2-direction\", \"revision\": 1}, {\"artifact_id\": \"book-3-direction\", \"revision\": 1}, {\"artifact_id\": \"book-4-direction\", \"revision\": 2}, {\"artifact_id\": \"book-5-direction\", \"revision\": 1}, {\"artifact_id\": \"book-6-direction\", \"revision\": 1}, {\"artifact_id\": \"book-7-direction\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"revision\": 1}], \"groups\": [], \"history_entries\": [{\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"fact_id\": \"book3-offer-remains\", \"revision\": 1}], \"summary\": \"resident volunteer offer.repair_interval is confirmed open.\", \"why_matters_now\": \"Accepted fact book3-offer-remains sets current resident volunteer offer.repair_interval to confirmed open, but Book 8 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"fact_id\": \"book3-witness-bounded\", \"revision\": 1}], \"summary\": \"Ren witness role.scope is record checks when asked.\", \"why_matters_now\": \"Accepted fact book3-witness-bounded sets current Ren witness role.scope to record checks when asked, but Book 8 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"fact_id\": \"book3-post-repair-renewal-open\", \"revision\": 1}], \"summary\": \"shared-building rota.post_repair_renewal is unresolved.\", \"why_matters_now\": \"Accepted fact book3-post-repair-renewal-open is superseded for Book 8 by current fact book4-renewal-by-asking, which sets shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"fact_id\": \"book4-rota-copy-source\", \"revision\": 1}], \"summary\": \"post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.\", \"why_matters_now\": \"Accepted fact book4-rota-copy-source sets current post-repair rota.apparent assignments to marks copied from the temporary lift-repair rota; current offers are not established by those marks, but Book 8 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"fact_id\": \"book4-resident-controlled-grid\", \"revision\": 1}], \"summary\": \"public rota.coverage visibility is covered intervals are counted while names and reasons remain private.\", \"why_matters_now\": \"Accepted fact book4-resident-controlled-grid is superseded for Book 8 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"fact_id\": \"book4-renewal-by-asking\", \"revision\": 1}], \"summary\": \"shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.\", \"why_matters_now\": \"Accepted fact book4-renewal-by-asking sets current shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves, but Book 8 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-window-labeled-count\", \"revision\": 1}], \"summary\": \"public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.\", \"why_matters_now\": \"Accepted fact book5-window-labeled-count is superseded for Book 8 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-anonymous-offer-window\", \"revision\": 1}], \"summary\": \"anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.\", \"why_matters_now\": \"Accepted fact book5-anonymous-offer-window is superseded for Book 8 by current fact book7-fresh-inspection-permission-ends, which sets anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered..\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-ren-date-check-boundary\", \"revision\": 1}], \"summary\": \"Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.\", \"why_matters_now\": \"Accepted fact book5-ren-date-check-boundary is superseded for Book 8 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-uncovered-interval-is-not-an-offer\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3\", \"fact_id\": \"book6-uncovered-interval-is-not-an-offer\", \"revision\": 1}], \"summary\": \"public rota.coverage visibility is this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.\", \"why_matters_now\": \"Accepted fact book6-uncovered-interval-is-not-an-offer sets current public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval, but Book 8 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-ren-check-is-not-standing\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3\", \"fact_id\": \"book6-ren-check-is-not-standing\", \"revision\": 1}], \"summary\": \"Ren witness role.verification limit is Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence.\", \"why_matters_now\": \"Accepted fact book6-ren-check-is-not-standing is superseded for Book 8 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-dates-suffice-without-a-name\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-6-open-interval-v3\", \"fact_id\": \"book6-dates-suffice-without-a-name\", \"revision\": 1}], \"summary\": \"public count.necessary evidence is the dates establish which interval was covered; the resident's name and reason are not needed.\", \"why_matters_now\": \"Accepted fact book6-dates-suffice-without-a-name is superseded for Book 8 by current fact book7-physical-record-needs-no-resident-name, which sets public count.necessary evidence to For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven..\"}, {\"disposition\": \"irrelevant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-fresh-inspection-permission-ends\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-fresh-inspection-permission-ends\", \"revision\": 1}], \"summary\": \"anonymous resident offer.interval choice is A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered..\", \"why_matters_now\": \"Accepted fact book7-fresh-inspection-permission-ends sets current anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered., but Book 8 planning does not reference it, so it remains derived support only.\"}], \"trigger_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-physical-record-needs-no-resident-name\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-ren-date-check-is-sufficient\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-7-quiet-basin-v1\", \"fact_id\": \"book7-rain-garden-seep-identified\", \"revision\": 1}]}, \"snapshot_sha256\": \"71239979a6061345b8b8b7d07851221b2f755e0cee7064fdf5627c2c3d7ae9d5\"}, \"author_source\": {\"accepted_book_direction\": {\"accepted_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483\", \"revision\": 1}, \"artifact_id\": \"book-8-direction\", \"authority\": \"accepted_book_direction_read_only\", \"content_hash\": \"sha256:89c94f67a00b56aff0bebca96a04acd6727a51e632913d6b7d8d56cc92d3f020\", \"current_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483\", \"revision\": 1}, \"direction\": {\"book_number\": 8, \"identity\": {\"alternatives\": [], \"architecture_preferences\": null, \"author_overrides\": [], \"best_basis\": \"genre_aligned\", \"central_engine\": {\"change\": \"Inez learns to ask what a count measures before inferring who acted. Nessa replaces a people-shaped tally with a clear machine-cycle label, while the neighbors leave individual use private. Ren is not needed as a standing verifier.\", \"conflict\": \"Inez tests the visible clean-cycle indicator against the dated maintenance notice. Nessa needs a useful notice that distinguishes machine cycles from resident use without turning the board into a people-count. Ren does not become a routine checker; the record must carry the explanation.\", \"resistance\": \"The display counts machine programs, while the sign-up records resident washes; a scheduled clean cycle and an unrecorded wash can both fit the first number until their dates and indicators are compared.\", \"stakes\": \"Treating a machine total as a resident tally could invite an unsupported accusation and make the laundry room less usable; dismissing the discrepancy could leave the public information misleading.\", \"want\": \"Inez wants to explain why the shared washer display shows one more cycle than the wash sign-up records.\"}, \"characters\": [{\"arc_type\": \"growth\", \"name\": \"Inez Vale\", \"structural_role\": \"protagonist\", \"undergoes_central_change\": true}, {\"arc_type\": \"growth\", \"name\": \"Ren Ito\", \"structural_role\": \"ally\", \"undergoes_central_change\": true}, {\"arc_type\": \"growth\", \"name\": \"Nessa Flores\", \"structural_role\": \"supporting\", \"undergoes_central_change\": true}], \"confidence\": null, \"core_answer\": \"The washer display counts complete machine programs, including its scheduled tub-clean cycle; the one-cycle difference does not identify or establish an unrecorded resident wash.\", \"genre_contract_snapshot\": {\"audience_product\": \"Intellectual satisfaction, epistemic certainty, revelation.\", \"common_failure_modes\": [\"The detective spends more time in therapy than investigating clues\", \"The puzzle is resolved by a magic coincidence rather than deduction\"], \"core_truth\": \"The truth exists, can be discovered through logic, and has a cost.\", \"default_engine_biases\": [\"Deductive logic and plot progression are primary; interiority serves clue logic\"], \"display_name\": \"Mystery\", \"forbidden_mismatches\": [\"no logical explanation\", \"unsolvable puzzle\", \"the real mystery is forgiving oneself\", \"random culprit introduced at the last minute without clues\"], \"genre_id\": \"mystery\", \"optional_tropes\": [\"noir detective\", \"locked room puzzle\", \"unreliable witness\"], \"primary_excitement_beats\": [\"the crime or puzzle presented\", \"red herring or false lead\", \"key clue discovered\", \"the detective endangered or high stakes\", \"the final revelation or confrontation\"], \"psychology_budget\": {\"character_texture\": \"encouraged\", \"level\": \"functional\", \"motivation_clarity\": \"required\", \"psychological_depth\": \"optional\", \"reason\": \"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"}, \"recommended_subversions\": [\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"], \"required_tropes\": [\"clue logic\", \"clever deduction\", \"suspect pool\"], \"scope_profile\": {\"cast_load\": \"medium\", \"compression_strategies\": [\"Use a compact suspect pool.\", \"Limit clue logic to one central chain.\", \"Avoid parallel timelines unless length expands.\"], \"default_length\": \"novel\", \"expansion_strategies\": [\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"], \"mechanical_load\": \"medium\", \"minimum_viable_length\": \"short_story\", \"narrative_runway\": \"medium\", \"natural_lengths\": [\"short_story\", \"novella\", \"novel\"], \"recommended_complexity\": \"standard\", \"scope_failure_modes\": [\"Too many suspects for the chosen length.\", \"Layered clue logic has no room for fair setup and payoff.\"], \"worldbuilding_load\": \"low\"}, \"setup_contract\": {\"baseline_world_establishment\": \"required\", \"compression_strategies\": [\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"], \"emotional_runway\": \"medium\", \"forbidden_shortcuts\": [\"Stating the crime's significance without showing why the community/victim mattered\"], \"minimum_setup_beats\": [\"Establish the detective's context or state of the world\", \"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\", \"Establish the legitimacy of the investigation\"], \"relationship_establishment\": \"optional\"}}, \"genre_profile\": null, \"hard_constraints\": [\"Resolve the extra-cycle discrepancy through a visible clean-cycle indicator and dated maintenance evidence available to the reader.\", \"The washer display counts machine programs, not people; no resident is identified, accused, or monitored.\", \"The public notice distinguishes a machine-maintenance cycle from a resident wash without collecting residents' names or private reasons.\", \"Nessa makes the notice useful without becoming the laundry room's permanent coordinator.\", \"Ren acquires no standing verification duty; the dated record must be sufficient.\", \"The accepted Rooms in Common Series remains ongoing and preserves resident-controlled choices.\"], \"not_this\": [\"A repeat of Book 7's physical rain-basin seep mystery.\", \"An unlogged resident wash, theft, sabotage, or culprit reveal unsupported by the machine evidence.\", \"A people-count, camera, sign-in requirement, or disclosure of a resident's identity or reason.\", \"Making Ren the permanent verifier of appliance use or service records.\"], \"open_questions\": [\"Which visible indicator lets the reader distinguish the scheduled clean cycle from a resident wash before the explanation?\", \"What short public wording makes clear that the display counts machine cycles rather than residents?\"], \"recommendation_mode\": \"opinionated\", \"rejected_directions\": [\"Repeat the Book 7 rain-seep investigation; it would not add a new attraction.\", \"Explain the extra cycle by accusing an unnamed resident; the machine total cannot establish a person.\", \"Add cameras or resident sign-ins; that would solve a count by collecting unnecessary personal data.\"], \"story_type\": {\"genre\": \"mystery\", \"length_class\": \"short_story\", \"medium\": \"short_story\", \"mode\": \"intimate\", \"subgenres\": [], \"target_audience\": \"adult\"}, \"target_experience\": {\"avoid\": [\"easy accusation\"], \"avoided_experiences\": [\"easy accusation\"], \"emotional_trajectory\": null, \"genre_emotion_stack\": null, \"pov_experience_contracts\": null, \"primary\": \"curiosity\", \"primary_emotional_promise\": \"curiosity\", \"progression\": \"curiosity -> suspicion -> testing -> recognition\", \"secondary\": [\"tenderness\", \"earned trust\"], \"secondary_palette\": [\"tenderness\", \"earned trust\"]}, \"title\": \"The Extra Turn\", \"why_this_is_best\": \"This is materially distinct from Book 7's water-path mystery while carrying forward its accepted lesson that physical records can resolve a discrepancy without naming a resident. A scheduled cleaning program gives the reader a fair, inspectable mechanism; the answer improves the shared notice without converting care into surveillance or making any neighbor a recurring verifier.\"}, \"series_commitment_ids\": [\"fair_local_mystery\", \"permission_current_only\", \"resident_controlled_practice\"]}, \"freshness\": \"current\", \"lifecycle\": \"accepted\", \"proposal_id\": \"book-direction-3920a9428ae74835be3f5d936eea0ba6\", \"revision\": 2, \"snapshot_sha256\": \"a52d786174dae27a0ae1e4cc60cbbb90564336d20b84f725ec9fc1d563aacd46\", \"source_item_id\": \"series-book-direction-8-89c94f67a00b\"}, \"book_source\": [{\"content\": \"Use the accepted Book 8 Direction as the story identity for this noncanonical working proposal. Open on a shared washer display one cycle above the wash sign-up. The visible tub-clean indicator and dated maintenance notice should let the reader distinguish a machine program from a resident wash. Carry forward Book 7's accepted lesson that a physical record can answer a public discrepancy without a resident's name, while keeping the rain-basin seep a distinct prior mystery. Do not infer an unrecorded person, collect resident identities, add surveillance, or make Ren a standing verifier. Nessa wants the notice useful without a permanent personal duty. The Series remains ongoing.\", \"group\": \"book-8\", \"id\": \"book-8-source\", \"title\": \"The Extra Turn - Book 8 source\"}, {\"accepted_source\": {\"accepted_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483\", \"revision\": 1}, \"artifact_id\": \"book-8-direction\", \"authority\": \"accepted_book_direction_read_only\", \"content_hash\": \"sha256:89c94f67a00b56aff0bebca96a04acd6727a51e632913d6b7d8d56cc92d3f020\", \"current_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483\", \"revision\": 1}, \"freshness\": \"current\", \"lifecycle\": \"accepted\", \"proposal_id\": \"book-direction-3920a9428ae74835be3f5d936eea0ba6\", \"revision\": 2, \"snapshot_sha256\": \"a52d786174dae27a0ae1e4cc60cbbb90564336d20b84f725ec9fc1d563aacd46\"}, \"content\": \"{\\\"book_number\\\": 8, \\\"identity\\\": {\\\"alternatives\\\": [], \\\"architecture_preferences\\\": null, \\\"author_overrides\\\": [], \\\"best_basis\\\": \\\"genre_aligned\\\", \\\"central_engine\\\": {\\\"change\\\": \\\"Inez learns to ask what a count measures before inferring who acted. Nessa replaces a people-shaped tally with a clear machine-cycle label, while the neighbors leave individual use private. Ren is not needed as a standing verifier.\\\", \\\"conflict\\\": \\\"Inez tests the visible clean-cycle indicator against the dated maintenance notice. Nessa needs a useful notice that distinguishes machine cycles from resident use without turning the board into a people-count. Ren does not become a routine checker; the record must carry the explanation.\\\", \\\"resistance\\\": \\\"The display counts machine programs, while the sign-up records resident washes; a scheduled clean cycle and an unrecorded wash can both fit the first number until their dates and indicators are compared.\\\", \\\"stakes\\\": \\\"Treating a machine total as a resident tally could invite an unsupported accusation and make the laundry room less usable; dismissing the discrepancy could leave the public information misleading.\\\", \\\"want\\\": \\\"Inez wants to explain why the shared washer display shows one more cycle than the wash sign-up records.\\\"}, \\\"characters\\\": [{\\\"arc_type\\\": \\\"growth\\\", \\\"name\\\": \\\"Inez Vale\\\", \\\"structural_role\\\": \\\"protagonist\\\", \\\"undergoes_central_change\\\": true}, {\\\"arc_type\\\": \\\"growth\\\", \\\"name\\\": \\\"Ren Ito\\\", \\\"structural_role\\\": \\\"ally\\\", \\\"undergoes_central_change\\\": true}, {\\\"arc_type\\\": \\\"growth\\\", \\\"name\\\": \\\"Nessa Flores\\\", \\\"structural_role\\\": \\\"supporting\\\", \\\"undergoes_central_change\\\": true}], \\\"confidence\\\": null, \\\"core_answer\\\": \\\"The washer display counts complete machine programs, including its scheduled tub-clean cycle; the one-cycle difference does not identify or establish an unrecorded resident wash.\\\", \\\"genre_contract_snapshot\\\": {\\\"audience_product\\\": \\\"Intellectual satisfaction, epistemic certainty, revelation.\\\", \\\"common_failure_modes\\\": [\\\"The detective spends more time in therapy than investigating clues\\\", \\\"The puzzle is resolved by a magic coincidence rather than deduction\\\"], \\\"core_truth\\\": \\\"The truth exists, can be discovered through logic, and has a cost.\\\", \\\"default_engine_biases\\\": [\\\"Deductive logic and plot progression are primary; interiority serves clue logic\\\"], \\\"display_name\\\": \\\"Mystery\\\", \\\"forbidden_mismatches\\\": [\\\"no logical explanation\\\", \\\"unsolvable puzzle\\\", \\\"the real mystery is forgiving oneself\\\", \\\"random culprit introduced at the last minute without clues\\\"], \\\"genre_id\\\": \\\"mystery\\\", \\\"optional_tropes\\\": [\\\"noir detective\\\", \\\"locked room puzzle\\\", \\\"unreliable witness\\\"], \\\"primary_excitement_beats\\\": [\\\"the crime or puzzle presented\\\", \\\"red herring or false lead\\\", \\\"key clue discovered\\\", \\\"the detective endangered or high stakes\\\", \\\"the final revelation or confrontation\\\"], \\\"psychology_budget\\\": {\\\"character_texture\\\": \\\"encouraged\\\", \\\"level\\\": \\\"functional\\\", \\\"motivation_clarity\\\": \\\"required\\\", \\\"psychological_depth\\\": \\\"optional\\\", \\\"reason\\\": \\\"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\\\"}, \\\"recommended_subversions\\\": [\\\"The detective solves the mystery perfectly but the social/legal outcome is compromised\\\"], \\\"required_tropes\\\": [\\\"clue logic\\\", \\\"clever deduction\\\", \\\"suspect pool\\\"], \\\"scope_profile\\\": {\\\"cast_load\\\": \\\"medium\\\", \\\"compression_strategies\\\": [\\\"Use a compact suspect pool.\\\", \\\"Limit clue logic to one central chain.\\\", \\\"Avoid parallel timelines unless length expands.\\\"], \\\"default_length\\\": \\\"novel\\\", \\\"expansion_strategies\\\": [\\\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\\\"], \\\"mechanical_load\\\": \\\"medium\\\", \\\"minimum_viable_length\\\": \\\"short_story\\\", \\\"narrative_runway\\\": \\\"medium\\\", \\\"natural_lengths\\\": [\\\"short_story\\\", \\\"novella\\\", \\\"novel\\\"], \\\"recommended_complexity\\\": \\\"standard\\\", \\\"scope_failure_modes\\\": [\\\"Too many suspects for the chosen length.\\\", \\\"Layered clue logic has no room for fair setup and payoff.\\\"], \\\"worldbuilding_load\\\": \\\"low\\\"}, \\\"setup_contract\\\": {\\\"baseline_world_establishment\\\": \\\"required\\\", \\\"compression_strategies\\\": [\\\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\\\"], \\\"emotional_runway\\\": \\\"medium\\\", \\\"forbidden_shortcuts\\\": [\\\"Stating the crime's significance without showing why the community/victim mattered\\\"], \\\"minimum_setup_beats\\\": [\\\"Establish the detective's context or state of the world\\\", \\\"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\\\", \\\"Establish the legitimacy of the investigation\\\"], \\\"relationship_establishment\\\": \\\"optional\\\"}}, \\\"genre_profile\\\": null, \\\"hard_constraints\\\": [\\\"Resolve the extra-cycle discrepancy through a visible clean-cycle indicator and dated maintenance evidence available to the reader.\\\", \\\"The washer display counts machine programs, not people; no resident is identified, accused, or monitored.\\\", \\\"The public notice distinguishes a machine-maintenance cycle from a resident wash without collecting residents' names or private reasons.\\\", \\\"Nessa makes the notice useful without becoming the laundry room's permanent coordinator.\\\", \\\"Ren acquires no standing verification duty; the dated record must be sufficient.\\\", \\\"The accepted Rooms in Common Series remains ongoing and preserves resident-controlled choices.\\\"], \\\"not_this\\\": [\\\"A repeat of Book 7's physical rain-basin seep mystery.\\\", \\\"An unlogged resident wash, theft, sabotage, or culprit reveal unsupported by the machine evidence.\\\", \\\"A people-count, camera, sign-in requirement, or disclosure of a resident's identity or reason.\\\", \\\"Making Ren the permanent verifier of appliance use or service records.\\\"], \\\"open_questions\\\": [\\\"Which visible indicator lets the reader distinguish the scheduled clean cycle from a resident wash before the explanation?\\\", \\\"What short public wording makes clear that the display counts machine cycles rather than residents?\\\"], \\\"recommendation_mode\\\": \\\"opinionated\\\", \\\"rejected_directions\\\": [\\\"Repeat the Book 7 rain-seep investigation; it would not add a new attraction.\\\", \\\"Explain the extra cycle by accusing an unnamed resident; the machine total cannot establish a person.\\\", \\\"Add cameras or resident sign-ins; that would solve a count by collecting unnecessary personal data.\\\"], \\\"story_type\\\": {\\\"genre\\\": \\\"mystery\\\", \\\"length_class\\\": \\\"short_story\\\", \\\"medium\\\": \\\"short_story\\\", \\\"mode\\\": \\\"intimate\\\", \\\"subgenres\\\": [], \\\"target_audience\\\": \\\"adult\\\"}, \\\"target_experience\\\": {\\\"avoid\\\": [\\\"easy accusation\\\"], \\\"avoided_experiences\\\": [\\\"easy accusation\\\"], \\\"emotional_trajectory\\\": null, \\\"genre_emotion_stack\\\": null, \\\"pov_experience_contracts\\\": null, \\\"primary\\\": \\\"curiosity\\\", \\\"primary_emotional_promise\\\": \\\"curiosity\\\", \\\"progression\\\": \\\"curiosity -> suspicion -> testing -> recognition\\\", \\\"secondary\\\": [\\\"tenderness\\\", \\\"earned trust\\\"], \\\"secondary_palette\\\": [\\\"tenderness\\\", \\\"earned trust\\\"]}, \\\"title\\\": \\\"The Extra Turn\\\", \\\"why_this_is_best\\\": \\\"This is materially distinct from Book 7's water-path mystery while carrying forward its accepted lesson that physical records can resolve a discrepancy without naming a resident. A scheduled cleaning program gives the reader a fair, inspectable mechanism; the answer improves the shared notice without converting care into surveillance or making any neighbor a recurring verifier.\\\"}, \\\"series_commitment_ids\\\": [\\\"fair_local_mystery\\\", \\\"permission_current_only\\\", \\\"resident_controlled_practice\\\"]}\", \"group\": \"book-8\", \"id\": \"series-book-direction-8-89c94f67a00b\", \"title\": \"Accepted Book 8 Direction\"}], \"creative_intentions\": [], \"story_vision\": [{\"content\": \"Rooms in Common remains an ongoing Series of fair, bounded mysteries in one shared building. Each answer should come from evidence a reader can follow and should change how neighbors make room for care without treating consensual care as suspicious. Shared practices preserve each affected resident's choice and keep private details out of public view; access remains bounded by purpose and interval, and an end date never renews itself. Accepted Books 1-7 have carried this through dated offers, a rota boundary, and Book 7's rain-basin mystery. In The Quiet Basin, a measured refill and paper-wick test established a low fracture beneath the overflow as the observed seep; the one-day inspection permission ended with inspection, and a resident's name or reason was unnecessary. Ren's requested date check remained one-time. The accepted Book 8 Direction is The Extra Turn: the shared washer display is one cycle above its wash sign-up because its scheduled tub-clean program advances the same machine counter. This is the next selected local mystery, not an ending for the Series. Its visible indicator and dated maintenance evidence should support fair inference without identifying or monitoring a resident. Aim for curiosity, uncertainty, investigation, and recognition, with tenderness and earned trust after the answer. This is a noncanonical working Series vision; the accepted Series Direction remains ongoing.\", \"id\": \"story-vision\", \"title\": \"Story Vision\"}]}, \"book_number\": 8, \"operation\": \"develop\", \"schema\": \"auteur_working_book_architecture_request_v1\", \"series_architecture\": {\"candidate\": {\"complex_emotions\": [{\"basic_emotions\": [\"surprise\", \"joy\"], \"context\": \"The reader understands the fair answer and sees neighbors respond with care without converting the resident's choice into a public claim.\", \"id\": \"tender_recognition\", \"title\": \"Tender recognition\"}, {\"basic_emotions\": [\"joy\", \"fear\"], \"context\": \"Confidence grows because neighbors respect the limits of what an offer says, even while the reader remains aware that future care is not guaranteed.\", \"id\": \"earned_trust\", \"title\": \"Earned trust\"}], \"emotion_targets\": [{\"aesthetic_strategy\": \"Present the relevant clue plainly and let the reader compare it with the stated interval.\", \"eliciting_condition\": \"A visible discrepancy can be explained by more than one fair account of dates or scope.\", \"emotion\": \"surprise\", \"id\": \"curiosity\", \"intended_effect\": \"Invite the reader to ask what the shared record actually says about the interval.\", \"provenance\": \"author_declared\", \"role\": \"primary\"}, {\"aesthetic_strategy\": \"Keep the pressure practical and interpersonal; do not manufacture a villain or threat.\", \"eliciting_condition\": \"An outdated count could be mistaken for a current offer, while asking for a name would violate privacy.\", \"emotion\": \"fear\", \"id\": \"unease\", \"intended_effect\": \"Make the consequences of mistaken assumptions felt without suggesting that consensual care is sinister.\", \"provenance\": \"author_declared\", \"role\": \"supporting\"}, {\"aesthetic_strategy\": \"Make the resolution follow from clues already available and keep its scope bounded.\", \"eliciting_condition\": \"Earlier evidence connects to the precise interval and purpose of the offer.\", \"emotion\": \"surprise\", \"id\": \"recognition\", \"intended_effect\": \"Give the reader the pleasure of seeing how the dates and stated boundaries explain the discrepancy.\", \"provenance\": \"author_declared\", \"role\": \"supporting\"}], \"genre_contracts\": [{\"aesthetic_strategies\": [\"Make dates, counts and mechanisms readable as clues.\", \"Keep identities and reasons private when they are not needed to solve the question.\", \"Allow social tenderness alongside intellectual satisfaction.\"], \"complex_emotion_ids\": [\"tender_recognition\", \"earned_trust\"], \"emotion_target_ids\": [\"curiosity\", \"unease\", \"recognition\"], \"genre_node_id\": \"mystery_genre\", \"narrative_engine\": \"A bounded discrepancy in a shared practice prompts a fair inquiry; visible evidence resolves the local question, and the answer changes the practice without making consensual care a villain.\", \"payoff_expectations\": [\"Each Book resolves its central local mystery through evidence available to the reader.\", \"The answer preserves resident choice and does not imply that an expired offer renews itself.\", \"A changed practice carries learning forward without closing the accepted ongoing Series.\"], \"role\": \"governing\", \"structural_pattern\": \"Establish the discrepancy, preserve plausible readings, use a visible record or mechanism to test them, reveal what the evidence does and does not establish, then make a proportionate practice change.\", \"trope_function_refs\": [{\"function_index\": 0, \"trope_node_id\": \"fair_time_clue\"}, {\"function_index\": 1, \"trope_node_id\": \"bounded_public_record\"}], \"trope_functions\": [\"A visible, fair clue lets the reader determine what a shared count or record actually includes.\", \"A useful public record communicates the scope of evidence without identifying the person whose action is not established.\"]}], \"genre_interactions\": [], \"interpretations\": [], \"links\": [{\"function\": \"is structured as\", \"id\": \"engine_uses_mystery\", \"source\": \"local_mystery_engine\", \"target\": \"mystery_genre\"}, {\"function\": \"repeatedly tests\", \"id\": \"engine_tracks_intervals\", \"source\": \"local_mystery_engine\", \"target\": \"offer_interval_thread\"}, {\"function\": \"makes concrete\", \"id\": \"thread_protects_choice\", \"source\": \"offer_interval_thread\", \"target\": \"resident_choice_theme\"}, {\"function\": \"enables fair inference in\", \"id\": \"clue_supports_fairness\", \"source\": \"fair_time_clue\", \"target\": \"mystery_genre\"}, {\"function\": \"supports\", \"id\": \"record_preserves_privacy\", \"source\": \"bounded_public_record\", \"target\": \"resident_choice_theme\"}, {\"function\": \"elicits and resolves\", \"id\": \"engine_builds_curiosity\", \"source\": \"local_mystery_engine\", \"target\": \"curious_reader\"}, {\"function\": \"takes a distinct current form in\", \"id\": \"book8_is_local_mystery\", \"source\": \"local_mystery_engine\", \"target\": \"book8_machine_cycle\"}, {\"function\": \"fairly explains\", \"id\": \"maintenance_clue_tests_count\", \"source\": \"service_cycle_clue\", \"target\": \"book8_machine_cycle\"}, {\"function\": \"is limited by\", \"id\": \"machine_count_not_person\", \"source\": \"book8_machine_cycle\", \"target\": \"count_scope_preserves_privacy\"}, {\"function\": \"makes the distinction usable through\", \"id\": \"public_label_preserves_privacy\", \"source\": \"bounded_public_record\", \"target\": \"count_scope_preserves_privacy\"}], \"nodes\": [{\"category\": \"engine\", \"id\": \"local_mystery_engine\", \"parent_id\": null, \"scope\": \"series\", \"summary\": \"Main Series engine. Neighbors explain fair, bounded discrepancies in shared building practices through evidence available to the reader. Privacy and partial records resist easy attribution. The answer changes a practice while preserving resident choice and keeping the Series open. Accepted Book 7 used measured evidence to identify a rain-basin seep; accepted Book 8 selects a different mechanism, a washer counter that includes a scheduled tub-clean program.\", \"title\": \"Fair bounded local mystery\"}, {\"category\": \"genre\", \"id\": \"mystery_genre\", \"parent_id\": null, \"scope\": \"series\", \"summary\": \"The Series Direction promises a fair, bounded mystery in every Book; its answer must be inferable from evidence presented in the story.\", \"title\": \"Fair-play mystery\"}, {\"category\": \"thread\", \"id\": \"offer_interval_thread\", \"parent_id\": null, \"scope\": \"series\", \"summary\": \"Longitudinal Series thread: access and care offers remain bounded by purpose, person and interval; an end date does not renew itself. Books 1-6 carry this history forward. It informs later Books without forcing every local mystery to repeat a rota or permission puzzle.\", \"title\": \"Purpose and interval of care\"}, {\"category\": \"theme\", \"id\": \"resident_choice_theme\", \"parent_id\": null, \"scope\": \"series\", \"summary\": \"Shared practices can make care dependable only when affected residents retain choice, private details stay private, and an end date does not renew itself.\", \"title\": \"Care with resident-controlled choice\"}, {\"category\": \"trope\", \"id\": \"fair_time_clue\", \"parent_id\": null, \"scope\": \"series\", \"summary\": \"Fair, inspectable records or measurements let the reader distinguish what a count or interval actually covers from what it cannot establish about a person. Book 7 uses dated water levels and a physical test; Book 8 uses the washer display, its visible tub-clean indicator and a dated maintenance notice.\", \"title\": \"Fair time-bound clue\"}, {\"category\": \"trope\", \"id\": \"bounded_public_record\", \"parent_id\": null, \"scope\": \"series\", \"summary\": \"A shared public record states what its evidence measures without exposing who acted or why. In Book 8, the washer display counts machine programs, not residents; the notice distinguishes a maintenance cycle from a wash without becoming a people-count.\", \"title\": \"Bounded public record\"}, {\"category\": \"reader_experience\", \"id\": \"curious_reader\", \"parent_id\": null, \"scope\": \"series\", \"summary\": \"The reader follows a precise discrepancy through uncertainty and a fair test to recognition, then sees neighbors preserve clarity, tenderness and choice. A later Book can change the shared practice without turning the answer into a standing promise.\", \"title\": \"Curiosity moving toward recognition\"}, {\"category\": \"engine\", \"id\": \"book8_machine_cycle\", \"parent_id\": \"local_mystery_engine\", \"scope\": \"book 8\", \"summary\": \"The accepted Book 8 Direction selects a washer total one cycle above the wash sign-up. The scheduled tub-clean program advances the same machine counter; the discrepancy does not establish an unrecorded resident wash.\", \"title\": \"Book 8 machine-cycle discrepancy\"}, {\"category\": \"structure\", \"id\": \"service_cycle_clue\", \"parent_id\": \"book8_machine_cycle\", \"scope\": \"book 8\", \"summary\": \"A visible tub-clean indicator and dated maintenance notice allow the reader to test whether the extra count is a machine program rather than a resident wash.\", \"title\": \"Visible maintenance-cycle evidence\"}, {\"category\": \"theme\", \"id\": \"count_scope_preserves_privacy\", \"parent_id\": \"bounded_public_record\", \"scope\": \"book 8\", \"summary\": \"The display measures machine programs, not residents. The explanation remains useful without names, motives, sign-ins or surveillance.\", \"title\": \"A count is not a person\"}], \"open_question_ids\": [\"q-series-practice-privacy\"], \"open_questions\": [\"How can shared practices preserve affected residents' choices and keep private details out of public display?\"], \"opportunities\": [], \"phases\": [{\"aesthetic\": \"Keep the relevant object, count or date legible; protect private details that are unnecessary to the inference.\", \"genre_activations\": [], \"genres\": [{\"genre\": \"mystery\", \"role\": \"governing\"}], \"id\": \"discrepancy\", \"narrative_function\": \"Each Book begins with a local discrepancy that can be answered fairly from available evidence; the mechanism may vary across Books.\", \"order\": 1, \"parallel_with\": [], \"reader_experience\": \"Curiosity: a record or shared practice invites a precise question.\", \"scope\": \"series\", \"title\": \"A bounded discrepancy\", \"transition\": \"A small mismatch makes the stated purpose or interval matter.\"}, {\"aesthetic\": \"Keep the relevant object, count or date legible; protect private details that are unnecessary to the inference.\", \"genre_activations\": [], \"genres\": [{\"genre\": \"mystery\", \"role\": \"governing\"}], \"id\": \"fair_inquiry\", \"narrative_function\": \"Neighbors test what the evidence measures and distinguishes without inferring an identity, motive or future consent.\", \"order\": 2, \"parallel_with\": [], \"reader_experience\": \"Unease without easy accusation; the reader tests plausible explanations alongside the neighbors.\", \"scope\": \"series\", \"title\": \"Inquiry within privacy\", \"transition\": \"A fair clue resolves the local question without turning care into wrongdoing.\"}, {\"aesthetic\": \"Keep the relevant object, count or date legible; protect private details that are unnecessary to the inference.\", \"genre_activations\": [], \"genres\": [{\"genre\": \"mystery\", \"role\": \"governing\"}], \"id\": \"practice_changes\", \"narrative_function\": \"The answer changes how the shared building makes room for care while preserving the affected resident's choice and keeping private details out of public display.\", \"order\": 3, \"parallel_with\": [], \"reader_experience\": \"Recognition, followed by tenderness and earned trust.\", \"scope\": \"series\", \"title\": \"A practice changes\", \"transition\": \"The local mystery closes; its learning may inform later Books without imposing a standing duty or closing the ongoing Series.\"}], \"schema_version\": 2, \"summary\": \"Rooms in Common remains an ongoing Series of fair, bounded mysteries in one shared building. Each Book answers a local discrepancy from evidence the reader can inspect, then changes a shared practice without exposing residents or making consensual care suspicious. Books 1-6 established the history of dated offers and open intervals. Accepted Book 7, The Quiet Basin, resolved a distinct rain-basin seep through measured physical evidence and a bounded inspection. The accepted Book 8 Direction, The Extra Turn, selects a different machine-count mystery: the washer display includes a scheduled tub-clean cycle. This selected Book remains part of an open Series, not its conclusion.\"}, \"candidate_sha256\": \"481866f760232173866fef8b34f2466f1d8fedb25a0e4e578930d8f203b0e069\", \"open_questions\": [{\"id\": \"q-series-practice-privacy\", \"index\": 0, \"sha256\": \"17e2589bc632610a5be94b187c5b68c4662cfa6408d1c0644d98d079e0c67794\", \"text\": \"How can shared practices preserve affected residents' choices and keep private details out of public display?\"}], \"request_sha256\": \"e8fc228a92c22915fe054e53fdba6393a0a2107ea2fa65c9b28da5a3f02434f5\"}, \"visible_source_ids\": [\"book-8-source\", \"series-book-direction-8-89c94f67a00b\", \"story-vision\"]}",
+  "settings": {
+    "book_number": 8,
+    "series_request_sha256": "e8fc228a92c22915fe054e53fdba6393a0a2107ea2fa65c9b28da5a3f02434f5",
+    "source_sha256": "9976171977644dfef399f87bd34bcbd991d4092628e84f0c5a64be30223661a0",
+    "freshness_format": 1,
+    "develop_instruction": 3,
+    "accepted_series_history_sha256": "71239979a6061345b8b8b7d07851221b2f755e0cee7064fdf5627c2c3d7ae9d5"
+  },
+  "request_sha256": "3250105776090ce58a449fd6162c1c9157a86194bba073d296bed5d6ae0d3473",
+  "output_contract": {
+    "schema": "auteur_host_agent_output_contract_v1",
+    "version": 1,
+    "model": "WorkingBookArchitecture",
+    "json_schema": {
+      "$defs": {
+        "AgentElement": {
+          "additionalProperties": false,
+          "description": "A Book-level motive or constraint. A proper name requires a visible source for the name.",
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "name": {
+              "anyOf": [
+                {
+                  "maxLength": 120,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Name"
+            },
+            "name_source": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Ref"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            }
+          },
+          "required": [
+            "id",
+            "text"
+          ],
+          "title": "AgentElement",
+          "type": "object"
+        },
+        "AlternativeElement": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "title": {
+              "maxLength": 160,
+              "minLength": 1,
+              "title": "Title",
+              "type": "string"
+            },
+            "status": {
+              "const": "hypothetical",
+              "title": "Status",
+              "type": "string"
+            },
+            "rationale": {
+              "maxLength": 2000,
+              "minLength": 1,
+              "title": "Rationale",
+              "type": "string"
+            },
+            "responsibility": {
+              "default": "in_service",
+              "enum": [
+                "in_service",
+                "alternative_responsibility"
+              ],
+              "title": "Responsibility",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "title",
+            "status",
+            "rationale"
+          ],
+          "title": "AlternativeElement",
+          "type": "object"
+        },
+        "AssumptionElement": {
+          "additionalProperties": false,
+          "description": "A provisional assumption. An unknown reversal is recorded as unknown; it is not an open author question.",
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "reversal": {
+              "anyOf": [
+                {
+                  "maxLength": 1200,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Reversal"
+            }
+          },
+          "required": [
+            "id",
+            "text"
+          ],
+          "title": "AssumptionElement",
+          "type": "object"
+        },
+        "BookElement": {
+          "additionalProperties": false,
+          "description": "One Book element. Two forms are readable; an element uses only one of them.\n\nLegacy form (Book records written before this correction): `provenance` alone. Its `unresolved`\nvalue mixed unknown attribution, genuine open questions and assumptions without a reversal, so\nlegacy `unresolved` stays ambiguous and is never reinterpreted.\n\nExplicit form: `attribution` (what supports the statement) and `epistemic_status` (where the statement\nstands in the working proposal). Commitment authority is projected from these and from the author\ndecision list. It is never stored, so no element can carry an authority claim of its own.",
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            }
+          },
+          "required": [
+            "id",
+            "text"
+          ],
+          "title": "BookElement",
+          "type": "object"
+        },
+        "ChoiceBlock": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "options": {
+              "items": {
+                "$ref": "#/$defs/BookElement"
+              },
+              "maxItems": 6,
+              "minItems": 2,
+              "title": "Options",
+              "type": "array"
+            },
+            "chosen_option_id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Chosen Option Id",
+              "type": "string"
+            },
+            "costs_kept_visible": {
+              "items": {
+                "$ref": "#/$defs/BookElement"
+              },
+              "maxItems": 12,
+              "minItems": 1,
+              "title": "Costs Kept Visible",
+              "type": "array"
+            },
+            "transformation": {
+              "$ref": "#/$defs/BookElement"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "options",
+            "chosen_option_id",
+            "costs_kept_visible",
+            "transformation"
+          ],
+          "title": "ChoiceBlock",
+          "type": "object"
+        },
+        "ClosureElement": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "closure": {
+              "title": "Closure",
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "closure"
+          ],
+          "title": "ClosureElement",
+          "type": "object"
+        },
+        "ConsequenceElement": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "kind": {
+              "enum": [
+                "changes",
+                "preserves",
+                "complicates"
+              ],
+              "title": "Kind",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "kind"
+          ],
+          "title": "ConsequenceElement",
+          "type": "object"
+        },
+        "DecisionElement": {
+          "additionalProperties": false,
+          "description": "An author decision, bound to one Series open question by index and text hash. It stays unresolved.",
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "series_question_index": {
+              "maximum": 63,
+              "minimum": 0,
+              "title": "Series Question Index",
+              "type": "integer"
+            },
+            "series_question_sha256": {
+              "pattern": "^[0-9a-f]{64}$",
+              "title": "Series Question Sha256",
+              "type": "string"
+            },
+            "series_question_id": {
+              "anyOf": [
+                {
+                  "pattern": "^q-[a-z0-9][a-z0-9_-]{0,60}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Series Question Id"
+            },
+            "series_question_version": {
+              "anyOf": [
+                {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Series Question Version"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "series_question_index",
+            "series_question_sha256"
+          ],
+          "title": "DecisionElement",
+          "type": "object"
+        },
+        "DependencyType": {
+          "enum": [
+            "sets_up",
+            "pays_off",
+            "depends_on",
+            "pressures",
+            "contradicts",
+            "transforms"
+          ],
+          "title": "DependencyType",
+          "type": "string"
+        },
+        "EngineElement": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "condition": {
+              "maxLength": 1200,
+              "minLength": 1,
+              "title": "Condition",
+              "type": "string"
+            },
+            "choice": {
+              "anyOf": [
+                {
+                  "maxLength": 1200,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Choice"
+            },
+            "consequence": {
+              "maxLength": 1200,
+              "minLength": 1,
+              "title": "Consequence",
+              "type": "string"
+            },
+            "changed_state": {
+              "maxLength": 1200,
+              "minLength": 1,
+              "title": "Changed State",
+              "type": "string"
+            },
+            "new_possibility": {
+              "anyOf": [
+                {
+                  "maxLength": 1200,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "New Possibility"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "condition",
+            "consequence",
+            "changed_state"
+          ],
+          "title": "EngineElement",
+          "type": "object"
+        },
+        "FunctionBlock": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "question": {
+              "maxLength": 1000,
+              "minLength": 1,
+              "title": "Question",
+              "type": "string"
+            },
+            "pressure": {
+              "maxLength": 2000,
+              "minLength": 1,
+              "title": "Pressure",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "question",
+            "pressure"
+          ],
+          "title": "FunctionBlock",
+          "type": "object"
+        },
+        "PossibilityElement": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "kind": {
+              "enum": [
+                "enabled",
+                "closed"
+              ],
+              "title": "Kind",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "kind"
+          ],
+          "title": "PossibilityElement",
+          "type": "object"
+        },
+        "Ref": {
+          "additionalProperties": false,
+          "description": "A typed reference: a Series node, a Book element, a visible author-source item, a persistent Series question, or a\nstage of a completed Series-level synthesis carried into this Book as a noncanonical proposal (`series_proposal`).\n\nA `series_question` reference names the question by its stable identity; the owner records the binding (the\nquestion's position and wording at one Series version, and that version). The binding fields are owner-recorded:\na response may repeat them only when they equal what the owner records. They are dropped from the stored JSON\nwhen unset, so records written before question references existed keep their shape and content digest.",
+          "properties": {
+            "kind": {
+              "enum": [
+                "series_node",
+                "book_element",
+                "source_item",
+                "series_question",
+                "series_proposal",
+                "creative_proposal",
+                "prior_book_element"
+              ],
+              "title": "Kind",
+              "type": "string"
+            },
+            "id": {
+              "maxLength": 120,
+              "minLength": 1,
+              "title": "Id",
+              "type": "string"
+            },
+            "series_question_index": {
+              "anyOf": [
+                {
+                  "maximum": 63,
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Series Question Index"
+            },
+            "series_question_sha256": {
+              "anyOf": [
+                {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Series Question Sha256"
+            },
+            "series_question_version": {
+              "anyOf": [
+                {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Series Question Version"
+            }
+          },
+          "required": [
+            "kind",
+            "id"
+          ],
+          "title": "Ref",
+          "type": "object"
+        },
+        "TypedEdge": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "source": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Source",
+              "type": "string"
+            },
+            "target": {
+              "$ref": "#/$defs/Ref"
+            },
+            "dependency": {
+              "$ref": "#/$defs/DependencyType"
+            },
+            "function": {
+              "maxLength": 400,
+              "minLength": 1,
+              "title": "Function",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "source",
+            "target",
+            "dependency",
+            "function"
+          ],
+          "title": "TypedEdge",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "title": "Schema Version",
+          "type": "integer"
+        },
+        "book_number": {
+          "maximum": 60,
+          "minimum": 1,
+          "title": "Book Number",
+          "type": "integer"
+        },
+        "title": {
+          "maxLength": 160,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "function": {
+          "$ref": "#/$defs/FunctionBlock"
+        },
+        "inherited": {
+          "items": {
+            "$ref": "#/$defs/BookElement"
+          },
+          "maxItems": 24,
+          "title": "Inherited",
+          "type": "array"
+        },
+        "engines": {
+          "items": {
+            "$ref": "#/$defs/EngineElement"
+          },
+          "maxItems": 12,
+          "minItems": 1,
+          "title": "Engines",
+          "type": "array"
+        },
+        "agents": {
+          "items": {
+            "$ref": "#/$defs/AgentElement"
+          },
+          "maxItems": 16,
+          "title": "Agents",
+          "type": "array"
+        },
+        "choice": {
+          "$ref": "#/$defs/ChoiceBlock"
+        },
+        "local_resolution": {
+          "items": {
+            "$ref": "#/$defs/ClosureElement"
+          },
+          "maxItems": 16,
+          "minItems": 1,
+          "title": "Local Resolution",
+          "type": "array"
+        },
+        "series_consequences": {
+          "items": {
+            "$ref": "#/$defs/ConsequenceElement"
+          },
+          "maxItems": 16,
+          "minItems": 1,
+          "title": "Series Consequences",
+          "type": "array"
+        },
+        "later_possibilities": {
+          "items": {
+            "$ref": "#/$defs/PossibilityElement"
+          },
+          "maxItems": 16,
+          "title": "Later Possibilities",
+          "type": "array"
+        },
+        "assumptions": {
+          "items": {
+            "$ref": "#/$defs/AssumptionElement"
+          },
+          "maxItems": 24,
+          "minItems": 1,
+          "title": "Assumptions",
+          "type": "array"
+        },
+        "alternatives": {
+          "items": {
+            "$ref": "#/$defs/AlternativeElement"
+          },
+          "maxItems": 12,
+          "title": "Alternatives",
+          "type": "array"
+        },
+        "unresolved": {
+          "items": {
+            "$ref": "#/$defs/BookElement"
+          },
+          "maxItems": 32,
+          "title": "Unresolved",
+          "type": "array"
+        },
+        "open_author_decisions": {
+          "items": {
+            "$ref": "#/$defs/DecisionElement"
+          },
+          "maxItems": 16,
+          "title": "Open Author Decisions",
+          "type": "array"
+        },
+        "typed_edges": {
+          "items": {
+            "$ref": "#/$defs/TypedEdge"
+          },
+          "maxItems": 120,
+          "title": "Typed Edges",
+          "type": "array"
+        }
+      },
+      "required": [
+        "schema_version",
+        "book_number",
+        "title",
+        "function",
+        "engines",
+        "choice",
+        "local_resolution",
+        "series_consequences",
+        "assumptions"
+      ],
+      "title": "WorkingBookArchitecture",
+      "type": "object"
+    },
+    "json_schema_sha256": "c5a75b1577fc31784344e1ce34d420efeb2d04767b68fc6e0c089658a0e392ee"
+  }
+}

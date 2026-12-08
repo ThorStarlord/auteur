@@ -1,0 +1,88 @@
+{
+  "project_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book9-review-20261208\\book9-integrated-book-20261208\\project",
+  "current_stage": "publishing",
+  "status_summary": "Current stage: publishing",
+  "stages": [
+    {
+      "stage": "identity",
+      "is_complete": true,
+      "current_artifact": "story_identity.yaml",
+      "blockers": []
+    },
+    {
+      "stage": "structure",
+      "is_complete": true,
+      "current_artifact": "blueprint.yaml",
+      "blockers": []
+    },
+    {
+      "stage": "realization",
+      "is_complete": true,
+      "current_artifact": "outline.yaml",
+      "blockers": []
+    },
+    {
+      "stage": "drafting",
+      "is_complete": true,
+      "current_artifact": "draft_v*.md",
+      "blockers": []
+    },
+    {
+      "stage": "reasoning",
+      "is_complete": true,
+      "current_artifact": null,
+      "blockers": []
+    },
+    {
+      "stage": "reconciliation",
+      "is_complete": true,
+      "current_artifact": null,
+      "blockers": []
+    },
+    {
+      "stage": "acceptance",
+      "is_complete": true,
+      "current_artifact": null,
+      "blockers": []
+    },
+    {
+      "stage": "assembly",
+      "is_complete": true,
+      "current_artifact": null,
+      "blockers": []
+    },
+    {
+      "stage": "publishing",
+      "is_complete": false,
+      "current_artifact": null,
+      "blockers": []
+    }
+  ],
+  "blockers": [],
+  "actions": [
+    {
+      "label": "Export accepted Book locally",
+      "command": "auteur publish --project . --format html,epub",
+      "authority": "derived_artifact",
+      "description": "Render the current accepted Book to local HTML and EPUB files.",
+      "auto_executable": false
+    }
+  ],
+  "lifecycle": {
+    "total_decisions": 0,
+    "by_stage": {},
+    "simulated": 0,
+    "in_portfolio": 0,
+    "under_review": 0,
+    "accepted": 0,
+    "committed": 0,
+    "diverged": 0,
+    "with_gaps": 0
+  },
+  "commitment": {
+    "has_latest": false,
+    "latest_commitment_id": "",
+    "total_commitments": 0
+  },
+  "errors": []
+}

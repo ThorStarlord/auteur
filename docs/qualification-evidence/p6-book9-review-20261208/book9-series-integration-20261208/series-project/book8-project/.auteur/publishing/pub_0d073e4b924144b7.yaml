@@ -1,0 +1,18 @@
+snapshot_id: pub_0d073e4b924144b7
+artifact_type: book_publishing_snapshot
+authority: derived
+lifecycle: published
+source_book:
+  book_expression_id: book_01:accepted_v003
+  revision: 3
+  content_hash: sha256:716be420eb889980966a7c2bde3c3174cf61af30f38f956377f38fd383f24c00
+title: The Extra Turn
+author: Unknown Author
+chapters:
+- id: chapter_01
+  position: 1
+  title: Chapter 1
+reproducibility:
+  auteur_version: 1.0.0
+  markdown_it_version: '0'
+  python_implementation: cpython

@@ -1,0 +1,83 @@
+artifact_id: chapter_01:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_01
+  revision: 2
+  content_hash: sha256:6a27d24e0cfa90d229eb712b71234bf46de8d6bdb5bf91efff242eb4ea0fe42f
+source_scenes:
+- scene_id: scene_01_01
+  expression_candidate_id: scene_01_01:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:9bdf9a57eb583301df8e5bf3cc65d5dcacee4286a18691633acbd705c979f92c
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:97015603e5b62442113a2254f8f62c669136e4da28d78beadb6db0d8e2b62d53
+  freshness: fresh
+  review_state: none
+- scene_id: scene_01_02
+  expression_candidate_id: scene_01_02:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:6ef6bcbccb74069ebb929db8154ae3b78c57241fc3eef5d9c1e90f4e6e13d2e3
+  source_scene_revision: 3
+  source_scene_content_hash: sha256:9c30bacb96ea11dc9916fe44247072391b027a361fe2c052de99a6c16aef45b9
+  freshness: fresh
+  review_state: none
+- scene_id: scene_01_03
+  expression_candidate_id: scene_01_03:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:44af6ca33a2d751d64839e8aea61a0aac386c0af31a299651636b2604f84e992
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:ed647327112ae497a4ff12073d361c52829d01ff3b9e48b4bc087651f408a14d
+  freshness: fresh
+  review_state: none
+- scene_id: scene_01_04
+  expression_candidate_id: scene_01_04:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:73b24f20b9b5405980d243a804483f1a539585933944c73c5544607c08327a25
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:0b885f9302e909703565494fcbcaa3d00e6207865240abf4e467783fe4e7e0df
+  freshness: fresh
+  review_state: none
+- scene_id: scene_01_05
+  expression_candidate_id: scene_01_05:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:94dd5d948bdbfced023f44ca8039135efe63daa91dccab8808de7ec74665677b
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:fc83f52b65b5942f182342e5746986265e7547a37a98725c176bdd710b1856ad
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- scene_01_01
+- scene_01_02
+- scene_01_03
+- scene_01_04
+- scene_01_05
+section_map:
+- section_id: scene_01_01
+  kind: scene
+  expression_revision: 2
+- section_id: scene_01_02
+  kind: scene
+  expression_revision: 2
+- section_id: scene_01_03
+  kind: scene
+  expression_revision: 2
+- section_id: scene_01_04
+  kind: scene
+  expression_revision: 2
+- section_id: scene_01_05
+  kind: scene
+  expression_revision: 2
+content_hash: sha256:e142c237b470b72e9a36fb3270dd5e10e54c7a42fcd6c2eb899e3cc77f758212
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T16:40:15.214787+00:00'
+accepted_by: delegated-simulated-author

@@ -1,0 +1,53 @@
+proposal_id: book-7-next-decision-b55b6bdb211841b49b822ba17612519d
+book_number: 7
+question: How should Book 7 investigate the rain garden's falling water level while
+  keeping a one-time offer separate from ongoing access?
+recommended_option_id: trace-dated-water-path
+options:
+- option_id: trace-dated-water-path
+  label: Trace the dated water path
+  summary: Inez and Nessa compare dated fill and level marks, and Ren checks one requested
+    observation date. A fresh one-day offer may authorize a bounded inspection, while
+    later access remains uncovered until separately offered.
+  tradeoff: This can identify the local physical cause and make the garden usable
+    for one bounded visit, but it cannot establish a standing watering rota or predict
+    unobserved conditions.
+  incompatible_with_state_refs: []
+  incompatibility_reason: null
+- option_id: defer-garden-use
+  label: Defer garden use
+  summary: Keep the garden closed until its physical cause and current access are
+    independently clear, without relying on any resident's prior invitation.
+  tradeoff: This avoids assuming availability, but delays a useful garden and leaves
+    the falling level unexplained for now.
+  incompatible_with_state_refs: []
+  incompatibility_reason: null
+rationale: Book 6 establishes that the later invitation was open but did not cover
+  an interval; Ren verifies a posted date only when asked, and dates can distinguish
+  coverage without naming the resident. A bounded physical investigation can carry
+  those facts into a distinct shared-building mystery while preserving the ongoing
+  Series commitment that permission remains current and purpose-bound.
+accepted_input_refs:
+- artifact_id: series-direction
+  revision: 1
+- artifact_id: book-1-direction
+  revision: 1
+- artifact_id: book-2-direction
+  revision: 1
+- artifact_id: book-3-direction
+  revision: 1
+- artifact_id: book-4-direction
+  revision: 2
+- artifact_id: book-5-direction
+  revision: 1
+- artifact_id: book-6-direction
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-4-open-square-v2
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-6-open-interval-v3
+  revision: 1
+status: resolved

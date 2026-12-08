@@ -1,0 +1,57 @@
+proposal_id: repair_8_theme_thesis_looks_auto_generated
+type: repair
+source_rule: theme.thesis_looks_auto_generated
+source_domain: structure
+summary: 'warning diagnostic theme.thesis_looks_auto_generated in report context theme:
+  The theme thesis appears to be auto-generated from template fields (contains ''pursuit
+  of'' + ''leads to'' + ''resulting in''). Auto-generated theses are structurally
+  correct but read as filler. Replace with a purpose-written thesis that argues the
+  story''s actual stance. Evidence: theme.thesis = The pursuit of Inez wants to explain
+  why the… leads to Inez tests the visible clean-…, resulting in Inez learns to ask
+  what a….; thesis matches the auto-compile template pattern'
+options:
+- id: preserve_intent_1
+  summary: Rewrite the thesis as a direct, opinionated statement of the story's argument.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: preserve_intent_2
+  summary: Use the central question and motifs as raw material for the thesis.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: challenge_intent_1
+  summary: Keep the generated thesis if it genuinely captures the intended argument.
+  tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint
+    before the author edits the proposal data.
+  data: {}
+selection:
+  selected_option_id: preserve_intent_1
+  custom_data:
+    theme:
+      central_question: Which visible indicator lets the reader distinguish the scheduled
+        clean cycle from a resident wash before the explanation?
+      thesis: Curiosity becomes care when a shared count names its unit before anyone
+        infers who acted; machine evidence can clarify its purpose without turning
+        private use into public evidence.
+      motifs:
+      - cycle
+      - maintenance notice
+      - label
+decision:
+  selected_option_id: preserve_intent_1
+  custom_data:
+    theme:
+      central_question: Which visible indicator lets the reader distinguish the scheduled
+        clean cycle from a resident wash before the explanation?
+      thesis: Curiosity becomes care when a shared count names its unit before anyone
+        infers who acted; machine evidence can clarify its purpose without turning
+        private use into public evidence.
+      motifs:
+      - cycle
+      - maintenance notice
+      - label
+  status: accepted
+  author: Simulated author (disposable Book 8)
+  references: []
+  accepted_at: '2026-12-07T04:13:34.121826Z'

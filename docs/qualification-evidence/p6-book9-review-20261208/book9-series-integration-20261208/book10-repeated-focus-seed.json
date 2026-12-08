@@ -1,0 +1,25 @@
+{
+  "question": "How should Book 10 let Nessa's one dinner with Inez change their relationship without letting Inez's story consume Nessa's independent career choice?",
+  "recommended_option_id": "mutual-contact-independent-arcs",
+  "options": [
+    {
+      "option_id": "mutual-contact-independent-arcs",
+      "label": "Develop both lives independently",
+      "summary": "Give Nessa a separate want and consequential choice, then let one further interaction with Inez be chosen by both so their relationship becomes more candid while the interview remains Nessa's decision.",
+      "tradeoff": "The relationship changes through a bounded shared moment; the interview result need not resolve in this Book."
+    },
+    {
+      "option_id": "resolve-interview-now",
+      "label": "Resolve the interview outcome now",
+      "summary": "Make Nessa decide whether to take the job and show the immediate effect on how often she and Inez meet.",
+      "tradeoff": "This gives a concrete change in Book 10 but risks making Nessa's career choice serve the relationship plot."
+    },
+    {
+      "option_id": "leave-dinner-complete",
+      "label": "Keep their lives separate for now",
+      "summary": "Treat the single dinner as a complete, meaningful event and let Book 10 follow separate trajectories around a distinct building mystery.",
+      "tradeoff": "This strongly protects independence but gives their relationship less visible movement in this Book."
+    }
+  ],
+  "rationale": "The accepted Book 9 source leaves Nessa considering an interview and records a single mutual dinner without a standing arrangement. Book 8 to Book 9 shows Inez extending a bounded evidence practice across domains. A distinct mystery can change how Nessa and Inez understand each other while preserving Nessa's authority over work and keeping the one dinner from silently becoming an obligation."
+}

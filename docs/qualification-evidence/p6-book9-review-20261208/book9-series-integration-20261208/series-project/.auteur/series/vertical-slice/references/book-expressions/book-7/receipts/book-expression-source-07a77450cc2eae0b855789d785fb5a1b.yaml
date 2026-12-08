@@ -1,0 +1,24 @@
+schema_version: 1
+authority: reference_noncanonical
+receipt_id: book-expression-source-07a77450cc2eae0b855789d785fb5a1b
+source:
+  book_number: 7
+  book_id: book_01
+  revision: 2
+  expression_id: book_01:accepted_v002
+  acceptance_id: book_acceptance_73eaded22d2e60b38930daf27a5f5c42
+  content_hash: sha256:4f0b4ff3c46ee2ec24c6acb070d6a4809e4165a07b6c609672ecb927384677da
+  source_receipt_id: null
+identity_candidate_filename: book7-identity-candidate.yaml
+identity_candidate_sha256: sha256:b63c914ec8a56a1976201d999bae423a8ccf8cde37df127a05594e54d2cd1063
+accepted_identity_sha256: sha256:b63c914ec8a56a1976201d999bae423a8ccf8cde37df127a05594e54d2cd1063
+book_direction_source:
+  artifact_id: book-7-direction
+  artifact_type: book_direction
+  revision: 1
+  content_hash: sha256:dbd97deee9152560383f1cdd30a4cd1f6fb062c852fd843af99b0c5cfec5ddd1
+series_direction_source:
+  artifact_id: series-direction
+  artifact_type: series_direction
+  revision: 1
+  content_hash: sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483

@@ -470,6 +470,8 @@ For a later Working Chapter, use `prepare --revision-draft-version N --artistic-
 
 Use the existing commands as a repertoire, not a mandatory six-stage recipe. Start with the live project identity and the current artistic question. For a settled scene, use the nearest relevant owner directly; do not rebuild the Series just to revise one sentence. Every command below refers to the combined development candidate and its existing working-project prerequisites. Set PYTHONPATH to the checkout's src. PROJECT, CANVAS, N and the reference identifiers are placeholders to recover from actual owner projections, not invented fixture IDs.
 
+The served Studio also provides a guided completed-Book handoff in its Series view. It can connect a separate project's current accepted Book Expression by reference, prepare a noncanonical outcome proposal from the accepted Book Direction and Expression, review the stored proposal after refresh, then accept it as a separate action. The Series owner rechecks that the Book Direction is current against the accepted Series Direction at proposal and acceptance, and the Book project remains read-only. The author or agent supplies the meaning of the Book outcome; Studio does not infer it from prose. Unreadable pending proposals retain a visible diagnostic with their candidate ID and reason. Repeated Series Map/Focus is still available through the Series owner CLI below.
+
 | Need | Existing module and action | Boundary |
 | --- | --- | --- |
 | Recover Vision, intentions, Architecture or a pending review | `auteur.beginner.studio_architecture --project PROJECT --canvas CANVAS resume` | Read-only recovery; inspect exact status and identities. |

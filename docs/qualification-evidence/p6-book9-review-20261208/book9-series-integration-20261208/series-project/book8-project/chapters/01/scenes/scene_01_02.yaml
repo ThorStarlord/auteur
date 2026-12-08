@@ -1,0 +1,90 @@
+id: scene_01_02
+chapter_id: chapter_01
+status: ready
+narrative_position: 2
+story_time: day_1_late_morning
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_01_01
+pov_character_id: Inez Vale
+participants:
+- Inez Vale
+- Nessa Flores
+- Ren Ito
+goal:
+  actor_id: Inez Vale
+  objective: Check whether a scheduled maintenance program falls inside the counter
+    interval.
+  rationale: null
+opposition:
+  source_id: external
+  pressure: The schedule alone does not establish that the program ran or that the
+    sign-up captures every resident wash.
+  rationale: null
+turn:
+  type: discovery
+  event: The dated service label and machine display align with the scheduled Tub
+    Clean cycle.
+  impact: One additional machine program is accounted for without identifying any
+    resident.
+decision:
+  actor_id: Inez Vale
+  choice: State only that the scheduled Tub Clean cycle explains one extra program
+    in this interval.
+  rationale: null
+outcome:
+  result: success
+  knowledge_added:
+  - The machine manual says maintenance cycles advance the completed-program counter.
+  - A dated service label records a completed Tub Clean program inside the counter
+    interval, accounting for one additional machine program.
+  knowledge_questioned: []
+  emotional_shifts:
+    Inez Vale: relief bounded by the evidence
+  consequences:
+  - The machine count has a supported explanation while the sign-up remains a record
+    of written entries.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The washer display shows 38 completed machine programs while the sign-up
+      contains 37 recorded resident washes.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    attention:
+      state: cautious and focused
+      intensity: moderate
+      rationale: The visible totals differ, but the records measure different activity.
+exit_state:
+  knowledge:
+  - what: The washer display shows 38 completed machine programs while the sign-up
+      contains 37 recorded resident washes.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The machine manual says maintenance cycles advance the completed-program
+      counter.
+    how_known: learned
+    degree: certain
+    source: document
+  - what: A dated service label records a completed Tub Clean program inside the counter
+      interval, accounting for one additional machine program.
+    how_known: learned
+    degree: certain
+    source: document
+  emotional:
+    attention:
+      state: relieved but precise
+      intensity: moderate
+      rationale: The manual and dated service record support one maintenance program
+        in the counter interval.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: Ren checks one dated record only; no recurring verification or resident identity.
+tags:
+- maintenance
+- evidence
+- bounded-help

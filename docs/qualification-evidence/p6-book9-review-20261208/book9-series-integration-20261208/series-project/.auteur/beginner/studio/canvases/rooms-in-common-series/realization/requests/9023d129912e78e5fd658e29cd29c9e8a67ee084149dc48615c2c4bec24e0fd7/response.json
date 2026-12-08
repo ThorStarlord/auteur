@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "realization-c39aacafb373503a6f894250:9023d129912e78e5",
+  "candidate_id": "realization-c39aacafb373503a6f894250",
+  "request_sha256": "9023d129912e78e5fd658e29cd29c9e8a67ee084149dc48615c2c4bec24e0fd7",
+  "text": "{\n  \"schema_version\": 2,\n  \"summary\": \"A provisional Book 8 scene gives the reader a fair test of the one-cycle mismatch. The washer's visible tub-clean marker and dated maintenance record explain a machine program without identifying a resident. The indicator's exact presentation and the notice wording remain open.\",\n  \"elements\": [\n    {\n      \"id\": \"cycle_count_scene\",\n      \"kind\": \"scene\",\n      \"title\": \"A Count With a Unit\",\n      \"description\": \"At the shared laundry room display, Inez sees the total one machine cycle above the wash sign-up. Rather than infer an unlogged resident wash, she checks the washer's visible tub-clean marker, whose exact form remains open, against a dated maintenance notice. The scheduled cleaning cycle explains why the machine count exceeds the resident list; neither record names a person or gives a private reason. Nessa tests a draft note that says what the display measures, but its final wording stays open and she takes no continuing coordinator role. Ren is not asked to verify the next cycle. This bounded physical test carries forward Book 7's lesson that a public discrepancy can be explained without naming a neighbor, while keeping the washer mechanism distinct from the rain-basin seep.\",\n      \"scope\": \"Book 8\",\n      \"architecture_refs\": [\n        \"service_cycle_clue\",\n        \"fair_time_clue\"\n      ],\n      \"anchor_refs\": [],\n      \"context_refs\": [\n        \"book_element:book-8#washer_cycle_engine\"\n      ]\n    }\n  ],\n  \"links\": [],\n  \"architecture_feedback\": [],\n  \"open_questions\": [\n    \"Which visible form and timing of the tub-clean indicator lets the reader distinguish the scheduled cycle before the explanation?\",\n    \"What short notice wording explains that the display counts machine programs without collecting resident names or reasons?\"\n  ]\n}",
+  "backend": "host-agent",
+  "runtime": "UNAVAILABLE",
+  "model": "UNAVAILABLE",
+  "completed_at": "2026-12-07T04:48:51.829576+00:00",
+  "elapsed_seconds": null
+}

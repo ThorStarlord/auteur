@@ -1,0 +1,12 @@
+{
+  "action": "WorkflowAction(label='Export accepted Book locally', command='auteur publish --project . --format html,epub', authority=<AuthorityLevel.DERIVED_ARTIFACT: 'derived_artifact'>, description='Render the current accepted Book to local HTML and EPUB files.', auto_executable=False)",
+  "executed": false,
+  "alerts": [],
+  "action_details": {
+    "label": "Export accepted Book locally",
+    "command": "auteur publish --project . --format html,epub",
+    "authority": "derived_artifact",
+    "description": "Render the current accepted Book to local HTML and EPUB files.",
+    "auto_executable": false
+  }
+}

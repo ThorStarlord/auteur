@@ -1,0 +1,50 @@
+Series Focus: Book 10
+
+Decision
+How should Book 10 let Nessa's one dinner with Inez change their relationship without letting Inez's story consume Nessa's independent career choice?
+
+Recommendation
+Develop both lives independently: Give Nessa a separate want and consequential choice, then let one further interaction with Inez be chosen by both so their relationship becomes more candid while the interview remains Nessa's decision.
+
+Why this is preferred
+The accepted Book 9 source leaves Nessa considering an interview and records a single mutual dinner without a standing arrangement. Book 8 to Book 9 shows Inez extending a bounded evidence practice across domains. A distinct mystery can change how Nessa and Inez understand each other while preserving Nessa's authority over work and keeping the one dinner from silently becoming an obligation.
+
+Principal tradeoff
+The relationship changes through a bounded shared moment; the interview result need not resolve in this Book.
+
+This is a planning choice, not Book 10 canon.
+It is not part of accepted Book 10 yet.
+Choosing an option records what you want to explore next. You can change or develop it before accepting a Book 10 direction.
+
+Your choices
+- Choose recommended: Develop both lives independently
+- Choose another option:
+  - Resolve the interview outcome now: Make Nessa decide whether to take the job and show the immediate effect on how often she and Inez meet.
+    Tradeoff: This gives a concrete change in Book 10 but risks making Nessa's career choice serve the relationship plot.
+  - Keep their lives separate for now: Treat the single dinner as a complete, meaningful event and let Book 10 follow separate trajectories around a distinct building mystery.
+    Tradeoff: This strongly protects independence but gives their relationship less visible movement in this Book.
+- Defer
+
+Proposal ID: book-10-next-decision-de6515d8469a4e5c8ed2bb13754ec499
+Accepted input sources
+- series-direction (revision 1)
+- book-1-direction (revision 1)
+- book-2-direction (revision 1)
+- book-3-direction (revision 1)
+- book-4-direction (revision 2)
+- book-5-direction (revision 1)
+- book-6-direction (revision 1)
+- book-7-direction (revision 1)
+- book-8-direction (revision 2)
+- book-9-direction (revision 1)
+- realization-bundle-rooms-in-common-book-3-open-shift (revision 1)
+- realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1)
+- realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1)
+- realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1)
+- realization-bundle-rooms-in-common-book-7-quiet-basin-v1 (revision 1)
+- realization-bundle-rooms-in-common-book-8-extra-turn-v3 (revision 1)
+- realization-bundle-rooms-in-common-book-9-missing-cue-v2 (revision 1)
+Option IDs
+- Develop both lives independently: mutual-contact-independent-arcs
+- Resolve the interview outcome now: resolve-interview-now
+- Keep their lives separate for now: leave-dinner-complete

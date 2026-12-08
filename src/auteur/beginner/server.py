@@ -84,6 +84,11 @@ from .studio_projection import project_studio_graph
 from .studio_impact import preview_studio_impact
 from .studio_architecture_question_projection import project_architecture_questions
 from .studio_series_context import project_series_context
+from .studio_series_lifecycle import (
+    accept_book_outcome,
+    import_book_expression_source,
+    propose_book_outcome,
+)
 from .studio_book_development import (
     apply_book_revision, book_number_from_path, complete_book_revision, prepare_book_revision,
     prepare_initial_book_development, preview_book_scope, project_book_development,
@@ -457,6 +462,7 @@ class _RequestHandler(BaseHTTPRequestHandler):
         "/studio_full_architecture_controller.js": "studio_full_architecture_controller.js",
         "/studio_atelier_model.js": "studio_atelier_model.js",
         "/studio_atelier_series.js": "studio_atelier_series.js",
+        "/studio_atelier_series_lifecycle.js": "studio_atelier_series_lifecycle.js",
         "/studio_atelier_questions.js": "studio_atelier_questions.js",
         "/studio_atelier_discovery.js": "studio_atelier_discovery.js",
         "/studio_atelier_book.js": "studio_atelier_book.js",
@@ -824,6 +830,57 @@ class _RequestHandler(BaseHTTPRequestHandler):
         path = urlparse(self.path).path.rstrip("/") or "/"
         try:
             parts = [part for part in path.split("/") if part]
+            if (len(parts) == 9 and parts[:4] == ["api", "beginner", "studio", "canvases"]
+                    and parts[5:7] == ["series", "books"] and parts[8] == "source"):
+                try:
+                    book_number = int(parts[7])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "Book number must be an integer") from exc
+                if book_number < 1:
+                    raise BeginnerRequestError(400, "Book number must be positive")
+                payload = self._read_json()
+                book_project = payload.get("book_project")
+                if book_project is not None and not isinstance(book_project, str):
+                    raise BeginnerRequestError(400, "book_project must be a string or null")
+                try:
+                    CanvasStore(self.project_root, parts[4]).load()
+                    self._send_json(200, import_book_expression_source(
+                        self.project_root, book_number, book_project
+                    ))
+                except FileNotFoundError as exc:
+                    raise BeginnerRequestError(404, "working canvas or Book source not found") from exc
+                except (OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                return
+            if (len(parts) == 9 and parts[:4] == ["api", "beginner", "studio", "canvases"]
+                    and parts[5:7] == ["series", "books"] and parts[8] == "outcome"):
+                try:
+                    book_number = int(parts[7])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "Book number must be an integer") from exc
+                if book_number < 1:
+                    raise BeginnerRequestError(400, "Book number must be positive")
+                payload = self._read_json()
+                try:
+                    CanvasStore(self.project_root, parts[4]).load()
+                    self._send_json(200, propose_book_outcome(
+                        self.project_root, book_number, payload
+                    ))
+                except FileNotFoundError as exc:
+                    raise BeginnerRequestError(404, "working canvas not found") from exc
+                except (OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                return
+            if (len(parts) == 9 and parts[:4] == ["api", "beginner", "studio", "canvases"]
+                    and parts[5:7] == ["series", "outcomes"] and parts[8] == "accept"):
+                try:
+                    CanvasStore(self.project_root, parts[4]).load()
+                    self._send_json(200, accept_book_outcome(self.project_root, parts[7]))
+                except FileNotFoundError as exc:
+                    raise BeginnerRequestError(404, "working canvas or outcome proposal not found") from exc
+                except (OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                return
             if (
                 len(parts) == 6
                 and parts[:3] == ["api", "beginner", "workspaces"]

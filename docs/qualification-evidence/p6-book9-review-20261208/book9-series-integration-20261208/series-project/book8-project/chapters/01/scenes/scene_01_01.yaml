@@ -1,0 +1,67 @@
+id: scene_01_01
+chapter_id: chapter_01
+status: ready
+narrative_position: 1
+story_time: day_1_late_morning
+temporal_relation: null
+pov_character_id: Inez Vale
+participants:
+- Inez Vale
+- Nessa Flores
+goal:
+  actor_id: Inez Vale
+  objective: Find out what the one-count difference means before deciding that a resident
+    failed to sign up.
+  rationale: null
+opposition:
+  source_id: external
+  pressure: The display and sheet show different totals, and the first explanation
+    could turn an incomplete record into suspicion about a person.
+  rationale: null
+turn:
+  type: discovery
+  event: Inez distinguishes a machine-program count from the resident-wash sign-up.
+  impact: The mismatch becomes a question about units rather than an accusation.
+decision:
+  actor_id: Inez Vale
+  choice: Check what each record measures before inferring who acted.
+  rationale: null
+outcome:
+  result: success
+  knowledge_added:
+  - The washer display shows 38 completed machine programs while the sign-up contains
+    37 recorded resident washes.
+  knowledge_questioned: []
+  emotional_shifts:
+    Inez Vale: curiosity checked by caution
+  consequences:
+  - Inez looks for machine information that can explain the difference.
+  arc_beats_realized: []
+entry_state:
+  knowledge: []
+  emotional:
+    attention:
+      state: curious and wary
+      intensity: moderate
+      rationale: The discrepancy is visible but its cause is not known.
+exit_state:
+  knowledge:
+  - what: The washer display shows 38 completed machine programs while the sign-up
+      contains 37 recorded resident washes.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    attention:
+      state: careful and still uncertain
+      intensity: moderate
+      rationale: Inez has named the two different counts without assigning the difference
+        to a resident.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: Keep the inquiry on countable evidence; do not name or monitor a resident.
+tags:
+- count
+- privacy
+- question
