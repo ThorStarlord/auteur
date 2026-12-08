@@ -2470,7 +2470,12 @@
     }
     var url = "/api/beginner/workspaces/" + encodeURIComponent(state.workspaceId) +
       "/chapters/" + chapter + "/scene-realization";
-    return fetch(url, { headers: { Accept: "application/json" } })
+    var projection = chapter > 1
+      ? fetch(url + "/project", { method: "POST", headers: { Accept: "application/json" } }).then(readJson)
+      : Promise.resolve(null);
+    return projection.then(function () {
+      return fetch(url, { headers: { Accept: "application/json" } });
+    })
       .then(readJson)
       .then(function (data) {
         var previous = state.sceneRealization;

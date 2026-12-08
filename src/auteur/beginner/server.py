@@ -926,6 +926,41 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 len(parts) == 8
                 and parts[:3] == ["api", "beginner", "workspaces"]
                 and parts[4] == "chapters"
+                and parts[6:] == ["scene-realization", "project"]
+            ):
+                try:
+                    chapter_index = int(parts[5])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "chapter index must be an integer") from exc
+                try:
+                    from .chapter_generation import prepare_accepted_chapter_plan_structure_projection
+
+                    app = self._app_for(parts[3])
+                    projection = prepare_accepted_chapter_plan_structure_projection(
+                        app.session_store.workspace_root,
+                        chapter_index,
+                    )
+                except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                root = app.session_store.workspace_root.resolve()
+                self._send_json(
+                    200,
+                    {
+                        "chapter_index": chapter_index,
+                        "outline_path": projection.chapter_outline_path.resolve().relative_to(root).as_posix(),
+                        "scene_paths": [
+                            path.resolve().relative_to(root).as_posix()
+                            for path in projection.scene_paths
+                        ],
+                        "scene_id_map": projection.scene_id_map,
+                        "continuation_fingerprint": projection.continuation_fingerprint,
+                    },
+                )
+                return
+            if (
+                len(parts) == 8
+                and parts[:3] == ["api", "beginner", "workspaces"]
+                and parts[4] == "chapters"
                 and parts[6] == "scene-realization"
                 and parts[7] in {"prepare", "complete", "accept"}
             ):

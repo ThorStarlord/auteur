@@ -143,11 +143,6 @@ def _accepted_chapter_two(root: Path) -> None:
         candidate_id=plan_candidate.candidate_id,
         command_id="scene-realization-accept-chapter-2-plan",
     )
-    projection = prepare_accepted_chapter_plan_structure_projection(root, 2)
-    assert projection.scene_id_map == {
-        "scene-02-01": "scene_02_01",
-        "scene-02-02": "scene_02_02",
-    }
 
     generation = prepare_chapter_generation(root, 2, command_id="scene-realization-chapter-2-draft")
     generation_request = load_host_agent_request(generation.request_path)
@@ -185,6 +180,26 @@ def test_served_scene_realization_handoff_supports_accepted_chapter_n(
         endpoint = (
             f"{base}/api/beginner/workspaces/{app.workspace_id}/chapters/2/scene-realization"
         )
+
+        browser_errors: list[str] = []
+        with sync_playwright() as playwright:
+            options = {"headless": True, "args": ["--no-sandbox"]}
+            if os.environ.get("CHROMIUM_PATH"):
+                options["executable_path"] = os.environ["CHROMIUM_PATH"]
+            browser = playwright.chromium.launch(**options)
+            page = browser.new_page()
+            page.on("pageerror", lambda error: browser_errors.append(str(error)))
+            try:
+                with page.expect_request("**/scene-realization/project") as projection_request:
+                    page.goto(f"{base}/beginner.html?workspace={app.workspace_id}&chapter=2")
+                assert projection_request.value.method == "POST"
+                page.locator("#scene-realization-handoff").wait_for(state="visible")
+                assert "scene_02_02" in page.locator("#scene-realization-scenes").inner_text()
+                assert page.locator("#post-draft-plan-next").is_hidden()
+                assert browser_errors == []
+            finally:
+                page.close()
+                browser.close()
 
         state = _json(endpoint)
         assert state["chapter_index"] == 2
@@ -249,23 +264,6 @@ def test_served_scene_realization_handoff_supports_accepted_chapter_n(
         assert any(Path(item.path).as_posix().endswith("chapters/02/outline.yaml") for item in status.dependencies)
         assert any(Path(item.path).as_posix().endswith("chapters/02/final.md") for item in status.dependencies)
 
-        browser_errors: list[str] = []
-        with sync_playwright() as playwright:
-            options = {"headless": True, "args": ["--no-sandbox"]}
-            if os.environ.get("CHROMIUM_PATH"):
-                options["executable_path"] = os.environ["CHROMIUM_PATH"]
-            browser = playwright.chromium.launch(**options)
-            page = browser.new_page()
-            page.on("pageerror", lambda error: browser_errors.append(str(error)))
-            try:
-                page.goto(f"{base}/beginner.html?workspace={app.workspace_id}&chapter=2")
-                page.locator("#scene-realization-handoff").wait_for(state="visible")
-                assert "scene_02_02" in page.locator("#scene-realization-scenes").inner_text()
-                assert page.locator("#post-draft-plan-next").is_hidden()
-                assert browser_errors == []
-            finally:
-                page.close()
-                browser.close()
     finally:
         server.stop()
         thread.join(timeout=5)
@@ -281,6 +279,7 @@ def test_scene_realization_handoff_rejects_stale_chapter_n_plan(
     try:
         _accepted_chapter(root, server, app)
         _accepted_chapter_two(root)
+        prepare_accepted_chapter_plan_structure_projection(root, 2)
         outline_path = root / "chapters" / "02" / "outline.yaml"
         outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
         outline["chapter_summary"] += " The accepted prior context has since changed."
