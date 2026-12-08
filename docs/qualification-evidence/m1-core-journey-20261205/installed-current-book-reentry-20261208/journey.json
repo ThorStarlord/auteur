@@ -1,0 +1,99 @@
+{
+  "record": "installed-current-book-reentry",
+  "date": "2026-12-08",
+  "source": {
+    "commit": "b802b310f9f15e10bebda05615314082b3e4ddc0",
+    "branch": "codex/series-book7-20261206",
+    "worktree": "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206",
+    "python": "3.12.8",
+    "package_version": "1.0.0",
+    "wheel": {
+      "path": "wheel/auteur-1.0.0-py3-none-any.whl",
+      "sha256": "fce2da325c5eb5bcc88fb5c3fb401c2e835d8639085cd6819ea8a1ad51833b8c",
+      "bytes": 1984625,
+      "build": "pip wheel --no-deps with isolated build dependencies"
+    },
+    "installed_import": "C:/Users/Admin/AppData/Local/Temp/auteur-m1-installed-reentry-b802b310-20261208/venv/Lib/site-packages/auteur/__init__.py",
+    "pip_check": "No broken requirements found"
+  },
+  "input_project": {
+    "retained_source": "docs/qualification-evidence/c4-agent-first-architecture-20261207/project-chapter2-artistic-revision-20261207",
+    "installed_disposable_copy": "C:/Users/Admin/AppData/Local/Temp/auteur-m1-installed-reentry-b802b310-20261208/project",
+    "copied_files": 1242,
+    "copied_bytes": 25367249,
+    "transient_lock_files_excluded": true,
+    "identity_sha256": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1",
+    "accepted_book": "book_01:accepted_v026",
+    "accepted_book_sha256": "43490f1b563570bf181d14c3177b6a81ff02fbbc1f0b7d72278b9a0980fe5578"
+  },
+  "journey": {
+    "fresh_process_status": {
+      "book": "accepted (rev 26)",
+      "acceptances": 1,
+      "completions": 1,
+      "publication": ["html", "epub"],
+      "all_nine_stages_complete": true,
+      "current_stage": null,
+      "workflow_next": "All stages complete"
+    },
+    "local_publication": {
+      "html": {
+        "path": "agent-output/installed-current-book-reentry/book.html",
+        "sha256": "7bad6dcdb4705bfcb216be19055fc694283013a0cb2a2063f6552c940b2a00fb",
+        "bytes": 457350,
+        "content_comparison": "Identical to retained HTML after normalizing only the package-version banner (source export v0.1.0; installed package v1.0.0)."
+      },
+      "epub": {
+        "path": "agent-output/installed-current-book-reentry/book.epub",
+        "sha256": "89a215cf828bbf1f26d77fa8f29be24b92d943453be5a3f5c02b598a0235c253",
+        "bytes": 467661,
+        "content_comparison": "Byte-identical to retained EPUB export."
+      }
+    },
+    "project_mutations": "Read-only status/workflow commands changed no project files. Publication changed only .auteur/publishing run records and the two requested files under agent-output/installed-current-book-reentry; all other copied project files remained hash-identical to the retained source."
+  },
+  "reused_identity_evidence": {
+    "prior_journey": "docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-guidance-20261207/journey.json",
+    "prior_source_commit": "3c4a575e",
+    "prior_accepted_identity_sha256": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1",
+    "identity_match": true,
+    "relationship": "The installed Discovery journey and installed Book journey are separate disposable projects that share the exact accepted StoryIdentity payload. This reuses identity evidence; it is not a single-project premise-to-export journey."
+  },
+  "defect_repaired": {
+    "observation": "Before the status fix, installed status reported current_stage=publishing although all nine stages were complete; workflow next independently reported all stages complete.",
+    "owner": "Status projection in src/auteur/status.py",
+    "repair": "Initialize current stage as absent and set it only when an incomplete stage is found.",
+    "regression": "tests/test_status_publication_projection.py::test_status_has_no_current_stage_when_completed_journey_is_complete",
+    "pre_fix_wheel": {
+      "path": "pre-status-fix/wheel/auteur-1.0.0-py3-none-any.whl",
+      "sha256": "247bf5237eb0f7333df9d7dc08f10ee22d7ded1e123800a5ce2d941e903b188c"
+    }
+  },
+  "validation": {
+    "focused_tests": {
+      "scope": [
+        "tests/impact/test_analyzer.py",
+        "tests/impact/test_workflow_integration.py",
+        "tests/test_book_comparison.py::test_recomposition_reuses_book_snapshot_for_each_chapter",
+        "tests/test_book_acceptance_smoke.py",
+        "tests/test_status_publication_projection.py"
+      ],
+      "result": "42 passed in 23.94 seconds; exit code 0",
+      "skipped": 0,
+      "xfail": 0,
+      "xpass": 0,
+      "failed": 0,
+      "errors": 0,
+      "python": "3.12.8"
+    },
+    "ruff": "Passed on changed Python source and tests.",
+    "source_diff_check": "Passed for the status implementation and regression test.",
+    "installed_reentry": "The exact wheel imported from its isolated site-packages directory; pip check passed; fresh-process status, workflow, and publication completed.",
+    "warnings": "CLI invocations emitted an existing Pydantic UserWarning that StructuredConstraint.schema shadows a BaseModel attribute; commands exited successfully.",
+    "retained_command_logs": "commands/",
+    "full_l3": "not run",
+    "release_qualification": "not run"
+  },
+  "claim_ceiling": "The exact b802b310 wheel re-entered one already-completed disposable 25-Chapter Book, recovered its accepted/completed state, returned no current workflow stage, and published local HTML and EPUB. The prior installed Discovery run shares the exact accepted Identity payload but used a different project. This does not establish one same-project premise-to-export path, M1, joint C1-C12/M6, human usability, independent creative effectiveness, full L3 regression, or release qualification.",
+  "next_responsibility": "P2/M1: use a fresh disposable project and the exact installed candidate to exercise a bounded same-project journey from one author Vision through explicit Identity/Structure and bounded Chapter/Book owner acceptance to local HTML/EPUB export; repair only observed product gaps."
+}

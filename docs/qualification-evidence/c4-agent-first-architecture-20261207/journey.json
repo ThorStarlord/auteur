@@ -3897,14 +3897,29 @@
     },
     "current_source_verification_20261208": {
       "source_base_head": "3aabe1850459adf3d4dbb3a9b220e1c684f2f8e1",
+      "source_commit": "b802b310f9f15e10bebda05615314082b3e4ddc0",
       "python": "3.12.8",
       "focused_tests": {
-        "command": "pytest tests/impact/test_analyzer.py tests/impact/test_workflow_integration.py tests/test_book_comparison.py::test_recomposition_reuses_book_snapshot_for_each_chapter tests/test_book_acceptance_smoke.py",
-        "result": "24 passed; exit code 0",
+        "command": "pytest tests/impact/test_analyzer.py tests/impact/test_workflow_integration.py tests/test_book_comparison.py::test_recomposition_reuses_book_snapshot_for_each_chapter tests/test_book_acceptance_smoke.py tests/test_status_publication_projection.py",
+        "result": "42 passed in 23.94 seconds; exit code 0",
+        "skipped": 0,
+        "xfail": 0,
+        "xpass": 0,
+        "failed": 0,
+        "errors": 0,
         "full_suite": "not run"
       },
       "ruff": "All checks passed on the changed Python source and test files.",
-      "installed_wheel": "The new source changes have not yet been built and exercised as an installed wheel.",
+      "installed_wheel": {
+        "path": "docs/qualification-evidence/m1-core-journey-20261205/installed-current-book-reentry-20261208/wheel/auteur-1.0.0-py3-none-any.whl",
+        "sha256": "fce2da325c5eb5bcc88fb5c3fb401c2e835d8639085cd6819ea8a1ad51833b8c",
+        "import_path": "isolated venv Lib/site-packages/auteur/__init__.py",
+        "pip_check": "No broken requirements found",
+        "fresh_status": "accepted Book v026; one acceptance and one completion; all nine stages complete; current_stage is null",
+        "workflow_next": "All stages complete",
+        "local_publication": "HTML and EPUB published; EPUB byte-identical to retained source export; HTML content identical after normalizing only package-version banner",
+        "evidence": "docs/qualification-evidence/m1-core-journey-20261205/installed-current-book-reentry-20261208/journey.json"
+      },
       "release_qualification": "not run"
     }
   },
@@ -3924,5 +3939,5 @@
     "claim_ceiling": "This is focused source-level served-API, critic-runner, browser-contract, and owner regression evidence. It does not establish provider-backed review of the retained manuscript, Chapter acceptance, complete Book/C7/M4, M1, M6, human usability, L3 regression, or release qualification."
   },
   "claim_ceiling": "One actual-owner 25-Chapter Mystery Book is complete: all 25 Chapter Expressions are accepted, valid, and fresh; the Book-owned title change is reconciled with 27 exact matches and zero residuals; Book v026 is explicitly accepted and complete; local HTML and EPUB exports exist; a fresh process recovers the accepted Book and reports all workflow stages complete. This demonstrates one bounded C7 completion observation and advances C6/P5, C7, C8, and M4 evidence. It does not establish M1, the joint C1-C12 contract, M4 or M6 completion, C9/M5, human browser usability, independent creative effectiveness, full L3 regression, or release qualification.",
-  "current_product_next_responsibility": "P2/M1: build and install the exact committed source after the Book/impact repairs, then re-enter the completed disposable Book from a fresh process and verify installed status, workflow completion, and local outputs. Reuse the retained premise-to-accepted-Identity journey with the matching accepted Identity SHA; do not repeat Story Discovery."
+  "current_product_next_responsibility": "P2/M1: use a fresh disposable project and the exact installed candidate to exercise a bounded same-project journey from one author Vision through explicit Identity/Structure and bounded Chapter/Book owner acceptance to local HTML/EPUB export; repair only observed product gaps. The previous installed Discovery and Book evidence share an exact Identity payload but come from separate projects, so do not represent them as one end-to-end journey."
 }
