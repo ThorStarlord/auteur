@@ -541,7 +541,11 @@ def _revision_source(
     if not path.is_file():
         raise FileNotFoundError(f"Working revision source is missing: {path.name}")
     raw = path.read_bytes()
+    text = raw.decode("utf-8")
     content_sha256 = hashlib.sha256(raw).hexdigest()
+    normalized_sha256 = hashlib.sha256(
+        text.replace("\r\n", "\n").replace("\r", "\n").encode("utf-8")
+    ).hexdigest()
     final_path = _chapter_dir(root, chapter_index) / "final.md"
     if final_path.is_file() and final_path.read_bytes() == raw:
         raise ValueError("accepted prose cannot be used as a Working revision source")
@@ -550,11 +554,11 @@ def _revision_source(
     events = bible.get("events", [])
     if not isinstance(events, list):
         raise ValueError("could not verify whether the Working revision source was accepted")
-    accepted_hash = f"sha256:{content_sha256}"
+    accepted_hashes = {f"sha256:{content_sha256}", f"sha256:{normalized_sha256}"}
     if any(
         isinstance(event, dict)
         and event.get("chapter_index") == chapter_index
-        and event.get("accepted_content_sha256") == accepted_hash
+        and event.get("accepted_content_sha256") in accepted_hashes
         for event in events
     ):
         raise ValueError("accepted prose cannot be used as a Working revision source")
@@ -569,7 +573,6 @@ def _revision_source(
         ):
             raise ValueError("accepted prose cannot be used as a Working revision source")
 
-    text = raw.decode("utf-8")
     if not text.strip():
         raise ValueError("Working revision source must not be empty")
     return text, {

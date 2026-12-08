@@ -9,6 +9,7 @@ import pytest
 import yaml
 
 import auteur.beginner.chapter_generation as generation
+from auteur.cli_handlers import handle_accept
 from auteur.beginner.post_draft import (
     accept_latest_chapter,
     chapter_review_upstream_fingerprint,
@@ -718,6 +719,29 @@ def test_artistic_revision_rejects_accepted_current_and_historical_drafts(tmp_pa
     )
     assert working in request_for(prepared).user
     assert (chapter / "final.md").read_bytes() == final_before
+
+
+def test_artistic_revision_rejects_historical_cli_accepted_crlf_draft(tmp_path):
+    root = _longitudinal_project(tmp_path)
+    chapter = root / "chapters" / "06"
+    chapter.mkdir(parents=True, exist_ok=True)
+    original = b"A historically accepted passage.\r\nIt keeps its line break.\r\n"
+    (chapter / "draft_v1.md").write_bytes(original)
+
+    assert handle_accept(Project.load(root), 6).is_success
+    normalized_final = (chapter / "final.md").read_bytes()
+    assert normalized_final == original.replace(b"\r\n", b"\n")
+
+    Project.load(root).write_draft(6, 2, "A later accepted passage.")
+    assert handle_accept(Project.load(root), 6).is_success
+    with pytest.raises(ValueError, match="accepted prose cannot be used as a Working revision source"):
+        generation.prepare_chapter_generation(
+            root,
+            6,
+            command_id="legacy-cli-accepted-source",
+            revision_draft_version=1,
+            artistic_goal="Carry forward the original uncertainty without restoring its conclusion.",
+        )
 
 
 @pytest.mark.parametrize("mutation", ["edit", "remove", "tamper_version"])
