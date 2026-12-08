@@ -138,7 +138,7 @@
     ]
   },
   "chapter_expression_book_continuation": {
-    "source_commit": "39e3e05efe8698eed606ada43a074ca28bc5366d",
+    "source_commit": "999f2e4679753cd301d23d9a7d84da973645caab",
     "source_branch": "codex/series-book7-20261206",
     "disposable_project": "project-chapter2-artistic-revision-20261207/",
     "runtime": "Python 3.12.8 venv console entry `auteur.exe`, with PYTHONPATH pointing to this worktree's src; imported auteur.__file__ resolved inside the worktree.",
@@ -300,7 +300,7 @@
       "qualification_ceiling": "Focused L1/L2 development evidence only; no L3 regression or release qualification."
     },
     "retained_tree_note": "The project tree is committed with disposable author and product artifacts. Its local Beginner workspace command logs contain capability owner tokens and temporary lock files; those paths are excluded from Git. The active local project remains intact.",
-    "claim_ceiling": "This is bounded actual-owner construction through eight accepted Chapters, their accepted Scene Realizations and Scene/Chapter Expressions, and a fresh proposed eight-Chapter Book export. It does not complete the planned 25-Chapter Book or establish Book reconciliation/completion, C7/M4, M6, configured-provider criticism, human usability, independent creative effectiveness, L3 regression, or release qualification.",
+    "claim_ceiling": "This is bounded actual-owner construction through nine accepted Chapters, their accepted Scene Realizations and Scene/Chapter Expressions, and a fresh proposed nine-Chapter Book export. It does not complete the planned 25-Chapter Book or establish Book reconciliation/completion, C7/M4, C9/M5, M6, configured-provider criticism, human usability, independent creative effectiveness, L3 regression, or release qualification.",
     "chapter_3": {
       "source_commit": "f905dd6a4643f666ff9db725ebcd64322e10d98f",
       "runtime": "Disposable Project through the source worktree; Python 3.12.8 venv console entry with PYTHONPATH resolving auteur inside this checkout.",
@@ -1211,8 +1211,8 @@
     },
     "live_next_action": {
       "workflow_owner": "auteur workflow next through the worktree source import",
-      "result": "Continue with Chapter 9",
-      "command": "auteur plan render blueprint.yaml 9",
+      "result": "Continue with Chapter 10",
+      "command": "auteur plan render blueprint.yaml 10",
       "authority": "read_only",
       "book_reconciliation": "after all 25 planned Chapters have accepted expressions"
     },
@@ -1624,6 +1624,219 @@
       },
       "git_diff_check": "passed; Git emitted CRLF normalization warnings for the disposable project Bible and Book structure files.",
       "claim_ceiling": "The regression verifies bounded context rebuild reuse and freshness/staleness protections on the selected Chapter planning boundary; no full suite or generalized latency benchmark was run."
+    },
+    "chapter_9": {
+      "source_commit": "999f2e4679753cd301d23d9a7d84da973645caab",
+      "source_branch": "codex/series-book7-20261206",
+      "runtime": {
+        "python": "3.12.8",
+        "source_import": "H:\\GithubRepositories\\auteur\\src\\auteur\\__init__.py"
+      },
+      "disposable_project": "project-chapter2-artistic-revision-20261207/",
+      "planning": {
+        "owner": "Existing Chapter Planning proposal and explicit acceptance owners",
+        "command_id": "c4-chapter9-plan-20261207",
+        "request_id": "chapter-09-plan-c4-chapter9-plan-20261207:e6242b690e3656b4",
+        "request_sha256": "e6242b690e3656b44536f33fe460e89ebe6c7110b2bd262e5e09188714bf881c",
+        "response_sha256": "b80d872c9ed86711059217eeb08c718e300fb30bef30d3738f7d0a577656d42a",
+        "candidate_sha256": "93aaf636acc748e75b301c30c3840301ef56bb894fe2babb474622d5d7eeaae1",
+        "accepted_artifact_id": "chapter_09",
+        "accepted_revision": 1,
+        "accepted_artifact_content_hash": "sha256:4396b575a2f9fd8082f281bc0a87e35d147c686ff5bb01f0099039845a9ce799",
+        "accepted_outline_sha256": "93aaf636acc748e75b301c30c3840301ef56bb894fe2babb474622d5d7eeaae1",
+        "health": "valid",
+        "freshness": "fresh",
+        "source_fingerprint": "c2b45e4fb9652ac52ea35d8c86e1ddb77ac6747c708f82f147623fa9b7ba7f36"
+      },
+      "proposal_validation_recovery": {
+        "first_response": "rejected before candidate creation",
+        "reason": "The initial response supplied narrative strings for arc_advancements; the CartographerOutline owner requires structured ArcAdvancement objects. The corrected response left arc deltas empty rather than inventing a milestone or percentage; the same request then produced the accepted proposal."
+      },
+      "chapter_structure_projection": {
+        "scene_id_map": {
+          "copy-register": "scene_09_01",
+          "order-sleeve": "scene_09_02",
+          "last-window": "scene_09_03"
+        },
+        "projection": "prepare_accepted_chapter_plan_structure_projection"
+      },
+      "chapter_generation": {
+        "owner": "Existing Chapter Generation request/response/completion owner",
+        "response_authoring": "The active coding agent completed the exact persisted HostAgentRequest through the existing owner; no external model-provider call or independent creative assessment is claimed.",
+        "command_id": "c4-chapter9-generation-20261207",
+        "request_id": "chapter-09-c4-chapter9-generation-20261207:7d049d0d0b028cd8",
+        "request_sha256": "7d049d0d0b028cd83a63ec45fa1e1004a5d85756bd97ca42489ad975132521fc",
+        "source_fingerprint": "c12f776d1529d474b2ef1595d504a525b4ec7be90664c17c5924140d3fa0ad37",
+        "response_sha256": "93db0810a3ff346f87fde9baf80a17c8df56edca6c068fb2e563f27ed73399f0",
+        "candidate_sha256": "94e845814b54c5d99614288231a22b73d47e36e097ee045dce3c5721b624a149",
+        "accepted_final_sha256": "94e845814b54c5d99614288231a22b73d47e36e097ee045dce3c5721b624a149",
+        "accepted_word_count": 2985,
+        "provider": "host-agent/UNAVAILABLE/UNAVAILABLE"
+      },
+      "manual_review": {
+        "scene_order": [
+          "copy-register",
+          "order-sleeve",
+          "last-window"
+        ],
+        "all_three_causal_readings_left_open": true,
+        "copyist_or_cause_identified": false,
+        "order_sleeve_contents_resolved": false,
+        "master_retains_sailing_decision": true,
+        "master_sets_next_window_as_last_hold": true,
+        "provider_critic_review": "not performed; no configured provider was available"
+      },
+      "acceptance": {
+        "owner": "Existing Chapter acceptance owner via accept_latest_chapter",
+        "command_id": "c4-simulated-author-accept-chapter9-20261207",
+        "candidate": "draft_v1.md",
+        "candidate_sha256": "94e845814b54c5d99614288231a22b73d47e36e097ee045dce3c5721b624a149",
+        "receipt_status": "complete",
+        "authority_exit_code": 0,
+        "final_matches_candidate": true,
+        "story_identity_sha256": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1",
+        "blueprint_sha256": "7d99f64ca6381c6d8794786ff2f32eefdf8ac6affa406a04e6adb187023a143d",
+        "story_identity_and_blueprint_changed": false,
+        "architecture_canonicalized": false
+      },
+      "state_check": {
+        "errors": 0,
+        "warnings": 4,
+        "information_findings": 1,
+        "warning_rules": [
+          "character.identity.missing",
+          "character.identity.missing",
+          "theme.motifs_unrepresented",
+          "theme.thesis_looks_auto_generated"
+        ],
+        "information_rules": [
+          "theme.target_experience_disconnected"
+        ]
+      },
+      "scene_and_chapter_expression": {
+        "source_map": "agent-output/chapter-09-source-map.json",
+        "source_map_sha256": "961d102d170ccf272f064afc03c2dc3892cd925933006f0b6365c76022b9b1e4",
+        "reconstructs_accepted_chapter_exactly": true,
+        "partition_basis": "Exact contiguous accepted Chapter source partitioned at the first prose paragraphs of the accepted Scene order; Chapter title remains in the first Scene partition.",
+        "scene_realizations_and_expressions": [
+          {
+            "scene_id": "copy-register",
+            "scene_realization_revision": 1,
+            "scene_realization_content_hash": "sha256:b5220116b15f0491c8999162a0fc3cb377b49654ac32c32bcb5fca7fb6c20d9b",
+            "dependencies": [
+              "blueprint",
+              "chapter_09"
+            ],
+            "scene_lifecycle": "accepted",
+            "scene_health": "valid",
+            "scene_freshness": "fresh",
+            "expression_candidate_id": "copy-register:prose_v001",
+            "expression_content_hash": "sha256:4ce1d68486f4fefe3ceb5b732fcaee0accbdc59034e0597e6b492a34aec8ae53",
+            "words": 1012,
+            "validation_findings": [],
+            "expression_lifecycle": "accepted",
+            "expression_health": "valid",
+            "expression_freshness": "fresh"
+          },
+          {
+            "scene_id": "order-sleeve",
+            "scene_realization_revision": 1,
+            "scene_realization_content_hash": "sha256:bf451f0755c628c0164f0bdd922b2c3737b8d5d4fc6200e6d7e8a1247daa0529",
+            "dependencies": [
+              "blueprint",
+              "chapter_09"
+            ],
+            "scene_lifecycle": "accepted",
+            "scene_health": "valid",
+            "scene_freshness": "fresh",
+            "expression_candidate_id": "order-sleeve:prose_v001",
+            "expression_content_hash": "sha256:eb692545158f1a686d21ef73b570233a4085787a834ec35b868b80f0efc1585e",
+            "words": 981,
+            "validation_findings": [],
+            "expression_lifecycle": "accepted",
+            "expression_health": "valid",
+            "expression_freshness": "fresh"
+          },
+          {
+            "scene_id": "last-window",
+            "scene_realization_revision": 1,
+            "scene_realization_content_hash": "sha256:f539d707072516edbd957a3adfe3f6ee60abd2b082042a2ce953bf6417f5075e",
+            "dependencies": [
+              "blueprint",
+              "chapter_09"
+            ],
+            "scene_lifecycle": "accepted",
+            "scene_health": "valid",
+            "scene_freshness": "fresh",
+            "expression_candidate_id": "last-window:prose_v001",
+            "expression_content_hash": "sha256:c4736c575c87ca289b8104a06e60c064c9d3a89541d7402fa69a2d6e32675894",
+            "words": 992,
+            "validation_findings": [],
+            "expression_lifecycle": "accepted",
+            "expression_health": "valid",
+            "expression_freshness": "fresh"
+          }
+        ],
+        "chapter_expression": {
+          "artifact_id": "chapter_09:expression_v001",
+          "revision": 1,
+          "content_hash": "sha256:d27c471b3657fdab78b3dc2d0d635665c597d84e471dc1da534bdf97152404b1",
+          "lifecycle": "accepted",
+          "source_order": [
+            "copy-register",
+            "order-sleeve",
+            "last-window"
+          ],
+          "validation_findings": [],
+          "clean_export_matches_accepted_final": true,
+          "clean_export_text_sha256": "94e845814b54c5d99614288231a22b73d47e36e097ee045dce3c5721b624a149",
+          "serialized_export_file_sha256": "4f5eb608adffce34f90f8a149d48cec0b8d8eda954c4d82007c1a1ce21a0bcab"
+        }
+      },
+      "book_expression": {
+        "artifact_id": "book_01:expression_v008",
+        "chapter_order": [
+          "chapter_01",
+          "chapter_02",
+          "chapter_03",
+          "chapter_04",
+          "chapter_05",
+          "chapter_06",
+          "chapter_07",
+          "chapter_08",
+          "chapter_09"
+        ],
+        "title": "The outward reckoning",
+        "lifecycle": "proposed",
+        "freshness": "fresh",
+        "accepted_book_record_created": false,
+        "local_export": "agent-output/partial-book-v008.md",
+        "export_text_sha256": "a7ff01c30524357a9229f54f46c7132eace3afa05f3c548773694cf24cb7c107",
+        "export_file_sha256": "7d96e5661b0dc18d37fef78363921164026d6683a9b9d25d5617f587c9606c59",
+        "word_count": 27249
+      },
+      "exploratory_realization_candidate": {
+        "candidate_id": "candidate_40f4fb97e990",
+        "command": "auteur realization generate-candidate --chapter 9 --scene scene_09_01",
+        "status": "generated, derived, noncanonical, unaccepted",
+        "preserved_region_status": "unknown",
+        "message": "Scene file not found",
+        "disposition": "Not used as a narrative or Scene acceptance. The accepted Chapter plan projection was accepted through its actual ArtifactStore owner with Chapter-outline and Blueprint dependencies."
+      },
+      "unchanged_authorial_state": {
+        "story_identity_and_blueprint_changed": false,
+        "chapter_final_changed_during_partition": false,
+        "all_three_causal_readings_preserved": true,
+        "architecture_canonicalized": false
+      },
+      "live_next_action": {
+        "workflow_owner": "auteur workflow next through the worktree source import",
+        "result": "Continue with Chapter 10",
+        "command": "auteur plan render blueprint.yaml 10",
+        "authority": "read_only",
+        "book_reconciliation": "after all 25 planned Chapters have accepted expressions"
+      },
+      "claim_ceiling": "This is bounded actual-owner construction through nine accepted Chapters, their accepted Scene Realizations and Scene/Chapter Expressions, and a fresh proposed nine-Chapter Book export. It does not complete the planned 25-Chapter Book or establish Book reconciliation/completion, C7/M4, C9/M5, M6, configured-provider criticism, human usability, independent creative effectiveness, L3 regression, or release qualification."
     }
   },
   "chapter_review_action_verification": {
@@ -1641,5 +1854,5 @@
     "limitations": "The retained Chapter 2 draft_v3 predates source-freshness metadata, so the action is not available for that artifact and no review report was created for it. No actual configured provider run or visual browser-click test was performed. The feature was tested from source, not an installed wheel.",
     "claim_ceiling": "This is focused source-level served-API, critic-runner, browser-contract, and owner regression evidence. It does not establish provider-backed review of the retained manuscript, Chapter acceptance, complete Book/C7/M4, M1, M6, human usability, L3 regression, or release qualification."
   },
-  "claim_ceiling": "This is bounded actual-owner construction and focused source-level status evidence through eight accepted Chapters, their accepted Scene/Chapter Expressions, and a fresh proposed eight-Chapter Book export. It does not establish a complete 25-Chapter Book, Book acceptance/reconciliation, connected Series-scale construction, provider-backed criticism, human visual-browser usability, M1/M4/M5/M6, L3 regression, or release qualification."
+  "claim_ceiling": "This is bounded actual-owner construction and focused source-level status evidence through nine accepted Chapters, their accepted Scene/Chapter Expressions, and a fresh proposed nine-Chapter Book export. It does not establish a complete 25-Chapter Book, Book acceptance/reconciliation, connected Series-scale construction, provider-backed criticism, human visual-browser usability, M1/M4/M5/M6, L3 regression, or release qualification."
 }

@@ -1,0 +1,42 @@
+id: scene_09_03
+chapter_id: chapter_09
+status: draft
+narrative_position: 3
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ last-window\ncanonical_scene_id: scene_09_03\naccepted_plan_path: chapters/09/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_09\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:4396b575a2f9fd8082f281bc0a87e35d147c686ff5bb01f0099039845a9ce799\nplan_request_id:\
+  \ chapter-09-plan-c4-chapter9-plan-20261207:e6242b690e3656b4\nplan_request_sha256:\
+  \ e6242b690e3656b44536f33fe460e89ebe6c7110b2bd262e5e09188714bf881c\nscene_plan:\n\
+  \  scene_id: last-window\n  pov_character: Lysa\n  location: winter ferry gangplank\n\
+  \  summary: At the quay, the master asks whether the order entry changes what Lysa\n\
+  \    can recommend. She says it confirms a copy commission but does not identify\
+  \ an\n    actor, border choice, cause, or safety; he holds the ferry for the current\
+  \ window\n    and sets the next departure window as the last delay absent evidence\
+  \ that changes\n    his decision.\n  key_events:\n  - The master asks whether the\
+  \ new entry warrants sailing or another hold.\n  - Lysa reports what the register\
+  \ establishes and states that deliberate alteration,\n    a safety choice, and a\
+  \ copying mistake remain unresolved.\n  - The master retains the sailing decision,\
+  \ makes the next window his final hold,\n    and asks Lysa to return with what the\
+  \ order sleeve can actually establish.\n  - Lysa accepts the deadline without promising\
+  \ a culprit or safety verdict.\n  character_state_changes: []\n  arc_advancements:\
+  \ []\n  estimated_tension: 7\n  emotional_tone: resolve\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

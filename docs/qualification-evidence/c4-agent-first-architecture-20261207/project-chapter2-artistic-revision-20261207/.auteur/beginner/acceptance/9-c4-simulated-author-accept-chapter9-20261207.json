@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 9,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Lysa traces the later chart copy to a separate order register, which confirms a copy commission but leaves the copyist and border instructions unrecorded. The clerk requests the retained order sleeve while the master sets the next departure window as the last hold absent evidence that changes his decision; Lysa reports the limits without selecting a cause or safety verdict.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "94e845814b54c5d99614288231a22b73d47e36e097ee045dce3c5721b624a149",
+  "chapter_index": 9,
+  "command_id": "c4-simulated-author-accept-chapter9-20261207",
+  "status": "complete"
+}

@@ -1,0 +1,40 @@
+id: scene_09_01
+chapter_id: chapter_09
+status: draft
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ copy-register\ncanonical_scene_id: scene_09_01\naccepted_plan_path: chapters/09/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_09\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:4396b575a2f9fd8082f281bc0a87e35d147c686ff5bb01f0099039845a9ce799\nplan_request_id:\
+  \ chapter-09-plan-c4-chapter9-plan-20261207:e6242b690e3656b4\nplan_request_sha256:\
+  \ e6242b690e3656b44536f33fe460e89ebe6c7110b2bd262e5e09188714bf881c\nscene_plan:\n\
+  \  scene_id: copy-register\n  pov_character: Lysa\n  location: harbor records office\n\
+  \  summary: Lysa and the keeper trace the later sheet's catalog mark to a separate\n\
+  \    copy register. Its dated entry confirms that a copy was commissioned, but the\n\
+  \    copyist and border instructions are blank; the keeper preserves the entry as\
+  \ a\n    record of what is present rather than proof of what was or was not done.\n\
+  \  key_events:\n  - The keeper follows the later sheet's catalog mark to a distinct\
+  \ copy-order entry.\n  - The entry records that a copy was commissioned but supplies\
+  \ no copyist or border\n    instruction.\n  - Lysa asks the keeper to cross-reference\
+  \ the entry to a separate retained order\n    sleeve without merging it into the\
+  \ older key records.\n  character_state_changes: []\n  arc_advancements: []\n  estimated_tension:\
+  \ 6\n  emotional_tone: scrutiny\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []
