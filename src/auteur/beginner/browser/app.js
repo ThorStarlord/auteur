@@ -2373,7 +2373,7 @@
       needsReconciliation ||
       (review.blocking_findings || []).length > 0;
     revise.hidden = review.accepted || !review.source_draft || needsReconciliation;
-    planNext.hidden = !review.accepted || (chapter === 1 && !!state.workspaceId);
+    planNext.hidden = !review.accepted || (!!state.workspaceId && chapter > 0);
     accept.textContent = "Keep this draft";
     revise.textContent = "Revise";
     planNext.textContent = "Plan Chapter " + (chapter + 1);
@@ -2391,7 +2391,7 @@
     var button = $("post-draft-plan-next");
     if (!button) return;
     var chapter = currentChapterFromQuery();
-    var needsSceneRealization = chapter === 1 && !!state.workspaceId;
+    var needsSceneRealization = !!chapter && !!state.workspaceId;
     button.hidden = !review || !review.accepted ||
       (needsSceneRealization && !sceneRealizationsComplete(state.sceneRealization));
   }
@@ -2433,7 +2433,7 @@
   function renderSceneRealization(review, data) {
     var panel = $("scene-realization-handoff");
     if (!panel) return;
-    var enabled = currentChapterFromQuery() === 1 && !!state.workspaceId && !!review && review.accepted;
+    var enabled = !!currentChapterFromQuery() && !!state.workspaceId && !!review && review.accepted;
     panel.hidden = !enabled;
     state.sceneRealization = enabled ? data : null;
     if (!enabled) {
@@ -2464,12 +2464,12 @@
 
   function loadSceneRealization(review) {
     var chapter = currentChapterFromQuery();
-    if (chapter !== 1 || !state.workspaceId || !review || !review.accepted) {
+    if (!chapter || !state.workspaceId || !review || !review.accepted) {
       renderSceneRealization(review, null);
       return Promise.resolve(null);
     }
     var url = "/api/beginner/workspaces/" + encodeURIComponent(state.workspaceId) +
-      "/chapters/1/scene-realization";
+      "/chapters/" + chapter + "/scene-realization";
     return fetch(url, { headers: { Accept: "application/json" } })
       .then(readJson)
       .then(function (data) {
@@ -2493,8 +2493,9 @@
   }
 
   function sceneRealizationUrl(action) {
+    var chapter = currentChapterFromQuery();
     return "/api/beginner/workspaces/" + encodeURIComponent(state.workspaceId) +
-      "/chapters/1/scene-realization" + (action ? "/" + action : "");
+      "/chapters/" + chapter + "/scene-realization" + (action ? "/" + action : "");
   }
 
   function prepareSceneRealization() {
@@ -2825,11 +2826,11 @@
   function loadNextChapterPlan(sceneStateVerified) {
     var chapter = currentChapterFromQuery();
     if (!chapter) return;
-    if (chapter === 1 && state.workspaceId && !sceneStateVerified) {
+    if (chapter && state.workspaceId && !sceneStateVerified) {
       setStatus("Checking current Scene Realization before planning the next Chapter…");
       loadSceneRealization({ accepted: true }).then(function (data) {
         if (!sceneRealizationsComplete(data)) {
-          setStatus("Accept every planned Scene Realization while it is fresh before planning Chapter 2.");
+          setStatus("Accept every planned Scene Realization for Chapter " + chapter + " while it is fresh before planning Chapter " + (chapter + 1) + ".");
           return null;
         }
         return loadNextChapterPlan(true);
