@@ -1,0 +1,98 @@
+scope: chapter
+chapter_index: 7
+chapter_summary: Lysa retrieves the separately stored scale key and obtains an independent
+  reading of the pale chart line. The reading narrows what the line can represent
+  but cannot establish how or why it was placed; while the ferry remains held, the
+  departure window passes and the master records the cost without treating it as a
+  safety verdict.
+scenes:
+- scene_id: the-separate-box
+  pov_character: Lysa
+  location: harbor records office
+  summary: Lysa follows the separate storage reference and the keeper retrieves the
+    scale key, but the box record shows no checkout or chart assignment. The key is
+    available for comparison, while its handling and the date of its use remain unknown.
+  key_events:
+  - The keeper matches the scale-key number in the index and older register to a separately
+    stored key.
+  - The box record contains no checkout, recipient, or chart number.
+  - Lysa keeps the key, the conflicting dates, and the disputed chart as separate
+    evidence until an independent comparison.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: wary
+- scene_id: edge-reading
+  pov_character: Lysa
+  location: harbor chart room
+  summary: A harbor survey clerk who has not seen the earlier readings overlays the
+    recovered key on the pale line. The line fits two positions depending on which
+    chart border is treated as the reference, so the clerk records a bounded observation
+    rather than certifying a wind direction or attributing the mark.
+  key_events:
+  - The survey clerk receives the chart and scale key without being told Lysa's competing
+    explanations.
+  - A transparent overlay shows that the pale line can be aligned to either of two
+    borders, with no surviving note selecting the reference.
+  - The clerk records what the comparison can and cannot establish; deliberate alteration,
+    a protective choice, and a mistaken record remain possible.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: concern
+- scene_id: missed-crossing
+  pov_character: Lysa
+  location: winter ferry gangplank
+  summary: The master asks whether the independent comparison clears the chart before
+    the posted departure window closes. Lysa reports the bounded reading without recommending
+    a cause; the master lets the window pass, moves the ferry to its inner berth,
+    and records that the evening crossing is lost while the chart remains unverified.
+  key_events:
+  - The master asks whether the new comparison establishes a usable wind direction
+    before the departure window closes.
+  - Lysa reports the two possible scale references and refuses to call the chart safe,
+    dangerous, or altered.
+  - The master orders the ferry moved to its inner berth for the next tide and records
+    the missed crossing as the consequence of keeping it held.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: resolve
+arc_pushes:
+- Lysa turns the accepted search into an independent test of the disputed scale while
+  continuing from the public responsibility she accepted in Chapter 6.
+- The lost crossing makes the cost of a bounded safety decision visible without settling
+  the chart's cause.
+contract_compliance:
+- rule: Preserve the three open causal readings.
+  how_honored: The independent comparison narrows possible scale references but identifies
+    no author, motive, protective choice, or recording error.
+- rule: Keep the launch decision consequential without claiming unsupported danger.
+  how_honored: The master records the missed crossing and retains the ferry decision;
+    the chapter makes no safety verdict.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 7
+thematic_reinforcement: Lysa can make the limits of a reading visible, but keeping
+  that limit public costs the waiting passengers the evening crossing.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter7-plan-ascii-20261207
+  request_id: chapter-07-plan-c4-chapter7-plan-ascii-20261207:70e7af2865749f82
+  request_sha256: 70e7af2865749f8206ff112a40b3e999a144c70aca029dd6a83dde865a863c3e
+  source_fingerprint: d126d23500b9aaf8ed0c7a73ba41856279cb996a92c3b06a043913664a905959
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md

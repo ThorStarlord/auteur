@@ -1211,10 +1211,209 @@
     },
     "live_next_action": {
       "workflow_owner": "auteur workflow next",
-      "result": "Continue with Chapter 7",
-      "command": "auteur plan render blueprint.yaml 7",
+      "result": "Continue with Chapter 8",
+      "command": "auteur plan render blueprint.yaml 8",
       "authority": "read_only",
       "book_reconciliation": "after all 25 planned Chapters have accepted expressions"
+    },
+    "chapter_7": {
+      "source_commit": "fcd782fa15d34edf9e6e9c2af1e8af3b15746675",
+      "source_branch": "codex/series-book7-20261206",
+      "runtime": {
+        "python": "3.12.8",
+        "source_import": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py"
+      },
+      "disposable_project": "project-chapter2-artistic-revision-20261207/",
+      "planning": {
+        "owner": "Existing Chapter Planning proposal and explicit acceptance owners",
+        "command_id": "c4-chapter7-plan-ascii-20261207",
+        "request_id": "chapter-07-plan-c4-chapter7-plan-ascii-20261207:70e7af2865749f82",
+        "request_sha256": "70e7af2865749f8206ff112a40b3e999a144c70aca029dd6a83dde865a863c3e",
+        "source_fingerprint": "d126d23500b9aaf8ed0c7a73ba41856279cb996a92c3b06a043913664a905959",
+        "accepted_plan_sha256": "efef1836ed25f34aa48a79916ea6a70a5999714d13aac701a41ba3241a8d54fd",
+        "accepted_artifact_id": "chapter_07",
+        "accepted_revision": 1,
+        "scene_id_map": {
+          "the-separate-box": "scene_07_01",
+          "edge-reading": "scene_07_02",
+          "missed-crossing": "scene_07_03"
+        },
+        "all_three_causal_readings_left_open": true,
+        "culprit_or_chart_safety_verdict_added": false
+      },
+      "chapter_generation": {
+        "owner": "Existing Chapter Generation request/response/completion owner",
+        "response_authoring": "The active coding agent completed the exact persisted HostAgentRequest through the existing owner; no external model-provider call or independent creative assessment is claimed.",
+        "request_sha256": "646189fa794e0ce404f8722d7a5b4124edf704f9c4a93c33804db12f11e98349",
+        "source_fingerprint": "bac7a4279a3925868b6b25c3a8969a9feddf795a4c72a1f851768ac6a5760dec",
+        "response_sha256": "1b57ab8a7d2300861d1998ff13b4cbdb5e8984431b38751f0ddf52031b452f11",
+        "draft_version": 1,
+        "candidate_sha256": "c8d5c58973d0f6afbd135d7e16c2b4f1bdf878cd8b5e131f2891c6b4f6e7f116",
+        "accepted_final_sha256": "c8d5c58973d0f6afbd135d7e16c2b4f1bdf878cd8b5e131f2891c6b4f6e7f116",
+        "accepted_word_count": 3019,
+        "provider": "host-agent/UNAVAILABLE/UNAVAILABLE"
+      },
+      "manual_review": {
+        "three_accepted_scene_beats_present_in_order": true,
+        "accepted_locations_match": [
+          "harbor records office",
+          "harbor chart room",
+          "winter ferry gangplank"
+        ],
+        "all_three_causal_readings_remain_open": true,
+        "clerk_observation_is_separate_from_prior_interpretations": true,
+        "chart_safety_verdict_added": false,
+        "chapter_title_is_only_heading": true,
+        "provider_critic_review": "not performed; no configured provider was available"
+      },
+      "acceptance": {
+        "owner": "Existing Chapter acceptance owner via accept_latest_chapter",
+        "command_id": "c4-simulated-author-accept-chapter7-20261207",
+        "candidate": "draft_v1.md",
+        "candidate_sha256": "c8d5c58973d0f6afbd135d7e16c2b4f1bdf878cd8b5e131f2891c6b4f6e7f116",
+        "receipt_status": "complete",
+        "authority_exit_code": 0,
+        "final_matches_candidate": true,
+        "story_identity_sha256": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1",
+        "blueprint_sha256": "7d99f64ca6381c6d8794786ff2f32eefdf8ac6affa406a04e6adb187023a143d",
+        "story_identity_and_blueprint_changed": false,
+        "architecture_canonicalized": false
+      },
+      "scene_and_chapter_expression": {
+        "source_map": "agent-output/chapter-07-source-map.json",
+        "source_map_sha256": "85b44205c5dbcf3aa5911573e8469bf15ce3ba0711de19096e7de3c05918c03c",
+        "partition_basis": "Exact contiguous accepted Chapter source partitioned in accepted Scene order; Chapter title remains in the first Scene partition.",
+        "reconstructs_accepted_chapter_exactly": true,
+        "prose_changed_during_partition": false,
+        "scene_realizations": [
+          {
+            "scene_id": "the-separate-box",
+            "canonical_scene_id": "scene_07_01",
+            "revision": 1,
+            "content_hash": "sha256:083f6d216ff3b57314045b77807910bb3fcb48b65bb5ead99008476e0a7e4663",
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh"
+          },
+          {
+            "scene_id": "edge-reading",
+            "canonical_scene_id": "scene_07_02",
+            "revision": 1,
+            "content_hash": "sha256:ade5891d307a994830928df12bfe5016980fb0fb8d0b129ce25f927278b37466",
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh"
+          },
+          {
+            "scene_id": "missed-crossing",
+            "canonical_scene_id": "scene_07_03",
+            "revision": 1,
+            "content_hash": "sha256:d6030f57b7a192b9ae4eadeefdbe9e77572dbe81c62fde0441b717b2db24b4c7",
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh"
+          }
+        ],
+        "scene_expressions": [
+          {
+            "candidate_id": "the-separate-box:prose_v001",
+            "content_hash": "sha256:d9d41d2293406db7456d191de9df2b5bc6cac216679f4f4c8534156588b92263",
+            "words": 854,
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh",
+            "validation_findings": []
+          },
+          {
+            "candidate_id": "edge-reading:prose_v001",
+            "content_hash": "sha256:35dc6029c2ef56b0b5f3c26b6bf7d098585d1cf11fcf6cfc044cf823ddaa8ed3",
+            "words": 997,
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh",
+            "validation_findings": []
+          },
+          {
+            "candidate_id": "missed-crossing:prose_v001",
+            "content_hash": "sha256:ad99259f29123c1015ec5c3bdaa860c6225a63fe2ae6f9a20c590bbaa6ee1430",
+            "words": 1168,
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh",
+            "validation_findings": []
+          }
+        ],
+        "chapter_expression": {
+          "artifact_id": "chapter_07:expression_v001",
+          "content_hash": "sha256:65038dda8d9bc704c7da8cfd8295c66222378247e78115d9e4d389f3b373bc18",
+          "source_order": [
+            "the-separate-box",
+            "edge-reading",
+            "missed-crossing"
+          ],
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "clean_export_matches_accepted_final": false,
+          "clean_export_text_sha256": "c8d5c58973d0f6afbd135d7e16c2b4f1bdf878cd8b5e131f2891c6b4f6e7f116",
+          "clean_export_text_matches_accepted_final": true,
+          "serialized_export_file_sha256": "7d84d1633e89785e3eaa548d15ba6db60367e4ab02a54dddccb20093d6aaa1fb",
+          "serialized_export_file_matches_accepted_final_byte_for_byte": false,
+          "serialized_export_line_endings": "CRLF in the Windows-created local export; accepted final uses LF"
+        }
+      },
+      "book_expression": {
+        "artifact_id": "book_01:expression_v006",
+        "chapter_order": [
+          "chapter_01",
+          "chapter_02",
+          "chapter_03",
+          "chapter_04",
+          "chapter_05",
+          "chapter_06",
+          "chapter_07"
+        ],
+        "title": "The outward reckoning",
+        "lifecycle": "proposed",
+        "freshness": "fresh",
+        "accepted_book_record_created": false,
+        "local_export": "agent-output/partial-book-v006.md",
+        "export_sha256": "517bae85cb613fccb0e30b07816f4970c580ea0fb3a4d10a4ba8bd1b3559dbba",
+        "word_count": 20980
+      }
+    },
+    "chapter_planning_performance_fix": {
+      "source_commit": "fcd782fa15d34edf9e6e9c2af1e8af3b15746675",
+      "defect": "Recursive freshness verification rebuilt a prior Chapter plan multiple times within one top-level Chapter Planning operation.",
+      "repair": "A per-operation memo reuses each computed plan context and fingerprint within the recursive freshness walk; each separate prepare, complete, or accept operation starts with a fresh memo.",
+      "red_observation": {
+        "context_builds": {
+          "2": 2,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "green_observation": {
+        "context_builds": {
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "focused_tests": {
+        "selected_cases": 6,
+        "result": "passed",
+        "exit_code": 0
+      },
+      "ruff": {
+        "changed_files": [
+          "src/auteur/beginner/chapter_planning.py",
+          "tests/test_beginner_chapter_n_planning.py"
+        ],
+        "result": "passed"
+      },
+      "git_diff_check": "passed; Git emitted CRLF normalization warnings for the disposable project Bible and Book structure files.",
+      "claim_ceiling": "The regression verifies bounded context rebuild reuse and freshness/staleness protections on the selected Chapter planning boundary; no full suite or generalized latency benchmark was run."
     }
   },
   "chapter_review_action_verification": {

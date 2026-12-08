@@ -51,6 +51,14 @@
         "manually_accepted": true
       },
       "accepted_content_sha256": "sha256:a05f4a24bc106cfa3f985cdb52ac93e51dca331977398c826f2fd864ee7a4fdc"
+    },
+    {
+      "chapter_index": 7,
+      "summary": "Lysa retrieves the separately stored scale key and obtains an independent reading of the pale chart line. The reading narrows what the line can represent but cannot establish how or why it was placed; while the ferry remains held, the departure window passes and the master records the cost without treating it as a safety verdict.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:c8d5c58973d0f6afbd135d7e16c2b4f1bdf878cd8b5e131f2891c6b4f6e7f116"
     }
   ],
   "realized_tension": [
@@ -59,6 +67,7 @@
     5,
     6,
     6,
+    7,
     7
   ]
 }

@@ -1,0 +1,59 @@
+artifact_id: chapter_07:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_07
+  revision: 1
+  content_hash: sha256:60883398de6560628cfafac59ae04e0408cd058d23e15b5f1d35c60a4f97cffc
+source_scenes:
+- scene_id: the-separate-box
+  expression_candidate_id: the-separate-box:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:d9d41d2293406db7456d191de9df2b5bc6cac216679f4f4c8534156588b92263
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:083f6d216ff3b57314045b77807910bb3fcb48b65bb5ead99008476e0a7e4663
+  freshness: fresh
+  review_state: none
+- scene_id: edge-reading
+  expression_candidate_id: edge-reading:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:35dc6029c2ef56b0b5f3c26b6bf7d098585d1cf11fcf6cfc044cf823ddaa8ed3
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:ade5891d307a994830928df12bfe5016980fb0fb8d0b129ce25f927278b37466
+  freshness: fresh
+  review_state: none
+- scene_id: missed-crossing
+  expression_candidate_id: missed-crossing:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:ad99259f29123c1015ec5c3bdaa860c6225a63fe2ae6f9a20c590bbaa6ee1430
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:d6030f57b7a192b9ae4eadeefdbe9e77572dbe81c62fde0441b717b2db24b4c7
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- the-separate-box
+- edge-reading
+- missed-crossing
+section_map:
+- section_id: the-separate-box
+  kind: scene
+  expression_revision: 1
+- section_id: edge-reading
+  kind: scene
+  expression_revision: 1
+- section_id: missed-crossing
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:65038dda8d9bc704c7da8cfd8295c66222378247e78115d9e4d389f3b373bc18
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T00:35:08.912709+00:00'
+accepted_by: simulated-author
