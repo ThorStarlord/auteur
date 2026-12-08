@@ -11,6 +11,7 @@ from auteur.cli_handlers import handle_accept
 from auteur.publish import publish
 from auteur.project import Project
 from auteur.status import _suggest_command, format_status, gather_status
+from auteur.workflow.engine import WorkflowEngine
 from auteur.workflow.rules import detect_stages
 from conftest import copy_bootstrap_template
 
@@ -166,6 +167,23 @@ def test_status_reports_a_current_local_publication(tmp_path: Path) -> None:
     assert status["stages"]["publishing"]["complete"] is True
     assert "html" in status["stages"]["publishing"]["detail"]
     assert "epub" in status["stages"]["publishing"]["detail"]
+
+
+def test_status_has_no_current_stage_when_completed_journey_is_complete() -> None:
+    project = (
+        Path(__file__).parents[1]
+        / "docs"
+        / "qualification-evidence"
+        / "c4-agent-first-architecture-20261207"
+        / "project-chapter2-artistic-revision-20261207"
+    )
+
+    status = gather_status(project)
+    workflow = WorkflowEngine(project).analyze()
+
+    assert all(stage["complete"] for stage in status["stages"].values())
+    assert workflow.current_stage is None
+    assert status["current_stage"] is None
 
 
 def test_status_reasoning_stage_matches_workflow_after_accepted_chapters(

@@ -852,7 +852,7 @@ def gather_status(project_root: Path) -> dict[str, Any]:
         series = {"status": "unavailable", "error": str(exc)}
 
     # Find current stage
-    current = "publishing"
+    current = None
     for sk in ["identity","structure","realization","drafting","reasoning","reconciliation","acceptance","assembly","publishing"]:
         if not stages[sk]["complete"]:
             current = sk
