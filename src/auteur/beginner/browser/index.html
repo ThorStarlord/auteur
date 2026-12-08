@@ -213,6 +213,19 @@
           <div class="surface-actions">
             <button id="post-draft-run-review" type="button" hidden>Run Chapter critics</button>
           </div>
+          <section id="artistic-revision-panel" class="review-panel" hidden aria-label="Focused artistic revision">
+            <h4>Revise this specific Working draft</h4>
+            <p class="hint">Choose any relevant accepted earlier passage and state the artistic aim. The Chapter owner will prepare a source-bound request and create a new Working version; this does not accept story facts.</p>
+            <div id="artistic-revision-expression-options"></div>
+            <label for="artistic-revision-goal">Artistic aim for this revision</label>
+            <textarea id="artistic-revision-goal" rows="3" maxlength="2000" aria-describedby="artistic-revision-goal-help"></textarea>
+            <p id="artistic-revision-goal-help" class="hint">The aim guides this revision only. It does not change accepted Story Identity, Structure, or Chapter facts.</p>
+            <div class="surface-actions">
+              <button id="artistic-revision-prepare" type="button" class="continue-button">Prepare focused revision request</button>
+            </div>
+            <p id="artistic-revision-status" class="hint" role="status" aria-live="polite"></p>
+            <div id="artistic-revision-handoff" aria-live="polite"></div>
+          </section>
           <section id="post-draft-reconcile" class="reconcile-new-elements" hidden>
             <p class="card-position">Auteur noticed the story changed while you were writing</p>
             <h4>What should Auteur do with the new material?</h4>

@@ -2338,6 +2338,10 @@
     runReview.hidden = !review.automated_review_available ||
       !reviewMissing || !review.source_draft || review.accepted || review.stale || !review.draft_sha256;
     $("post-draft-review-provider-note").hidden = runReview.hidden;
+    $("artistic-revision-panel").hidden = !(
+      chapter > 1 && review.source_draft && review.draft_version != null &&
+      !review.accepted && !review.stale && !review.review_stale
+    );
 
     var accept = $("post-draft-accept");
     var revise = $("post-draft-revise");
@@ -2601,6 +2605,88 @@
     $("scene-realization-status").textContent = copied ? "Agent request copied." : "Select and copy the request text.";
   }
 
+  function loadArtisticRevisionContext(chapter, review) {
+    var panel = $("artistic-revision-panel");
+    var enabled = chapter > 1 && review && review.source_draft && review.draft_version != null &&
+      !review.accepted && !review.stale && !review.review_stale;
+    panel.hidden = !enabled;
+    if (!enabled) return Promise.resolve(null);
+    $("artistic-revision-status").textContent = "Loading accepted earlier passages for this Chapter…";
+    return fetch("/api/beginner/chapters/" + chapter + "/plan", {
+      headers: { Accept: "application/json" },
+    })
+      .then(readJson)
+      .then(function (payload) {
+        var planning = payload.planning || payload;
+        var author = ((planning.context || {}).author_context || {});
+        var expressions = author.accepted_expression || [];
+        $("artistic-revision-expression-options").innerHTML = expressions.length
+          ? '<fieldset><legend>Accepted earlier passages (optional; select up to four)</legend>' +
+            expressions.map(function (item) {
+              var ref = String(item.source_ref || "");
+              return '<div class="chapter-context-source"><label><input type="checkbox" data-artistic-expression-ref="' +
+                escapeHtml(ref) + '"> Chapter ' + escapeHtml(String(item.chapter_index || "")) +
+                ' · ' + escapeHtml(ref) + '</label><details><summary>Read this accepted passage</summary><p>' +
+                escapeHtml(item.text || "") + '</p></details></div>';
+            }).join("") + '</fieldset>'
+          : '<p class="muted">No accepted earlier Expression is currently available for explicit selection.</p>';
+        $("artistic-revision-status").textContent = planning.outline_ready
+          ? "This request will revise " + review.source_draft + " and create a separate Working candidate."
+          : "The current accepted Chapter plan is not ready for a revision request.";
+        $("artistic-revision-prepare").disabled = !planning.outline_ready;
+        return planning;
+      })
+      .catch(function (error) {
+        $("artistic-revision-expression-options").textContent =
+          "Unable to load accepted earlier passages: " + error.message;
+        $("artistic-revision-status").textContent = "The Chapter plan must be available before a source-bound revision can be prepared.";
+        $("artistic-revision-prepare").disabled = true;
+        return null;
+      });
+  }
+
+  function prepareArtisticRevision() {
+    var chapter = currentChapterFromQuery();
+    var evidence = $("post-draft-evidence");
+    var version = Number(evidence.dataset.draftVersion);
+    var goal = $("artistic-revision-goal").value.trim();
+    var selected = Array.from(document.querySelectorAll("[data-artistic-expression-ref]:checked"));
+    var refs = selected.map(function (item) { return item.getAttribute("data-artistic-expression-ref"); });
+    if (!chapter || !Number.isInteger(version) || version < 1) return;
+    if (!goal) {
+      $("artistic-revision-status").textContent = "Describe the artistic aim for this revision first.";
+      $("artistic-revision-goal").focus();
+      return;
+    }
+    if (refs.length > 4) {
+      $("artistic-revision-status").textContent = "Select at most four accepted earlier passages.";
+      return;
+    }
+    var button = $("artistic-revision-prepare");
+    button.disabled = true;
+    $("artistic-revision-status").textContent = "Preparing a source-bound Working revision request…";
+    fetch("/api/beginner/chapters/" + chapter + "/generation/prepare", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({
+        command_id: nextCommandId("artistic-revision"),
+        revision_draft_version: version,
+        selected_expression_refs: refs,
+        artistic_goal: goal,
+      }),
+    })
+      .then(readJson)
+      .then(function (handoff) {
+        $("artistic-revision-handoff").innerHTML = nextChapterHandoffHtml(handoff, "draft");
+        $("artistic-revision-status").textContent =
+          "The request is bound to " + evidence.dataset.draftVersion + " and selected accepted context. Complete it through the Chapter owner; the source draft remains intact.";
+      })
+      .catch(function (error) {
+        $("artistic-revision-status").textContent = "Could not prepare the artistic revision: " + error.message;
+      })
+      .finally(function () { button.disabled = false; });
+  }
+
   function loadPostDraftReview() {
     var chapter = currentChapterFromQuery();
     if (!chapter) return Promise.resolve(null);
@@ -2610,7 +2696,10 @@
       .then(readJson)
       .then(function (review) {
         renderPostDraftReview(chapter, review);
-        return loadSceneRealization(review).then(function () { return review; });
+        return Promise.all([
+          loadSceneRealization(review),
+          loadArtisticRevisionContext(chapter, review),
+        ]).then(function () { return review; });
       })
       .catch(function (error) {
         var panel = $("post-draft-review");
@@ -2850,24 +2939,34 @@
 
   function nextChapterHandoffHtml(handoff, kind) {
     var chapter = handoff.chapter_index;
+    var revision = kind === "draft" && Number.isInteger(handoff.revision_draft_version);
     var instructions = kind === "plan"
       ? "In this Auteur project, plan Chapter " + chapter + " from the exact staged Cartographer request.\n" +
         "Request file: " + handoff.request_path + "\nExpected request SHA-256: " + handoff.request_sha256 + "\n\n" +
         "Load the exact request with auteur.host_agent.load_host_agent_request and follow its system and user prompts. Return only the Chapter-scoped YAML outline requested; do not edit chapters/" + String(chapter).padStart(2, "0") + "/outline.yaml. Build a response with auteur.host_agent.build_host_agent_response using the YAML text, then save it with write_host_agent_response to " + handoff.response_path + ". Record the actual backend, runtime, and model; use UNAVAILABLE when unknown.\n\n" +
         "Complete the proposal through the existing planning owner:\npython -m auteur.beginner.chapter_planning --project . --chapter " + chapter + " complete --command-id " + JSON.stringify(handoff.command_id) + " --response-file " + JSON.stringify(handoff.response_path) + "\n\nReturn to Auteur and choose Check for Chapter plan. The proposal will remain Working until you explicitly accept it."
-      : "In this Auteur project, write a Working draft for Chapter " + chapter + " from the exact staged Chapter Generation request.\n" +
+      : revision
+        ? "In this Auteur project, revise only the specified Working draft for Chapter " + chapter + " from the exact staged Chapter Generation request. Preserve the source draft; the Chapter owner will write a separate new Working version. Do not accept story facts or edit final.md.\n" +
+          "Revision source: draft_v" + handoff.revision_draft_version + ".md\n" +
+          "Artistic aim: " + handoff.artistic_goal + "\n" +
+          "Selected accepted earlier passages: " + (handoff.selected_expression_refs || []).join(", ") + "\n" +
+          "Request file: " + handoff.request_path + "\nExpected request SHA-256: " + handoff.request_sha256 + "\n\n" +
+          "Load the exact request with auteur.host_agent.load_host_agent_request and follow its system and user prompts. Return the revised prose only. Build a response with auteur.host_agent.build_host_agent_response and save it with write_host_agent_response to " + handoff.response_path + ". Record the actual backend, runtime, and model; use UNAVAILABLE when unknown.\n\n" +
+          "Complete through the existing Chapter owner:\npython -m auteur.beginner.chapter_generation --project . --chapter " + chapter + " complete --command-id " + JSON.stringify(handoff.command_id) + " --response-file " + JSON.stringify(handoff.response_path) + "\n\nReturn to Auteur and choose Check for revised draft. The new candidate will remain Working until you explicitly accept it."
+        : "In this Auteur project, write a Working draft for Chapter " + chapter + " from the exact staged Chapter Generation request.\n" +
         "Request file: " + handoff.request_path + "\nExpected request SHA-256: " + handoff.request_sha256 + "\n\n" +
         "Load the exact request with auteur.host_agent.load_host_agent_request and follow its system and user prompts. Return prose only; do not accept story facts or edit final.md. Build a response with auteur.host_agent.build_host_agent_response and save it with write_host_agent_response to " + handoff.response_path + ". Record the actual backend, runtime, and model; use UNAVAILABLE when unknown.\n\n" +
         "Complete through the existing Chapter owner:\npython -m auteur.beginner.chapter_generation --project . --chapter " + chapter + " complete --command-id " + JSON.stringify(handoff.command_id) + " --response-file " + JSON.stringify(handoff.response_path) + "\n\nReturn to Auteur and choose Check for Chapter. Review and acceptance remain separate.";
-    return '<section class="chapter-agent-handoff" data-chapter="' + chapter + '"><h4>' +
+    return '<section class="chapter-agent-handoff" data-chapter="' + chapter + '"' +
+      (revision ? ' data-artistic-revision-source="' + handoff.revision_draft_version + '"' : '') + '><h4>' +
       (kind === "plan" ? "Plan with your coding agent" : "Draft with your coding agent") +
       '</h4><p>Request SHA-256: <code>' + escapeHtml(handoff.request_sha256 || "") +
       '</code></p><textarea readonly rows="9" aria-label="Chapter agent instructions">' +
       escapeHtml(instructions) + '</textarea><div class="surface-actions">' +
       '<button type="button" data-next-chapter-action="copy-handoff">Copy instructions</button>' +
       '<button type="button" class="continue-button" data-next-chapter-action="' +
-      (kind === "plan" ? "check-plan" : "check-draft") + '" data-chapter="' + chapter + '">' +
-      (kind === "plan" ? "Check for Chapter plan" : "Check for Chapter") + '</button>' +
+      (kind === "plan" ? "check-plan" : revision ? "check-revision" : "check-draft") + '" data-chapter="' + chapter + '">' +
+      (kind === "plan" ? "Check for Chapter plan" : revision ? "Check for revised draft" : "Check for Chapter") + '</button>' +
       '</div></section>';
   }
 
@@ -2917,6 +3016,17 @@
     } else if (action === "check-draft") {
       openChapterReview(chapter).then(function (review) {
         if (!review || !review.source_draft) setStatus("No Chapter " + chapter + " draft is ready yet.");
+      });
+    } else if (action === "check-revision") {
+      var handoff = button.closest(".chapter-agent-handoff");
+      var sourceVersion = Number(handoff && handoff.dataset.artisticRevisionSource);
+      openChapterReview(chapter).then(function (review) {
+        if (review && review.draft_version > sourceVersion) {
+          if (handoff) handoff.remove();
+          setStatus("Chapter " + chapter + " Working revision v" + review.draft_version + " is ready for review.");
+        } else {
+          setStatus("No newer Chapter " + chapter + " Working draft is ready yet.");
+        }
       });
     }
   }
@@ -3139,6 +3249,11 @@
     $("post-draft-accept").addEventListener("click", acceptLatestDraft);
     $("post-draft-revise").addEventListener("click", preparePostDraftRevision);
     $("post-draft-run-review").addEventListener("click", runPostDraftReview);
+    $("artistic-revision-prepare").addEventListener("click", prepareArtisticRevision);
+    $("artistic-revision-handoff").addEventListener("click", function (event) {
+      var button = event.target.closest("[data-next-chapter-action]");
+      if (button) handleNextChapterAction(button);
+    });
     $("scene-realization-scene").addEventListener("change", renderSelectedSceneRealization);
     $("scene-realization-prepare").addEventListener("click", prepareSceneRealization);
     $("scene-realization-copy-message").addEventListener("click", copySceneRealizationMessage);

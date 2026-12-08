@@ -990,6 +990,22 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 command_id = payload.get("command_id")
                 if not isinstance(command_id, str) or not command_id:
                     raise BeginnerRequestError(400, "command_id must be a non-empty string")
+                selected_expression_refs = payload.get("selected_expression_refs", [])
+                artistic_goal = payload.get("artistic_goal")
+                revision_draft_version = payload.get("revision_draft_version")
+                if (
+                    not isinstance(selected_expression_refs, list)
+                    or any(not isinstance(item, str) or not item for item in selected_expression_refs)
+                ):
+                    raise BeginnerRequestError(400, "selected_expression_refs must be a list of non-empty strings")
+                if artistic_goal is not None and not isinstance(artistic_goal, str):
+                    raise BeginnerRequestError(400, "artistic_goal must be a string")
+                if revision_draft_version is not None and (
+                    type(revision_draft_version) is not int or revision_draft_version < 1
+                ):
+                    raise BeginnerRequestError(400, "revision_draft_version must be a positive integer")
+                if revision_draft_version is not None and not isinstance(artistic_goal, str):
+                    raise BeginnerRequestError(400, "artistic_goal is required for a Working-draft revision")
                 try:
                     from .chapter_generation import prepare_chapter_generation
 
@@ -997,7 +1013,12 @@ class _RequestHandler(BaseHTTPRequestHandler):
                     if not planning["outline_ready"]:
                         raise ValueError(f"Chapter {chapter_index} needs a current accepted Chapter plan first")
                     prepared = prepare_chapter_generation(
-                        self.project_root, chapter_index, command_id=command_id
+                        self.project_root,
+                        chapter_index,
+                        command_id=command_id,
+                        selected_expression_refs=selected_expression_refs,
+                        artistic_goal=artistic_goal,
+                        revision_draft_version=revision_draft_version,
                     )
                 except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
                     raise BeginnerRequestError(422, str(exc)) from exc
@@ -1009,6 +1030,10 @@ class _RequestHandler(BaseHTTPRequestHandler):
                     "request_sha256": prepared.request_sha256,
                     "request_path": prepared.request_path.resolve().relative_to(project_root).as_posix(),
                     "response_path": (prepared.request_path.parent / f"{command_id}.response.json").resolve().relative_to(project_root).as_posix(),
+                    "selected_expression_refs": selected_expression_refs,
+                    **({"artistic_goal": artistic_goal} if artistic_goal is not None else {}),
+                    **({"revision_draft_version": revision_draft_version}
+                       if revision_draft_version is not None else {}),
                 })
                 return
             if parts == ["api", "beginner", "studio", "canvases"]:

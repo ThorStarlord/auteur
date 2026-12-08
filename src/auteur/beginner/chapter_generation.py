@@ -541,13 +541,41 @@ def _revision_source(
     if not path.is_file():
         raise FileNotFoundError(f"Working revision source is missing: {path.name}")
     raw = path.read_bytes()
+    content_sha256 = hashlib.sha256(raw).hexdigest()
+    final_path = _chapter_dir(root, chapter_index) / "final.md"
+    if final_path.is_file() and final_path.read_bytes() == raw:
+        raise ValueError("accepted prose cannot be used as a Working revision source")
+
+    bible = _read_json(root / "bible.json")
+    events = bible.get("events", [])
+    if not isinstance(events, list):
+        raise ValueError("could not verify whether the Working revision source was accepted")
+    accepted_hash = f"sha256:{content_sha256}"
+    if any(
+        isinstance(event, dict)
+        and event.get("chapter_index") == chapter_index
+        and event.get("accepted_content_sha256") == accepted_hash
+        for event in events
+    ):
+        raise ValueError("accepted prose cannot be used as a Working revision source")
+
+    acceptance_root = root / ".auteur" / "beginner" / "acceptance"
+    for receipt_path in acceptance_root.glob(f"{chapter_index}-*.json") if acceptance_root.is_dir() else ():
+        receipt = _read_json(receipt_path)
+        if (
+            receipt.get("status") == "complete"
+            and receipt.get("chapter_index") == chapter_index
+            and receipt.get("candidate_sha256") == content_sha256
+        ):
+            raise ValueError("accepted prose cannot be used as a Working revision source")
+
     text = raw.decode("utf-8")
     if not text.strip():
         raise ValueError("Working revision source must not be empty")
     return text, {
         "source_ref": path.relative_to(root).as_posix(),
         "draft_version": version,
-        "sha256": hashlib.sha256(raw).hexdigest(),
+        "sha256": content_sha256,
         "authority": "working_noncanonical",
     }
 

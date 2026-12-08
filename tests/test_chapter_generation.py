@@ -9,7 +9,11 @@ import pytest
 import yaml
 
 import auteur.beginner.chapter_generation as generation
-from auteur.beginner.post_draft import chapter_review_upstream_fingerprint, project_draft_review
+from auteur.beginner.post_draft import (
+    accept_latest_chapter,
+    chapter_review_upstream_fingerprint,
+    project_draft_review,
+)
 from auteur.blueprint import StoryBlueprint
 from auteur.beginner.book_orientation import project_book_orientation
 from auteur.expression import ChapterExpressionStore, ExpressionStore
@@ -678,6 +682,42 @@ def test_artistic_revision_creates_new_working_version_and_binds_sources(tmp_pat
     assert generation.complete_chapter_generation(
         root, 6, command_id="artistic-revision", response_payload=response,
     ) == completed
+
+
+def test_artistic_revision_rejects_accepted_current_and_historical_drafts(tmp_path):
+    root = _longitudinal_project(tmp_path)
+    chapter = root / "chapters" / "06"
+    chapter.mkdir(parents=True, exist_ok=True)
+    first = "First accepted Chapter 6 version."
+    Project.load(root).write_draft(6, 1, first)
+    accept_latest_chapter(root, 6, command_id="accept-first-version")
+
+    second = "Second accepted Chapter 6 version."
+    Project.load(root).write_draft(6, 2, second)
+    accept_latest_chapter(root, 6, command_id="accept-second-version")
+
+    working = "A distinct current Working draft for artistic revision."
+    Project.load(root).write_draft(6, 3, working)
+    final_before = (chapter / "final.md").read_bytes()
+    for version in (1, 2):
+        with pytest.raises(ValueError, match="accepted prose cannot be used as a Working revision source"):
+            generation.prepare_chapter_generation(
+                root,
+                6,
+                command_id=f"accepted-source-{version}",
+                revision_draft_version=version,
+                artistic_goal="Carry the earlier trust forward without changing the event.",
+            )
+
+    prepared = generation.prepare_chapter_generation(
+        root,
+        6,
+        command_id="current-working-source",
+        revision_draft_version=3,
+        artistic_goal="Carry the earlier trust forward without changing the event.",
+    )
+    assert working in request_for(prepared).user
+    assert (chapter / "final.md").read_bytes() == final_before
 
 
 @pytest.mark.parametrize("mutation", ["edit", "remove", "tamper_version"])
