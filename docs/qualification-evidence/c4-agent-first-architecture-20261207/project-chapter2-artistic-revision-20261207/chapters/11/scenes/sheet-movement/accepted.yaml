@@ -1,0 +1,39 @@
+candidate_id: sheet-movement:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: sheet-movement
+  revision: 1
+  content_hash: sha256:94194e2876b987883f6e341b15070acbd553d91e6277d9e9d143b8a010d37262
+  path: chapters\11\scenes\sheet-movement.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:4fe05ab6ece82a5068f7baa1d8e2b10dc431bb5cdf44717210e10498e325fc35
+generated_at: '2026-12-08T03:16:07.892239+00:00'
+accepted_at: '2026-12-08T03:16:28.497535+00:00'
+accepted_by: simulated_author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

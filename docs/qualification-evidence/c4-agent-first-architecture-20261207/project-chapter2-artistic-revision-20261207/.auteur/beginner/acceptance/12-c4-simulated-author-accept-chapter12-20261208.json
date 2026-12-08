@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 12,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "At the next departure window, Lysa and the survey clerk compare a fresh, independently recorded outer-post reading with the pale line using the recovered scale key. The reading fits one border reference for that moment, narrowing the present observation without establishing the line's origin, its earlier use, or the safety of the crossing; the master records the limited result and keeps the ferry held through the current window.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "86aa5db1ed50bba0cbac062fa55a36d72aab40555d226560275c043b49a938bc",
+  "chapter_index": 12,
+  "command_id": "c4-simulated-author-accept-chapter12-20261208",
+  "status": "complete"
+}

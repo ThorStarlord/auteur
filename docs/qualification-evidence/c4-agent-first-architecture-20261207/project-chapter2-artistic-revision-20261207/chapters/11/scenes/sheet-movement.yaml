@@ -1,0 +1,42 @@
+id: scene_11_01
+chapter_id: chapter_11
+status: draft
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ sheet-movement\ncanonical_scene_id: scene_11_01\naccepted_plan_path: chapters/11/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_11\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:ae2e212a35d174c16de9a0cf28062fea95db7bd14879e96185132ba42d106c8e\nplan_request_id:\
+  \ chapter-11-plan-c4-chapter11-plan-20261208:470b070bdb5f51b3\nplan_request_sha256:\
+  \ 470b070bdb5f51b333c18d92650b9d29d5e91fd87966f9b3f2b5d0f02e7c9ba2\nscene_plan:\n\
+  \  scene_id: sheet-movement\n  pov_character: Lysa\n  location: harbor records office\n\
+  \  summary: The keeper traces the earlier sheet's catalog mark to a movement register.\n\
+  \    It records a chart-room checkout with an identification mark the survey clerk\n\
+  \    recognizes, but the entry gives no time or purpose that would connect the handling\n\
+  \    to the copy order or the pale line.\n  key_events:\n  - Lysa asks the keeper\
+  \ to follow the earlier sheet's catalog mark into its movement\n    record.\n  -\
+  \ The register shows a chart-room checkout and an identification mark, but no time\n\
+  \    or described task.\n  - The survey clerk recognizes the mark as one she uses\
+  \ and says she handled the\n    sheet during the later scale-key comparison.\n \
+  \ - The register cannot establish whether the marked checkout refers to that comparison\n\
+  \    or to an earlier use, and it does not describe any change to the sheet.\n \
+  \ character_state_changes: []\n  arc_advancements: []\n  estimated_tension: 6\n\
+  \  emotional_tone: scrutiny\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

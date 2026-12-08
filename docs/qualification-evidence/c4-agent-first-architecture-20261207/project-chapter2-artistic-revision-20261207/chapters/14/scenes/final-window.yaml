@@ -1,0 +1,43 @@
+id: scene_14_02
+chapter_id: chapter_14
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ final-window\ncanonical_scene_id: scene_14_02\naccepted_plan_path: chapters/14/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_14\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:05647e7efa138c781ef9ef9c0ea85e1355b003cdeb24a5a98ee7a1bd90d525a1\nplan_request_id:\
+  \ chapter-14-plan-c4-chapter14-plan-20261208:265e65e5648c741e\nplan_request_sha256:\
+  \ 265e65e5648c741e5446da6aacd3be943dcdd3c6f290646464fd57a5bc78e2ea\nscene_plan:\n\
+  \  scene_id: final-window\n  pov_character: Lysa\n  location: winter ferry gangplank\n\
+  \  summary: At the final window, the master asks what the new reading changes. Lysa\n\
+  \    reports the present comparison and its limits without recommending a safe route.\n\
+  \    The master decides to depart under his own authority and enters that choice\
+  \ in\n    his ledger; Lysa boards as a witness to record the crossing, accepting\
+  \ that her\n    earlier search did not settle the chart before the ferry launched.\n\
+  \  key_events:\n  - The master asks for Lysa's bounded report before the final decision\
+  \ window closes.\n  - Lysa distinguishes the inner-post comparison from the earlier\
+  \ outer-post observation\n    and refuses to turn either into a safety verdict.\n\
+  \  - The master records his own decision to depart without identifying the line's\
+  \ source\n    or claiming the chart is safe.\n  - Lysa boards with the separate\
+  \ records so she can document what the crossing shows,\n    not direct the ferry.\n\
+  \  character_state_changes: []\n  arc_advancements: []\n  estimated_tension: 8\n\
+  \  emotional_tone: resolute uncertainty\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

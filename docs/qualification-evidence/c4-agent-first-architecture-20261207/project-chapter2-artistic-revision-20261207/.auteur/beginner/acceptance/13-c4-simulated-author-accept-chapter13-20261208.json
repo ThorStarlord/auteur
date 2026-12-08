@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 13,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "Before the master's final departure window, Lysa checks whether the recovered scale key's surviving calibration record supports carrying the latest one-border fit backward to the disputed chart. The record preserves the key's present setting but no earlier baseline, so it cannot date or explain the pale line. Lysa signs a public supplement separating the current comparison from historical provenance and safety; the master keeps the final sailing decision in his own ledger.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "18039c20060d8517cd173b0066d1e51e46e4aa2cec6ab488489d49233a324ff4",
+  "chapter_index": 13,
+  "command_id": "c4-simulated-author-accept-chapter13-20261208",
+  "status": "complete"
+}

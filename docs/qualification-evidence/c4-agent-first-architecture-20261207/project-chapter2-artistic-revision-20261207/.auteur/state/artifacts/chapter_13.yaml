@@ -1,0 +1,74 @@
+artifact_id: chapter_13
+artifact_type: chapter_outline
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:8325849b264232d4cef1a51715d399925e79a35922658c4f625170399e337462
+dependencies:
+- artifact_id: story_identity
+  artifact_type: story_identity
+  path: story_identity.yaml
+  kind: semantic
+  source: inferred
+  projection:
+    id: story_identity.structural
+    version: 1
+    fields:
+    - genre
+    - emotional_core
+    - target_experience
+    - story_type
+    - central_engine
+    - core_answer
+    - not_this
+    - open_questions
+    - recommendation_mode
+    - best_basis
+    - why_this_is_best
+    - rejected_directions
+    - author_overrides
+    - characters
+    - genre_contract_snapshot
+  projected_hash: sha256:d4d8e9da40721a1ca2e91395bdbbcf4123868e2b3e3b255ef7232a8267066422
+  full_content_hash: sha256:dada872f67ac693fa2bfb29260c874012d5d7727557c7af899c9b625506ce482
+  fields:
+  - genre
+  - emotional_core
+  - target_experience
+  - story_type
+  - central_engine
+  - core_answer
+  - not_this
+  - open_questions
+  - recommendation_mode
+  - best_basis
+  - why_this_is_best
+  - rejected_directions
+  - author_overrides
+  - characters
+  - genre_contract_snapshot
+  revision: 1
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_13
+  projected_hash: sha256:7d5c379a9dcfaeb4f3add33fee4d77ed306d36896545306cce28e776e0811ff2
+  full_content_hash: sha256:2abfc6fe79ff96d981d95b9b7e8377d622525fde904231244526a65b21c9cafb
+  fields:
+  - chapters.chapter_13
+  revision: null
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-08T04:29:35.737694+00:00'
+accepted_by: author
+rationale: Explicitly accepted Chapter planning proposal c4-chapter13-plan-20261208
+  (command c4-simulated-author-accept-chapter13-plan-20261208).

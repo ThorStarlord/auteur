@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 16,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "The ferry completes this passage and reaches its landing without incident. Lysa records the arrival as the bounded outcome of the master's choice, while the master enters the correction and arrival under his own authority. The uneventful trip settles what happened on this crossing but does not explain the chart's history or establish safety for another one.",
+      "tension": 6
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "a44c48c256a9aec39827da3479d6f13a585e68611fecc7ec08092865856b6aee",
+  "chapter_index": 16,
+  "command_id": "c4-simulated-author-accept-chapter16-20261208",
+  "status": "complete"
+}

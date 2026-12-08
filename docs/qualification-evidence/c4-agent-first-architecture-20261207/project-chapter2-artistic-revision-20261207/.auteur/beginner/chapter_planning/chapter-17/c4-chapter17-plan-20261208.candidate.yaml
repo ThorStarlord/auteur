@@ -1,0 +1,109 @@
+scope: chapter
+chapter_index: 17
+chapter_summary: At the far landing, Lysa compares the master's separate entries for
+  the course correction and arrival with her timed witness notes. The records confirm
+  the sequence of this crossing while preserving their different authority and leaving
+  the chart's history unresolved. When a passenger asks whether the crossing answers
+  the question of a return trip, Lysa gives only the account the evidence supports,
+  accepting that a careful answer may not provide the reassurance requested.
+scenes:
+- scene_id: separate-records
+  pov_character: Lysa
+  location: ferry landing beyond the harbor
+  summary: After the passengers disembark, Lysa asks the master to read the entries
+    for his course correction and the ferry's arrival beside her timed witness notes.
+    He retains his ledger and command; they compare only the event sequence and do
+    not use either account to interpret the pale chart line or judge another crossing.
+  key_events:
+  - The master retains his own ledger and reads the entries under his authority.
+  - Lysa checks the recorded correction and arrival against the times in her witness
+    notes.
+  - The accounts establish the sequence of this trip without explaining the chart's
+    history or safety.
+  - Lysa keeps her witness account distinct from the master's decision record.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: measured unease
+- scene_id: return-question
+  pov_character: Lysa
+  location: landing beside the ferry
+  summary: The passenger with the case asks whether the completed crossing is enough
+    to trust a return trip. Lysa says only that this passage ended without incident;
+    the master keeps the next departure decision in his hands. The passenger leaves
+    without the assurance requested, and Lysa records the question separately from
+    what she observed.
+  key_events:
+  - The passenger asks whether this crossing can answer a question about a later trip.
+  - Lysa distinguishes the observed outcome from any route-wide or future safety claim.
+  - The master retains authority over any next departure decision.
+  - Lysa records the passenger's question as a pressure on the inquiry, not as evidence
+    about the chart.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: unresolved pressure
+arc_pushes:
+- Lysa carries her search forward by comparing independent records of the crossing
+  without merging their authority.
+- The request for a return-trip assurance exposes the cost of an answer bounded to
+  one passage.
+contract_compliance:
+- rule: Preserve the open causal readings.
+  how_honored: Neither record establishes who changed the chart, why the pale line
+    appears, or whether a record was mistaken.
+- rule: Do not infer future or route-wide safety from one crossing.
+  how_honored: Lysa reports only the uneventful outcome of this passage and leaves
+    any later decision open.
+- rule: Keep ferry command and operational decisions with the master.
+  how_honored: The master retains his ledger and authority over any next departure;
+    Lysa remains a witness.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- One uneventful crossing is not used as proof that the chart or a later crossing
+  is safe.
+- No culprit, chart alteration, or historical cause is identified.
+estimated_chapter_tension: 7
+thematic_reinforcement: A bounded account can be true and useful while still failing
+  to answer the next decision someone must make.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter17-plan-20261208
+  request_id: chapter-17-plan-c4-chapter17-plan-20261208:87129b4c2505106a
+  request_sha256: 87129b4c2505106a650a4588dc4fa6d6043c011f960a3630100b77531f7b5cf7
+  source_fingerprint: dbd68accb974d09acaeb52437f7dedbdcbfb2bb76ca339d358fbc04a3b44c346
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md

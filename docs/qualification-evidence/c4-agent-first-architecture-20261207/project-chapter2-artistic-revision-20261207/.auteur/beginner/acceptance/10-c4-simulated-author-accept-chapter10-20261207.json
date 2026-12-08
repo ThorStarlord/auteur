@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 10,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Lysa and the survey clerk open the retained order sleeve and find a return slip that names the earlier chart sheet as the listed source for the later copy, while leaving the copyist and border instruction blank. Lysa records the narrower provenance finding under her own name for the ferry master, who keeps the final departure decision in his hands because the slip does not establish the line's origin or safety.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "b25fa77ae9f0ba5636fa9615a7935e37b593763067b404fd208b6a32d0070fae",
+  "chapter_index": 10,
+  "command_id": "c4-simulated-author-accept-chapter10-20261207",
+  "status": "complete"
+}

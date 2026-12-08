@@ -1,0 +1,101 @@
+scope: chapter
+chapter_index: 11
+chapter_summary: Lysa follows the earlier sheet's catalog mark into a movement register
+  and finds a chart-room checkout carrying an identification mark the survey clerk
+  recognizes as her own. The clerk confirms a later comparison use but cannot date
+  the recorded handling or connect it to the pale line; Lysa reports the access evidence
+  without accusing her or making a safety claim before the master's final departure
+  decision.
+scenes:
+- scene_id: sheet-movement
+  pov_character: Lysa
+  location: harbor records office
+  summary: The keeper traces the earlier sheet's catalog mark to a movement register.
+    It records a chart-room checkout with an identification mark the survey clerk
+    recognizes, but the entry gives no time or purpose that would connect the handling
+    to the copy order or the pale line.
+  key_events:
+  - Lysa asks the keeper to follow the earlier sheet's catalog mark into its movement
+    record.
+  - The register shows a chart-room checkout and an identification mark, but no time
+    or described task.
+  - The survey clerk recognizes the mark as one she uses and says she handled the
+    sheet during the later scale-key comparison.
+  - The register cannot establish whether the marked checkout refers to that comparison
+    or to an earlier use, and it does not describe any change to the sheet.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: scrutiny
+- scene_id: access-account
+  pov_character: Lysa
+  location: winter ferry gangplank
+  summary: Lysa asks the survey clerk to put her remembered handling on record before
+    the next departure window. They present the register and her bounded account to
+    the master as access evidence, not proof of alteration; he retains the sailing
+    decision and its announced deadline.
+  key_events:
+  - Lysa asks the survey clerk to distinguish what she remembers from what the incomplete
+    movement entry proves.
+  - The clerk signs an account that she handled the earlier sheet during the later
+    comparison, while leaving the earlier checkout's timing and purpose unresolved.
+  - Lysa presents both records to the master and reports that the clerk's access is
+    documented without identifying her as the person who changed the chart.
+  - The master records the access finding but makes no safety inference and retains
+    the departure decision for the announced window.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: uneasy resolve
+arc_pushes:
+- Lysa finds a bounded access record for the earlier sheet and distinguishes the clerk's
+  remembered comparison from the register's undated checkout.
+- Lysa accepts the relational cost of reporting a collaborator's documented access
+  without turning it into an accusation, while the master retains sailing authority.
+contract_compliance:
+- rule: Preserve the open causal readings.
+  how_honored: The movement entry establishes neither who changed the line nor whether
+    it reflects alteration, a safety choice, or a copying mistake.
+- rule: Keep access evidence distinct from guilt and safety.
+  how_honored: The clerk reports her remembered comparison, Lysa presents it as bounded
+    access evidence, and neither makes a culprit or voyage-safety claim.
+- rule: Keep the ferry decision within the master's authority.
+  how_honored: The master records the finding and retains the departure decision at
+    the announced window.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- No last-minute culprit identification or unsupported accusation is introduced.
+- No unsupported safety verdict is introduced.
+estimated_chapter_tension: 7
+thematic_reinforcement: The search now puts a collaborator's name beside an incomplete
+  access record, making the pursuit of a truer account cost trust while leaving the
+  public decision and its consequences with the master.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter11-plan-20261208
+  request_id: chapter-11-plan-c4-chapter11-plan-20261208:470b070bdb5f51b3
+  request_sha256: 470b070bdb5f51b333c18d92650b9d29d5e91fd87966f9b3f2b5d0f02e7c9ba2
+  source_fingerprint: 0b9e32d4d29ceeb1d96614029c0961566bb4a1271d01b629b8241f8d0a36c128
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md

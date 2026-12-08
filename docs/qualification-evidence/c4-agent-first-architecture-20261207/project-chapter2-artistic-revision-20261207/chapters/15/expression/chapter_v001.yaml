@@ -1,0 +1,47 @@
+artifact_id: chapter_15:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_15
+  revision: 1
+  content_hash: sha256:bdb625772317a0ba6091d7ec72887c62e49b598b8510b98eb4e106aa80e51ff1
+source_scenes:
+- scene_id: outer-marker
+  expression_candidate_id: outer-marker:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:8d8f475b8690691f8b56dd4fdd939de42e77bf7a4954e64c026591ad325a61a4
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:9ddc3b489a421a455c1b43ba6fa1b9b93468f943f1082abdc5045c7765fc177f
+  freshness: fresh
+  review_state: none
+- scene_id: crossing-entry
+  expression_candidate_id: crossing-entry:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:a5c3900fb87a2667d883f7d48679ba66376a73dc8871abac7f3e17d73091deb7
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:9267447c074c6500bf3e3bdf5b55f18bd33f36eacb3d3ab5970e9c8bfdaf3553
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- outer-marker
+- crossing-entry
+section_map:
+- section_id: outer-marker
+  kind: scene
+  expression_revision: 1
+- section_id: crossing-entry
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:52dfc7bea324fc78ca24a0debd1f83d7ccafdf45965c05ef5f0a79fa42f2730e
+transformation:
+  id: expression.compose_from_accepted_chapter_15_scene_expressions
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T05:20:00.075873+00:00'
+accepted_by: simulated_author

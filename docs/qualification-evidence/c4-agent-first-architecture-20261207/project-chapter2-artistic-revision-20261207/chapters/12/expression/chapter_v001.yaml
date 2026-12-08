@@ -1,0 +1,47 @@
+artifact_id: chapter_12:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_12
+  revision: 1
+  content_hash: sha256:22d9c97f5a321a2be12d15aecb3cd5d914dbfd14555aa2c85e602fc731ef5e99
+source_scenes:
+- scene_id: outer-post-reading
+  expression_candidate_id: outer-post-reading:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:e1f5e46fcee428c3cb64920284f8adb8e6811cd89125c7e424030a9b1bc20ded
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:6f4ac86ab0f395d1dbc5bd024a87c3ca8258105ea57437b5ee21c903cc4ecd0e
+  freshness: fresh
+  review_state: none
+- scene_id: held-window
+  expression_candidate_id: held-window:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:007dd90a0d5638d42e4bd9d17824f4a234b796853e6ea000c46e4b1046e9b6c6
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:5133717390edf8d8a53cadc809f6c1fdf005a48f9bab3dfcfb20059159252881
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- outer-post-reading
+- held-window
+section_map:
+- section_id: outer-post-reading
+  kind: scene
+  expression_revision: 1
+- section_id: held-window
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:d076a04fcbd60ea29f48702302be50f3785f83d071f0c4c96df11ca3fa98e781
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T04:20:10.361089+00:00'
+accepted_by: simulated_author

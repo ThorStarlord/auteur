@@ -1,0 +1,39 @@
+candidate_id: arrival-entry:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: arrival-entry
+  revision: 1
+  content_hash: sha256:453a29c6cd4c58fc0277179b22c8016158e981f92438081372870932c21620e7
+  path: chapters\16\scenes\arrival-entry.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:f5c67fbfb82eb2f4b90dd9c6a313e9b4f2a5f145ebbe921bb23daad0b3443f05
+generated_at: '2026-12-08T05:39:32.119350+00:00'
+accepted_at: '2026-12-08T05:39:45.792957+00:00'
+accepted_by: simulated_author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

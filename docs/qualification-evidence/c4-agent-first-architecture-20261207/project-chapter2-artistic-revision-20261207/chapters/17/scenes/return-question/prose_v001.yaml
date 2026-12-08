@@ -1,0 +1,39 @@
+candidate_id: return-question:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: return-question
+  revision: 1
+  content_hash: sha256:e0a815a9fc6fa3b74c06a8a89c7f847156acc93733549ad01085132c4e1716c6
+  path: chapters\17\scenes\return-question.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:27b90edffb2524feb4d61de4954f4ca389144dae6c1e82b61f88efb397b02ef8
+generated_at: '2026-12-08T06:03:29.537637+00:00'
+accepted_at: '2026-12-08T06:03:31.377123+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

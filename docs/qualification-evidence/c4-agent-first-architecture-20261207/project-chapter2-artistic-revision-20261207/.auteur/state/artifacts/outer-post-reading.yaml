@@ -1,0 +1,44 @@
+artifact_id: outer-post-reading
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:6f4ac86ab0f395d1dbc5bd024a87c3ca8258105ea57437b5ee21c903cc4ecd0e
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_12
+  projected_hash: sha256:80bb82176f8fd6b2d0d0cf6c4ffbf6f4d67daac720e50f09cfa3f4c2040471c6
+  full_content_hash: sha256:2abfc6fe79ff96d981d95b9b7e8377d622525fde904231244526a65b21c9cafb
+  fields:
+  - chapters.chapter_12
+  revision: null
+- artifact_id: chapter_12
+  artifact_type: chapter_outline
+  path: chapters\12\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:22d9c97f5a321a2be12d15aecb3cd5d914dbfd14555aa2c85e602fc731ef5e99
+  full_content_hash: sha256:22d9c97f5a321a2be12d15aecb3cd5d914dbfd14555aa2c85e602fc731ef5e99
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated_author
+rationale: Accept the working projection derived from the accepted Chapter 12 Scene
+  Plan; unmodeled Scene structure remains open.

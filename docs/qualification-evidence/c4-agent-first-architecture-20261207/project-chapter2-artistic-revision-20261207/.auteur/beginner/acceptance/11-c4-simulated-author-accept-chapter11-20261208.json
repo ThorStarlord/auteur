@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 11,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Lysa follows the earlier sheet's catalog mark into a movement register and finds a chart-room checkout carrying an identification mark the survey clerk recognizes as her own. The clerk confirms a later comparison use but cannot date the recorded handling or connect it to the pale line; Lysa reports the access evidence without accusing her or making a safety claim before the master's final departure decision.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "be4fc36b455e372ef90adb0dcc6aeff5e8e986fe17c95d8d9d2408ce934b7ae3",
+  "chapter_index": 11,
+  "command_id": "c4-simulated-author-accept-chapter11-20261208",
+  "status": "complete"
+}

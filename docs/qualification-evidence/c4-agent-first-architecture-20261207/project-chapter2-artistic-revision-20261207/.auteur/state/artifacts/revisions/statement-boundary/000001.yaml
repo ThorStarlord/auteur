@@ -1,0 +1,44 @@
+artifact_id: statement-boundary
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:44425d57ec075a918b5f619688c749357d592e84ea5bd755225bb27535489067
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_18
+  projected_hash: sha256:c177159ea2959f2a94bf08831b145dfce30e69d3150ee83f10b2dd36173e050d
+  full_content_hash: sha256:2abfc6fe79ff96d981d95b9b7e8377d622525fde904231244526a65b21c9cafb
+  fields:
+  - chapters.chapter_18
+  revision: null
+- artifact_id: chapter_18
+  artifact_type: chapter_outline
+  path: chapters\18\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:7f71f1b3205d5380ac8f221b24892c9d0e83ab69e6ea8b9deba8be1b53106325
+  full_content_hash: sha256:7f71f1b3205d5380ac8f221b24892c9d0e83ab69e6ea8b9deba8be1b53106325
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated-author
+rationale: Accepted projection of the accepted Chapter 18 plan; scope and omitted
+  structure remain open.

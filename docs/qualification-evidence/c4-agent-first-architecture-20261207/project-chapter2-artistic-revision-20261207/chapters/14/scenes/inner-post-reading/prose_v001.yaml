@@ -1,0 +1,39 @@
+candidate_id: inner-post-reading:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: inner-post-reading
+  revision: 1
+  content_hash: sha256:5bfe6a36306d7d1745536d1c19364778d37d11d2297e1831bd486f879f88b7cf
+  path: chapters\14\scenes\inner-post-reading.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:9014a2ebd2d46eaa571e59b47aeb34796be6bb5101de257d35708576aff74318
+generated_at: '2026-12-08T05:01:33.991245+00:00'
+accepted_at: '2026-12-08T05:01:54.236485+00:00'
+accepted_by: simulated_author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

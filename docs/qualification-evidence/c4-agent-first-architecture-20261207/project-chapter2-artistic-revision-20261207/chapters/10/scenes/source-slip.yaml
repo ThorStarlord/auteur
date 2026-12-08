@@ -1,0 +1,41 @@
+id: scene_10_01
+chapter_id: chapter_10
+status: draft
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ source-slip\ncanonical_scene_id: scene_10_01\naccepted_plan_path: chapters/10/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_10\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:b25e242be69a787cf2b55a06988008805b4c211ef6374a2ad189bf4a39d4a0a0\nplan_request_id:\
+  \ chapter-10-plan-c4-chapter10-plan-ascii-20261207:a33a84d38b399933\nplan_request_sha256:\
+  \ a33a84d38b399933a523808d33a263a9c8c6b65cee79599524532cf9ddffe30c\nscene_plan:\n\
+  \  scene_id: source-slip\n  pov_character: Lysa\n  location: harbor records office\n\
+  \  summary: The keeper opens the retained sleeve beside the copy-order entry. A\
+  \ return\n    slip inside names the earlier chart sheet by its catalog mark as the\
+  \ listed source\n    for the later copy, but supplies no copyist or border instruction.\n\
+  \  key_events:\n  - The keeper opens the order sleeve with Lysa and the survey clerk\
+  \ present.\n  - A return slip cites the earlier chart sheet's catalog mark as the\
+  \ source listed\n    for the later copy.\n  - The clerk verifies that the cited\
+  \ mark belongs to the earlier sheet, while the\n    maker and border fields remain\
+  \ blank.\n  - Lysa distinguishes a recorded source from proof of who drew the pale\
+  \ line or what\n    border the copy was meant to follow.\n  character_state_changes:\
+  \ []\n  arc_advancements: []\n  estimated_tension: 6\n  emotional_tone: scrutiny\n\
+  projection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

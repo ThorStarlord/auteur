@@ -1,0 +1,43 @@
+id: scene_13_01
+chapter_id: chapter_13
+status: draft
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ key-calibration\ncanonical_scene_id: scene_13_01\naccepted_plan_path: chapters/13/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_13\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:8325849b264232d4cef1a51715d399925e79a35922658c4f625170399e337462\nplan_request_id:\
+  \ chapter-13-plan-c4-chapter13-plan-20261208:fdb3bf0762fa1b4d\nplan_request_sha256:\
+  \ fdb3bf0762fa1b4df957ab3f19d266427009c5453209d77f99a4ee0d971f7995\nscene_plan:\n\
+  \  scene_id: key-calibration\n  pov_character: Lysa\n  location: harbor records\
+  \ office\n  summary: Lysa and the keeper trace the recovered scale key's inventory\
+  \ reference\n    to its calibration card. It records the key's current setting but\
+  \ preserves no\n    earlier baseline or dated adjustment tied to the disputed chart.\
+  \ The survey clerk\n    confirms only that the key worked for their present comparison;\
+  \ she cannot verify\n    which setting applied when the pale line entered the chart.\n\
+  \  key_events:\n  - The keeper locates the calibration card by the recovered key's\
+  \ separate storage\n    reference.\n  - The card records a present setting but no\
+  \ earlier baseline or dated change that\n    can be tied to the pale line.\n  -\
+  \ The survey clerk confirms her current comparison without claiming the key had\n\
+  \    the same setting at an earlier chart use.\n  - Lysa distinguishes an incomplete\
+  \ calibration history from evidence that anyone\n    altered the chart.\n  character_state_changes:\
+  \ []\n  arc_advancements: []\n  estimated_tension: 7\n  emotional_tone: uneasy scrutiny\n\
+  projection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

@@ -1,0 +1,43 @@
+id: scene_10_02
+chapter_id: chapter_10
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ signed-limits\ncanonical_scene_id: scene_10_02\naccepted_plan_path: chapters/10/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_10\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:b25e242be69a787cf2b55a06988008805b4c211ef6374a2ad189bf4a39d4a0a0\nplan_request_id:\
+  \ chapter-10-plan-c4-chapter10-plan-ascii-20261207:a33a84d38b399933\nplan_request_sha256:\
+  \ a33a84d38b399933a523808d33a263a9c8c6b65cee79599524532cf9ddffe30c\nscene_plan:\n\
+  \  scene_id: signed-limits\n  pov_character: Lysa\n  location: winter ferry gangplank\n\
+  \  summary: Before the next departure window, Lysa gives the master a signed account\n\
+  \    of what the sleeve establishes and what it leaves open. The source link narrows\n\
+  \    the paper trail but does not establish the line's origin or safety, so the\
+  \ master\n    keeps the sailing decision with himself and the announced window.\n\
+  \  key_events:\n  - Lysa presents the source slip and its verified catalog reference\
+  \ to the master\n    before the next window.\n  - She reports that the later copy\
+  \ lists the earlier sheet as its source, without\n    identifying a person, motive,\
+  \ border choice, or safety condition.\n  - Lysa asks that her bounded account be\
+  \ entered under her own name beside the master's\n    record of the pending decision.\n\
+  \  - The master accepts the report as a provenance finding and retains authority\
+  \ over\n    the departure decision at the announced window.\n  character_state_changes:\
+  \ []\n  arc_advancements: []\n  estimated_tension: 7\n  emotional_tone: resolve\n\
+  projection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

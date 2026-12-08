@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 17,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "At the far landing, Lysa compares the master's separate entries for the course correction and arrival with her timed witness notes. The records confirm the sequence of this crossing while preserving their different authority and leaving the chart's history unresolved. When a passenger asks whether the crossing answers the question of a return trip, Lysa gives only the account the evidence supports, accepting that a careful answer may not provide the reassurance requested.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "931884e9022dbaf9fbaedfa7fd137a57a7691c84669bb6916f49346eeb15e109",
+  "chapter_index": 17,
+  "command_id": "c4-simulated-author-accept-chapter17-20261208",
+  "status": "complete"
+}

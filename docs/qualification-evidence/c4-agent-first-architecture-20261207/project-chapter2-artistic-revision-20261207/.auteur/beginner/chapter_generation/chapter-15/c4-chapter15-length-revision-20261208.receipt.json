@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter15-length-revision-20261208",
+  "chapter_index": 15,
+  "candidate_id": "chapter-15-c4-chapter15-length-revision-20261208",
+  "source_fingerprint": "c8b8f614ef8124e5e4f6be6a20f7b0e2cfdd36c4a621bb37da87a1670e83e89c",
+  "request_id": "chapter-15-c4-chapter15-length-revision-20261208:06f72476c9ef63ec",
+  "request_sha256": "06f72476c9ef63ec4f7764611cbf6b2f6da129e09661dbaf8aeef2b8c8e49ec3",
+  "artistic_goal": "Bring the current 2,285-word candidate into the stated 2,880?4,320 word target band by deepening Lysa?s immediate sensory attention and the distinction between her witness notes and the master?s operational record. Preserve the accepted Chapter plan, existing course correction, the uneventful passage so far, and all open readings; add no new event, evidence, cause, chart interpretation, route-wide condition, or safety conclusion.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "b50b7a8d68dca55190df2832b84f5f434fce750573cc65644a2926220bf9a5e6",
+  "response_sha256": "213a8992de15acdd1c98be12d7d179b95cadea7a5c331242b4cd795062a95ebe",
+  "response_file": "c4-chapter15-length-revision-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

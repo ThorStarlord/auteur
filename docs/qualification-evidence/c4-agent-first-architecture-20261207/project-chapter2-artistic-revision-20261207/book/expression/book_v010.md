@@ -1,0 +1,2569 @@
+# The outward reckoning
+
+<!-- auteur:chapter id=chapter_01 expression_revision=1 -->
+The chart room window had been opened an inch to clear the lamp smoke. Cold pressed through the gap and lifted the corner of the harbor chart nearest Lysa's wrist.
+
+She put a brass weight on it.
+
+The winter ferry's first bell had sounded from the quay. One bell meant the crew was aboard and the gangplank remained down. The second would call the last passengers over. The third would be the master's decision, whether the vessel cast off or waited for the harbor wind to settle into a reading everyone could trust.
+
+Lysa could hear people moving beyond the wall: boots on stone, a crate slid across boards, the low calls of men who had already done this work in worse weather. The chart room smelled of damp wool and lamp oil. A narrow table filled most of it. There was no space to pace without striking a chair or knocking the cabinet drawers with her hip, so she kept her hands on the chart and tried to make them still.
+
+At first glance, the disputed mark looked like a line among lines. The ink had gone brown at its edges. It crossed a pale band drawn between the outer harbor and the point where the ferry turned toward open water. Lysa followed it with the blunt end of a pencil, stopping where the mark met the border of the chart. It did not have a label. It did not have a date. It might have been an instruction, a correction, a copied line, or a reminder whose meaning had been obvious to the person who made it.
+
+The chart said nothing about the hand that had made the mark.
+
+She turned to the narrow window. A pennant above the quay snapped once, sagged, then drew taut again. It pointed inland. The small vane fixed to the roof ridge had turned toward the water. Neither was a clean instrument. The pennant was patched and heavy at its torn edge; the vane clicked in its socket whenever the gusts came hard enough to move it. Lysa watched them through three breaths and a fourth, counting the turns as if a count could give her permission to trust one thing over another.
+
+The chart's disputed line did not agree with what she could see. Or it did, if the line recorded a different moment. Or the wind had shifted. Or her reading was wrong. She had no fourth observation to choose among them.
+
+On the table beside the chart lay a second sheet, a copy from the harbor ledger. It carried the same route but not the same line. The copy's pale band stopped short of the quay, as if someone had lifted the pencil before reaching the edge. A crease ran through the point where the disputed mark appeared on the chart. The crease could have hidden a note. It could have made a note seem present. The paper had been folded and unfolded so many times that its old edges felt soft beneath her finger.
+
+Lysa did not touch the line again.
+
+She had been told that the chart was wrong. She had also been told that it had been altered. Those were different claims, but they were being carried around the harbor in the same sentence, growing firmer each time it passed from one mouth to another. If the mark had been made deliberately, someone had put it there. If it recorded a choice made under pressure, the choice might have been meant to prevent harm. If the ledger copy had been mistaken, then the chart could be sound and the record around it poor. The evidence on the table was compatible with all three stories and comfortable with none.
+
+The second bell sounded.
+
+Its note traveled through the open window, struck the table's edge, and left a faint vibration in the brass weight. Lysa kept one hand on the chart until the sound thinned. The bell did not tell her the wind had changed or the ferry was safe. It told her that the space for asking had narrowed. A person could mistake urgency for proof simply because the waiting had become difficult to bear. The temptation was simple: choose an answer that let everyone get on with the day. The cost might not be borne by the person who chose it.
+
+The pennant snapped. A seam of rain moved across the harbor beyond the window, turning the water the color of iron. Lysa pictured the ferry waiting with its lights in the glass and the passengers stamping warmth back into their feet. She did not know whether the mark on the chart predicted a danger, recorded one, or had nothing to do with the present wind. She knew only that the ferry would leave before she could make the paper answer.
+
+She pulled the ledger copy closer and aligned its border with the chart. The edges refused to meet. One sheet had been cut square; the other had a ragged corner. She adjusted it, then adjusted it back. The route lines settled into place, but the pale band remained at a slight angle. Perhaps one sheet had stretched. Perhaps the charts had been prepared from different references. Perhaps the angled line mattered and the papers had been made that way from the start.
+
+She wanted to call the difference a clue. It was a difference. A clue needed a question and a way to test its answer.
+
+She opened the shallow drawer beneath the table. It stuck at the left corner, then came loose with a wooden scrape. Inside were a ruler, a length of red thread, two pencils worn almost to their ferrules, and a folded sheet of paper that had been blank when the room was last cleaned. Lysa set the ruler against the chart's border. The disputed line ended before the scale, which meant the ruler could tell her nothing about its distance. She checked the other end. The mark began where the pale band narrowed, not where it met the route. That could have been a choice. It could have been the limit of the paper beneath it.
+
+The drawer held no key to what the mark meant. It held tools for measuring what the map already admitted.
+
+She drew the ledger copy closer and used the ruler to compare the pale band's angle on both sheets. The angle differed by less than the width of the line itself. She shifted the copy to bring the harbor mouth into alignment, then moved it back to align the outer post. The route slid a little either way. She held the papers down with both hands, as if pressure could restore the same origin to them.
+
+It did not.
+
+The copy had no title at the top, only a narrow strip of writing in the corner. The words had run together where water had touched them. Lysa could make out a number, then a slash, then a second number whose last stroke might be a one or a seven. She turned the page toward the window. The light flattened the ink. She lifted the sheet close to the lamp, and its old crease cast a shadow through the writing.
+
+She could ask who had copied it. She could ask when. She could ask how many hands had carried it between the ledger and the chart room. Each question would produce a name or a date from someone who had not seen the paper being made. A name might help. A date might help. Neither would make this mark speak for itself.
+
+Lysa returned the sheet to the table. She wrote three questions on the folded blank: What was observed? When was the line added? What would the chart ask the ferry to do? The last question was not really about the paper. It was about the people who would have to act on it. She drew a line beneath the words and stopped before putting a question mark after any of them.
+
+On the chart's margin, a faded row of ticks marked a sequence she could not safely call hours. They might have been observations. They might have been intervals. The line's end sat between two of them, close enough to both that she could not say which had come first. If the line followed the earlier tick, the change outside the window might explain the difference. If it followed the later one, the chart might be describing what had been expected rather than what had happened. If the tick row served another purpose entirely, she was arranging time where none had been intended.
+
+The wind pushed at the window. The page lifted under her palms and fell again.
+
+She went back to the vane. This time she counted to ten before looking away. It turned toward the water and stayed there. The pennant below it had slackened. A gust came over the roof and snapped it toward the inland side. The vane clicked in its socket. Lysa counted again. It moved a fraction, then settled between the two directions.
+
+The readings did not oppose each other so much as arrive at different moments. If the ferry used the wind at the outer post, the chart might be right about the route and the present gust might not matter. If the ferry used the wind now, the old line might be a warning or a correction. If the papers had been copied badly, every reading could be true and still be useless. She could not solve the problem by watching the same two instruments until one of them agreed with her.
+
+She wrote beneath her questions: What can we check without the chart?
+
+The answer was not a culprit. It was a place and a request. Someone beyond the harbor could take a reading. The number or direction might be clearer than the marks on the page. It might also be another piece of evidence without a shared measure. Still, a reading from outside the harbor would be independent in the only way she could make it so now: the person taking it would not have been told what either sheet said.
+
+She folded the blank paper and put it beside the ledger copy. The chart stayed open. She wanted a clean answer before anyone else saw the lines. Instead, she had three questions and a way to ask one of them.
+
+The room door opened. The ferry master stood in the frame, his coat fastened to the throat. He glanced at the table, at the open window, then at the bell cord outside.
+
+“They are asking for the chart,” he said.
+
+“Which one?” Lysa asked.
+
+His eyes went to the two sheets. “The one you say is right.”
+
+“I haven't said that.”
+
+“Then the one you say is wrong.”
+
+She looked back at the disputed line. “I haven't said that either.”
+
+He waited, not impatiently, but with the stillness of someone who had already spent his morning answering questions other people did not know they were asking. His hands were bare. Rain shone on the shoulders of his coat. Lysa considered asking what the crew believed, then let the question go. She needed a reading taken without the influence of either sheet, not another account shaped by what the crew hoped or feared.
+
+“The crew wants to know whether to sail,” he said.
+
+“I want one more reading.”
+
+“From where?”
+
+Lysa looked to the vane, then the pennant. Both moved. One was mounted high, one low. Neither was the water. She could ask for another instrument and receive another uncertainty. She could ask the same person to look twice and hear the same answer in a different voice.
+
+“From the outer post,” she said. “Someone who hasn't seen either sheet. Have them read the wind there and bring the result back before you cast off.”
+
+The master glanced at the chart again. “If they bring back a third answer?”
+
+“Then we will have three.”
+
+“And if the ferry waits?”
+
+“You will have asked why.”
+
+He shifted his weight. Outside, a crate struck wood and someone called for a line. The master did not look away from her. “I can wait for a reading. I cannot promise the reading will settle this.”
+
+“I know.”
+
+“You know what the passengers will say if we hold them here for a mark no one can explain?”
+
+Lysa's answer caught in her throat. She knew what she would say if the ferry went and the chart proved to have warned them. She could not know what the passengers would say. She could not know what the master would say tomorrow, or who would remember that she had asked him to delay.
+
+“They can say I asked,” she said.
+
+His gaze rested on her long enough to make the sentence feel like a promise. “You will ask them yourself.”
+
+He stepped aside.
+
+Lysa gathered neither sheet. She folded the ledger copy along its old creases and left the chart open on the table, the disputed line held flat by the brass weight. When she reached the door, the master had already gone toward the quay. She followed him down the narrow stair, aware that the room had kept the quiet while the harbor took up the argument.
+
+The rain had thinned to a cold mist. The ferry sat low against the pilings, a row of lamps trembling in its windows. Men moved between the deck and the quay with the practiced impatience of a departure almost begun. A woman in a dark scarf pulled a child closer when the wind turned. The child leaned out from under her arm to watch the pennant, then looked at Lysa as if she might explain it.
+
+Lysa had no explanation to give.
+
+The master stood by the foot of the gangplank. He was speaking to a deckhand who held a coil of rope over one shoulder. When the master saw her, he tipped his chin toward the people gathered near the entrance. Lysa understood. He had asked her to make the request in front of them.
+
+She walked to the edge of the boards. The ferry deck was only a few steps away, but the gap seemed to widen whenever she looked at the disputed line in her mind. She could still have said the chart was wrong. It would have been easier to make the mark into a verdict and take shelter behind the certainty of being the person who had noticed it. She could have said it was altered and asked the master to find the hand that did it. She could have called the ledger copy a mistake and let the master choose the chart.
+
+Instead she looked at the waiting passengers and the crew at their posts.
+
+“I have two records that do not agree,” she said. Her voice carried less far than she had meant it to. She tried again, facing the people nearest the plank. “I can't tell you which one is right. The wind I can see does not settle it. I am asking the master to wait for an independent reading from the outer post before the ferry casts off.”
+
+The nearest passenger stopped stamping her feet. Someone behind her asked how long. Lysa did not know. The deckhand with the rope looked to the master. No one laughed, but no one thanked her either.
+
+“An independent reading of what?” a man called.
+
+“The wind,” Lysa said. “From outside the harbor.”
+
+“And the chart?”
+
+“I don't know yet.”
+
+The answer sounded worse once spoken in the open. There was no table to put it beside, no paper under a weight, no window to share the uncertainty. It hung between the quay and the ferry, something the passengers could carry away without the details that had made it necessary.
+
+The master raised one hand, and the deckhand stopped coiling the rope. “We will wait for one reading,” he told the crew. “No longer than the next bell.”
+
+The people at the plank began talking at once. A passenger stepped down from the ferry and paced toward the harbor office. Another stayed where she was, her arms folded over her coat. The child in the dark scarf kept watching Lysa. The ferry's lamps trembled in the rain-bright glass.
+
+The master turned to her. “You asked for this.”
+
+“Yes.”
+
+“If it changes nothing?”
+
+“Then it changes nothing.”
+
+He nodded once, as though he had recorded the answer and would decide later what it meant. The bell rope hung within reach. One tug would call the crew back to the work of departure. For now it remained still.
+
+Lysa looked toward the outer post. The rain blurred its shape and then cleared. Beyond it, the open water lay under a low sky. She could not read the wind from here. She could not tell whether the line on the chart had been drawn for this morning, another morning, or no morning at all.
+
+The master waited beside her, and the passengers waited behind him. Somewhere beyond the harbor, a stranger would take a reading from the water and bring back a number or a direction or another uncertainty. Until then the ferry remained tied to the quay because Lysa had said aloud what she did not know.
+
+The second bell's echo had vanished. No third bell had sounded.
+<!-- auteur:end-chapter id=chapter_01 -->
+
+<!-- auteur:book-separator id=separator_01 revision=1 -->
+---
+<!-- auteur:end-book-separator id=separator_01 -->
+
+<!-- auteur:chapter id=chapter_02 expression_revision=2 -->
+The runner came back before the next bell, wet to the elbows and breathing through his mouth. He stopped just short of the gangplank. The ferry master held one hand up to the crew, keeping the rope slack while the passengers watched the boy shake rain from his sleeves.
+
+“You went to the outer post?” Lysa asked.
+
+He nodded. “I waited for the vane to settle. Then I wrote what it showed.”
+
+He held out a narrow strip torn from the back of a notice. The pencil had pressed hard enough to roughen the paper. It showed a time by the harbor clock and a short line beneath it: wind toward open water at the outer post. No direction mark, no notation for strength, no account of what the vane had done before or after. The runner's hand had cramped around the last word. The graphite had blurred where a drop of rain struck.
+
+Lysa read the sentence twice. The chart did not say “toward open water.” It did not say anything she could match to those words. The ledger copy had a pale line at the edge of the same broad band, but its place on the page shifted depending on which border she aligned. The runner had seen the vane settle in one direction at one place and recorded it at one time. That was more than she had known before. It was not a translation of either sheet.
+
+“Did you look at the chart before you left?” she asked.
+
+“No.”
+
+“Did anyone tell you what it showed?”
+
+“The master said to go out and write down the reading. He didn't show me the sheets.”
+
+The master gave a small nod. “I asked him for an observation, not an answer.”
+
+Lysa kept the strip between two fingers. “Did the vane turn while you waited?”
+
+“Once. It pointed toward the harbor, then went back.”
+
+“Which way did it settle?”
+
+“Toward the water.”
+
+“And the time?”
+
+He pointed to his pencil notation. “I checked when I started writing.”
+
+The master turned the strip over, looking for a mark on the back. There was only the torn edge of the notice and the faint impression of a word printed on the other side. “A single reading,” he said. “That's what I agreed to wait for.”
+
+Lysa heard the boundary in his voice. The agreement had been small and now it had been kept. The runner had returned. The ferry could sail. The new observation did not certify the chart, but nothing in her request had promised it would. She had asked for evidence gathered without showing the observer what she hoped to learn. She had it now, in the form of one sentence on wet paper.
+
+She looked toward the harbor. At the quay the pennant pointed inland again. The vane above the roof ridge was almost still, its narrow tail wavering between directions. The outer post was too far for her to see clearly through the rain, but she knew where it stood and what the runner had seen. The same harbor held two readings that could not be compared without knowing when and how each had been taken.
+
+“I need to record it before anyone adds the chart to it,” she said.
+
+The master glanced at the ferry. “You have until the next bell.”
+
+Lysa nodded. She did not ask him for another delay. Not yet. The request had to be useful enough to justify the cost it placed on the passengers and crew, and the strip had given her a new question but no new answer. She would not pretend the difference meant more simply because the ferry was waiting.
+
+She folded the strip along its clean edge, not through the writing, and tucked it into the blank paper she had brought from the chart room. Before she could take a step, the nearest passenger asked whether they were leaving.
+
+“We have a reading from the outer post,” Lysa said. “It records what the vane showed at the time written here. I can't yet say whether that corresponds to either line on the chart.”
+
+“Is it safer?”
+
+“I don't know.”
+
+The passenger's face tightened. “Then what did you wait for?”
+
+“A fact we did not have.”
+
+“And now?”
+
+“Now we have to find out what it can tell us.”
+
+The woman in the dark scarf had her child close against her side. She looked from the note in Lysa's hand to the ferry master. The master did not answer for her. He kept his hand raised until the deckhand eased the rope back onto the cleat.
+
+“How long?” someone asked.
+
+“Until the next bell,” the master said. “Then we decide.”
+
+Lysa felt the sentence land on her as if he had said it was her decision. She had asked him to wait, and he had waited. She had not asked to command the ferry. She could not give a false assurance to get her way, nor could she ask them to sail as though she had settled the question. The open space between those choices was not empty. It was where the crew had to work and the passengers had to stand.
+
+She took the note back from the master and copied its words onto her folded sheet. She left his time notation exactly as the runner had written it. Then she wrote beneath it: observed at outer post; source has not seen either record; direction toward open water; one change while waiting; relation to chart unknown.
+
+When she reached the word “unknown,” she underlined it once.
+
+The master watched her write. “That is what you will tell them?”
+
+“Yes.”
+
+“And you will not tell them the chart is safe?”
+
+“No.”
+
+“Will you tell them it is dangerous?”
+
+“No.”
+
+“Then what can they do with that?”
+
+“They can decide whether the information is enough for them to sail.”
+
+His eyes went past her to the people gathered at the gangplank. A deckhand shifted the rope from one shoulder to the other. “That will be your answer when they ask?”
+
+“It is the only answer I can stand behind.”
+
+The master lowered his hand. The crew went back to preparing the vessel, but slowly now, giving the passengers time to talk. No one stepped aboard. No one stepped away. The ferry's lamps trembled in the wet glass. Lysa could not tell whether the waiting itself was becoming a warning.
+
+She went up the narrow stair to the chart room, carrying both records and the runner's note. The master came after her. He left the door open behind them, so the quay's noise followed them inside.
+
+The chart remained under its brass weight. Rain had drawn a dark seam across the windowsill. Lysa laid the runner's note beside the ledger copy and unfolded the blank sheet on which she had written the observation. She did not align the note with the chart. First she read the words again, making sure she had not unconsciously added a point of direction the runner had not recorded.
+
+“Toward open water,” she said. “At the outer post. The vane turned once while he was waiting.”
+
+“And the chart?” the master asked.
+
+“Still a line with no key.”
+
+He looked at the pale band. “Could the line mean the wind comes from that way?”
+
+“It could.”
+
+“Could it mean it goes that way?”
+
+“It could.”
+
+“Could it mean something else?”
+
+“Yes.”
+
+The master rubbed a thumb over the seam in his glove. “You are a great comfort.”
+
+“I know.”
+
+He glanced at her, but she had already turned back to the page. The word “toward” did not carry a map with it. It came from the runner, who had stood outside the harbor looking at a vane. The chart's mark could have been drawn for the same direction, or against it, or at a different time. The ferry's route might not use the line at all. There was no instruction on the page she could read to the crew.
+
+The door opened wider. An older woman entered with a ledger tucked beneath one arm. Lysa knew her only as the person who kept the records. The woman set the ledger on the table, not beside the chart but across from it, and looked first at the note.
+
+“This came from the outer post?” she asked.
+
+“Yes.”
+
+“And you want to know which record it agrees with.”
+
+“I want to know what either record can establish.”
+
+The ledger keeper opened to a page marked by a thread. The paper was ruled into columns, some entries written closely, others leaving half a line between. She put one finger on a mark near the bottom. “This is where the copy we use came from.”
+
+Lysa leaned over the page. The ledger's mark was not the same shape as the chart's disputed line. It could have been the same notation made smaller. It could have been a different mark entirely. Beside it, the writing named a date that looked more certain than the faded numbers on the sheet, but it was a date for the copy's entry, not necessarily the observation. Lysa read the words as written and did not let their neatness lend them an authority they did not have.
+
+“Does the date tell us when the wind was read?” she asked.
+
+The ledger keeper followed the column with her finger. “It tells us when the sheet was entered here.”
+
+“Not when the line was drawn?”
+
+“No.”
+
+“Is there a place where the observation is recorded?”
+
+“There may be. The older volumes kept notes in the margin, and sometimes a separate key was stored with the charts. I would have to find the original sheet to know which.”
+
+The master looked at the date again. “Then this number could be the day someone carried the copy through the door.”
+
+“Yes.”
+
+“Or the day they copied it.”
+
+“Possibly.”
+
+“Or neither.”
+
+The ledger keeper gave a small nod. “This entry doesn't say.”
+
+Lysa wrote “entry date” beside the number and drew a line from it to the runner's time. She did not join the line on the chart to either one. The difference between the date a paper reached a ledger and the time an observer looked at a vane was plain enough to write down. It still did not tell her whether the chart's mark had preceded the observation, followed it, or moved between copies.
+
+The master leaned over the page. “How many more distinctions will we need before we can call one of these sheets right?”
+
+“I don't know.”
+
+“Can you call one wrong?”
+
+“Not from what we have.”
+
+“And if the ferry waits for a key that no one has seen?”
+
+“Then we will have waited and still not found it.”
+
+He straightened. “That is what I am afraid of.”
+
+Lysa understood. Every new blank in the record expanded the time needed to fill it. The people outside could not eat an uncertainty or carry it to the far side of the harbor. They could only decide whether the risk of leaving was smaller than the cost of waiting. She could ask for better evidence, but she could not make a better record appear before the bell.
+
+“Who copied the chart?” she asked.
+
+The keeper turned a page, then another. “This ledger says when the sheet was entered. It doesn't say whose hand made the line.”
+
+“Could the line have been copied from an older sheet?”
+
+“Yes.”
+
+“Could the person copying it have changed its meaning?”
+
+“If the key was separate, yes.”
+
+“Could it have been added here first?”
+
+“It could.”
+
+The master made a small sound in his throat. Lysa could not tell whether he was asking her to finish or asking the ledger keeper to answer more quickly. The next bell would come whether they understood the records or not.
+
+“Do you know whose hand this is?” Lysa asked.
+
+“The entry, yes.” The keeper tapped the line in the ledger. “The disputed mark, no.”
+
+“Do you know who had the chart last?”
+
+“The keeper before me kept these volumes. The charts were brought in and out by more than one person.”
+
+“Who?”
+
+The woman closed the ledger halfway, keeping a finger between its pages. “I can tell you which names are written on the receipts. I can't tell you that a name on a receipt made this mark.”
+
+It was not a refusal. It was not the answer Lysa wanted. The line in the chart still seemed to belong to no one. The ledger could place a copy in a sequence of entries without proving the path of the chart itself. If someone had altered it, the keeper could be part of the chain without being the hand. If someone had made a risky choice and marked the route, the record might have been copied correctly but stripped of its explanation. If the ledger had mistaken a line for another, the chart might be untouched and the difference still consequential.
+
+Lysa touched neither paper. She asked the keeper to bring the receipts that named the chart's transfers and any earlier copy that had survived. The keeper said she could begin looking after the ferry left, or before the next bell if Lysa could say which records mattered most.
+
+“Start with the sheet this copy came from,” Lysa said. “If it still exists, bring it here. Then the receipts for that sheet. Don't decide what the mark means before we can compare them.”
+
+The keeper's eyes moved from the chart to the note. “That may take longer than one bell.”
+
+“I know.”
+
+“And if the ferry sails?”
+
+Lysa looked through the open door toward the gangplank. The passengers were still there. So was the crew. “Then the ferry sails while we are still uncertain.”
+
+The master stepped close to the table. “You cannot keep them waiting until you find every paper in the harbor.”
+
+“I am not asking you to.”
+
+“You are asking for the original sheet, the copies, the receipts, and time to compare them.”
+
+“I am asking for a record of what we know and what we do not. You decide whether to sail.”
+
+“And if you believe the mark is a warning?”
+
+“I don't know that it is.”
+
+“If you believe someone changed it?”
+
+“I don't know that either.”
+
+“If you believe the copy is mistaken?”
+
+“I don't know.”
+
+The master looked at the woman with the ledger. “Can you find the earlier sheet?”
+
+“I can look.”
+
+“Before the next bell?”
+
+“I can look.”
+
+He looked at Lysa again. “That is all we have.”
+
+“Then that is what we have.”
+
+The ledger keeper took her volume and left through the open door. No one stopped her to ask what she had found. The master stayed. On the table, the runner's note had begun to curl at one corner where the rain had softened it. Lysa put the brass weight over it, leaving the writing visible.
+
+“They will ask whether we are safe,” the master said.
+
+“Tell them what the runner saw.”
+
+“You could tell them.”
+
+“I will.”
+
+From the open chart room door, Lysa read the note aloud to the people waiting on the quay: a time, an outer post, a direction toward open water, a turn while the runner waited. She said that the observer had seen neither chart. She said the observation did not identify what the line on the chart meant. She said the ledger entry recorded a copy but not the hand behind the disputed mark. She did not say that the chart was wrong. She did not say that it was safe.
+
+The passengers listened, some looking at the ferry, others at the master. The child in the dark scarf stood on tiptoe to see the note. A man near the back asked whether the vessel could wait one more bell while the ledger keeper searched. The master did not answer at once.
+
+Lysa could have made the request for him. She had no right to make his decision seem like hers. She had asked him to wait for one independent reading, and that reading had come back. The delay belonged to him now, just as the uncertainty belonged to the record and its makers. She could tell him what she would do with the papers. She could not tell the people what their risk should be.
+
+“The next bell is the decision,” the master said. “If the sheet has not been found, we leave.”
+
+The woman in the dark scarf lowered her eyes to the child. Someone else turned toward the harbor office. The deckhand began to coil the rope again, carefully, one loop over another. No one cheered. No one shouted for the ferry to go.
+
+Lysa carried the note back to the table in the chart room. The keeper had left a small scrap behind where the ledger had rested: a list of receipt dates, three entries, no names. Lysa looked at the first date, then at the runner's time. They were not the same kind of measure. She wrote the difference down.
+
+The bell would decide when the ferry moved. It would not decide what the chart meant. Lysa had asked the people to wait for evidence, and evidence had arrived without an answer. She would not make it answer by force. Before the next bell, she would find the earlier sheet if it existed, trace the records that carried it, and tell the master exactly where the trail ended.
+
+She put the note under the brass weight and kept the word “unknown” in the center of the page.
+<!-- auteur:end-chapter id=chapter_02 -->
+
+<!-- auteur:book-separator id=separator_02 revision=1 -->
+---
+<!-- auteur:end-book-separator id=separator_02 -->
+
+<!-- auteur:chapter id=chapter_03 expression_revision=2 -->
+# The outward reckoning - Chapter 3: The Receipt Book
+
+## Scene 1
+
+The harbor records office had one window, and the rain had made it useless.
+
+Lysa stood beside the desk while the ledger keeper opened the receipt book to the three entries he had mentioned the night before. He had put a brass ruler across the page to keep the stiff cover from curling shut. The entries had been made in different inks. One line had a blot where the nib must have caught; another ended in a cramped word that might have been *sheet* or *shelf*. None had a name beside it.
+
+"These are the dates the papers arrived?" she asked.
+
+"Those dates, yes."
+
+"Not the dates the marks were made."
+
+The keeper looked down at the page. "The book does not say when a mark was made. It says when a paper was received here."
+
+Lysa set her own notes to the left of the ledger. She had copied the runner's time in one column, the dates from the receipt book in another, and left the middle column blank. She had written *comparison* at its top. A place for something she did not yet have.
+
+"Then let's keep the columns separate," she said.
+
+The keeper drew a second stool to the desk. He did not sit. "I can show you the file. I cannot tell you who drew anything."
+
+"I have not asked you to."
+
+He glanced toward the narrow door. Beyond it, the public counter stood empty. The office was open, but the weather had kept most people under the ferry shed or at home. Lysa heard a cart pass in the lane and the wheels hiss through standing water. The ferry bell had not sounded.
+
+The keeper took the earliest receipt entry first. Its date was clear. The description was not. It read *old harbor sheet, returned with copies*. The line beneath it described a later copy as *for the chart room*. The last entry was a receipt for the ledger page she had seen. There was no chain of initials or signature. A sequence of arrivals, without a person attached to the movement.
+
+"What does returned mean here?" Lysa asked.
+
+"That a sheet came back to the office."
+
+"From where?"
+
+"There is no place written down."
+
+"Who returned it?"
+
+"No name."
+
+He did not seem offended by the questions. He answered each one as though the book had prepared him for them, though it had prepared him only to say what it did not contain.
+
+Lysa turned the ledger toward the window. The glass did not give enough light to read by, so the keeper moved a lamp from the counter and set it on the desk. Its flame bent when he opened the shade. She covered the page with one hand until the wick steadied.
+
+"The earliest entry says the sheet came back with copies," she said. "Could this be the sheet?"
+
+"It could."
+
+"Could it be another?"
+
+"Yes."
+
+"And the copy for the chart room?"
+
+"I would have to see whether it is still in the file."
+
+He went to the cabinet behind his desk. The drawers stuck at their middle stops. He pulled once, then pressed the brass label with his thumb and tried again. It came open with a wooden complaint. There were bundles tied with string, each folded to fit the drawer. He moved them without haste, reading the labels as he went. No label named an author or a source. Most named a year or a harbor office.
+
+Lysa watched his hands. The first bundle came out wrapped in brown paper. Inside it were copies of a weather notice, two pages of figures, and a thin sheet with a broad pale line passing near its edge. The paper had been folded into quarters. One corner was soft from water, but the ink had held.
+
+"This is the older sheet?" she asked.
+
+"It is the one with the earliest receipt date."
+
+She looked at the ledger and then at the paper. She did not touch it yet.
+
+"And this copy?"
+
+The keeper found a second sheet in the same bundle. It was slightly smaller and had a similar line, set near the margin. There were no initials on it either. The two sheets could have been made from the same pattern. They could have been set down side by side and marked by separate hands. The line alone could not say.
+
+"Are they in the order you found them?" Lysa asked.
+
+"The order they were filed."
+
+"Is that the order they arrived?"
+
+"I cannot promise that."
+
+She opened her notes. The empty middle column looked less like a place for an answer now than a warning against one. She wrote the words *earliest surviving receipt* and stopped. Under that, she wrote *sheet returned with copies; source not recorded; handler not recorded*. She copied the later entry below it without drawing an arrow between them.
+
+"If you draw a line there," the keeper said, "people may think it tells more than it does."
+
+"I know."
+
+"The chart room copy may have come from this sheet."
+
+"May have."
+
+"It may have been copied from another one."
+
+"Yes."
+
+He seemed to be testing whether she would make the uncertainty his responsibility. She understood why he might expect that. The ferry was waiting because she had told the master that two records did not agree. A crowd had heard her say it. The keeper had written none of the marks she was asking about, but if she left this room with a single clean story, the people who had seen her at the gangplank would carry it farther than any paper could.
+
+"Can I take these to the chart room?" she asked.
+
+"You can carry them there if you bring them back."
+
+"Will you come with me?"
+
+"I can tell you what the book says. I cannot tell you what the wind was doing."
+
+"That is what I need."
+
+He tied the bundle again, leaving the two sheets loose on top. Lysa carried them flat, one at a time. She did not fold them along the old creases. The keeper held the door while she passed, then locked the cabinet behind them. It was a small act, ordinary enough to mean nothing. She wrote it down anyway: *bundle returned to file by keeper*. This was the first hand she could name in the chain, and only because she had watched it.
+
+## Scene 2
+
+The chart room table had room for the chart, the ledger copy, and one sheet at a time. Lysa shifted the brass weight to the far edge and asked the keeper not to lay one paper over another.
+
+"I can keep them separate," he said.
+
+The pale line on the earlier sheet looked darker beneath the lamp. It was not a clean stroke. At the left it thinned into a gray trace, then grew faintly heavier near a fold. The later copy showed a similar band, but the paper was whiter and the line more even. The chart at the wall carried the line where she had first seen it, though the border made its position seem to change when she stood at different angles.
+
+Lysa took a fresh page and drew three rectangles, each with a small mark to indicate the top edge as she had received it. She did not draw the line yet. First she copied the border of each sheet, noting where the paper had been cut and where it had been folded.
+
+"Why the borders?" the keeper asked.
+
+"If I record only the line, I will be tempted to make the papers agree."
+
+He gave a brief nod, not agreement so much as permission to continue.
+
+She set a transparent ruler beside the earlier sheet, leaving a strip of table between them. With the left border as the reference, the line sat inside the broad band copied onto the chart. With the lower border as the reference, it moved closer to the edge. When she aligned the crease instead, the paper's softened corner made it impossible to place the line at a single distance.
+
+The keeper leaned down to see. "The crease is old."
+
+"Older than the copy?"
+
+"I cannot tell."
+
+"Does the receipt book say which edge was up?"
+
+"No."
+
+"Does it say the sheets were cut to the same size?"
+
+"No."
+
+"Does it say what the line means?"
+
+"No."
+
+Lysa wrote each answer as a limit, not a finding. The earlier sheet existed. Its receipt date existed. The line existed. The copy bore a related line. That was the ground she had, and it was better ground than she had yesterday. It did not yet hold the weight of an accusation.
+
+She walked to the chart on the wall. A narrow cord ran from a hook above it to a small brass loop at its lower edge, keeping the paper taut. She lifted the lower loop just enough to read the faint marks at the margin. There was no scale key there. The chart had not been made for the public notice board; it was too rough, its borders too thin, its marks too little explained. Someone had mounted it anyway.
+
+"Could there be another page with the key?" she asked.
+
+"There could be."
+
+"Would it be filed here?"
+
+"If it were received here."
+
+"Would the book identify it?"
+
+"If it were entered."
+
+The keeper's answers were no more helpful than before, but this time Lysa could see their shape. The office had not recorded a full history. It had recorded the arrival of papers. She had wanted a trail; she had found a row of footprints that ended at the drawer.
+
+She returned to the table and compared the later copy to the earlier sheet. The line in the copy was narrower. A small break at the edge could be a worn place in the paper, a gap in the ink, or the way the line had been drawn again. The chart's line was broader still, but she could not tell whether that was because it was made later or because the surface took the mark differently.
+
+The keeper brought a blank sheet and placed it beside her notes. "You should write down that you saw these in the same bundle."
+
+"I will."
+
+"That is true."
+
+"It is true that we found them in the same bundle. It is not proof they have always been together."
+
+"No."
+
+Lysa felt the hour pressing on her. She looked toward the door, though she could not hear the ferry from inside. The next bell could sound while they were still trying to find a scale key that had never been filed. The people below would hear the bell and wait for an answer. The papers would not hurry to provide one.
+
+She wrote a short record of the comparison: *Earlier sheet and later copy share a pale line in a similar region. Alignment depends on border or fold used. Scale key not found on either sheet or in receipt entries. Relationship between marks not established.* Then she dated it and signed her name.
+
+The keeper read it once. "You could say the copies agree."
+
+"They resemble one another."
+
+"That may be agreement."
+
+"It may be."
+
+"You are going to say that to the master?"
+
+"I am going to say exactly what we saw."
+
+The keeper reached for the ledger copy, then stopped short of it. "What if that is not enough?"
+
+"It is what we have."
+
+"For the ferry?"
+
+"For the master."
+
+She stacked the comparison notes under the brass weight. The earlier sheet went back in its sleeve. The copy stayed on the table until the keeper had checked it against the receipt list once more. Lysa asked him to note that he had returned the sheet to its bundle. He wrote the time and his initials beside the receipt entry, not in the margin of the chart.
+
+That mark was new. It named a hand and a moment, but it did not explain the pale line. Lysa added the distinction to her own page.
+
+## Scene 3
+
+The gangplank was slick enough that the master had moved the waiting passengers back from its edge. A deckhand stood with the rope coiled over one arm. The ferry's lamps had been turned down, though the morning was not dark. Rain striped the glass and blurred the figures aboard.
+
+Lysa came out of the office with the keeper beside her. She kept the papers inside their sleeve and held her notes where the master could read them without taking them from her.
+
+"What did you find?" he asked.
+
+"An earlier sheet is still in the records office. The receipt book gives a date for its return and a later date for a copy to reach the chart room. It does not name a source or a handler."
+
+The master looked at the people waiting behind him. They had gone quiet in the way a crowd did when it was trying to decide whether a private conversation was about to become its concern.
+
+"Does the earlier sheet agree with the chart?"
+
+"It carries a line in a similar place. The line's position changes depending on which border or fold we use. Neither paper has a scale key."
+
+"And the ledger?"
+
+"It records receipt and copying. It doesn't record what the line means."
+
+The master took a long breath and looked beyond the quay. The rain had thinned enough to show the outer post as a gray upright against the water. Lysa could see the vane at its top, but not the direction it faced.
+
+"Can you say the chart is wrong?" he asked.
+
+"No."
+
+"Can you say it is safe?"
+
+"No."
+
+"Then what has changed since yesterday?"
+
+She had prepared an answer on paper. It looked smaller now that the master had asked the question aloud.
+
+"We have a sheet that came back before the later copy was entered," she said. "That gives us another point in the record's path. We still don't know where it began, who carried it, or whether the line was drawn for this crossing. It could have been changed deliberately. Someone could have marked a choice they thought was safer. The copy could also have moved or altered the line by mistake. I don't know which."
+
+The woman in the dark scarf stood near the end of the shed with the child beside her. The child had turned a small wooden animal in both hands. The woman did not look angry. Lysa thought the silence was harder to answer than anger would have been.
+
+"You asked us to wait for an independent reading," the master said.
+
+"Yes."
+
+"We waited."
+
+"Yes."
+
+"Now you're asking for more time."
+
+"I am asking whether you can give it. I won't tell you the papers make the ferry safe. I won't tell you they make it dangerous."
+
+"That leaves the decision with me."
+
+"It does."
+
+The deckhand tightened his grip on the rope. One of the passengers looked past the master toward the harbor road, as if there might be another ferry ready there. Lysa could see the delay had become more than a mark on a page. It was a mother keeping a child from the wet boards; it was a crew waiting with their hands occupied and nowhere to go; it was a master who had promised that a bell would settle something the records could not.
+
+"If we wait another bell, what will you do?" the master asked.
+
+"I will ask the office for the missing scale reference and trace the handoff before the chart room copy. If there is no record, I will say so."
+
+"And if there is no answer then?"
+
+"I will tell you there is no answer."
+
+"You want me to keep the ferry here for a question that may have no answer."
+
+"I want you to decide with the uncertainty named. The question is mine. The cost of waiting belongs to everyone here."
+
+The master watched her for a moment. She did not repeat her request. If she made it sound like certainty, the people would have to take it on faith. If she called it a warning, she would be using the chart to claim something the chart had not told her. She had no right to shift that weight by choosing a stronger word.
+
+The woman in the dark scarf stepped closer. "If we wait, do we know more?"
+
+"We may know where one sheet came from," Lysa said. "We may learn nothing else."
+
+"And if we go?"
+
+"I cannot tell you what the chart means."
+
+The woman looked down at the child. The child had stopped turning the wooden animal and was watching the master.
+
+The master lowered his hand. The deckhand let the rope rest on the cleat.
+
+"One more bell," the master said. "No promise that the papers will answer us."
+
+"No promise," Lysa said.
+
+"You will report what you find."
+
+"I will."
+
+The master turned toward the passengers and repeated the decision. A few people muttered. One man stepped back under the shed. The woman in the dark scarf stayed where she was. Her child looked at Lysa, then at the ferry, as though trying to understand which of them had asked to wait.
+
+Lysa went back to the chart room with the keeper. She had not found a culprit. She had not made the record safe. The paper trail had acquired a date and a surviving sheet, and the ferry had acquired another bell of delay.
+
+On the top of her notes she wrote: *The office received it. The record does not say from whom.*
+
+Then she underlined *does not say* once and left the space beneath it blank.
+<!-- auteur:end-chapter id=chapter_03 -->
+
+<!-- auteur:book-separator id=separator_03 revision=1 -->
+---
+<!-- auteur:end-book-separator id=separator_03 -->
+
+<!-- auteur:chapter id=chapter_04 expression_revision=1 -->
+# The outward reckoning - Chapter 4: The Separate Key
+
+The harbor records office was quiet. Lysa could hear the ferry's rope knocking softly against the cleat whenever the wind crossed the quay. The master had said one more bell. He had not said what would happen if the papers still failed to answer.
+
+She laid the earlier sheet beside the later copy and kept the runner's note under its brass weight. The three pieces occupied most of the table. A blank patch remained between them, where a scale reference might have made their marks legible. She had written *missing key* at the top of her page, then crossed out *missing*. The word assumed someone had misplaced or removed it. The records only showed that they had not found one.
+
+The ledger keeper brought a thin book held flat between both hands. It had a faded blue cover and a strip of cloth tied around it. He placed it at the far edge of the table, well clear of the chart.
+
+"This is the older index?" Lysa asked.
+
+"The index kept with the harbor records. The volumes were arranged by year, then by the office that received them." The keeper untied the cloth. "It may give us a place to look. It may only give us another title."
+
+"I will write down which."
+
+The keeper opened the book to a page marked by a loose thread. The paper was the color of old flour, with ruled columns and small entries packed close together. A few lines had been written in a hand so narrow that its letters seemed to lean away from one another. The keeper moved a lamp nearer, then turned the page until the light fell across the columns.
+
+Lysa did not reach for the book. "What does the thread mark?"
+
+"The section for chart references."
+
+"Was it placed there when the volume was made?"
+
+"I don't know. It was here when I began using this index."
+
+The answer made no claim about the thread's age or purpose. Lysa copied the page number into her notes and added *thread in place before current search*. She did not know whether even that much would matter. It was still better than making a mark mean more because it had been waiting for her.
+
+The keeper traced a finger down one column. He stopped beside an entry whose words were partly rubbed away. The first line read *harbor sheet, old*. The second was a shorter phrase, written in another ink: *scale key, separate file*. The date in the next column fell between the date of the earlier sheet's return and the date the later copy had entered the chart room records.
+
+Lysa leaned closer. "Does it say which harbor sheet?"
+
+"It says old harbor sheet. The same words as the receipt book."
+
+"Does it say this one?"
+
+"No."
+
+"Does the file number point to a specific chart?"
+
+The keeper turned the book slightly toward the light. "It points to the chart references. It doesn't identify a sheet number."
+
+Lysa wrote the words exactly as she saw them. She included the date, the page, and the short phrase *separate file*. Beneath those details she left a line blank.
+
+"Who wrote the second line?" she asked.
+
+"I can't tell from this entry."
+
+"Is it the same hand as the date?"
+
+"Not the same hand as the first line. The date could be either."
+
+The keeper looked toward the office door, as if he might see the person who had used the book. It opened only on the empty counter. Whoever had made the entry had not left a name in the margin.
+
+Lysa took the note from under the weight and compared its time with the dates in the index. They did not use the same measure. The runner's paper had an hour. The receipt book had a date. The index had a date and a filing reference. A sequence was beginning to take shape, but it could not yet be drawn as a chain.
+
+"Could the key belong to another sheet in the same file?"
+
+"It could."
+
+"Could it be the key for the earlier sheet?"
+
+"It could."
+
+"Does the index say the key was used to make the copy?"
+
+"No."
+
+"Does it say it traveled with the sheet?"
+
+"No."
+
+Lysa waited for the keeper to add something. He didn't. The book held only the entry, and the entry held only what it said.
+
+The temptation was to make the dates touch. The key had been entered after the earlier sheet came back and before the copy was recorded. If the key belonged to the sheet, the gap might be the part of the trail they had been missing. But a date in the middle did not prove the key had accompanied the paper, or that the line on the paper depended on it. The same narrow space could hold a deliberate separation, a choice made to keep a chart from being read incorrectly, or the ordinary failure of a clerk to describe two items that seemed obvious at the time.
+
+Lysa wrote *possible relation; not established*. Then she drew no line between the entries.
+
+The two dates sat close enough to invite a connection and far enough apart to make one uncertain. She copied them into separate columns, putting the filing date beside the reference and the return date beside the sheet. If she joined them with an arrow, she would have to decide what the arrow meant. It could show order, movement, or merely that she had seen the entries on the same afternoon. The page in front of her offered no mark that could carry that weight. She left the columns apart and let the blank space remain visible.
+
+The keeper watched her. "You can put that in the report?"
+
+"I can put it in my notes. I won't call it a report until I know what it is for."
+
+"You know what the master is waiting for."
+
+"I know what he needs to decide. I don't know that this is enough to help him."
+
+The keeper ran a thumb along the edge of the page. A dark fleck of paper dust clung to his skin. He rubbed it away against the cloth binding. "The index could be enough to find the file."
+
+"Where is it?"
+
+"It should be in the measurement records, if it is still here."
+
+"Should be?"
+
+"The index points there. The boxes have been moved between rooms more than once. The book records the reference, not every move."
+
+Lysa looked at the chart and the pale line. The chart had survived a sequence of hands without leaving a sequence of names. Now an index suggested that a key had been stored apart from it, but not where the key had gone or whether it had been used. The separate file might be the next step, or merely another place where the same uncertainty waited.
+
+"Can you look for it?"
+
+"I can search the measurement records."
+
+"Before the bell?"
+
+"If the volume is where the index says. If it isn't, no."
+
+"Then search for the volume. Don't search for a person yet."
+
+The keeper gave a small, tired nod. He closed the index, keeping a finger between the pages until Lysa finished copying the reference. When the notes were ready, the keeper returned the index to its shelf. He did not promise to find the file.
+
+Lysa carried her copied references, the earlier sheet, and the later copy into the chart room. The ferry's rope knocked once, then stopped. She moved the later copy a little nearer the earlier sheet, but did not put either over the other. On the page between them she wrote three headings: *alteration*, *choice*, *recording*. Under each she listed what the index might explain and what it could not.
+
+Under *alteration*, she wrote: a key recorded apart from the chart could have been moved, withheld, or copied separately. No hand was named. No transfer was recorded.
+
+Under *choice*, she wrote: someone might have separated a key from a chart to prevent a mark from being read without its reference. Nothing in the index said that had happened.
+
+Under *recording*, she wrote: the key's entry might refer to another sheet, or the separation might be how the office kept its papers. Nothing showed an error.
+
+The lists looked alike. Each possibility could fit inside the same empty space. She turned the page over and copied the index entry again, this time without adding a heading above it.
+
+The three readings remained open. A deliberate alteration could be connected to a separated key; a safety choice could explain why the reference was kept apart; a recording mistake could have joined unrelated index entries. The book established none of these. Lysa copied the three possibilities into the margin as questions, not findings.
+
+The ledger keeper came back sooner than Lysa expected. He carried a narrow folder and an empty tray. "The measurement file is in the cabinet by the counter," he said. "There are two folders with the same reference. One is empty."
+
+"Which one is older?"
+
+"I can't tell. The labels match."
+
+"Does the index distinguish them?"
+
+"No."
+
+"Does either folder contain the key?"
+
+"The fuller one has slips and old scale tables. No key."
+
+Lysa set down her pencil. "Are the slips tied to this index entry?"
+
+"One has the same reference number. It doesn't mention the chart."
+
+"Can I see it?"
+
+The keeper opened the folder on the end of the table. The paper inside had been cut to different sizes. Some slips bore lists of measurements. Others had only a heading and a few figures. One was folded in half, and its outer surface showed the same reference number as the index. There was no key attached to it.
+
+Lysa did not unfold it at once. "Was it folded when you found it?"
+
+"Yes."
+
+"Did it come from the empty folder?"
+
+"I don't know. Both folders were in the same cabinet."
+
+"Did you move anything between them?"
+
+"Only the slips that were loose on the cabinet floor. I put them in the fuller folder."
+
+"Can you say which slips were on the floor?"
+
+"No. They were loose together."
+
+Lysa wrote *keeper found loose slips on cabinet floor; placed together; prior arrangement unknown*. She looked at the keeper, then at the sheet. "I am not asking whether you did something wrong."
+
+"I know. But a note can sound like that after it leaves this room."
+
+"It can sound like anything if someone removes the limits around it."
+
+The keeper drew a chair nearer. He did not sit. "People have already asked whether this means someone took the key."
+
+"What did you tell them?"
+
+"That the index says it was kept separately."
+
+"That's what it says."
+
+"And if they ask where it went?"
+
+"Tell them we don't know."
+
+The keeper looked at the ferry through the open door. "They want more than that."
+
+"I know."
+
+Lysa eased the folded slip open, supporting both sides so its crease would not pull apart. It was a table of values with a blank in the column at the right. The reference number appeared at the top. No chart number or place name followed it. Along the bottom edge, someone had written a short notation in pencil, but the word was too worn to read with confidence.
+
+The keeper leaned over. "That might say *north*."
+
+"It might."
+
+"Or *note*."
+
+"Could be."
+
+"If it says north, it might be a direction."
+
+"If it says note, it might be an instruction to look elsewhere."
+
+The keeper straightened. "It might say something else."
+
+Lysa placed a small paper weight at each corner. "Then let's record that it is unreadable."
+
+The slip had numbers, but without a heading their relation to the chart was not visible. The faint pencil mark could be a direction, a reminder, or a word that no longer survived. Lysa copied the numbers without giving them a unit. She wrote the phrase *reference number matches index; no chart number; lower notation unreadable*. She removed nothing from the folder. The paper stayed where the keeper could find it again.
+
+"Can the table tell us which line is which?" the keeper asked.
+
+"Not without a key."
+
+"Could this be the key?"
+
+"It is a table. The index calls something else a key."
+
+"Then we still don't have it."
+
+"We have an index entry for it. That's not the same thing."
+
+The ledger keeper nodded once. His eyes looked strained. Lysa realized how long they had both been standing. The lamp flame had shortened, and the wick made a soft ticking sound when the air shifted. Outside, someone asked whether the ferry would leave. A voice answered that the next bell had not yet sounded.
+
+The absence did not become more conclusive because she had checked twice. The keeper had searched the fuller folder and the one marked with the same reference. The entry in the index could still describe a key that belonged to another sheet, a key that had been stored somewhere else, or a key whose record survived after the object did not. Lysa could not use the empty folder to choose among those possibilities. She added the two folder labels to her notes and wrote that neither contained a key. She did not write that anyone had taken one.
+
+The keeper brought the index and the slip back toward the records office. Lysa asked him to leave the folder on the table until she had finished copying its reference. The keeper said he would return the file to the cabinet after the search, not before.
+
+They wrote down each location where the papers had been found: chart papers on the table; scale table in the measurement folder; second folder empty; loose slips grouped by the keeper after being found on the cabinet floor. Lysa did not draw arrows. In the margin she wrote *present arrangement observed today*. The distinction made the page less satisfying and more useful.
+
+For a while the only movement came from the keeper turning pages and Lysa keeping the copied references in order. The people outside had stopped asking questions. Their quiet did not mean they were patient; it meant they were waiting to hear a decision they could use. Lysa felt the distance between the chart room and the gangplank shorten each time the rope touched the cleat. The index had given them a place to search, but not the key or the time to search without limit.
+
+Before the next bell, Lysa gathered her notes and the copy of the index entry. She carried them to the ferry gangplank. The master was there, his coat wet at the shoulders. Behind him, the deckhand had set the rope back on the cleat and stood with both hands free.
+
+"Is there a key?" the master asked.
+
+"No."
+
+"Is there a record of one?"
+
+"Yes. A scale key was indexed in a separate file between the earlier sheet's return and the later copy's entry."
+
+"So the chart had a key."
+
+"I can't say that. The index has an entry for a key. It doesn't say which chart it belonged to or who used it."
+
+The master glanced at the slip. "What is that?"
+
+"A table with the same reference number. No chart number. The lower note is unreadable."
+
+"Does it help?"
+
+"It gives us another record to follow. It doesn't explain the line."
+
+"Can you say the mark was changed?"
+
+"No."
+
+"Can you say the chart is safe?"
+
+"No."
+
+The master looked past her to the people under the ferry shed. Their faces had become familiar during the wait. The woman with the child stood near the front. The child's wooden animal was tucked into the woman's sleeve now, its head just visible.
+
+"How long before you know?" he asked.
+
+"I don't know."
+
+"Then the bell decides."
+
+"Yes."
+
+"You asked for the delay. You asked for time to trace the record."
+
+"I did."
+
+"You have more to follow."
+
+"I do."
+
+"And if I let the ferry go?"
+
+"I will tell you what the records establish and what they do not. I won't tell you that the chart is safe or that it is dangerous."
+
+The master watched her. "That is not much of an answer."
+
+"It is the part I can stand behind."
+
+He turned toward the doorway. The people outside quieted. Lysa could not tell whether they heard every word or only the change in his voice.
+
+"The ferry stays until the coming bell," he said. "After that, I will decide with what we have. No more time unless a record gives us a reason."
+
+He spoke the limit where the passengers could hear it. No one thanked him. A man near the back looked at the road, then at the water. The woman with the child held the child's shoulder and shifted her weight from one foot to the other.
+
+Lysa did not ask for another bell. "I will give you the full entry before then."
+
+"Not a conclusion?"
+
+"The record doesn't have one."
+
+"Then make sure the people hear that, too."
+
+"I will."
+
+The master went back to the gangplank. The deckhand followed him but did not lift the rope. Lysa set her copy of the entry beside the note from the outer post. One recorded a key in a separate file. The other recorded the direction of a vane at an hour the chart could not explain. Neither said what the pale line meant.
+
+She wrote a final line under the copied reference: *A key was recorded apart from the chart papers. The index does not identify its recipient, its use, or the chart to which it belonged.*
+
+The words were plain. She read them twice to see whether any one of them leaned toward an answer. They did not.
+
+From the quay came the low murmur of the waiting passengers. The bell had not sounded. The master had not decided. The papers remained in the order they had been found, and Lysa kept the empty space between them clear.
+
+The key could have changed what the line meant. It could have kept someone from misreading it. It could have belonged to another sheet altogether. Until the record gave her more, those were not conclusions. They were the borders of the question.
+
+Lysa folded her notes and left the index open to the reference. The keeper would return the file after the next search. The master would decide at the bell. For now, she had a date, a number, and an absence she could describe without pretending to know how it had come to be.
+<!-- auteur:end-chapter id=chapter_04 -->
+
+<!-- auteur:book-separator id=separator_04 revision=1 -->
+---
+<!-- auteur:end-book-separator id=separator_04 -->
+
+<!-- auteur:chapter id=chapter_05 expression_revision=1 -->
+# The outward reckoning - Chapter 5: The Other Date
+
+The harbor records office smelled of wet wool and lamp oil. Lysa set her copied index entry on the desk, weighted its corners with two brass rulers, and left the rest of the table clear. The ferry rope tapped against its cleat outside, unevenly, as if the wind were trying to count the distance between bells.
+
+The master had given them one interval to search. At the coming bell he would decide with what they had. He had not said what he would decide, and Lysa had not asked him to name the chart safe or dangerous. She had promised a full account of the index entry. Now there was a second record to account for, and neither one described a person moving a key.
+
+The keeper came from the back room carrying an older volume under one arm and a narrow board to support its cover. He had wiped the dust from his hands, but a gray line still showed along the cuff of his shirt. He set the board across the desk before he opened the book.
+
+"This is the register you meant?" Lysa asked.
+
+"The one after the index. It is not arranged the same way." He turned the cover toward her. "The index is by year and receiving office. This one is by the sort of paper. Some years, anyway."
+
+"Some years?"
+
+"They changed the headings. I have not found the same arrangement in every volume."
+
+He opened to a page marked by a folded strip of scrap paper. The ruled columns were wider than the older index's. Several lines had been written in a small hand with a slight rightward slant. The dates were in a separate column, but not every row used the same number of digits. A ruled line ended halfway down the page and began again in a different place.
+
+Lysa placed her pencil beside the book, not on it. "Where did you find the reference?"
+
+The keeper ran a finger down the column labeled *scale*. He stopped at a number that matched the number beside the separate key entry in the index. He moved his finger to the date. It came before the day the earlier chart sheet had been returned.
+
+Lysa looked from the number to the words above the column. "Does this say what the date belongs to?"
+
+"It is in the date column."
+
+"The date of what?"
+
+He read the narrow heading again. "The heading only says *entered*."
+
+"Entered here?"
+
+"That is what I would think. But the page does not say who entered it, or whether it means the paper or the reference."
+
+The keeper turned the page back, then forward again, checking the headings on both sides. Lysa watched his finger stay clear of the ink. She had asked him to search the older register, and he had found the number, but the number had arrived without the part she wanted most: a line carrying it from a place to a person.
+
+"The index gives a later date," she said.
+
+"Yes."
+
+"The same reference."
+
+"The same number."
+
+"Does this register say the key was with the earlier sheet?"
+
+"No."
+
+"Does it say the key was used to make the later copy?"
+
+"No."
+
+"Does it say that both entries are for this chart?"
+
+The keeper lifted the page slightly to see whether a line continued under the binding. It did not. "It says scale key. It does not give a chart number."
+
+Lysa wrote the heading as it appeared, then copied the date, the page number, and the reference. On a second line she copied the index date and its own page number. She left space between them. When she was done, the two lines looked as if they belonged in one column, but she had drawn a divider and labeled each side with its source.
+
+"I don't want the divider to imply they are different entries," the keeper said.
+
+"It only separates where I found them."
+
+He nodded. "Someone reading it later might not know that."
+
+"Then I will write that, too."
+
+She added *same scale-key reference appears in two registers; date labels and filing order differ; no transfer or chart number recorded*. She read the sentence back slowly, listening for a word that turned a sequence into a cause. None did. *Appears* was safer than *belongs*. *Recorded* was safer than *used*. The note did not tell her which volume held the first truth. It only kept the disagreement visible.
+
+The keeper drew the book nearer the lamp. "The lower line is in a second ink."
+
+Lysa leaned just far enough to see the change in color. "Is it the same ink as the date?"
+
+"I can't tell. The light falls differently there."
+
+"The same hand?"
+
+"I can't tell that, either."
+
+She did not ask him to guess. The entry had already given them more than one plausible reading. A date could be the moment a reference was entered, or the day a paper was handled, or a number copied from another page. The fact that it came before the sheet's return might connect it to another paper. It might also place it outside the sequence they had been following. The book did not make one of these possibilities smaller by naming the others.
+
+"Can you tell why this volume uses a different order?" she asked.
+
+"Only that the headings change. The older register is partly a working list. The index was made to find things again."
+
+"Could the date have been copied from this book into the index?"
+
+"It could."
+
+"Could it have been copied the other way?"
+
+"It could."
+
+"Does either book say which?"
+
+"No."
+
+He closed the cover carefully, leaving the scrap marker in place. The sound was a soft thump against the board. Outside, the ferry rope struck the cleat twice, then went quiet. Lysa could not tell whether the wind had eased or the deckhand had changed where he held it.
+
+"I should return this to its place," the keeper said.
+
+"Before you do, can you mark the page number in your own note?"
+
+"I can write that I found it here."
+
+"Write what you saw, not what you think it means."
+
+"That is what you have been asking me to do."
+
+"It is what I will ask you to do if someone else reads my copy."
+
+He wrote the page and the row in a small notebook. He did not add the index date beside it. When he finished, Lysa asked him to read both entries aloud, each with its source. The first date came from the older register. The later date came from the index. The keeper read them in that order and did not join them with a word like *then*.
+
+Lysa copied his wording in the margin of her own notes. If she carried two dates to the master, she needed to carry the gap between them too. A date without its column could be made to say whatever the listener needed. The master needed a decision, but she could not lend him certainty by leaving out a limit.
+
+The keeper returned the volume to its shelf. Lysa took her notes and the two copies of the index entry to the chart room. She kept the older register's page number separate from the index page number, even when she folded the sheet to fit it between the records. There would be time to compare the references there, but not enough time to make the books agree.
+
+The chart room was colder than the records office. Lysa set the earlier sheet to her left and the later copy to her right, leaving the runner's note and the measurement slip above them. She placed the new transcription below the index entry. No paper covered another. The pale line crossed both chart sheets at an angle that made it hard to compare their marks without a scale, and no scale key had appeared in either register.
+
+The keeper stood at the table with his hands resting on the back of a chair. "The number is the same," he said.
+
+"The number is the same."
+
+"The dates are not."
+
+"The date labels are not the same, either."
+
+He looked again at the notes. "If the older book is a working list, it might record when the reference was first entered. The index might record when it was filed for use."
+
+"It might."
+
+"Or someone copied a date incorrectly."
+
+"That is possible."
+
+"Or the key was listed before the sheet came back."
+
+"That is possible, too."
+
+Lysa moved the copy of the index to the empty space between the two chart sheets. The note from the outer post remained separate. It had its hour, and the receipt book had its date. The older register had the word *entered*. The index had the later date. None of those labels explained what the pale line meant.
+
+She wrote three columns: *source*, *date as recorded*, and *what the source says*. She did not write *chronology*. That word would have required her to choose how the entries related. On the first line she named the older register and recorded its page and row. On the second she named the index. In the last column she copied the headings and left a line blank beneath each.
+
+"It looks incomplete," the keeper said.
+
+"It is incomplete."
+
+"People will ask which date is right."
+
+"Then the note should show that neither book says what the date measures."
+
+"They will ask whether this points to the key."
+
+"It points to a reference for a scale key. It doesn't point to a handler or a chart."
+
+The keeper rubbed his thumb along the chair's worn back. "If I had seen the key, I could tell you what the table was for."
+
+"But you haven't."
+
+"No."
+
+"Then we do not have that answer."
+
+She thought of the three readings she had copied in the margin. A deliberate alteration might have moved a key or its reference before the sheet was returned. A safety choice might have placed a scale key in a separate file before anyone knew which copy would be used. A recording mistake might have allowed two dates or two filing systems to drift apart. The difference between the books did not prove any of them. It made a question that could be checked: what did the dates record, and who had authority to use that word?
+
+The keeper glanced at the clock. It had no second hand, only a worn face and a minute hand that seemed to pause at every mark. "We won't find that in this room."
+
+"No."
+
+"The master will want an answer before the bell."
+
+"He will get the two entries and what they do not say."
+
+"That may not be enough for him."
+
+"It may not be enough for anyone."
+
+The keeper picked up the measurement slip, then put it back without lifting it. The number on the slip matched the index reference, but not the chart number. Lysa could not use it to decide whether the older date belonged to the same key or to some other paper filed under that number. She added the reference once more, this time under *matching number only*. She did not copy it under either date.
+
+For a while they worked without speaking. Lysa compared the entries letter by letter, not to prove that the same hand had made them but to make sure she had not missed a digit. The older register's number was worn along its final stroke. She held the page at a different angle, then returned it to the light. The index had the same mark. That was as much as she could verify.
+
+The difference in dates gave the inquiry a second track. It could be the trace of an entry that preceded the sheet's return. It could be a correction to a list whose date had changed meaning when it was copied. It could be a coincidence of filing. If she told the master only that the older date came first, he might hear that the key was ready before the chart returned. If she told him only that the index came later, he might hear that the key was added after the chart had been copied. Either statement could be true and still mislead.
+
+Lysa placed the two dates side by side only long enough to compare them, then moved the source labels back between them. The page looked less like a sequence and more like a pair of records that had not been asked the same question.
+
+"Could you search one more register?" she asked.
+
+"Not before the bell. The one after this is in the upper cabinet, and the counter is still open."
+
+"Then we will report what we have."
+
+"And afterward?"
+
+"The master said no more time unless a record gives us a reason. This is another record. Whether it is enough is his decision."
+
+The keeper nodded. He began gathering the loose notes, then stopped when Lysa held out her hand. She wanted to arrange them herself. She put the older register copy on the left, the index entry on the right, and the two chart sheets above them. The spaces between the papers remained visible.
+
+At the ferry gangplank, passengers had gathered closer to the rail. The woman with the child stood near the front. The child's wooden animal was in the woman's hand now. She turned it over while she waited, testing one of its wheels with her thumb. The master had the rope coiled beside him, but he had not told the deckhand to lift it.
+
+Lysa carried her notes rather than the original books. The master looked at the folded sheet in her hand, then at the quay clock.
+
+"Have you found the key?" he asked.
+
+"No."
+
+"Have you found a record of it?"
+
+"Two records with the same scale-key reference and different dates."
+
+He held out his hand. She gave him the top copy but kept the original notes. He read the first line, then the second. He did not look toward the ferry until he reached the source labels.
+
+"Which date is correct?"
+
+"Neither register says what its date measures. The older one calls it an entry. The index gives a date beside the reference."
+
+"But the number is the same."
+
+"Yes."
+
+"Does that connect the key to the chart?"
+
+"No. It connects the reference in the two books. Neither gives a chart number or a person."
+
+The master turned the page over. "Could the key have been there before the sheet came back?"
+
+"It could."
+
+"Could it have been filed later?"
+
+"It could."
+
+"Could the book be wrong?"
+
+"It could."
+
+He held the papers at his side. The passengers had gone quiet enough that Lysa could hear the rope tapping the post behind him.
+
+"You said you would report the full entry before the bell," he said.
+
+"I have."
+
+"And the dates?"
+
+"Both. With their sources."
+
+"Does either tell you the chart is safe?"
+
+"No."
+
+"Does either tell you it is dangerous?"
+
+"No."
+
+He looked beyond her to the people waiting. A man near the back was counting coins into his palm. The child had stopped turning the wooden animal and was watching the master instead.
+
+"I gave you one interval," the master said.
+
+"You did."
+
+"I said no more time unless a record gave us a reason."
+
+"This is another record. It gives us a comparison to make. It doesn't answer the question."
+
+The master looked down at the two dates. "How long would the comparison take?"
+
+"I don't know. The register after the older one may tell us what these dates refer to. It may not."
+
+"You are asking me for another delay without knowing whether it will answer."
+
+"I'm asking for one last interval to compare the source records. I will report what the next register says, even if it gives us no answer."
+
+The master lowered the page. "And the chart?"
+
+"I cannot call it safe from these records."
+
+"Can you call it altered?"
+
+"No."
+
+"Then I have no answer I can use."
+
+"I know."
+
+For a moment he watched the deckhand, who had one hand on the rope and the other resting against the rail. He might have been waiting for a signal or simply holding his place. Lysa had no way to know which. She did not ask the master to decide at once. The choice belonged to him, and she had promised not to make it with words the papers could not support.
+
+"One final interval," he said. "At the next bell, I decide with what we have. There will be no further interval."
+
+He said it where the passengers could hear. A low murmur moved through the line. The woman with the child lifted the wooden animal and tucked it into her coat pocket. The man counting coins stopped and looked toward the water.
+
+Lysa nodded. "I will bring both sources and say what each records."
+
+"And what it doesn't."
+
+"Yes."
+
+The master handed the copies back. He kept no page. The deckhand lowered his hand from the rope but did not coil it. The master stepped aside to let the next passenger pass toward the shelter.
+
+Lysa kept the two source pages together but the dates apart. The next register might explain the older date, or it might put another line beside the ones they already had. She could not promise a conclusion. She could promise a comparison before the final interval ended and an account that kept the sources separate.
+
+She added one line to her notes: *The master grants one final interval to compare the dated source records; he retains the sailing decision.* She wrote it beneath the references, not between them. The pages still did not say who entered the key, which chart it belonged to, or whether the pale line meant anything beyond what they could see.
+
+The deckhand kept the rope slack. The master did not tell him to coil it. The bell would arrive before Lysa knew what the next register could answer. Until then, the two dates remained in separate columns, and the blank space between them remained a place to search.
+<!-- auteur:end-chapter id=chapter_05 -->
+
+<!-- auteur:book-separator id=separator_05 revision=1 -->
+---
+<!-- auteur:end-book-separator id=separator_05 -->
+
+<!-- auteur:chapter id=chapter_06 expression_revision=1 -->
+# The outward reckoning - Chapter 6: Before the Bell
+
+The bell had not rung. The two dates remained on separate pages, and the blank between them had grown larger in Lysa's notes.
+
+In the records office, she put the index copy to the left of the older register and kept both clear of the lamp. The keeper had returned the volume to its board. He stood with one hand on the cover, waiting for her to tell him what to look for next. There was no next entry she could ask him to find. The number was there in both records. The dates were there. The line that would say when a key had been carried from one place to another was not.
+
+Lysa read the headings once more, comparing them word by word. "Receiving office" beside one date; "entered" beside the matching number in the other.
+
+"Two dates for the same reference," the keeper said. "The headings don't say that the same event was recorded."
+
+"Nor that these are two witnesses to a transfer."
+
+"No."
+
+He bent over the open book. The light caught the raised grain of its page, then slid off the darker ink. "The volume is arranged by paper type. I can tell you what is written here. I can't tell you where the date came from."
+
+He didn't sound defensive. He sounded as if each answer had to be set down where the next person could find it. Lysa had wanted the dates to be steps along one path. The older date would lead to the index date; the index would lead to the chart; the chart would lead to a hand. A line in a book could make the path seem continuous before it had earned that shape.
+
+She moved her notes between the volumes. "Then I need to keep the two records separate."
+
+"You already have them separate."
+
+"I kept the pages apart. I haven't kept the claims apart."
+
+The keeper studied the notes. She had written the older register's date below the index date, with an arrow between them. It had been a useful way to remember their order. It was also a suggestion. The arrow showed more than the books did.
+
+She drew one firm line through it. She did not cross out either date. Under the index entry she wrote, *Date beside the scale-key reference; heading names a receiving office.* Under the register she wrote, *Date beside the matching reference; heading reads entered.* Across the space between them she wrote, *No recorded transfer identified.*
+
+The keeper watched her finish. "That will look less certain."
+
+"It is less certain."
+
+"People will ask which date is right."
+
+"They can both be right about what was written beside the reference."
+
+"That isn't what they will mean."
+
+"No."
+
+The keeper adjusted the board so it was square with the table. "If you put the two dates in a list, they'll look like one event moving through two offices."
+
+"Then I won't put them in a list."
+
+She turned her page so he could see it. The entries were level with one another now, but nothing joined them. She had left a margin below each note for a source reference, then a final line across the bottom for what neither page could establish. The blank looked deliberate, not unfinished.
+
+"Can you write that in the register?" she asked.
+
+"Not in either one. They are what they are."
+
+"I don't want you to change the records."
+
+He nodded once. "Then write it in your report."
+
+Lysa copied the number again, carefully enough that a reader could check each stroke against the pages. "I can say that both books contain the same reference. I can say the date in the register comes before the date in the index. I can't say what moved between them."
+
+"That's right."
+
+She looked at the bottom line of her notes. "And I can't say that either date belongs to the pale line."
+
+"Not from these pages."
+
+The keeper closed neither volume. The older book stayed open on its support, its spine held low by the board. Lysa could have taken the older page as a clue to the key's whereabouts, but it named no room, shelf, keeper, or hand. She could have used the index's heading to infer the receiving office handled the key, but the page didn't say that. The ordinary nouns on the paper were not the ordinary acts she needed them to prove.
+
+A draft slipped under the door from the quay and lifted the edge of her loose note. She put a brass ruler over it. The copy stayed in place.
+
+"Will this be enough for him?" the keeper asked.
+
+"He asked what the dates could establish."
+
+"He asked what he should do."
+
+Lysa rested her pencil across the space between the entries. "I'll have to answer the second question with the chart in front of us."
+
+The keeper kept one hand on the edge of the register. "The scale reference is not in this room."
+
+"I know."
+
+They had reached the boundary of what a page could tell them. Lysa gathered her notes but left the books open where they were. There was no discovery to carry out of the records office, only a more exact account of what they had not discovered. It was still more useful than the arrow she'd drawn.
+
+At the door she looked once at the two separate dates. In her copy they stood apart, with the weight of each claim stated beside it. The blank did not prove an absence. It showed where the records stopped.
+
+The chart room was colder than the office. The outer windows were shut, but salt air found the seams. It had raised one corner of the paper on the table, and the keeper had set a brass ruler along the edge to keep it flat. The older chart sheet lay on one side; the later copy lay beside it. Lysa placed her notes beyond their reach and sat where she could see both without leaning over the ink.
+
+The keeper looked from the paper to the page in her hand. "Two dates."
+
+"Two entries."
+
+"Same reference."
+
+"Same number. Neither tells us when the key was moved or used."
+
+He turned the later copy so the pale line faced her. "The same number appears in both registers, but we don't know whether one copied the other."
+
+"Or whether the dates came from separate witnesses," Lysa said.
+
+He sat opposite her, sleeves pulled down over the gray mark at his cuff. "Then the entries aren't two witnesses to a transfer."
+
+"No. They are two records of one reference. The missing connection remains missing."
+
+The keeper touched the repeated number with the back of his nail, away from the ink. The mark was identical, but neither page carried a note telling where it had been copied from. Lysa thought of how easily two inscriptions could begin to look like two independent observations. They might have come from separate hands, or from one source repeated. There was no way to distinguish those paths here. She wrote *source relationship unknown* beneath the matching number and left both dates where they were.
+
+Lysa positioned the older sheet and the later copy edge to edge. She did not align the pale line first. She aligned the corners and their marks along the top, using the ruler as a guide. If the line belonged to one of the chart's scales, its position might matter. If it had been copied from another page, the slight displacement might matter in another way. The absent key could have explained the relationship. The records could have explained who handled it. She had neither.
+
+She moved the ruler, trying the pages in reverse. The line in the later copy fell just beyond the corresponding pale mark on the earlier sheet. She had noticed that before. She wrote neither *correction* nor *error*. She wrote *difference between surviving copies*. Then she added *scale not verified*.
+
+The pages could be compared to one another, but the missing scale meant their marks could not be measured against the thing they were meant to show. Even the ruler on the table served only to keep the paper straight. Lysa set it down and looked at the two sheets without touching the pale line. Their spacing was observable; its meaning remained beyond this comparison.
+
+The keeper leaned closer. "If the line is where it should be, it could be a warning."
+
+"Yes."
+
+"If it isn't, it could be somebody changing the chart."
+
+"Yes."
+
+"Or a copy made it look that way."
+
+"Yes."
+
+"Those are three different stories."
+
+"They are three readings of the same difference."
+
+"Which one do you believe?"
+
+"I don't have a way to choose between them."
+
+He looked down at the chart, then past it to the empty part of the table. The scale-key reference had a place in the registers but not here. No key lay among the loose weights. No receipt carried a name into the room. The line stayed still under the lamp.
+
+Lysa took the sheet with her two notes and held it beside the chart. She had drawn the arrow through once. The mark remained legible beneath the line. She put the two papers down in separate rows and asked the keeper to read only what each said.
+
+He began with the index. "A scale-key reference, with a date, beside a receiving-office heading."
+
+"And this one?"
+
+"Matching reference and date. The heading says entered."
+
+"Now the chart."
+
+"The two sheets are not the same."
+
+"Do they tell you who made the difference?"
+
+"No."
+
+"Do they tell you which sheet is safe to use?"
+
+The keeper moved his finger toward the pale line and stopped before touching the page. "No."
+
+Lysa took the pencil from beside his hand. She crossed through the arrow in her notes until only a narrow gray trace remained. Under it she wrote the two records' limits in full. The correction looked more like a map now: not a path to the source, but a boundary around what the pages could carry.
+
+"Is there another register?" the keeper asked.
+
+"Not in this interval."
+
+"There may be."
+
+"There may be. The master said this was the last interval before he decides."
+
+"And if the register would answer?"
+
+"We don't know that it would."
+
+"He might ask why we didn't keep looking."
+
+"He can ask. I'll tell him what I found."
+
+The keeper looked at the unmarked margins of the chart. "And the chart?"
+
+"I won't tell him the papers clear it."
+
+"Will you tell him they're dangerous?"
+
+"I don't know that either."
+
+The keeper folded his hands. Lysa had seen him do the same thing when he first brought the older register. The gesture had not made him cautious; it had kept him from reaching too quickly for an explanation. She let the papers sit as they were.
+
+A bell rope shifted outside. The sound of its wooden pulley carried through the closed window, one short groan, then quiet. There was time enough to walk back to the quay. There was not time enough to search another book.
+
+Lysa stacked the copies, with the older sheet underneath the later one, but she kept the date notes on top. The order would tell the master which document came from which source. She would not put them together as if their sequence made a transfer.
+
+"Do you want me to come?" the keeper asked.
+
+"I want you to say what you saw, if he asks."
+
+"I'll say what the pages show."
+
+"That is what I need."
+
+He closed the older register at last. He placed a plain strip of paper between the pages before bringing the cover down, so he could return to the same entry without bending the leaf. The small care of it gave Lysa a brief wish that the record itself were as simple as the keeper's hands: open, held, and left where it could be checked.
+
+At the gangplank, the passengers had gathered in a tighter line. The bell had not rung, but the deckhand had one hand on the rope. The ferry master stood at the foot of the gangplank, where the wet boards darkened beneath his boots. The child with the wooden animal was near the shelter. The man who had counted coins the day before held them in his closed fist now.
+
+The master saw the papers in Lysa's hand. "You have the comparison."
+
+"Yes."
+
+"What do you recommend?"
+
+"Hold departure until we have an independent reading. The entries don't establish a transfer; the copies differ; the scale remains unverified."
+
+"And the pale line?"
+
+"I can't choose among deliberate alteration, a safety choice, or a copying mistake."
+
+He looked toward the rope. "If I hold, the passengers wait."
+
+"Yes."
+
+"If I sail, I decide without your assurance."
+
+"Yes."
+
+"The sailing decision is mine."
+
+"The recommendation is mine."
+
+He studied her for a moment, then held out his hand. Lysa gave him the note. She had written it on a clean half-sheet, in a block of lines no longer than the evidence: *The index and register record the same scale-key reference under different headings and dates. Neither records a transfer or identifies use on the chart. The surviving sheets differ; the scale is unverified. I recommend holding departure for an independent reading. Cause and safety remain undetermined.*
+
+She had signed her name below it.
+
+The master read the note from beginning to end. "You will stand by this?"
+
+"I will stand by what it says."
+
+"Not what they'll hear in it?"
+
+"I can't choose what they hear."
+
+He handed the sheet back. "Then tell them yourself."
+
+Lysa faced the line of passengers. For several breaths she said nothing. She had not promised to give the master an answer he could use. She had promised to say what each source showed and what it did not. The last interval was over; there would not be another search before the decision. If she waited until the master spoke, her recommendation could be mistaken for a fact he had found on his own.
+
+"The register and the index contain the same scale-key reference," she said. "They give it different dates and headings. Neither shows that the key was moved or used on the chart. The two surviving sheets differ, but the scale cannot be verified from what we have. I can't say whether the pale line was deliberate, a safety choice, or a copying error. I recommend that the ferry wait for an independent reading."
+
+A murmur passed through the line. It was not loud, but the people close to her turned toward the master. The child held the wooden animal by its legs. The man opened his fist and looked at the coins, then closed it again.
+
+"Will it be long?" someone asked.
+
+"I don't know," Lysa said.
+
+The master stepped up beside her. "We hold the ferry until we have the reading."
+
+The deckhand looked from him to the rope. The master nodded once. The deckhand lowered the rope from his shoulder and secured it around the cleat. The line between the vessel and the quay drew taut. The ferry remained at the gangplank. The master did not repeat Lysa's recommendation as if it were a command from the records. He told the passengers that he was holding the departure until an independent reading, and he did not name a time. One man turned away from the line and put his coins back in his pocket. The child stayed beside the shelter, watching the crew secure the rope. Nothing in the harbor had changed enough to settle what the chart meant; the choice had changed what would happen next.
+
+No one cheered. A woman looked toward the harbor mouth, then at the paper in Lysa's hand. The man with the coins moved out of the line. The child tucked the wooden animal into the fold of the dark scarf. They would wait, or leave, or come back; Lysa could not make that consequence smaller by calling the chart safe when she did not know.
+
+The keeper stood behind the master, still within reach of the records office. He had said what the pages showed. Now the master had made a choice the pages could not make for him. Lysa felt the attention settle on her signature. It did not turn into certainty. It made the delay visible, and her part in it visible with it.
+
+The master folded the note once and handed it back. "Keep this with your comparison."
+
+"I will."
+
+"Don't add anything the records don't say."
+
+"I won't."
+
+He turned to the waiting passengers and explained that the departure was held for an independent reading. He did not say the chart was false, and he did not say it was safe. The crew moved away from the rope. The master stayed at the gangplank, where he could answer the people who asked how long.
+
+Lysa returned the two dates to separate sleeves. The signed recommendation went between them, not over either one. It did not solve the difference or put a hand to the pale line. It stated what she had asked the records to establish, what they had failed to establish, and what she had advised the master to do with that uncertainty.
+
+The bell rang. The ferry did not move.
+
+Lysa could see the place where the line to the vessel had tightened around the cleat. The waiting passengers could see it too. The master held the decision in his own hands, but the recommendation had her name beneath it. She had wanted the evidence to change the decision, not just describe the papers. Now the first consequence was a crossing delayed in public, with no answer yet for the people who had to wait.
+<!-- auteur:end-chapter id=chapter_06 -->
+
+<!-- auteur:book-separator id=separator_06 revision=1 -->
+---
+<!-- auteur:end-book-separator id=separator_06 -->
+
+<!-- auteur:chapter id=chapter_07 expression_revision=1 -->
+# The outward reckoning - Chapter 7: The Other Border
+
+The key was not where the chart papers were kept.
+
+That distinction had held for six chapters as a line in an index, a reference without an object behind it. Now Lysa stood in the records office with the old register open before her and the keeper reading the number again. The ledger's pages had loosened at the binding. The keeper flattened one edge with a palm while Lysa kept her own hands off the paper.
+
+"This is the number you followed?" the keeper asked.
+
+Lysa turned the index so they could compare it with the register. One entry pointed to the separate box. The older register carried the same number beside a date that did not agree with the index. They had already looked at both dates until their difference stopped being a clue and became a fact about the records: two entries, two dates, no proof of a transfer between them.
+
+"The number matches," she said. "The dates do not."
+
+The keeper traced the entry with a finger held just above the page. "This only says where the box belongs."
+
+"And what was in it?"
+
+"If the register is right, the key. If the key stayed there."
+
+Lysa let the sentence keep its condition. She did not ask the keeper to replace it with a memory. A memory might be useful, but it would not make the blank columns fill themselves. She looked across the table at the narrow index, then down at the second book. Neither named a chart, a recipient, or a checkout. The record did not say who had taken the key or when it had last been handled.
+
+The keeper closed the older register only after Lysa had copied the number onto her own paper. Then they went to the separate storage box. It was kept away from the chart papers, under the same ordinary order that governed other records: a number on one list, a box in another place, a line to follow if the first list did not answer the question.
+
+The keeper checked the number against the index again. Nothing in the notation connected the key with the disputed chart. Nothing said it had been used to set a scale or read a mark. The box held an item bearing the corresponding reference. The keeper lifted it out and set it beside the register rather than on top of it.
+
+Lysa looked at the key without touching it. She wanted the object to settle the difference between the dates. It could not. Its presence now could not tell her when it had left the box, if it had left at all, or what anyone had done with it. The fact that it was available for comparison was narrower than the story she had been trying to make from the records.
+
+"The box record has no checkout?" she asked.
+
+The keeper searched the same columns. "No name. No chart number. No entry for a loan."
+
+"No recipient?"
+
+"None."
+
+For a moment she waited for a recollection, a name that might arrive as the keeper looked at the small object. None did. The keeper did not offer one. Lysa felt the old pressure to join the two dates to the object, then the object to the pale line, then the line to a choice someone had made. Each step seemed possible when it stood alone. Put together, they made a history the papers did not contain.
+
+She wrote down the register number and the absence beside it. She did not put the key under either date.
+
+"Can it go to the chart room?" she asked.
+
+"It can be compared there."
+
+The keeper gathered the books, leaving the key where it was. Lysa waited until it had been placed beside the chart in a separate wrap. There was no record to show that this was how it had been carried before. This was how it would be carried now, with her watching and with the question still on the table.
+
+The walk to the chart room was short enough that she could keep the differences clear. The index gave a place. The older register gave another date. The box gave a key. The chart gave a pale line. None of them gave a hand between one thing and the next.
+
+She had used those separations before, when a statement seemed to outrun what its source could bear. Now she had to hold them while the first usable object sat near enough to touch. She could ask what the object made possible. She could not make its presence answer how it had arrived in the box, whether it had ever been taken from it, or why the chart's line looked the way it did.
+
+At the door, the keeper asked, "Will this tell you which date is right?"
+
+"No," Lysa said. "It may tell us what the line can be read against."
+
+The keeper nodded once. It was not agreement with a theory. It was permission to carry the question into a room where someone else could test it.
+
+The chart room had been prepared for a comparison. The disputed sheet lay flat. Lysa set the wrapped key down beside it and waited for the survey clerk. The clerk had not been part of the earlier readings. Lysa had made a point of not carrying the competing explanations into the room before the test began. A conclusion could be influenced by the question that introduced it; she wanted the clerk to see the objects and the visible marks first.
+
+The clerk entered, looked at the sheet, and asked where to begin.
+
+"With what the scale key can establish," Lysa said. "You have not heard the earlier readings. I want you to tell me what can be aligned, and where the comparison stops."
+
+The clerk looked from Lysa to the chart. "Which line?"
+
+Lysa pointed to the pale stroke without describing its history. "That one."
+
+She placed the separate references where the clerk could reach them and stepped back. She did not name the dates. She did not say that the key had been stored apart, or that a missing checkout troubled her. The clerk was being asked for a bounded reading, not a verdict about the paper trail.
+
+For a while there was only the movement of the overlay and the low scrape as the chart was shifted. The clerk tried the pale line against one border, then another. Each time the reference changed, the comparison changed with it. The same stroke could be aligned in two positions, depending on which border was taken as the starting point.
+
+Lysa watched the clerk return to the first position and repeat the movement. The second time did not make the first one disappear. The line still offered both alignments. The clerk checked whether the overlay could be moved without changing the relation among its marks. It could. The chart itself held no surviving note that selected a border for this reading.
+
+"Do you have a note that says which edge was intended?" the clerk asked.
+
+"Not with this sheet."
+
+"And no reference on the key that resolves it?"
+
+Lysa looked at the papers again. "No."
+
+The clerk held the overlay in place, considering. "Then I can say it fits either reference. I cannot choose between them from this comparison."
+
+The sentence landed with none of the relief she had imagined. She had wanted the key to narrow the possible meaning of the line until one explanation stood apart. Instead it narrowed the range in one direction and left the essential question open. A different comparison might still be possible. Another record might still exist. But this one did not transform the old entries into a chain of custody or attach an intention to the mark.
+
+The clerk began a note on a separate sheet. Lysa watched the wording take shape: the pale line could be aligned using either of two chart borders as a reference; the comparison did not select which reference had been intended. The note named what had been tested and what remained unknown. It did not describe a direction as established. It did not describe the key as proof of use.
+
+"Would you put the possible readings in the note?" Lysa asked.
+
+The clerk looked up. "The readings you brought?"
+
+"I will give them to you after you finish yours. I want your observation separate from them."
+
+"Then the note should say only what I saw."
+
+"Yes."
+
+When the clerk had finished, Lysa read the words once through. The record was spare. It made no claim about who had drawn the pale line, whether anyone had changed it, whether the mark reflected a decision made to protect a crossing, or whether a mistaken record had carried the wrong reference forward. Those were still readings that might fit the paper. The comparison had neither confirmed nor removed them.
+
+The clerk handed her the sheet. Lysa placed it with her other notes, not over the chart and not inside the register. For once, another person's lack of a conclusion was the result she needed. It showed that the uncertainty had survived a test whose terms she could describe. She would not have to ask the master to trust a certainty that the evidence did not provide.
+
+She asked the clerk to read the note aloud. Not because she expected to find a different answer in the sound of it, but because each sentence had to survive without the room around it. The clerk read that the stroke aligned with either border. Then the clerk read that the comparison did not identify which border had been intended. The words did not claim that both readings were equally likely. They did not claim that either one had been used before. Lysa heard no hidden conclusion in them, only the edges of the test.
+
+"If someone takes this note elsewhere," she said, "will it still be clear what you compared?"
+
+The clerk set the sheet beside the chart and pointed to the two borders. "It needs the chart and the key. Alone, it records the result but not the arrangement."
+
+"Then write which items were present."
+
+The clerk added a line naming the chart and the separate scale key as the materials compared. Lysa watched the description stop there. No mark on the chart was altered to make it easier to read; no note was added to the original sheet that could later be mistaken for an older annotation. The separate record would carry the comparison without pretending to be part of the evidence that preceded it.
+
+When the clerk finished, Lysa returned the key to its wrap and checked that the note traveled with her own papers. The chart stayed in the room. The key would go back to its box after the work. The note could go with the master as the result of the test. This separation would not solve the missing checkout, but it would keep a fresh comparison from sliding backward into an earlier record.
+
+Outside the chart room, a bell sounded from the harbor. It marked time without resolving anything. The ferry's departure window would close soon. Lysa carried the note with the chart and key, keeping their references distinct as she went back toward the gangplank.
+
+The master was waiting where the passengers could hear him. The woman in the dark scarf stood near the shed with her child. The child still held the small wooden animal. The few people who had stayed for the delayed crossing had rearranged themselves around the wait: a bag set down, a shoulder turned against the wind, a gaze kept on the ferry. None of that told Lysa what they had paid to be there. It told her only that the crossing had already taken part of the evening from them.
+
+The master came toward her. "Does the comparison clear the chart?"
+
+Lysa could hear the question behind the question. He had asked for a result before the window closed. He needed something he could act on, and she had brought him a limit.
+
+"No," she said. "The line can be aligned to either of two borders. There is no note showing which reference was intended."
+
+"Can you say which reading is right?"
+
+"Not from this comparison."
+
+The master looked toward the ferry. No one had moved to cast off. The rope was still held. The departure window was nearly gone, and there was no other comparison waiting to be made before it closed. He looked back at the note.
+
+"What does the key prove?"
+
+"That it is here, and that the clerk could compare the line against it. The records do not show who checked it out or which chart it was assigned to. The two dates remain in conflict."
+
+He studied her face. "And the chart?"
+
+"I cannot call it safe. I cannot call it dangerous. I cannot say it was altered."
+
+The master did not answer immediately. Lysa felt the temptation to soften the cost by making the uncertainty sound like a hidden warning. That might have made the hold easier to defend. It also would have made the chart carry a fact she could not establish. She would not hand him a stronger phrase and leave him to bear its consequences as though it had come from the paper.
+
+"The comparison did not give us a direction we can use as settled," she said. "It tells us what the line can fit. It does not tell us why it is there."
+
+The woman in the dark scarf stepped closer, her child a half-step behind. "Is there a way to know tonight?"
+
+Lysa looked at the note. The clerk had recorded the limits. The keeper had shown the blank columns. The two dates had not moved nearer to one another just because the key was no longer missing from the box. "Not with what we have here," she said.
+
+The woman glanced at the ferry, then at the master. She did not ask Lysa to call it safe or unsafe. Perhaps she knew that either word would be asked to carry more than the papers could give. The child leaned against her coat and turned the wooden animal once in a small hand.
+
+The master turned toward the people gathered behind him. The woman in the scarf lifted her eyes from the child. Lysa could not tell what the woman expected. A departure, perhaps, or a reason that made the waiting feel necessary. The same answer would not meet both needs.
+
+"If we move it to the inner berth?" the master asked.
+
+"The ferry stays held until another decision."
+
+"And the crossing tonight?"
+
+The bell passed. There was no new evidence between its first note and its last. The posted window closed without a verdict from the chart.
+
+"The evening crossing is lost," the master said.
+
+He gave the order to move the ferry to its inner berth for the next tide. The instruction traveled along the deck without urgency. A rope was taken in. The ferry shifted from the place where it had been waiting to the place where it would remain. No one called the movement proof of danger. No one called it proof that the hold had been unnecessary.
+
+The woman in the dark scarf held the child's hand as they stepped back from the gangplank. The child looked at the ferry, then at the grown people speaking around it. The wooden animal had turned once in the child's palm and stopped.
+
+The master opened the record book. "What do I write?"
+
+"That the comparison was inconclusive," Lysa said. "That the chart remains unverified."
+
+He waited.
+
+"And that the evening crossing was lost while the ferry was held."
+
+The master wrote it. He did not write that a dangerous mark had kept the boat in harbor. He did not write that a mistaken record had cost the passengers their crossing. He did not write that someone had altered the chart. The entry had room for what happened and no authority to explain why the pale line was there.
+
+Lysa read the sentence after he turned the book toward her. The language made the cost visible. It did not make the cost proof of the cause. She could have asked him to record that the comparison had failed, but it had not failed. It had shown two possible alignments and stopped there. Calling that nothing would be another kind of distortion.
+
+The clerk's note remained in Lysa's hand. She had the key, the two dates, the missing checkout, the pale line, and now a separate record of the comparison. The pieces were closer than they had been when the chapter of her search began. Their closeness did not bridge the gaps among them.
+
+The master closed the record book. "We will look again at the next tide."
+
+Lysa nodded. She could not promise that another look would answer the question. She could promise to keep the record of what this look had shown.
+
+At the edge of the gangplank, the passengers were already turning away. The woman and child moved toward the harbor road. The master stayed beside the ferry, one hand on the closed book. The clerk took the overlay back to the chart room. The keeper would return the key to its separate box when the comparison was done.
+
+Each person carried away a different part of the evening. The records would retain the dates. The note would retain the two borders. The master's entry would retain the crossing that did not happen. None would say which hand had made the line, or what choice it represented.
+
+Lysa looked once at the chart before it was carried inside. The pale mark remained where it had been. With one border as a reference it could be read one way; with the other, another. The line had not changed. She had learned where the reading divided, and the ferry had paid for the time it took her to say so.
+<!-- auteur:end-chapter id=chapter_07 -->
+
+<!-- auteur:book-separator id=separator_07 revision=1 -->
+---
+<!-- auteur:end-book-separator id=separator_07 -->
+
+<!-- auteur:chapter id=chapter_08 expression_revision=2 -->
+# The outward reckoning — Chapter 8: Two Borders
+
+The chart room smelled of damp wool and the dry dust that lifted from old paper whenever it was moved. Lysa set the wrapped scale key beside the two sheets and waited for the survey clerk to clear a space between them. The earlier sheet had a crease near one corner. The later copy lay flatter, its edges squared by a different hand. Both carried the pale line.
+
+The clerk did not reach for either page. “Which one do you want me to read first?”
+
+“Whichever is easier to place,” Lysa said. “I need the same comparison made on both.”
+
+“And what are we trying to establish?”
+
+“That the line is there, and what it can be aligned against.” She heard how little the answer offered. “The older records give two dates for the key. They don’t say which border was used when either sheet was read. I’d like the comparison to stay separate from that.”
+
+The clerk looked at the wrapped key, then at her. “You’ve already tried a reading?”
+
+“Yesterday. We found two possible borders on one sheet. Today we’re checking both sheets with the same reference.”
+
+Lysa had said no more than the sequence required. The clerk had not been at the earlier comparison; she did not want to give them a conclusion to confirm. She loosened the cloth herself and set the key on the clear end of the table. The keeper had checked its number against the index before they brought it out. The number said where the box belonged. It did not say when the key had last been handled, whether it had been taken from the box, or what chart it had touched.
+
+The clerk brought the earlier sheet forward. One finger held the corner away from the table’s worn edge while the other hand placed the key near the mark. For a moment the two objects sat together with nothing between them. Then the clerk shifted the key until its markings met the line. The pale stroke could be read from the first border.
+
+“Hold there,” Lysa said. “I want the position on my notes, not on the chart.”
+
+The clerk moved the key clear. They made a small pencil diagram on a separate sheet, marking the edge and the point where the line met the reference. Lysa put the sheet beside the chart, with room between them. The old page remained untouched except for the clerk’s careful hands.
+
+They tried the other border. The key slid a short distance; the marks settled into place. The line met the reference there too. The clerk looked for a note along the margin, then turned the sheet just enough to see whether a faint mark had been hidden by the angle. There was nothing that selected one edge. The clerk returned the page to its first position and repeated both alignments.
+
+“Does the second one change it?” Lysa asked.
+
+“It confirms the same two fits. The line isn’t missing from this sheet.” The clerk lifted the key. “But it doesn’t tell me which edge the person reading it used.”
+
+“Can you tell if one fit is better?”
+
+“Not from this arrangement. If I choose an edge first, I can place the line against it. If I begin with the other edge, I can place it there too.”
+
+Lysa looked down at the pencil diagram. The pair of marks on her note sat one above the other. They did not converge just because they had come from the same comparison. The clerk had not said that either alignment was more likely. It was possible the sheet had been made with one border in mind; it was possible the original reader had taken the other. The chart did not say. The key did not say. The two old dates said less about the line than Lysa had wanted them to.
+
+“Let’s use the copy,” she said.
+
+The clerk lifted the later sheet by its edges and put it in the same place. They kept the key in the same orientation at first. One border could be used as a reference; the line met it at the angle the clerk had recorded. When they turned to the second border, the line met that one too. They repeated the test. The visible stroke remained. Neither alignment disappeared when the key was lifted and placed again.
+
+The clerk drew a second pair of marks on the separate note. “The copy agrees in this much.”
+
+“In what much?”
+
+“The line is present on both sheets, and both sheets can be read against either of these borders. The comparison does not choose one.”
+
+Lysa leaned over the table. She could see the similarity between the lines more plainly now that they were side by side. It did not make the papers into a sequence. The resemblance might have traveled with the copy; it might have been carried from an earlier reading; it might have arisen because the same person or the same convention had shaped both. The sheets could establish their visible marks and their possible alignments. They could not show who had drawn the first, who had copied the second, or which edge had been intended.
+
+“Write the result as you observed it,” she said. “Name both sheets and the key. Then say where the comparison stops.”
+
+The clerk began a note on a separate leaf. The first sentence named the earlier sheet and later copy. The second recorded that the pale line was visible on each. The third said that, using the scale key, each line aligned against either of the two borders. The final sentence made no choice between them.
+
+Lysa read it once without speaking. It was narrower than the thought she had brought into the room and more useful for being narrow. The clerk had not named a cause, an author, or an assignment. They had not said the key was used before it was recovered. They had not connected a date in one book to a mark on one page.
+
+“Should I say the sheets agree?” the clerk asked.
+
+“Only about what we compared. If you say they agree without naming the line and the two borders, it may sound as if they agree about the whole reading.”
+
+The clerk crossed out two words and replaced them. “The line and its alignments agree.”
+
+“That’s what we observed.”
+
+They read the new sentence aloud. It kept the result with the objects that could support it. When the clerk finished, Lysa asked them to note that the comparison had taken place today. The time mattered because a later reader should not mistake this observation for an entry from the older record or an annotation made when either chart was copied.
+
+The clerk added the date and the names of the materials. Lysa watched the new line take its place beneath the description. A present comparison joined the two sheets to the key for one afternoon. It did not reach backward into the empty columns in the register.
+
+They wrapped the key again. The clerk returned the earlier sheet and later copy to their sleeves, leaving the pencil note outside both. Lysa checked the page numbers before they left. The sheet, the copy, the key, and the clerk’s note could travel together for the next conversation, provided each remained marked as what it was.
+
+At the door, the clerk asked, “Is this enough to settle the border?”
+
+“No.”
+
+“Does it narrow anything?”
+
+“It narrows what the comparison can say.”
+
+The clerk glanced at the separate note. “That may be the same thing as settling what we know.”
+
+“Maybe. It doesn’t settle what happened.”
+
+The clerk closed the folder around the note. Lysa carried the chart sleeves; the clerk kept the key. They went to the records office without laying one source over another.
+
+The keeper had placed the index and the older register on the table. Their dates remained open to the entries they had already examined. The no-checkout columns were visible on the right-hand page, all the more conspicuous because they contained no name or chart number. Lysa put the clerk’s new note beside the books, leaving a finger’s width of wood between each source.
+
+The keeper looked at the note first. “Is that the reading?”
+
+“It’s the comparison,” Lysa said. “The reading still has two possible borders.”
+
+The keeper sat and read the clerk’s words. “And it was made today.”
+
+“Yes.”
+
+“Does it belong in this register?”
+
+“Not as if it had been here when the key was stored.”
+
+The keeper touched the edge of the paper, not the ink. “We can file it with the current comparison record. The old entries can be cross-referenced by number.”
+
+“Can the cross-reference say what the number connects?”
+
+“It connects the index entry to the box reference.”
+
+“Not the key to either sheet?”
+
+“Not in these books.”
+
+Lysa let the keeper place the note in the current comparison folder. She watched the new record go in behind a tab marked with the day, not under either of the two older dates. On the index she wrote a reference to the folder. On the folder’s label she wrote the number shared by the box record and the index. She did not write that the key had once belonged to either chart.
+
+The keeper opened the older register again and compared the date with the index. “We could call this a new entry in the trail.”
+
+“What would that mean?”
+
+“That someone can follow the reference from here to the box, then from the box to today’s comparison.”
+
+“Then record that sequence.”
+
+“Should we say the key was recovered from the box?”
+
+“It was there when we opened it today. That’s what we can say.”
+
+The keeper considered the wording before writing. “Found in the numbered box during today’s comparison.”
+
+“Add that the two earlier dates remain as entered. Neither has been reconciled.”
+
+The keeper added the sentence in the margin of the current record, where it could not be mistaken for an amendment to either source. Lysa made a second copy for the comparison folder. Each entry pointed to the other; neither replaced the books from which they had started.
+
+There was a temptation in any new record to make it sound like a bridge. A line in the index led to a box. A key in that box could be placed beside two charts. The comparison now linked those charts to two possible borders. The chain was longer than it had been yesterday, but it still had breaks where no person, date, or act connected one part to the next.
+
+The keeper held the pen over the blank checkout field. “There’s no loan entry to copy.”
+
+“Leave it blank.”
+
+“Would it help to write ‘none’?”
+
+“Only if the form means no loan was made. We don’t know that. It means no loan is recorded here.”
+
+The keeper lowered the pen. They put a small marker in the index beside the no-checkout line, directing a future reader to the note about the record’s limits. Lysa checked that neither the clerk’s observation nor the keeper’s entry described the key’s earlier path as a fact. The new papers told what they had done with it now.
+
+When they finished, the keeper closed the two books and returned them to their shelf. The comparison note stayed in its dated folder. Lysa took a copy. The master would need a report before the departure window, and she wanted the words in front of her rather than a compressed summary that might sound more certain by the time it reached the gangplank.
+
+The harbor had moved through the afternoon while they worked. Wind pressed against the outer wall and pushed a scatter of pale grit along the stones. At the inner berth the ferry waited with its rope tied short. The master stood beside the gangplank with his record book under one arm. A few passengers had come back for the next window. The woman in the dark scarf held her child close against the wind; the wooden animal was tucked into the child’s fist. Farther down the quay, a man kept shifting a small case from one hand to the other.
+
+The clerk joined Lysa at the foot of the gangplank. The master looked first at the note, then at them.
+
+“Did the comparison give us one border?” he asked.
+
+“No,” Lysa said. “The line is visible on both sheets. The scale key aligns it against either of two borders on each. The clerk couldn’t select which was intended.”
+
+“Did the second sheet make the first reading more likely?”
+
+“Not from this test. They show the same two possible references.”
+
+He waited. Lysa had brought the note, the two sheets, and the key. She could have said that the repeated line made an earlier mark more likely to have traveled into the copy. She could have made the matching alignments sound like a pattern that pointed toward one hand or one decision. But the comparison had shown what could be seen, not how it came to be there.
+
+The master opened his book. “And the dates?”
+
+“The two records still disagree. The keeper has filed today’s comparison separately and cross-referenced the box number. The blank checkout field remains blank because no checkout is recorded. That doesn’t tell us whether the key was ever taken out before today.”
+
+“Does it connect the key to the chart?”
+
+“It connects the key to this comparison. The older books do not name either sheet.”
+
+The master looked across the harbor to where the next tide met the wall. A deckhand was holding the rope, his shoulders turned against the gusts. No one was waiting for a new answer to arrive between one breath and the next. The departure window would close soon. The clerk’s note did not change with the wind.
+
+“Is there anything in the comparison that tells us whether the chart is safe?”
+
+“No.”
+
+“Dangerous?”
+
+“No.”
+
+“Altered?”
+
+“No.”
+
+The master ran his thumb along the record book’s worn cover. “Then I still have the same choice.”
+
+“You have the comparison,” Lysa said. “The sailing decision is yours.”
+
+He looked toward the passengers. The woman had moved nearer the shelter. The child’s fist opened and closed around the small toy. The man with the case had stopped shifting it. Lysa could not tell what any of them expected the master to do. The comparison had not made the delay less costly, and its limits did not make the ferry any easier to send.
+
+“If we wait another tide,” he said, “that will be another crossing gone.”
+
+“Yes.”
+
+“And if I send it, the note doesn’t tell me which border to trust.”
+
+“No.”
+
+He did not ask her to turn either answer into advice. She kept the note steady in her hand while he read it. The clerk stood close enough to answer for the comparison if he asked, but did not add a sentence to Lysa’s account. Their work was now in the book in front of him, and the choice of what the ferry did remained his.
+
+The departure bell sounded. A few passengers straightened as if the sound had called them forward. The deckhand’s hand tightened on the rope, then held. The master did not raise his voice. He read the note once more, stopped at the line naming the two borders, and closed the book.
+
+“Keep her at the inner berth,” he said. “We’ll make no departure on this reading.”
+
+The deckhand nodded and began taking in the rope. The master turned toward the people gathered by the shelter. He told them the window had passed and the ferry would remain held for the next tide. He called no chart safe or dangerous. He gave no account of who might have marked the sheet or why. His words carried across the quay without borrowing certainty from the pages.
+
+The man with the case looked down at it. “I’ll have to go back by the road,” he said to no one in particular. Then he turned inland, his pace quicker than before. The woman in the scarf drew the child closer and started toward the harbor road more slowly. She did not ask Lysa to reconsider the comparison. The toy’s painted edge had rubbed off at one corner, leaving bare wood beneath the child’s thumb.
+
+The ferry shifted under the line as the crew drew it nearer the berth. No one called the movement a rescue. No one called the delay a mistake. It was the decision the master had made with the comparison he had, and it cost the people at the quay a crossing they had come to take.
+
+He opened the record book again. “How do I put this down?”
+
+“Say what the clerk observed,” Lysa said. “That both sheets show the line, that either border can be used as a reference, and that the comparison doesn’t select one.”
+
+“And the crossing?”
+
+“That the departure window passed while the ferry remained held.”
+
+The master made the entry in his own words. He wrote the observation, the limit, and the decision. Beneath it he noted that another crossing had been lost. There was no line that said the choice was forced by danger. There was no line that said the choice was made without reason. The record showed the decision and what followed it.
+
+When he turned the book toward Lysa, she read the entry. He had not copied the clerk’s sentence exactly, but he had kept the edges of it. The two possible borders remained possible. The ferry had remained in the inner berth. Another crossing had gone. None of those facts proved which explanation had been true before the comparison began.
+
+The master closed the book. “I’ll keep this entry with the other one.”
+
+“Then the cost stays visible beside the evidence.”
+
+“It should.”
+
+The clerk took the comparison note back to the chart room to file with the materials list. Lysa watched them leave with the key wrapped separately from the chart sleeves. The keeper would return it to its box after the record had been checked. The master stood by the ferry, his book closed under his hand. The passengers who had stayed for the window were already moving away.
+
+Lysa gathered the copies. The pair of old dates still occupied their separate lines. The blank checkout field remained blank. The new comparison had given them a present observation: the pale line was on both sheets and could be aligned to either border. Nothing in it reached past that. The master’s book held the new cost of the delay, not a reason hidden inside the mark.
+
+For the first time since the key came out of its box, Lysa could describe precisely what it had helped them learn. She had wanted the comparison to settle which border governed the reading. Instead it had shown that the unresolved choice survived contact with both sheets and the same key. That was a smaller answer than the harbor wanted, but it could be carried without changing shape from one record to the next.
+
+The ferry remained at the inner berth as the tide turned against the posts. Lysa folded the clerk’s copy along its existing crease and placed it between the two date references in her notebook, leaving the pages unmarked. She would take the note back to the chart room in the morning. The two sheets would still be there, the line would still fit either border, and the crossing entered in the master’s book would remain a consequence of the decision made tonight.
+<!-- auteur:end-chapter id=chapter_08 -->
+
+<!-- auteur:book-separator id=separator_08 revision=1 -->
+---
+<!-- auteur:end-book-separator id=separator_08 -->
+
+<!-- auteur:chapter id=chapter_09 expression_revision=1 -->
+# The outward reckoning - Chapter 9: The Order Sleeve
+
+The next morning, Lysa carried the clerk's comparison note to the records office folded between two blank leaves. The ferry remained at the inner berth. From the quay, its line ran taut from the post to the bow, then dipped with the slow movement of the tide. She could see it when she passed the window, a dark mark against the brighter water.
+
+The keeper was already at the long table. He had opened the index and set the older register beside it, but the comparison note lay apart from both. Lysa stopped short of the table's edge.
+
+"The later sheet has a catalog mark," she said. "Can we follow it without putting the sheet into either of these records?"
+
+The keeper turned the index so she could see the column. "If the mark is carried here, I can trace where it points. The sheet itself need not leave its sleeve."
+
+He ran a finger down a list of numbers and paused at the later sheet's mark. The index did not point to the scale key's box, nor to the comparison folder made yesterday. It pointed to another book with a narrow spine and a label rubbed smooth where it had been lifted from the shelf.
+
+The keeper brought it to the table. Its pages were ruled for requests, not measurements. The paper was thinner than the register's, and the ink had faded into brown threads where the nib had pressed too lightly. He found the mark and held the page flat with the edge of a brass weight.
+
+"A copy order," he said.
+
+Lysa leaned over without touching the page. The entry had a date and a short line describing a commissioned copy. The field for the copyist was blank. The field for the border instruction was blank too. A second mark in the margin referred to a retained order sleeve kept separately from the register.
+
+"Does this say the copy was made from the earlier sheet?" she asked.
+
+"It says there was an order for a copy under this mark. The sleeve may say more. This entry does not." He tapped the blank fields with the end of his pen, not the point. "I cannot turn an empty space into a name or an instruction."
+
+"It also does not say that nobody chose a border."
+
+"No. It says I have no border instruction recorded here."
+
+The distinction sat between them with the open page. The order gave the later sheet another place in the trail, but not the hand that had made it or the instruction that had guided that hand. It could be the point where the pale line entered the copy. It could be a record of a copy made from a sheet already carrying the line. It could mark a practical choice once treated as ordinary and therefore left unstated. None of those possibilities appeared in the ink.
+
+Lysa unfolded the comparison note and placed it beside the register, leaving room between them. The note named the two sheets, the scale key, and the two borders that could be used as references. The order entry named a commission. They did not name one another. The mark was the only bridge between the register and the later sheet, and it did not describe what passed across it.
+
+The keeper moved the brass weight a little farther from the writing. The register had room for names and instructions, and that room had been left unused. Lysa knew how easily an empty field could acquire a meaning once people began to need one. If it meant nobody had chosen a border, the copy would look less deliberate. If it meant somebody had chosen one and the clerk failed to enter it, the same blank would look like concealment. The paper would support neither sentence.
+
+"Would the sleeve give us the order itself?" she asked.
+
+"It may. The register points to it."
+
+"And if it doesn't?"
+
+"Then we will know what the sleeve contains. We won't know why the other fields are empty."
+
+She let the keeper turn the page back to its first entry. The dates in the older books had not become less important, but she would not let them pull this one into their disagreement before she knew what it recorded.
+
+"Can you add a cross-reference from the order entry to the retained sleeve?" she asked. "Keep it in this book. The old key dates should stay where they are."
+
+The keeper drew the ledger toward him. "I can note that the separate sleeve is the next reference. I should not amend either of the older dates."
+
+"And the comparison?"
+
+"That stays in its dated folder. We can point to it without making it part of the old record."
+
+He wrote a short reference in the copy register. The pen moved slowly where the paper had softened near its binding. He gave the order sleeve's storage mark, then dated the new cross-reference as a present entry. Lysa read the words before he blotted them. It did not claim that the sleeve had been read, only that the reference led to it.
+
+"Where is it kept?" she asked.
+
+"In the retained orders cabinet. The mark is enough to request it." The keeper closed the register halfway, then reopened it to check the number. "I can locate the sleeve, but I have not brought it here."
+
+"Please find it before the next departure decision."
+
+He looked out through the window. A gull went past low over the quay, its wings tilting once in the crosswind. "I will look now."
+
+Lysa took no copy of the register page. The keeper had entered the reference, and she could return to the same mark with him beside her. She folded the comparison note back between the blank leaves, not because it needed protection from the register but because it was easier to carry as a separate thing. The new record had narrowed where to look. It had not changed what the sheets showed.
+
+The chart room was cool when she entered. The survey clerk had cleared a square of table, leaving the sleeves at one side and the scale key wrapped in its cloth at the other. Lysa set the comparison note between them.
+
+"The keeper found a copy-order entry," she said. "It has the mark for the later sheet and a separate sleeve reference. The copyist and border fields are blank."
+
+The clerk looked first at the note, then at the later sheet's sleeve. "Are we making another reading?"
+
+"No. We have the reading from yesterday. I want the order reference kept beside the sheets without turning it into an explanation of them."
+
+The clerk nodded. They lifted the later sleeve by its edges and read the catalog mark from the label. Lysa held the copy register open to the corresponding entry. They compared the reference and the mark, then compared each with the earlier sheet's own label. The earlier sheet had a different route through the index. The two paths came together only at the place where the copy order named the later one.
+
+"So the later sheet was commissioned under this mark," the clerk said. "It doesn't tell us what was on the sheet they copied."
+
+"Or what the order asked them to carry forward."
+
+"Or which border to use."
+
+The clerk did not unwrap the scale key. There was no reason to repeat yesterday's alignments. Lysa watched them turn the sleeves so the labels could be read together. The pale line itself remained hidden, but it had not needed another touch for the difference between the records to show. One mark led to the earlier sheet. Another led to a copy commission. The commission linked the later sheet to an order, not to a specific source or hand.
+
+The clerk read the copy entry again. "If the border field is blank, whoever copied it may still have used one."
+
+"Yes."
+
+"The blank only tells us what the register didn't record."
+
+"The same as the blank checkout field. It isn't a loan denial."
+
+The clerk looked at her. "And it isn't proof that the line was changed."
+
+"No."
+
+Lysa moved the comparison note a finger's width away from the register page. The note recorded what happened when the clerk placed the key against each sheet. The register recorded that a copy had been ordered. They could cross-reference the two so a future reader would know which inquiry followed the other, but the link could not make them one observation.
+
+The keeper returned with his hands empty. He stood at the door while they finished, as though the sleeves on the table required more room than before.
+
+"I found the order sleeve in the cabinet," he said. "The mark matches the register. I have not opened it."
+
+Lysa looked at the register. "Does its outside say what it contains?"
+
+"Only the reference. It was retained separately. I can bring it to the records table, or we can request it there with the source register open." He glanced toward the harbor clock. "The current departure window will begin before I can bring the cabinet book as well."
+
+"Then don't bring it by itself. Keep the reference with it. I want the sleeve read against the entry that points to it."
+
+The keeper said he would bring both before the next window. He marked the request in his notes and left for the cabinet again. Lysa remained with the clerk, the two chart sleeves, and the order entry. Nothing on the table was hidden from them. The missing information was not a physical stain they could find by turning the page toward the light. It was a question of what the order had asked for, and whether the retained sleeve could say more than its register.
+
+The clerk slid the earlier sheet's sleeve into line with the later one. "If the sleeve has no instruction, we will know that too."
+
+"We will know it has no instruction in that sleeve," Lysa said. "We won't know that no instruction was ever given."
+
+"There's always another space beyond the one we can see."
+
+"There is. We have to be exact about the space we have seen."
+
+The clerk placed the order entry beneath the comparison note, then changed their mind and set it back apart. Lysa saw the adjustment and did not comment. The papers could be carried together without being stacked as if one explained the next. They left the chart room with the request still open and the order sleeve still in its cabinet.
+
+"If the copy order was made after the earlier sheet, it still doesn't tell us whether the line was part of the source," the clerk said.
+
+"No."
+
+"And if the copy is dated, it tells us when the order was entered, not when the hand met the paper."
+
+"That is what we have so far."
+
+The clerk touched the sleeve's label, then withdrew a hand before it crossed the table's clear space. The two sheets had been handled with the same care yesterday. Today the record of a commission sat beside them, but it had not brought the person who made the copy into the room. Lysa imagined the question reaching the master as a cleaner answer than it was: a copy had been ordered, therefore the line belonged to the copyist; a blank field, therefore the order had been improper. Either claim would move faster than the evidence.
+
+"When you write the request," she said, "ask for the sleeve by its mark. Do not ask for the person responsible. The record may not name one."
+
+The clerk nodded and wrote the reference on a fresh slip. Its wording asked for the retained order sleeve and made no claim about what should be inside. The slip had its own date, separate from the copy register and from the comparison note.
+
+At the quay, the master stood at the gangplank with his record book tucked beneath one arm. A deckhand held the line from the ferry to the post. The wind had eased, but the water along the inner berth moved in small uneven bands against the hull. It was the departure window. The master saw the register reference in Lysa's hand and made room beside the book.
+
+"Does the new entry change your recommendation?" he asked.
+
+Lysa kept the papers closed. "It confirms that a copy was commissioned under the mark on the later sheet. The entry doesn't name the copyist or the border instruction. It doesn't tell us whether the line was already on the source, whether someone made a choice that they considered necessary, or whether the copy introduced a mistake."
+
+"Does it tell you the chart is safer than it was yesterday?"
+
+"No."
+
+"Less safe?"
+
+"No."
+
+He looked toward the ferry's bow, where the rope lifted and settled with the water. "Then the order changes the trail, but not what I can do with the chart."
+
+"That's what I can say."
+
+The master opened his record book. He had left the last entry visible, the one that placed the comparison and the lost crossing on the same page. The paper had a worn crease where he had folded the book around his hand. He read the lines without looking up.
+
+"If I hold this window, we lose another crossing," he said.
+
+"Yes."
+
+"If I sail, the order doesn't tell me which border to use."
+
+"No."
+
+He closed the book and faced the open harbor. The ferry sat ready at the inner berth, her deck empty and her line still secured. Lysa could see the master measuring the interval between the present tide and the next one, not as a mark on the chart but as time he could give the people who needed to cross. He did not turn that calculation toward her as a demand for a verdict.
+
+"I will hold her through this window," he said. "The next departure window is the last one I can hold without new evidence that changes the decision."
+
+Lysa felt the sentence settle where the other records could not. It did not resolve what had happened to the chart. It made the time remaining concrete. The copy order had brought them closer to a source, but the sleeve was still in the cabinet, unread. The next window would arrive whether its contents helped or not.
+
+The master rested one hand on the closed book. The ferry could remain where it was; the line was secure, the crew had not been sent to the outer berth, and no passenger stood waiting at the rope. The choice still had a shape beyond the harbor wall. It meant another interval of waiting for anyone who would come to the quay tomorrow. He was not asking Lysa to turn that cost into certainty. He was asking whether the new record had given him a different basis for choosing.
+
+"I can't tell you the order was harmless," she said. "I can't tell you it was a warning. The register doesn't carry either meaning."
+
+"And the key?"
+
+"Yesterday's comparison remains the same. The line fits either border."
+
+The master looked toward the harbor mouth again. His decision would not become a finding about the chart simply because he had to make it. Lysa had seen him write the lost crossing beside the evidence. Now she watched him set a limit on how long he could keep adding the same cost without a new reason.
+
+"I will inspect it with the keeper and the clerk," she said. "I will tell you what it establishes and where it stops."
+
+"That is not a recommendation to sail."
+
+"No."
+
+"Or to hold."
+
+"No. The decision is yours."
+
+He nodded once. The choice stayed where it belonged, in the master's book and his hands. He opened it again and wrote that the current window had passed while the ferry remained held. Beneath that, he recorded that the copy-order entry had been examined, that it confirmed a commission, and that it did not identify a copyist or border instruction. He left room after the sentence, then added that the retained sleeve had been requested for the next review.
+
+Lysa watched the ink settle into the page. The record did not say the chart was safe, or dangerous, or altered. It did not say the blank fields proved that no one had chosen a border. The master was writing only what he had decided and what the order book contained so far.
+
+The deckhand eased the line as the ferry shifted toward the berth. The sound of it moving over the post was brief and low. Beyond the wall, the tide went on toward the harbor mouth. No passengers waited at the gangplank now. The people who had come for the last window had already learned that the ferry would not cross today, and the master did not call them back with a promise of what the next record might show.
+
+He closed the book. "Bring the sleeve to me before the next window."
+
+"I will."
+
+"If it doesn't change the evidence, I will make the decision with what we have."
+
+Lysa looked at the note between the blank leaves, then at the master. "Then the record should say that too."
+
+"It will."
+
+The clerk waited at the quay's edge with the chart sleeves held flat against the wind. Lysa joined them. They walked back toward the records office, where the order sleeve would be read beside the entry that named it. Behind them, the ferry stayed inside the harbor, not because the papers had chosen for the master, but because he had chosen to wait through one more window. The next choice would come with the next tide, and the blank fields would still be blank unless another record could give them meaning.
+<!-- auteur:end-chapter id=chapter_09 -->
+
+<!-- auteur:book-separator id=separator_09 revision=1 -->
+---
+<!-- auteur:end-book-separator id=separator_09 -->
+
+<!-- auteur:chapter id=chapter_10 expression_revision=1 -->
+# The outward reckoning - Chapter 10: The Source Slip
+
+The next morning, Lysa returned to the records office before the keeper had brought the copy register to the long table. The room held the cool of the night in its stone walls. A narrow bar of light crossed the table where the window faced the quay, stopping short of the index and the brass weight. Beyond the glass, the ferry remained at the inner berth. Its line made a dark angle from the post to the bow, then slackened and drew taut with the tide.
+
+The keeper had placed the order sleeve beside the register entry that referred to it. The sleeve was a plain folded cover, kept apart from the chart sheets and the scale-key records. Lysa set the comparison note near it, but not on top of it. The clerk arrived with the catalog index under one arm and stopped when she saw the arrangement.
+
+"The sleeve can stay where it is?" Lysa asked.
+
+"It can," the keeper said. "The reference is in the register. We can read what was kept with the order without making the chart part of this book."
+
+The last time they had stood around the register, a blank field had threatened to grow into a conclusion. Lysa remembered the temptation because it had not been only the keeper's. She had wanted the empty line to say something useful, even if it said only that no one had chosen a border. She had also understood why the keeper would not let her make it speak. The next page in the trail had been named. Now it was open on the table, and its contents would have to be allowed the same limits.
+
+The keeper turned the sleeve so its folded edge faced him. He did not cut it or pull at the paper. He eased the crease back with his fingertips and lifted the flap that had already been folded inward. The clerk watched from the other side, keeping her hands clear of the chart folder. Lysa stood where she could see without leaning over either of them.
+
+Inside lay a narrow return slip, folded once. It had been stored with the sleeve, not pasted into the register. The keeper unfolded it and set a small weight on the corners so the paper would lie flat. A short entry occupied the upper part. Below it, several ruled spaces remained unused.
+
+Lysa first saw the copied catalog mark. She had seen it in the order register and in the index, and she had followed it across the paired chart sheets without finding the point where the pale line had acquired meaning. On the slip, the mark appeared after a printed label for the source. It matched the catalog entry for the earlier chart sheet.
+
+"It names the earlier sheet," she said.
+
+The keeper did not answer at once. He drew the index nearer, turned it to the relevant page, and placed the return slip beside the open line. The clerk came around the table. Her gaze moved from the mark on the slip to the mark in the index, then to the register entry that had led them here.
+
+"The same catalog mark," the clerk said.
+
+She did not call the matching mark a revelation. She checked the heading above the index column, followed the ruled line to the shelf reference, and returned to the entry without the slip. Only then did she point to the same mark in the source field. The order's own catalog mark sat in another column and served another purpose. Lysa had learned how quickly familiar numbers could blur together once a room wanted a single path. The checked line made the source reference legible; it did not make the record complete.
+
+"The source listed for the copy?" Lysa asked.
+
+"That is what the slip says. It is not a note describing the line."
+
+The source space contained the mark. The return space showed that the slip had accompanied the order when the copy was returned. The other ruled spaces did not name a copyist or give a border instruction. There was no name below the entry, no second line that explained who had handled the paper or what the copy was meant to preserve. The slip did not offer a date that would settle the sequence between the older chart and the later one.
+
+Lysa leaned closer, enough to read the catalog mark again, then stopped before her sleeve touched the paper. The number and letter were plain. The blank spaces were plain too. She could feel the old urge to make the two parts add up to more than they did: the source recorded, the maker absent; the copy returned, the instruction absent. They sat together on one small paper, but one did not complete the other.
+
+"Could the listed source have been the earlier sheet without the later copy being made from it?" she asked.
+
+The keeper looked at the clerk rather than answering for her.
+
+"It tells us what the record names as source," the clerk said. "It does not tell us how the work was done. There is no comparison description here, only the catalog mark."
+
+"And it does not say whether the line was present when that sheet was used," Lysa said.
+
+"No," said the clerk. "The slip does not describe the line at all."
+
+The earlier sheet had carried the pale line when they compared it with the later copy. That fact had come from the sheets themselves, seen side by side under the recovered scale key. The slip did not repeat that comparison. It did not say what either chart showed. It did not say that the earlier sheet was examined at the moment of copying, or that the copyist followed every mark on it. It listed a source. The entry could narrow the path by which a copy had been commissioned, but it could not fill the spaces between the listed source and the finished sheet.
+
+The keeper held the lower edge of the slip in place while the clerk checked the index once more. She traced the catalog sequence with the end of a clean ruler, not touching the ink. The mark belonged to the earlier sheet's catalog entry, not to the later copy, the scale-key box, or the comparison folder. Nothing in the index showed a second sheet with a similar mark. The reference was specific enough to distinguish which record the slip named.
+
+"That part is firm," Lysa said.
+
+"The catalog reference is firm," the keeper replied. "The work it describes is not in this room."
+
+She accepted the correction. The distinction was small enough to fit in a sentence and large enough to change what a reader might think the documents proved. If she wrote that the later copy came from the earlier sheet, someone could hear a certainty about handling that the slip did not contain. If she wrote only that the source field named the earlier sheet, the statement would stop at the edge of the record. That edge was narrower than the answer she wanted, but it was not useless.
+
+The clerk turned the comparison note toward them. Its separate lines named the earlier sheet, the later copy, and the scale key. On the sheets, the pale line could still be aligned with either border reference. The note said as much. The return slip joined the later copy's order to a source entry for the earlier sheet, but it did not join the marks into an explanation. None of the papers said who drew the line, what instruction governed it, or whether it was a mistake, a choice, or an alteration.
+
+"If the earlier sheet is listed, does that change the order of our questions?" the clerk asked.
+
+"It changes one of them," Lysa said. "We can now say which sheet the return record points to. We still cannot say what traveled from it into the copy, or when the pale line entered either record."
+
+The keeper nodded. He brought the register closer and showed them the cross-reference he had added the day before. The separate sleeve's storage mark was written in the margin, next to the order entry. He would not put the return slip into the register or attach it to the chart folder. The two records could point toward one another without being turned into a single statement.
+
+"Can we add a note that the source field matches the earlier sheet's catalog mark?" Lysa asked. "Keep it tied to this sleeve, not to the old date records."
+
+"A separate note can cite both," the keeper said. "It should say what we checked. It should not make the sleeve certify the comparison of the charts."
+
+The clerk took a blank leaf from the stack and wrote a short account in her neat, upright hand. She did not copy the return slip's blank spaces onto the leaf as though they were facts. She wrote that the sleeve's source field named the earlier chart sheet by its catalog mark, and that the mark matched the index. She added that the slip contained no copyist or border instruction and did not describe the pale line.
+
+Lysa read it once without touching the leaf. Then she read it again more slowly. There was no claim that the listed source proved what the copyist had done. There was no sentence assigning the pale line to a hand or intention. The note did not make the papers more complete. It made the boundary between them more visible.
+
+"Keep the slip in its sleeve," she said. "Let the note point to it."
+
+The keeper lifted the weight. The clerk folded the slip along its old crease and returned it to the cover. The fold fell where it had before. He closed the sleeve, set it beside the copy register, and moved the comparison note back to its own place between the blank leaves. The papers remained separate, each carrying only the claim that belonged to it.
+
+Lysa took a copy of the clerk's new note. She could have left it at the table for the keeper to send to the master, but the departure window would come before another long walk through the records. The note had to reach the quay with its limits intact. She folded it once, along a clean edge that did not cross the catalog mark, and put it inside her notebook.
+
+The keeper watched her do it. "You will tell him the source is established?"
+
+"I will tell him what the slip lists." She closed the cover. "If I say the source is established, he may hear that the copy followed it exactly."
+
+"Then say what is established," the clerk said.
+
+The words sounded easy when spoken in the office. Outside, every pause had become part of someone else's waiting. Lysa had already watched an empty berth turn into a public record of delay. The master had asked for evidence that might change his decision, and the slip did change the documentary path. It did not turn uncertainty into a measure of danger, and she could not make it do so merely because the next window was close.
+
+They left the sleeve with the keeper and took the note to the quay. The ferry's gangplank was still raised from the wet stones. A line of passengers stood apart from the loading space, not yet called forward. The master was near the post with his ledger open in one hand. He looked first at Lysa, then at the folded note she carried.
+
+"You have the sleeve?" he asked.
+
+"The keeper has it. I have the record of what we found."
+
+The master closed the ledger halfway, holding his place with a finger. "What changed?"
+
+Lysa wanted to answer the question he had asked, not the one the waiting people might hear inside it. She could say yes to one thing: the source field named the earlier sheet. She could not say that the copy had followed it exactly, or that the line meant the same thing on both pages. Those were separate questions, though a single confident sentence could bind them together. She kept the folded note between her hands until she could state the finding without asking it to carry the rest.
+
+"The return slip names the earlier chart sheet as the source listed for the later copy. The catalog mark matches the index. The slip gives no copyist or border instruction. It does not describe the line or say when it was placed on either sheet."
+
+He listened without looking toward the ferry. The people waiting near the gangplank had turned their faces toward them. Lysa felt the note inside her fingers, the fold pressing a straight ridge across her palm. It would be easier to let the master carry the statement as an anonymous office finding. If it failed to answer the question people had asked, the failure could belong to a file, a clerk, a distant record. The source mark belonged to the record. The limits belonged to her reading of it.
+
+"Does that change whether we can sail?" the master asked.
+
+The question was the one she had expected, but she had not rehearsed an answer that could carry more than it knew. She glanced once at the ledger, open to the entries that named the crossings held and the reasons given for waiting. The earlier delays had become a row of dates and short explanations. None of those lines described a hand on a chart. None of them told the passengers what the water would do beyond the harbor mouth.
+
+"It changes what we can say about the copy's recorded source," she said. "It does not establish the line's origin, the border instruction, or a safety condition. I cannot recommend sailing or another hold from this slip."
+
+The master lowered his gaze to the note. "You are saying the record narrows the trail, not the risk."
+
+"Yes."
+
+He opened the ledger again. His thumb rested beside the last entry, not over it. "I told you the next window would be the last hold unless the evidence changed my decision. This changes one part of the record. It does not make the decision for me."
+
+"I understand."
+
+"If we wait, the cost will be entered. If we cross, that choice will be entered too. I will not put either one under the keeper's name because he kept the books, or under yours because you carried the note."
+
+Lysa heard the care in the distinction. The master was not asking her to take responsibility for his decision. He was keeping the roles separate: the record had a source field; her account had a reader; the sailing choice had an owner. That separation had protected them from claims that exceeded the evidence. It also meant she could not borrow his authority to make her own report seem final.
+
+"I would like my account entered under my name," she said. "The slip does not answer the question, but I am the one reporting what it establishes. The record should show that distinction."
+
+The master held the ledger open between them. "You want your name beside the finding?"
+
+"Beside the account. Not beside a verdict."
+
+He studied the folded note. "Then write exactly that. I will add my decision when the window comes."
+
+Lysa opened her notebook on the narrow shelf beside the ledger. The paper there was rougher than the leaf the clerk had used, but the words would be legible. She copied the sentence from the office note: the return slip's source field named the earlier chart sheet by catalog mark; the mark matched the index; the slip supplied no copyist, border instruction, or description of the pale line. Beneath it, she wrote that the finding did not establish the line's origin or safety. She signed her name at the bottom.
+
+The master read it. He did not ask her to soften the limit or make the source link sound stronger. He entered a reference to the signed account in his own ledger and left the decision line open. His pen paused above the next space, then moved to the margin to note that the evidence had been presented before the window. The blank place for his choice remained blank.
+
+A passenger at the back of the small line shifted from one foot to the other. No one called out. The ferry moved slightly against its rope. Lysa watched the line tighten, then ease again. The slip had given the order a point to follow backward, but the path still ended at paper. Her name now stood beside the boundary she had drawn around what the paper could say.
+
+The master closed the ledger, keeping one finger between the leaves. "I will decide when the window opens."
+
+"I will be here," Lysa said.
+
+He nodded and turned toward the gangplank. The next crossing had not begun. The earlier sheet, the later copy, and the return slip remained in different places, each carrying its own part of the account. Lysa had wanted a record that would name a hand or settle the line. What she could bring to the quay was smaller: a source mark verified, a limit stated, and her own name attached to both. When the master made his decision, the waiting would have an end. The question on the chart would not.
+<!-- auteur:end-chapter id=chapter_10 -->
+
+<!-- auteur:book-separator id=separator_10 revision=1 -->
+---
+<!-- auteur:end-book-separator id=separator_10 -->
+
+<!-- auteur:chapter id=chapter_11 expression_revision=1 -->
+# The outward reckoning - Chapter 11: The Movement Register
+
+The keeper was still at the long table when Lysa returned. The order sleeve had been put away in its separate place, and the copy register lay open to the entry that named it. The clerk set the catalog index beside the book. She had brought the comparison note from the chart room, its two sheets of evidence kept apart by the blank leaf Lysa had used the day before.
+
+Lysa placed the signed account near the register, but she did not open it. The master's ledger had the same blank space for the decision that it had held at the quay. She could still see her name beneath the source finding, the line of ink smaller than the statement it belonged to. The account did not make the earlier sheet more legible. It only made it harder for her to pretend that nobody had carried the finding forward.
+
+"The slip named the earlier chart as the listed source," she said. "Can its catalog mark take us to the sheet's movement record?"
+
+The keeper took the index and turned several pages from the copy register. The marks were arranged by shelf and by the kind of material that could leave it. A chart did not move as often as a ledger, but it could be taken to the chart room for examination. The entry column had room for a date, a destination, and an identifying mark. Some lines were complete. Some were not.
+
+The clerk remained standing. "The copy order is one record. The movement book is another."
+
+"I know," Lysa said. "I want to know whether this sheet moved, not to join the records as if one explains the other."
+
+The keeper followed the catalog mark down the page. He stopped once to check that the index had not directed them to the later copy. The earlier sheet's number appeared again in a narrow ruled column. Beside it, the register named the chart room. A short identification mark sat near the edge of the line. The space for time was blank. The space for the purpose of the checkout was blank too.
+
+No return time appeared beside the entry. The register did not say whether the sheet had been taken for copying, for measurement, or for another examination. It named the room to which it went and gave a mark that could be read, but not a full name.
+
+Lysa looked toward the clerk. The clerk had gone still, with her hand resting on the closed index. She had read the mark before Lysa asked the question. The keeper did not move his finger from the line.
+
+"You know it?" Lysa asked.
+
+The clerk came closer. "It looks like mine."
+
+"Looks like?"
+
+"It is the mark I use when I sign for a chart-room entry. I can say that much. I cannot say from this line when it was written, or what the person taking the sheet was there to do."
+
+Lysa did not ask for the clerk's full name. It was not in the register, and she had not asked the clerk to supply a missing field. The mark was familiar to her from the comparison slips the clerk had prepared. Its angle and compact shape matched the small signs she had seen in the margin of other work. That resemblance mattered. It did not make the whole entry hers.
+
+"Did you take the earlier sheet?" Lysa asked.
+
+"I took it for the scale-key comparison. The mark may be for that. I cannot tell you that this is the same checkout, because the line does not say when it happened." The clerk looked at the blank time field. "I remember carrying the sheet for the comparison. I do not remember every time it was moved before then."
+
+She described the later use carefully. She had brought the earlier sheet to the chart room with the recovered key, set it beside the later copy, and helped align the pale line against the two possible borders. Lysa remembered the same work: the key laid across one edge, the clerk holding the sheet still while Lysa checked the other. That was an accepted event in their recent inquiry. It did not give the clerk a memory of every earlier movement, and it did not tell them whether this register line referred to that day or another.
+
+"If you had written the date beside your mark, we could test that," Lysa said.
+
+"If I had written it," the clerk replied. "The book does not say I did. I know the mark, but I cannot tell you which hand put it there."
+
+The keeper turned to the index again, checking the relevant catalog number against the register heading. The earlier sheet was the one named in the source slip. The movement entry was on its line. Those facts fit together without being identical. The clerk's mark appeared beside a chart-room checkout, and she recognized it as the kind she used. No date tied it to the order, and no purpose tied it to the pale line.
+
+"Could the mark be copied by somebody else?" Lysa asked.
+
+"Yes," the keeper said. "A mark can be repeated. This book does not say whose hand made it."
+
+The clerk did not object. She turned the index so that Lysa could compare its column labels. The entry belonged to the movement record, not the order. It did not say who had copied the later chart or what instruction had governed the work. Even if the clerk had made the mark, it would show only that she had signed for a chart-room use. It would not show what she saw or did with the line.
+
+Lysa studied the mark once more. The question had seemed simple when she first found it: who had been able to reach the earlier sheet? Now the answer had a shape, but it would not stay in one place. The clerk could have used the sheet for the comparison they both remembered. The same mark could have been used on another occasion. Someone else could have repeated it. The register held no time or purpose to distinguish among those readings.
+
+"I do not want the entry copied into my account as proof that you changed anything," Lysa said.
+
+The clerk met her eyes. "Then don't write that."
+
+"I will write that you recognize the mark and remember using the sheet for the later comparison. I will also write that the register cannot date the checkout or state its purpose."
+
+"That is what I can confirm."
+
+The clerk glanced toward the copy register. "People will read the mark before they read the rest."
+
+"They may," Lysa said. "If I leave it out, they will read that too when they find the line without an account beside it."
+
+"And if you write it down, you put me in the trail."
+
+"The register already puts the mark there. Your account can say what you remember and what you do not."
+
+The clerk's mouth tightened, then relaxed. "I will sign what I remember. I will not sign that the mark proves the rest."
+
+"I would not ask you to."
+
+Lysa felt the cost of the sentence before she wrote it. The clerk had helped her compare the two charts. She had stood with her at the table when they traced the pale line against the recovered scale key, and she had refused to treat a blank border field as an answer. Writing the clerk's access into the record might make every careful act look like concealment to someone who wanted a culprit. Leaving it out could turn their collaboration into an invisible fact, one that would matter later only if it became convenient to remember.
+
+The keeper brought a fresh sheet from the stack. The clerk asked to write her own statement rather than have Lysa summarize her memory. She kept it short: she recognized the mark as one she used for chart-room entries; she remembered handling the earlier sheet during the scale-key comparison; the movement register supplied no time or task that would identify the entry as that occasion. She did not write that she had never handled the sheet earlier. She did not write that the line had been present at any particular time. The note would say only what she could attest.
+
+Lysa read it after the clerk finished. The hand was steady. There was no claim that her recollection matched the register. There was no claim that it did not. The space between them remained open, a small interval that no one at the table could fill by looking more closely at the ink.
+
+"Will you sign it?" Lysa asked.
+
+"Yes. If it goes with the entry and not in place of it."
+
+"It will be a separate account."
+
+The clerk signed beneath the note. Lysa set it beside the movement register without covering the line. The keeper marked the place in his index so the account could be found with the sheet's record.
+
+He read the note aloud once, stopping after each sentence to let the clerk confirm the wording. She corrected nothing. Lysa asked him to preserve the distinction in the cross-reference: the index could point to her account, but the account could not be entered as a description of the checkout. The keeper wrote a reference to both records, then turned the book so they could see that he had not added a time, a task, or a name. The new mark would help another reader find the papers. It would not supply what neither paper contained. He did not copy the clerk's words into the register or add an interpretation. The paper carrying her memory remained separate from the line that carried the checkout mark.
+
+The keeper closed the movement book. Lysa copied its catalog reference onto a clean slip and checked the number against the index before she put the pencil down. She knew how small errors traveled when one person copied a mark from another page and then forgot which page had supplied it. The reference was plain enough to be verified, and she would keep it attached to the register, not to the older key dates or the copy order.
+
+The clerk folded her account once and handed it to Lysa. "If you bring this to the master, I want it beside the register entry. Not under it."
+
+"Beside it," Lysa said.
+
+"And the wording stays exact?"
+
+"The wording stays exact."
+
+They left the book with the keeper and carried only the copied reference and the clerk's statement to the quay. The ferry lay at the inner berth, the gangplank still raised. The master waited beside his open ledger. A few passengers stood back from the loading space, close enough to see that the clerk had come with Lysa and carrying a paper of her own. The wind moved the edge of the folded account but did not lift it from Lysa's hand. She could imagine how the scene would look to someone who had waited through the earlier holds: two women bringing another page to the master, one of them named by a mark in a book. The story could become an accusation before either of them had spoken. Lysa kept the note folded so that the clerk's signature would not be the first thing the waiting people saw.
+
+"What did the movement record add?" the master asked.
+
+Lysa put the reference on the shelf beside his ledger. "It shows the earlier chart was checked out to the chart room. The mark beside the entry is one the clerk recognizes as hers. She remembers using the sheet for the later scale-key comparison. The register gives no time or purpose, so it does not establish that this was the same checkout."
+
+The master looked at the clerk. "Is that your account?"
+
+"It is what I remember," she said. "I handled the earlier sheet for the comparison. I cannot date the checkout from that book, and I cannot say the line was changed during my use."
+
+The master turned the statement so its writing faced him. "Does the record say when?"
+
+"No," Lysa said. "It says chart room. It gives a mark. Nothing more about the handling."
+
+"And the line?"
+
+"The register does not describe it."
+
+The master ran a finger along the ledger's page edge. Lysa had seen him do that before each decision, as though the division between one crossing and the next were something that could be measured in paper. The marks in his book recorded the crossings held and the costs named. They did not tell him what the chart meant, any more than the movement record told Lysa who had made the pale line.
+
+"This puts someone beside the sheet," he said. "It does not put a hand on the line."
+
+The clerk drew a breath. "I will answer questions about the comparison. I cannot answer for a checkout I cannot place."
+
+Lysa knew that bringing the clerk's account to the quay might change how the master regarded the person who had helped her. She also knew that leaving it in the office would make the access mark easier to ignore until it became useful as a charge. The choice was not between protecting a friend and accusing her. It was between making the actual evidence visible and letting an incomplete record acquire whatever meaning the next person gave it.
+
+"Yes," Lysa said.
+
+The clerk did not look away. "I would like the record to keep both parts. That I used the sheet, and that this entry cannot tell us whether it was the use it records."
+
+"It will," Lysa said. "I will not write your memory over the register."
+
+The master turned back to Lysa. "Does this change what you can recommend?"
+
+She looked at the access mark on the copied reference. It was no longer an anonymous shape to her. The clerk had given it a limited meaning, one use she could remember and a wider history she could not. The new information had made the possible route more personal without making the evidence more complete.
+
+"It changes who can be asked about handling the earlier sheet," she said. "It does not establish who changed the line, whether anyone meant to change it, or whether the chart is safe to use. I cannot recommend sailing or another hold from this entry."
+
+The master closed the ledger. "Then the access note will be part of the record before I decide. The next window remains the next window."
+
+Lysa knew how the words could sound from the waiting line: one more document carried to the quay, one more reason no one could yet promise a crossing. She did not ask the master to delay. She did not ask him to sail. The access mark changed a question for the investigation, not the measure of the harbor or the condition of the ferry. Those questions belonged to different evidence and, at the window, to the master's authority.
+
+The clerk stood beside Lysa as the master entered a reference to her account. He kept her statement next to the copied movement reference, not under the entry itself. The clerk watched his pen, then looked at Lysa. She seemed less relieved than she had been in the office. The paper had not cleared her of anything, because no accusation had been supported well enough to make. It had put her memory in the same public place as the mark. Lysa could not take that cost away by describing the clerk as only a colleague. She could only preserve the distinction they had agreed to make. His own decision line remained open. Lysa could see the difference she had asked them to preserve: the register held an incomplete mark; the clerk's account held a memory; her report held the boundary between the two. None of them held an answer to the chart.
+
+The clerk stayed beside Lysa until the master finished the entry. She did not ask him to believe her, and Lysa had not asked him to accept her account as proof. The people waiting could see that a movement mark had become part of the decision's evidence, but they could not see what it did not say unless someone stated the limit. The clerk had agreed to be named by her own remembered use, knowing that the record might make her access easier to repeat than her caution. Lysa had agreed to carry that cost into the open rather than leave the mark alone.
+
+The master looked from the ledger to the raised plank. "I will decide when the window opens."
+
+Lysa nodded. The clerk's account would travel with them back to the records office, and the movement register would remain on its shelf. The line on the chart still fit either border reference. The earlier sheet still carried it. The later copy still named it. Now a mark in the movement book had a remembered use, though not a date that could place it in the chain.
+
+When Lysa stepped away from the ledger, she could no longer leave the clerk's access outside the story she was telling. She had also refused to turn that access into a verdict. The search had cost her the comfort of an unnamed record and the ease of a trusted colleague whose handling needed no explanation. She carried both papers, one written by the clerk and one by the keeper's index, toward the office where each could be kept in its proper place. The next departure window would bring the master's choice. Until then, the mark would remain what the record allowed it to be: a sign that someone had taken the sheet to the chart room, and no proof of what they had done there.
+<!-- auteur:end-chapter id=chapter_11 -->

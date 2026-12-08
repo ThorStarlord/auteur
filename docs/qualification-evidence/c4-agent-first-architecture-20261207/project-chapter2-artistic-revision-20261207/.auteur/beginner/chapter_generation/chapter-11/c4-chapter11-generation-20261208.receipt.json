@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter11-generation-20261208",
+  "chapter_index": 11,
+  "candidate_id": "chapter-11-c4-chapter11-generation-20261208",
+  "source_fingerprint": "a05a19731d420f212c170c90bfe5682a6154ef369ea44d48430307f28e2f010c",
+  "request_id": "chapter-11-c4-chapter11-generation-20261208:ca5b3cc9e1b6208d",
+  "request_sha256": "ca5b3cc9e1b6208da982e7bb7a2a42e037f94939d78cfb484e8801dcc0fecfc1",
+  "artistic_goal": "Keep the register's identification mark and the clerk's recollection distinct. Treat her handling as documented access, not an accusation. Give the personal cost of signing the account weight; preserve the master's decision authority and leave all causes and safety unresolved.",
+  "draft_version": 1,
+  "candidate_sha256": "be4fc36b455e372ef90adb0dcc6aeff5e8e986fe17c95d8d9d2408ce934b7ae3",
+  "response_sha256": "c23033b19089b6fb2cdfbe91464ee69e0e8e2a970c9b0e1088d4d09667f72f74",
+  "response_file": "c4-chapter11-generation-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

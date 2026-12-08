@@ -1,0 +1,45 @@
+id: scene_13_02
+chapter_id: chapter_13
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ signed-supplement\ncanonical_scene_id: scene_13_02\naccepted_plan_path: chapters/13/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_13\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:8325849b264232d4cef1a51715d399925e79a35922658c4f625170399e337462\nplan_request_id:\
+  \ chapter-13-plan-c4-chapter13-plan-20261208:fdb3bf0762fa1b4d\nplan_request_sha256:\
+  \ fdb3bf0762fa1b4df957ab3f19d266427009c5453209d77f99a4ee0d971f7995\nscene_plan:\n\
+  \  scene_id: signed-supplement\n  pov_character: Lysa\n  location: winter ferry\
+  \ gangplank\n  summary: Before the final announced window, the master asks what\
+  \ the calibration\n    record changes. Lysa signs a supplement stating that the\
+  \ new reading fits one\n    border under the key's present setting, while its missing\
+  \ earlier baseline prevents\n    a historical inference and the comparison certifies\
+  \ no crossing. The master records\n    the limit and retains the departure decision;\
+  \ Lysa accepts that her name will\n    travel with the bounded account.\n  key_events:\n\
+  \  - The master asks whether the new record changes what Lysa can recommend before\n\
+  \    his final decision window.\n  - Lysa states that the current fit remains a\
+  \ present comparison and cannot establish\n    the key's earlier setting, the line's\
+  \ origin, or crossing safety.\n  - The survey clerk confirms only the comparison\
+  \ she performed and keeps it separate\n    from the calibration record.\n  - Lysa\
+  \ signs the supplement under her name while the master records that sailing\n  \
+  \  remains his decision at the next window.\n  character_state_changes: []\n  arc_advancements:\n\
+  \  - character: Lysa\n    milestone_touched: The point of no return\n    delta_pct:\
+  \ 25\n  estimated_tension: 7\n  emotional_tone: public resolve\nprojection:\n  id:\
+  \ beginner.project_accepted_chapter_n_plan_to_scene_realization\n  version: 1\n\
+  \  authority: working_projection\n  unmodeled_fields_remain_open: true"
+tags: []

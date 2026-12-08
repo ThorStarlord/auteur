@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter13-length-revision-20261208",
+  "chapter_index": 13,
+  "candidate_id": "chapter-13-c4-chapter13-length-revision-20261208",
+  "source_fingerprint": "ec2be7a023b86697b34286073a4cbf9117c60289f5ef3c88d64270dc0e3f0138",
+  "request_id": "chapter-13-c4-chapter13-length-revision-20261208:9a28caee08ef0c48",
+  "request_sha256": "9a28caee08ef0c48075ee1fe52753bf87fa194b9197d5c7074a0e684027f2305",
+  "artistic_goal": "Bring the current 2,837-word candidate into its stated 2,880-4,320 word target band by deepening the accepted calibration-record scene. Preserve the accepted Chapter plan, all existing plot events and open causal readings. Add no new fact, culprit, cause, historical setting, or safety conclusion.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "18039c20060d8517cd173b0066d1e51e46e4aa2cec6ab488489d49233a324ff4",
+  "response_sha256": "7c5de9eab8b20bca6b33d841f870c632c351071a2385a8e6dfd7359ff67a00a3",
+  "response_file": "c4-chapter13-length-revision-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

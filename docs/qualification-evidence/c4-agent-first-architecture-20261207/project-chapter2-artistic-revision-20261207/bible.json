@@ -75,6 +75,78 @@
         "manually_accepted": true
       },
       "accepted_content_sha256": "sha256:94e845814b54c5d99614288231a22b73d47e36e097ee045dce3c5721b624a149"
+    },
+    {
+      "chapter_index": 10,
+      "summary": "Lysa and the survey clerk open the retained order sleeve and find a return slip that names the earlier chart sheet as the listed source for the later copy, while leaving the copyist and border instruction blank. Lysa records the narrower provenance finding under her own name for the ferry master, who keeps the final departure decision in his hands because the slip does not establish the line's origin or safety.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:b25fa77ae9f0ba5636fa9615a7935e37b593763067b404fd208b6a32d0070fae"
+    },
+    {
+      "chapter_index": 11,
+      "summary": "Lysa follows the earlier sheet's catalog mark into a movement register and finds a chart-room checkout carrying an identification mark the survey clerk recognizes as her own. The clerk confirms a later comparison use but cannot date the recorded handling or connect it to the pale line; Lysa reports the access evidence without accusing her or making a safety claim before the master's final departure decision.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:be4fc36b455e372ef90adb0dcc6aeff5e8e986fe17c95d8d9d2408ce934b7ae3"
+    },
+    {
+      "chapter_index": 12,
+      "summary": "At the next departure window, Lysa and the survey clerk compare a fresh, independently recorded outer-post reading with the pale line using the recovered scale key. The reading fits one border reference for that moment, narrowing the present observation without establishing the line's origin, its earlier use, or the safety of the crossing; the master records the limited result and keeps the ferry held through the current window.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:86aa5db1ed50bba0cbac062fa55a36d72aab40555d226560275c043b49a938bc"
+    },
+    {
+      "chapter_index": 13,
+      "summary": "Before the master's final departure window, Lysa checks whether the recovered scale key's surviving calibration record supports carrying the latest one-border fit backward to the disputed chart. The record preserves the key's present setting but no earlier baseline, so it cannot date or explain the pale line. Lysa signs a public supplement separating the current comparison from historical provenance and safety; the master keeps the final sailing decision in his own ledger.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:18039c20060d8517cd173b0066d1e51e46e4aa2cec6ab488489d49233a324ff4"
+    },
+    {
+      "chapter_index": 14,
+      "summary": "At the final departure window, an independent inner-post reading fits the opposite border under the key's present setting, but it was made at a different time and cannot resolve the chart's historical meaning or route safety. Lysa reports the distinction; the master chooses to depart under his own authority, and Lysa boards to witness and record what happens without claiming the chart is safe.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:1a68d2e7eae7ccbe7a36400136520058189c2a25e4d51d156594649dbfdd36ba"
+    },
+    {
+      "chapter_index": 15,
+      "summary": "Lysa witnesses the ferry pass the outer post and records a visible wind change and the master's small course correction as separate, timed observations. The ferry continues without incident, but one crossing cannot establish that the disputed chart was historically correct or that later crossings are safe. The master records his operational choice; Lysa keeps her account bounded to what she saw.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:b50b7a8d68dca55190df2832b84f5f434fce750573cc65644a2926220bf9a5e6"
+    },
+    {
+      "chapter_index": 16,
+      "summary": "The ferry completes this passage and reaches its landing without incident. Lysa records the arrival as the bounded outcome of the master's choice, while the master enters the correction and arrival under his own authority. The uneventful trip settles what happened on this crossing but does not explain the chart's history or establish safety for another one.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:a44c48c256a9aec39827da3479d6f13a585e68611fecc7ec08092865856b6aee"
+    },
+    {
+      "chapter_index": 17,
+      "summary": "At the far landing, Lysa compares the master's separate entries for the course correction and arrival with her timed witness notes. The records confirm the sequence of this crossing while preserving their different authority and leaving the chart's history unresolved. When a passenger asks whether the crossing answers the question of a return trip, Lysa gives only the account the evidence supports, accepting that a careful answer may not provide the reassurance requested.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:931884e9022dbaf9fbaedfa7fd137a57a7691c84669bb6916f49346eeb15e109"
+    },
+    {
+      "chapter_index": 18,
+      "summary": "Lysa asks the master whether he used the disputed chart when he corrected the ferry's course. He says the action followed what he saw on the water rather than a fresh chart reading, narrowing the basis of that decision without settling the chart's history or safety. Lysa records his statement under his authority and carries forward a more precise question for the documentary search.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:70a8e7fbc2f5b0bae370b25796635613850f3ce8784fe2f5e26ce14f2fd6a502"
     }
   ],
   "realized_tension": [
@@ -85,6 +157,15 @@
     6,
     7,
     7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    6,
     7,
     7
   ]

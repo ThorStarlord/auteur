@@ -1,0 +1,110 @@
+scope: chapter
+chapter_index: 15
+chapter_summary: Lysa witnesses the ferry pass the outer post and records a visible
+  wind change and the master's small course correction as separate, timed observations.
+  The ferry continues without incident, but one crossing cannot establish that the
+  disputed chart was historically correct or that later crossings are safe. The master
+  records his operational choice; Lysa keeps her account bounded to what she saw.
+scenes:
+- scene_id: outer-marker
+  pov_character: Lysa
+  location: ferry deck at the outer harbor post
+  summary: As the ferry clears the harbor mouth, Lysa records the outer post's visible
+    wind indicator and its time, keeping it distinct from the inner-post reading.
+    A visible change prompts the master to make a modest heading correction by his
+    own judgment. Lysa witnesses the maneuver without taking command or treating it
+    as evidence about the chart's origin or safety.
+  key_events:
+  - Lysa records the time and visible condition at the outer post before comparing
+    it with her earlier inner-post note.
+  - The master adjusts the ferry's heading in response to what he can see at the post
+    and on the water.
+  - The vessel clears the post without an incident that would explain the pale line
+    or its history.
+  - Lysa notes that the observations came from different locations and moments.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 8
+  emotional_tone: exposed attention
+- scene_id: crossing-entry
+  pov_character: Lysa
+  location: ferry deck beyond the outer harbor post
+  summary: A passenger asks whether the steady passage confirms that the chart was
+    safe. The master answers for his own decision and records the course correction
+    as an operational choice. Lysa asks to keep the observed condition, time, and
+    adjustment distinct in her witness account; the ferry proceeds, while the mystery
+    and any future safety judgment remain unresolved.
+  key_events:
+  - A passenger treats the uneventful passage so far as possible confirmation of the
+    chart.
+  - The master says his decision remains his and records the correction without calling
+    the chart safe.
+  - Lysa keeps the outer-post observation and course correction separate from earlier
+    post readings.
+  - The ferry continues beyond the marker without resolving who changed the chart
+    or why.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: watchful restraint
+arc_pushes:
+- The investigation gains a firsthand, timed observation from the outer post after
+  the master's departure decision.
+- The master's correction is recorded as his own action, while Lysa's account remains
+  an independent observation.
+contract_compliance:
+- rule: Preserve the open causal readings.
+  how_honored: The crossing does not identify a culprit, chart alteration, dangerous
+    choice, or mistaken record.
+- rule: Keep observations distinct by place and time, and do not infer crossing safety.
+  how_honored: Lysa records the current outer-post condition separately from the inner-post
+    and earlier outer-post readings; an uneventful segment is not a route-wide or
+    historical safety finding.
+- rule: Keep ferry command and operational decisions with the master.
+  how_honored: The master chooses and records his own heading correction; Lysa witnesses
+    and reports.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- No culprit or unsupported chart alteration is identified.
+- A short uneventful passage is not presented as proof that the chart or route is
+  safe.
+estimated_chapter_tension: 8
+thematic_reinforcement: An observed consequence can be recorded honestly without making
+  it answer a larger question than it tested.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter15-plan-20261208
+  request_id: chapter-15-plan-c4-chapter15-plan-20261208:2f2d5a000f283d54
+  request_sha256: 2f2d5a000f283d54da43e3c291c1854275a33057b44c632732393ce12e3fa451
+  source_fingerprint: c113488245f7d117ea1fd74adf115248bd24b35e5e7daafca71ff5ecd8bc55ba
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
