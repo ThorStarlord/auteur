@@ -18,7 +18,7 @@ _LOCATION_RE = re.compile(
 )
 _STOP_LOCATION_WORDS = {
     "and", "but", "who", "that", "which", "where", "when", "while", "with",
-    "after", "before", "because", "as", "then", "there", "here", "through",
+    "after", "before", "because", "as", "then", "there", "here", "this", "through",
     "our", "their", "his", "her", "its",
 }
 _PLACE_HEAD_WORDS = {

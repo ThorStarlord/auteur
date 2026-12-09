@@ -174,6 +174,17 @@ def test_structured_validation_evidence_and_semantic_findings_have_actions(tmp_p
     assert any(item["code"] == "private_knowledge_exposure" for item in findings)
 
 
+def test_private_knowledge_check_ignores_whether_questions(tmp_path: Path) -> None:
+    project, scene = make_project(tmp_path)
+    store = ExpressionStore(project)
+
+    findings = store.validate_prose(
+        scene, "Iri did not ask him whether he remembered the date."
+    )
+
+    assert not any(item["code"] == "private_knowledge_exposure" for item in findings)
+
+
 def test_compare_and_reject_preserve_candidates(tmp_path: Path) -> None:
     project, scene = make_project(tmp_path)
     store = ExpressionStore(project)

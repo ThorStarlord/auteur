@@ -57,3 +57,7 @@ def test_ignores_referential_office_phrases_and_nested_place_mentions() -> None:
         )
     }
     assert discovered == set()
+
+
+def test_ignores_demonstrative_references_to_place_types() -> None:
+    assert values("Iri returned to this office and looked in that room.") == set()

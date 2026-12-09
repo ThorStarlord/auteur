@@ -370,7 +370,7 @@ class ExpressionStore:
             fact_text = fact.get("what", "") if isinstance(fact, dict) else str(fact)
             if fact_text and re.search(rf"\b(?:knew|knows|remembered)\s+(?:that\s+)?{re.escape(fact_text)}\b", prose, re.IGNORECASE) and fact_text.lower() not in known_facts:
                 findings.append({"code": "unavailable_knowledge", "severity": "error", "confidence": "high", "message": f"prose asserts unavailable POV knowledge: {fact_text}", "recommended_action": "attribute the information to a source, conceal it, or revise the Scene knowledge state"})
-        if re.search(r"\b(?:jon|he)\s+(?:privately\s+)?(?:knew|remembered)\b", prose, re.IGNORECASE) and data.get("pov_character_id") not in {"jon", None}:
+        if re.search(r"(?<!whether )\b(?:jon|he)\s+(?:privately\s+)?(?:knew|remembered)\b", prose, re.IGNORECASE) and data.get("pov_character_id") not in {"jon", None}:
             findings.append({"code": "private_knowledge_exposure", "severity": "warning", "confidence": "high", "message": "limited POV prose exposes another character's private knowledge", "recommended_action": "attribute the knowledge to dialogue/action or make the perspective explicit"})
         if realization_evidence and realization_evidence.get("knowledge_disclosures"):
             for item in realization_evidence["knowledge_disclosures"]:
