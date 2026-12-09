@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "command_id": "p7-chapter-22-draft-20261209",
+  "chapter_index": 22,
+  "candidate_id": "chapter-22-p7-chapter-22-draft-20261209",
+  "source_fingerprint": "0429485b7c45df927350145873bc40784cfce20740a597824e21b45656339d6a",
+  "request_id": "chapter-22-p7-chapter-22-draft-20261209:af4528072e054ab7",
+  "request_sha256": "af4528072e054ab7d1ee5970cb0799771e53f331bd8ffae32e20afa9966f9591",
+  "draft_version": 1,
+  "candidate_sha256": "bdb1ae51bdcd04b1dfe97da70a14db75594a05bf907fa5ae296adf7811d5400b",
+  "response_sha256": "461f590e2fae5d658283c1b6ea0b699b0d142fc348871a4b2216f21d469352bb",
+  "response_file": "p7-chapter-22-draft-20261209.response.json",
+  "provider": "host-agent/Codex/GPT-6",
+  "elapsed_seconds": null
+}

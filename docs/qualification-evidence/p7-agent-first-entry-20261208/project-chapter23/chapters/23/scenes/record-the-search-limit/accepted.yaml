@@ -1,0 +1,39 @@
+candidate_id: record-the-search-limit:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: record-the-search-limit
+  revision: 1
+  content_hash: sha256:5c5d7732b4b68dc5e1d078ccdaad69b2bf24c0b9d01727e1a2076685137a6efe
+  path: chapters\23\scenes\record-the-search-limit.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: agent-assisted
+  provider: OpenAI
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:cec7bb33699b6f521e7947f937ba1305cc529d531cd53afd4c00505564f9652a
+generated_at: '2026-12-09T17:42:01.469034+00:00'
+accepted_at: '2026-12-09T17:42:29.881080+00:00'
+accepted_by: simulated-author-p7
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

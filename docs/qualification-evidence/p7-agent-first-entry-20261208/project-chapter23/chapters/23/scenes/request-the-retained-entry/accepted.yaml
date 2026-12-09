@@ -1,0 +1,39 @@
+candidate_id: request-the-retained-entry:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: request-the-retained-entry
+  revision: 1
+  content_hash: sha256:f55a940890731d6e205bf87c1f9e66442d7a40fcf1791f8cc0586bb779b02042
+  path: chapters\23\scenes\request-the-retained-entry.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: agent-assisted
+  provider: OpenAI
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:c21f9b47d33a83cf44a2531155241ef1d13987934fc72ccd11a68c0700a2540b
+generated_at: '2026-12-09T17:41:59.754879+00:00'
+accepted_at: '2026-12-09T17:42:25.118369+00:00'
+accepted_by: simulated-author-p7
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

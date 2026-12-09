@@ -1,0 +1,54 @@
+artifact_id: chapter_24:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_24
+  revision: 1
+  content_hash: sha256:9428e74899d118cf331002c5c86537f290fe149f1607fc484ef4b801cfafb17a
+source_chapter_prose:
+  path: chapters/24/final.md
+  exists: true
+  content_hash: sha256:c72cf4d250540e3a67268f3ae8626d3fbd410139458fe2aaed81b3c1057dea06
+  title: '# The Open Column'
+source_scenes:
+- scene_id: separate-the-records
+  expression_candidate_id: separate-the-records:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:54ed9094736e602de9cffb06512b799680760420f6cc19a108a2daf09e484d6e
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:8245a6fdb9eec015ba29326b1183f6034a652642da40b157490db92c653ea43d
+  freshness: fresh
+  review_state: none
+- scene_id: publish-the-limit
+  expression_candidate_id: publish-the-limit:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:0d9db06460a6d7323e2bc67cffb043a11472772ffe15375ae6d9eecef5a27f23
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:d3edfd96505f09f731698dcfe2654636ad4fcb8063d834e0c6981d00f2addb36
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- separate-the-records
+- publish-the-limit
+section_map:
+- section_id: chapter_24:title
+  kind: chapter_title
+- section_id: separate-the-records
+  kind: scene
+  expression_revision: 1
+- section_id: publish-the-limit
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:6caadd2292c4d306b2698cde10d2f7c2bfee1943491288a2db2964957cff087b
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-09T18:13:28.833844+00:00'
+accepted_by: simulated-author-p7

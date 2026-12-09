@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 22,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "After the missed launch, the family representative asks Iri and the harbor master to state what the record connects them to and what it does not. The clerk lays the watch-book entry, disputed movement-sheet initials, and office return record side by side; they establish Iri's watch and the office route but authenticate neither the writer nor the return's reader or contents. When asked to clear herself by memory or trust, Iri accepts that she cannot rule out her own hand and signs a dated account of her watch, access, and uncertainty for separate preservation, while the harbor master records his own limited recollection. The confrontation makes both relationships answerable without identifying a chart handler, resolving the chart's mechanics, or changing the missed-launch outcome.",
+      "tension": 9
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "bdb1ae51bdcd04b1dfe97da70a14db75594a05bf907fa5ae296adf7811d5400b",
+  "chapter_index": 22,
+  "command_id": "p7-chapter-22-accept-draft-20261209",
+  "status": "complete"
+}

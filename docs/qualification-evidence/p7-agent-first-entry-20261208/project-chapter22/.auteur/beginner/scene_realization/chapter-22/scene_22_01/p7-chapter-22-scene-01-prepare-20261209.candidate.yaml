@@ -1,0 +1,137 @@
+id: scene_22_01
+chapter_id: chapter_22
+status: ready
+narrative_position: 1
+story_time: After the current launch window has closed; no exact clock time is given.
+temporal_relation:
+  parallel_with: []
+  follows_scene: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+- office_clerk
+- family_representative
+goal:
+  actor_id: iri
+  objective: answer the family representative's direct questions without turning uncertain
+    records into accusation or exoneration
+  rationale: The missed launch has made her own possible involvement part of the account
+    the families need.
+opposition:
+  source_id: family_representative
+  pressure: The representative presses for a direct attribution that the watch, initials,
+    and return records cannot support.
+  rationale: The families need to know who is answerable after the launch window closed.
+turn:
+  type: decision
+  event: Iri says she cannot rule out her own hand and cannot claim authorship from
+    the initials alone.
+  impact: Her possible involvement becomes explicit in the conversation, but the mark
+    remains unauthenticated.
+decision:
+  actor_id: iri
+  choice: Refuse both an unsupported denial and an unsupported claim of authorship;
+    offer a first-person account.
+  rationale: She will not use trust or gaps in the records as proof.
+outcome:
+  result: partial
+  knowledge_added:
+  - Iri tells the family representative she cannot rule out her own hand and cannot
+    claim authorship from the initials alone.
+  - Iri offers to place her own account beside the inquiry records.
+  knowledge_questioned: []
+  emotional_shifts:
+    iri: Direct scrutiny leaves her exposed, but she remains willing to state the
+      limits of her own account.
+  consequences:
+  - The family representative has a direct account of Iri's uncertainty, not a verdict.
+  - A dated first-person statement becomes the next action; no writer, reader, chart
+    cause, or crossing outcome is established.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The watch book records Iri on the date beside the disputed chart reference
+      but does not say whether she went to the chart desk.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The movement sheet contains initials consistent with Iri's name, but the
+      writer has not been authenticated.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The office receiving record places the returned envelope at the harbor office
+      but does not identify who read it or what it contained.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The harbor master says he made the clarification request and cannot reliably
+      recall the return's contents.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The current launch window closed without a verified safe crossing window,
+      and the harbor master decided not to send the skiff in that window.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  emotional:
+    accountability:
+      state: guarded
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The watch book records Iri on the date beside the disputed chart reference
+      but does not say whether she went to the chart desk.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The movement sheet contains initials consistent with Iri's name, but the
+      writer has not been authenticated.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The office receiving record places the returned envelope at the harbor office
+      but does not identify who read it or what it contained.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The harbor master says he made the clarification request and cannot reliably
+      recall the return's contents.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The current launch window closed without a verified safe crossing window,
+      and the harbor master decided not to send the skiff in that window.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: Iri tells the family representative that she cannot rule out her own hand
+      and cannot claim authorship from the initials alone.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: Iri offers to place her own account beside the inquiry records.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    accountability:
+      state: exposed
+      intensity: high
+      rationale: Iri refuses to exclude herself from the question in front of the
+        family representative.
+realizes_arc_beats: []
+setups_created:
+- Iri will place a dated account of her watch and uncertainty beside, but separate
+  from, the disputed movement sheet.
+payoffs_triggered: []
+notes: The movement-sheet initials remain unauthenticated. Preserve the difference
+  between a watch entry, possible access, the harbor office return, and what either
+  person remembers. This Scene does not resolve the mystery.
+tags:
+- accountability
+- evidence-limits
+- trust

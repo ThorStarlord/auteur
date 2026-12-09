@@ -1,0 +1,161 @@
+id: scene_23_01
+chapter_id: chapter_23
+status: ready
+narrative_position: 1
+story_time: After the station receives the group?s request to check its retained entry.
+temporal_relation:
+  parallel_with: []
+  follows_scene: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+- office_clerk
+- station_registrar
+goal:
+  actor_id: iri
+  objective: establish which station records were retained for the comparison request
+    without merging the request and the return
+  rationale: The records can show a route without establishing the reply?s contents
+    or reader.
+opposition:
+  source_id: external
+  pressure: The retained index records a return to the harbor office but does not
+    preserve its contents or name who read it.
+  rationale: The available record is narrower than the answer the families need.
+turn:
+  type: discovery
+  event: The registrar finds the retained request and a return-to-office entry, but
+    neither the reply contents nor a reader is recorded.
+  impact: The group has a verified route entry and a defined limit, not an explanation
+    of the chart or return.
+decision:
+  actor_id: iri
+  choice: Ask the registrar to check the related references and state exactly which
+    records are searched.
+  rationale: A bounded search can establish what is missing from the records checked
+    without claiming no other record exists.
+outcome:
+  result: partial
+  knowledge_added:
+  - The retained station entry records the request and a return to the harbor office,
+    but does not preserve the reply contents or name a reader.
+  knowledge_questioned: []
+  emotional_shifts:
+    accountability: alert
+  consequences:
+  - The registrar checks related indexed references and identifies the scope of the
+    search.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The watch book records Iri on the date beside the disputed chart reference
+      but does not say whether she went to the chart desk.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The movement sheet contains initials consistent with Iri's name, but the
+      writer has not been authenticated.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The office receiving record places the returned envelope at the harbor office
+      but does not identify who read it or what it contained.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The harbor master says he made the clarification request and cannot reliably
+      recall the return's contents.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The current launch window closed without a verified safe crossing window,
+      and the harbor master decided not to send the skiff in that window.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: Iri tells the family representative that she cannot rule out her own hand
+      and cannot claim authorship from the initials alone.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: Iri offers to place her own account beside the inquiry records.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Iri signs a dated statement about her watch, uncertainty about access, and
+      lack of recollection; it does not identify the writer or explain the duplicated
+      chart windows.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    accountability:
+      state: resolute
+      intensity: high
+      rationale: Iri signs the bounded account and remains available for questions
+        without claiming or denying authorship.
+exit_state:
+  knowledge:
+  - what: The watch book records Iri on the date beside the disputed chart reference
+      but does not say whether she went to the chart desk.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The movement sheet contains initials consistent with Iri's name, but the
+      writer has not been authenticated.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The office receiving record places the returned envelope at the harbor office
+      but does not identify who read it or what it contained.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The harbor master says he made the clarification request and cannot reliably
+      recall the return's contents.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The current launch window closed without a verified safe crossing window,
+      and the harbor master decided not to send the skiff in that window.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: Iri tells the family representative that she cannot rule out her own hand
+      and cannot claim authorship from the initials alone.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: Iri offers to place her own account beside the inquiry records.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Iri signs a dated statement about her watch, uncertainty about access, and
+      lack of recollection; it does not identify the writer or explain the duplicated
+      chart windows.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The retained station entry records the request and a return to the harbor
+      office, but does not preserve the reply contents or name a reader.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional:
+    accountability:
+      state: alert
+      intensity: high
+      rationale: Iri keeps the routing entry separate from the missing reply and asks
+        for the records it can support.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The retained request identifies what the station was asked to compare. The
+  routing entry does not establish the contents of the return, a reader, whether a
+  comparison occurred, or the chart?s author or mechanics. Keep the return separate
+  from Iri?s signed statement and the harbor master?s account.
+tags:
+- evidence-limits
+- inquiry
+- trust

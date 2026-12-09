@@ -1,0 +1,123 @@
+scope: chapter
+chapter_index: 23
+chapter_summary: Iri, the harbor master, and the office clerk follow the unanswered
+  station request to verify what the North Signal Station retained; the search recovers
+  the request and a limited routing record but not the reply itself, leaving its reader
+  and contents unresolved.
+scenes:
+- scene_id: request-the-retained-entry
+  pov_character: Iri
+  location: North Signal Station records room
+  summary: Iri, the harbor master, and the office clerk ask the station registrar
+    to compare the retained entry with the harbor office records. The station can
+    show the request to compare the chart with the source table and a routing entry
+    back to the harbor office, but it has no retained copy that establishes what the
+    return contained or who read it.
+  key_events:
+  - Iri asks for the station's retained entry and places the harbor office record
+    beside it without treating the two as one document.
+  - The registrar locates the clarification request and a return-to-office entry,
+    but no retained reply copy.
+  - The harbor master repeats that he made the request and cannot reliably recall
+    the return's contents; he does not claim that the register proves he did or did
+    not read it.
+  - Iri asks the registrar to distinguish the records found from the copy that is
+    absent.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: procedural pressure under personal scrutiny
+- scene_id: record-the-search-limit
+  pov_character: Iri
+  location: North Signal Station dispatch desk
+  summary: Iri asks the station to document the scope of its search so the absent
+    reply copy is not mistaken for proof. The office clerk and harbor master keep
+    their own records separate, and the group leaves with a bounded account of what
+    the station can verify but no answer about the chart or any future crossing.
+  key_events:
+  - The registrar records that the retained request and routing entry were found and
+    that no reply copy was located in the station records checked.
+  - Iri refuses to treat the missing copy as exoneration, accusation, or evidence
+    of the chart's mechanics.
+  - The harbor master keeps his account of the request and memory limit separate from
+    Iri's signed statement.
+  - The group carries the limited search record back for the families without promising
+    a result or deciding another launch.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: exposed restraint
+arc_pushes:
+- Iri continues the accepted search by comparing a specific retained station record
+  against the harbor office record without assigning a writer, reader, or cause.
+- The cost of judging someone she trusts remains active because the record narrows
+  what can be claimed without settling what happened.
+contract_compliance:
+- rule: Keep the culprit, exact chart mechanics, and crossing outcome open.
+  how_honored: The station records establish only a request, a routing entry, and
+    the limit of the retained search; no author, reader, cause, safe window, or future
+    decision is inferred.
+- rule: Preserve third-person limited POV through Iri.
+  how_honored: Both scenes use only what Iri sees, hears, remembers, and chooses to
+    record.
+- rule: Respect the stated content boundaries.
+  how_honored: Conflict comes from records, uncertainty, and trust; no explicit violence,
+    sex, torture, or child harm is proposed.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 7
+thematic_reinforcement: The search costs Iri the hope that an absent record will settle
+  her judgment; she makes the limit visible without turning it into a verdict.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-chapter-23-plan-20261209
+  request_id: chapter-23-plan-p7-chapter-23-plan-20261209:6db775d565e9aab1
+  request_sha256: 6db775d565e9aab1c155d5e25d4cc396566be6601601f4a9c44e2d361bc79bc8
+  source_fingerprint: aad1e35c540032fccd61cc061620f25e13e42e481662a29ca9e8f43bea9091ed
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md
+  - chapters/21/final.md
+  - chapters/22/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md
+  - chapters/21/final.md
+  - chapters/22/final.md

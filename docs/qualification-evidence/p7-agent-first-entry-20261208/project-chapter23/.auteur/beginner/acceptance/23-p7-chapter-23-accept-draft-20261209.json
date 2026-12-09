@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 23,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Iri, the harbor master, and the office clerk follow the unanswered station request to verify what the North Signal Station retained; the search recovers the request and a limited routing record but not the reply itself, leaving its reader and contents unresolved.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "16e870001d358e52053105a323c2aa1f22945c473508e516b253ec5dfad72ed3",
+  "chapter_index": 23,
+  "command_id": "p7-chapter-23-accept-draft-20261209",
+  "status": "complete"
+}

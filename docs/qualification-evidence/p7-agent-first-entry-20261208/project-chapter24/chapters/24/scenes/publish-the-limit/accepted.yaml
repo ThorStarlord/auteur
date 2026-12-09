@@ -1,0 +1,39 @@
+candidate_id: publish-the-limit:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: publish-the-limit
+  revision: 1
+  content_hash: sha256:d3edfd96505f09f731698dcfe2654636ad4fcb8063d834e0c6981d00f2addb36
+  path: chapters\24\scenes\publish-the-limit.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: agent-assisted
+  provider: OpenAI
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:0d9db06460a6d7323e2bc67cffb043a11472772ffe15375ae6d9eecef5a27f23
+generated_at: '2026-12-09T18:11:12.345366+00:00'
+accepted_at: '2026-12-09T18:12:15.835985+00:00'
+accepted_by: simulated-author-p7
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

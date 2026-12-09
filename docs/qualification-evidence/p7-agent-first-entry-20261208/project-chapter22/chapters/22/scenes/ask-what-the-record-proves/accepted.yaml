@@ -1,0 +1,39 @@
+candidate_id: ask-what-the-record-proves:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: ask-what-the-record-proves
+  revision: 1
+  content_hash: sha256:3fa6e345c2ed447bcd6fdb8096e5e50fce41b84993e21e7f4813bb6df00fb225
+  path: chapters\22\scenes\ask-what-the-record-proves.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: agent-assisted
+  provider: OpenAI
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:75354497db3cf42e130baa467b6c078f9349bd408535f5c90543169fe63a01c3
+generated_at: '2026-12-09T17:14:44.105918+00:00'
+accepted_at: '2026-12-09T17:15:02.198747+00:00'
+accepted_by: simulated-author-p7
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

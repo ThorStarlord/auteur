@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "command_id": "p7-chapter-24-draft-20261209",
+  "chapter_index": 24,
+  "candidate_id": "chapter-24-p7-chapter-24-draft-20261209",
+  "source_fingerprint": "7872e30e80b55ce7cbb2616567e08164f049c33b3ed42ecbd87c8cd070eefe43",
+  "request_id": "chapter-24-p7-chapter-24-draft-20261209:bdc548204a50d0ad",
+  "request_sha256": "bdc548204a50d0add5dc5c5da61479b1094a1cdec8ca7abaf453e6b2a067ce99",
+  "draft_version": 1,
+  "candidate_sha256": "c72cf4d250540e3a67268f3ae8626d3fbd410139458fe2aaed81b3c1057dea06",
+  "response_sha256": "346723c5089209298e2c853fe3a9aa487d01687b0b4232f7cf0031b4746c8180",
+  "response_file": "p7-chapter-24-draft-20261209.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

@@ -1,0 +1,132 @@
+scope: chapter
+chapter_index: 24
+chapter_summary: Iri returns to the harbor office with the station's limited search
+  record and her signed watch account. When the family representative asks her to
+  use trust or the missing reply to settle the harbor master's responsibility, Iri
+  refuses to turn either into proof; she places her own possible access on the public
+  record and asks that the unanswered question remain visible.
+scenes:
+- scene_id: separate-the-records
+  pov_character: Iri
+  location: Harbor office records room
+  summary: The family representative asks Iri whether the harbor master read the station
+    return and whether she can rule out her own hand on the chart. The clerk keeps
+    the station routing entry, the harbor master's account, Iri's watch record, and
+    her signed uncertainty separate; none supplies the missing reader or chart comparison.
+  key_events:
+  - The representative asks for one name that can explain the missed launch and the
+    duplicated windows.
+  - The harbor master confirms his request and repeats that he cannot reliably recall
+    the return contents or whether he read them.
+  - Iri says she cannot use trust to clear him or the absent station copy to accuse
+    him, and cannot rule out her own access from the watch record.
+  - The clerk shows which statements are signed and which record fields remain blank
+    rather than joining them into a single conclusion.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 8
+  emotional_tone: exposed pressure and distrust
+- scene_id: publish-the-limit
+  pov_character: Iri
+  location: Harbor office public record desk
+  summary: Iri asks the clerk to attach her dated watch account and the station's
+    search-limit note to the records available to the families, keeping the harbor
+    master's separate statement beside but not inside hers. The representative accepts
+    the papers without offering reassurance, and Iri lets her possible involvement
+    remain visible even though the record cannot establish what happened.
+  key_events:
+  - Iri reads her signed account against the station search note and marks the difference
+    between her documented watch, possible access, and an unauthenticated chart mark.
+  - She asks the clerk to preserve the source records separately and make the bounded
+    account available to the family representative.
+  - The harbor master does not ask Iri to speak for him or to join their statements;
+    his request and memory limit remain his own account.
+  - The representative takes the copy but says it does not tell the families who changed
+    the chart or whether anyone can be trusted.
+  - Iri leaves the open question in the record rather than presenting uncertainty
+    as innocence, accusation, or a safe crossing instruction.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 8
+  emotional_tone: costly resolve
+arc_pushes:
+- Iri continues the accepted search without replaying the already-touched Commitment
+  to search milestone; she acts on the evidence limit by preserving her own possible
+  involvement for scrutiny.
+- Iri accepts that trust and an absent reply cannot establish what the harbor master
+  knew, and allows that uncertainty to change what she makes public.
+contract_compliance:
+- rule: Keep the culprit, exact chart mechanics, and crossing outcome open.
+  how_honored: The public record separates the watch, request, routing, and search-limit
+    evidence and names no chart handler, reader, cause, safe window, or future crossing
+    decision.
+- rule: Preserve third-person limited POV through Iri.
+  how_honored: Both scenes remain within what Iri observes, hears, remembers, and
+    chooses to record.
+- rule: Respect the stated content boundaries.
+  how_honored: Tension comes from records, exposure, and strained trust; there is
+    no explicit violence, sex, torture, or child harm.
+- rule: Preserve the mandatory bittersweet ending tone across the work.
+  how_honored: The chapter offers accountability without vindication or a repaired
+    relationship; it does not assert the final Book outcome.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 8
+thematic_reinforcement: The evidence costs Iri the shelter of trust, and she acts
+  by making her own uncertainty answerable without pretending that the record has
+  settled the case.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-chapter-24-plan-20261209
+  request_id: chapter-24-plan-p7-chapter-24-plan-20261209:57579010cc87c1aa
+  request_sha256: 57579010cc87c1aa3e1967b0413cd92704e23a31e2a867c12270d6f526465976
+  source_fingerprint: d6ab2641c112f08c608d8f037c10ebb6a4751a2e0ba704b00311833b665e1d2b
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md
+  - chapters/21/final.md
+  - chapters/22/final.md
+  - chapters/23/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md
+  - chapters/21/final.md
+  - chapters/22/final.md
+  - chapters/23/final.md

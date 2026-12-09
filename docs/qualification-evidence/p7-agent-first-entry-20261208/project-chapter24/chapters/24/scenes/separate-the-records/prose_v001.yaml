@@ -1,0 +1,45 @@
+candidate_id: separate-the-records:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: separate-the-records
+  revision: 1
+  content_hash: sha256:8245a6fdb9eec015ba29326b1183f6034a652642da40b157490db92c653ea43d
+  path: chapters\24\scenes\separate-the-records.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: agent-assisted
+  provider: OpenAI
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:54ed9094736e602de9cffb06512b799680760420f6cc19a108a2daf09e484d6e
+generated_at: '2026-12-09T18:11:07.816800+00:00'
+accepted_at: '2026-12-09T18:12:09.071435+00:00'
+accepted_by: simulated-author-p7
+accepted_revision: 1
+validation_findings:
+- code: private_knowledge_exposure
+  severity: warning
+  confidence: high
+  message: limited POV prose exposes another character's private knowledge
+  recommended_action: attribute the knowledge to dialogue/action or make the perspective
+    explicit
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null
