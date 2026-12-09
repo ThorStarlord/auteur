@@ -22,7 +22,9 @@ import yaml
 
 from auteur.expression.book import BookExpressionStore
 from auteur.expression.composition import (
+    CHAPTER_TITLE_MARKER_RE,
     END_MARKER_RE,
+    END_CHAPTER_TITLE_MARKER_RE,
     END_TRANSITION_MARKER_RE,
     MARKER_RE,
     TRANSITION_MARKER_RE,
@@ -380,6 +382,8 @@ class BookManuscriptParser:
                     END_MARKER_RE,
                     TRANSITION_MARKER_RE,
                     END_TRANSITION_MARKER_RE,
+                    CHAPTER_TITLE_MARKER_RE,
+                    END_CHAPTER_TITLE_MARKER_RE,
                 )
             )
             if chapter_owned_marker:

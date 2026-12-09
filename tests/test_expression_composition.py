@@ -4,6 +4,8 @@ import pytest
 import yaml
 
 from auteur.expression import ChapterExpressionStore, ExpressionStore
+from auteur.expression.book import BookExpressionStore
+from auteur.expression.reconciliation import ReconciliationStore
 from auteur.provenance import ArtifactStore, Lifecycle
 
 
@@ -12,10 +14,12 @@ def write_yaml(path: Path, payload: dict) -> None:
     path.write_text(yaml.safe_dump(payload, sort_keys=False), encoding="utf-8")
 
 
-def make_project(tmp_path: Path) -> tuple[Path, list[Path], Path]:
+def make_project(tmp_path: Path, *, outline_overrides: dict | None = None) -> tuple[Path, list[Path], Path]:
     project = tmp_path / "project"
     outline = project / "chapter_07.yaml"
-    write_yaml(outline, {"id": "chapter_07", "chapter_id": "chapter_07", "scenes": ["scene_07_02", "scene_07_01", "scene_07_03"]})
+    outline_data = {"id": "chapter_07", "chapter_id": "chapter_07", "scenes": ["scene_07_02", "scene_07_01", "scene_07_03"]}
+    outline_data.update(outline_overrides or {})
+    write_yaml(outline, outline_data)
     ArtifactStore(project).accept(outline, "chapter_outline")
     scenes = []
     expressions = ExpressionStore(project)
@@ -43,17 +47,72 @@ def test_three_accepted_scene_expressions_compose_with_markers_and_section_map(t
     assert {scene: scene.read_text(encoding="utf-8") for scene in scenes} == before
 
 
+def test_accepted_chapter_title_is_a_fresh_chapter_section_and_survives_book_export(tmp_path: Path) -> None:
+    project, _, _ = make_project(tmp_path)
+    final = project / "chapters" / "07" / "final.md"
+    final.parent.mkdir(parents=True, exist_ok=True)
+    final.write_text("# The Column\n\nAccepted Chapter prose stays outside Scene inputs.\n", encoding="utf-8")
+    store = ChapterExpressionStore(project)
+
+    assembly = store.compose("07")
+    manuscript = (store.chapter_dir("07") / "chapter_v001.md").read_text(encoding="utf-8")
+    clean = store.clean_export(assembly.artifact_id)
+
+    assert "<!-- auteur:chapter-title id=chapter_07 -->\n# The Column\n<!-- auteur:end-chapter-title id=chapter_07 -->" in manuscript
+    assert assembly.section_map[0] == {"section_id": "chapter_07:title", "kind": "chapter_title"}
+    assert assembly.source_chapter_prose["path"] == "chapters/07/final.md"
+    assert assembly.source_chapter_prose["title"] == "# The Column"
+    assert assembly.transformation["version"] == 2
+    assert clean.startswith("# The Column\n")
+    assert "Accepted Chapter prose stays outside Scene inputs." not in clean
+    assert "auteur:chapter-title" not in clean
+
+    store.accept(assembly.artifact_id)
+    book = BookExpressionStore(project).compose(["chapter_07"])
+    book_text = BookExpressionStore(project)._path(book["revision"], "md").read_text(encoding="utf-8")
+    assert "# The Column" in book_text
+    assert "auteur:chapter-title" not in book_text
+
+    final.write_text("# The Ledger\n\nAccepted Chapter prose stays outside Scene inputs.\n", encoding="utf-8")
+    status = store.status(assembly.artifact_id)
+    assert status["freshness"] == "stale"
+    assert any(item["code"] == "chapter_prose_changed" for item in status["stale_reasons"])
+
+
+def test_chapter_title_reconciliation_stays_at_chapter_scope(tmp_path: Path) -> None:
+    project, _, _ = make_project(tmp_path)
+    final = project / "chapters" / "07" / "final.md"
+    final.parent.mkdir(parents=True, exist_ok=True)
+    final.write_text("# The Column\n\nAccepted prose.\n", encoding="utf-8")
+    composition = ChapterExpressionStore(project)
+    assembly = composition.compose("07")
+    manuscript = composition.chapter_dir("07") / "title-edit.md"
+    internal = (composition.chapter_dir("07") / "chapter_v001.md").read_text(encoding="utf-8")
+    manuscript.write_text(internal.replace("# The Column", "# The Register"), encoding="utf-8")
+
+    reconciliation = ReconciliationStore(project)
+    report = reconciliation.inspect(manuscript, assembly.artifact_id)
+    title_finding = next(item for item in report["findings"] if item["classification"] == "chapter_title_modified")
+    proposals = reconciliation.propose(report["inspection_id"])
+
+    assert title_finding["owner"] == "Chapter Expression"
+    assert title_finding["source_section"] == "chapter_07:title"
+    assert not any(item["classification"] == "modified" for item in report["findings"])
+    assert proposals["proposal_ids"] == []
+
+
 def test_chapter_composition_reads_cartographer_scene_id_fields(tmp_path: Path) -> None:
-    project, _, outline = make_project(tmp_path)
-    data = yaml.safe_load(outline.read_text(encoding="utf-8"))
-    data["chapter_index"] = 7
-    data["chapter_summary"] = "Resolve the archive question."
-    data["scenes"] = [
-        {"scene_id": scene_id, "summary": f"Outline for {scene_id}."}
-        for scene_id in ("scene_07_02", "scene_07_01", "scene_07_03")
-    ]
-    write_yaml(outline, data)
-    ArtifactStore(project).accept(outline, "chapter_outline")
+    project, _, _ = make_project(
+        tmp_path,
+        outline_overrides={
+            "chapter_index": 7,
+            "chapter_summary": "Resolve the archive question.",
+            "scenes": [
+                {"scene_id": scene_id, "summary": f"Outline for {scene_id}."}
+                for scene_id in ("scene_07_02", "scene_07_01", "scene_07_03")
+            ],
+        },
+    )
 
     assembly = ChapterExpressionStore(project).compose("07")
 

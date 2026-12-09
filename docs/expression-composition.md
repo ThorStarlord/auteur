@@ -1,10 +1,11 @@
 # Expression Composition
 
 Expression Composition is a Layer 4 operation that assembles accepted Scene
-Expressions into a derived Chapter Expression snapshot.
+Expressions and the accepted Chapter's title into a derived Chapter Expression
+snapshot.
 
 ```text
-Accepted Scene Expressions → deterministic Chapter Expression assembly
+Accepted Chapter title + accepted Scene Expressions → deterministic Chapter Expression assembly
 ```
 
 ## Ownership
@@ -14,6 +15,13 @@ derived, provenance-rich assembly and is never a second silent source of truth.
 Accepting an assembly approves its selected source revisions; it does not
 change Scene Realization, Scene Expression, Structure, Story Identity, or the
 Bible, and does not mean the Chapter is publication-ready.
+
+When `chapters/<chapter>/final.md` exists and begins with a level-one Markdown
+heading, the composer preserves that leading heading as a separate
+Chapter-owned Expression section.
+Only that heading is read from accepted Chapter prose; the Scene Expressions
+remain the source of the assembled Scene sections. The Chapter title is never
+copied into Scene prose or Realization.
 
 ## Stable markers
 
@@ -29,6 +37,15 @@ Markers are stored in the internal manuscript and duplicated in the metadata
 section map. Clean export may remove them. Missing, malformed, or duplicated
 markers are invalid for future reconciliation. Character offsets are never the
 sole mapping mechanism.
+
+An accepted Chapter title uses a separate marker pair and remains outside all
+Scene sections:
+
+```html
+<!-- auteur:chapter-title id=chapter_07 -->
+# The Column
+<!-- auteur:end-chapter-title id=chapter_07 -->
+```
 
 ## Transition representation
 
@@ -55,9 +72,10 @@ Automatic transition generation is outside this pilot.
 id: expression.compose_chapter
 category: projection
 family: knowledge_evaluation
-version: 1
+version: 2
 inputs:
   - accepted Chapter Structure
+  - optional accepted Chapter prose title
   - accepted Scene Expressions
   - optional accepted transition text
 outputs:
@@ -79,9 +97,12 @@ failure_policy:
   partial_accepted_output: forbidden
 ```
 
-The composer preserves Chapter order, Scene IDs, selected Expression and
-Realization revisions, Scene prose, and transition ownership. It creates only
-markers, separators, manifest metadata, and derived assembly output.
+The composer preserves the accepted Chapter's first level-one heading when
+available, Chapter order, Scene IDs, selected Expression and Realization
+revisions, Scene prose, and transition ownership. It records the Chapter prose
+path and content hash for freshness, and creates only markers, separators,
+manifest metadata, and derived assembly output. Existing projects without an
+accepted `final.md` continue to compose without a title section.
 
 ## Storage
 
@@ -111,10 +132,11 @@ scene_03 → prose_v005
 Each selected revision must be accepted, valid, fresh, or explicitly
 acknowledged as divergent, and recorded in the assembly manifest.
 
-An assembly becomes stale when its Chapter Structure, selected Scene
-Expression, source Scene, transition, or transformation version changes.
-Formatting-only equivalent changes follow canonical hashing behavior. Stale
-assemblies remain preserved and are never regenerated automatically.
+An assembly becomes stale when its Chapter Structure, accepted Chapter prose,
+selected Scene Expression, source Scene, transition, or transformation version
+changes. Formatting-only equivalent changes follow canonical hashing
+behavior. Stale assemblies remain preserved and are never regenerated
+automatically.
 
 ## Acceptance
 
@@ -126,9 +148,11 @@ without the explicit review path. Acceptance never mutates upstream artifacts.
 ## External edits and round-trip boundary
 
 The pilot only supports marker-preserving inspection and clean marker removal.
-Markerless or ambiguously marked external edits become unresolved Chapter
-divergence. They may be preserved, compared, or turned into proposals, but are
-not heuristically split back into Scene Expressions.
+Chapter-title changes remain Chapter-owned findings and are never routed as
+Scene Expression proposals. Markerless or ambiguously marked external edits
+become unresolved Chapter divergence. They may be preserved, compared, or
+turned into proposals, but are not heuristically split back into Scene
+Expressions.
 
 Direct Chapter edits create a Chapter Expression candidate. They do not mutate
 Scene prose. Section-aware editing, semantic merge, and full reconciliation

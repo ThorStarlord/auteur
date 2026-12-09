@@ -12,7 +12,9 @@ from auteur.provenance import ArtifactStore, Lifecycle
 
 from auteur.expression.composition import (
     ChapterExpressionStore,
+    CHAPTER_TITLE_MARKER_RE,
     END_MARKER_RE,
+    END_CHAPTER_TITLE_MARKER_RE,
     END_TRANSITION_MARKER_RE,
     MARKER_RE,
     TRANSITION_MARKER_RE,
@@ -100,12 +102,38 @@ class ReconciliationStore:
             malformed.append({"line": current["start_line"], "evidence": "missing transition closing marker"})
         return blocks, malformed
 
+    @staticmethod
+    def _chapter_title_blocks(text: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+        blocks, malformed = [], []
+        current = None
+        for line_no, line in enumerate(text.splitlines(), 1):
+            start = CHAPTER_TITLE_MARKER_RE.match(line)
+            end = END_CHAPTER_TITLE_MARKER_RE.match(line)
+            if start:
+                if current is not None:
+                    malformed.append({"line": line_no, "evidence": line})
+                current = {"chapter_id": start.group(1), "start_line": line_no, "lines": []}
+            elif end:
+                if current is None or current["chapter_id"] != end.group(1):
+                    malformed.append({"line": line_no, "evidence": line})
+                elif current is not None:
+                    current["end_line"] = line_no
+                    current["text"] = "\n".join(current["lines"]).strip()
+                    blocks.append(current)
+                    current = None
+            elif current is not None:
+                current["lines"].append(line)
+        if current is not None:
+            malformed.append({"line": current["start_line"], "evidence": "missing Chapter title closing marker"})
+        return blocks, malformed
+
     def inspect(self, manuscript: Path, against: str) -> dict[str, Any]:
         assembly = self.composition.inspect(against)
         text = Path(manuscript).read_text(encoding="utf-8")
         imported_hash = _hash(text)
         blocks, malformed = self._blocks(text)
         transition_blocks, malformed_transitions = self._transition_blocks(text)
+        chapter_title_blocks, malformed_titles = self._chapter_title_blocks(text)
         marker_report = self.composition.inspect_markers(text)
         inspection_id = f"inspection_{datetime.now(timezone.utc).strftime('%Y%m%d%H%M%S%f')}"
         findings: list[dict[str, Any]] = []
@@ -120,6 +148,24 @@ class ReconciliationStore:
                 findings.append(self._finding(inspection_id, "malformed", "unresolved", None, imported_hash, item.get("message", "Malformed marker"), [item.get("recommended_action", "repair the marker")]))
         for item in malformed_transitions:
             findings.append(self._finding(inspection_id, "transition_malformed", "unresolved", None, imported_hash, item.get("evidence", "Malformed transition marker"), ["repair the transition marker"], owner="Chapter transition"))
+        for item in malformed_titles:
+            findings.append(self._finding(inspection_id, "chapter_title_malformed", "unresolved", None, imported_hash, item.get("evidence", "Malformed Chapter title marker"), ["repair the Chapter title marker"], owner="Chapter Expression"))
+        chapter_title_source = assembly.source_chapter_prose or {}
+        expected_title = chapter_title_source.get("title")
+        chapter_id = assembly.source_chapter["artifact_id"]
+        if not markerless:
+            if len(chapter_title_blocks) > 1:
+                findings.append(self._finding(inspection_id, "chapter_title_duplicated", "error", f"{chapter_id}:title", _hash(expected_title or ""), "Chapter title section appears more than once", ["retain one Chapter title section"], owner="Chapter Expression"))
+            elif expected_title and not chapter_title_blocks:
+                findings.append(self._finding(inspection_id, "chapter_title_missing", "review_required", f"{chapter_id}:title", _hash(expected_title), "Chapter title section is missing", ["restore the Chapter title", "retain the omission as Chapter divergence"], owner="Chapter Expression"))
+            elif chapter_title_blocks:
+                title_block = chapter_title_blocks[0]
+                if title_block["chapter_id"] != chapter_id:
+                    findings.append(self._finding(inspection_id, "chapter_title_unmapped", "unresolved", f"{chapter_id}:title", _hash(expected_title or ""), "Chapter title marker identifies a different Chapter", ["restore the matching Chapter title marker"], owner="Chapter Expression"))
+                elif not expected_title:
+                    findings.append(self._finding(inspection_id, "chapter_title_added", "review_required", f"{chapter_id}:title", _hash(""), "A Chapter title section was added without an accepted Chapter title source", ["retain as Chapter-local divergence"], observed_hash=_hash(title_block["text"]), detail={"original": "", "replacement": title_block["text"]}, owner="Chapter Expression"))
+                elif title_block["text"] != expected_title:
+                    findings.append(self._finding(inspection_id, "chapter_title_modified", "review_required", f"{chapter_id}:title", _hash(expected_title), "Chapter title changed", ["retain as Chapter-local divergence", "review the Chapter title separately"], observed_hash=_hash(title_block["text"]), detail={"original": expected_title, "replacement": title_block["text"]}, owner="Chapter Expression"))
         for scene_id, item in ({} if markerless else expected).items():
             occurrences = [block for block in blocks if block["scene_id"] == scene_id]
             if not occurrences:
@@ -176,7 +222,7 @@ class ReconciliationStore:
                 findings.append(self._finding(inspection_id, classification, "review_required", transition["transition_id"], transition["content_hash"], "Chapter-owned transition changed" if classification == "transition_modified" else "Chapter transition ownership is unresolved", actions, observed_hash=_hash(observed), owner="Chapter transition", source_revision=transition["revision"], detail={"original": expected_transition, "replacement": observed}))
         if set(actual_ids) == set(expected_order) and actual_ids != expected_order:
             findings.append(self._finding(inspection_id, "moved", "review_required", None, imported_hash, f"Scene order changed from {' → '.join(expected_order)} to {' → '.join(actual_ids)}", ["create a Structure proposal", "retain Chapter-local order divergence"], detail={"previous_order": expected_order, "current_order": actual_ids}))
-        outside = "" if markerless else self._outside_text(text, blocks, transition_blocks, assembly.transitions)
+        outside = "" if markerless else self._outside_text(text, blocks, transition_blocks, chapter_title_blocks, assembly.transitions)
         if outside.strip():
             findings.append(self._finding(inspection_id, "unsourced", "review_required", None, imported_hash, "Text exists outside known Scene ownership", ["assign it as a transition", "retain Chapter-local divergence", "map it manually"], detail={"text": outside}))
         if len([item for item in findings if item["classification"] == "modified"]) > 1:
@@ -187,7 +233,7 @@ class ReconciliationStore:
             report_status = "unresolved" if any(item["severity"] in {"error", "unresolved"} for item in findings) else "inspected"
         primary = {"classification": "markerless", "severity": "unresolved", "summary": "Scene and transition ownership cannot be established."} if markerless else None
         consequences = [{"code": "scene_mapping_unavailable", "scene_ids": expected_order}, {"code": "transition_mapping_unavailable", "transition_ids": [item["transition_id"] for item in assembly.transitions]}] if markerless else []
-        report = {"inspection_id": inspection_id, "source_assembly": {"artifact_id": assembly.artifact_id, "revision": assembly.revision, "content_hash": assembly.content_hash}, "external_manuscript": {"path": str(Path(manuscript)), "content_hash": imported_hash, "marker_state": marker_report["status"]}, "recognized_transitions": [{"transition_id": item["transition_id"], "owner": "Chapter transition", "classification": "unchanged_transition" if not markerless else "unmapped"} for item in assembly.transitions], "findings": findings, "status": report_status, "created_at": datetime.now(timezone.utc).isoformat()}
+        report = {"inspection_id": inspection_id, "source_assembly": {"artifact_id": assembly.artifact_id, "revision": assembly.revision, "content_hash": assembly.content_hash}, "external_manuscript": {"path": str(Path(manuscript)), "content_hash": imported_hash, "marker_state": marker_report["status"]}, "recognized_chapter_title": {"chapter_id": chapter_id, "owner": "Chapter Expression", "source_section": f"{chapter_id}:title", "classification": "unchanged" if expected_title and chapter_title_blocks and chapter_title_blocks[0]["text"] == expected_title else "divergent" if chapter_title_blocks else "missing" if expected_title else "absent"}, "recognized_transitions": [{"transition_id": item["transition_id"], "owner": "Chapter transition", "classification": "unchanged_transition" if not markerless else "unmapped"} for item in assembly.transitions], "findings": findings, "status": report_status, "created_at": datetime.now(timezone.utc).isoformat()}
         if primary is not None:
             report["primary_finding"] = primary
             report["consequences"] = consequences
@@ -198,12 +244,14 @@ class ReconciliationStore:
         return report
 
     @staticmethod
-    def _outside_text(text: str, blocks: list[dict[str, Any]], transition_blocks: list[dict[str, Any]], transitions: list[dict[str, Any]]) -> str:
+    def _outside_text(text: str, blocks: list[dict[str, Any]], transition_blocks: list[dict[str, Any]], chapter_title_blocks: list[dict[str, Any]], transitions: list[dict[str, Any]]) -> str:
         lines = text.splitlines()
         owned = set()
         for block in blocks:
             owned.update(range(block["start_line"] - 1, block["end_line"]))
         for block in transition_blocks:
+            owned.update(range(block["start_line"] - 1, block["end_line"]))
+        for block in chapter_title_blocks:
             owned.update(range(block["start_line"] - 1, block["end_line"]))
         for transition in transitions:
             before = next((item for item in blocks if item["scene_id"] == transition["before_scene"]), None)
@@ -213,7 +261,7 @@ class ReconciliationStore:
                 # Adjacent gaps belong to the declared Chapter transition even
                 # when their content changed; classification owns the delta.
                 owned.update(range(start, end))
-        markers = (MARKER_RE, END_MARKER_RE, TRANSITION_MARKER_RE, END_TRANSITION_MARKER_RE)
+        markers = (MARKER_RE, END_MARKER_RE, TRANSITION_MARKER_RE, END_TRANSITION_MARKER_RE, CHAPTER_TITLE_MARKER_RE, END_CHAPTER_TITLE_MARKER_RE)
         return "\n".join(line for index, line in enumerate(lines) if index not in owned and not any(pattern.match(line) for pattern in markers))
 
     @staticmethod

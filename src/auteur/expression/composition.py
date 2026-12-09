@@ -15,6 +15,8 @@ MARKER_RE = re.compile(r"^<!-- auteur:scene id=([^ ]+) expression_revision=(\d+)
 END_MARKER_RE = re.compile(r"^<!-- auteur:end-scene id=([^ ]+) -->$")
 TRANSITION_MARKER_RE = re.compile(r"^<!-- auteur:transition id=([^ ]+) revision=(\d+) -->$")
 END_TRANSITION_MARKER_RE = re.compile(r"^<!-- auteur:end-transition id=([^ ]+) -->$")
+CHAPTER_TITLE_MARKER_RE = re.compile(r"^<!-- auteur:chapter-title id=([^ ]+) -->$")
+END_CHAPTER_TITLE_MARKER_RE = re.compile(r"^<!-- auteur:end-chapter-title id=([^ ]+) -->$")
 
 
 class ChapterExpression(BaseModel):
@@ -27,6 +29,7 @@ class ChapterExpression(BaseModel):
     authority: str = "derived"
     review_state: ReviewState = ReviewState.NONE
     source_chapter: dict[str, Any]
+    source_chapter_prose: dict[str, Any] | None = None
     source_scenes: list[dict[str, Any]]
     transitions: list[dict[str, Any]] = Field(default_factory=list)
     transition_source_hash: str | None = None
@@ -44,7 +47,7 @@ def _hash_text(value: str) -> str:
 
 
 class ChapterExpressionStore:
-    """Focused deterministic assembly of accepted Scene Expressions."""
+    """Deterministic assembly of an accepted Chapter title and Scene Expressions."""
 
     def __init__(self, project: Path):
         self.project = Path(project)
@@ -83,6 +86,18 @@ class ChapterExpressionStore:
             if path.exists():
                 return path
         raise FileNotFoundError(f"Chapter Structure not found for {identifier}")
+
+    def _chapter_prose(self, chapter: str | int) -> Path:
+        identifier = self.chapter_id(chapter)
+        number = identifier.removeprefix("chapter_")
+        return self.project / "chapters" / number / "final.md"
+
+    @staticmethod
+    def _first_level_heading(text: str) -> str | None:
+        for line in text.splitlines():
+            if line.strip():
+                return line if re.match(r"^ {0,3}#(?!#)\s+\S", line) else None
+        return None
 
     def _scene_path(self, scene_id: str) -> Path:
         matches = list(self.project.glob(f"chapters/*/scenes/{scene_id}.yaml"))
@@ -157,6 +172,16 @@ class ChapterExpressionStore:
         if chapter_status.revision != metadata.source_chapter["revision"] or chapter_store.content_hash(chapter_path) != metadata.source_chapter["content_hash"]:
             current_order = self._scene_order(yaml.safe_load(chapter_path.read_text(encoding="utf-8")) or {})
             stale_reasons.append({"code": "chapter_structure_changed", "previous_order": metadata.source_order, "current_order": current_order, "message": "Chapter Structure or Scene order changed"})
+        chapter_prose_source = metadata.source_chapter_prose
+        if chapter_prose_source is not None:
+            chapter_prose_path = self._chapter_prose(metadata.source_chapter["artifact_id"])
+            chapter_prose_exists = chapter_prose_path.is_file()
+            if chapter_prose_exists != chapter_prose_source.get("exists") or (
+                chapter_prose_exists
+                and _hash_text(chapter_prose_path.read_text(encoding="utf-8"))
+                != chapter_prose_source.get("content_hash")
+            ):
+                stale_reasons.append({"code": "chapter_prose_changed", "message": "Accepted Chapter prose changed"})
         transition_path = self._transition_manifest_path(metadata.source_chapter["artifact_id"])
         if metadata.transition_source_hash and transition_path.exists() and _hash_text(transition_path.read_text(encoding="utf-8")) != metadata.transition_source_hash:
             stale_reasons.append({"code": "transition_changed", "message": "Chapter-owned transition content changed"})
@@ -220,11 +245,30 @@ class ChapterExpressionStore:
             raise ValueError("Chapter Structure must be accepted and valid")
         raw = yaml.safe_load(outline_path.read_text(encoding="utf-8")) or {}
         scene_ids = self._scene_order(raw)
+        chapter_prose_path = self._chapter_prose(chapter)
+        chapter_prose_exists = chapter_prose_path.is_file()
+        chapter_prose_text = chapter_prose_path.read_text(encoding="utf-8") if chapter_prose_exists else ""
+        chapter_title = self._first_level_heading(chapter_prose_text) if chapter_prose_exists else None
+        chapter_prose_source = {
+            "path": chapter_prose_path.relative_to(self.project).as_posix(),
+            "exists": chapter_prose_exists,
+            "content_hash": _hash_text(chapter_prose_text) if chapter_prose_exists else None,
+            "title": chapter_title,
+        }
         selected: list[dict[str, Any]] = []
         sections: list[dict[str, Any]] = []
         chunks: list[str] = []
         transition_data = []
         review_required = False
+        if chapter_title is not None:
+            chapter_id = self.chapter_id(chapter)
+            chunks.extend([
+                f"<!-- auteur:chapter-title id={chapter_id} -->",
+                chapter_title,
+                f"<!-- auteur:end-chapter-title id={chapter_id} -->",
+                "",
+            ])
+            sections.append({"section_id": f"{chapter_id}:title", "kind": "chapter_title"})
         if transitions is None:
             transitions = self.load_transitions(chapter)
         transition_findings: list[dict[str, Any]] = []
@@ -289,7 +333,7 @@ class ChapterExpressionStore:
         text = "\n".join(chunks).rstrip() + "\n"
         revision = self._next_revision(chapter)
         artifact_id = f"{self.chapter_id(chapter)}:expression_v{revision:03d}"
-        metadata = ChapterExpression(artifact_id=artifact_id, revision=revision, lifecycle=lifecycle, authority=authority, review_state=ReviewState.REVIEW_REQUIRED if review_required or transition_findings else ReviewState.NONE, source_chapter={"artifact_id": self.chapter_id(chapter), "revision": outline_status.revision, "content_hash": chapter_store.content_hash(outline_path)}, source_scenes=selected, transitions=transition_data, section_map=sections, source_order=scene_ids, transition_source_hash=_hash_text(yaml.safe_dump(transitions, sort_keys=False)) if transitions else None, content_hash=_hash_text(text), transformation=transformation or {"id": "expression.compose_chapter", "version": 1, "executor": "deterministic"}, validation_findings=transition_findings)
+        metadata = ChapterExpression(artifact_id=artifact_id, revision=revision, lifecycle=lifecycle, authority=authority, review_state=ReviewState.REVIEW_REQUIRED if review_required or transition_findings else ReviewState.NONE, source_chapter={"artifact_id": self.chapter_id(chapter), "revision": outline_status.revision, "content_hash": chapter_store.content_hash(outline_path)}, source_chapter_prose=chapter_prose_source, source_scenes=selected, transitions=transition_data, section_map=sections, source_order=scene_ids, transition_source_hash=_hash_text(yaml.safe_dump(transitions, sort_keys=False)) if transitions else None, content_hash=_hash_text(text), transformation=transformation or {"id": "expression.compose_chapter", "version": 2, "executor": "deterministic"}, validation_findings=transition_findings)
         directory = self.chapter_dir(chapter)
         directory.mkdir(parents=True, exist_ok=True)
         md_path, yaml_path = directory / f"chapter_v{revision:03d}.md", directory / f"chapter_v{revision:03d}.yaml"
@@ -335,7 +379,7 @@ class ChapterExpressionStore:
         self.inspect(expression_id)
         path = self._metadata_path(expression_id).with_suffix(".md")
         text = path.read_text(encoding="utf-8")
-        lines = [line for line in text.splitlines() if not any(pattern.match(line) for pattern in (MARKER_RE, END_MARKER_RE, TRANSITION_MARKER_RE, END_TRANSITION_MARKER_RE))]
+        lines = [line for line in text.splitlines() if not any(pattern.match(line) for pattern in (MARKER_RE, END_MARKER_RE, TRANSITION_MARKER_RE, END_TRANSITION_MARKER_RE, CHAPTER_TITLE_MARKER_RE, END_CHAPTER_TITLE_MARKER_RE))]
         return "\n".join(lines).rstrip() + "\n"
 
     @staticmethod
@@ -344,15 +388,37 @@ class ChapterExpressionStore:
         findings: list[dict[str, str]] = []
         scenes: list[str] = []
         open_scene: str | None = None
+        chapter_titles: list[str] = []
+        open_chapter_title: str | None = None
+        recognized_markers = (
+            MARKER_RE,
+            END_MARKER_RE,
+            TRANSITION_MARKER_RE,
+            END_TRANSITION_MARKER_RE,
+            CHAPTER_TITLE_MARKER_RE,
+            END_CHAPTER_TITLE_MARKER_RE,
+        )
         for line_number, line in enumerate(text.splitlines(), 1):
-            if "<!-- auteur:" in line and not any(pattern.match(line) for pattern in (MARKER_RE, END_MARKER_RE, TRANSITION_MARKER_RE, END_TRANSITION_MARKER_RE)):
+            if "<!-- auteur:" in line and not any(pattern.match(line) for pattern in recognized_markers):
                 findings.append({"code": "malformed_marker", "line": str(line_number), "message": "Malformed Auteur marker-like syntax", "recommended_action": "restore the exact marker grammar"})
                 continue
+            title_start = CHAPTER_TITLE_MARKER_RE.match(line)
+            title_end = END_CHAPTER_TITLE_MARKER_RE.match(line)
             start = MARKER_RE.match(line)
             end = END_MARKER_RE.match(line)
-            if start:
+            if title_start:
+                chapter_id = title_start.group(1)
+                if open_chapter_title is not None or open_scene is not None or chapter_id in chapter_titles:
+                    findings.append({"code": "ambiguous_marker", "line": str(line_number), "message": f"duplicate or nested Chapter title marker: {chapter_id}", "recommended_action": "retain one Chapter title section outside Scene sections"})
+                chapter_titles.append(chapter_id)
+                open_chapter_title = chapter_id
+            elif title_end:
+                if open_chapter_title != title_end.group(1):
+                    findings.append({"code": "ambiguous_marker", "line": str(line_number), "message": f"unmatched Chapter title end marker: {title_end.group(1)}", "recommended_action": "match the closing ID to its Chapter title marker"})
+                open_chapter_title = None
+            elif start:
                 scene_id = start.group(1)
-                if open_scene is not None or scene_id in scenes:
+                if open_scene is not None or open_chapter_title is not None or scene_id in scenes:
                     findings.append({"code": "ambiguous_marker", "line": str(line_number), "message": f"duplicate or nested Scene marker: {scene_id}", "recommended_action": "retain one ordered section marker"})
                 scenes.append(scene_id)
                 open_scene = scene_id
@@ -362,9 +428,11 @@ class ChapterExpressionStore:
                 open_scene = None
         if open_scene is not None:
             findings.append({"code": "missing_marker", "line": str(len(text.splitlines())), "message": f"missing end marker for {open_scene}", "recommended_action": f"add <!-- auteur:end-scene id={open_scene} -->"})
+        if open_chapter_title is not None:
+            findings.append({"code": "missing_marker", "line": str(len(text.splitlines())), "message": f"missing end marker for Chapter title {open_chapter_title}", "recommended_action": f"add <!-- auteur:end-chapter-title id={open_chapter_title} -->"})
         if not scenes:
             findings.append({"code": "unresolved_divergence", "line": "1", "message": "Chapter prose has no stable Scene markers", "recommended_action": "restore markers, manually map sections, retain Chapter divergence, create Scene candidates, or discard the import"})
-        return {"scene_ids": scenes, "findings": findings, "status": "unresolved_divergence" if findings else "mapped"}
+        return {"scene_ids": scenes, "chapter_title_ids": chapter_titles, "findings": findings, "status": "unresolved_divergence" if findings else "mapped"}
 
     def inspect_manuscript(self, manuscript: Path, against: str) -> dict[str, Any]:
         text = Path(manuscript).read_text(encoding="utf-8")
