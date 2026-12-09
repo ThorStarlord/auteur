@@ -31,6 +31,7 @@ from typing import Any, Callable
 from urllib.parse import urlparse, parse_qs
 
 from pydantic import ValidationError
+import yaml
 
 from auteur.llm import LLMClient
 from auteur.llm.factory import build_client
@@ -97,6 +98,7 @@ from .workspace_index import list_workspace_summaries
 from .projections import WorkspaceProjection
 from .continuation import build_contextual_chapter_plan, build_contextual_scene_plans
 from .chapter_planning import (
+    _chapter_outline_path,
     accept_chapter_plan,
     prepare_chapter_plan,
     project_chapter_planning,
@@ -1111,9 +1113,23 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 try:
                     from .chapter_generation import prepare_chapter_generation
 
-                    planning = project_chapter_planning(self.project_root, chapter_index)
-                    if not planning["outline_ready"]:
-                        raise ValueError(f"Chapter {chapter_index} needs a current accepted Chapter plan first")
+                    outline_path = _chapter_outline_path(self.project_root, chapter_index)
+                    outline = (
+                        yaml.safe_load(outline_path.read_text(encoding="utf-8"))
+                        if outline_path.is_file()
+                        else None
+                    )
+                    provenance = outline.get("source_provenance", {}) if isinstance(outline, dict) else {}
+                    has_prior_context_provenance = (
+                        isinstance(provenance, dict)
+                        and provenance.get("kind") == "accepted_prior_chapter_context"
+                    )
+                    if not has_prior_context_provenance:
+                        planning = project_chapter_planning(self.project_root, chapter_index)
+                        if not planning["outline_ready"]:
+                            raise ValueError(
+                                f"Chapter {chapter_index} needs a current accepted Chapter plan first"
+                            )
                     prepared = prepare_chapter_generation(
                         self.project_root,
                         chapter_index,

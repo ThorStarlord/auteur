@@ -592,6 +592,7 @@ def _render(
     revision_draft_version: int | None = None,
     planning_outline: dict[str, Any] | None = None,
     planning_source_fingerprint: str | None = None,
+    author_context: dict[str, Any] | None = None,
     allow_empty_initial_bible: bool = False,
 ) -> tuple[str, str, dict[str, Any], str]:
     if not (root / "bible.json").is_file():
@@ -599,15 +600,20 @@ def _render(
             raise FileNotFoundError("accepted story state is required before Chapter-N drafting")
         # Project.load creates the same empty initial StoryBible as Project.init.
         Project.load(root)
-    plan = build_contextual_chapter_plan(
-        root, chapter_index,
-        selected_expression_refs=selected_expression_refs,
-        artistic_goal=artistic_goal,
-    )
-    if not plan.draft_handoff_ready:
-        if planning_outline is None:
+    if author_context is None:
+        plan = build_contextual_chapter_plan(
+            root, chapter_index,
+            selected_expression_refs=selected_expression_refs,
+            artistic_goal=artistic_goal,
+        )
+        if not plan.draft_handoff_ready:
+            if planning_outline is None:
+                raise ValueError(f"Chapter {chapter_index} is not ready for drafting")
+        author_context = plan.context.get("author_context")
+    else:
+        evidence_index = author_context.get("evidence_index")
+        if not isinstance(evidence_index, dict) or not evidence_index.get("accepted_chapter_refs"):
             raise ValueError(f"Chapter {chapter_index} is not ready for drafting")
-    author_context = plan.context.get("author_context")
     if not isinstance(author_context, dict):
         raise ValueError("Chapter-N contextual plan is missing author_context")
     if not (root / "blueprint.yaml").is_file():
@@ -688,10 +694,42 @@ def prepare_chapter_generation(
             raise ValueError("accepted Chapter planning provenance requires its fingerprint")
     command_id = _safe_command_id(command_id)
     root = Path(project_root).resolve()
+    current_author_context: dict[str, Any] | None = None
     if chapter_index > 1:
-        from .chapter_planning import ensure_chapter_plan_current_for_drafting
+        from .chapter_planning import (
+            _chapter_outline_path,
+            _current_plan,
+            ensure_chapter_plan_current_for_drafting,
+        )
 
-        ensure_chapter_plan_current_for_drafting(root, chapter_index)
+        outline_path = _chapter_outline_path(root, chapter_index)
+        outline = yaml.safe_load(outline_path.read_text(encoding="utf-8")) if outline_path.is_file() else None
+        provenance = outline.get("source_provenance", {}) if isinstance(outline, dict) else {}
+        uses_prior_context = (
+            isinstance(provenance, dict)
+            and provenance.get("kind") == "accepted_prior_chapter_context"
+        )
+        if uses_prior_context:
+            _, _, current_source_fingerprint, current_author_context = _current_plan(root, chapter_index)
+            ensure_chapter_plan_current_for_drafting(
+                root,
+                chapter_index,
+                current_source_fingerprint=current_source_fingerprint,
+            )
+            if selected_expression_refs or artistic_goal is not None:
+                plan = build_contextual_chapter_plan(
+                    root,
+                    chapter_index,
+                    selected_expression_refs=selected_expression_refs,
+                    artistic_goal=artistic_goal,
+                )
+                if not plan.draft_handoff_ready:
+                    raise ValueError(f"Chapter {chapter_index} is not ready for drafting")
+                current_author_context = plan.context.get("author_context")
+            if not isinstance(current_author_context, dict):
+                raise ValueError("Chapter-N contextual plan is missing author_context")
+        else:
+            ensure_chapter_plan_current_for_drafting(root, chapter_index)
     artifacts = _generation_dir(root, chapter_index)
     receipt_path = artifacts / f"{command_id}.receipt.json"
     request_path = artifacts / f"{command_id}.request.json"
@@ -705,6 +743,7 @@ def prepare_chapter_generation(
             planning_source.get("continuation_fingerprint")
             if planning_source is not None else None
         ),
+        author_context=current_author_context,
         allow_empty_initial_bible=allow_empty_initial_bible,
     )
 

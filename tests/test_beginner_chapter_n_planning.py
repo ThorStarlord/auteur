@@ -10,6 +10,7 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 
 import auteur.beginner.chapter_planning as chapter_planning
+import auteur.beginner.chapter_generation as chapter_generation
 from auteur.beginner.chapter_generation import (
     complete_chapter_generation,
     main as chapter_generation_main,
@@ -800,7 +801,10 @@ def test_chapter_plan_projection_rejects_outline_symlink_before_read(
         project_chapter_planning(root, 2)
 
 
-def test_served_chapter_n_plan_and_draft_handoff_uses_existing_owners(tmp_path: Path) -> None:
+def test_served_chapter_n_plan_and_draft_handoff_uses_existing_owners(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
     root = tmp_path / "project"
     _project(root)
     (root / "chapters" / "2").mkdir()
@@ -856,6 +860,21 @@ def test_served_chapter_n_plan_and_draft_handoff_uses_existing_owners(tmp_path: 
             for key in ("outline_status", "outline_health", "outline_freshness", "outline_source_current")
         }
 
+        context_builds = {"planning": 0, "generation": 0}
+        original_planning_context = chapter_planning.build_contextual_chapter_plan
+        original_generation_context = chapter_generation.build_contextual_chapter_plan
+
+        def count_planning_context(*args: object, **kwargs: object):
+            context_builds["planning"] += 1
+            return original_planning_context(*args, **kwargs)
+
+        def count_generation_context(*args: object, **kwargs: object):
+            context_builds["generation"] += 1
+            return original_generation_context(*args, **kwargs)
+
+        monkeypatch.setattr(chapter_planning, "build_contextual_chapter_plan", count_planning_context)
+        monkeypatch.setattr(chapter_generation, "build_contextual_chapter_plan", count_generation_context)
+
         generation_request = Request(
             f"http://127.0.0.1:{server.port}/api/beginner/chapters/2/generation/prepare",
             data=b'{"command_id":"served-chapter-2-draft"}',
@@ -870,6 +889,7 @@ def test_served_chapter_n_plan_and_draft_handoff_uses_existing_owners(tmp_path: 
         draft_request = load_host_agent_request(root / generation["request_path"])
         assert draft_request.role == "chapter_generation"
         assert "Mara copied the ledger entry" in draft_request.user
+        assert context_builds == {"planning": 1, "generation": 0}
     finally:
         server.stop()
         thread.join(timeout=2)

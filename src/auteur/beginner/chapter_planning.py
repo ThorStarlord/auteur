@@ -864,7 +864,12 @@ def project_chapter_planning(project_root: Path, chapter_index: int) -> dict[str
     }
 
 
-def ensure_chapter_plan_current_for_drafting(project_root: Path, chapter_index: int) -> None:
+def ensure_chapter_plan_current_for_drafting(
+    project_root: Path,
+    chapter_index: int,
+    *,
+    current_source_fingerprint: str | None = None,
+) -> None:
     """Reject a stale accepted prior-context plan on every Chapter drafting surface."""
     if type(chapter_index) is not int or chapter_index <= 1:
         return
@@ -874,9 +879,17 @@ def ensure_chapter_plan_current_for_drafting(project_root: Path, chapter_index: 
         return
     outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
     provenance = outline.get("source_provenance", {}) if isinstance(outline, dict) else {}
-    if not isinstance(provenance, dict) or provenance.get("kind") != "accepted_prior_chapter_context":
-        return
-    metadata, source_current = _outline_state(root, chapter_index, outline_path, outline)
+    if current_source_fingerprint is None:
+        if not isinstance(provenance, dict) or provenance.get("kind") != "accepted_prior_chapter_context":
+            return
+        metadata, source_current = _outline_state(root, chapter_index, outline_path, outline)
+    else:
+        metadata = ArtifactStore(root).status(outline_path, "chapter_outline")
+        source_current = (
+            not isinstance(provenance, dict)
+            or provenance.get("kind") != "accepted_prior_chapter_context"
+            or provenance.get("source_fingerprint") == current_source_fingerprint
+        )
     if not _outline_ready(metadata, source_current):
         raise ValueError(f"Chapter {chapter_index} accepted plan is stale or invalid; prepare a current plan first")
 
