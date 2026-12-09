@@ -1,0 +1,117 @@
+id: scene_06_01
+chapter_id: chapter_06
+status: ready
+narrative_position: 1
+story_time: during the office receiving-book search
+temporal_relation: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+goal:
+  actor_id: iri
+  objective: verify the receiving-book entry against the records-room index
+  rationale: trace the packet without inferring its contents
+opposition:
+  source_id: external
+  pressure: the receiving entry records a packet and signature but no contents or
+    review
+  rationale: the matching date establishes a connection between records, not what
+    the packet contained
+turn:
+  type: discovery
+  event: The harbor master recognizes the signature on the matching receiving entry
+    as his.
+  impact: The office receipt is linked to a person, while the packet's contents remain
+    unknown.
+decision:
+  actor_id: iri
+  choice: treat the entry and signature as evidence of receipt without inferring contents
+    or approval
+  rationale: the ledger records no inventory or review
+outcome:
+  result: partial
+  knowledge_added:
+  - The receiving book lists the winter revision packet on the matching date with
+    the harbor master's initials, but gives no contents or review.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The inquiry now has a matching office receipt, but not evidence of what the packet
+    contained or whether it was reviewed.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The chart gives both inlets the same crossing window.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The older tide record lists different inlet windows and predates the chart
+      revision.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The present observation records conditions at both inlets but does not establish
+      which window is safe.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A winter revision packet is listed as sent to the harbor office; its contents
+      are not specified.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The register entry has no table or receipt attached as reviewed, and it
+      does not establish whether one was ever attached.
+    how_known: inferred
+    degree: certain
+    source: inference
+  - what: The harbor master agreed to check the receiving record before connecting
+      the packet to the chart.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional: {}
+exit_state:
+  knowledge:
+  - what: The chart gives both inlets the same crossing window.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The older tide record lists different inlet windows and predates the chart
+      revision.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The present observation records conditions at both inlets but does not establish
+      which window is safe.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A winter revision packet is listed as sent to the harbor office; its contents
+      are not specified.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The register entry has no table or receipt attached as reviewed, and it
+      does not establish whether one was ever attached.
+    how_known: inferred
+    degree: certain
+    source: inference
+  - what: The harbor master agreed to check the receiving record before connecting
+      the packet to the chart.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The receiving book lists the winter revision packet on the matching date
+      with the harbor master's initials, but gives no contents or review.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional: {}
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The passage does not establish packet contents, chart cause, approval, the
+  safe crossing window, or the skiff outcome.
+tags: []

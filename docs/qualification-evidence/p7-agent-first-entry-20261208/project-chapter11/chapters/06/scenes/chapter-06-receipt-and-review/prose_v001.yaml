@@ -1,0 +1,45 @@
+candidate_id: chapter-06-receipt-and-review:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: chapter-06-receipt-and-review
+  revision: 1
+  content_hash: sha256:fad3dc2be7f6737ffe4216beb796d739b3c8433b0ea019e9092e6abf86da1aaa
+  path: chapters\06\scenes\chapter-06-receipt-and-review.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:f28746daf96069a5aef886632aa8698296da895f7378fce6647cdd1af1455142
+generated_at: '2026-12-08T23:48:13.026350+00:00'
+accepted_at: '2026-12-08T23:48:13.747294+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings:
+- code: private_knowledge_exposure
+  severity: warning
+  confidence: high
+  message: limited POV prose exposes another character's private knowledge
+  recommended_action: attribute the knowledge to dialogue/action or make the perspective
+    explicit
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

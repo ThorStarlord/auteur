@@ -1,0 +1,175 @@
+{
+  "source_commit": "ee86f0576527d2766d29f7706c659436d42042fa",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "workspace_id": "workspace-p7-vision",
+  "story_identity_sha256": "b5e2747be072af53de707942d7eb805ec14954e24b95de3d2564e35fd6040f65",
+  "blueprint_sha256": "894d07746fc7e4ba1bb0ae1b7d4b526efc773e133fee7cb02eeb556a5c3ea26a",
+  "chapter_11": {
+    "plan": {
+      "status": "accepted",
+      "request_id": "chapter-11-plan-p7-chapter-11-plan:0342a08be3c3d756",
+      "request_sha256": "0342a08be3c3d756ae57665b95b11baadd7d2f04bda8ed01faec691bf03362c0",
+      "source_fingerprint": "75ed3961e611d470bfc0bc364f78d971c5a8d9135d51247440f2fdc6b34ebd0e",
+      "candidate_sha256": "6d50e1d6e5e474d957733e6f7e8c6e55e14b73a813e9a180b4aaa161e2d3a8d9",
+      "accepted_artifact_id": "chapter_11",
+      "accepted_revision": 1,
+      "accepted_artifact_content_hash": "sha256:4e2bb810c4e8fa3660b1b91db83df719e49ec98b43a8afd60f9a9e8a706f5486",
+      "accepted_content_sha256": "6d50e1d6e5e474d957733e6f7e8c6e55e14b73a813e9a180b4aaa161e2d3a8d9",
+      "accepted_prior_chapters": 10
+    },
+    "draft": {
+      "status": "complete",
+      "request_id": "chapter-11-p7-chapter-11-draft-v1:bf59e626c497bbb4",
+      "request_sha256": "bf59e626c497bbb4fb2b563ac2a66fa31e3eb4557dae7eabf55f3f0866d4c45e",
+      "candidate_sha256": "467e05ac3181ea9145a788718c5d9864545427b16b2d1ba3d7b2cda6563ff84e",
+      "accepted_chapter_content_sha256": "467e05ac3181ea9145a788718c5d9864545427b16b2d1ba3d7b2cda6563ff84e",
+      "provider": "host-agent/Codex host agent/GPT-6.2",
+      "word_count": 3298,
+      "accepted": true,
+      "accepted_by_owner": true,
+      "acceptance_command_id": "p7-chapter-11-accept-draft",
+      "acceptance_result": {
+        "data": {
+          "chapter_index": 11,
+          "latest_draft_name": "draft_v1.md",
+          "summary": "At the North Signal Station, Iri and the harbor master locate the dated source tide table named in the retained station copy. Its two inlet entries are distinct, and a separate copying instruction says to preserve them independently; the table does not show when the office chart acquired duplicate windows or who prepared the later chart.",
+          "tension": 7
+        },
+        "error": null,
+        "exit_code": 0,
+        "suggestion": null
+      },
+      "formal_critic_artifact_available": false,
+      "review_state": {
+        "stale": false,
+        "blocking_findings": [],
+        "warnings": [],
+        "creative_discoveries": [],
+        "plan_alignment": {
+          "status": "unobservable",
+          "planned_scene_count": 3,
+          "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+        }
+      }
+    },
+    "chapter_authority": {
+      "artifact_id": "chapter_11",
+      "revision": 1,
+      "authority": "canonical",
+      "lifecycle": "accepted",
+      "content_hash": "sha256:4e2bb810c4e8fa3660b1b91db83df719e49ec98b43a8afd60f9a9e8a706f5486"
+    },
+    "scene_realizations": [
+      {
+        "scene_id": "scene_11_01",
+        "source_scene_id": "locate-the-source-tide-table",
+        "command_id": "p7-ch11-scene-01-v1",
+        "request_id": "scene_11_01-p7-ch11-scene-01-v1:37d14e98be7f9dc5",
+        "request_sha256": "37d14e98be7f9dc570fd5972dffaa608ddd6bd385b57b33e6a44f000ffc2a9d8",
+        "candidate_sha256": "775842e4350b29e7a106fbd7fdba667ff1b06d110f029ba31ecf7bd50b4a5b72",
+        "candidate_status": "ready",
+        "lifecycle": "accepted",
+        "accepted_content_hash": "sha256:d39cad998c3488299dd7ebfeba9849f44badcc8609a65c1764095744de9f8d1d",
+        "accepted_revision": 1,
+        "health": "valid",
+        "freshness": "fresh"
+      },
+      {
+        "scene_id": "scene_11_02",
+        "source_scene_id": "compare-the-inlet-entries",
+        "command_id": "p7-ch11-scene-02-v1",
+        "request_id": "scene_11_02-p7-ch11-scene-02-v1:b2d9c3434cabc440",
+        "request_sha256": "b2d9c3434cabc44029d377de6c6f8c8869dbb6a2776b425cc2f80601947992ab",
+        "candidate_sha256": "95a6714ab0547356b9cdf1a57b57466f7b4a8524a1dbdf7270824f914c8907dc",
+        "candidate_status": "ready",
+        "lifecycle": "accepted",
+        "accepted_content_hash": "sha256:f7bf50fd4b5c89bcbc5ab2c0dd846ef8046dfed0005c4011c5195b42aec2f9b4",
+        "accepted_revision": 1,
+        "health": "valid",
+        "freshness": "fresh"
+      },
+      {
+        "scene_id": "scene_11_03",
+        "source_scene_id": "trace-the-chart-copy",
+        "command_id": "p7-ch11-scene-03-v1",
+        "request_id": "scene_11_03-p7-ch11-scene-03-v1:95037ef4ddda9a1a",
+        "request_sha256": "95037ef4ddda9a1a67ba55941f50f78f493a8254b98558f36596156a02c3dbce",
+        "candidate_sha256": "5928bdcd66b89255ed9d0fa2419b445e03b1f15fb225b66a4d0a660bec18f8d2",
+        "candidate_status": "ready",
+        "lifecycle": "accepted",
+        "accepted_content_hash": "sha256:47124e659d15b79a8b9d93c56e66149aa4315977d79262212b0babb8e1cf0333",
+        "accepted_revision": 1,
+        "health": "valid",
+        "freshness": "fresh"
+      }
+    ],
+    "scene_expressions": [
+      {
+        "source_scene_id": "locate-the-source-tide-table",
+        "candidate_id": "locate-the-source-tide-table:prose_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:76406335df41f29a7e770cb20394a5df5ed20aedb10683472766878a27374968",
+        "realization_content_hash": "sha256:d39cad998c3488299dd7ebfeba9849f44badcc8609a65c1764095744de9f8d1d"
+      },
+      {
+        "source_scene_id": "compare-the-inlet-entries",
+        "candidate_id": "compare-the-inlet-entries:prose_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:d34281fa64c80cc430415c73b4acd025b651999220aa1232a3da0345e2b57239",
+        "realization_content_hash": "sha256:f7bf50fd4b5c89bcbc5ab2c0dd846ef8046dfed0005c4011c5195b42aec2f9b4"
+      },
+      {
+        "source_scene_id": "trace-the-chart-copy",
+        "candidate_id": "trace-the-chart-copy:prose_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:d72db9f0d6bd468f7473a48c981d29affff94cf3deb65df92717aff15a85e712",
+        "realization_content_hash": "sha256:47124e659d15b79a8b9d93c56e66149aa4315977d79262212b0babb8e1cf0333"
+      }
+    ],
+    "chapter_expression": {
+      "id": "chapter_11:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "authority": "derived",
+      "freshness": "fresh",
+      "content_hash": "sha256:a19bd1a7151faab845bb9f53a3bb300452ef54c40a9c059f890eca711e82744b",
+      "scene_order": [
+        "locate-the-source-tide-table",
+        "compare-the-inlet-entries",
+        "trace-the-chart-copy"
+      ]
+    },
+    "book_v011": {
+      "id": "book_01:expression_v011",
+      "lifecycle": "proposed",
+      "authority": "derived",
+      "freshness": "fresh",
+      "chapters": [
+        "chapter_01",
+        "chapter_02",
+        "chapter_03",
+        "chapter_04",
+        "chapter_05",
+        "chapter_06",
+        "chapter_07",
+        "chapter_08",
+        "chapter_09",
+        "chapter_10",
+        "chapter_11"
+      ],
+      "export": "export/eleven-chapter-working-book-v011.md",
+      "export_sha256": "a204ba86f77d42edbb16e3d6174956388b09f13c9de901cfca394347ecc629fb",
+      "export_word_count": 34400,
+      "export_bytes": 193753,
+      "accepted": false,
+      "completed": false,
+      "published": false
+    }
+  }
+}

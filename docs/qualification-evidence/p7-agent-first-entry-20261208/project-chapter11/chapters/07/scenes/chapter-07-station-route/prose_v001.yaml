@@ -1,0 +1,39 @@
+candidate_id: chapter-07-station-route:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: draft
+authority: candidate
+source_scene:
+  artifact_id: chapter-07-station-route
+  revision: 1
+  content_hash: sha256:a4a25357eb81335c1f06c5c9c10c9331a1db41b8e2195909c7bc7f9d5662b47e
+  path: chapters\07\scenes\chapter-07-station-route.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:8fa9b3cfd7db335ff284ade7e1c71145e844e31a29b48c51dede0eafe17d9eb3
+generated_at: '2026-12-09T00:16:05.581272+00:00'
+accepted_at: null
+accepted_by: null
+accepted_revision: null
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

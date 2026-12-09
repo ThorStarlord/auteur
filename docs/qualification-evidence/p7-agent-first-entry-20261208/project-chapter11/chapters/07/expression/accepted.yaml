@@ -1,0 +1,59 @@
+artifact_id: chapter_07:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_07
+  revision: 1
+  content_hash: sha256:4767ccf4ec9d1caaf54ab6c329162f741c496285e87f5c4092f28560f80e1f4b
+source_scenes:
+- scene_id: chapter-07-winter-index
+  expression_candidate_id: chapter-07-winter-index:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:ce0460a6ab9b249cd31f36e144699ae7110d29caefc267fc18c27f6d0a0e980a
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:2fe6959aeee581d7dda46dbf2535636cc9465bb2c001b1306ead5bb5e9a5a976
+  freshness: fresh
+  review_state: none
+- scene_id: chapter-07-station-route
+  expression_candidate_id: chapter-07-station-route:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:510b354f04d59d38f03df0d41001cfc567a82077f9f632e20bac255094ba89bf
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:a4a25357eb81335c1f06c5c9c10c9331a1db41b8e2195909c7bc7f9d5662b47e
+  freshness: fresh
+  review_state: none
+- scene_id: chapter-07-next-record
+  expression_candidate_id: chapter-07-next-record:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:22db188102b3a3a64d4043c2a4bc2d39e64c975c56a7e78a68487a72ab5211f9
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:3d0f9f59cd0697482c86ee1ba4c03618ca6ef7392610a1e0984f06a2ce601264
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- chapter-07-winter-index
+- chapter-07-station-route
+- chapter-07-next-record
+section_map:
+- section_id: chapter-07-winter-index
+  kind: scene
+  expression_revision: 2
+- section_id: chapter-07-station-route
+  kind: scene
+  expression_revision: 2
+- section_id: chapter-07-next-record
+  kind: scene
+  expression_revision: 2
+content_hash: sha256:f53cbd9b0cb58f7e87fa0245414dc32607a8f6c2927dd65b9697ca645bbf5a79
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-09T00:18:31.156326+00:00'
+accepted_by: simulated-author

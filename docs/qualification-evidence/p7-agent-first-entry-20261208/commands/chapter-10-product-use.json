@@ -1,0 +1,174 @@
+{
+  "source_commit": "ee86f0576527d2766d29f7706c659436d42042fa",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "workspace_id": "workspace-p7-vision",
+  "story_identity_sha256": "b5e2747be072af53de707942d7eb805ec14954e24b95de3d2564e35fd6040f65",
+  "blueprint_sha256": "894d07746fc7e4ba1bb0ae1b7d4b526efc773e133fee7cb02eeb556a5c3ea26a",
+  "chapter_10": {
+    "plan": {
+      "status": "accepted",
+      "request_id": "chapter-10-plan-p7-chapter-10-plan:00f9e394be1678d0",
+      "request_sha256": "00f9e394be1678d0bc135ff5d9866131f9254b0aae9334622d79065b5e012b4d",
+      "source_fingerprint": "1d789dfc326b5e7f32b54a107398113b1e34d0b0c6659f80733fbf12481a1ded",
+      "candidate_sha256": "87ce416803536dd4ba739dbca9a3ffe06ff3cd40dc4aa534efae987a63dc8a2c",
+      "accepted_artifact_id": "chapter_10",
+      "accepted_revision": 1,
+      "accepted_artifact_content_hash": "sha256:8525c3fee47eb0bb880be97c09798c39d331d2f1ea892b79876be713dfd0494e",
+      "accepted_content_sha256": "87ce416803536dd4ba739dbca9a3ffe06ff3cd40dc4aa534efae987a63dc8a2c",
+      "accepted_prior_chapters": 9
+    },
+    "draft": {
+      "status": "complete",
+      "request_id": "chapter-10-p7-chapter-10-draft-v1:4bc987c80f59d1ec",
+      "request_sha256": "4bc987c80f59d1ecd21f3eaef053ec481a8869dbf58e9ad71d300e8d402b6f97",
+      "candidate_sha256": "b91c5ff5cfb36655f2a3f045f6132d8f0fb43e34f3e55dbf7347f3dde2be5e55",
+      "accepted_chapter_content_sha256": "b91c5ff5cfb36655f2a3f045f6132d8f0fb43e34f3e55dbf7347f3dde2be5e55",
+      "provider": "host-agent/Codex host agent/GPT-6.2",
+      "word_count": 3328,
+      "accepted": true,
+      "accepted_by_owner": true,
+      "acceptance_command_id": "p7-chapter-10-accept-draft",
+      "acceptance_result": {
+        "data": {
+          "chapter_index": 10,
+          "latest_draft_name": "draft_v1.md",
+          "summary": "Iri and the harbor master trace the station return reference into the office correspondence file. A retained station copy asks the office to compare the duplicated crossing windows with a source tide table, but the file does not show who received or read it, what comparison followed, or why the chart came to carry the duplicate windows.",
+          "tension": 7
+        },
+        "error": null,
+        "exit_code": 0,
+        "suggestion": null
+      },
+      "formal_critic_artifact_available": false,
+      "review_state": {
+        "stale": false,
+        "blocking_findings": [],
+        "warnings": [],
+        "creative_discoveries": [],
+        "plan_alignment": {
+          "status": "unobservable",
+          "planned_scene_count": 3,
+          "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+        }
+      }
+    },
+    "chapter_authority": {
+      "artifact_id": "chapter_10",
+      "revision": 1,
+      "authority": "canonical",
+      "lifecycle": "accepted",
+      "content_hash": "sha256:8525c3fee47eb0bb880be97c09798c39d331d2f1ea892b79876be713dfd0494e"
+    },
+    "scene_realizations": [
+      {
+        "scene_id": "scene_10_01",
+        "source_scene_id": "trace-the-correspondence-file",
+        "command_id": "p7-ch10-scene-01-v1",
+        "request_id": "scene_10_01-p7-ch10-scene-01-v1:3e8df8e03bd4074c",
+        "request_sha256": "3e8df8e03bd4074cdb512802f89f5698e9e57d1dd4297f9d851f419d51fc2eeb",
+        "candidate_sha256": "d3a1582917ea01a79bdb8e4e9a1c9d1f40a3e4e5811fd4181172ec93b479ca7f",
+        "candidate_status": "ready",
+        "lifecycle": "accepted",
+        "accepted_content_hash": "sha256:14d17dab3777077d37783b6eae59b48239b09251802836f1e670786ea6b0e025",
+        "accepted_revision": 1,
+        "health": "valid",
+        "freshness": "fresh"
+      },
+      {
+        "scene_id": "scene_10_02",
+        "source_scene_id": "read-the-station-copy",
+        "command_id": "p7-ch10-scene-02-v1",
+        "request_id": "scene_10_02-p7-ch10-scene-02-v1:2cefab84188a448d",
+        "request_sha256": "2cefab84188a448de0a7bd166b9c93a1c682b862ed85d271451371a816f395ab",
+        "candidate_sha256": "b096a6d01e40a18dfdb434fe9b8792c8fc94fbcb34d8deda0f795801b56ca812",
+        "candidate_status": "ready",
+        "lifecycle": "accepted",
+        "accepted_content_hash": "sha256:ba365641a85ac92deecce795ee0e06f352f0a8ca56fe333163d2c49b07ae6413",
+        "accepted_revision": 1,
+        "health": "valid",
+        "freshness": "fresh"
+      },
+      {
+        "scene_id": "scene_10_03",
+        "source_scene_id": "mark-the-unanswered-comparison",
+        "command_id": "p7-ch10-scene-03-v1",
+        "request_id": "scene_10_03-p7-ch10-scene-03-v1:d3cd91e394c45070",
+        "request_sha256": "d3cd91e394c450706bc6b3728582d8b42bd7401f9f4b2929abe3d101042bd670",
+        "candidate_sha256": "c30a5bfdf6bd791d13ea33f0e9ce2f668cbb343ad08ea14c30a57f8ea6c0eefc",
+        "candidate_status": "ready",
+        "lifecycle": "accepted",
+        "accepted_content_hash": "sha256:4769dd4d9e69e085904cc2f22591faba4e324086e6391a6d572ba9c2b8e58483",
+        "accepted_revision": 1,
+        "health": "valid",
+        "freshness": "fresh"
+      }
+    ],
+    "scene_expressions": [
+      {
+        "source_scene_id": "trace-the-correspondence-file",
+        "candidate_id": "trace-the-correspondence-file:prose_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:20ae22e7125df1865c8363f01ad157307eadb6429098339c787473f192272322",
+        "realization_content_hash": "sha256:14d17dab3777077d37783b6eae59b48239b09251802836f1e670786ea6b0e025"
+      },
+      {
+        "source_scene_id": "read-the-station-copy",
+        "candidate_id": "read-the-station-copy:prose_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:9f405212fbad8964a22865d3b6d540b93f2e760a22cf19dd4893ad3caaf079b8",
+        "realization_content_hash": "sha256:ba365641a85ac92deecce795ee0e06f352f0a8ca56fe333163d2c49b07ae6413"
+      },
+      {
+        "source_scene_id": "mark-the-unanswered-comparison",
+        "candidate_id": "mark-the-unanswered-comparison:prose_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:80fd81d8498c81803482e0f20932c438ae17e90e42d0129e0974fc7bcf74443d",
+        "realization_content_hash": "sha256:4769dd4d9e69e085904cc2f22591faba4e324086e6391a6d572ba9c2b8e58483"
+      }
+    ],
+    "chapter_expression": {
+      "id": "chapter_10:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "authority": "derived",
+      "freshness": "fresh",
+      "content_hash": "sha256:9380b768b2981b139dad5377293a82d99ebcd3c11ef2193af298b4d44377515e",
+      "scene_order": [
+        "trace-the-correspondence-file",
+        "read-the-station-copy",
+        "mark-the-unanswered-comparison"
+      ]
+    },
+    "book_v010": {
+      "id": "book_01:expression_v010",
+      "lifecycle": "proposed",
+      "authority": "derived",
+      "freshness": "fresh",
+      "chapters": [
+        "chapter_01",
+        "chapter_02",
+        "chapter_03",
+        "chapter_04",
+        "chapter_05",
+        "chapter_06",
+        "chapter_07",
+        "chapter_08",
+        "chapter_09",
+        "chapter_10"
+      ],
+      "export": "export/ten-chapter-working-book-v010.md",
+      "export_sha256": "a998b32f3cfea11f110c986e4e61282983284be73a934d44fb368c51c0d84b85",
+      "export_word_count": 31105,
+      "export_bytes": 174925,
+      "accepted": false,
+      "completed": false,
+      "published": false
+    }
+  }
+}
