@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 10,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Iri and the harbor master trace the station return reference into the office correspondence file. A retained station copy asks the office to compare the duplicated crossing windows with a source tide table, but the file does not show who received or read it, what comparison followed, or why the chart came to carry the duplicate windows.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "b91c5ff5cfb36655f2a3f045f6132d8f0fb43e34f3e55dbf7347f3dde2be5e55",
+  "chapter_index": 10,
+  "command_id": "p7-chapter-10-accept-draft",
+  "status": "complete"
+}

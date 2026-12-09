@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "workspace-p7-vision",
+  "chapter_index": 7,
+  "scene_id": "scene_07_02",
+  "command_id": "p7-ch7-scene-02-v1",
+  "request_id": "scene_07_02-p7-ch7-scene-02-v1:8e8a814efd9ebc64",
+  "request_sha256": "8e8a814efd9ebc64c7fa1e801bd8209e601ba4e2429e1016f8b0b4af8c96f8b8",
+  "outline_sha256": "sha256:4767ccf4ec9d1caaf54ab6c329162f741c496285e87f5c4092f28560f80e1f4b",
+  "chapter_sha256": "edb1d5ac0068367fa8dea5c638067f7d34a694d4fd3564945b224d8f40d2a160",
+  "excerpt_sha256": "cb65513e9d5d4b339185171fb8a0d8c89942152774720a4777911d03c432b440",
+  "source_excerpt": "Iri checked the date a second time. It matched the receiving book. The phrase matched too. There was no inventory, no name, no signature from the station, and no note that anyone had inspected a chart. It was the first record that pointed beyond the harbor office, but it did not say what had crossed the distance between them.\n\n\"Does this mark mean it was sent?\" she asked.\n\n\"It means that was the route.\" He lifted his hand from the page. \"The blank doesn't tell us whether the dispatch left. The receipt here tells us the office took in a packet. This index tells us where the office would send it next. They are different entries.\"\n\n\"And the station log?\"\n\n\"If it was entered there, it may show that the station received something. It still may not tell us what was inside.\"\n\nThe answer left them with a place to look and a second blank. Iri felt a small lift of possibility before she could name it. The station was not an answer. A page there could be missing, misdated, or as brief as this one. Still, the route was a fact the earlier records had not given her. The packet had not stopped at the harbor office, at least not in the index's account of where it was meant to go.\n\n\"Does the route code identify a person?\"\n\n\"No. It identifies the destination. The station keeps its own winter log.\" He leaned back from the table. \"I have seen that mark on lamp oil and signal notices.\"\n\n\"Have you seen it on this packet before?\"\n\nHe held his gaze on the line. \"I don't remember it. I recognize the notation. That's all I can say.\"",
+  "request_file": "p7-ch7-scene-02-v1.request.json",
+  "response_file": "p7-ch7-scene-02-v1.response.json",
+  "candidate_file": "p7-ch7-scene-02-v1.candidate.yaml",
+  "response_sha256": "8e38c3251524036a2b307f2126eaa5ef04969b1207e1733b85771c0f548e54e0",
+  "candidate_sha256": "b5ed8bbc13a54aad47d4af8cd68ae3d157b1aef6cb81f0031331c02af01547c2",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:a4a25357eb81335c1f06c5c9c10c9331a1db41b8e2195909c7bc7f9d5662b47e",
+  "accepted_revision": 1
+}

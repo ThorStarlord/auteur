@@ -1,0 +1,39 @@
+candidate_id: trace-the-correspondence-file:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: trace-the-correspondence-file
+  revision: 1
+  content_hash: sha256:14d17dab3777077d37783b6eae59b48239b09251802836f1e670786ea6b0e025
+  path: chapters\10\scenes\trace-the-correspondence-file.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:20ae22e7125df1865c8363f01ad157307eadb6429098339c787473f192272322
+generated_at: '2026-12-09T02:19:38.559594+00:00'
+accepted_at: '2026-12-09T02:19:39.832479+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

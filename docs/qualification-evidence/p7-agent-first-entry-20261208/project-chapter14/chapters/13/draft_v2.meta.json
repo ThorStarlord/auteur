@@ -1,0 +1,15 @@
+{
+  "chapter_index": 13,
+  "draft_version": 2,
+  "status": "working",
+  "candidate_sha256": "dfa84035c54157585c22b5243427087b24841af84ad3f13244d028bd9dd8631b",
+  "generation_request_id": "chapter-13-p7-ch13-location-revision-v1:6dc0081aa7bfd547",
+  "generation_request_sha256": "6dc0081aa7bfd5474bfa79633379528cb060ebb0c8d9fa45682255da3f9cd9e7",
+  "generation_response_sha256": "e2f7f9ea622a1d6db577b9eb50869009e73f7493a17cc2a6daedf0d781872656",
+  "generation_source_fingerprint": "8230af3a6c7d3451febed42f49cf8d1475eec500e129fc61fbd7751b10d641ae",
+  "upstream_fingerprint": "d8d91ad0e0e1874295bae901180676755b3b50e555afbba7c5d2ae023853ad66",
+  "generation_backend": "host-agent",
+  "generation_runtime": "Codex host agent",
+  "generation_model": "GPT-6.2",
+  "generation_revision_draft_version": 1
+}

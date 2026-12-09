@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 14,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Iri and the clerk locate the preparation order's receipt counterfoil in the weekly outgoing bundle. Its serial matches the order and a dated office-received mark records the paper's return to harbor-office custody, but no individual recipient, finished chart, or comparison is named. Iri records the mark's limited meaning and asks to inspect the corresponding return-book folio, leaving the chart's handling and the crossing decision unresolved.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "eb7d8a6b12a51b201537dc8cb20fa650d18a08d63fa8d416884ae54e299faec4",
+  "chapter_index": 14,
+  "command_id": "p7-ch14-accept-v1",
+  "status": "complete"
+}

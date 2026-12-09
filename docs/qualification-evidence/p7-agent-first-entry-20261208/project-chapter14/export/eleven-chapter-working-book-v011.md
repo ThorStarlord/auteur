@@ -1,0 +1,2657 @@
+# The unraveling case
+
+The first thing Iri did was read the two lines again.
+
+She had expected them to separate. The inlets lay beside one another on the harbor wind chart, each named, each with its own safe crossing window. She read the first, then the second, moving her finger back to the beginning when she reached the end. The words did not shift. The time did not change. She covered one line with the edge of her hand, read the other, then moved her hand and read both together.
+
+The chart was wide enough that she had to lean across it. A draft from the window lifted one corner, and she set her palm there to keep the page still. The wind worried at the glass in small, irregular pushes. It did not sound like a warning. It sounded like the wind sounding against a window, which was not the same thing as being safe and not the same thing as being dangerous. She resented how quickly every ordinary fact seemed to volunteer for a meaning. The matching lines did not become more informative because the room had grown quiet around them.
+
+The harbor master waited across the table. Beyond him, the workroom held the low noises of a harbor trying to prepare for dusk: rope taking strain somewhere outside, a door closing against the wind, voices reduced by distance to a blur. The winter ferry had not yet launched. The rescue skiff had not yet gone toward the stranded school. There was still time to read the chart, but not enough time to pretend a repeated reading was the same thing as a second answer.
+
+“Are they the same?” the harbor master asked.
+
+Iri kept her eyes on the chart. “They give the same window.”
+
+“That is what I asked.”
+
+“Then yes.”
+
+He bent nearer, careful not to put his hands on the paper. “Could the entries be right?”
+
+“They could.”
+
+“Could they be wrong?”
+
+“They could.”
+
+He looked up at her. She heard, in the pause that followed, the other question he had not asked: whether she could tell which. She had been brought here because she was learning to keep watch, because people who knew the harbor needed someone to read what had been written and notice what did not fit. She had wanted to be useful. She had believed usefulness would look like an answer.
+
+“The chart does not explain why the windows match,” she said. “It only gives them.”
+
+The harbor master straightened. The light at the window had begun to thin, turning the outside water from a color into a measure of movement. Iri could see the nearest boats lift and settle, their lines drawing taut and slack in turn. Nothing in that small motion told her which inlet the chart meant, or whether a copied marker, a misreading, or a deliberate change could account for what she had found.
+
+She read the entries a third time. The act was not a test. She knew that, but she could not stop herself. The same safe window appeared beside both inlets. The chart offered no distinction between them. It did not say that the water, the wind, or the crossing would be the same. It did not explain the mark from which the window had been drawn. It did not tell her who had written it, or when, or what anyone had meant by it.
+
+When she had first begun learning the watch, she had thought careful reading meant looking longer. It had seemed like a modest skill, something a person could improve by refusing to hurry. Now she saw the limit of that idea. Looking longer could make the repeated entry clearer, but it could not make the entry explain itself. She could notice the duplicate; she could not produce the missing history by concentrating. The space between those things felt like a test of her judgment. If she stopped there, would the harbor master hear precision or timidity? If she went farther, would he hear confidence she had not earned?
+
+The harbor master set a small notebook beside the chart. “The skiff is meant to leave before the ferry.”
+
+Iri knew the rescue skiff was going toward the stranded school. She knew the harbor master relied on this chart to send it. The order of those facts had seemed settled until she found the repeated window. Now each pressed against the next. If the chart was reliable, the matching entries might be right. If it was not, the chart could not tell them which part to distrust. If she named a cause without evidence, the name could travel farther than the uncertainty that had produced it.
+
+“Do you want me to mark one as wrong?” she asked.
+
+“I want to know whether I can send the skiff by what this says.”
+
+“It says the same thing for both.”
+
+“Can you tell me what that means?”
+
+“No.”
+
+He looked at the chart again. “You have three possibilities.”
+
+“At least.”
+
+“You copied an old marker.”
+
+“I may have.”
+
+“You misread it.”
+
+“I may have.”
+
+“Or someone used your name to change it.”
+
+Iri found herself studying the word “your.” The chart did not show her name in the two lines she had copied. The possibility sat between them because the harbor master had spoken it, and because her own name might matter to whoever had made the entry. She could not see a mark that pointed toward her. She could not see a mark that cleared her. That absence was not evidence in either direction. She knew she should be grateful for a question that named its uncertainty. Instead, she felt the question start looking for a place to live inside her.
+
+The harbor master said it quietly. The words seemed to settle more heavily than the notebook had. Iri kept her face still, though she wanted to ask whether he believed that one more than the others. She did not know if she wanted him to say no or yes. A denial might comfort her and leave the chart untouched. An accusation might make the chart look suddenly clear when it was not.
+
+“Those are possible explanations,” she said. “They are not findings.”
+
+“I know.”
+
+She searched his expression for a change she could use. She found only the strain of someone who had a decision to make and had expected the chart to help. She could not tell whether his trust in her had changed, whether he was holding back a judgment, or whether there had been a judgment at all. She had been asking him questions since she began learning the watch. She had trusted the way he checked a reading before he acted on it. Now she wondered how much of that trust depended on never being the person named in the chart.
+
+“What do you need from me?” he asked.
+
+Iri looked down at her hands. One finger rested just beneath the two matching windows. She moved it away. “I can tell you what the chart says. I can’t tell you that either entry is safe because it appears there. Not yet.”
+
+“That leaves me with nothing.”
+
+“It leaves you with what we know.”
+
+“What we know is not enough to send the skiff.”
+
+“I don’t know that either.”
+
+The harbor master glanced at the door. Someone had crossed the outer passage; the sound of steps faded without stopping. Iri imagined no face behind them, only the fact of waiting. The skiff crew would need a decision. The families would need words. The town would have to hear one account, then another, and decide which could be repeated without changing it into something stronger. A rumor could begin with a question and arrive as an answer. A reassurance could be built from one line of a chart and leave out the line beside it. She wanted to stop those distortions before they started, though she could not control what anyone did with the truth once it left the room.
+
+He gave her a short, tired glance. She heard how close she had come to turning caution into instruction. She had no right to decide for him that the skiff must wait. She had no right to let the chart decide for him either. The page had already been carrying more authority than the marks on it could show.
+
+“If I say we have no usable window, that is a choice,” he said.
+
+“Yes.”
+
+“If I say the chart gives us one, that is a choice too.”
+
+“Yes.”
+
+“And if I tell the families the chart is wrong—”
+
+“We don’t know that.”
+
+“If I tell them it is right—”
+
+“We don’t know that either.”
+
+He touched the notebook, then drew his hand back before opening it. “They need to hear something before the ferry launches.”
+
+Iri had been thinking of the chart as a question with three possible answers. She had not been thinking of the message as another thing that could be made wrong. The town would have to speak while the answer was unsettled. It would have to say enough for families to understand why people were waiting, or why they were not. Too little could turn silence into reassurance. Too much could turn a possibility into a fact by the time it reached the next person.
+
+“We can say the entries match,” she said. “We can say we have not established why. We should not say the chart proves either crossing safe.”
+
+“And the skiff?”
+
+“That is your decision.”
+
+“With your reading.”
+
+“With the reading I can stand behind.”
+
+The harbor master looked once more at the two lines. Iri understood that he wanted her to take the burden from him—to point at one entry, to give him a reason he could carry to the people waiting outside. She wanted to do it. She wanted a mark, a smudge, a line out of place, anything that would turn suspicion into knowledge. But nothing on the chart had changed while she looked. Her wish for an answer could not make one appear.
+
+“Show me what you can stand behind,” he said.
+
+Iri pulled the notebook nearer. She wrote the two inlet names exactly as they appeared on the chart, then copied the matching safe crossing window beside each. She added no correction. Under the lines she wrote that the duplicated entries had been observed and that their cause was not established. She read the note once, checked both names against the chart, and read it again.
+
+The harbor master followed each word. “That is what we tell them?”
+
+“That is what I can tell you to tell them.”
+
+“It will not settle anything.”
+
+“No.”
+
+He did not open the notebook. The blank page inside it seemed to matter more than a filled one would have. Iri had thought a message would be a statement, a thing completed before it traveled. Now it seemed closer to a promise about how they would speak: each sentence would have to remain attached to what they knew, even after someone repeated it. The truth had not settled, but the families still deserved to hear why the harbor master had paused. She could not promise that the account would be comforting. She could only help make sure it did not pretend certainty.
+
+“It may make them more afraid.”
+
+Iri felt the answer rise too quickly: they had reason to be afraid. She held it back. The chart had not given them a reason to choose fear over every other feeling. It had given them a reason not to claim certainty. If she made dread into proof, she would be doing the same thing as the person she feared might have changed the chart: putting more into a line than it could bear.
+
+“I can’t tell you what they will feel,” she said. “I can tell you what we know.”
+
+The harbor master closed the notebook. “And what do you think happened?”
+
+She had been waiting for him to ask. The question still hurt. She looked from the notebook to the chart. If she answered with the first fear that came to mind, he might treat it as evidence. If she answered with the explanation that made her least responsible, he might hear that too. There was a version of her own error that would let everyone move on, if they could correct it in time. There was a version in which someone had used her name, and she would have to learn what that meant about the person and about her own judgment. There was also the possibility that there was no deliberate act at all.
+
+“I think I don’t know,” she said.
+
+The words sounded smaller than the thought had been. She had expected them to clear the room of something: accusation, responsibility, the demand that she choose. They cleared nothing. The harbor master still had the skiff to consider, and the town still had to decide what its families would hear. Her uncertainty was not a place where the decision could wait forever. It was a fact the decision would have to include.
+
+He waited.
+
+“I think the chart gives us the same window for two different inlets. I think that is enough to stop us from treating the entries as two separate confirmations. I don’t know whether the same mark belongs there, whether I read it wrong, or whether someone changed what we rely on.”
+
+“You could still be wrong about that.”
+
+“Yes.”
+
+“Even about what it says.”
+
+“Yes.”
+
+“Then how do we know?”
+
+Iri nearly answered that they did not. She could feel the small, satisfying shape of the sentence, its neatness. It would have made her sound honest and left the responsibility outside her hands. But they knew something. They knew the two entries matched. They knew the harbor master had planned to rely on the chart. They knew the ferry was expected to launch at dusk and the skiff was meant to go toward the stranded school. They knew the families needed an account before the truth was settled. None of those facts supplied a cause, but each one narrowed what she could safely claim.
+
+“We keep the note with the chart,” she said. “We send the same words with the message. Then if we learn more, we can say what changed.”
+
+“And if we don’t learn more before launch?”
+
+She had no answer that would become less difficult when spoken. “Then we’ll have to decide with what we have.”
+
+He turned toward the door. For a moment, Iri thought he was leaving her with the chart and the note. Instead he stopped with one hand on the frame.
+
+“Come with me when I speak to them.”
+
+“The families?”
+
+“The town first. They should hear the same thing from us.”
+
+She looked again at the note. It was a small record of what she could defend. It did not tell anyone which inlet to choose. It did not say the chart was corrupt or innocent, and it did not tell her whether she had made a mistake. If it made the harbor master less certain, that would be a consequence of the information, not evidence that she had found the cause. If the town asked her to be more certain than she was, she would have to disappoint them in public. If someone she trusted had put her name on something she had not done, she would have to learn that from more than the way the harbor master looked at her.
+
+She wished there were a way to keep those questions separate. One belonged to the chart: what it said and how it had come to say it. One belonged to the town: how much of an unfinished account could be shared without making people act as though it were complete. One belonged to her: whether she could still rely on her own reading when it might be used to judge someone else. They were touching now, and any one of them could make the others harder to answer. That did not mean they had the same answer. It meant she had to resist letting a conclusion in one place stand in for proof somewhere else.
+
+She checked the two names one last time. They matched. The window beside each still matched. Nothing in the room had supplied the missing difference.
+
+Iri folded neither the chart nor the note. She set the note where the harbor master could take it and waited for him to decide whether he wanted the words carried as written. Outside, the wind moved across the water without explaining itself. The ferry was still waiting to launch. The skiff was still meant to go. The families were still waiting to be told something.
+
+“If they ask whether one crossing is safe?” the harbor master said.
+
+“Tell them the chart doesn’t distinguish them.”
+
+“If they ask whether the chart is wrong?”
+
+“Tell them we haven’t established that.”
+
+“If they ask who changed it?”
+
+Iri looked at her own name, present only in the possibility they had not proved. “Tell them we haven’t established that either.”
+
+He took the note.
+
+For the first time since she had found the matching windows, Iri did not reach to read them again. She had no new clue. She had not solved anything. But she had stopped asking the chart to answer a question it had not been made to answer, and the harbor master would carry that limit with him when he spoke.
+
+The room remained full of questions. The dusk launch waited outside them.
+
+---
+
+The note looked smaller outside the workroom.
+
+Iri held it by one corner while the harbor master walked beside her. The two inlet names and the matching window occupied only a few lines. Beneath them, in her own hand, she had written that the entries were duplicated and their cause had not been established. The words fit on the page without strain. She could not tell whether that made them easier to carry or only easier to repeat without the rest of what they meant.
+
+The people waiting in town had not gathered around a chart. They had gathered around the time left before the ferry launch, and around the harbor master, who was expected to know whether the rescue skiff could go toward the stranded school. Some stood close enough to hear without asking. Others held back, as if the answer might be different at the edge of the group. Iri recognized no single expression as the town's feeling. There was no one feeling to recognize.
+
+The harbor master stopped where the group could hear him. He did not open the notebook. He told them that the chart gave the same safe crossing window for two neighboring inlets. He told them the cause was not established. He did not call the chart wrong or right. Then he looked at Iri.
+
+She read the note exactly as she had written it. The two names matched the chart. The window beside each name matched too. No correction had been made. No cause had been found. She stopped there. The temptation to add a sentence that made the facts feel more useful came so quickly that she had to wait for it to pass.
+
+A voice from the middle of the group asked whether that meant the skiff could cross through either inlet. The harbor master turned toward Iri, but she did not answer before he did.
+
+"The chart does not distinguish them," he said. "It also does not prove that either crossing is safe."
+
+"Then what does it tell us?" someone asked.
+
+Iri felt the old urge to make the answer larger than the evidence. It tells us what was written. It tells us that the two entries are the same. Those sentences seemed too small for people who needed to decide what to tell their families. She could make them sound stronger by saying the chart had failed, or safer by saying the entries might be right. Neither would become more accurate just because the group needed a direction.
+
+"It tells us that the entries match," she said. "It does not tell us why."
+
+A person near the front asked whether she had copied the same marker twice. Iri looked down at the note. The question was one of the possibilities she had already named to the harbor master, but hearing it in the town changed its weight. It was no longer only a question she could test in private. Someone might carry it away as an explanation.
+
+"I don't know," she said. "I might have copied an old marker. I might have read something incorrectly. Someone might have changed what we rely on. Those are possibilities, not findings."
+
+The harbor master watched the listeners rather than the chart that was not there. "We have not established which, if any, is true," he said.
+
+"If it could be a mistake, why not say it was a mistake?" another voice asked. "Wouldn't that be better than making everyone wait?"
+
+"It would be better if we knew it," Iri said. She kept her tone even, though the question made her want to defend herself before anyone had accused her. "I can't tell you that we do."
+
+"And the skiff?" the first voice asked again.
+
+The harbor master took a breath. "I have to decide before the launch. I will not tell you that the chart gives two separate confirmations. It doesn't. I have not decided what to do with that yet."
+
+The answer did not quiet the group. Iri had not expected it to. A few people looked at one another; a few looked back at the harbor master. The town had asked for a result and received a boundary. She wondered whether the boundary would hold after they left the gathering, once each person had to explain it to someone who had not heard the whole account.
+
+She could imagine the sentence changing as it traveled. The entries match might become the chart is wrong. We have not established why might become nobody knows anything. The harbor master has not decided might become he is waiting because Iri told him to wait. Each change would be small enough to pass as a summary, and each would move the responsibility somewhere else. She had no way to keep the sentence intact once it left her mouth. She could only make it clear where the fact ended and the possibility began.
+
+Someone near the back asked whether the families would hear the same words. The harbor master said that was the intention. He did not promise that the words would make the families feel safe. Iri noticed how easily the question could have become a request for reassurance. If she said the skiff would be fine, she would offer comfort without evidence. If she said it would not be safe, she would turn uncertainty into danger. Neither sentence could be taken back once a family had used it to explain what happened next.
+
+She looked at the note and thought of the blank space below the final sentence. There was no space on the page for the decision the harbor master still had to make, and no space for the families to write down what they feared. That did not mean those concerns were unimportant. It meant the note had a narrower job: keep the report attached to the evidence, so the decision would not be smuggled into the description.
+
+A question came from farther back: "Should we tell the families that the chart may be wrong?"
+
+The harbor master started to answer. Iri heard how the question had already turned an unknown into a phrase ready to travel. She held the note out, not as proof of a cause, but as the limit they had agreed to keep.
+
+"We can say the entries match and we have not established why," she said. "If we say the chart is wrong, that is more than we know. If we say it is right, that is more than we know too."
+
+"People will hear that and ask what they are supposed to do," someone said.
+
+"They should ask," the harbor master replied. "I still have to make the crossing decision. I won't ask the chart to make it for me."
+
+He did not say what decision he would make. Iri felt relief at the sentence and then distrust of the relief. The harbor master had not decided; her relief could not make the waiting safer or the chart clearer. He had only said what he would not pretend the chart had settled.
+
+A person asked whether Iri's name was on the chart. She remembered the two lines, their matching window, and the way the harbor master had asked whether someone could have used her name. Her name was not written beside either of the entries she had copied. That absence did not establish who had made them or clear her of having misread something.
+
+"Not in those two lines," she said. "We have not established that anyone used my name."
+
+The group shifted without moving far. She could not tell whether the answer had made her more trusted or less. She could not tell whether the question had been asked to accuse her or because people were trying to understand how the chart could have changed. She looked at the harbor master, who gave no signal she could safely interpret.
+
+"So you don't know," said the voice near the front.
+
+"No," Iri said. "I know the entries match. I don't know why."
+
+The harbor master thanked her for speaking. He repeated that he would decide before the launch and that the town would be told what he decided. He did not promise that they would like the answer. He did not say that the answer would settle the chart. When the gathering loosened, no one asked Iri to mark one inlet or the other. She folded the note once, carefully along an empty edge, and kept it in her hand.
+
+The walk back to the workroom was not long, though she could not remember whether they had gone by the same route on the way out. The harbor master carried the notebook. Neither of them spoke until the chart was again in front of them. The matching entries had not changed. Their words still gave the same window, and the chart still made no distinction that she could point to.
+
+"They wanted an answer," he said.
+
+"They wanted to know what to tell their families."
+
+"Those are not always the same thing."
+
+She set the note beside the chart. "They can be."
+
+He touched the notebook, then stopped before opening it. "What would you check first?"
+
+The question sounded like a request for an answer. It was also the first thing he had asked since they returned that did not ask her to make the chart safer than it was. Iri looked at the two lines. If she said the old marker, she might begin looking for evidence that fit it. If she said she had misread the chart, she might treat her own guilt as a clue. If she said someone had used her name, she might start looking for a person before she knew whether there had been a change at all.
+
+"I would start with what we can compare," she said. "The entries as they are written, and whatever they came from. I need to know how I read them before I can tell whether I copied them faithfully."
+
+"Do you know where they came from?"
+
+"No."
+
+"Do you know whether there is another version?"
+
+"No."
+
+She could hear herself giving the same answer again, but this time it did not feel like a refusal. It marked the edge of the search. There might be a source to compare. There might be a record of a marker or a copy. There might be nothing that could show who had written the entries. Each possibility required a different kind of evidence, and she had none of it yet.
+
+For a copied marker, she would need to discover whether an older mark existed and whether it could account for the repeated window. The idea could not be tested by deciding that the chart looked old or that the two lines looked alike. She would have to find an actual source and compare what it said. For a misreading, she would need to reconstruct what had been in front of her when she copied the entries and how she had interpreted it. Remembering harder would not make a past reading exact. For a deliberate change, she would need evidence of a change and more than the fact that her name had been mentioned. A possibility could point toward a question without pointing toward a person.
+
+She tried to imagine beginning with the answer and working backward. If she assumed a marker had been copied, every repeated line could look like proof of one. If she assumed her reading had failed, she could mistake embarrassment for confirmation. If she assumed someone had used her name, even a blank place in the record might seem like concealment. She knew how quickly the mind could make one possibility feel like the only honest one. The chart had done that already: it looked like two windows, and the repeated entry had felt like two confirmations until she noticed that the words were the same.
+
+The harbor master had asked what she would check first. Iri understood now that the order mattered. She could not investigate every possibility at once, but she could keep the list broad enough not to punish one explanation with silence. The first task was to identify the source and the path of the copy. Only then could she know which difference to look for. She still did not know whether there would be a record to consult, or whether the act of copying had left anything that could be checked. The absence of an answer did not authorize her to manufacture one.
+
+The harbor master studied the chart. "You copied the window."
+
+"I copied what I read."
+
+"Those aren't always the same thing."
+
+"No."
+
+"If the words are wrong, the copy could be exact."
+
+"Yes."
+
+"If the copy is wrong, the chart could still be right."
+
+"Yes."
+
+"And if someone changed the chart, we may not be able to tell from these lines alone."
+
+Iri looked at him. She could not decide whether he was testing her or trying to help her separate the same possibilities. She could not ask him to tell her which without asking him to supply evidence he did not have.
+
+"That's right," she said. "We need to keep the source and the copy separate."
+
+The harbor master slid the note closer to the chart. "Then write down the questions. Not the answers."
+
+Iri took the notebook. She did not add a new explanation. She wrote that they needed to identify the source of the entries, compare the source with the chart, and retrace how she had read and copied them. Below those, she wrote that they had not established whether the matching window came from an old marker, a misreading, or a deliberate change. She left a blank line beneath the list.
+
+The space was not an invitation to fill in the most likely cause. It was room for evidence that had not arrived. Iri held the pencil over the empty line, then set it down without filling the space. A clean page could make an unfinished account look incomplete in a way that invited correction. She wanted to write the most likely explanation there, if only to give the search a shape. She resisted. A working question could guide her without becoming a fact.
+
+She read the three possibilities once more, not to choose among them but to see what each one demanded. The repeated window could come from an old marker, her own reading, or a deliberate alteration. The list did not tell her which was more likely. It told her that the same evidence could not answer all three questions at once. She would have to find what could be compared, preserve what could not, and let the account change only when something new justified the change.
+
+"If we find something, we can tell the town what changed," she said.
+
+"And if we don't?"
+
+"Then we tell them we don't know."
+
+"That may not be enough."
+
+"It isn't enough to decide for you," she said. "It is what I can stand behind."
+
+He looked at the notebook for a long moment. "You still think I should take the note with the chart?"
+
+"Yes."
+
+"Even if it leaves the decision where it was?"
+
+"It leaves the decision with you. It keeps the chart from sounding like two answers when it gives one repeated answer."
+
+He nodded once. The motion could have meant agreement or only that he had heard her. She did not make it mean more. He closed the notebook and placed it beside the chart. The note remained visible between them.
+
+Iri had wanted an answer that would restore the room to its earlier order: chart, reading, decision. Instead, the chart had become a question about how records could be trusted, and the reading a question about how much a person could claim in public. She had been afraid that saying "I don't know" would leave everyone alone with the decision. The town still had its questions, and the harbor master still had the skiff to consider. But there was a difference between leaving a decision alone and giving it a false answer to stand on.
+
+"I'll trace how these entries reached this chart," she said. "I will check my reading against whatever source we can find. I won't call any explanation a finding until it holds up."
+
+"And if it points to you?"
+
+"Then I'll say that."
+
+"If it points to me?"
+
+She took a moment before answering. "Then we'll say what it shows."
+
+The harbor master did not look away from her. "You can't promise what it will show."
+
+"No."
+
+"You can't promise it will make the decision easier."
+
+"No."
+
+He turned toward the chart. "Then we have the same start."
+
+Iri placed the notebook on the table with the list open. The harbor master kept the note and the chart together. Nothing in the room identified a culprit or settled the window. She had no reason to choose one explanation over another, and no reason to call the two matching entries independent evidence. She had only the question she had agreed to pursue and the promise to report its limit as carefully as its result.
+
+Outside, the wind continued against the window. The ferry was still expected to launch at dusk. The skiff decision remained the harbor master's. Iri read neither line again. She had looked long enough to know what the chart said; the next answer would have to come from somewhere else.
+
+The note looked smaller outside the workroom.
+
+Iri held it by one corner while the harbor master walked beside her. The two inlet names and the matching window occupied only a few lines. Beneath them, in her own hand, she had written that the entries were duplicated and their cause had not been established. The words fit on the page without strain. She could not tell whether that made them easier to carry or only easier to repeat without the rest of what they meant.
+
+The people waiting in town had not gathered around a chart. They had gathered around the time left before the ferry launch, and around the harbor master, who was expected to know whether the rescue skiff could go toward the stranded school. Some stood close enough to hear without asking. Others held back, as if the answer might be different at the edge of the group. Iri recognized no single expression as the town's feeling. There was no one feeling to recognize.
+
+The harbor master stopped where the group could hear him. He did not open the notebook. He told them that the chart gave the same safe crossing window for two neighboring inlets. He told them the cause was not established. He did not call the chart wrong or right. Then he looked at Iri.
+
+She read the note exactly as she had written it. The two names matched the chart. The window beside each name matched too. No correction had been made. No cause had been found. She stopped there. The temptation to add a sentence that made the facts feel more useful came so quickly that she had to wait for it to pass.
+
+A voice from the middle of the group asked whether that meant the skiff could cross through either inlet. The harbor master turned toward Iri, but she did not answer before he did.
+
+"The chart does not distinguish them," he said. "It also does not prove that either crossing is safe."
+
+"Then what does it tell us?" someone asked.
+
+Iri felt the old urge to make the answer larger than the evidence. It tells us what was written. It tells us that the two entries are the same. Those sentences seemed too small for people who needed to decide what to tell their families. She could make them sound stronger by saying the chart had failed, or safer by saying the entries might be right. Neither would become more accurate just because the group needed a direction.
+
+"It tells us that the entries match," she said. "It does not tell us why."
+
+A person near the front asked whether she had copied the same marker twice. Iri looked down at the note. The question was one of the possibilities she had already named to the harbor master, but hearing it in the town changed its weight. It was no longer only a question she could test in private. Someone might carry it away as an explanation.
+
+"I don't know," she said. "I might have copied an old marker. I might have read something incorrectly. Someone might have changed what we rely on. Those are possibilities, not findings."
+
+The harbor master watched the listeners rather than the chart that was not there. "We have not established which, if any, is true," he said.
+
+"If it could be a mistake, why not say it was a mistake?" another voice asked. "Wouldn't that be better than making everyone wait?"
+
+"It would be better if we knew it," Iri said. She kept her tone even, though the question made her want to defend herself before anyone had accused her. "I can't tell you that we do."
+
+"And the skiff?" the first voice asked again.
+
+The harbor master took a breath. "I have to decide before the launch. I will not tell you that the chart gives two separate confirmations. It doesn't. I have not decided what to do with that yet."
+
+The answer did not quiet the group. Iri had not expected it to. A few people looked at one another; a few looked back at the harbor master. The town had asked for a result and received a boundary. She wondered whether the boundary would hold after they left the gathering, once each person had to explain it to someone who had not heard the whole account.
+
+She could imagine the sentence changing as it traveled. The entries match might become the chart is wrong. We have not established why might become nobody knows anything. The harbor master has not decided might become he is waiting because Iri told him to wait. Each change would be small enough to pass as a summary, and each would move the responsibility somewhere else. She had no way to keep the sentence intact once it left her mouth. She could only make it clear where the fact ended and the possibility began.
+
+Someone near the back asked whether the families would hear the same words. The harbor master said that was the intention. He did not promise that the words would make the families feel safe. Iri noticed how easily the question could have become a request for reassurance. If she said the skiff would be fine, she would offer comfort without evidence. If she said it would not be safe, she would turn uncertainty into danger. Neither sentence could be taken back once a family had used it to explain what happened next.
+
+She looked at the note and thought of the blank space below the final sentence. There was no space on the page for the decision the harbor master still had to make, and no space for the families to write down what they feared. That did not mean those concerns were unimportant. It meant the note had a narrower job: keep the report attached to the evidence, so the decision would not be smuggled into the description.
+
+A question came from farther back: "Should we tell the families that the chart may be wrong?"
+
+The harbor master started to answer. Iri heard how the question had already turned an unknown into a phrase ready to travel. She held the note out, not as proof of a cause, but as the limit they had agreed to keep.
+
+"We can say the entries match and we have not established why," she said. "If we say the chart is wrong, that is more than we know. If we say it is right, that is more than we know too."
+
+"People will hear that and ask what they are supposed to do," someone said.
+
+"They should ask," the harbor master replied. "I still have to make the crossing decision. I won't ask the chart to make it for me."
+
+He did not say what decision he would make. Iri felt relief at the sentence and then distrust of the relief. The harbor master had not decided; her relief could not make the waiting safer or the chart clearer. He had only said what he would not pretend the chart had settled.
+
+A person asked whether Iri's name was on the chart. She remembered the two lines, their matching window, and the way the harbor master had asked whether someone could have used her name. Her name was not written beside either of the entries she had copied. That absence did not establish who had made them or clear her of having misread something.
+
+"Not in those two lines," she said. "We have not established that anyone used my name."
+
+The group shifted without moving far. She could not tell whether the answer had made her more trusted or less. She could not tell whether the question had been asked to accuse her or because people were trying to understand how the chart could have changed. She looked at the harbor master, who gave no signal she could safely interpret.
+
+"So you don't know," said the voice near the front.
+
+"No," Iri said. "I know the entries match. I don't know why."
+
+The harbor master thanked her for speaking. He repeated that he would decide before the launch and that the town would be told what he decided. He did not promise that they would like the answer. He did not say that the answer would settle the chart. When the gathering loosened, no one asked Iri to mark one inlet or the other. She folded the note once, carefully along an empty edge, and kept it in her hand.
+
+The walk back to the workroom was not long, though she could not remember whether they had gone by the same route on the way out. The harbor master carried the notebook. Neither of them spoke until the chart was again in front of them. The matching entries had not changed. Their words still gave the same window, and the chart still made no distinction that she could point to.
+
+"They wanted an answer," he said.
+
+"They wanted to know what to tell their families."
+
+"Those are not always the same thing."
+
+She set the note beside the chart. "They can be."
+
+He touched the notebook, then stopped before opening it. "What would you check first?"
+
+The question sounded like a request for an answer. It was also the first thing he had asked since they returned that did not ask her to make the chart safer than it was. Iri looked at the two lines. If she said the old marker, she might begin looking for evidence that fit it. If she said she had misread the chart, she might treat her own guilt as a clue. If she said someone had used her name, she might start looking for a person before she knew whether there had been a change at all.
+
+"I would start with what we can compare," she said. "The entries as they are written, and whatever they came from. I need to know how I read them before I can tell whether I copied them faithfully."
+
+"Do you know where they came from?"
+
+"No."
+
+"Do you know whether there is another version?"
+
+"No."
+
+She could hear herself giving the same answer again, but this time it did not feel like a refusal. It marked the edge of the search. There might be a source to compare. There might be a record of a marker or a copy. There might be nothing that could show who had written the entries. Each possibility required a different kind of evidence, and she had none of it yet.
+
+For a copied marker, she would need to discover whether an older mark existed and whether it could account for the repeated window. The idea could not be tested by deciding that the chart looked old or that the two lines looked alike. She would have to find an actual source and compare what it said. For a misreading, she would need to reconstruct what had been in front of her when she copied the entries and how she had interpreted it. Remembering harder would not make a past reading exact. For a deliberate change, she would need evidence of a change and more than the fact that her name had been mentioned. A possibility could point toward a question without pointing toward a person.
+
+She tried to imagine beginning with the answer and working backward. If she assumed a marker had been copied, every repeated line could look like proof of one. If she assumed her reading had failed, she could mistake embarrassment for confirmation. If she assumed someone had used her name, even a blank place in the record might seem like concealment. She knew how quickly the mind could make one possibility feel like the only honest one. The chart had done that already: it looked like two windows, and the repeated entry had felt like two confirmations until she noticed that the words were the same.
+
+The harbor master had asked what she would check first. Iri understood now that the order mattered. She could not investigate every possibility at once, but she could keep the list broad enough not to punish one explanation with silence. The first task was to identify the source and the path of the copy. Only then could she know which difference to look for. She still did not know whether there would be a record to consult, or whether the act of copying had left anything that could be checked. The absence of an answer did not authorize her to manufacture one.
+
+The harbor master studied the chart. "You copied the window."
+
+"I copied what I read."
+
+"Those aren't always the same thing."
+
+"No."
+
+"If the words are wrong, the copy could be exact."
+
+"Yes."
+
+"If the copy is wrong, the chart could still be right."
+
+"Yes."
+
+"And if someone changed the chart, we may not be able to tell from these lines alone."
+
+Iri looked at him. She could not decide whether he was testing her or trying to help her separate the same possibilities. She could not ask him to tell her which without asking him to supply evidence he did not have.
+
+"That's right," she said. "We need to keep the source and the copy separate."
+
+The harbor master slid the note closer to the chart. "Then write down the questions. Not the answers."
+
+Iri took the notebook. She did not add a new explanation. She wrote that they needed to identify the source of the entries, compare the source with the chart, and retrace how she had read and copied them. Below those, she wrote that they had not established whether the matching window came from an old marker, a misreading, or a deliberate change. She left a blank line beneath the list.
+
+The space was not an invitation to fill in the most likely cause. It was room for evidence that had not arrived. Iri held the pencil over the empty line, then set it down without filling the space. A clean page could make an unfinished account look incomplete in a way that invited correction. She wanted to write the most likely explanation there, if only to give the search a shape. She resisted. A working question could guide her without becoming a fact.
+
+She read the three possibilities once more, not to choose among them but to see what each one demanded. The repeated window could come from an old marker, her own reading, or a deliberate alteration. The list did not tell her which was more likely. It told her that the same evidence could not answer all three questions at once. She would have to find what could be compared, preserve what could not, and let the account change only when something new justified the change.
+
+"If we find something, we can tell the town what changed," she said.
+
+"And if we don't?"
+
+"Then we tell them we don't know."
+
+"That may not be enough."
+
+"It isn't enough to decide for you," she said. "It is what I can stand behind."
+
+He looked at the notebook for a long moment. "You still think I should take the note with the chart?"
+
+"Yes."
+
+"Even if it leaves the decision where it was?"
+
+"It leaves the decision with you. It keeps the chart from sounding like two answers when it gives one repeated answer."
+
+He nodded once. The motion could have meant agreement or only that he had heard her. She did not make it mean more. He closed the notebook and placed it beside the chart. The note remained visible between them.
+
+Iri had wanted an answer that would restore the room to its earlier order: chart, reading, decision. Instead, the chart had become a question about how records could be trusted, and the reading a question about how much a person could claim in public. She had been afraid that saying "I don't know" would leave everyone alone with the decision. The town still had its questions, and the harbor master still had the skiff to consider. But there was a difference between leaving a decision alone and giving it a false answer to stand on.
+
+"I'll trace how these entries reached this chart," she said. "I will check my reading against whatever source we can find. I won't call any explanation a finding until it holds up."
+
+"And if it points to you?"
+
+"Then I'll say that."
+
+"If it points to me?"
+
+She took a moment before answering. "Then we'll say what it shows."
+
+The harbor master did not look away from her. "You can't promise what it will show."
+
+"No."
+
+"You can't promise it will make the decision easier."
+
+"No."
+
+He turned toward the chart. "Then we have the same start."
+
+Iri placed the notebook on the table with the list open. The harbor master kept the note and the chart together. Nothing in the room identified a culprit or settled the window. She had no reason to choose one explanation over another, and no reason to call the two matching entries independent evidence. She had only the question she had agreed to pursue and the promise to report its limit as carefully as its result.
+
+Outside, the wind continued against the window. The ferry was still expected to launch at dusk. The skiff decision remained the harbor master's. Iri read neither line again. She had looked long enough to know what the chart said; the next answer would have to come from somewhere else.
+
+---
+
+The records room had no windows. Its shelves were deep enough to keep the tide books out of the salt air, and close enough together that Iri had to turn sideways when the harbor master opened the lower cabinet.
+
+He set the current chart on a clean patch of table. The note she had carried to town was still folded between its pages. Neither of them opened it.
+
+"The earlier tide register is in here," he said. He lifted out a ledger with a cracked leather spine. "If the chart came from a printed table, this should tell us when it was entered."
+
+"And if it came from something else?"
+
+"Then we learn that too."
+
+Iri liked the answer because it left room for being wrong. She did not like the fact that she had begun to value a question more than an answer. A question could be carried without making anyone choose a route.
+
+The harbor master opened the ledger to the winter index. His finger moved down dates and inlet names, stopping when he found the two they needed. He put a scrap of paper between the pages and turned the book so Iri could read it without leaning over his shoulder.
+
+The record was older than the chart. It listed a window for the north inlet and another for the south. They were not the same.
+
+Iri read the line again. She looked for a correction mark, then for a note that might mean the page had been copied from a later source. There was a date in the margin and a short entry for a winter update. No new table was attached.
+
+"This entry predates the later chart revision," the harbor master said.
+
+"Do you know what the revision changed?"
+
+"Not from this book."
+
+She kept her hand above the page. A different pair of windows was the first comparison that did more than repeat the chart. It was also an old record. The date put it before the revision, but did not say whether its windows still described the water. The missing update note might explain the difference. It might explain nothing.
+
+"Could we use these separate windows for the skiff?" he asked.
+
+She knew he needed to decide before dusk. The question had a practical shape and an answer that could not be delayed forever. But the ledger had not been made for today's crossing. It told them that the chart and the older record differed. It did not tell them which one was safe to follow.
+
+"I cannot say that this is the current table," she said. "It predates the revision. If we use it as a safety answer, we would be asking it to prove more than the date proves."
+
+He closed the book halfway, keeping the scrap in place. "Then we have a difference and no update note."
+
+"Yes."
+
+"That is not nothing."
+
+"No. But it is not the reason yet."
+
+He looked at her, waiting for a sentence that would make the next step easier. Iri had been trying to become useful by making herself certain. She could feel the old impulse rise: tell him the current chart must have been changed; tell him the older windows must be right; tell him the safest choice was hidden in one of the records if they looked hard enough.
+
+The ledger did not support any of those. It offered two entries, a date, and no update note. The chart offered two matching entries. Between them was a change that neither of them could trace.
+
+"Can we find the update table?" she asked.
+
+"The record keeper may have a copy. If not, we will have to ask where it went."
+
+"And until then?"
+
+"I still decide what to do with the skiff. I will not claim the old book made that decision for me."
+
+They left the ledger open to the winter index. Iri copied the date and both windows into her notebook. She wrote one heading for the older record and another for the current chart. Under the first, she marked that it came before the revision. Under the second, she wrote that both inlets had the same window. She did not draw a line between them.
+
+The workroom was warmer. The harbor master moved the chart away from the lamp so its surface would not curl. Iri placed her notebook beside it and read the two entries aloud. The older record belonged to a time before the revision. The chart belonged to a time after it. The update note was not in the ledger.
+
+"If the chart was corrected, the different windows may no longer apply," he said.
+
+"Or the chart may have copied something incorrectly."
+
+"Or the revision may have had a reason we have not found."
+
+"Yes."
+
+The three sentences did not cancel one another. Iri wrote them in the margin as possibilities, not findings. Beside them she added a fourth line: a current observation is needed before either record can be used as a safety claim.
+
+The harbor master rested both hands on the table. "The families will hear that there are two records. They will ask why one says one thing and the chart another."
+
+"We can tell them what each record says and when it was made."
+
+"That leaves them with the same question."
+
+"It leaves the question where it belongs."
+
+He looked toward the closed door. On the other side, the town was still waiting for a decision. "If I ask for a current observation, it will cost time."
+
+"If we do not ask, we will not know whether either entry describes today."
+
+"You want the observation before the launch?"
+
+Iri almost answered yes. The word arrived with the comfort of a clean instruction. She let it wait. The harbor master had the route to choose, the crew to consider, and a time he could not move. Her job was to say what the record could support, not to take his decision from him.
+
+"I want one if there is time to get it safely," she said. "I cannot tell you that it will settle the choice."
+
+He nodded, but did not write anything. "I will see what can be observed from the station."
+
+"And I will ask the keeper for the update sheet."
+
+"If there is one."
+
+"If there is one."
+
+Iri turned her notebook so he could read the two columns. The dates were clear. The windows were different. The reason for the later chart was not. She left space below the missing update note for whatever evidence came next.
+
+The harbor master picked up the chart but not the ledger. He would ask whether a current observation was possible at the station. Iri would request the missing update note. Neither could promise the other what they would find.
+
+For the first time, the gap between the records felt like a place they could work in. It was not an explanation, and it was not safe ground. But it had a date, a source, and a missing update note they could ask for by name.
+
+---
+
+# A Present Measure
+
+The harbor observation station had been built close enough to the water for a person to see the two inlets without mistaking distance for certainty. A narrow board carried the hour marks. Beside it, a vane turned whenever the wind pressed from a new quarter, and the harbor master had brought the chart folded under one arm. He set it on the dry end of the table but did not open it.
+
+Iri reached the station with her notebook already open. The last page held the older tide record's date, the two separate windows, and the note that the record came before the chart revision. She had written each thing in a different line. The space below them remained blank, waiting for evidence that did not belong to either book.
+
+The harbor master looked past the station toward the two cuts in the land. From there, the north inlet was a dark opening beneath the slope; the south lay farther along the water, pale where the low sky caught it. The distance between them could be crossed by a skiff, but no line on the view explained what the chart's matching windows meant.
+
+"This is the observation we asked for," he said.
+
+"It is one observation," Iri replied.
+
+He glanced at her. "You are going to make me say that back to you?"
+
+"Only if the record asks us to."
+
+He gave a brief laugh, though it did not loosen his shoulders. "Then let us keep the record honest."
+
+The station's board had marks for the hour and a place to write what the vane showed. There were no printed rows for the two inlets. Iri copied the headings into her notebook: north, south, time, source. The ordinary categories steadied her. A thing could be uncertain and still be written down if its boundaries were clear.
+
+She drew one line beneath the headings and another beneath the page's edge. The notebook had never been a place where she could make the harbor safer by writing carefully. It was where she could prevent one account from borrowing certainty from another. The older record belonged to its date. The chart belonged to its later revision. This observation would belong to the few minutes they spent at the station. If the wind shifted before the skiff moved, the page would still say when the reading had been made.
+
+The harbor master waited beside her while she copied the hour mark. His attention kept moving from the vane to the openings in the coast, as if he were already measuring the distance between a written window and the water. Iri understood the habit. He had a route to choose, a crew to consider, and families waiting for an account. She had the narrower work of keeping the page from promising what the station could not give. The two tasks pressed against one another without becoming the same task.
+
+The harbor master waited for the vane to settle. It turned, stopped, and turned again in a smaller movement. Iri watched the current line under the north inlet. A skin of ripples gathered and broke against the far side of the cut. At the south, the surface held a different motion, harder to see from the station's angle. She did not convert either impression into a crossing instruction.
+
+"What are you looking for?" he asked.
+
+"A current observation we can describe without asking it to answer for the chart."
+
+"And what would it answer?"
+
+"What the water and wind are doing now, from here, under these conditions."
+
+"That is all?"
+
+"That is already more than the older record could tell us. It is also less than the chart says it can tell us."
+
+He moved to the marked post near the station's edge and looked along it toward the north inlet. Iri stayed by the board long enough to note the vane's direction at the same time he called out what he could see. They repeated the observation for the south. It was not a test of the chart, and it did not need to become one. The two places presented different conditions in that moment. Iri wrote down the distinction without inventing a scale for its importance.
+
+She added no number beside either inlet. The station had given them a time and two places to observe; it had not given them a shared measure of risk. A mark in a notebook could look more exact than the thing it described. If she supplied a scale they had not used, a later reader might mistake her estimate for a measurement. She left the space after each heading open and wrote the conditions in words.
+
+The harbor master read what she had written. He pointed to the two entries, then back to the water. "Would you call that a difference?"
+
+"I would call it what we observed," she said. "If we need to compare its size, we need a measure that is meant for that comparison."
+
+"And the chart?"
+
+"It gives a window. We do not know what conditions or method produced it."
+
+He nodded without taking the chart from the table. For a moment they watched the two inlets without trying to make the view join itself into an answer. The observation was useful because it had a boundary: this place, this time, these two entries. The boundary was also the reason it could not become a verdict.
+
+The harbor master came back to the table. "The skiff would not leave this station. It would leave from the harbor."
+
+"I know."
+
+"The conditions here may not be the conditions at the crossing."
+
+"I know that too."
+
+"Then the station has not made the decision easier."
+
+Iri looked at the two columns. North and south were both present. The time was in the margin. The observation had a source: the harbor master had watched the water, and she had watched the vane and written what they could support. It was not a forecast. It did not tell them what the chart meant by a safe window, when that window had been calculated, or which conditions had been assumed.
+
+"It has made one thing clearer," she said. "The current conditions are not a reason to treat the old record and the chart as if they were the same source."
+
+"They were already different sources."
+
+"Now we have a present one as well."
+
+He folded his arms and watched her. "You can keep adding columns until there are enough to fill the page."
+
+"I can. But more columns do not make the old chart current."
+
+The sentence sounded sharper than she intended. The harbor master did not answer at once. She had spent the previous day trying to make herself useful by producing a conclusion. The town wanted something it could carry away in a sentence. She wanted to be the person who could supply it. The pressure to give them an answer had not left; it had changed shape. Now it waited in the space between the records.
+
+"I am not asking you to say the chart is wrong," he said.
+
+"I know."
+
+"I am asking whether this reading changes what I can do."
+
+Iri set her pencil against the page. "It changes what we can say we observed. It does not establish the safe window."
+
+"What if we observe again?"
+
+"Then we would have another observation at another time. We could compare them. We still would not know what the chart's window was based on unless we find its update record or the method behind it."
+
+"And if the readings stayed different?"
+
+"We could say they stayed different during the times we observed. We could not say why the chart lists the same window."
+
+He looked at the open notebook. "You think the update note is the next thing."
+
+"I think it is the next source we asked for. The observation and the note answer different questions."
+
+"And if the note does not exist?"
+
+"Then that absence is something to establish. It would not tell us who changed the chart or what they intended."
+
+The harbor master turned the folded chart over in his hands. Its edges were soft from being opened and closed many times. He did not ask her to decide the route. He had said in the workroom that the skiff remained his decision, and he had said it again now with less patience. The repetition did not make him less responsible. It made the limit between their responsibilities harder for her to ignore.
+
+"I can ask for another observation closer to the water," he said. "If the crew can spare the time."
+
+"That would tell us more about conditions at that place and time."
+
+"It still would not tell us whether the chart was copied correctly."
+
+"No."
+
+"You are careful with that word."
+
+"I need to know what it denies."
+
+He looked toward the skiff's usual berth. From where they stood, its ropes were visible against the dock but its route was not. The harbor master could ask for one more observation, wait for the update record, or choose to act on what they already knew. The station could not choose for him. Iri felt the pull to give him a recommendation, as if a clean sentence could transfer the risk to her. She resisted the easy shape of one.
+
+"If there is time to make another observation safely, I would record it," she said. "I cannot tell you that it will settle the crossing."
+
+"And if there is not time?"
+
+"Then I can tell you what we know and what we do not.
+
+The answer offered no protection against the next question. Someone would ask whether the difference between the two places mattered. Someone else would ask how much longer the harbor master could wait. If he told them the observation had not settled the crossing, they might hear that no progress had been made. If he called it a warning, they might hear a conclusion about the chart. Iri could not choose the words they would carry away, but she could help him keep the facts in an order that did not turn a limit into a claim.
+
+"They will want a sentence short enough to repeat," he said.
+
+"Then it needs to be exact enough to repeat."
+
+"The chart shows matching windows. The old record does not. The station shows different present conditions."
+
+"That is three statements."
+
+"It is not one answer."
+
+"No."
+
+He looked at her notebook. She realized he was testing the wording as much as the evidence. It was not a request for her to take the decision from him. He needed an account he could give without turning the town's questions into accusations or promises. Iri listened for a hidden demand inside his pause and found only the pressure of the choice he already owned."
+
+He nodded once. It was not agreement with a conclusion; there was no conclusion to agree with. He opened the chart and placed it beside her notebook. Both inlets carried the same window on the page. Her two observation columns showed different conditions now. Between the paper and the water, a line of reasoning appeared and then ended where the missing information began.
+
+The harbor master folded the chart again. "We should take this back before the light goes."
+
+"The observation?"
+
+"The fact that we made one."
+
+The workroom was quieter than the station. The harbor master put the chart on the table, and Iri placed her notebook beside it. She added the station's location to the time and marked that the two readings described the present conditions. Then she wrote a separate line for what they did not establish: the observation did not explain the duplicated windows or the reason for the later chart revision.
+
+The harbor master read the page over her shoulder. "You have three sources now."
+
+"Three kinds of source," she said. "The older tide record, the current chart, and what we observed at the station."
+
+"The record is dated. The chart is later. The observation is now."
+
+"Yes."
+
+"And the note is missing."
+
+"We have not located it."
+
+He tapped the page once. "That distinction will sound like a distinction without a difference to the families."
+
+"It may."
+
+"They will want to know if the skiff can leave."
+
+"They already want to know."
+
+"What can I tell them?"
+
+Iri kept her attention on the open notebook. The first temptation was to build an answer from the new observation. The second was to tell him that because the two readings differed, the chart must be stale. A third was to defend the older record simply because it gave separate windows. Each answer moved farther than the evidence. She could feel how quickly certainty could become a kind of shelter: a sentence to stand inside while everyone else waited.
+
+"You can tell them that we checked the present conditions at the station and recorded what we saw," she said. "You can tell them the older record lists different windows and predates the later chart. You can tell them we have not found the update note. None of those facts tells us the cause."
+
+"That does not tell them whether I will send the skiff."
+
+"No. That is your decision."
+
+He drew a chair out but did not sit. "You could say the current observation did not settle it."
+
+"It did not."
+
+"You could say the old record did not settle it."
+
+"It did not."
+
+"You could say the chart does not settle it."
+
+"Not by itself."
+
+He let the chart fall open to the duplicated entries. "And what would settle it?"
+
+"I don't know yet."
+
+She expected the words to sound like a failure. They sounded different in the room. They named a limit and left space around it. The harbor master had to choose among actions, not among explanations. Iri could not make that choice less costly by calling one source a verdict.
+
+The harbor master looked at the chart, then at her notes. "If I send the skiff, the families will remember that we had two records that disagreed."
+
+"If you do not send it, they will remember that too."
+
+"You make each path sound equally bad."
+
+"I am not weighing them."
+
+"You are telling me what you will write down afterward."
+
+"I am telling you what I can support now."
+
+He turned away from the table and looked through the workroom window toward the harbor. The dark gap between the buildings narrowed the view; it allowed them to see the top of the mast and a strip of moving water. Iri could not tell what he was deciding. She did not ask. The choice was his, and the time remained his to measure.
+
+"Can the observer check again before dusk?" he asked.
+
+"The station can be revisited."
+
+"Would you go?"
+
+"If it can be done safely."
+
+He finally sat and set his hands flat beside the chart. "Then I will ask for that. I will also ask the keeper for the update note."
+
+"We have not found it yet."
+
+"I know. I am asking where it is."
+
+Iri wrote the two requests beneath the observation, leaving room after each one. The record looked unfinished because it was unfinished. She could have closed the notebook and taken the page to the town. Instead she checked that the dates were attached to the sources and that her wording did not make one source answer another's question.
+
+"Should I write that the station reading was different from the chart?" she asked.
+
+"Different in what way?"
+
+She considered the question. The chart gave a safe window for a crossing. The station gave a present observation. They were not the same kind of statement, even if the wind and surface had been familiar to her. "I should write that the observation described the two inlets separately. I should not say it contradicted the chart's window without knowing the chart's method."
+
+"That is the line you want to keep?"
+
+"Yes."
+
+He did not tell her to change it. She wrote the sentence in the margin: The station observation records present conditions at each inlet; it does not establish the chart's basis or the safe crossing window. Below it, she noted that the older tide record was earlier than the chart revision, and that the update note remained unlocated. Three sources, three limits.
+
+She reviewed each line from the beginning. The station entry said where they stood and when they looked. The older register said what its own page recorded and that its date came before the later chart. The chart said the same window for both inlets. Nothing in the notebook explained the route from one source to the next.
+
+That blank route was easy to fill with a story. A correction could have been made; a copy could have carried an error; someone could have changed the table for a reason they had not found. The alternatives were available as questions, not as evidence. Iri did not write them under the observation. The chapter of work ahead would need sources that could distinguish among them, and the current page could not do it for her.
+
+The harbor master waited as she erased a word she had started to write: "contradiction." She replaced it with "difference." A contradiction would require both sources to answer the same question under the same conditions. She did not know enough to say that they did. The correction took a moment. The space it left mattered more.
+
+The harbor master drew the chart closer. Its duplicate entries had not moved. The observation at the station had not altered the ink. The older record still carried its earlier date. Nothing on the table had become an explanation merely because they had looked at it together.
+
+"The crew will ask what I have learned," he said.
+
+"You have learned what we observed."
+
+"And what we did not."
+
+"Yes."
+
+"That is enough to tell them?"
+
+"It is what we can tell them truthfully."
+
+He watched her as though waiting for a reason that would make the sentence safer. She had none. She could not promise that the families would be satisfied by a bounded account. She could not promise the harbor master that another reading or the update note would produce a clean choice. She could only keep the sources apart long enough for the next fact to arrive without being mistaken for the answer.
+
+The harbor master folded the chart along its old creases and put it back into its cover. "I will go to the station."
+
+"And I will ask the keeper for the note."
+
+"If there is one."
+
+"If there is one."
+
+He stood, ready to leave. Iri closed her notebook only after she had checked that the two requests were still visible. The harbor master would decide what to do with the skiff. She would find out whether the update note existed and what it could establish. The station observation remained in the record, clear enough to return to and limited enough not to impersonate a verdict.
+
+Outside, the wind continued against the window. The ferry was still expected to launch at dusk. The skiff decision remained the harbor master's. Iri read neither line again. She had looked long enough to know what the chart said; the next answer would have to come from somewhere else.
+
+---
+
+# The Register Line
+
+The records room held the cold of the harbor even when the door had been shut for hours. Its stone floor stayed damp at the edges, and the shelves made narrow aisles that turned every search into a choice about what to leave out of sight. Iri had been there before with the harbor master, looking for the older tide register. This time she brought no chart and no borrowed conclusion. She carried the date of the revision in her notebook, the entry she had copied from the chart, and the question they had left open.
+
+The keeper sat behind a table where the ledgers were sorted by season. A lamp with a green shade cast a circle over a stack of index cards. The keeper was making small corrections in a narrow hand, drawing one line through an old word and writing another above it.
+
+"I need the update note for the winter chart," Iri said.
+
+The keeper did not look up at once. "Which update?"
+
+"The one that came before the two inlets were given the same crossing window. The harbor master said there might be a note in the records."
+
+"Might be," the keeper said.
+
+Iri put the notebook on the clear part of the table. She kept it closed. "I have the date of the later chart. The earlier tide record is separate. I am trying to find the handoff between them."
+
+The keeper finally looked at her. "You want the note, or the handoff?"
+
+"Either could tell me where to look next."
+
+"That isn't the same as saying either will explain the chart."
+
+"No."
+
+The answer seemed to help. The keeper put the pen down and slid the top ledger toward the lamp. "People often bring a question like that and expect a page to make it smaller." The keeper opened to the winter index. "Sometimes it gives them another page to worry over."
+
+Iri had learned to distrust the comfort of a clean answer when the evidence had not earned it. She wanted the note badly enough that she could feel herself trying to picture it: a mark beside the separate windows, a correction in the margin, a sentence that made the repeated entry look like a mistake instead of a choice. She had no right to let the picture shape what she asked for.
+
+"I want whatever is there," she said. "And I want to know what is not there."
+
+The keeper turned through the index. The paper made a dry brushing sound against itself. A narrow strip of cloth separated one winter from another, and the keeper drew it aside. The entries were written in columns: date, subject, destination. Some had a small mark where a receipt should have been copied. Others had only a few words and an initial.
+
+"Chart revisions were grouped under winter tables," the keeper said. "If a note was filed with the table, it may be indexed there. If it was sent separately, it may be under correspondence."
+
+"Can we check both?" Iri asked.
+
+"We can check what this index says first."
+
+The keeper moved a finger down the page. Iri stayed still. The room made every small sound seem important: a chair leg against the stone, a drop of water somewhere behind the shelves, the click of the keeper's nail on a line. The chart had given her two identical windows. The older register had given her two different ones. The observation station had given them a description of the inlets at one hour. She could feel how easily all three sources might be pulled into a single story if someone wanted them to be.
+
+The keeper stopped at an entry near the lower third of the page. "Here. Winter revision packet. Sent to the harbor office." The keeper traced a date written in the outer column. "This is the reference. The packet itself would not be kept here if it went with the office mail."
+
+Iri leaned close enough to read, but did not touch the ledger. The date matched the period they had been looking for. The entry named a packet and a destination. It did not name the chart's entries, describe a change, or say what had been inside. Beside the destination there was no copied receipt. The page continued with the next line.
+
+"Is there another index for the packet?" she asked.
+
+"Not on this shelf. The register would be the index." The keeper turned the page back and then forward, checking the column above the entry. "There may be a correspondence book. But if this was sent as a packet with the table, the receipt belongs at the harbor office."
+
+"Does the entry say the table was included?"
+
+"It says revision packet. It does not list contents."
+
+"Does it say the note was included?"
+
+"No."
+
+Iri opened her notebook and wrote only the date and the words visible in the register. She left the chart's repeated window out of the sentence. The entry might be connected to that revision; the page did not prove that it was. She wanted a line between the two, a line that would make the next search feel like progress. Instead she drew a small space beneath the transcription and marked it for what it could not answer.
+
+The keeper watched her write. "You are recording the blank as well?" the keeper asked.
+
+"I am recording that there is no attachment with this entry."
+
+"That is not the same thing."
+
+"No. It is not the same thing as saying the paper is lost. It is not the same thing as saying there was never a paper."
+
+"And if someone makes a copy of the page?" The keeper's voice had gone flatter. "They may write that the records room sent a packet with no table. They may decide I removed it. Or that I sent a chart without the note. People are already asking what happened to the crossing window. They will want a person to point at."
+
+Iri looked down at the entry again. The destination was clear. The contents were not. It was possible that the keeper had made a mistake; it was possible that a note had been filed elsewhere; it was possible that no note had been attached to the packet. The entry alone could not distinguish among those things. None of those possibilities let her assign fault.
+
+"I can copy the words exactly," she said. "Then I can write that the register has no table or receipt attached now. I won't write that the packet left without them."
+
+The keeper looked toward the shelves. "And the note?"
+
+"The entry doesn't say whether there was one."
+
+"You know what people hear when you say a record is missing."
+
+"I know they may hear more than the page says." Iri put down her pencil. "I can write the limit beside it. I can't make it sound like a different record than it is."
+
+The keeper reached for the ledger and rotated it a few inches under the green light. "You can make a copy of the entry. Do not cut a strip out of the page or carry the original. The book stays here."
+
+"I wouldn't ask for the original."
+
+"Some do."
+
+Iri waited while the keeper checked the line above and below the entry. An adjacent notation referred to a different packet, sent to another office. The handwriting changed at the start of the next month. None of that said who prepared the chart revision or what table went with it. The keeper pointed out the boundaries in the ledger as carefully as Iri had separated the observations at the station.
+
+"If I make a copy, will you check that I have it right?" Iri asked.
+
+"I will check the words. I will not certify what the words mean beyond the page."
+
+"That is enough."
+
+The keeper brought out a sheet of thin copying paper. Iri set it beside the register, then wrote the date, subject, and destination in the order they appeared. She copied the punctuation, the abbreviation, and the small mark in the margin that might have been a canceled check or only a tremor in the ink. She did not turn it into a symbol. Beside the copy she added: No table or receipt is attached to this register entry as reviewed today. The entry does not list the packet's contents.
+
+She paused before the last sentence. It felt incomplete because it did not say whether the packet had been complete when it left. That was the point. A sentence could be honest and still leave the next person unsatisfied. She had mistaken satisfaction for usefulness too often already.
+
+The keeper read the copy from top to bottom. "The date is right. The destination is right. You have the word packet. And you have not written that the note was in it."
+
+"Is the limit clear?" Iri asked.
+
+"It is clearer than what most people will repeat."
+
+"Would you change anything?"
+
+The keeper touched one corner of the paper but did not pull it closer. "I would add that the index does not describe the packet's contents. Otherwise someone will think the blank space means we know what was supposed to be there."
+
+Iri added the sentence. The correction made the record longer but not stronger. She read the whole note once, then signed her own name at the bottom so that a later copy would show who had made it. She did not ask the keeper to sign beside her. The keeper had checked the transcription, not adopted Iri's account.
+
+"If the harbor master asks, he can check the receiving record," the keeper said. "That will be his book to open."
+
+"Can I tell him this entry is here?"
+
+"You can tell him what it says. You can also tell him I would not call an empty line proof of tampering."
+
+"I will tell him that the entry does not list its contents."
+
+"And the empty line?"
+
+"I'll say there is no receipt attached in this register. That doesn't tell us what happened at the office."
+
+The keeper leaned back. The wood creaked under the shift. "You are careful with words."
+
+"I'm trying to be careful with what the words can do."
+
+"Those are not always the same thing."
+
+Iri understood the warning. A careful sentence could still become an accusation when it traveled through a town already waiting for an answer. If she named the absence, someone might hear a charge. If she left it out, the next person might treat the packet as though it had been complete and understood. She could not control how the note would be repeated. She could only leave enough of its edges attached that a reader might see what it did not prove.
+
+The keeper folded the copy once and handed it across the table. "Take that. The register stays here."
+
+Iri placed the sheet between the pages of her notebook. The edges extended past the cover. She did not want to hide it, but she did not want it to be mistaken for a final answer either. The keeper returned the ledger to its place beneath the other winter books. The act was ordinary. A record went back to its shelf, and the room kept the same cold.
+
+At the doorway, Iri stopped. "If I come back for the correspondence book, will you show me?" she asked.
+
+"If you can say what you are looking for without deciding what it means first."
+
+"I can try."
+
+"Then come back when you have a narrower question."
+
+Iri tucked the copy deeper into her notebook. The keeper had not answered whether the packet contained the missing table. The record offered a destination and a date, then stopped. A blank line could be negligence, a lost page, or an empty place that had always been empty. It could also be something she had not thought to ask. She had not found the note, but she had found the point where the next question changed hands.
+
+The harbor office smelled of wet wool and the tarred rope hung by the door. The harbor master was at the central table with a pair of route sheets spread before him. He had marked no window as chosen. He looked at the paper in Iri's hand before he looked at her.
+
+"Did the keeper find it?" he asked.
+
+"No. The register has an entry for a winter revision packet sent here. It doesn't list the contents, and there is no table or receipt attached to the entry."
+
+"Sent here," he repeated.
+
+"That is what the destination says."
+
+"Does the keeper know what was in it?"
+
+"No. The keeper says the entry does not say. They checked my copy against the page and asked me to preserve that limit."
+
+The harbor master held out his hand. Iri gave him the copy. He read it without speaking, then set it down beside the chart cover. The sheet was small compared with the open route plans. It made a narrow bridge between the records room and this table, but it did not reach the chart itself.
+
+"A packet could mean anything," he said.
+
+"It means the register called it a packet. It doesn't tell us whether the table was inside."
+
+"Or whether this is the revision we need."
+
+"The date is in the period of the chart. The entry does not identify the chart."
+
+He looked up. "You made the distinction before I asked."
+
+"I don't want the copy to say more than the entry does."
+
+"The families will ask whether we found the explanation."
+
+"We found where a packet was sent. We did not find the table or an explanation."
+
+"That is going to sound like we found nothing."
+
+"It isn't nothing. It gives us the next place to look. But it cannot tell us whether that packet changed the windows."
+
+The harbor master folded one corner of the copy, then flattened it again. His fingers stopped at the phrase about the missing receipt. "If the receiving record exists, it may say who took it in."
+
+"It may say only that something arrived."
+
+"That would still be something we can check."
+
+"Yes."
+
+He moved the copy beside the chart but did not lay it over the duplicated entries. "I want to know whether this is the same revision before I say it is part of the chart's history."
+
+"That's why I brought it here. The next record is yours to open."
+
+"And if there is a receipt?"
+
+"Then we can say what it records. Not what was in a packet unless it tells us."
+
+He watched her for a moment, and she felt the weight of the question he had not asked. If the office book showed a name, would she be willing to write it down? If it showed his? The trust between them had been built in small permissions: a chart left on a table, a ledger turned so she could read, a route decision not mistaken for an evidence question. None of those permissions promised that the truth would leave either of them untouched. She could feel herself wanting the next record to protect the people who had helped her and expose only the errors that belonged somewhere else.
+
+She did not say that. It was not evidence.
+
+"I will check the receiving book," the harbor master said. "I need to make sure I can find the date before I open the office record. Some years use a different index."
+
+"Will you let me see the entry?" she asked.
+
+"If it is the right one, yes."
+
+"And if it doesn't settle the connection?"
+
+"Then we write that down too."
+
+The answer held no promise about the skiff. He had not asked her to choose a window, and she had not offered one. The crossing remained under his authority, with the crew and the weather and the families still waiting beyond the office walls. Iri had not wanted to make his task harder. She had only wanted to stop the chart from making itself look like two pieces of evidence when it repeated the same words.
+
+The harbor master slid the copy back to her. "Keep this with your notes. Do not tell the families it proves the packet changed the chart."
+
+"I won't."
+
+"Tell them we found a record of a packet, if they ask."
+
+"And that we do not know what it contained."
+
+He nodded. This time Iri did not try to decide whether the motion meant agreement, concern, or relief. It meant that he had heard her. The route sheets remained open, still waiting for his decision. The chart was still folded inside its cover.
+
+Outside the office, the wind pushed at the door but did not open it. Iri held the copy flat between her palms so its single fold would not deepen. She had expected the update note to be a sentence, perhaps a line in the margin, perhaps a reason she could hold up against the duplicated windows. Instead she had found an entry that pointed from one room to another and stopped before its contents. The keeper had let her copy it, but not the book. The harbor master had agreed to check his record, but not yet to say the packet belonged to the chart.
+
+That was the cost so far: not a lost answer, because she had never possessed one, but a new place where trust might be asked to carry more than the evidence could support. The keeper could be judged for a blank attachment. The harbor master could be judged for what he had received. Iri could be judged for the first copy she had made. If she let any of them stand in for the missing record, the question would become a verdict before it became an inquiry.
+
+She went back to her notebook and copied the last line from the index again, leaving a space after the destination. The receipt had not yet been checked. The table had not been found. The chart's two matching windows still had no known explanation, and the separate old windows still belonged to their earlier date. She wrote the next question beneath the copy: What does the harbor office's receiving record say was received?
+
+It was a narrower question than the one she had arrived with. It did not make the answer nearer. It made the next step possible.
+
+---
+
+# The Receiving Book
+
+The harbor master did not open the receiving book at once. He cleared the route sheets from the table, set them in a neat pile, and pressed a corner flat where the paper had curled. The chart stayed inside its cover. Iri placed the keeper's copy beside her notebook, keeping the two pieces of paper apart.
+
+"The date is here," she said. "The index calls it a winter revision packet. It does not describe what was inside."
+
+He looked at the copy, then at the narrow ledger under his arm. Its cover had lost the color of the leather, and a length of cord had been tied around it to keep the pages from opening in the wrong place. He had brought it from a cabinet behind the desk. Iri had watched him check the year twice before he carried it over.
+
+"I remember the book," he said. "Not the entry."
+
+"We can look without deciding what it means."
+
+"That is what we have been doing."
+
+He set the ledger on the table. The cord caught on a brass corner; he worked it loose rather than pull. Iri noticed the care. She had seen him handle the chart the same way, never laying a wet glove on the paper, never allowing a folded edge to snag. The receiving book had been kept long enough to acquire the same small protections.
+
+The pages were ruled in columns. A date occupied the first, a short description the next, then a place for the receiving mark. The office had recorded rope, lamp oil, signal flags, sealed notices, spare fittings. Each item had its own amount or sender. A parcel might take one line, a stack of flags several. The entries were not all made in the same hand.
+
+The harbor master ran a finger down the date column. Iri looked at the page without moving closer. She could read from where she stood, but she did not want to place a hand on a record he had not offered her. In the records room, the keeper had let her copy one line while leaving the original where it belonged. Here, the book belonged to the office and the harbor master's authority. She waited for him to turn it.
+
+He stopped at the date from the winter index.
+
+"Here," he said.
+
+The description was brief: winter revision packet. A routing mark followed it in the margin. The receiving column held a signature. It did not list the packet's contents, mention a table, or say that anyone had reviewed a chart. Iri looked from the entry to her copy. The date matched. The words were close enough to connect the two records, not enough to connect the packet to the duplicated windows.
+
+The harbor master leaned down. His thumb rested against the edge of the page, just below the signature.
+
+"That's mine," he said.
+
+He did not speak as if recognizing it had solved anything. His voice had become smaller, almost private. The signature did not need to be read aloud. Iri could see his hand in the forward stroke, the quick return of the last letter. A person might sign a hundred times in a working season and forget each act. The ink kept the mark after memory stopped carrying it.
+
+"It says you received the packet," Iri said.
+
+"It says the office received it." He straightened. "And that's my signature."
+
+"Does it say you checked what was inside?"
+
+"No."
+
+"Do you remember doing that?"
+
+The harbor master looked at the date again. His finger moved once over the line, then lifted. "I don't remember the packet. I remember receiving plenty of packets. The lamp oil came in wrapped paper. The station notices came in bundles. I signed for them if the clerk was away." He shifted his weight and looked toward the cabinet from which he had taken the ledger. "This one could have been put on the stack with the rest."
+
+"Could have been?" Iri asked.
+
+"I won't make a memory out of a routine. I don't know which packet this was."
+
+The answer could have been an evasion. It could also have been the limit of what he remembered. Iri looked for a clue in his face and found only the effort of holding still. She had trusted his distinction between a record and a decision. She still trusted that distinction. But now she had his signature attached to a packet whose contents no one had found.
+
+She wanted him to remember. A remembered table, a checked line, even a small correction could give the inquiry somewhere to go. She wanted the receipt to mean more than receipt because the next step otherwise remained another search through books. She also wanted it to mean less, to be an ordinary delivery from an ordinary day, unrelated to the chart. Neither wish could change what the register said.
+
+"We can keep the sources separate," she said. "The book records the packet and your signature. Your recollection is that you do not remember its contents or reviewing a chart."
+
+"You make it sound settled when you put it in two lines."
+
+"The lines settle what each source says. They don't settle what happened to the packet."
+
+He closed the book halfway, leaving a finger between the pages. "If someone reads only the first line, they'll say I approved the table."
+
+"The book doesn't say that."
+
+"People won't stop at the words it has. They'll supply the rest."
+
+Iri thought of the keeper's fear that an empty place in one register would become proof of deliberate concealment. This was not the same absence. The office book had an entry and a signature, and neither told them what the packet contained. A missing attachment could draw blame. A signature could do the same. She had wanted the search to expose the truth, but the truth was not the same as the story people would make from the first solid detail.
+
+"I can write that the entry does not list contents or review," she said. "I can write that you do not remember the packet. I can't write that you didn't see it, and I can't write that you approved it."
+
+"You can't write that I knew the chart had the same window for both inlets."
+
+"No."
+
+"You can't write that I didn't."
+
+"No."
+
+He turned the page back. The signature remained on the line. "Then what good is writing any of it?"
+
+Iri drew the notebook toward herself. Its older pages held separate headings for the chart, the tide register, and the observation. Each had left something out. She did not want a fourth page to turn into a single account just because the four pieces now touched one another.
+
+"It lets the next person see where the question came from," she said. "And what we can say without adding a memory or a reason that isn't there."
+
+The harbor master watched her open the notebook.
+
+"If it points to me, will you say that?" he asked.
+
+The question made the room feel smaller. She had heard him make similar demands when they first agreed to look for the update note. At the time, it had sounded like a promise between them: if evidence pointed toward either one, neither would hide it. Now the promise had a line in a receiving book behind it.
+
+"I'll say what the evidence points to," she said. "I won't call the point a conclusion before we know what it means."
+
+"That's a careful distinction."
+
+"It has to be."
+
+"For you? Or for me?"
+
+She glanced at his hand beside the signature. "For the record."
+
+He let the page lie open. The wind pushed against the office window, rattling the latch. On the other side of the glass, a flag above the harbor moved and fell against its pole. Iri heard the familiar sound but did not look away from the entry. A current observation had already shown her how a place could change while a record stayed still. The book described a packet at one date. It did not tell her what the water would do or which crossing window could be trusted now.
+
+"We need the routing mark," she said.
+
+The harbor master tilted the book so she could see the margin. The mark was faint, more like a reference than a word. It pointed to another index used for outgoing and incoming office packets. He turned to the inside cover where the books were listed by number. The route index for the winter series was kept in a narrower volume in the same cabinet.
+
+"I can find that after we make a copy of this line," he said.
+
+"Can I copy the entry and the mark?"
+
+"Yes. Copy the page reference too. Don't include the other deliveries unless you need them to understand the line."
+
+Iri wrote the book's year, page, date, description, routing mark, and signature column. She did not try to imitate the signature. She drew a short line to show where it appeared, then marked that the receiving book listed a winter revision packet and did not inventory its contents. After that she wrote a second entry: The harbor master recognizes the signature as his. He does not recall this packet or whether he inspected its contents.
+
+She stopped before adding the word approved. It had appeared in her mind because the man had asked about it. She could write that the record did not establish approval, but she did not want to make the word seem like the question the ledger had answered. She added the limitation beside the transcription: no review is recorded.
+
+The harbor master read the lines over her shoulder. He stood far enough back that the table stayed hers while she wrote. When she finished, she turned the notebook so he could check it.
+
+"I don't remember the packet," he said. "I do remember using these initials for deliveries. That's all I can confirm."
+
+"Is that how you want your recollection recorded?"
+
+"Yes. Put the first sentence beside the memory, not beside the ledger."
+
+She made the change. The notebook now had two marks: one beside the entry and another beside his recollection. It was not a formal document. It was a working copy, written by a person who had made one of the chart copies and now had to decide what to do with another person's signature.
+
+"The keeper asked me not to make the index blank into proof," Iri said. "You are asking me not to make a receipt into approval."
+
+"I'm asking you not to make a receipt into something it doesn't say."
+
+"That's what I'm trying to do."
+
+"And if the next book has a name?" he said. "A clerk, a station keeper, somebody who made the table?"
+
+"I'll record what it says and ask what the name means."
+
+"You won't decide they changed it?" His eyes held hers.
+
+"Not from a name alone."
+
+The harbor master nodded once. She did not know whether he was satisfied. She did not think she was entitled to be. His signature did not make him guilty. His failure to remember did not make him innocent of every act that might have followed. The only safe sentence was that she did not know yet. It felt too small for the question and too large for the people waiting beyond the office.
+
+"If you copy this page, you may need to explain why you left out the other entries," he said.
+
+"I can note that I copied only the relevant line and its routing mark."
+
+"Then people will ask why this line is relevant."
+
+"Because its date and description match the records-room index."
+
+"That is enough to check. Not enough to tell a family what happened."
+
+"I know."
+
+He leaned on the table, not on the book. "I don't want the families to hear that I signed for a packet and decide the chart is settled. I also don't want them to hear we have a record and keep quiet about it."
+
+"We can tell them the packet was entered here and that we are checking what it was."
+
+"That may sound like less than it is."
+
+"It is less than an answer."
+
+"They have been waiting for one."
+
+"So have we."
+
+For the first time since opening the book, his face eased. Not enough to suggest relief; perhaps only enough to show that he had stopped trying to persuade her to make the line safer. The two of them had different work. He would decide what to do with the skiff. She would keep following the records until she could say more. Neither task could absorb the other.
+
+The harbor master looked again at the line, then at Iri's notebook. "If the next copy carries my initials too, will you treat the two as the same act?"
+
+"No. One record will show what the office wrote. The other will show what the receiving book wrote. We will have to learn what each mark means."
+
+"You are saying that because you don't know yet."
+
+"I am saying it because I don't know yet."
+
+The distinction unsettled her more than she expected. She had taken his care with the route as evidence of care with the chart. That was not the same as evidence about how a packet had been handled. She could trust his account of what he remembered without allowing memory to replace the written entry. She could also keep the entry without deciding his memory was false. The two obligations pulled against one another, and neither could be satisfied by choosing the sentence that made the room easier.
+
+"You want the receiving line in your notes," he said.
+
+"Yes."
+
+"Even though it may make the families think I approved the table."
+
+"Yes."
+
+"Then you will have to tell them what it doesn't say."
+
+"I will."
+
+He rubbed the side of his thumb, where the ink from some other page had left a faint blue mark. "And if they ask why I can't remember?" he said.
+
+"I can tell them you don't remember the packet. I can't tell them why."
+
+"That answer will sound like I am hiding behind the book."
+
+"The book cannot remember for you. It only keeps the mark."
+
+He looked at the old signature as if he could make it return to the hour when it was written. Iri felt the same wish in herself. She wanted the page to show a correction, or the signature to carry an explanation, or the keeper to find a note in a drawer. Instead, the office had preserved one line and left everything around it open. The first honest account of that line would not protect either of them from suspicion. It might only keep suspicion from pretending it had already become proof.
+
+The harbor master lowered his hand. "I don't want you to soften it because it is mine."
+
+"I won't."
+
+"And you don't want me to make it harmless because I recognize it."
+
+"I don't know what it is yet," Iri said. "That is why I want the routing index."
+
+He gave a tired breath that was not quite a laugh. "Then we agree on the next book."
+
+Iri reviewed her notebook again. The entry and the recollection had different marks beside them. She could have written both under a heading called receipt, but that would have made the memory look as durable as the ledger and the ledger look as personal as the man who had signed it. She left them separate. The small gap between the lines was not a judgment. It was a reminder that the source of a fact mattered as much as the fact itself.
+
+The harbor master closed the receiving book and retied its cord. "I will find the routing index," he said. "If it gives us a reference, we can see whether there is another copy or an outgoing mark. I won't tell you it will answer the question."
+
+"I wouldn't ask you to."
+
+"You might still write that I signed the page."
+
+"I will write what the page says."
+
+"And what I said."
+
+"Separately."
+
+He tucked the book beneath one arm. "Then keep the copy where you can find it. If we have to tell the families something before we find more, I want to be able to say exactly what we have."
+
+Iri put the notebook away, then placed the copied line inside its cover. She felt the signature pressing through the thin paper. It was a small physical fact. She could have left it in the office, but then the connection between the two records would have rested on a memory that neither of them had. She kept the copy.
+
+The office had not become more dangerous, and the chart had not become more or less reliable. Nothing in the receiving book gave them a safe window. The rescue skiff remained the harbor master's decision, and the chart's cause remained unestablished. But the entry had changed the shape of the question. The packet had not only been sent. The harbor office had recorded its arrival, and the person Iri trusted with the route recognized the signature without remembering the contents.
+
+She walked back to the table once more and checked the two lines in her notebook. The first described the entry. The second described his memory. She kept both in view, separated by a small gap. It no longer felt like a gap she could fill by asking one person to remember harder. It was a place that required another source.
+
+The routing index would be the next book. After that, it might point to a copy, an office, or another blank. Iri closed the notebook without writing which she expected. She had learned that a record could narrow a search and widen the distance between people at the same time. She had not decided what she thought of the harbor master's signature. She would have to look at it again after they knew what else the books could say.
+
+---
+
+The harbor master brought the routing index to the table before Iri had finished copying the date from the receiving book. It was a narrow volume with a cloth spine and a paper label at the top, where someone had written the winter series in a hand more careful than the entries inside. He set it between them and kept one palm on the cover.
+
+"This is the index the margin points to," he said. "It records where a dispatch was meant to go. It doesn't keep the contents."
+
+Iri looked at the line she had copied the day before. The receiving book said winter revision packet. The date matched the records-room index. The signature showed that the harbor office had received something, though it did not say what. The routing mark had been only a small bend of pencil beside the word. She had thought it might be a shelf reference. It might still be. That was why the harbor master had checked the inside cover of the receiving book and brought this volume instead of a guess.
+
+"May I see the mark again?"
+
+He turned the receiving book toward her. The page had been closed under its cord overnight; the old signature looked no clearer in the morning. Iri followed the faint mark with the end of her pencil, stopping before it touched the paper.
+
+"This is the one?"
+
+"Yes. The second stroke is easy to miss."
+
+He opened the routing index. Its pages were ruled in columns for date, description, destination, and a final space for a notation about the outgoing copy. The descriptions were short. Signal flags. Oil allotment. Winter lamp parts. A bundle of station notices. Iri saw no column for contents and no line for the person who carried anything away. The book was built to move information through an office, not to say what the information meant.
+
+The harbor master ran his finger down the dates. He was careful not to drag it across the paper. At the previous week's entries, the descriptions were written in a narrow hand. Near the middle of the page, another hand had corrected a destination without changing the date.
+
+He stopped at the matching day.
+
+"Here."
+
+The description read winter revision packet. The destination column held a short mark and a longer notation: North Signal Station, winter log. The final column was blank.
+
+Iri checked the date a second time. It matched the receiving book. The phrase matched too. There was no inventory, no name, no signature from the station, and no note that anyone had inspected a chart. It was the first record that pointed beyond the harbor office, but it did not say what had crossed the distance between them.
+
+"Does this mark mean it was sent?" she asked.
+
+"It means that was the route." He lifted his hand from the page. "The blank doesn't tell us whether the dispatch left. The receipt here tells us the office took in a packet. This index tells us where the office would send it next. They are different entries."
+
+"And the station log?"
+
+"If it was entered there, it may show that the station received something. It still may not tell us what was inside."
+
+The answer left them with a place to look and a second blank. Iri felt a small lift of possibility before she could name it. The station was not an answer. A page there could be missing, misdated, or as brief as this one. Still, the route was a fact the earlier records had not given her. The packet had not stopped at the harbor office, at least not in the index's account of where it was meant to go.
+
+"Does the route code identify a person?"
+
+"No. It identifies the destination. The station keeps its own winter log." He leaned back from the table. "I have seen that mark on lamp oil and signal notices."
+
+"Have you seen it on this packet before?"
+
+He held his gaze on the line. "I don't remember it. I recognize the notation. That's all I can say."
+
+Iri wrote the words in her notebook exactly as they appeared. She drew one line under the description and another under the destination. Beside the route mark, she wrote that the index showed the intended destination and did not establish dispatch or receipt. She left the final column as an empty square, not a missing mark she could explain.
+
+The harbor master watched her write. "If you put the station beside my signature, people will say I sent the chart there."
+
+"I can put the two records on separate lines."
+
+"They will read the lines together anyway."
+
+"Then I have to say what the connection does and doesn't establish."
+
+"And when you tell them?"
+
+She closed her notebook halfway. The question reached past a page. Families had already waited through one day in which the chart gave two inlets the same safe crossing time. The harbor master still had to decide whether the rescue skiff would move. The fact that a packet might have gone to the station did not change the weather, and it did not give Iri a safe window to offer him.
+
+"If they ask what we found, I can tell them the route index lists the North Signal Station winter log," she said. "I can't tell them what the station received, or whether anyone there reviewed the packet."
+
+"You can't say the chart was changed there."
+
+"No."
+
+"You can't say I sent it."
+
+"The index gives the destination. It doesn't name the person who carried it."
+
+He looked down at the empty final column. "It may be that the office never sent it."
+
+"It may be."
+
+"Or that the station took it in and did not record it."
+
+"Yes."
+
+"Or that somebody copied the route after the fact."
+
+She could not tell whether he was testing the limits of the entry or making a list of the ways suspicion could grow around it. The index supported none of those possibilities. It also ruled out none of them. Iri kept her pencil at the margin.
+
+"I can write that the intended destination is recorded here," she said. "I can write that the final column is blank. I can ask for the station's entry."
+
+"And if the station has no entry?"
+
+"Then we will know that search did not find one. We won't know what the blank means."
+
+The harbor master closed the index, then reopened it to the same page. He seemed to be checking whether a line might appear if he looked again. Iri recognized the impulse. She had read the chart and tide record so many times that their repeating marks began to feel like an answer. Repetition could make evidence seem stronger while leaving its source untouched.
+
+"A station book could make this worse," he said.
+
+"It could."
+
+"If there's a name, people will decide the name means something."
+
+"It may mean only that somebody wrote it down."
+
+"You keep saying that as if the distinction will protect them."
+
+"It won't protect anyone from what the record says. It may keep us from saying more than it does."
+
+He folded his hands on the table. The harbor office was quiet except for the latch moving against the window frame. Iri heard the flag outside tap once against its pole and then stop. Each time the wind changed, the sound made her want to check the chart again. A record could preserve what someone had written. It could not tell her what the water would do now.
+
+"How do we ask for the log?" she said.
+
+"I can send the date and destination through the station's regular records request. They can check the winter volume."
+
+"Would you ask them to look for the packet, or only the entry?"
+
+"The entry first. If we ask whether the packet changed the chart, we are asking them to confirm a conclusion we don't have."
+
+She nodded. She had wanted the next record to carry the answer with it. Instead, the first question had to be narrower: what did the station's book record on that date? It was not the whole inquiry, but it was something another person could check without being told what to think.
+
+The harbor master took a blank office form from the drawer. It had a place for a date, a reference, and the kind of record requested. He wrote the date from the receiving book, then copied the notation from the routing index. He did not write chart, correction, or approval. Iri watched him make the words legible enough to be read by someone who had never seen the receiving book.
+
+"North Signal Station, winter log," she said.
+
+He turned the form so she could check it. The description contained the same words as the index. The date appeared in the correct place. The request asked the station to check its winter log for that entry and report what the record said.
+
+"That is what we know to ask," she said.
+
+"Will you keep a copy?"
+
+"Yes."
+
+"And if the station says it has no entry?"
+
+"I'll keep that answer separate too."
+
+He made a second copy and placed one in the outgoing records tray. The other he handed to Iri. The paper held the route in plain language, without the penciled mark or the receiving book's signature. It was easier to read and easier to misunderstand. Anyone could see the destination and decide it was a conclusion.
+
+"A form travels without the conversation around it," he said.
+
+"Then I should keep the limits with the copy."
+
+"Do that."
+
+She wrote beneath the request reference: intended destination in routing index; dispatch and receipt at station not yet established. The phrase was longer than the form's narrow line. She turned the page sideways and continued in the margin.
+
+The harbor master looked over the added words. "You don't have to put that on the request."
+
+"It is not part of what the station needs to look up. It is part of what I need to remember when the answer comes."
+
+"You think the note will make you remember correctly?"
+
+"No. It will show me what I thought the index could prove before we see the next record."
+
+He accepted that with a small movement of his head. Iri could not tell if it was agreement or simply the end of an argument neither of them could settle with the materials in front of them.
+
+"If the station log gives us a name, will you record it?" he asked.
+
+"I'll record the name and what the log says it belongs to. I won't call it the person who changed the chart unless the evidence supports that."
+
+"And if the log says I sent the packet?"
+
+"Then I will write that the log says so, and what else it records."
+
+"You won't soften it because I asked?"
+
+"No."
+
+"You won't make it more certain because I recognized my signature?"
+
+"No."
+
+He looked at the receiving book and then at the routing index. The two entries sat open on separate pages. One recorded that the office had received a packet. The other recorded where it was meant to go. Neither included a contents list. Neither named a person responsible for the chart. Iri had trusted the harbor master with the route decision, but the evidence question had moved beyond his memory. That did not make him less trustworthy. It made trust something she had to keep distinct from what the documents could show.
+
+"I'll send the request today," he said. "It may take a few days for the station to answer."
+
+"I can wait for the record."
+
+"The families may not wait."
+
+"Then we tell them the route entry is what we found."
+
+"And that we don't know whether it arrived."
+
+"Yes."
+
+"They may hear that as a delay."
+
+"It is a delay."
+
+The answer sounded harsh even to her. She wanted the delay to have a purpose beyond keeping an accusation from forming. The index offered a reasonable next step, but each step brought another person within reach of judgment. She could not make the inquiry harmless by choosing a careful verb. She could only keep the record from claiming more than it contained.
+
+The harbor master folded the copy once, then paused and laid it flat again. He passed the paper to Iri without folding it. She placed it inside her notebook next to the copy of the receiving entry. The two sheets did not fit together as one account. They showed a path: packet received at the harbor office, packet routed toward the station log. What happened between those marks remained absent.
+
+The outgoing form stayed in the office tray. The harbor master would send it through the ordinary records exchange. He did not ask Iri to decide whether the skiff should move, and she did not ask him to treat the route index as evidence about the safe window. They had found a direction for the next question, not a direction for the rescue.
+
+Before she left, Iri checked her notebook once more. On the first line she had written that the harbor office recorded receipt. On the second, that the winter-series index listed the North Signal Station log as the intended destination. Under both, she had written that neither entry stated what the packet contained or whether anyone reviewed it.
+
+She did not add a third line for what she suspected. The harbor master's signature could be read as an ordinary receipt, or as one point in a chain that mattered more than either of them knew. The station route could be the next honest link, or the place where the record stopped again. She could not decide between those possibilities from the blank column.
+
+The request would leave the office with a date, a destination, and a narrow question. Iri kept her copy with the limits beside it. The next answer, if one came, would need its own source. Until then the chart remained unexplained, the safe window unresolved, and the harbor master responsible for the crossing decision. The route index had made the search longer. It had not made the truth smaller.
+
+---
+
+The North Signal Station had sent its answer folded inside a gray cover sheet. The harbor master kept it on top of the office route book until Iri arrived, as if setting the paper down anywhere else might make it into something it was not.
+
+The reply was brief. The station had located the winter log entry for the date and route mark they supplied. A clerk would show them the page and copy the related notation. The cover sheet named no contents and made no claim about review.
+
+Iri read it once, then again. On the back she wrote the date the request had left the harbor office and the date the reply had come back. The wait had lasted four days. Four days were long enough for the school families to ask whether the rescue skiff would go, and short enough that the harbor master had not yet told them the chart was safe.
+
+He watched her write. “The station found it.”
+
+“It found an entry.”
+
+“That is what we asked for.”
+
+“Yes.” She kept her pencil on the paper. “We should take the question with us.”
+
+He glanced at the cover sheet. “The station clerk will know the log is not the packet.”
+
+“Then the clerk can say so.”
+
+He did not object. The two of them left the chart at the office. The harbor master locked the door behind them, turning the key twice before testing the latch. Iri carried her notebook and the copies of the receiving-book entry and routing index. She had not brought the chart. There was no reason to let another document become a silent witness to something it could not show.
+
+The station stood above the outer harbor, where the road narrowed between a stone retaining wall and the signal mast. A wind vane turned above the roof. The gulls kept to the lee side, their wings tucked while they waited for the air to change. Iri had passed the station before, but never with a reason to enter its records room. Its lower windows were set deep in the wall. A brass bell hung beside the door, dulled from weather and handled by many hands.
+
+The harbor master rang once. A clerk opened the door and looked first at him, then at the cover sheet in Iri's hand.
+
+“You sent the request?” the clerk asked.
+
+“The office did,” the harbor master said. “This is Iri. She is keeping the account of the chart inquiry.”
+
+The phrasing left room around his authority. He had not said she was speaking for the office, and he had not made the request his alone. Iri could not tell whether that was care or habit. She gave the clerk the reply and asked to see the exact entry the station had found.
+
+The records room smelled of dry rope and lamp smoke. A long table sat beneath a high window, its surface marked by years of forms being opened, weighed, and copied. The clerk took a ledger from a cabinet and placed it on a felt square. The spine had been repaired with a strip of darker leather. A paper tag, tied to the cover with thread, carried the winter season and year.
+
+“Before we open it,” Iri said, “can you tell us what the station log records?”
+
+“Movements received and sent. Dispatch, return, and some requests for information. It is not an inventory of every parcel.”
+
+“Does an arrival entry mean the packet was reviewed?”
+
+“It means the packet was recorded as arriving. If the log has a review notation, that will be separate.” The clerk turned the ledger so its tag faced them. “The request named the route mark and date. That is how I found the page.”
+
+The harbor master rested one hand on the table, not on the book. “We will read what is there.”
+
+The clerk untied the tag and found the winter section. The columns were narrower than those in the harbor office receiving book. Date, reference, movement, clerk's mark. Some lines were crossed by a second entry in the margin. The hand changed from one page to the next and sometimes from one line to another. Iri leaned forward enough to read without touching the paper.
+
+“There,” the clerk said.
+
+The date matched. The reference matched the route code from the index. The movement column contained a short entry for the revision packet. The receiving mark was faint and partly obscured by a crease in the page. The clerk set a glass weight over the fold. It flattened the paper without hiding the mark.
+
+Iri copied the line. She wrote the source above it and left a space beneath for what the clerk said the columns meant.
+
+“Does the faint mark belong to a person?” she asked.
+
+“It may be an initial. It is not legible enough for me to identify.”
+
+“Can you tell if it was written at the time?”
+
+“I can tell it is in ink. I cannot tell you when the hand made it.”
+
+The harbor master watched the page. “The entry confirms it arrived.”
+
+“The entry records an arrival,” Iri said. “We do not know who received it.”
+
+He looked down at the copied line. “That is what I said.”
+
+She heard the irritation in his voice, small but real. She had not contradicted him. Still, she had separated his sentence into the two parts the record could support. For a moment she wished she had not. The wish was not evidence either.
+
+The clerk turned the page by its corner. “There is a related notation on the next leaf. The date is later, but the reference is the same.”
+
+Iri stopped writing. “May we read it?”
+
+“That is why I brought the book.”
+
+The later line was not in the movement column. It sat beneath a thin rule at the bottom of the page, connected by a small mark to the packet reference. The clerk read the words slowly: request for clarification, duplicated crossing window; return to harbor office when answered. Beside the line were two initials.
+
+The harbor master moved nearer. His hand lifted from the table and hovered over the page. He did not touch it.
+
+“That mark is yours?” Iri asked.
+
+He bent until the letters were level with his eyes. “Yes.”
+
+The answer did not come quickly. Iri waited for him to say more, but he kept looking at the initials as though they had been left by a stranger who happened to use his hand.
+
+“What do you remember?” she asked.
+
+“I remember asking the station to check the duplicated window. I remember that much.” He took a breath and lowered his hand. “I do not remember what came back.”
+
+“Do you remember sending the packet with the request?”
+
+“I don't know if the packet went with it. The line says return to the harbor office when answered. It could mean the answer, the packet, or both.”
+
+The clerk leaned over the lower margin. “This book uses the same phrase for papers and for answers. The next register might show a return movement, but this line does not.”
+
+Iri wrote the phrase exactly, then copied the initials as they appeared. She did not expand them into a name. The harbor master had identified the mark as his. That belonged beside the notation, not inside it.
+
+“You said the request was yours,” she said. “Do you remember why you asked?”
+
+“I saw the two windows matched. I wanted the station to check its winter entry.”
+
+“Did you send the chart?”
+
+“I don't remember. I might have sent a copy. I might have sent the packet. I might have asked them to look at their own record first.” He rubbed the bridge of his nose. “I know what I did now because the line is here. I do not know what I did after it.”
+
+He looked at her, waiting for the distinction to become a judgment. Iri felt it take shape in herself. The office had received the packet. The station had logged its arrival. The harbor master had asked for clarification. There was a direction between the records, and she was standing in the place where it had passed through. Nothing on the page said he had changed the chart or knew that both inlets carried the same window. Nothing said he had not.
+
+The account could not leave him outside its question anymore. That was the unwelcome truth she had been avoiding since the receiving book: a record could point toward someone she trusted without proving what the point meant. It would be easier to write that the station had an unclear mark, or that the request was routine. It would also be less complete.
+
+“Will you put my initials in your notes?” he asked.
+
+“I already have.”
+
+“Will you put my name?”
+
+“If the record gives it. The clerk cannot identify the mark, but you have.”
+
+“That will be read as more than it says.”
+
+“It might.” She looked down at the two lines she had made. “Leaving it out would also say something. It would make the record look cleaner than it is.”
+
+His jaw tightened. “You think that is fair to me?”
+
+“No.” She considered the answer before letting it stand. “I think it is fair to the account. I cannot make the evidence fair to either of us.”
+
+The clerk found a strip of blotting paper and set it aside. The silence in the room made every small sound distinct: the page lifting against the binding, the weight settling, a gust pressing against the station window. Iri wanted the harbor master to tell her that the request had been harmless. She wanted him to remember a table, a correction, an argument with the station clerk, anything that could turn the initials into a bounded action. She also wanted him to be wrong, because then the record might lead away from him.
+
+Neither want belonged in the notes.
+
+“What did the clerk say the next register might show?” she asked.
+
+“Returns and dispatches,” the clerk said. “If the station sent a packet back to the harbor office, it may appear there. If the answer was carried separately or delivered with another dispatch, there could be a cross-reference. I cannot promise the register will identify what was in either one.”
+
+“Can we see it?”
+
+The clerk closed the winter log carefully and returned the tag to its place. “We can look. It is in the same cabinet, but the return register is indexed by date received here. We need the date of this notation, not only the date of arrival.”
+
+Iri had copied the later date already. She put it beside the route code. The harbor master leaned over her shoulder but did not correct the digits.
+
+The return register was thinner. Its cover had warped slightly at the corners. The clerk found the month, then traced the dates with a blunt pencil held above the page. The register had several entries for the harbor office that week: flag cloth, a lamp fitting, a sealed message, a length of chain. There was no obvious line for the revision packet.
+
+“Could it be under another name?” Iri asked.
+
+“Possibly. A packet can be recorded by sender, by destination, or by its purpose. This book does not carry every detail.” The clerk stopped at an entry in the next column. “Here is the reference.”
+
+The notation referred back to the winter log, but the movement field held only a date and the word returned. No contents, no table, no name of a receiver. A small mark at the edge matched the harbor office route symbol, but the clerk could not say who made it.
+
+The harbor master stared at the line. “That should have come to my desk.”
+
+“Should have?” Iri asked.
+
+He drew his eyes away. “The office was responsible for receiving station returns. That does not mean I personally handled this one.”
+
+“I understand.”
+
+“Do you?” His voice was quiet. “You have a record that says I asked a question, then a record that says something came back. People will join those together.”
+
+“They belong together because the reference joins them.”
+
+“And what will you say it was?”
+
+“That the station logged a return to the harbor office on this date. I do not know from this line whether it was the packet, an answer, or both.”
+
+“Or whether I saw it.”
+
+“Or whether you saw it.”
+
+He seemed to hear the words as accusation even though he had supplied them. Iri felt the same small anger that had risen when he asked whether the record could be trusted to represent him fairly. She wanted to remind him that he had asked her to write what the evidence pointed to. But a promise made before the point appeared did not make its arrival easier.
+
+The clerk made a certified copy of the return line and noted that the original register contained no description of the returned item. Iri compared the date and cross-reference with her copy of the winter log. The marks aligned. She placed one copy after the other in her notebook, leaving a blank page between them for the office's receiving book.
+
+Three records now described a route: receipt at the harbor office, delivery to the station, and a return to the harbor office. The records did not describe the packet's contents. The first carried the harbor master's signature. The station entry held an illegible receiver mark. The clarification request carried initials he recognized. The return entry did not name a recipient.
+
+The route had become clearer and the action less so.
+
+Iri closed her notebook. She had expected the station to give them a person or an answer. Instead, the log gave her the harbor master's initials, and the return register gave her another gap with a date around it. The records had not named the person responsible for the chart. They had made the harbor master harder to keep outside the account.
+
+“Will you write that I identified the initials?” he asked.
+
+“Yes.”
+
+“Will you also write that I don't remember the response?”
+
+“Yes.”
+
+“And the register doesn't say what came back.”
+
+“Yes.”
+
+The clerk looked between them. “I can put those limits in the copy certificate.”
+
+“Please do,” Iri said.
+
+The harbor master nodded once. It was not agreement with what the records might mean. It was agreement that the record would include what they did not mean.
+
+At the station door, the wind had shifted. The vane pointed inland for a moment, then swung back toward the water. Iri watched it settle without deciding which direction it would hold. The harbor master folded his copy along an old crease and tucked it into his coat. She kept hers flat against the notebook.
+
+“You can still trust me with the crossing,” he said.
+
+The question was not the same as asking whether she trusted him. He was responsible for the skiff and the people who might board it. The chart remained unexplained. The station records did not tell her which inlet was safe.
+
+“I trust you to make the crossing decision with the evidence we have,” she said. “I don't know what you knew about the packet.”
+
+He turned toward the harbor road. “That is worse than not trusting me.”
+
+“It may be.”
+
+“Will it change what you tell the families?”
+
+“I'll tell them the station logged a return to the office and that we do not know what it contained. I won't tell them the request proves you changed the chart.”
+
+“Will you tell them I made the request?”
+
+“If it matters to what we know.”
+
+“It matters to what they will think.”
+
+“It matters to what happened too, if we can learn what it means.”
+
+He did not answer. They walked down the road together. At the turn toward the office, he slowed. The station stood behind them, its windows bright with the late afternoon light. Iri could see no movement inside. The ledger had been put away; its pages would wait for the next person who could name a date and a route.
+
+At the harbor office, the harbor master unlocked the door and set the returned-item copy beside the receiving book. He did not open the book to his signature. Iri did. She placed the station's return date under the earlier receipt and drew a line between the references, stopping it short of the chart itself.
+
+She wrote: station log records arrival; later request for clarification bears harbor master's initials, which he recognizes; return register records an item sent to the harbor office, contents and recipient unspecified. She added that the harbor master did not recall what came back or whether he saw it.
+
+He read the entry over her shoulder.
+
+“You have my name in it.”
+
+“You identified the mark.”
+
+“I said it was mine.”
+
+“I wrote that.”
+
+“And you wrote that I don't remember.”
+
+“I wrote what you told me.”
+
+He stood by the table, hands braced against the edge. “If the next record says nothing, will you stop asking?”
+
+“No.”
+
+“Even if it keeps making me look worse?”
+
+“Even then.” She put the pencil down. “I won't make you look better by leaving something out, and I won't make you look worse by calling it a conclusion.”
+
+He turned away from the book. Outside, a boat's bell sounded twice. The office window gave no view of the rescue skiff's berth, only a slice of water with the wind moving across it. The town would want a yes or a no before dusk. The record had given them another route, not a safe window.
+
+“The return mark points back to our office,” the harbor master said. “We should find the office register for that day.”
+
+“If it was entered here.”
+
+“If it was entered here,” he agreed.
+
+Iri marked that as their next question. The log had confirmed the station's receipt. The register had connected the clarification request to an item sent back. The harbor master's memory stopped where the paper's description stopped. She could not decide whether the gap protected him, accused him, or simply belonged to the limits of an old book.
+
+That was not a reason to stop. It was the cost of continuing: each answer put another piece of evidence between her and the trust she had wanted the evidence to restore. She left the crossing decision with the harbor master and kept the copies in her own notebook. The chart's cause and the safe window remained open. So did the question of what he had seen.
+
+---
+
+# The Office Receipt
+
+The next day, Iri carried the station's certified copy back to the North Signal Station.
+
+She had not meant to return. The return entry was legible in her notebook, and the clerk's copy bore the station seal. Still, when she and the harbor master had put their papers beside the receiving book the evening before, the small route mark had looked almost like a word. It was no more than a hooked line and two short strokes. She had copied it as it appeared. Before they used it to search another record, she wanted to know exactly what it connected.
+
+The clerk found them at the same table. The winter log was closed now, its tag tucked into the place where they had left it. Iri set the certified copy beside the register's date in her notebook and asked whether she could compare the two once more.
+
+“You have the copy,” the harbor master said.
+
+“I want to make sure I haven't carried a mark into the next book that belongs to this one.”
+
+The clerk turned the register so she could see the entry. Iri placed one finger beneath the date and another below the route mark on the copy. The lines aligned. She had not transposed a digit or mistaken the lower margin for a separate entry.
+
+The clerk tapped the movement column with the blunt end of the pencil. “That word means the item left this station. The mark points toward the harbor office route. It doesn't mean the office received it.”
+
+“And it doesn't tell us whether the item was the packet or the answer,” Iri said.
+
+“No. This register cannot say that.”
+
+She looked at the harbor master. He had folded his hands together on the table, then taken them apart when she looked over.
+
+“You said it should have come to your desk,” she said.
+
+“The office was responsible for receiving station returns.”
+
+“That is different from saying you received this one.”
+
+“It is different from saying I saw it.”
+
+Iri wrote those distinctions on the blank line under the copy. She did not think the clerk's explanation had changed what the record said. The explanation changed what she would ask the next book to prove.
+
+The harbor master watched her pencil. “If we keep opening each record until one says a thing in the words we want, we could make a trail out of marks that were never meant to be joined.”
+
+“Then I should write which marks join and which don't.”
+
+“And if the next book has another gap?”
+
+“Then I write the gap.”
+
+He glanced at the clerk as though the answer might sound less stubborn from someone who had handled the books longer.
+
+The clerk closed the register. “The office book will show whether anything was entered there. It may not show who opened it.”
+
+“That is the question,” Iri said.
+
+She returned the copy to her notebook and checked that its seal had not caught on the paper's edge. The harbor master took his coat from the chair. He held the door while she put the notebook away, but did not offer to carry it. She was glad of that small distance. The papers were hers to keep; the crossing remained his to decide.
+
+At the harbor office, the receiving book lay where Iri had left it, its cover aligned with the desk's edge. The harbor master unlocked the drawer and brought out the key. He stopped before opening the book.
+
+“If it is in here,” he said, “we will know it reached the office.”
+
+“If the entry is clear.”
+
+“And if it is clear, you will still say it does not prove I read it.”
+
+“I will say what it proves.”
+
+The key turned. He opened the book to the date they had copied from the station register. A narrow column of entries ran down the page, each one written in a clerk's compact hand. The book had outlasted several covers. The page bowed near the binding, so Iri placed her notebook on its outer edge to keep the paper flat.
+
+They had searched the office's receiving book before, for the winter revision packet that had gone to the station. The harbor master's initials stood beside that earlier entry. Now the question was the return: another date, another route, a different line in the same volume.
+
+Iri read the entries silently, then began again from the top. A length of lamp wick. Two repaired lantern panes. A folded notice from the inland road. She moved her finger down the page without touching the ink.
+
+The first time she had opened the receiving book, she had been looking for the winter packet that had come into the office before it went to the station. That line carried the harbor master's initials. The new line sat several columns away, entered by another hand, on a later date. It did not point back to him. It pointed back to the same route reference she had just checked at the station.
+
+She held the two copies in the same order as the records: dispatch first, receipt second. The first was a movement out of the station. The second was a movement into the office. Between them there was only the thin line of a reference, repeated by people who had not written the same sentence for the same purpose.
+
+The reference was not a contents list. It was not a table of inlets or a correction in the harbor master's hand. It did not say that the station had answered the request, only that an envelope connected to the return route came through the office door. Still, the two entries had more weight together than either one alone. She could not decide what the weight meant without knowing what had been carried.
+
+The harbor master stood beside her, not behind. He had insisted on that the night before. He said he did not want to watch her copy an entry over her shoulder and make her feel that he was supervising the words. Now he leaned close enough to read the page.
+
+“Here,” he said.
+
+The line was shorter than the others. It named the station as the sender and repeated the return reference from the certified copy. The receiving mark sat in the next column. There was no enclosure list, no initials beside it, and no note about who took the envelope from the messenger.
+
+Iri placed the notebook beside the page. The reference matched. The date was later than the station's dispatch date. She copied both exactly, leaving space beneath them for what the book did not say.
+
+The harbor master bent toward the entry. His mouth moved once without sound.
+
+Iri had once thought that an entry became more dependable when it carried a signature. The earlier packet had made that thought difficult to keep. The harbor master's initials were clear; his recollection was not. Now the return reference was clear, the receipt mark was legible, and the person who had opened the envelope remained absent from the page.
+
+She wondered whether she would have read the book differently if the harbor master had been a stranger. The mark would have looked like a route, the missing handler like a common blank. With him beside her, each absence became a question about someone whose judgment she had relied on. The feeling did not change what was written. It changed how much effort she had to spend keeping her own wishes from entering the copy.
+
+She checked the reference once more, then read the line without looking at his face. The station had sent an envelope. The office had recorded its arrival. No part of the sentence required her to decide who had taken it from the messenger.
+
+“Do you remember this?” she asked.
+
+“No.”
+
+“Do you remember receiving something from the station that week?”
+
+“I remember the chart. I remember the packet coming to the office. I remember writing the request for clarification.” He paused. “I don't remember this envelope.”
+
+“Could it have gone to someone else in the office?”
+
+“Of course. There were other people who handled ordinary mail.”
+
+“Do you remember who was on duty?”
+
+“No.”
+
+“Then I won't name anyone.”
+
+He took in a breath and kept it. Iri could see him preparing to say that the book might be wrong, or that a receipt was not a delivery. She could not tell which he thought would protect him. He let the breath out without speaking.
+
+The receiving mark was a small square with one corner open. The clerk who had entered it might have recognized the harbor office's route or simply used a mark to close the line. Nothing connected that mark to the harbor master's initials on the earlier receipt.
+
+Iri drew a second line between the copies in her notebook, this one ending at the new entry. She stopped the pencil before the name of the person beside the earlier receipt.
+
+The harbor master saw the gap.
+
+“You've drawn the route to the office,” he said.
+
+“To the receiving book.”
+
+“Not to me.”
+
+“Not yet.”
+
+He sat down. The chair creaked against the floor, and the sound seemed too large for the office. On the wall behind him, the current chart hung under a narrow strip of glass. Iri could see its two neighboring inlets in the same band of pale ink. The duplicate crossing window remained visible from the desk, though neither of them looked at it for long.
+
+“If the return was an answer,” he said, “and if someone put it on my desk, I should have known what it said.”
+
+“That is two things the books do not establish.”
+
+“It is what people will assume.”
+
+“People may assume it whether I write it or not.”
+
+“And you think writing the limits will help?”
+
+“It will give them a way to see where the assumption begins.”
+
+He rubbed the bridge of his nose. “You speak as if a careful sentence can keep this from becoming an accusation.”
+
+“It can't.”
+
+“Then what does it do?”
+
+“It stops me from making one.”
+
+For a moment he looked almost relieved. Then he glanced at the page again, and the relief left his face. A record could be accurate and still hurt. It could follow a person into a room where no one had seen the original book, where the distinction between a delivery to an office and a delivery to its master would have to survive a shorter explanation.
+
+Iri did not want him to be the person who had ignored the station's reply. She did not want the chart to have been changed by someone who had used her name. Neither want belonged in the receiving book.
+
+The harbor master stood and moved to the cabinet beside his desk. He took out the blank form he had used for the station request. Its lower edge had begun to curl. He set it beside the entries, then withdrew his hand.
+
+“If I had received a correction, I would have kept it with the chart,” he said.
+
+“Maybe.”
+
+“You don't believe me.”
+
+“I believe you don't remember.”
+
+“That is not the same thing.”
+
+“No.”
+
+He looked at the form. “If something had come back, there should be a copy in the correspondence file.”
+
+“That is the next thing to check.”
+
+“And if there isn't?”
+
+“Then we'll know the file has no copy. We won't know whether the envelope held one.”
+
+He gave a small, humorless laugh. “You have an answer for every empty space.”
+
+“I have a different sentence for each one.”
+
+He sat again. The receiving book stayed open between them. Its line could not decide whether the station had returned an answer, the original packet, or both. It could not say whose hand had taken the envelope. It did not restore the harbor master's memory, and it did not make his inability to remember evidence of concealment.
+
+It did something smaller. It joined a dispatch to an arrival at the office.
+
+The return entry changed the next question. Before, they had known only that the station marked an item for the harbor office. Now the office had recorded an arrival under the same reference. That did not tell them whether the envelope held a reply, the original packet, or both. It only removed one possibility: the route had not ended at the station.
+
+Iri thought of the three explanations she had carried since finding the duplicated window: an old tide mark copied into the wrong place, a mistake in her own reading, or a deliberate alteration. The receiving book favored none of them. It did not even say whether the person who had made the original request saw what came back. The line was useful because it was narrow. She could take it to the correspondence file without asking it to answer a question it had never been written to answer.
+
+Iri finished the note beneath the copied reference:
+
+Station register records dispatch to harbor office. Office receiving book records arrival under matching reference. Contents, handler, and review are not recorded. Harbor master does not recall seeing or reading the envelope.
+
+She read it to him once. He listened without interruption.
+
+“You haven't written that it may have been me,” he said.
+
+“The book doesn't name you.”
+
+“You haven't written that it wasn't.”
+
+“The book doesn't name anyone.”
+
+He lowered his eyes. “That will sound like you are refusing to say it.”
+
+“I am refusing to say more than the page.”
+
+“People don't always hear the difference.”
+
+“I know.”
+
+She waited. He could ask her to remove the sentence about his memory, but he had asked her the day before to record what she knew. His silence could be anger or agreement. She did not choose between them for him.
+
+At last he pointed to the word arrival. “That is what this mark means?”
+
+“It is the receiving book. The clerk's mark is beside it.”
+
+“Write that it is the book's entry, not my statement.”
+
+“I already have.”
+
+She turned the notebook toward him. He read the two lines and the blank space left between the route and the earlier signature. He did not touch the page.
+
+“You will tell the families?” he asked.
+
+“I will tell them the station logged a return to the office and this book records an envelope arriving. I will say we don't know what it contained or who read it.”
+
+“They'll ask whether we can use the chart.”
+
+“That is for you to decide.”
+
+“And if they say the chart is unsafe?”
+
+“Then you will have to answer them as the harbor master.”
+
+He drew the blank form closer, then left it there. The chart still required a decision. The receiving book had not supplied a safe window or a revised table. The station's return could not tell him which inlet the skiff should take. Iri did not ask him to move it, and he did not ask her to choose.
+
+He looked toward the chart but not at the duplicate line. “I want the correspondence file before we tell anyone the station sent a correction.”
+
+“We don't know that it did.”
+
+“Before we tell anyone it did not.”
+
+“We don't know that either.”
+
+He looked back at her. “Then we say what we have.”
+
+“Yes.”
+
+The words did not make the task easier. The family waiting for a skiff would still want an answer that was not inside either book. The harbor master would still carry the responsibility for choosing what to tell them. Iri would still have to decide whether the next record deserved more weight than the last. She could not make the uncertainty harmless by keeping it off the page.
+
+Outside, the harbor was visible only through the narrow window beside the chart. A pale strip of water moved below the frame. The rescue skiff's berth was out of sight, and so were the families who had asked what the harbor master intended to do. Iri could hear the office clock and, farther away, the steady handling of something heavy on the quay. Neither sound supplied the information the chart lacked.
+
+She could imagine the answer people wanted from her: that the new receipt either cleared the harbor master or showed what he had done. It did neither. If she repeated the entry without its limits, the route would turn into an accusation. If she left the entry out because she could not prove more, she would remove the one fact the two books now shared.
+
+The choice was not between protecting him and blaming him. It was whether to let the account remain incomplete because the next sentence would be difficult to say aloud. She had promised to keep the record exact before it reached his office. The promise had not made the words easier to write now that they had arrived.
+
+The harbor master closed the receiving book and returned it to the cabinet. He locked the drawer, then put the key in his pocket. Iri kept the copies together in her notebook, one after the other. Their dates formed a route from the station to the office. The line ended where the evidence ended, before any name appeared.
+
+She wrote a final note below the two entries: next source, office correspondence file; purpose, determine whether a copy or enclosure was retained. She did not write answer, correction, or suppression.
+
+The harbor master took the blank form back to his desk. “I will look for the file after the afternoon records exchange.”
+
+“I'll be here.”
+
+“Bring the station copy.”
+
+“I will.”
+
+He opened the office door for her. She stepped outside first, notebook held against her side. At the threshold she heard the chart's frame click softly against the wall as the wind pressed at the window. The harbor master remained inside, with the book and the decision still his.
+
+The return had reached the office. What had come with it, and who had opened it, remained beyond the page.
+
+---
+
+The afternoon records exchange had ended by the time Iri and the harbor master returned to the records room. The office had gone quieter without becoming still. A drawer shut somewhere beyond the passage. The clock over the filing cabinets ticked with the stubborn confidence of a thing that had never needed to account for what it did not know.
+
+The harbor master unlocked the cabinet and left the key in the lock. He did not open the receiving book. It sat on his desk beneath the folded copy from the station, its pages closed over the matched entries. Iri had brought her notebook and the return-register copy. The three records were separate now, each inside a clear paper sleeve, their dates aligned but not their meanings.
+
+"The correspondence index is in this cabinet?" she asked.
+
+"The incoming index. Outgoing letters have a different book." He pulled a narrow volume from the lower shelf. "The file might be under the date it arrived, if it was entered here."
+
+"And if it was not?"
+
+"Then we look for another route." He set the index on the table and opened it to the final tab. "That is all we can say before we look."
+
+The phrasing was careful. Iri heard the difference between a limit and an excuse, but she could not tell whether the harbor master had chosen the words for her benefit or his own. She was beginning to understand that the distinction did not make the records any easier to read. A person could protect himself with a true sentence. A person could also speak carefully because he feared being made into a conclusion by somebody else's careless one.
+
+They had the date from the station return register. Iri copied it at the top of a clean page, then wrote the route reference beneath it. The harbor master checked both against his copy without touching her pencil.
+
+"That is the date in the office book?" he asked.
+
+"Yes. The receiving mark is beside it."
+
+"The same reference?"
+
+"The same reference."
+
+He leaned nearer, read the numbers, and stood back. He had not disputed the entry. He had not vouched for himself either. Iri found that harder than a denial. It left her with the same paper she had brought in, only a little more awareness of how much their trust had once allowed her to fill in without asking.
+
+The index was ruled in narrow columns: date, sender, subject, file number. Some lines were dense with tiny handwriting; others held only a date and a dash. The clerk who kept it had used a black ink that had faded to brown at the edges. A neat hand was not the same as a complete one. Iri turned the pages slowly, making sure not to lift the corners against their binding.
+
+The return date fell in the middle of a week when the office had recorded grain invoices, lamp parts, a request for a replacement flag, and several bundles of tide notices. The harbor master remembered the notices. They arrived every month, he said. He did not remember the station envelope.
+
+"Would it be under the station or under the route?" Iri asked.
+
+"Either. The indexer decides what seems easiest to find later."
+
+"Do you know who kept it then?"
+
+"The office changed hands between seasons. I could tell you who was assigned to the counter, not who entered every line." He glanced at the empty space in the index where an initial might have appeared. "The book may tell us less than the people who kept it."
+
+"It can tell us what was written here."
+
+He looked at her for a moment, then nodded. "Yes."
+
+She followed the date down the page. Three entries carried the station's name. One was a request for a weather vane fitting, another a supply list, and the last was recorded only as correspondence. The reference beside it matched the mark from the return register. A file number had been written in the margin. The line contained no name in the recipient column. It did not list an enclosure or a review mark.
+
+Iri read it once in silence, then again under her breath.
+
+"Correspondence," the harbor master said. "That is something."
+
+"It is where they filed it."
+
+"Right."
+
+"The line does not say who received it."
+
+"No."
+
+"Or whether the file number includes the paper that came back."
+
+He bent toward the entry. "No."
+
+The repeated answer sounded like agreement to the limits, but Iri did not mistake it for agreement with whatever might follow. She copied the date, reference, and file number into her notebook. Beside them she wrote: index entry; recipient absent; enclosure not listed; review unknown. She drew a short line under the notation so it would not run into the station register entry above it.
+
+The file number led them to a box in the next cabinet. It was a shallow wooden drawer with a card slot and a small label written in the same faded hand. The harbor master took out the box and held it by both sides while Iri checked the number. It matched. He waited until she nodded before lowering it onto the table.
+
+"If there is nothing inside, the index still stands," he said.
+
+"Yes. It would mean the file is empty now."
+
+"Not that it was empty then."
+
+"Not by itself."
+
+The harbor master opened the box. Inside, folders were arranged by year and then by subject. The station label appeared in two different sections, one for equipment and one for correspondence. They took the latter folder from its place. The paper tab had curled and turned soft at the edge. No loose pages lay in the front of it.
+
+Iri checked the date on the label. It covered a span of months, broad enough to contain the return entry but not specific enough to show which letter they were seeking. She glanced again at the file number, then searched the folder's narrow slips. A cross-reference directed them to a subsection, but it did not say that the returned envelope itself had been filed there. It was a route through the filing system, not a chain of hands.
+
+The harbor master moved the folder closer to her. "You should read it first."
+
+"Why?"
+
+"Because it is your inquiry."
+
+"And because it has your office in it."
+
+He looked at the index, not at her. "Both can be true."
+
+Iri rested her fingers on the folder's edge. The paper was cooler than the table. She had expected to feel something when they found the number: a change in her judgment, perhaps, or the relief of moving from one unknown to a smaller one. Instead, the file had given them only a direction. The more carefully the records joined, the more carefully she had to refuse the conclusion waiting at the end of the route.
+
+She opened the subsection.
+
+The first sheet was an inventory of routine correspondence. The next was a carbon copy folded into thirds. Its top edge had been trimmed unevenly, and one corner was darker where it had been pressed against another page. The paper did not bear the red office receipt mark found in the receiving book. It had a station heading, a date, and the route reference they had followed from the register.
+
+"Is this it?" the harbor master asked.
+
+"It is associated with the same reference."
+
+"That is not the same thing."
+
+"No."
+
+The copy was legible. Iri read the heading first, then the line of description beneath it. The station had noticed that the two neighboring inlets appeared with the same safe crossing window on the office chart. The note asked the harbor office to compare the entries against the source tide table before entering a correction.
+
+She stopped at the end of the sentence and looked back at the page. It was short enough to read in one breath. There were no calculations attached. No second sheet. No marked-up chart, no corrected window, no name placed beside the request. The fold crossed the paragraph after the words source tide table. The crease had not hidden anything; it only made the page look as though it had passed through several hands.
+
+The harbor master shifted his weight. "What does it say?"
+
+Iri read the request aloud, slowly, with the same pauses she would have used to copy it. When she finished, the room seemed to have tightened around the table.
+
+"That is what they sent back?" he asked.
+
+"It is a copy connected to the return reference."
+
+"You said that already."
+
+"Because I don't know whether it was inside the envelope."
+
+He drew the chair out and sat. "The station saw the duplicate."
+
+"The copy says they saw it."
+
+"The request says to compare it against the source table."
+
+"Yes. It does not say the comparison was made."
+
+"Or that there was a correction."
+
+"No."
+
+He put both hands on his knees. "Do you think I read it?"
+
+It would have been easier if he had asked whether she thought he was guilty. A direct accusation could have been answered with the page. This question had no answer on the page, and the fact that he had asked it did not give her one.
+
+"The file doesn't say who received it," she said. "I can't tell you who read it."
+
+"You can tell me what it says."
+
+"I can."
+
+"And you will."
+
+"Yes."
+
+He looked down at the folded sheet. "People will hear that the station found the same thing and asked us to check it. They'll want to know why we didn't."
+
+"The copy doesn't tell us whether the office did."
+
+"It could have been checked without anyone writing it here."
+
+"It could have."
+
+"Or it could have been filed and forgotten."
+
+Iri did not answer. That possibility sat between them. She wanted a result that would let her sort his silence into a category. The paper offered none. The office might have followed the request, and the record of that work might be elsewhere. The station might have sent a copy that was never received. The index might describe a bundle rather than the sheet in front of them. The filing number did not say when the copy had been placed in the folder or who had put it there.
+
+The note made the history sharper without making it complete. Before, Iri had known that the station had recorded a return to the office and that the harbor office had recorded receipt of an envelope. Now a retained copy gave the return a possible content: a request to compare. Possible was not certain. But even the request changed the pressure around the blank spaces. It made the harbor master's office part of a question the station had already identified. It did not make him the answer.
+
+"Do you recognize the wording?" she asked.
+
+He read the copy from the beginning. "It's ordinary. A station notice could use those words."
+
+"Do you recognize the form?"
+
+"I recognize a form like it. They used several."
+
+"Could you tell who wrote it?"
+
+"No."
+
+"Could you tell whether it was meant for you?"
+
+"No. There was more than one person in the office who handled chart correspondence." He looked at the line again. "That is not an answer to whether I saw it. I don't remember seeing this."
+
+Iri nodded. She wrote his statement in the margin of her notebook, making the distinction between not remembering and not receiving. The first belonged to what he had told her. The second was not established. A blank recipient line could not absolve him; it could not assign him the page either.
+
+She wanted to ask how often he had signed for a chart notice without reading it. She wanted to know whether he was afraid of the families' judgment or her own. She wanted him to give her something that would keep the records from continuing to press against the image she had formed of him. None of those wants could be written in the file as evidence.
+
+The harbor master reached toward the carbon copy, then stopped before his fingers touched it. "Would you have me sign something to say I don't remember it?"
+
+"Not this copy."
+
+"Why not?"
+
+"Because it would make your memory part of the file, but it would not change what the sheet says or who received it. We can record your answer separately."
+
+"And people will still read it as if it were the same thing."
+
+"Some will."
+
+"You can't stop them."
+
+"No."
+
+It was the answer he had asked her to give in the records room, but this time it did not steady either of them. They had a copy that said the station wanted a comparison. They had a harbor master who could not say whether he had read it. They had no table, no comparison, no correction, and no handoff. A record could be true and still arrive in public as something larger than it was.
+
+Iri placed a sheet of clean paper beside the copy and wrote the file number at the top. She recorded that the correspondence index connected the station return reference with the retained file; that the file contained a carbon copy of a station request to compare the duplicated crossing windows against the source tide table before correction; and that the copy did not contain the table, a comparison result, a corrected chart, or a named recipient. She added that the index did not establish who received, read, or filed the copy.
+
+The words occupied more space than the request itself. Every line had to carry its limit without making the evidence disappear.
+
+The harbor master read over her shoulder. "You wrote 'station request.'"
+
+"The heading and wording identify it as a station copy."
+
+"You wrote 'before correction.'"
+
+"That is the phrase in the request."
+
+"And 'the file did not contain the table.'"
+
+"It wasn't in this subsection."
+
+He paused. "Could it be somewhere else?"
+
+"Yes. That's why I'm not writing that it doesn't exist."
+
+"You are getting better at this."
+
+Iri lowered the pencil. The remark could have been praise. It could also have been a way to move the conversation away from what the sheet might mean. She did not know. "I should have been doing it from the beginning."
+
+"You were trying to be fair."
+
+"I thought fairness meant not making a record that would hurt somebody before I knew what it meant."
+
+"And now?"
+
+"Now I think leaving it out can hurt someone too. The families still want to know what happened. You still have to decide what to tell them. I can't protect either of you by making the file smaller." She set the pencil down. "But I can keep the uncertainty attached to the fact."
+
+He turned toward the window. The chart's edge was visible through the doorway, its glass reflecting a strip of late light. Iri could see only one part of the water. The two inlets were beyond the frame, somewhere on the page she could not see from this angle.
+
+"If there was a comparison, it might be in the chart-room records," he said. "Or with the source tables."
+
+"The note points us there."
+
+"It does not say who has them."
+
+"No."
+
+"We should ask at the next exchange."
+
+"If the table or folio is retained."
+
+He nodded. "If it is."
+
+Iri added the next question to her note: locate source tide table or chart-room record associated with the station request; establish whether a comparison was recorded. She did not write verify the safe window. The source could be old, incomplete, or unrelated to the later chart. Even a correct reading of the table would not identify who had copied or altered anything. It would not tell her what the harbor master had seen. It would not decide whether the skiff should cross.
+
+The harbor master folded his hands. "The families may ask again before then."
+
+"They will."
+
+"What do we tell them?"
+
+"That the station copy shows they asked the office to compare the duplicated windows, and that we have not found the comparison or its result. That the return reached the office, but these pages don't identify a reader." She looked at the receiving book on his desk. "They deserve to know what has changed. They also deserve to know what has not."
+
+"Will you say I don't remember it?"
+
+"If the question is whether you remember seeing it, yes. I won't say that proves you never did."
+
+"And you won't say the copy proves I did."
+
+"No."
+
+He studied her face as though the answer might change if he looked long enough. The old trust between them had been useful because it spared them the work of asking every question aloud. Now it seemed to require a record of each thing they could not safely assume. That was a cost too, though not one she could put in a ledger.
+
+"I thought the station would have sent us an answer," he said.
+
+"It may have."
+
+"This doesn't tell us what it was."
+
+"No."
+
+"You know that's not much."
+
+"It's more than the register told us." She touched the empty space below her notes. "It is not enough to say what happened."
+
+He picked up the receiving book and opened it to the matching entry. The square of the return mark was still dark against the old paper. He looked at it without turning the page. Iri wondered whether he was thinking of the envelope, the request he remembered making, the families waiting beyond the office, or the possibility that none of those things could now be separated from the others.
+
+"I can take the crossing decision with what we know," he said. "That doesn't mean I can give them a reason they will like."
+
+"No."
+
+"And if the source table makes the window worse?"
+
+"Then it makes it worse."
+
+"You say that as if the facts choose what we do."
+
+"They don't. You do." She kept her voice level. "They tell us what we can responsibly choose from."
+
+He shut the book. "We'll search for the table."
+
+"At the next exchange."
+
+"At the next exchange."
+
+Iri made one final copy of the file number and placed it after the station register and the office receiving entry in her notebook. She left the blank page between them. The order had become longer: the first chart, the office request, the station's clarification, the returned envelope, the office receipt, and now the retained copy asking for a comparison. It was a route through records, not yet a route to the truth.
+
+She returned the copy to its sleeve without flattening its fold. The harbor master checked the folder tab and the subsection number before they placed it back in the box. He did not put it in his desk. They returned the box to the cabinet and the file to the shelf, preserving its place for whoever would need the number next.
+
+At the records-room door, the harbor master held it open for her. The office chart was still visible in the reflection on its glass. Its duplicate windows had not changed because they had learned who once asked for a comparison. The question of what the source table would show remained ahead of them, along with the question of who had read the station's request.
+
+Iri carried her notebook to the desk. The harbor master had the crossing decision, and the families still needed an account before they could know what to make of it. She could not replace his judgment with a page of old handwriting. She could not soften the page without leaving out the first clear sign of what the station had asked.
+
+She left the note exactly where it belonged: in the file, beside the route that had led to it, with the missing comparison still missing.
+
+---
+
+At the next records exchange, the North Signal Station clerk had the winter-series books stacked on a side table. The harbor master carried his copy of the station request inside a paper sleeve. Iri had her notebook open to the page where she had written the file number from the office correspondence index.
+
+The station was warmer than the harbor office. A small stove had been banked low, and the room smelled of damp wool, ink, and the mineral dust that gathered along the window ledges. The clerk set a cup near the ledger, then moved it when he saw Iri laying out the copies. She kept the sleeve at the far edge of the table, where no one could confuse its place with the register they had come to ask about.
+
+"We are looking for the source tide table named in the station copy," Iri said. "The one used for the winter series."
+
+The clerk looked at the reference she had written down. "There are two winter tables in that range. One is the published set. The other is the working table for the station's paired observations."
+
+"Does the request identify which one?"
+
+"It says source tide table. Not a title, not a volume number." He touched the side of the sleeve but did not lift it. "The filing reference here should narrow it."
+
+The harbor master laid his copy of the station note on the table. It was the same fold Iri had seen in the office file. The paper's thin blue lines showed through from its other side. The station clerk checked the route reference at the top, then went to a cabinet set into the wall beneath the window.
+
+"That reference is in the seasonal index," he said. "The index may lead to the table. It will not tell us whether the table went to the office."
+
+"We understand," Iri said.
+
+The harbor master glanced at her. "We do."
+
+The clerk took out an index and opened it to a tab marked with the winter series. The pages were separated by month and instrument. Unlike the office index, these entries were arranged by the observations they supported. There were columns for date, station, and table. Several small marks had been added in pencil beside entries copied from working sheets. The clerk turned the pages with the backs of his fingers to avoid rubbing the marks away.
+
+Iri read each line after he did. She was learning that a second person looking at the same record could change the pace of a search without changing what the record said. The clerk wanted to help them find the table. The harbor master wanted to know what it would say about the request. Iri wanted the page to answer only the question it could answer.
+
+The route reference appeared beside a date in the series. The table identifier was printed in a column to the right. No name followed it. No distribution mark appeared on the index line. There was a note directing the reader to the station's copy of the source table.
+
+"This one?" the clerk asked.
+
+Iri copied the identifier into her notebook and looked to the harbor master. He read it, then nodded once.
+
+"Can we see it?" she asked.
+
+The clerk turned to another cabinet. It was divided into shallow drawers labeled by season and observation type. He chose one with a faded label and lifted a bundle wrapped in gray cloth. There were several sheets inside, each with a date and an index reference. The paper had darkened slightly at the edges; the ink was clearer in the center, where the pages had been protected from light.
+
+"The table is from the relevant series," he said. "This should be the source copy, not the published set. I will check the identifier before I put it on the table."
+
+He compared the number on the index with the mark on the first page. They matched. He placed the bundle in front of Iri and remained standing to one side. The table was ready to compare, but its page could not say whether the office had ever used it.
+
+Iri looked at the two rows.
+
+The harbor master drew his chair closer. Neither of them had brought a current chart into the station. Iri did not want to set the table beside the duplicate window and let the resemblance become an explanation before she had established what the page recorded. She used the index reference first, then followed the row labels.
+
+The two neighboring inlets had separate entries. Their intervals were different. The distinction was plain enough that she did not need the clerk to point it out. She placed the notebook beside the table and copied the row headings first. Then she recorded the intervals on separate lines, checking the marks against the original before she allowed herself to turn the page.
+
+The harbor master stood over the opposite side of the table. He kept his hands on the back of the chair.
+
+"That's different from the chart," he said.
+
+"The chart has the same safe crossing window for both inlets. These rows don't."
+
+"So the chart is wrong."
+
+Iri kept the pencil still. "This table shows the intervals here. It doesn't say which window is safe now, or whether this was the table used for the chart."
+
+The harbor master looked down at the date in the corner. "If this was the source, the office had two entries to keep separate."
+
+"If it was the source."
+
+The station clerk leaned forward enough to read the lower margin without touching it. "That is why they wrote the transfer instruction there."
+
+A printed line beneath the table headings directed anyone preparing a harbor chart to retain each inlet row separately. It was not a note in the margin or a correction made after the fact. The instruction belonged to the form. Iri read it twice and copied its wording into her notebook.
+
+"Was this instruction on every copy?" she asked.
+
+"It is printed on this series. I cannot say which sheets traveled with the office chart."
+
+"Does the index show that this particular table went to the harbor office?"
+
+"No. It shows the table's station reference. It does not include outgoing distribution."
+
+The harbor master leaned closer to the instruction. "I don't remember seeing that line."
+
+"It might not have been on the sheet you saw," the clerk said. "Or it may not have been presented to you. This is the station copy."
+
+The answer did not relieve Iri. It gave the harbor master two possibilities and gave her no way to rank them. She could not ask him to remember a page he might never have handled. She could not treat his failure to recognize the printed instruction as evidence that the station had withheld it. A fact about the source had appeared; the path from the source to the office remained empty.
+
+Iri turned the table a few degrees so the date and identifier were visible beside the two entries. There was no handwritten name on the sheet. No date appeared beside the transfer instruction. The table's cover bore the seasonal identifier and the station's filing mark. Nothing in those marks showed who had copied its values into the harbor chart.
+
+"The station copy we found says the office was asked to compare the chart against this source," she said. "Does that tell you whether someone did?"
+
+The clerk shook his head. "Not by itself. The table could have been consulted without an entry here. If the comparison was returned through the office, the chart copy or transfer record might show it. The station index is not the office's record."
+
+"Is there a copy record at the station?" the harbor master asked.
+
+"There are outgoing tables and there are chart requests, but that return reference doesn't list one. I can show you where the station's part ends. The office will have to show you what was copied there."
+
+Iri heard the shift in the clerk's answer. The source was not useless. It had removed one possible location for the duplicate: the two values were not the same in this table. But it had not told them what had happened after the station printed the instruction, or whether the office received the page at all. The correction might have been made carefully and then lost. It might have been made from another table. Someone might have copied a value into both lines by habit, or changed the chart for a reason she did not know. The page did not choose among those possibilities.
+
+The harbor master read the two intervals again. "Do these describe the crossing window?"
+
+"They are tide intervals in this source table," the clerk said. "A chart entry depends on the purpose and the conditions when the chart is prepared. The table doesn't authorize a crossing."
+
+Iri made a small mark beside that sentence in her notes. She wanted to ask which interval belonged to the harbor master?s present decision. But the answer would not come from the historical table. They needed current conditions and the harbor master's judgment, as before. The two questions met at the same chart and still belonged to different records.
+
+"If the rows are separate here," the harbor master said, "the repeated window was introduced later."
+
+Iri watched his face. He was speaking to the table, not to her. "It was introduced later than this copy. We still don't know when or how."
+
+He pressed his lips together. "That is a narrow distinction."
+
+"It is the distinction the page gives us."
+
+The clerk moved back from the table. "There is one more index. The office chart-copy register is not kept here. It may be listed among outgoing transfers, but the office would know which record controls."
+
+"Could you show us the station's transfer index?" Iri asked.
+
+"I can show you that there isn't a station-side copy entry under this reference. That would still not establish what the office did with the table."
+
+"Please."
+
+The clerk fetched another ledger. It was thinner and newer than the seasonal index. Its pages were divided by destination rather than by series. The harbor office had its own section. The clerk found the date range and followed the reference across two columns. The entry listed the earlier packet and a return. It did not list the source tide table. The margin held a check mark but no explanation. No initials were beside it.
+
+Iri copied the line as a separate record. She did not add the table to it. The transfer index might establish that the station sent the earlier packet, but it did not say that this source copy went with it. The table identifier and the return reference could be related without being identical. She recorded the distinction on the facing page.
+
+The harbor master leaned over her notebook. "Could we put the copied instruction in the account?"
+
+"The source instruction, yes."
+
+"Would it help?"
+
+"It shows what the table required. It doesn't show whether the later chart followed it."
+
+"People may read it as proof that someone ignored the requirement."
+
+"They may. If I leave it out, they won't know what the source says."
+
+He rested a finger near the table's printed line, still avoiding the paper. "You keep bringing me the difference between what people may think and what we can say."
+
+"The difference is what keeps those things from becoming the same record."
+
+The harbor master removed his hand. "And what does it do to the way people think about me?"
+
+Iri looked down at the two rows she had copied. The answer she wanted to give him was that it should not change anything until they knew more. That would have been a comfort, not a fact. The source table did not establish that he had received it. It also did not make his office's relationship to the chart less relevant. Every page they found made the open question more pointed without making the person who could answer it more visible.
+
+"It may make them ask what your office did," she said. "We have to be able to tell them what we know and what the record doesn't show."
+
+"And if the record doesn't show because I did not keep it?"
+
+"That would be another question."
+
+"You don't think I would know?"
+
+"I think you don't remember the returned envelope. I don't know whether you saw this table. I won't claim you did, and I won't claim you didn't."
+
+He looked away first. The clerk had turned to another page in the ledger, waiting for them to finish. No one in the room interrupted the silence. Outside the window, a signal flag shifted against its pole, then hung still again. The station's weather marks and the harbor's chart were part of the same world; the papers did not yet show how one had become the other.
+
+"I can still make the crossing decision," the harbor master said.
+
+"Yes."
+
+"Even if people think I may have seen a table like this."
+
+"The decision remains yours. The record does not make the crossing safe or unsafe."
+
+"And if the current readings are clear?"
+
+"You will decide what they mean with the evidence available."
+
+He nodded. It was not an answer about the chart. It was the only authority he could keep without pretending the table had supplied one.
+
+Iri set the table aside and opened her notebook.
+
+She wrote the date and identifier at the top of the page. Beneath them she copied the two inlet row labels, then each interval on its own line. She added the printed instruction to retain the rows separately when preparing a harbor chart. Under that she wrote what the table did not establish: whether this edition was used by the harbor office, who carried it, who copied from it, whether a later comparison occurred, and why the office chart contained duplicate windows.
+
+The harbor master read the list. "You included the question of who carried it."
+
+"The office copy needs a route."
+
+"We don't know it came from here."
+
+"That's why it is a question."
+
+"And the instruction?"
+
+"That is on the page."
+
+He sat down. For a moment, Iri thought he might ask her to remove it. Instead, he turned the table slightly toward the clerk and asked whether the station would make a certified copy. The clerk said they could certify the table's page and identifier, but not that it had been sent to the harbor office. The harbor master asked for the copy anyway.
+
+"Does that feel like an accusation?" he asked after the clerk stepped away.
+
+"It feels like the next thing we need."
+
+"That isn't what I asked."
+
+"No. It feels like something that could become one if we forget to keep the limits with it."
+
+He rested both hands on the table. "You used to tell me what you thought before you wrote it down."
+
+"I still do."
+
+"No. You tell me what the records permit you to say."
+
+"I don't know how to separate that from what I think now."
+
+The answer embarrassed her more than a sharper one would have. She had always thought that trust meant she could speak before she had arranged every uncertainty. But her judgment had become one of the things the records were testing. If she trusted him enough to omit the instruction, she would make a private feeling more authoritative than the source. If she distrusted him enough to state the worst possibility, she would do the same in the other direction.
+
+"I think it means the office had a rule for keeping the rows separate," she said. "I don't know whether you saw it. I think it matters that this table's intervals are different. I don't know what that means for the current crossing."
+
+"That's three answers."
+
+"It is three different questions."
+
+The harbor master let out a breath through his nose. "And what do you think about me?"
+
+Iri held the pencil over the page but did not write. "I think you're still the person responsible for deciding what the harbor can do. I think the records have made it harder for me to know what you knew. I don't want those statements to cancel each other out."
+
+He kept his gaze on her. "They don't feel like they can both be true."
+
+"They have to be, until we find something that changes them."
+
+The clerk came back with the certified copy. Its upper margin carried the table identifier and date. The certification stated that the attached page matched the station's filed source table. It said nothing about any transfer beyond the station. Iri compared it line by line with the original before putting it in her sleeve.
+
+They asked the clerk about the office chart-copy register. He showed them the destination list in the station index and pointed to the harbor office's receiving section. There was no station-side record under the source table's identifier, and the return entry remained what it had been: a route and a date, without a named reader or a description of the paper. The next relevant record, he said, would be kept at the office where chart copies were prepared and issued.
+
+The harbor master did not answer at once. His office had been in the path of each return they found. Now the chart itself had a copy history to trace, and the next ledger would be held by the people who worked under his authority.
+
+"We can check the chart-copy register," he said. "There may be a transfer number."
+
+"If it was recorded."
+
+"If it was recorded."
+
+Iri wrote the next step beneath the certified table reference: seek office chart-copy or transfer record; compare date and source identifier; do not infer a reader from the route alone. She left a line below it for whatever the office ledger said. It was a small blank, but she kept looking at it after she had finished.
+
+The source table had not supplied a safe window. It had not shown which page went to the harbor office, or who had copied from it. It had given them a rule and two distinct entries. The chart's repeated window did not appear in the table they had brought back. What had happened later remained outside the page.
+
+The harbor master returned the station's original bundle to the clerk. Iri kept only the certified copy and her notes. She and the harbor master left together, carrying the new record in a sleeve between them. The station had documented what its source table required. The office would have to account for what its chart became.
+
+At the road, the harbor master stopped to look toward the water. The town's request for an answer had not changed while they were inside. The families would still want to know whether the skiff could cross. The harbor master would have to decide from current conditions and the chart they had, not from an old table whose route was incomplete.
+
+Iri closed the notebook. The source had made one line clearer and the path to it longer. She could no longer say that the duplicated windows were present in the table they had just checked. She still could not say how they had reached the office chart, whether anyone had followed the instruction, or what the harbor master had seen.
+
+She kept the certified copy where it would not bend. At the next exchange, they would ask the office to show its chart-copy record. They would carry the table's separate rows and the station's instruction with them. The crossing decision remained his. The question of what had happened remained theirs to follow.

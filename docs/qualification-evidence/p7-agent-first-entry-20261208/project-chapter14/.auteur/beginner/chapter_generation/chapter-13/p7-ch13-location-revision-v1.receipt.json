@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "p7-ch13-location-revision-v1",
+  "chapter_index": 13,
+  "candidate_id": "chapter-13-p7-ch13-location-revision-v1",
+  "source_fingerprint": "8230af3a6c7d3451febed42f49cf8d1475eec500e129fc61fbd7751b10d641ae",
+  "request_id": "chapter-13-p7-ch13-location-revision-v1:6dc0081aa7bfd547",
+  "request_sha256": "6dc0081aa7bfd5474bfa79633379528cb060ebb0c8d9fa45682255da3f9cd9e7",
+  "artistic_goal": "Replace the incidental unestablished place reference \"chart room\" with the accepted harbor office context; keep every other sentence and narrative fact unchanged.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "dfa84035c54157585c22b5243427087b24841af84ad3f13244d028bd9dd8631b",
+  "response_sha256": "e2f7f9ea622a1d6db577b9eb50869009e73f7493a17cc2a6daedf0d781872656",
+  "response_file": "p7-ch13-location-revision-v1.response.json",
+  "provider": "host-agent/Codex host agent/GPT-6.2",
+  "elapsed_seconds": null
+}

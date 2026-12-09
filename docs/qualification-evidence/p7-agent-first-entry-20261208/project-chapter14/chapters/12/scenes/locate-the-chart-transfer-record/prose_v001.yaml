@@ -1,0 +1,39 @@
+candidate_id: locate-the-chart-transfer-record:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: replaced
+authority: canonical
+source_scene:
+  artifact_id: locate-the-chart-transfer-record
+  revision: 2
+  content_hash: sha256:252a56a7f30ab386b150725078f9facbd54bdbffed95d5fea8d0ad737606684e
+  path: chapters\12\scenes\locate-the-chart-transfer-record.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: OpenAI
+  model: GPT-6.2
+  configuration_hash: sha256:0905b0b34b54908c4203318406fe9381ea251dea0e4e4e1090963184136f0263
+expression_constraints:
+  pov: iri
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:92145f50f7bc73340e584cf4a27adc10f15fc5c0b0f2562a579ccc944d134b79
+generated_at: '2026-12-09T03:38:59.774699+00:00'
+accepted_at: '2026-12-09T03:39:01.356911+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null
