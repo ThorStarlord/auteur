@@ -1,0 +1,40 @@
+book_expression_id: book_01:expression_v005
+book_id: book_01
+revision: 5
+authority: derived
+lifecycle: proposed
+freshness: fresh
+chapters: &id001
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:c3799cf7a0ebc9bc1332888d34b7c189090905eb7dbd5c4b331fbedd0fb871c3
+  position: 1
+- chapter_id: chapter_02
+  chapter_expression_id: chapter_02:expression_v002
+  accepted_revision: 2
+  content_hash: sha256:8314d1c5a7e0960335f3a76eff86c12bb3b95e1d82441dca124bace5f80abd7b
+  position: 2
+- chapter_id: chapter_03
+  chapter_expression_id: chapter_03:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:7fbfcfef92481d32d819fb30df4ebbf671053adda4da86c9408d08aa5379d449
+  position: 3
+- chapter_id: chapter_04
+  chapter_expression_id: chapter_04:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:0bf6f673b70c07661dacd107b809e6b0d78163bd7c24329676133651e77a1328
+  position: 4
+- chapter_id: chapter_05
+  chapter_expression_id: chapter_05:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:71b4001f07c3a28c8d38c4c18ea360424fd271508071fa3322a0173c7375b44a
+  position: 5
+book_owned_content:
+  title: The Two Inlets - Working Book
+  separator: '---'
+transformation:
+  id: expression.compose_book
+  version: 1
+dependencies: *id001
+created_at: '2026-12-08T23:29:15.233370+00:00'

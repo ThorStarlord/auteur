@@ -1,0 +1,11 @@
+{
+  "authority_result": {
+    "accepted": true,
+    "reconciled_from_authority": true
+  },
+  "candidate": "draft_v3.md",
+  "candidate_sha256": "62c64913a198ce570aac673aa46094855f0fd438d6be4f5b57bd8423a2e67c6f",
+  "chapter_index": 4,
+  "command_id": "p7-accept-chapter-4-scene-rebind",
+  "status": "complete"
+}

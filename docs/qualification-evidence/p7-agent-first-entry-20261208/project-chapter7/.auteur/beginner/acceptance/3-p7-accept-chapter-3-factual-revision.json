@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 3,
+      "latest_draft_name": "draft_v3.md",
+      "summary": "Iri compares the harbor chart with an earlier tide record. The older record distinguishes the inlets, but it predates the latest chart and cannot establish which window is safe. She records the discrepancy and asks for a direct comparison before anyone treats it as an explanation.",
+      "tension": 5
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v3.md",
+  "candidate_sha256": "a20820ee9590ccc1b7981ace4ce6c740bbef4ee9d87235858bffa869711faf77",
+  "chapter_index": 3,
+  "command_id": "p7-accept-chapter-3-factual-revision",
+  "status": "complete"
+}

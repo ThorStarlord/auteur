@@ -1,0 +1,75 @@
+{
+  "source_commit": "65c71fbb3af93a1537bf45b90616bbd7b402a03e",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "workspace_id": "workspace-p7-vision",
+  "service_base": "http://127.0.0.1:8777/api/beginner/workspaces/workspace-p7-vision/chapters/7/scene-realization",
+  "projected_chapter_scenes": {
+    "chapter_index": 7,
+    "outline_path": "chapters/07/outline.yaml",
+    "scene_paths": [
+      "chapters/07/scenes/chapter-07-winter-index.yaml",
+      "chapters/07/scenes/chapter-07-station-route.yaml",
+      "chapters/07/scenes/chapter-07-next-record.yaml"
+    ],
+    "scene_id_map": {
+      "chapter-07-winter-index": "scene_07_01",
+      "chapter-07-station-route": "scene_07_02",
+      "chapter-07-next-record": "scene_07_03"
+    },
+    "continuation_fingerprint": "a37b413fe6db4685f242431836a2593defd0c04bd3f55d70f2a128e75e290169"
+  },
+  "handoff_routes": [
+    "POST /prepare",
+    "POST /complete",
+    "POST /accept"
+  ],
+  "all_scene_realizations_accepted_fresh_valid": true,
+  "all_knowledge_validation_passed": true,
+  "results": [
+    {
+      "scene_id": "scene_07_01",
+      "command_id": "p7-ch7-scene-01-v1",
+      "request_id": "scene_07_01-p7-ch7-scene-01-v1:8675c8694c5c203b",
+      "request_sha256": "8675c8694c5c203b018f5d47f79ac1cc0ea984dc468be8963acab5c86e8bc497",
+      "excerpt_sha256": "8be5d2bced0c9526ea4a659a6558c9e9bd953d2d3128380f2f87735de307d7b5",
+      "candidate_sha256": "3b6c63ceb834192a0dc85e70e77f7538620e6fb5f2dc1210a9204801c30ed076",
+      "accepted_content_hash": "sha256:2fe6959aeee581d7dda46dbf2535636cc9465bb2c001b1306ead5bb5e9a5a976",
+      "accepted": true,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "knowledge_validator": "valid",
+      "knowledge_violations": []
+    },
+    {
+      "scene_id": "scene_07_02",
+      "command_id": "p7-ch7-scene-02-v1",
+      "request_id": "scene_07_02-p7-ch7-scene-02-v1:8e8a814efd9ebc64",
+      "request_sha256": "8e8a814efd9ebc64c7fa1e801bd8209e601ba4e2429e1016f8b0b4af8c96f8b8",
+      "excerpt_sha256": "cb65513e9d5d4b339185171fb8a0d8c89942152774720a4777911d03c432b440",
+      "candidate_sha256": "b5ed8bbc13a54aad47d4af8cd68ae3d157b1aef6cb81f0031331c02af01547c2",
+      "accepted_content_hash": "sha256:a4a25357eb81335c1f06c5c9c10c9331a1db41b8e2195909c7bc7f9d5662b47e",
+      "accepted": true,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "knowledge_validator": "valid",
+      "knowledge_violations": []
+    },
+    {
+      "scene_id": "scene_07_03",
+      "command_id": "p7-ch7-scene-03-v1",
+      "request_id": "scene_07_03-p7-ch7-scene-03-v1:7293d5a010604006",
+      "request_sha256": "7293d5a010604006fd28eb80682c0ecd497b009ffc4a0eb5d16e5ee3d8371c87",
+      "excerpt_sha256": "212ec0ade60bbd151db99dd3a168a03610489cfbfec682f42a1371ea556aeb7c",
+      "candidate_sha256": "9ef8122bfd05a9f1e4d97f9c0c563b8231aabf0fb3bd8068ecc05760cde81e19",
+      "accepted_content_hash": "sha256:3d0f9f59cd0697482c86ee1ba4c03618ca6ef7392610a1e0984f06a2ce601264",
+      "accepted": true,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "knowledge_validator": "valid",
+      "knowledge_violations": []
+    }
+  ]
+}

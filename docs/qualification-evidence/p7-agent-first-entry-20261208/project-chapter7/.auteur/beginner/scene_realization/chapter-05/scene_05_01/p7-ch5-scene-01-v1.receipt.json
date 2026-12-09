@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "workspace-p7-vision",
+  "chapter_index": 5,
+  "scene_id": "scene_05_01",
+  "command_id": "p7-ch5-scene-01-v1",
+  "request_id": "scene_05_01-p7-ch5-scene-01-v1:d10b08223505ebbd",
+  "request_sha256": "d10b08223505ebbd8cd9c429d52cb28e23b7d3764fc7cac4039f25bfe09cc1d6",
+  "outline_sha256": "sha256:922930d412dabb0fe58e6d9317320a39149fa31ac7c09c930e47a17b4e2a8fe5",
+  "chapter_sha256": "126e2d6479862f712ae9b4fbe51340786138bae8a4fcd33b6c466b0a9135dc94",
+  "excerpt_sha256": "0c16056bf2c84d1d7e06c7c3bb0a9876a37de230f62461244ff31d6e396b6716",
+  "source_excerpt": "The keeper stopped at an entry near the lower third of the page. \"Here. Winter revision packet. Sent to the harbor office.\" The keeper traced a date written in the outer column. \"This is the reference. The packet itself would not be kept here if it went with the office mail.\"\n\nIri leaned close enough to read, but did not touch the ledger. The date matched the period they had been looking for. The entry named a packet and a destination. It did not name the chart's entries, describe a change, or say what had been inside. Beside the destination there was no copied receipt. The page continued with the next line.",
+  "request_file": "p7-ch5-scene-01-v1.request.json",
+  "response_file": "p7-ch5-scene-01-v1.response.json",
+  "candidate_file": "p7-ch5-scene-01-v1.candidate.yaml",
+  "response_sha256": "45da3502ca0d4400711cc36db164b1f4c3aa8ffb3f8079088fb77a6dd859d46d",
+  "candidate_sha256": "49ec2723e5b5ad99b28ff91721bc3906bf3e431eebd6a64e5f3f5fb8a4012469",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:0a68d6e17a402b97c4b39ed4c4d1b6c2582f513483998447bdd212e0e76440da",
+  "accepted_revision": 1
+}

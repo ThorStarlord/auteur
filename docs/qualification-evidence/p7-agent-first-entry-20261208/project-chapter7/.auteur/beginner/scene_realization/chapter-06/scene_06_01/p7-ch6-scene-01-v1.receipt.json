@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "workspace-p7-vision",
+  "chapter_index": 6,
+  "scene_id": "scene_06_01",
+  "command_id": "p7-ch6-scene-01-v1",
+  "request_id": "scene_06_01-p7-ch6-scene-01-v1:3325d88b6e86438a",
+  "request_sha256": "3325d88b6e86438ab4b96339df914e53f85d9466ef7be4045fd0efe93066dd8f",
+  "outline_sha256": "sha256:a75148132df774146ff9bdfb1749fcf5e085db2411f39d255631189faf4e87e2",
+  "chapter_sha256": "fbaabd11cc0b6529bbb4f48f1ef30223455ad1e28a359429a5f15fae873a0351",
+  "excerpt_sha256": "8eee69751adc0e0f4aed4b2d93bd739edcd8ff34212ca40d6f477a810ad9d05e",
+  "source_excerpt": "# The Receiving Book\n\nThe harbor master did not open the receiving book at once. He cleared the route sheets from the table, set them in a neat pile, and pressed a corner flat where the paper had curled. The chart stayed inside its cover. Iri placed the keeper's copy beside her notebook, keeping the two pieces of paper apart.\n\n\"The date is here,\" she said. \"The index calls it a winter revision packet. It does not describe what was inside.\"\n\nHe looked at the copy, then at the narrow ledger under his arm. Its cover had lost the color of the leather, and a length of cord had been tied around it to keep the pages from opening in the wrong place. He had brought it from a cabinet behind the desk. Iri had watched him check the year twice before he carried it over.\n\n\"I remember the book,\" he said. \"Not the entry.\"\n\n\"We can look without deciding what it means.\"\n\n\"That is what we have been doing.\"\n\nHe set the ledger on the table. The cord caught on a brass corner; he worked it loose rather than pull. Iri noticed the care. She had seen him handle the chart the same way, never laying a wet glove on the paper, never allowing a folded edge to snag. The receiving book had been kept long enough to acquire the same small protections.\n\nThe pages were ruled in columns. A date occupied the first, a short description the next, then a place for the receiving mark. The office had recorded rope, lamp oil, signal flags, sealed notices, spare fittings. Each item had its own amount or sender. A parcel might take one line, a stack of flags several. The entries were not all made in the same hand.\n\nThe harbor master ran a finger down the date column. Iri looked at the page without moving closer. She could read from where she stood, but she did not want to place a hand on a record he had not offered her. In the records room, the keeper had let her copy one line while leaving the original where it belonged. Here, the book belonged to the office and the harbor master's authority. She waited for him to turn it.\n\nHe stopped at the date from the winter index.\n\n\"Here,\" he said.\n\nThe description was brief: winter revision packet. A routing mark followed it in the margin. The receiving column held a signature. It did not list the packet's contents, mention a table, or say that anyone had reviewed a chart. Iri looked from the entry to her copy. The date matched. The words were close enough to connect the two records, not enough to connect the packet to the duplicated windows.\n\nThe harbor master leaned down. His thumb rested against the edge of the page, just below the signature.\n\n\"That's mine,\" he said.\n\nHe did not speak as if recognizing it had solved anything. His voice had become smaller, almost private. The signature did not need to be read aloud. Iri could see his hand in the forward stroke, the quick return of the last letter. A person might sign a hundred times in a working season and forget each act. The ink kept the mark after memory stopped carrying it.\n\n\"It says you received the packet,\" Iri said.\n\n\"It says the office received it.\" He straightened. \"And that's my signature.\"",
+  "request_file": "p7-ch6-scene-01-v1.request.json",
+  "response_file": "p7-ch6-scene-01-v1.response.json",
+  "candidate_file": "p7-ch6-scene-01-v1.candidate.yaml",
+  "response_sha256": "6c4fd2b45ba28aa61e7b3c5f0ac47724e4e29bcb41c697a89dbb3ce022cadbf3",
+  "candidate_sha256": "b40772051f048c044ac84af4f896b5f9aa7a83bfd652e34d18a3c40dcc052e3f",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:ad04c2f6c796837beebf0f6d1a21212f2a8ee87b1a9bd3c54f80b97fc66ef4ae",
+  "accepted_revision": 1
+}
