@@ -1,0 +1,54 @@
+artifact_id: chapter_05:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_05
+  revision: 1
+  content_hash: sha256:f0ff499df893b27972f0f0026ecfe624707ca60246271c1dd910ac4fa7f785ce
+source_chapter_prose:
+  path: chapters/05/final.md
+  exists: true
+  content_hash: sha256:6f8a5feff0eb492ccdc33592822709b8082b9267efbd24b5ee22dce075735c08
+  title: '# The Clear Part'
+source_scenes:
+- scene_id: retest-at-the-pause
+  expression_candidate_id: retest-at-the-pause:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:f4a703ffcdd113416785d1bc4e9068fcf7eb2b2a7dd5235b24ca478b44633738
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:33c98ca17d517baf729ab9b2528ed86b35a2073159725ba8a8d8755f2d33389c
+  freshness: fresh
+  review_state: none
+- scene_id: what-she-shares
+  expression_candidate_id: what-she-shares:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:aaeaff73a1d00d746caec71cc20e3da5c62d41b2605c8da0bcdeafc8d821ded4
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:c4fe255f18c330149b20d6b9b926149f7daa0fb1e4b47319ad57695c681c8ec2
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- retest-at-the-pause
+- what-she-shares
+section_map:
+- section_id: chapter_05:title
+  kind: chapter_title
+- section_id: retest-at-the-pause
+  kind: scene
+  expression_revision: 2
+- section_id: what-she-shares
+  kind: scene
+  expression_revision: 2
+content_hash: sha256:76b11e8b15b81f9567a39f759c704e0903e594665de03b1028023ad4e7a57f27
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-09T22:15:22.627488+00:00'
+accepted_by: author

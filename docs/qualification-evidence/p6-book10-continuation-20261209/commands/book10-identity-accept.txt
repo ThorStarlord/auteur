@@ -1,0 +1,1 @@
+Success: accepted story option C:\Users\Admin\AppData\Local\Temp\auteur-p6-book10-continuation-20261209-96fdde995d234804b0bb51e4c344386a\book10-identity-candidate.yaml as C:\Users\Admin\AppData\Local\Temp\auteur-p6-book10-continuation-20261209-96fdde995d234804b0bb51e4c344386a\book10-project\story_identity.yaml

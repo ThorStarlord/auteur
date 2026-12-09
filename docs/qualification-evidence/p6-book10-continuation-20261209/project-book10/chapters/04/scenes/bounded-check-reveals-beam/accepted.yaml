@@ -1,0 +1,41 @@
+candidate_id: bounded-check-reveals-beam:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: bounded-check-reveals-beam
+  revision: 1
+  content_hash: sha256:3a44e86fc2a19944825a303e8b654c7e511670a0b0f9769d74781518333d77b3
+  path: chapters\04\scenes\bounded-check-reveals-beam.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:9ca1aed405b5daba987f521fdb5efb7ca23bb6684ecec21a5099ff89868fd6f8
+expression_constraints:
+  pov: third-person limited
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries:
+  - Preserve the accepted Chapter prose verbatim.
+  - Do not add or remove source text.
+content_hash: sha256:a26b684ec33d30e612d776b5b6e81e949c35a5396d6bc74aad196da8128a24e6
+generated_at: '2026-12-09T21:58:17.583705+00:00'
+accepted_at: '2026-12-09T21:58:18.384279+00:00'
+accepted_by: author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

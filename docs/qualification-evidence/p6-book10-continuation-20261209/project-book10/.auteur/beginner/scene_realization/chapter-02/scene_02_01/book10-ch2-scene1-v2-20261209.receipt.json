@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "book10-p6-continuation",
+  "chapter_index": 2,
+  "scene_id": "scene_02_01",
+  "command_id": "book10-ch2-scene1-v2-20261209",
+  "request_id": "scene_02_01-book10-ch2-scene1-v2-20261209:303bb49da2f7feee",
+  "request_sha256": "303bb49da2f7feeea8379ab281333d0e219a93832c82fcfc2bae3fbdd8e9cd86",
+  "outline_sha256": "sha256:371e4d91dbb855c9de5f72dbde5820dcdc15691bbd0d812660ce6310a5f7a0ab",
+  "chapter_sha256": "6859d1682bb1d65d1c26b312e68161c8000f0dcc2892744e785654e38f5b39ea",
+  "excerpt_sha256": "f4197e7f34e013de2fe16d399e3229ecf99a532e50edba728277531e8c692a1c",
+  "source_excerpt": "The maintenance worker asked Nessa before he touched the fixture.\n\n\"Could you show me the two places? Just your movement, if that is all right.\"\n\n\"That is all right,\" Nessa said. \"No recording, and no notes about who else comes through.\"\n\nHe nodded and set his tool bag beside the wall, outside the path between the stairs and the door. Inez stood near her own threshold. She had come out when the worker knocked, but did not step into the landing until Nessa looked back and invited her to stay.\n\nThe worker asked Nessa to begin at the lower step. She climbed at the pace she used when she was carrying her bag, neither hurrying nor performing a careful version of an ordinary walk. At the clear approach the ceiling light remained steady. She stopped there long enough to see its pale reflection hold on the metal rail.\n\n\"Now the other place,\" the worker said.\n\nNessa returned to the bottom step. On the second pass she stopped at the grout line where the rail bracket met the wall. Her hand rested on the rail. She did not wave or turn toward the sensor. The light kept its shape for a few seconds, then the landing dimmed.\n\nThe worker let the dark remain. He did not ask her to repeat the movement again. The small red point in the sensor was visible from where Nessa stood. Above it, the stair beam crossed the smoked lens at an angle. She could see the strip of shadow on its cover, but not the field the sensor used to notice motion.\n\n\"The clear approach catches it,\" she said. \"This point does not.\"\n\n\"That is what I see too,\" the worker said. \"The beam may be clipping the view. It could be a narrow blind spot. I can check the head without opening the wiring.\" He stayed beside his bag. \"Would you like me to look closer?\"\n\nNessa glanced at Inez, then at the fixture. The difference between the two positions had held in the same simple way. It narrowed the question to the sensor's view. It did not tell her whether someone had passed here before, or what the light had done for them. The worker had not asked for that information. She was glad the limit had needed no defense.",
+  "request_file": "book10-ch2-scene1-v2-20261209.request.json",
+  "response_file": "book10-ch2-scene1-v2-20261209.response.json",
+  "candidate_file": "book10-ch2-scene1-v2-20261209.candidate.yaml",
+  "response_sha256": "1b8808dad45091992e446fc5533fe824df66b8d9795ab4f8943c123d70e39abb",
+  "candidate_sha256": "24c4853518874df0b74e0ce4b6898827685d72609d2f19b3b66192ce0f8c5a53",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:c6853d9107fd9542c26089f698379105759364cf036ca19cc97beb865f232e2a",
+  "accepted_revision": 1
+}

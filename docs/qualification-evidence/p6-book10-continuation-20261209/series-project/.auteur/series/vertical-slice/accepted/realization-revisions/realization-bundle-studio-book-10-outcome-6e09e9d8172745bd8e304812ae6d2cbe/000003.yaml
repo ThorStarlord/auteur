@@ -1,0 +1,53 @@
+artifact_id: realization-bundle-studio-book-10-outcome-6e09e9d8172745bd8e304812ae6d2cbe
+bundle_id: realization-bundle-studio-book-10-outcome-6e09e9d8172745bd8e304812ae6d2cbe
+candidate_id: studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9
+book_number: 10
+transitions:
+- transition_id: book10-landing-sensor-blind-zone-corrected
+  subject: ground-floor landing sensor
+  attribute: coverage at Nessa's pause point
+  before: null
+  after: A small sensor adjustment clears the relevant edge, and Nessa's bounded repeat
+    movement at the same pause point restores the light.
+  explanation: The Book establishes the visible beam edge, tests only Nessa's movement,
+    and confirms the change at the same fixed point.
+- transition_id: book10-nessa-interview-choice-remains-open
+  subject: Nessa
+  attribute: career decision
+  before: Nessa is considering a job interview but has not decided whether she would
+    take a role or move; she chooses what to share, and Inez does not press for a
+    decision.
+  after: Nessa may attend to hear more, but has not decided whether to take a role
+    or move.
+  explanation: Nessa chooses to share only that she may hear the offer; the decision
+    and any later move remain hers.
+- transition_id: book10-inez-accepts-limited-disclosure
+  subject: Inez Vale
+  attribute: response to another person's private intention
+  before: Inez asks Nessa directly whether she is considering a job move and lets
+    Nessa choose how much to share; Inez leaves the decision with Nessa rather than
+    inferring or steering it.
+  after: Inez accepts Nessa's limited answer without advice or a renewed request for
+    follow-up.
+  explanation: At the landing, Inez accepts what Nessa chooses to say and leaves the
+    rest undecided.
+- transition_id: book10-inez-nessa-bounded-interview-conversation
+  subject: Inez Vale and Nessa
+  attribute: shared plan
+  before: Inez tells Nessa she looks forward to seeing her whether or not she stays.
+    Nessa reciprocates; they choose one dinner after the next reading, with no standing
+    arrangement or promise about the future.
+  after: The Book 9 dinner remains a single choice, and in Book 10 Inez and Nessa
+    share one bounded conversation about Nessa's interview. Nessa chooses what to
+    share; no standing arrangement or obligation follows.
+  explanation: The earlier dinner did not make a standing promise; the new conversation
+    shows Inez can support Nessa's uncertainty while leaving the decision hers.
+resolved_commitment_ids: []
+source_book_expression:
+  book_number: 10
+  book_id: book_01
+  revision: 7
+  expression_id: book_01:accepted_v007
+  acceptance_id: book_acceptance_3758bf51c4de859eb32ae09037f23d0c
+  content_hash: sha256:2130f60c2eabf3f4132f7ee81fe9664a859248a7342db02c927fcd7a7fd61935
+  source_receipt_id: book-expression-source-ead639cd5aeedc5a71c099a7558eb429

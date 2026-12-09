@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "book10-p6-continuation",
+  "chapter_index": 4,
+  "scene_id": "scene_04_01",
+  "command_id": "book10-ch4-scene1-v1-20261209",
+  "request_id": "scene_04_01-book10-ch4-scene1-v1-20261209:b4d7ea5d794611e8",
+  "request_sha256": "b4d7ea5d794611e84cc8c22a1d4240979fc079a7ebe2be22f90fa6910b81b839",
+  "outline_sha256": "sha256:b7be44d4d0407afc038e848e33dcb52bb0fa9002407f69b57b4990b878b94a87",
+  "chapter_sha256": "0a631586866a7fd99cadb20ee9d5ff1cabe192e16cc3c6c0265db7e94af0c776",
+  "excerpt_sha256": "a26b684ec33d30e612d776b5b6e81e949c35a5396d6bc74aad196da8128a24e6",
+  "source_excerpt": "The maintenance worker asked before stepping beneath the stairs. \"Still the same check? Only your movement, at the clear approach and the pause point?\"\n\n\"Yes,\" Nessa said. \"No notes about anyone else.\"\n\nInez stood near her own door. She had come out only after Nessa looked toward her. \"Do you want me here for this?\"\n\n\"For this check,\" Nessa said. She kept the words small enough to mean what they said.\n\nThe worker set his bag against the wall, clear of the landing. He did not reach for the fixture. Nessa went down to the lower step and waited for the light to reset. The pause gave the corridor time to become ordinary again: the muted paint, the rail cold beneath her palm, the square of floor where the stair beam cut across the sensor's view.\n\nAt the clear approach she walked at her usual pace and stopped. The light stayed on above her. Its reflection ran along the rail without flickering. She returned to the lower step, waited for the sensor to reset, then climbed again.\n\nAt the grout line beside the rail bracket, she stopped. Her hand rested where it had the other evening. She did not turn toward the lens or wave. The light held for a few breaths and then faded. The landing fell dim before she moved.\n\nThe worker stayed where he was. He looked up from the point where Nessa stood, not from the open side of the hall. The stair beam made a narrow bar across the smoked cover. Nessa could see its edge as clearly as the line of grout beneath her shoe. The previous adjustment had shifted the sensor toward the landing, but the beam still crossed the lens from this fixed point.\n\n\"There,\" she said. \"The approach works. Here, it still loses me.\"\n\nThe worker nodded. \"The first angle change helped the open side. It did not clear this part of the view. The beam may be clipping the sensor at the exact place where the light times out.\"\n\n\"May be?\"\n\n\"I can see the obstruction. I cannot say the adjustment worked until we check the result.\" He kept his hands down. \"Would you like me to make one more small change?\"\n\nNessa watched the light stay dark. The question had become narrower and sharper. It was not whether someone had passed through the building, or whether a neighbor had done something. The same two positions had produced different results under the same fixture. They had no reason to widen the check.",
+  "request_file": "book10-ch4-scene1-v1-20261209.request.json",
+  "response_file": "book10-ch4-scene1-v1-20261209.response.json",
+  "candidate_file": "book10-ch4-scene1-v1-20261209.candidate.yaml",
+  "response_sha256": "ce98dbe0c132bdfdca3f0ffb619161cdf223e2f940e1e180b52240cc7ed771a7",
+  "candidate_sha256": "a8a4da5312b75106a4ba2c2035cb54fd9c9a459ed4e5d6fd7157e7bd44a8011b",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:3a44e86fc2a19944825a303e8b654c7e511670a0b0f9769d74781518333d77b3",
+  "accepted_revision": 1
+}

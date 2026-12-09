@@ -1,0 +1,56 @@
+candidate_id: rooms-in-common-book-7-quiet-basin-v1
+book_number: 7
+summary: Book 7 turns the Book 6 open-invitation rule into a fresh, one-day inspection.
+  Physical evidence identifies a seep in the rain garden, while the earlier interval,
+  resident identity, and future access stay unresolved.
+transitions:
+- transition_id: book7-rain-garden-seep-identified
+  subject: courtyard rain garden
+  attribute: observed water-loss cause
+  before: null
+  after: A measured refill and paper-wick test identify a fracture beneath the overflow
+    as the observed seep into the gravel, without explaining earlier interval use.
+  explanation: Inez and Nessa follow a measured physical path during the permitted
+    inspection. The Book resolves the local seep mystery through visible evidence
+    while leaving the earlier interval distinct.
+- transition_id: book7-fresh-inspection-permission-ends
+  subject: anonymous resident offer
+  attribute: interval choice
+  before: one-week offer ended Sunday; the resident declined the next interval and
+    left a later invitation open
+  after: A fresh one-day inspection offer is made separately and ends when inspection
+    is complete; no next interval, repair, or later access is offered.
+  explanation: Nessa asks again instead of treating the earlier open invitation as
+    permission. The inspection ends within the fresh offer, and the resident remains
+    unnamed.
+- transition_id: book7-ren-date-check-is-sufficient
+  subject: Ren witness role
+  attribute: verification limit
+  before: Ren confirms one posted date when asked; no further check is needed, and
+    any later change needs its own evidence
+  after: Ren confirms only the one requested posted date; no continuing verification
+    follows, and any later change still needs its own evidence.
+  explanation: The physical finding lets the Book reach a useful conclusion without
+    turning Ren's bounded date check into recurring garden labor.
+- transition_id: book7-physical-record-needs-no-resident-name
+  subject: public count
+  attribute: necessary evidence
+  before: the dates establish which interval was covered; the resident's name and
+    reason are not needed
+  after: For this public notice, the fracture and measured seep explain the local
+    water loss; the resident's name and reason are not needed, and earlier interval
+    use remains unproven.
+  explanation: The physical route answers the local garden question without exposing
+    the person or claiming what happened during the earlier interval.
+source_refs:
+- artifact_id: book-7-direction
+  revision: 1
+resolved_commitment_ids: []
+source_book_expression:
+  book_number: 7
+  book_id: book_01
+  revision: 2
+  expression_id: book_01:accepted_v002
+  acceptance_id: book_acceptance_73eaded22d2e60b38930daf27a5f5c42
+  content_hash: sha256:4f0b4ff3c46ee2ec24c6acb070d6a4809e4165a07b6c609672ecb927384677da
+  source_receipt_id: book-expression-source-07a77450cc2eae0b855789d785fb5a1b

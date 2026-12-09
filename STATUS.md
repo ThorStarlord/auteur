@@ -1,4 +1,18 @@
-**Last reconciled:** 2026-12-09 (M0 integrated base remains `005e8edc13`; issue #673 P1 native execution is closed; PR #703 is open/draft. P7 has one disposable Story Vision through 21 of 25 accepted Chapters, 55 accepted Scene Realizations, and fresh accepted Book Expression v025 with a clean local Markdown export. Book reconciliation, formal completion acceptance, and publication remain outstanding; C1-C12/M6 are not jointly reconciled. Next: continue through Chapter 22.)
+**Last reconciled:** 2026-12-09 (M0 main baseline remains `005e8edc132a70408d1cb81759a9ca1e3c50072a`; issue #673 P1 is closed at its bounded evidence ceiling; PR #703 remains open/draft. Its disposable P7 Mystery Book reached accepted Book v030, completion, and local HTML/EPUB export. P6/C9 Book 10 now has accepted Chapter/Book outcomes, exact Book reconciliation, completion, and a revised Series outcome; the fresh Book 11 Map includes that outcome. Commit `7984d5c8` contains focused Identity/Structure repairs, with 92 focused tests passed. C1-C12/M6 are not jointly reconciled. Next: execute a live agent-first Story Vision-to-Architecture browser journey for P7/C1/C11, including a natural-language revision and fresh reopen.)
+
+## 2026-12-09 P6 Book 10 Series continuation and compiler repairs
+
+**Integrated use:** On disposable *The Dark Landing*, five Chapters and nine Scenes were explicitly accepted through Chapter, Scene, and Expression owners. The Book owner reconciled all accepted Chapters with an exact match and zero residuals, accepted `book_01:accepted_v007`, and recorded completion. Local HTML and EPUB exports were produced from the accepted Book; separate-process status recovered accepted revision 7 and publication.
+
+**Series continuity:** The accepted Book source was imported into the copied *Rooms in Common* Series using the Series source-import owner. The Series owner accepted and then revised the Book 10 outcome, including a bounded Nessa/Inez conversation that changes the significance of their earlier one-time dinner without creating a standing obligation. Four transition IDs are retained; no Series commitment was resolved. Book 10 Map/Focus used accepted Books 1-9 history, and a fresh Book 11 Map consumed the accepted Book 10 outcome. Book 11 Focus was not requested because the owner requires explicit Book 11 intent.
+
+**Repairs and verification:** Commit `7984d5c8` preserves a single explicit protagonist arc through Identity compilation and keeps Structure runway guidance genre-neutral, with safe variation distinct from compression. The focused Identity/Structure/Genre slice collected and passed 92 tests; changed-file Ruff and `git diff --check` passed. Pytest exited 0; Windows printed a post-exit `pytest-current` cleanup `PermissionError`. This is focused L1 evidence, not L3 or release qualification.
+
+The byte-verified evidence in [P6 Book 10 continuation](docs/qualification-evidence/p6-book10-continuation-20261209/journey.json) retains the 285-file Book project, 122-file Series state, source-copy manifest, and 35 CLI/API receipts. A PowerShell input transport damaged an interim candidate; it was corrected through the Series owner revision, and the accepted Book prose was not changed. This advances P6 and C7/C9 evidence on PR #703; it does not establish M5 or joint C1-C12/M6. The broader P7 Book completion/export journey and issue #673 P1 execution remain separate evidence.
+
+**Next:** Use a fresh disposable canvas to complete the selected agent-first contract: one Story Vision, actual host-agent request/response, readable connected Architecture, natural-language revision with affected/unaffected graph checks, and fresh reopen without canonical mutation. Existing prepared/static-candidate tests are component evidence only.
+
+
 
 ## 2026-12-09 P7 Chapter 21 Book continuation
 

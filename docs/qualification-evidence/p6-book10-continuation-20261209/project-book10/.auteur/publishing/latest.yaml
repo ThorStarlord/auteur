@@ -1,0 +1,22 @@
+run_type: publishing_run
+snapshot_id: pub_10272b3eaa713332
+source_book:
+  book_expression_id: book_01:accepted_v007
+  revision: 7
+  content_hash: sha256:2130f60c2eabf3f4132f7ee81fe9664a859248a7342db02c927fcd7a7fd61935
+title: The Dark Landing
+author: Unknown Author
+formats:
+- html
+- epub
+renderers:
+- format: html
+  version: 1
+  output_path: C:\Users\Admin\AppData\Local\Temp\auteur-p6-book10-continuation-20261209-96fdde995d234804b0bb51e4c344386a\book10-project\export\book.html
+  output_hash: sha256:c40d4805bab0a8b8ed95dc1d28e1780070b328b4ee21d334a07c22d855ffb22b
+- format: epub
+  version: 1
+  output_path: C:\Users\Admin\AppData\Local\Temp\auteur-p6-book10-continuation-20261209-96fdde995d234804b0bb51e4c344386a\book10-project\export\book.epub
+  output_hash: sha256:d3da870e65eb55645aeeaaee25a757fb0de79c24b5086b78148a3642c0de24dc
+  chapter_count: 5
+created_at: '2026-12-09T22:24:20.895194+00:00'

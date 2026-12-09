@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "book10-p6-continuation",
+  "chapter_index": 3,
+  "scene_id": "scene_03_02",
+  "command_id": "book10-ch3-scene2-v1-20261209",
+  "request_id": "scene_03_02-book10-ch3-scene2-v1-20261209:d71405ea797fc1e7",
+  "request_sha256": "d71405ea797fc1e790c30ee4355e37a5ffbc401c907c09f2b7e089d5a426f269",
+  "outline_sha256": "sha256:1ba25c0b6f967e0077f55d244970cc7dd76c7d417d22ba4f025b8cf96cd4332b",
+  "chapter_sha256": "23967bc4a2baa25363e4ed92ea812050013184181d1e4078a3a754b99abadb34",
+  "excerpt_sha256": "d80f208fb6be58d1d894f6d2c1f261556cae606e1080d9258d3af21c59ef094a",
+  "source_excerpt": "At the entrance below, a door closed. Nessa heard the maintenance worker's tools shift as he moved toward the exit. She called down before he had gone outside.\n\n\"Could I ask for one more check? Just the fixture, with my movement.\"\n\nThe worker came back up a few steps and waited for her to explain. Nessa described the position and the brief hold after the adjustment. She did not turn her uncertainty into a claim that the light had failed again. She had seen it remain bright; she had not established what the sensor had detected.\n\n\"I can come back for one confirmation,\" he said. \"Same two places, and only the fixture. No need to track anyone else.\"\n\nNessa nodded. \"One visit. If it still is not clear, we can stop and decide what is actually needed.\"\n\nInez opened her door while they were speaking. She did not step between Nessa and the worker or explain what the result ought to mean. Nessa looked toward her.\n\n\"Would you stay for this check? Just that one?\"\n\n\"Yes,\" Inez said. \"If you want me there for this one.\"\n\nThe worker said he would return once. He did not promise a repair beyond the angle already changed. The next check would use Nessa's movement, and the light would be the only thing they observed. Inez did not take on a task for another day or ask Nessa to make a plan about the interview while they waited.\n\nInez stood beside Nessa, not between her and the worker. The request stayed small: one fixture, one resident offering her own movement, one pass, no notes. If the check remained unclear, they would not widen it. They could decide then what the evidence justified asking for next.\n\nNessa was grateful the request could stay as small as the evidence. The landing still went dark after a while. That was what lights did when no one moved. The question was whether it would stay on when she stopped at the one place where it used to miss her.\n\nShe let the worker go without following him down. Inez returned to her apartment after Nessa said she was all right. Neither of them set another meeting. Nessa had asked for one check, and one was enough to ask for.\n\nOn the landing, she found the grout line again with the toe of her shoe. The red point above the door was small and steady. The sensor had been turned a little toward the open floor. Nessa could not see the adjustment working. She could only wait for the next test and decide what that single result would allow her to say.",
+  "request_file": "book10-ch3-scene2-v1-20261209.request.json",
+  "response_file": "book10-ch3-scene2-v1-20261209.response.json",
+  "candidate_file": "book10-ch3-scene2-v1-20261209.candidate.yaml",
+  "response_sha256": "69bb9dafe561b4bb70437c2e1005b0ae9c84365f8d9891a705eb335844b21b96",
+  "candidate_sha256": "b0256f01e321d066e94a14634eb9ccb391f134a3cf6ec62f02e191f795cca253",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:50b2538c01e02f482586caa2022eee3cc9c965f402118acfe5f43463cf3c4cd2",
+  "accepted_revision": 1
+}

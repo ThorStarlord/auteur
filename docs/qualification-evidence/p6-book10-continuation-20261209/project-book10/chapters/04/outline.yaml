@@ -1,0 +1,82 @@
+scope: chapter
+chapter_index: 4
+chapter_summary: Nessa repeats the fixture check with the unnamed maintenance worker
+  and Inez. The first angle adjustment still misses the fixed point; the stair beam
+  visibly cuts across the sensor lens there, so Nessa requests one small correction
+  and keeps the final result open for a single retest.
+scenes:
+- scene_id: bounded-check-reveals-beam
+  pov_character: Nessa Flores
+  location: Ground-floor landing
+  summary: The worker returns once for the agreed fixture-only check. Using only Nessa's
+    movement at the clear approach and fixed pause point, they reproduce the failure
+    and see the stair beam cross the sensor lens from the point where the light goes
+    dark.
+  key_events:
+  - The worker asks before testing and uses only Nessa movement.
+  - The light remains on at the clear approach and expires when Nessa pauses at the
+    fixed point.
+  - From the fixed point, Nessa and the worker can see the stair beam crossing the
+    sensor lens.
+  - The repeated failure shows that the first small angle change did not confirm reliable
+    coverage.
+  - No resident identity, schedule, or movement is observed or recorded.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: concern sharpened by a repeatable physical result
+- scene_id: small-correction
+  pov_character: Nessa Flores
+  location: Ground-floor landing
+  summary: Nessa asks the worker to make one further slight sensor-angle correction
+    that addresses the visible beam obstruction while leaving the timer and wiring
+    alone. Inez supports only this fixture check; the adjustment remains unproven
+    until the final bounded retest.
+  key_events:
+  - The worker explains that the beam edge obstructs part of the sensor view at the
+    fixed point.
+  - Nessa requests one small angle correction without widening the check to other
+    residents or schedules.
+  - The worker adjusts only the sensor head and does not claim the repair has succeeded.
+  - Nessa asks to complete one final test using only her movement after the fixture
+    resets.
+  - Inez supports this check only and leaves Nessa's interview decision open.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: careful resolve under unresolved stakes
+arc_pushes:
+- Nessa uses a repeated physical observation to guide one bounded fixture correction
+  without expanding the inquiry.
+contract_compliance:
+- rule: Resident-controlled, current-only permission.
+  how_honored: The worker uses only Nessa's movement during one requested fixture
+    check.
+- rule: Keep the interview separate from the physical mystery.
+  how_honored: No one uses Nessa's interview or private routine to explain the light.
+- rule: Do not create a recurring duty or relationship contract.
+  how_honored: Inez supports this check only; any later contact remains unpromised.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- A resident secretly switching off the light without a clue chain.
+- Using Nessa's interview or private routine as the mystery to be solved.
+- Turning a mutually chosen interaction into a recurring duty or implied romance contract.
+- Reusing a water, laundry-count, or document-version discrepancy as the central puzzle.
+estimated_chapter_tension: 7
+thematic_reinforcement: The visible obstruction narrows the explanation to the shared
+  fixture while private lives remain outside the proof.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: book10-chapter4-plan-v1-20261209
+  request_id: chapter-04-plan-book10-chapter4-plan-v1-20261209:2d5dd7c85b33a972
+  request_sha256: 2d5dd7c85b33a97291f071294d9c7c20c3a95939a231b29facde09216266bd8d
+  source_fingerprint: 36a43616563b9e4740b4709212411b3dfc1eed1478723deee97b4d6575a44c14
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md

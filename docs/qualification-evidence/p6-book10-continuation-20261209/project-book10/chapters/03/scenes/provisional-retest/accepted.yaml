@@ -1,0 +1,40 @@
+candidate_id: provisional-retest:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: provisional-retest
+  revision: 1
+  content_hash: sha256:32180771da82ae6fa856d5744b57eefbe0ef0b57e42303689a19fc4be44caf27
+  path: chapters\03\scenes\provisional-retest.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:1f033b42200fbf2a8f6722dd7c7869fe379cae73a7bfb0a6771d435e57e7a031
+expression_constraints:
+  pov: Nessa Flores
+  tense: past
+  narrative_distance: third_person_limited
+  voice_id: null
+  target_effect: Careful physical mystery; preserve uncertainty until the bounded
+    confirmation is performed.
+  content_boundaries: []
+content_hash: sha256:9f0b6ad2564aa20f9838f61978777b6d759490bc5df9d8c14013b28c7a3a617e
+generated_at: '2026-12-09T21:40:05.152405+00:00'
+accepted_at: '2026-12-09T21:40:05.696321+00:00'
+accepted_by: author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

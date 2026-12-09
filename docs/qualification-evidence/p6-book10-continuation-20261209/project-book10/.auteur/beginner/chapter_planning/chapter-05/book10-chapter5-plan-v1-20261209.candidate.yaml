@@ -1,0 +1,113 @@
+scope: chapter
+chapter_index: 5
+chapter_summary: After the sensor resets, Nessa conducts one bounded retest using
+  only her own movement. The light now responds at the fixed pause point, supporting
+  the visible beam obstruction as the cause; afterward she chooses what to share about
+  her interview without resolving the job or move.
+scenes:
+- scene_id: retest-at-the-pause
+  pov_character: Nessa Flores
+  location: Ground-floor landing
+  summary: Nessa waits for the fixture to reset, then makes the same limited pass
+    from the lower step to the fixed pause point. This time the light responds to
+    her movement there and remains on through the interval that had ended in darkness,
+    supporting the sensor blind-zone explanation without tracking other residents.
+  key_events:
+  - The final check uses only Nessa movement from the lower step to the fixed point.
+  - The light responds at the fixed point and remains on beyond the prior failure
+    interval.
+  - The earlier visible beam obstruction and the changed sensor angle fit the before-and-after
+    result.
+  - Nessa and Inez state that the test supports a fixture explanation but says nothing
+    about residents.
+  - No resident identity, schedule, or movement is observed or recorded.
+  character_state_changes: []
+  arc_advancements:
+  - character: Nessa Flores
+    milestone_touched: Nessa uses a repeatable fixture test to separate the sensor's
+      blind zone from guesses about residents.
+    delta_pct: 0
+  - character: Inez Vale
+    milestone_touched: Inez helps state what the existing evidence does and does not
+      establish.
+    delta_pct: 0
+  estimated_tension: 3
+  emotional_tone: recognition with careful relief
+- scene_id: what-she-shares
+  pov_character: Nessa Flores
+  location: Ground-floor landing beside Inez's doorway
+  summary: After the test ends, Inez asks directly whether Nessa wants to say anything
+    about the interview. Nessa chooses to share that she may attend to learn more,
+    while leaving the job and any move undecided; Inez accepts that limit without
+    creating another task or promise.
+  key_events:
+  - Inez asks directly about the interview without pressing for an answer.
+  - Nessa chooses to share that she may attend the interview but has not decided whether
+    she wants the role or a move.
+  - Inez accepts the partial answer and does not offer to monitor or decide for Nessa.
+  - Their support for the fixture check ends with this instance.
+  character_state_changes:
+  - character: Nessa Flores
+    field: shared_interview_disclosure
+    before: Nessa has not decided whether to attend the interview or what to share
+      about it.
+    after: Nessa says she may attend to learn more but has not decided whether she
+      wants the role or a move.
+  arc_advancements:
+  - character: Nessa Flores
+    milestone_touched: Nessa chooses what to share about the interview without resolving
+      what she will do.
+    delta_pct: 0
+  - character: Inez Vale
+    milestone_touched: Inez accepts Nessa's scope of disclosure and does not create
+      a standing obligation.
+    delta_pct: 0
+  estimated_tension: 2
+  emotional_tone: open choice without pressure
+arc_pushes:
+- The same limited test resolves the fixture question while preserving the boundary
+  between evidence and assumptions about residents.
+- Nessa chooses a small disclosure about work without turning it into a decision or
+  a relationship obligation.
+contract_compliance:
+- rule: Resident-controlled, current-only permission.
+  how_honored: The retest uses only Nessa's movement and ends after the single requested
+    check.
+- rule: No resident tracking or unsupported accusation.
+  how_honored: The test observes the light and sensor only; no other resident is identified
+    or discussed as a cause.
+- rule: Keep Nessa's interview separate from the physical mystery.
+  how_honored: The interview is discussed only after the fixture test has ended, and
+    it does not explain the light.
+- rule: Preserve Nessa's authority over what she shares and decides.
+  how_honored: Nessa offers only that she may attend the interview; the role and any
+    move remain undecided.
+- rule: Do not create a recurring duty or relationship contract.
+  how_honored: Inez's support ends with the one check and she makes no future promise.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- A resident secretly switching off the light without a clue chain.
+- Using Nessa's interview or private routine as the mystery to be solved.
+- Turning a mutually chosen interaction into a recurring duty or implied romance contract.
+- Reusing a water, laundry-count, or document-version discrepancy as the central puzzle.
+- Accusing a resident of switching off the light without repeatable evidence.
+estimated_chapter_tension: 3
+thematic_reinforcement: A fair explanation for a shared fixture emerges from a bounded
+  before-and-after test, while Nessa keeps her private decision hers.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: book10-chapter5-plan-v1-20261209
+  request_id: chapter-05-plan-book10-chapter5-plan-v1-20261209:6d6d249df67fb914
+  request_sha256: 6d6d249df67fb914b01e1edd56525d47c7b1a002650daf018d9a272502a2d978
+  source_fingerprint: fa580cec7b599b43b18d87181c72c9cd2bc4d4ec44f02a4e3bf727334587e9c2
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md

@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "book10-p6-continuation",
+  "chapter_index": 4,
+  "scene_id": "scene_04_02",
+  "command_id": "book10-ch4-scene2-v1-20261209",
+  "request_id": "scene_04_02-book10-ch4-scene2-v1-20261209:20bd358cdb6d93c3",
+  "request_sha256": "20bd358cdb6d93c3634715f0f4f8d3389e3dc66ec0a63133c8dbe9334473fa2e",
+  "outline_sha256": "sha256:b7be44d4d0407afc038e848e33dcb52bb0fa9002407f69b57b4990b878b94a87",
+  "chapter_sha256": "0a631586866a7fd99cadb20ee9d5ff1cabe192e16cc3c6c0265db7e94af0c776",
+  "excerpt_sha256": "299e64c2a85dfb7cf0871f50684de7fbf0192df50c7d9a19a01890400baaea61",
+  "source_excerpt": "\"One small angle correction,\" she said. \"Leave the timer and the wiring alone.\"\n\nThe worker waited until she stepped aside, then raised his hand to the sensor head. He moved it only a little, enough to shift the hard edge of the stair beam across the cover. From the floor, Nessa could not tell whether the new angle gave the sensor a clear view of the pause point. The lens looked almost the same. Almost was not a test.\n\nHe lowered his hand and stepped back. \"That is the correction. I have not proved it.\"\n\nNessa nodded. She did not want the difference between an adjustment and a repair to disappear inside a confident sentence. The last time, a small change had seemed promising while the light remained on. Only the bounded check had shown what the first look could not.\n\n\"After it resets, I want one final retest,\" she said. \"My movement, the same two points, and then we stop and decide what the result supports.\"\n\n\"Understood,\" he said. He did not suggest looking at other doors or asking who used the landing. The fixture was the only thing they had come to examine.\n\nInez glanced at Nessa. \"I can stay for that one if you want.\"\n\n\"Yes. For the retest only.\"\n\nThe worker packed his tools and left by the stairs. No one asked him to record a name or a time. The light came back on as he reached the lower floor, then stayed steady above the empty landing. It told Nessa that the fixture had power. It did not tell her what the sensor would notice when she stopped again.\n\nInez waited until Nessa turned toward her. Nessa gave a small nod, and Inez went inside. Her door closed without a question about the interview or a promise that they would talk later. This check had not made one decision stand in for another.\n\nNessa looked up at the sensor. The beam still met the lens, though at a different angle. From where she stood, she could not see the boundary of its view. The adjustment had changed something she could describe. Whether it changed what happened at the pause point would have to wait for one last pass.\n\nShe kept her hand on the rail and let the fixture reset. The next movement would be hers alone to offer. The result was still ahead of her.\n",
+  "request_file": "book10-ch4-scene2-v1-20261209.request.json",
+  "response_file": "book10-ch4-scene2-v1-20261209.response.json",
+  "candidate_file": "book10-ch4-scene2-v1-20261209.candidate.yaml",
+  "response_sha256": "342dccdabf93f8fa22ae436e14ee434b3490bcbd3230c919f6b7064355e39c21",
+  "candidate_sha256": "600a714b2f1d69ce6a8c15c3f099a8264791bf8eaacb3e76fb93513c682fa7af",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:a9af1991468478207837fe0905eb369016a4e1152a1686749df5c90ce2f82c89",
+  "accepted_revision": 1
+}

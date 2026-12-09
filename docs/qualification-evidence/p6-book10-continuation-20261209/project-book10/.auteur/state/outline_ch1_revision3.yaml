@@ -1,0 +1,43 @@
+scope: chapter
+chapter_index: 1
+chapter_summary: Nessa sees the landing light fail at one fixed pause point. With
+  Inez's current permission, they repeat only Nessa's movement and agree to request
+  a limited fixture check, leaving both the physical cause and Nessa's interview decision
+  open.
+scenes:
+- scene_id: scene_01_01
+  pov_character: Nessa Flores
+  location: Ground-floor landing
+  summary: Nessa and Inez observe the light expire at the same fixed pause point during
+    a brief resident-approved test. They keep the inquiry about the fixture and choose
+    a limited sensor check without recording residents or schedules.
+  key_events:
+  - Nessa experiences the light timing out while she remains at the same point on
+    the landing.
+  - Inez asks before participating in a repeat; Nessa's movement is the only test
+    condition.
+  - The light fails at the same location again, but the cause is not selected.
+  - Nessa asks for a bounded fixture check; Inez accepts the limit and does not press
+    about Nessa's interview.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 3
+  emotional_tone: curiosity edged with concern
+arc_pushes:
+- Nessa converts a vague recurring inconvenience into a repeatable location-based
+  question while retaining control of what she shares.
+contract_compliance:
+- rule: Resident-controlled, current-only permission.
+  how_honored: Inez agrees to one immediate repeat; the test captures no other resident
+    or schedule.
+- rule: Do not accuse a resident or infer Nessa's career choice.
+  how_honored: The women report only the fixture's observed behavior; Nessa's interview
+    remains undecided and hers.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- A resident secretly switches off the light.
+- Surveillance or schedule-based inference.
+estimated_chapter_tension: 3
+thematic_reinforcement: A fair question becomes answerable when observation stays
+  within the permission that made it possible.
+conflict_report: null

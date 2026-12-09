@@ -1,0 +1,40 @@
+artifact_id: realization-bundle-rooms-in-common-book-6-open-interval
+bundle_id: realization-bundle-rooms-in-common-book-6-open-interval
+candidate_id: rooms-in-common-book-6-open-interval
+book_number: 6
+transitions:
+- transition_id: book6-uncovered-interval-is-not-an-offer
+  subject: public rota
+  attribute: coverage visibility
+  before: each count names its interval and the later invitation has its own date;
+    names and reasons remain private
+  after: this copy shows the ended offer, the uncovered interval, and the separate
+    later invitation; its total counts only the offered interval
+  explanation: Nessa and Inez keep each date beside its entry, and Nessa finishes
+    the count without carrying it over the open square.
+- transition_id: book6-ren-check-is-not-standing
+  subject: Ren witness role
+  attribute: verification obligation
+  before: when asked, Ren can confirm posted dates but cannot establish consent or
+    future availability
+  after: Ren confirms one posted date when asked; no further check is needed, and
+    any later change needs its own evidence
+  explanation: After the dated sequence is clear, the story says Ren need not repeat
+    the check as a standing verifier.
+- transition_id: book6-dates-suffice-without-a-name
+  subject: public count
+  attribute: necessary evidence
+  before: null
+  after: the dates establish which interval was covered; the resident's name and reason
+    are not needed
+  explanation: Inez stops treating a name as necessary once the dated entries distinguish
+    the uncovered interval from the later invitation.
+resolved_commitment_ids: []
+source_book_expression:
+  book_number: 6
+  book_id: book_01
+  revision: 2
+  expression_id: book_01:accepted_v002
+  acceptance_id: book_acceptance_8dd9571d251fa02f8280435d93ee6234
+  content_hash: sha256:032ca6688b103ffc427b3553d8bdcd77bc1508d4f8b830169daf5c8ed8a6f46e
+  source_receipt_id: book-expression-source-281384bb2ed0214a84daaf5b2d21f9cc

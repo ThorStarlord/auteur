@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "book10-ch5-draft-v2-20261209",
+  "chapter_index": 5,
+  "candidate_id": "chapter-05-book10-ch5-draft-v2-20261209",
+  "source_fingerprint": "6ab454c74474efdd3ac7005d87e49262da2a890821810e013c86b6ced2649d07",
+  "request_id": "chapter-05-book10-ch5-draft-v2-20261209:4570256911ab8d90",
+  "request_sha256": "4570256911ab8d90c9799cf9e58daec1ba15b9745487e76e494a4f10b94d06e8",
+  "artistic_goal": "Revise the existing noncanonical draft toward about 900 words (800 to 1200). Add only grounded sensory and reflective texture to the accepted two-scene plan; preserve the single fixture retest, the same-point movement evidence, resident privacy, and Nessa's open interview choice. Do not add events or change the accepted direction.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "6f8a5feff0eb492ccdc33592822709b8082b9267efbd24b5ee22dce075735c08",
+  "response_sha256": "95caefd2d36d349a6537972f6c2fd1064f51272a4b0d1e75693cc7165c6c6e01",
+  "response_file": "book10-ch5-draft-v2-20261209.response.json",
+  "provider": "host-agent/Codex/GPT-6",
+  "elapsed_seconds": null
+}

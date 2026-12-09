@@ -1,0 +1,146 @@
+id: scene_04_01
+chapter_id: chapter_04
+status: ready
+narrative_position: 1
+story_time: the agreed return visit for the fixture-only check
+temporal_relation: null
+pov_character_id: nessa_flores
+participants:
+- nessa_flores
+- inez
+- unnamed_maintenance_worker
+goal:
+  actor_id: nessa_flores
+  objective: Check whether the first sensor-angle adjustment lets the light stay on
+    at the established pause point during her own movement.
+  rationale: She wants a reliable shared fixture without observing other residents.
+opposition:
+  source_id: external
+  pressure: The light still fades at the fixed point, and the timer makes the exact
+    sensor response uncertain.
+  rationale: A visible obstruction and a timed light-out narrow the evidence but do
+    not prove the sole cause.
+turn:
+  type: discovery
+  event: The light remains on at the clear approach but expires at the fixed pause
+    point, where the stair beam visibly crosses the sensor lens.
+  impact: The obstruction is visible and the fixture remains unverified, giving Nessa
+    a bounded basis for one more adjustment.
+decision:
+  actor_id: nessa_flores
+  choice: Keep the result limited to the shared fixture, make no resident records,
+    and withhold a repair conclusion.
+  rationale: The repeated physical check supports only a fixture question.
+outcome:
+  result: partial
+  knowledge_added:
+  - After the first sensor-angle adjustment, the light remained on at the clear approach
+    but expired when Nessa paused at the fixed point.
+  - From the fixed pause point, the stair beam visibly crossed part of the sensor
+    lens.
+  knowledge_questioned: []
+  emotional_shifts:
+    nessa_flores: Concern sharpens as the failure repeats at one visible position.
+  consequences:
+  - The beam provides a specific obstruction to address.
+  - The sensor response at the fixed point is still unverified.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The worker moved the sensor head slightly toward the open landing.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The light stayed bright briefly after the adjustment at the fixed point,
+      but the timer had not completed and repair success remained unverified.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: After the adjustment, the light came on at the clear approach and remained
+      on briefly when Nessa reached the fixed pause point.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The post-adjustment observation remains inconclusive about sensor detection
+      at the fixed point because the timer interval is unknown.
+    how_known: inferred
+    degree: probable
+    source: inference
+  - what: The unnamed maintenance worker agreed to one fixture-only confirmation using
+      Nessa movement.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: Nessa asked Inez to stay for this check, and Inez agreed only to this instance.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The requested confirmation has not occurred, so the adjustment effect remains
+      unverified.
+    how_known: inferred
+    degree: certain
+    source: inference
+  emotional:
+    nessa_flores:
+      state: focused
+      intensity: moderate
+      rationale: She has a limited confirmation request without expanding the inquiry.
+exit_state:
+  knowledge:
+  - what: The worker moved the sensor head slightly toward the open landing.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The light stayed bright briefly after the adjustment at the fixed point,
+      but the timer had not completed and repair success remained unverified.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: After the adjustment, the light came on at the clear approach and remained
+      on briefly when Nessa reached the fixed pause point.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The post-adjustment observation remains inconclusive about sensor detection
+      at the fixed point because the timer interval is unknown.
+    how_known: inferred
+    degree: probable
+    source: inference
+  - what: The unnamed maintenance worker agreed to one fixture-only confirmation using
+      Nessa movement.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: Nessa asked Inez to stay for this check, and Inez agreed only to this instance.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The requested confirmation has not occurred, so the adjustment effect remains
+      unverified.
+    how_known: inferred
+    degree: certain
+    source: inference
+  - what: After the first sensor-angle adjustment, the light remained on at the clear
+      approach but expired when Nessa paused at the fixed point.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: From the fixed pause point, the stair beam visibly crossed part of the sensor
+      lens.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    nessa_flores:
+      state: concerned
+      intensity: moderate
+      rationale: The same point fails again, and the beam visibly interrupts the lens.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: Only Nessa offers movement. The worker and Nessa inspect the shared fixture;
+  no resident identity, schedule, or movement is observed or recorded. The beam is
+  visible, but its causal role is not proven.
+tags:
+- bounded-check
+- visible-obstruction

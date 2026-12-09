@@ -1,0 +1,54 @@
+artifact_id: chapter_04:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_04
+  revision: 1
+  content_hash: sha256:b7be44d4d0407afc038e848e33dcb52bb0fa9002407f69b57b4990b878b94a87
+source_chapter_prose:
+  path: chapters/04/final.md
+  exists: true
+  content_hash: sha256:0a631586866a7fd99cadb20ee9d5ff1cabe192e16cc3c6c0265db7e94af0c776
+  title: '# The Blind Edge'
+source_scenes:
+- scene_id: bounded-check-reveals-beam
+  expression_candidate_id: bounded-check-reveals-beam:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:a26b684ec33d30e612d776b5b6e81e949c35a5396d6bc74aad196da8128a24e6
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:3a44e86fc2a19944825a303e8b654c7e511670a0b0f9769d74781518333d77b3
+  freshness: fresh
+  review_state: none
+- scene_id: small-correction
+  expression_candidate_id: small-correction:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:299e64c2a85dfb7cf0871f50684de7fbf0192df50c7d9a19a01890400baaea61
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:a9af1991468478207837fe0905eb369016a4e1152a1686749df5c90ce2f82c89
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- bounded-check-reveals-beam
+- small-correction
+section_map:
+- section_id: chapter_04:title
+  kind: chapter_title
+- section_id: bounded-check-reveals-beam
+  kind: scene
+  expression_revision: 1
+- section_id: small-correction
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:9e3baba9eb718fecd7a8cbaf6b35d2e1a3d17734faee213c23ea66e2924b3cd3
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-09T21:58:47.107400+00:00'
+accepted_by: author

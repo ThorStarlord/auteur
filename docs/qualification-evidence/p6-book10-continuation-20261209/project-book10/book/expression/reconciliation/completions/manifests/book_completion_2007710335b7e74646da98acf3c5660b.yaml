@@ -1,0 +1,11 @@
+artifact_type: book_completion_transaction_manifest
+completion_id: book_completion_2007710335b7e74646da98acf3c5660b
+source_acceptance_id: book_acceptance_3758bf51c4de859eb32ae09037f23d0c
+staged_artifacts:
+- completion_record.yaml
+targets:
+  completion_record: C:\Users\Admin\AppData\Local\Temp\auteur-p6-book10-continuation-20261209-96fdde995d234804b0bb51e4c344386a\book10-project\book\expression\reconciliation\completions\book_completion_2007710335b7e74646da98acf3c5660b.yaml
+  manifest: C:\Users\Admin\AppData\Local\Temp\auteur-p6-book10-continuation-20261209-96fdde995d234804b0bb51e4c344386a\book10-project\book\expression\reconciliation\completions\manifests\book_completion_2007710335b7e74646da98acf3c5660b.yaml
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

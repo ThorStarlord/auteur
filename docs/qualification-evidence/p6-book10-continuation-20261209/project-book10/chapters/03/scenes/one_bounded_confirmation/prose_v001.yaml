@@ -1,0 +1,40 @@
+candidate_id: one_bounded_confirmation:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: one_bounded_confirmation
+  revision: 1
+  content_hash: sha256:50b2538c01e02f482586caa2022eee3cc9c965f402118acfe5f43463cf3c4cd2
+  path: chapters\03\scenes\one_bounded_confirmation.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:1f033b42200fbf2a8f6722dd7c7869fe379cae73a7bfb0a6771d435e57e7a031
+expression_constraints:
+  pov: Nessa Flores
+  tense: past
+  narrative_distance: third_person_limited
+  voice_id: null
+  target_effect: Careful physical mystery; preserve uncertainty until the bounded
+    confirmation is performed.
+  content_boundaries: []
+content_hash: sha256:d80f208fb6be58d1d894f6d2c1f261556cae606e1080d9258d3af21c59ef094a
+generated_at: '2026-12-09T21:40:06.008190+00:00'
+accepted_at: '2026-12-09T21:40:06.580598+00:00'
+accepted_by: author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

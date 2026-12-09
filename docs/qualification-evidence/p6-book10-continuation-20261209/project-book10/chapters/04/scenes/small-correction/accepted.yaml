@@ -1,0 +1,41 @@
+candidate_id: small-correction:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: small-correction
+  revision: 1
+  content_hash: sha256:a9af1991468478207837fe0905eb369016a4e1152a1686749df5c90ce2f82c89
+  path: chapters\04\scenes\small-correction.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:9ca1aed405b5daba987f521fdb5efb7ca23bb6684ecec21a5099ff89868fd6f8
+expression_constraints:
+  pov: third-person limited
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries:
+  - Preserve the accepted Chapter prose verbatim.
+  - Do not add or remove source text.
+content_hash: sha256:299e64c2a85dfb7cf0871f50684de7fbf0192df50c7d9a19a01890400baaea61
+generated_at: '2026-12-09T21:58:18.767338+00:00'
+accepted_at: '2026-12-09T21:58:19.522314+00:00'
+accepted_by: author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

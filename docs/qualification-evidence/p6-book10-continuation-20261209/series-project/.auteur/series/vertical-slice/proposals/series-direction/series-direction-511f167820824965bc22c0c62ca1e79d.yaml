@@ -1,0 +1,26 @@
+proposal_id: series-direction-511f167820824965bc22c0c62ca1e79d
+revision: 1
+direction:
+  series_id: rooms-in-common
+  title: Rooms in Common
+  series_type: ongoing
+  promise: Each book follows a fair, bounded mystery in a shared building whose answer
+    changes how neighbors make room for care.
+  pressure: Access given for care remains bounded by the named person, purpose, and
+    interval; an end date does not renew itself.
+  open_question: How can shared practices preserve affected residents' choices and
+    keep private details out of public display?
+  commitments:
+  - commitment_id: fair_local_mystery
+    statement: Every Book resolves its central local mystery through evidence available
+      in the story, without making consensual care a villainous act.
+    scope: series
+  - commitment_id: permission_current_only
+    statement: Access given for care remains bounded by the named person, purpose,
+      and interval; an end date does not renew itself.
+    scope: series
+  - commitment_id: resident_controlled_practice
+    statement: Shared practices preserve the affected resident's choice and keep private
+      details out of public display.
+    scope: series
+source_refs: []

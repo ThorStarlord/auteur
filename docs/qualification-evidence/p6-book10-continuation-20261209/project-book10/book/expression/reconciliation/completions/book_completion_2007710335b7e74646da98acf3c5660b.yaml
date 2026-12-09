@@ -1,0 +1,51 @@
+artifact_type: book_reconciliation_completion
+completion_id: book_completion_2007710335b7e74646da98acf3c5660b
+authority: derived
+lifecycle: completed
+canonical: false
+source_inspection_id: inspection_20261209221656336259
+source_plan_id: book_application_set_d34bad3c2608a042
+source_publication_id: book_publication_d34bad3c2608a042
+source_recomposition_id: book_recomposition_book_publication_d34bad3c2608a042
+source_comparison_id: book_comparison_50806595627eb59ebb2cc73011784436
+source_acceptance_id: book_acceptance_3758bf51c4de859eb32ae09037f23d0c
+accepted_book:
+  expression_id: book_01:accepted_v007
+  revision: 7
+  content_hash: sha256:2130f60c2eabf3f4132f7ee81fe9664a859248a7342db02c927fcd7a7fd61935
+  pointer_id: accepted_book_pointer_d67f14fec58b5824
+chapter_reconciliations:
+- chapter_id: chapter_01
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_02
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_03
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_04
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+- chapter_id: chapter_05
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+book_owned_resolutions: []
+external_manuscript:
+  path: C:\Users\Admin\AppData\Local\Temp\auteur-p6-book10-continuation-20261209-96fdde995d234804b0bb51e4c344386a\book10-project\book10-marked-manuscript.md
+  content_hash: sha256:2130f60c2eabf3f4132f7ee81fe9664a859248a7342db02c927fcd7a7fd61935
+verification:
+  exact_match: true
+  residual_counts:
+    exact_match: 7
+    book_owned_residual: 0
+    chapter_owned_residual: 0
+    structural_residual: 0
+    marker_residual: 0
+    unresolved_residual: 0
+completed_at: '2026-12-09T22:16:59.845219+00:00'
+reason: Completed the no-change reconciliation after exact manuscript comparison and
+  Book acceptance.
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

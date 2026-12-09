@@ -1,0 +1,9 @@
+{
+  "status": "awaiting_host_agent",
+  "command_id": "book10-chapter1-initial-20261209",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-book10-chapter1-initial-20261209",
+  "source_fingerprint": "7a91884cf082e92fcd3e58c2cccf582f9d1ca9be5fb25f35cd3943f5a1fca8a4",
+  "request_id": "chapter-01-book10-chapter1-initial-20261209:a124ec6fce1b45a4",
+  "request_sha256": "a124ec6fce1b45a4eff471ed76dffe67999927b273d40dae593ad0c83e94d930"
+}

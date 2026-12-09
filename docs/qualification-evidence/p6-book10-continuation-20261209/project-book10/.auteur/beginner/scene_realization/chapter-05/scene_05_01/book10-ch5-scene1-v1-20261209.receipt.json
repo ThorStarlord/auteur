@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "book10-p6-continuation",
+  "chapter_index": 5,
+  "scene_id": "scene_05_01",
+  "command_id": "book10-ch5-scene1-v1-20261209",
+  "request_id": "scene_05_01-book10-ch5-scene1-v1-20261209:14182d212545e483",
+  "request_sha256": "14182d212545e4836da34373557b29462f60b620da841281a7638daec2c778b9",
+  "outline_sha256": "sha256:f0ff499df893b27972f0f0026ecfe624707ca60246271c1dd910ac4fa7f785ce",
+  "chapter_sha256": "6f8a5feff0eb492ccdc33592822709b8082b9267efbd24b5ee22dce075735c08",
+  "excerpt_sha256": "f4a703ffcdd113416785d1bc4e9068fcf7eb2b2a7dd5235b24ca478b44633738",
+  "source_excerpt": "Nessa waited for the landing light to run its course. She left the wall switch alone. The adjustment had been small enough to escape notice from the stairs; the sensor head looked almost as it had before, except for the slight turn the worker had made toward the open landing.\n\nInez opened her door when Nessa knocked once. Nessa asked if she still wanted to stand by for the one retest. Inez looked at the fixture, then back at her.\n\n\"If you still want me here,\" Inez said.\n\n\"I do. Just this check.\"\n\nThey stayed at the landing. Nessa went down to the lower step and waited until the light was fully out. Nothing had to be reset by hand. No one touched the wiring or the timer. The corridor was quiet, and the sensor's small red point showed through its smoked cover.\n\nNessa made the same ordinary climb. At the clear approach the light came on. She continued to the grout line beside the rail bracket and stopped. Her palm rested on the rail. The light remained above her while she stood at the fixed point.\n\nShe waited without counting seconds. She did not need a number to know that the earlier fade had already happened. Then the light dimmed and went out as it had before. Nessa kept her feet where they were. The first part of the check had not proved anything new: a light could time out when she was still.\n\nShe shifted her weight once, the small movement she had tried during the earlier test. The landing brightened again.\n\nNessa looked up. The beam still crossed the smoked cover, but its hard edge no longer covered the part of the lens that faced the pause point. She did not need to touch the fixture or repeat the movement. The visible obstruction had been there before the correction; now the same movement at the same point brought the light back.\n\nInez glanced from the lens to Nessa. \"That is different.\"\n\n\"The beam crossed the view here,\" Nessa said. \"The small turn gave it a way to catch me.\"\n\nThey let the light stay on. Nessa did not write down a time or start a record. She had used her own movement, at the same two places, and the fixture had responded at the point where it had failed her. That supported the sensor explanation. It said nothing about who else crossed the landing or what they did there.\n\nThe light made the rail pale again. Nessa watched its reflection settle instead of searching the landing for another clue. The details were enough in their proper order: first the same place, then the visible edge across the lens, then a single movement after the light had gone out, and now the light returning from that point. She did not need to turn the sequence into a claim about every future night. She only needed to know what this check had shown.\n\nInez nodded. \"We can say what we saw. The beam was across the lens, and after the adjustment it caught your movement here.\"\n\n\"That is enough for this check,\" Nessa said. \"We do not need anyone else's routine to explain it.\"\n\nThey waited until the light faded after she stepped away. It worked as a timer should when no one moved. The small sequence now held together: at the approach the sensor noticed her; at the pause point, the beam had cut across its view; after the head turned, her movement there brought the light back. The cause was no longer a guess about a neighbor.",
+  "request_file": "book10-ch5-scene1-v1-20261209.request.json",
+  "response_file": "book10-ch5-scene1-v1-20261209.response.json",
+  "candidate_file": "book10-ch5-scene1-v1-20261209.candidate.yaml",
+  "response_sha256": "a680f88dde63efc9c03dc0f375b4d2ab7e12090bf4795ec93cba38ab51588660",
+  "candidate_sha256": "18eecbfeb4891d36361a7c65c5d086dcbb27e72b12538e3e16a17eb428ad120c",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:33c98ca17d517baf729ab9b2528ed86b35a2073159725ba8a8d8755f2d33389c",
+  "accepted_revision": 1
+}

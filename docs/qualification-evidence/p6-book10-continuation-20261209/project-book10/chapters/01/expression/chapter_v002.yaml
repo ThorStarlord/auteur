@@ -1,0 +1,42 @@
+artifact_id: chapter_01:expression_v002
+artifact_type: expression_chapter
+revision: 2
+lifecycle: replaced
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_01
+  revision: 4
+  content_hash: sha256:0c3b991c89476b5fd30168fdeca9847ddcacc1d260409259883ab4b630601d6b
+source_chapter_prose:
+  path: chapters/01/final.md
+  exists: true
+  content_hash: sha256:faa09bb299081db1e37d67105c1d8a569985281d203776aadff8260276382085
+  title: '# The Pause Point'
+source_scenes:
+- scene_id: scene_01_01
+  expression_candidate_id: scene_01_01:prose_v004
+  expression_revision: 4
+  expression_content_hash: sha256:7dc91f9e16b251c64a23c5506bccd0f096f4478914950d17bf458b983182c2f7
+  source_scene_revision: 4
+  source_scene_content_hash: sha256:a8c0c377dff3b8c9965d7cb3bf4ae376f59a7e735fc0d68fd0a16480ef089a35
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- scene_01_01
+section_map:
+- section_id: chapter_01:title
+  kind: chapter_title
+- section_id: scene_01_01
+  kind: scene
+  expression_revision: 4
+content_hash: sha256:0fb4c1824dd4613bc5fdd804fe8dbdc2839a2e625a2c72e3e9919683805e51a9
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-09T20:57:50.854623+00:00'
+accepted_by: p6-disposable-simulated-author

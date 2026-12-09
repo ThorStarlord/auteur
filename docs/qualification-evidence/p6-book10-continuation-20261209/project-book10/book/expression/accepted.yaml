@@ -1,0 +1,42 @@
+book_expression_id: book_01:expression_v006
+book_id: book_01
+revision: 6
+authority: derived
+lifecycle: accepted
+freshness: fresh
+chapters: &id001
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v003
+  accepted_revision: 3
+  content_hash: sha256:86ec8c7e15328edc663fad408abd6d63932bdbf514d615e954202ea1691ba394
+  position: 1
+- chapter_id: chapter_02
+  chapter_expression_id: chapter_02:expression_v002
+  accepted_revision: 2
+  content_hash: sha256:5aa77af23f2726d0f3cc4f186d059fe621d1802690f217c5f5161b05bf9a84ad
+  position: 2
+- chapter_id: chapter_03
+  chapter_expression_id: chapter_03:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:172d1efc27972b39ad33193bd49acfd183d2d6d50ae6b5b1ceccc1f576e14f47
+  position: 3
+- chapter_id: chapter_04
+  chapter_expression_id: chapter_04:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:9e3baba9eb718fecd7a8cbaf6b35d2e1a3d17734faee213c23ea66e2924b3cd3
+  position: 4
+- chapter_id: chapter_05
+  chapter_expression_id: chapter_05:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:76b11e8b15b81f9567a39f759c704e0903e594665de03b1028023ad4e7a57f27
+  position: 5
+book_owned_content:
+  title: The Dark Landing
+  separator: '---'
+transformation:
+  id: expression.compose_book
+  version: 1
+dependencies: *id001
+created_at: '2026-12-09T22:16:55.821467+00:00'
+accepted_by: author
+accepted_at: '2026-12-09T22:16:56.025138+00:00'

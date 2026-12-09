@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 3,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Nessa resumes the bounded retest after the small sensor adjustment. A brief response does not establish that the fixture now detects movement at the pause point, so she requests one fixture-only confirmation without gathering information about residents.",
+      "tension": 6
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "23967bc4a2baa25363e4ed92ea812050013184181d1e4078a3a754b99abadb34",
+  "chapter_index": 3,
+  "command_id": "book10-ch3-acceptance-v1-20261209",
+  "status": "complete"
+}

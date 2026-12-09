@@ -1,0 +1,17 @@
+{
+  "status": "awaiting_host_agent",
+  "chapter_index": 2,
+  "command_id": "book10-chapter2-plan-20261209",
+  "candidate_id": "book10-chapter2-plan-20261209",
+  "request_id": "chapter-02-plan-book10-chapter2-plan-20261209:db99e4e3f8fe0d40",
+  "request_sha256": "db99e4e3f8fe0d40f7e1b1cebbc6dabfaf5f5a05f1188334f4f7e04f9182973d",
+  "source_fingerprint": "31bf88f34d5bb15a33cb5f5eac5b17ee235f062148bcf4b265d5e53723f8203c",
+  "accepted_chapter_refs": [
+    "chapters/01/final.md"
+  ],
+  "accepted_expression_refs": [
+    "chapters/01/final.md"
+  ],
+  "request_path": ".auteur/beginner/chapter_planning/chapter-02/book10-chapter2-plan-20261209.request.json",
+  "response_path": ".auteur/beginner/chapter_planning/chapter-02/book10-chapter2-plan-20261209.response.json"
+}

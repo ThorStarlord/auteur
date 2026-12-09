@@ -1,0 +1,200 @@
+{
+  "record_type": "agent_product_use",
+  "recorded_at": "2026-12-09",
+  "repository": "ThorStarlord/auteur",
+  "workspace": {
+    "root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206",
+    "git_common_dir": "H:/GithubRepositories/auteur/.git",
+    "branch": "codex/series-book7-20261206",
+    "base_head": "eed72ef859f922528ba62d88a5d549c019c6ff7a",
+    "origin_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "linked_worktree": true,
+    "tracked_source_delta_sha256": "de224335aed362407eec6df549ec8add299249611075c090c9b5fab7072364ca",
+    "source_code_commit": "7984d5c8"
+  },
+  "runtime": {
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Python314\\python.exe",
+    "package_import": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "source_execution": "PYTHONPATH=worktree/src",
+    "node": "not used for this P6 journey",
+    "browser": "not exercised for this P6 journey; #673 includes 3 passing served-browser integration checks",
+    "external_model_requests": 0
+  },
+  "projects": {
+    "book10": {
+      "root": "project-book10",
+      "disposable": true,
+      "preexisting_user_project": false,
+      "title": "The Dark Landing",
+      "accepted_book_id": "book_01",
+      "accepted_revision": 7,
+      "accepted_expression_id": "book_01:accepted_v007",
+      "acceptance_id": "book_acceptance_3758bf51c4de859eb32ae09037f23d0c",
+      "content_hash": "sha256:2130f60c2eabf3f4132f7ee81fe9664a859248a7342db02c927fcd7a7fd61935",
+      "chapter_count": 5,
+      "snapshot_manifest": "snapshot-manifest.json"
+    },
+    "series": {
+      "root": "series-project/.auteur/series",
+      "disposable_copy": true,
+      "copied_from": "docs/qualification-evidence/p6-book9-review-20261208/book9-series-integration-20261208/series-project/",
+      "accepted_history_books_1_to_9_preserved": true,
+      "import_receipt_id": "book-expression-source-ead639cd5aeedc5a71c099a7558eb429",
+      "imported_book_reference": {
+        "book_number": 10,
+        "book_id": "book_01",
+        "revision": 7,
+        "expression_id": "book_01:accepted_v007",
+        "acceptance_id": "book_acceptance_3758bf51c4de859eb32ae09037f23d0c",
+        "content_hash": "sha256:2130f60c2eabf3f4132f7ee81fe9664a859248a7342db02c927fcd7a7fd61935",
+        "source_receipt_id": "book-expression-source-ead639cd5aeedc5a71c099a7558eb429"
+      }
+    }
+  },
+  "journey": [
+    {
+      "step": "book10_source_and_structure",
+      "result": "Accepted The Dark Landing direction, Identity and Blueprint through their owners; a short Mystery with five Chapters. The accepted direction preserves Series commitments and Nessa's independent interview choice."
+    },
+    {
+      "step": "chapters_and_scenes",
+      "result": "Five accepted Chapters and nine accepted Scenes, with source-bound Scene and Chapter Expressions; Chapters 4 and 5 were completed through the existing planning, realization, Expression and acceptance owners."
+    },
+    {
+      "step": "chapter5_expression",
+      "result": {
+        "expression_id": "chapter_05:expression_v001",
+        "content_hash": "sha256:76b11e8b15b81f9567a39f759c704e0903e594665de03b1028023ad4e7a57f27",
+        "status": "accepted valid fresh",
+        "clean_export_matches_accepted_chapter_sha256": "6f8a5feff0eb492ccdc33592822709b8082b9267efbd24b5ee22dce075735c08"
+      }
+    },
+    {
+      "step": "book_reconciliation_and_acceptance",
+      "result": {
+        "inspection": "no_changes",
+        "routing": "no proposals",
+        "plan": "ready",
+        "comparison_exact_match": true,
+        "comparison_residuals": {
+          "book_owned": 0,
+          "chapter_owned": 0,
+          "structural": 0,
+          "marker": 0,
+          "unresolved": 0
+        },
+        "accepted_book": {
+          "expression_id": "book_01:accepted_v007",
+          "revision": 7,
+          "acceptance_id": "book_acceptance_3758bf51c4de859eb32ae09037f23d0c",
+          "content_hash": "sha256:2130f60c2eabf3f4132f7ee81fe9664a859248a7342db02c927fcd7a7fd61935"
+        },
+        "completion_id": "book_completion_2007710335b7e74646da98acf3c5660b"
+      }
+    },
+    {
+      "step": "local_export_and_fresh_recovery",
+      "result": {
+        "formats": [
+          "html",
+          "epub"
+        ],
+        "snapshot_id": "pub_10272b3eaa713332",
+        "html_sha256": "sha256:c40d4805bab0a8b8ed95dc1d28e1780070b328b4ee21d334a07c22d855ffb22b",
+        "epub_sha256": "sha256:d3da870e65eb55645aeeaaee25a757fb0de79c24b5086b78148a3642c0de24dc",
+        "fresh_cli_exit": 0,
+        "fresh_book_status": {
+          "expression": "accepted (rev 7)",
+          "manuscript": "exists (book_book_01_v007_accepted.yaml)",
+          "acceptances": 1,
+          "completions": 1,
+          "latest_acceptance": "2026-12-09T22:16:59.628990+00:00",
+          "latest_completion": "2026-12-09T22:16:59.845219+00:00",
+          "accepted": true,
+          "proposal": {
+            "expression_id": "book_01:expression_v005",
+            "revision": 5,
+            "freshness": "stale",
+            "manuscript": "book_v005.md"
+          },
+          "accepted_at": "2026-12-09T22:16:59.628876+00:00",
+          "publication": {
+            "status": "published",
+            "formats": [
+              "html",
+              "epub"
+            ],
+            "created_at": "2026-12-09T22:24:20.895194+00:00"
+          }
+        }
+      }
+    },
+    {
+      "step": "series_import_outcome_map_focus",
+      "result": {
+        "bundle_id": "realization-bundle-studio-book-10-outcome-6e09e9d8172745bd8e304812ae6d2cbe",
+        "candidate_id": "studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+        "series_bundle_revision": 3,
+        "accepted_book_source": {
+          "book_number": 10,
+          "book_id": "book_01",
+          "revision": 7,
+          "expression_id": "book_01:accepted_v007",
+          "acceptance_id": "book_acceptance_3758bf51c4de859eb32ae09037f23d0c",
+          "content_hash": "sha256:2130f60c2eabf3f4132f7ee81fe9664a859248a7342db02c927fcd7a7fd61935",
+          "source_receipt_id": "book-expression-source-ead639cd5aeedc5a71c099a7558eb429"
+        },
+        "transition_ids": [
+          "book10-landing-sensor-blind-zone-corrected",
+          "book10-nessa-interview-choice-remains-open",
+          "book10-inez-accepts-limited-disclosure",
+          "book10-inez-nessa-bounded-interview-conversation"
+        ],
+        "resolved_commitments": [],
+        "canonical_state_version": 8,
+        "canonical_state_conflicts": [],
+        "relationship_transition_id": "book10-inez-nessa-bounded-interview-conversation",
+        "book10_map": "fresh; 27 entries; source history includes accepted Books 1-9",
+        "book10_focus": "derived from the current explicit Book 10 planning intent",
+        "book11_map": "fresh and includes the accepted Book 10 outcome",
+        "book11_focus": "not run; the Series owner correctly requires an explicit Book 11 planning intent"
+      }
+    }
+  ],
+  "snapshot": {
+    "manifest": "snapshot-manifest.json",
+    "book_files": 285,
+    "book_bytes": 1559023,
+    "series_files": 122,
+    "series_bytes": 920824
+  },
+  "process_findings": [
+    "An initial Series outcome proposal was blocked because its before-state did not equal current canonical state; the correction used the exact Book 9 owner value.",
+    "A PowerShell stdin transport converted typographic apostrophes in an interim Series candidate to question marks. The accepted Book 10 outcome was corrected through a source-bound owner revision; final accepted transitions contain no transport damage and canonical state has no conflicts."
+  ],
+  "validation": {
+    "identity_structure_genre_focused_slice": {
+      "command": "python -m pytest -q tests/test_identity_propagation.py tests/test_identity_compile_dynamic.py tests/test_genre_overrides.py tests/test_genre_setup_contract.py tests/test_structure_analyzer.py",
+      "collected": 92,
+      "passed": 92,
+      "skipped": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "failed": 0,
+      "errors": 0,
+      "pytest_exit": 0,
+      "post_exit_note": "Windows pytest atexit cleanup printed PermissionError for pytest-current; the test process exited 0."
+    },
+    "lint": "ruff check passed on the four modified Python source/test files; git diff --check passed.",
+    "book10_fresh_status_cli_exit": 0,
+    "series_currentness": "Fresh Map/Focus and accepted-state reads after Book acceptance; Book 11 Map includes the accepted Book 10 outcome.",
+    "issue_673": "Closed; named P1 owner tests and integration checks were completed at their exact historical source head as recorded on the issue.",
+    "source_code_commit": "7984d5c8"
+  },
+  "claim_ceiling": "A disposable five-Chapter Book was accepted, reconciled, completed, locally exported to HTML/EPUB, imported by exact acceptance reference into the copied Rooms in Common Series, and its outcome was accepted and revised through Series owners. Book 10 Map/Focus used accepted Books 1-9 history; a fresh Book 11 Map consumes Book 10. This substantially advances C7-C10 and C9/M5 evidence. It does not reconcile all C1-C12 on one exact integrated baseline or establish M6, human usability, broad creative effectiveness, L3 regression, or release qualification.",
+  "implemented_repairs": [
+    "Identity compilation preserves one explicit protagonist arc instead of replacing it with a genre placeholder; multiple explicit protagonist arcs remain unresolved.",
+    "Structure runway guidance is genre-neutral and distinguishes safe variation from compression."
+  ]
+}

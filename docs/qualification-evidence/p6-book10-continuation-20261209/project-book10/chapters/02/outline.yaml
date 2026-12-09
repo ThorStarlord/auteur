@@ -1,0 +1,76 @@
+scope: chapter
+chapter_index: 2
+chapter_summary: Nessa and Inez carry out the requested fixture check with an unnamed
+  maintenance worker. A comparison at the clear approach and the fixed pause point
+  narrows the failure to the sensor's view. Nessa requests one small angle adjustment
+  and leaves its success to a bounded retest.
+scenes:
+- scene_id: fixture-inspection
+  pov_character: Nessa Flores
+  location: Ground-floor landing
+  summary: An unnamed maintenance worker asks Nessa before checking the fixture. With
+    her permission, the worker compares only Nessa's movement at the clear approach
+    and the fixed pause point. The light responds differently at the two positions,
+    and Nessa can see the stair beam crossing the sensor's lens; the observation supports
+    a blind-zone explanation without implying anything about other residents.
+  key_events:
+  - The worker asks Nessa before testing the fixture.
+  - Nessa agrees to a comparison using only her own movement, with no recording or
+    resident schedule.
+  - The light stays on at the clear approach and expires when Nessa pauses at the
+    established point.
+  - The beam crosses part of the sensor's visible lens from the pause point.
+  - The check narrows the cause to sensor view but does not establish how any resident
+    behaves.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 4
+  emotional_tone: concern sharpened by a physical clue
+- scene_id: bounded-adjustment
+  pov_character: Nessa Flores
+  location: Ground-floor landing
+  summary: The worker explains that a small sensor-angle adjustment may restore coverage.
+    Nessa requests that single adjustment and asks to test only her own movement afterward.
+    Inez supports the limited request; the retest remains pending, and neither woman
+    creates a continuing duty from the work.
+  key_events:
+  - The worker offers a small adjustment based on the fixture check.
+  - Nessa requests one adjustment without expanding the inquiry to residents or schedules.
+  - Inez agrees to this check only and does not press about Nessa's interview.
+  - They leave the repair unproven until Nessa's bounded retest.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 3
+  emotional_tone: cautious recognition
+arc_pushes:
+- Nessa turns a repeatable physical observation into a bounded correction request.
+contract_compliance:
+- rule: Resident-controlled, current-only permission.
+  how_honored: The worker tests only Nessa's movement after asking; no other resident
+    or schedule is recorded.
+- rule: Do not accuse a resident or infer Nessa's career choice.
+  how_honored: The comparison concerns the fixture's response and sensor view; the
+    interview is not used as evidence.
+- rule: The Book 9 dinner creates no standing relationship or building obligation.
+  how_honored: Inez joins this requested check only; no future contact or duty is
+    implied.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- A resident secretly switching off the light without a clue chain.
+- Using Nessa's interview or private routine as the mystery to be solved.
+- Turning a mutually chosen interaction into a recurring duty or implied romance contract.
+- Reusing a water, laundry-count, or document-version discrepancy as the central puzzle.
+estimated_chapter_tension: 4
+thematic_reinforcement: A fair explanation can be tested through the fixture while
+  private lives remain outside the evidence.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: book10-chapter2-plan-v3-20261209
+  request_id: chapter-02-plan-book10-chapter2-plan-v3-20261209:25abb327edd9dd3e
+  request_sha256: 25abb327edd9dd3ea8ea58c3d9fc87b2aaaf9e653cc86d76d850a320decf268f
+  source_fingerprint: dd7e343048a4064979f68b32bd507fbd54009b7f86f0d7c23ef57217f7656a60
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md

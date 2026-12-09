@@ -1,0 +1,44 @@
+artifact_id: fixed-pause-point
+artifact_type: scene_realization
+schema_version: 1
+revision: 2
+authority: canonical
+lifecycle: archived
+review_state: none
+content_hash: sha256:88ac6400738683e8cb91e1100138c36db160e2ba5f407479f40004c27cfb4dfd
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_01
+  projected_hash: sha256:1b4552fc072d0972a10f2feb3167858246609417c17894e7949a43cda5ac54d0
+  full_content_hash: sha256:84a02475e45aab850e1ad1e07734d34c3568127a8fe131e4db506762f28f19a6
+  fields:
+  - chapters.chapter_01
+  revision: 1
+- artifact_id: chapter_01
+  artifact_type: chapter_outline
+  path: chapters\01\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:f923d4c429654dda45c2305577f819e30e8a8525b8b5550b5c1f85a8a2d97c3f
+  full_content_hash: sha256:f923d4c429654dda45c2305577f819e30e8a8525b8b5550b5c1f85a8a2d97c3f
+  fields: []
+  revision: 2
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: 'Invalid disposable alias: SceneRealization requires the canonical scene_XX_YY
+  identifier. Preserved as archived provenance. (archived by author)'

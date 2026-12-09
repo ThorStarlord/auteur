@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "book10-ch1-expand-v1-20261209",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-book10-ch1-expand-v1-20261209",
+  "source_fingerprint": "a27838b3f2c5bc869ac0828d6fd9e2f98899cad7943636487ea06a3f0d1abeec",
+  "request_id": "chapter-01-book10-ch1-expand-v1-20261209:f5ca40f9c4fcdb90",
+  "request_sha256": "f5ca40f9c4fcdb90161b5bb6b7ff77cee8d7200a35a64bacfa800ca45049d4bd",
+  "artistic_goal": "Expand this one-scene Working chapter to approximately 900-1,000 words (within the requested 800-1,200 range). Add only grounded sensory texture and Nessa's immediate reasoning around the already outlined events. Preserve the chapter title, third-person limited POV, the fixed pause point, Inez's current permission for Nessa's repeat test, no resident identity/schedule data, the unknown fixture cause, Nessa's unresolved interview choice, and the bounded ending. Do not add a new scene, repair, accusation, promise, or ongoing obligation.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "faa09bb299081db1e37d67105c1d8a569985281d203776aadff8260276382085",
+  "response_sha256": "cd913d1013ac43957c2ef7f3bd54a5e6aa0205da39c246d840733c94a78c4389",
+  "response_file": "book10-ch1-expand-v1-20261209.response.json",
+  "provider": "host-agent/Codex/GPT-6",
+  "elapsed_seconds": null
+}

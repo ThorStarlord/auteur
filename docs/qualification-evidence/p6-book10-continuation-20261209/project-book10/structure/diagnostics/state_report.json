@@ -1,0 +1,117 @@
+{
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.archetype.core_missing",
+      "message": "Character 'Nessa Flores' has a primary role (protagonist) but no core archetype.",
+      "evidence": [
+        "character.name = Nessa Flores",
+        "character.role = protagonist"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Assign a core archetype to 'Nessa Flores'."
+        ],
+        "challenge_intent": [
+          "Keep unset if the character defies easy classification."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "characters.no_antagonist",
+      "message": "No antagonist character declared.",
+      "evidence": [
+        "No character with role=antagonist in characters list."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add an antagonist character to personify the central resistance."
+        ],
+        "challenge_intent": [
+          "Keep antagonist-free if conflict is entirely internal or environmental."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.motifs.missing",
+      "message": "Character 'Nessa Flores' (protagonist) has no motif profile. Motifs anchor character behavior in reader memory.",
+      "evidence": [
+        "character.name = Nessa Flores",
+        "character.motifs is empty"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add at least 2-3 recurring motifs for 'Nessa Flores'."
+        ],
+        "challenge_intent": [
+          "Omit if the character's behavior is intentionally transparent."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.psychology.vulnerability_missing",
+      "message": "Character 'Nessa Flores' (protagonist) has no vulnerability family defined.",
+      "evidence": [
+        "character.name = Nessa Flores",
+        "psychology.vulnerability_family is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Assign a VulnerabilityFamily to 'Nessa Flores' (e.g. 'status_control', 'abandonment')."
+        ],
+        "challenge_intent": [
+          "Omit if the character's emotional drivers are intentionally ambiguous."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.psychology.contradictions_missing",
+      "message": "Character 'Nessa Flores' (protagonist) has no contradictions defined. Contradictions prevent characters from feeling procedurally assembled.",
+      "evidence": [
+        "character.name = Nessa Flores",
+        "psychology.contradictions is empty"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add 2-3 contradictions for 'Nessa Flores' that create tension between their vulnerability, defenses, and role. E.g. 'driven_but_vulnerable', 'fears_connection_yet_needs_it'."
+        ],
+        "challenge_intent": [
+          "Omit if the character is intentionally simple or archetypal."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "genre.setup_contract.insufficient_runway.compressed",
+      "message": "The 'Mystery' runway expectation is overridden via compression: 'Use a compact, observation-led setup to preserve one fair physical clue, a bounded test, and the repair within the accepted short-story scope.'. Use compressed setup strategies to deliver the required setup in fewer scenes.",
+      "evidence": [
+        "override_type = compression",
+        "user_override = Use a compact, observation-led setup to preserve one fair physical clue, a bounded test, and the repair within the accepted short-story scope."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Preserve the selected contract's required setup beats through compressed scene work."
+        ],
+        "challenge_intent": [
+          "Revert the override if you wish to write the standard runway."
+        ]
+      },
+      "genre_recommendation_flow": null
+    }
+  ]
+}
