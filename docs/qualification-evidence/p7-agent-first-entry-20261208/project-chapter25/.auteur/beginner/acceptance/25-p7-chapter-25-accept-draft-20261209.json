@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 25,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "With no record that identifies the chart handler or verifies a safe crossing window, Iri refuses to let a completed search packet stand in for an answer. She asks the harbor office to preserve the duplicate chart as unverified alongside the separate source records and to leave the missing comparison visible; the family representative takes the evidence without restoring trust, and the missed rescue window cannot be recovered.",
+      "tension": 5
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "e44e32970e1adbcbe4cb59b4e9bd5ef196ca6c139c685d30a733e101de6ffeed",
+  "chapter_index": 25,
+  "command_id": "p7-chapter-25-accept-draft-20261209",
+  "status": "complete"
+}

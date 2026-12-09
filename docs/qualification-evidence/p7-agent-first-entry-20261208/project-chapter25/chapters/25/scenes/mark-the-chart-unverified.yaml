@@ -1,0 +1,220 @@
+id: scene_25_01
+chapter_id: chapter_25
+status: ready
+narrative_position: 1
+story_time: At the harbor office during preparation of a public copy of the inquiry
+  records.
+temporal_relation:
+  parallel_with: []
+  follows_scene: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+- office_clerk
+- family_representative
+goal:
+  actor_id: iri
+  objective: record that the duplicate chart is unverified for crossing use without
+    assigning its cause or deciding a crossing
+  rationale: The assembled records contain no authenticated comparison, and the family
+    representative asks whether the notice identifies a responsible person.
+opposition:
+  source_id: external
+  pressure: The representative wants to know whether the notice assigns responsibility,
+    while the records do not authenticate a chart handler or establish a safe window.
+  rationale: A precise limitation does not provide the answer or trust the families
+    want.
+turn:
+  type: decision
+  event: Iri asks the clerk to attach a note that identifies the duplicate chart and
+    says the assembled records verify no crossing window.
+  impact: The chart remains marked unverified without being declared unsafe, corrected,
+    or attributed to a person.
+decision:
+  actor_id: iri
+  choice: Describe the chart as unverified for crossing use and keep the source records
+    separate.
+  rationale: The evidence supports the absence of a preserved comparison but does
+    not establish a cause or authorize a crossing decision.
+outcome:
+  result: partial
+  knowledge_added:
+  - The cover note states that no comparison in the assembled records verifies a crossing
+    window or identifies who made the duplicate chart entry.
+  - The clerk files the duplicate chart with a cover note that marks it unverified
+    for crossing use without establishing that it is unsafe or corrected.
+  - The family representative asks whether the note assigns responsibility, and Iri
+    says the available records cannot establish whether she or the harbor master altered
+    the chart.
+  knowledge_questioned: []
+  emotional_shifts:
+    accountability: steadfast
+  consequences:
+  - The representative receives a bounded answer but no person is cleared or accused.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The watch book records Iri on the date beside the disputed chart reference
+      but does not say whether she went to the chart desk.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The movement sheet contains initials consistent with Iri's name, but the
+      writer has not been authenticated.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The office receiving record places the returned envelope at the harbor office
+      but does not identify who read it or what it contained.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The harbor master says he made the clarification request and cannot reliably
+      recall the return's contents.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The current launch window closed without a verified safe crossing window,
+      and the harbor master decided not to send the skiff in that window.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: Iri tells the family representative that she cannot rule out her own hand
+      and cannot claim authorship from the initials alone.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: Iri offers to place her own account beside the inquiry records.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Iri signs a dated statement about her watch, uncertainty about access, and
+      lack of recollection; it does not identify the writer or explain the duplicated
+      chart windows.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The retained station entry records the request and a return to the harbor
+      office, but does not preserve the reply contents or name a reader.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The registrar?s present search checked the retained request, return index,
+      and date and destination references, but located no retained reply copy in those
+      records.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: Iri says she cannot use trust to clear the harbor master or the missing
+      station copy to accuse him, and cannot rule out her own access from the watch
+      record.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The office clerk makes copies of Iri's signed account and the station search-limit
+      note available to the family representative, keeping the source records separate.
+    how_known: external_source
+    degree: certain
+    source: document
+  emotional:
+    accountability:
+      state: steadfast
+      intensity: high
+      rationale: Iri makes her own uncertainty answerable and accepts that the record
+        cannot clear or accuse anyone.
+exit_state:
+  knowledge:
+  - what: The watch book records Iri on the date beside the disputed chart reference
+      but does not say whether she went to the chart desk.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The movement sheet contains initials consistent with Iri's name, but the
+      writer has not been authenticated.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The office receiving record places the returned envelope at the harbor office
+      but does not identify who read it or what it contained.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The harbor master says he made the clarification request and cannot reliably
+      recall the return's contents.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The current launch window closed without a verified safe crossing window,
+      and the harbor master decided not to send the skiff in that window.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: Iri tells the family representative that she cannot rule out her own hand
+      and cannot claim authorship from the initials alone.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: Iri offers to place her own account beside the inquiry records.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Iri signs a dated statement about her watch, uncertainty about access, and
+      lack of recollection; it does not identify the writer or explain the duplicated
+      chart windows.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The retained station entry records the request and a return to the harbor
+      office, but does not preserve the reply contents or name a reader.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The registrar?s present search checked the retained request, return index,
+      and date and destination references, but located no retained reply copy in those
+      records.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: Iri says she cannot use trust to clear the harbor master or the missing
+      station copy to accuse him, and cannot rule out her own access from the watch
+      record.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The office clerk makes copies of Iri's signed account and the station search-limit
+      note available to the family representative, keeping the source records separate.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The cover note states that no comparison in the assembled records verifies
+      a crossing window or identifies who made the duplicate chart entry.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The clerk files the duplicate chart with a cover note that marks it unverified
+      for crossing use without establishing that it is unsafe or corrected.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The family representative asks whether the note assigns responsibility,
+      and Iri says the available records cannot establish whether she or the harbor
+      master altered the chart.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    accountability:
+      state: steadfast
+      intensity: high
+      rationale: Iri makes the chart limitation public without using it to clear or
+        accuse anyone.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: Preserve the missing comparison and unresolved chart handler. This note does
+  not decide whether a future crossing is safe or what authority will decide it.
+tags:
+- evidence-limits
+- accountability
+- continuity

@@ -1,0 +1,39 @@
+candidate_id: leave-the-case-open:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: leave-the-case-open
+  revision: 1
+  content_hash: sha256:882dbf5a4f6a4b511e5324cb7721bf5d2bc38a667224e28cffbfe2f13161391f
+  path: chapters\25\scenes\leave-the-case-open.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:9290d16ebbc0a2a80a92eb7f79cd34e7f24ef638191a8fa521b0ea184fad4f34
+expression_constraints:
+  pov: third_person_limited_single
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: bittersweet accountability
+  content_boundaries: []
+content_hash: sha256:657b6212bf0cbd35c1beaa126ca625dd4dc3b835489ed91f2af45b2206231156
+generated_at: '2026-12-09T18:50:05.684130+00:00'
+accepted_at: '2026-12-09T18:50:25.527601+00:00'
+accepted_by: author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

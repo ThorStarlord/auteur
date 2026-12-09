@@ -1,0 +1,137 @@
+scope: chapter
+chapter_index: 25
+chapter_summary: With no record that identifies the chart handler or verifies a safe
+  crossing window, Iri refuses to let a completed search packet stand in for an answer.
+  She asks the harbor office to preserve the duplicate chart as unverified alongside
+  the separate source records and to leave the missing comparison visible; the family
+  representative takes the evidence without restoring trust, and the missed rescue
+  window cannot be recovered.
+scenes:
+- scene_id: mark-the-chart-unverified
+  pov_character: Iri
+  location: Harbor office public record desk
+  summary: Iri and the clerk prepare a cover note that distinguishes the duplicate
+    chart from the source tide table and the limited station search record. When the
+    family representative asks whether the note names a responsible person, Iri says
+    it records only that no surviving comparison establishes a safe window or identifies
+    who made the duplicate entry.
+  key_events:
+  - The clerk lays out the source tide table, the duplicate chart, Iri?s signed watch
+    account, the harbor master?s separate statement, and the station search-limit
+    note without joining their claims.
+  - Iri asks that the chart be marked unverified for crossing use until an actual
+    comparison can be preserved; she does not mark it corrected or infer a safe window.
+  - The representative asks whether the warning means the harbor master or Iri altered
+    the chart; Iri says the record cannot establish either claim.
+  - The clerk files the cover note with the distinct source records and leaves the
+    chart-handler and comparison fields open.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: costly restraint
+- scene_id: leave-the-case-open
+  pov_character: Iri
+  location: Harbor office records room
+  summary: The representative accepts a copy of the bounded record but refuses to
+    treat its completeness as an answer or a reason to trust either account. Iri signs
+    the cover note under her own name, leaves space for a future verified comparison,
+    and lets the families keep their judgment of her unresolved.
+  key_events:
+  - The representative says the notice protects a future decision but cannot return
+    the missed rescue window or tell the families whom to believe.
+  - 'Iri signs only what she can support: her watch, her possible access, the separate
+    office route, and the absence of an authenticated comparison.'
+  - The harbor master leaves his recollection beside, not inside, Iri?s account and
+    does not ask her to clear him.
+  - The clerk places the duplicate chart under the unverified cover note while the
+    source table and station search record remain separately identifiable.
+  - The representative leaves with the copy and no promise of reconciliation; Iri
+    accepts that preserving the open question is the only action the evidence presently
+    permits.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: bittersweet accountability
+arc_pushes:
+- Iri stops asking an absent record to settle what it cannot establish and acts on
+  the limit by making the chart?s unverified status and the missing comparison explicit.
+  Her possible involvement remains open rather than being converted into innocence
+  or accusation.
+contract_compliance:
+- rule: Keep the culprit, exact chart mechanics, and future crossing outcome open.
+  how_honored: The chapter adds no handler, reader, cause, correction, safe window,
+    or future crossing decision; it records that the duplicated chart remains unverified
+    and preserves the source records separately.
+- rule: Preserve third-person limited POV through Iri.
+  how_honored: The scenes report only the records Iri sees, what others tell her,
+    and the actions she takes.
+- rule: Respect the stated content boundaries.
+  how_honored: The pressure is procedural and relational; no explicit violence, sex,
+    torture, or child harm appears.
+- rule: End with the mandatory bittersweet tone.
+  how_honored: Iri takes responsibility for the limits she can state, but the families
+    retain their loss and do not restore their trust; the case and any safe crossing
+    remain unresolved.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 5
+thematic_reinforcement: Iri accepts that evidence cannot undo the loss or clear the
+  people she trusts, and acts by refusing to turn uncertainty into a safe instruction
+  or a convenient accusation.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-chapter-25-plan-20261209
+  request_id: chapter-25-plan-p7-chapter-25-plan-20261209:c6db35fa70c78cc1
+  request_sha256: c6db35fa70c78cc1efe19d43c50929cef7e263067ae977b5b46d86a10967bae0
+  source_fingerprint: efc69dd52050b5ee7c9b8dcda91dbbba06777f9ffbe474930925068ee6912f60
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md
+  - chapters/21/final.md
+  - chapters/22/final.md
+  - chapters/23/final.md
+  - chapters/24/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md
+  - chapters/21/final.md
+  - chapters/22/final.md
+  - chapters/23/final.md
+  - chapters/24/final.md

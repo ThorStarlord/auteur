@@ -1,0 +1,22 @@
+run_type: publishing_run
+snapshot_id: pub_4ab441d9bc16c8c9
+source_book:
+  book_expression_id: book_01:accepted_v030
+  revision: 30
+  content_hash: sha256:171eff0f1b11e2455ca4ba504ecf0f73fbe06cd2b64508c984dc1e5e4df3780c
+title: The unraveling case
+author: Unknown Author
+formats:
+- html
+- epub
+renderers:
+- format: html
+  version: 1
+  output_path: C:\Users\Admin\AppData\Local\Temp\auteur-p7-exact-clean-20261208-ut_ht0tc\.auteur\exports\book-v030\book.html
+  output_hash: sha256:278663e00f053d006f8900ad1c62cd4893c8c3235210b8b4e9b10e23caf58a50
+- format: epub
+  version: 1
+  output_path: C:\Users\Admin\AppData\Local\Temp\auteur-p7-exact-clean-20261208-ut_ht0tc\.auteur\exports\book-v030\book.epub
+  output_hash: sha256:df13e72238bcf27636238c37fa6ced8d392ed1e9182aacc98ca42f1570fddd52
+  chapter_count: 25
+created_at: '2026-12-09T19:03:20.604612+00:00'

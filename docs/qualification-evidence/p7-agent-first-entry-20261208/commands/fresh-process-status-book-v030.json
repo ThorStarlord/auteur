@@ -1,0 +1,292 @@
+{
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "gathered_at": "2026-12-09T19:10:32.098993+00:00",
+  "identity": {
+    "status": "present",
+    "genre": "mystery",
+    "mode": "other",
+    "medium": "novel",
+    "title": "The unraveling case"
+  },
+  "blueprint": {
+    "status": "present",
+    "chapters": 0,
+    "planned_chapters": 25
+  },
+  "structure_diagnostics": {
+    "errors": 0,
+    "warnings": 4,
+    "total": 5
+  },
+  "scenes": {
+    "total": 63,
+    "accepted": 63
+  },
+  "stages": {
+    "identity": {
+      "complete": true,
+      "detail": "The unraveling case"
+    },
+    "structure": {
+      "complete": true,
+      "detail": "0 errors, 4 warnings"
+    },
+    "realization": {
+      "complete": true,
+      "detail": "63 of 63 scenes accepted"
+    },
+    "drafting": {
+      "complete": true,
+      "detail": "25 chapters with content"
+    },
+    "reasoning": {
+      "complete": true,
+      "detail": "25 of 25 planned Chapters accepted"
+    },
+    "reconciliation": {
+      "complete": true,
+      "detail": "completed"
+    },
+    "acceptance": {
+      "complete": true,
+      "detail": "1 acceptances"
+    },
+    "assembly": {
+      "complete": true,
+      "detail": "accepted (rev 30)"
+    },
+    "publishing": {
+      "complete": true,
+      "detail": "published (html, epub)"
+    }
+  },
+  "current_stage": null,
+  "chapters": [
+    {
+      "chapter_id": "01",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 1
+    },
+    {
+      "chapter_id": "02",
+      "expression": "accepted (rev 4)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "03",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "04",
+      "expression": "accepted (rev 3)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "05",
+      "expression": "accepted (rev 3)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "06",
+      "expression": "accepted (rev 3)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "07",
+      "expression": "accepted (rev 2)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "08",
+      "expression": "accepted (rev 2)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "09",
+      "expression": "accepted (rev 3)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "10",
+      "expression": "accepted (rev 2)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "11",
+      "expression": "accepted (rev 2)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "12",
+      "expression": "accepted (rev 4)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "13",
+      "expression": "accepted (rev 3)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "14",
+      "expression": "accepted (rev 3)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "15",
+      "expression": "accepted (rev 2)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "16",
+      "expression": "accepted (rev 2)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "17",
+      "expression": "accepted (rev 2)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "18",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "19",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "20",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "21",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "22",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "23",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "24",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "25",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    }
+  ],
+  "book": {
+    "expression": "accepted (rev 30)",
+    "manuscript": "exists (book_book_01_v030_accepted.yaml)",
+    "acceptances": 1,
+    "completions": 1,
+    "latest_acceptance": "2026-12-09T18:58:00.857357+00:00",
+    "latest_completion": "2026-12-09T18:58:36.646238+00:00",
+    "accepted": true,
+    "proposal": {
+      "expression_id": "book_01:expression_v011",
+      "revision": 11,
+      "freshness": "stale",
+      "manuscript": "book_v011.md"
+    },
+    "accepted_at": "2026-12-09T18:58:00.857220+00:00",
+    "publication": {
+      "status": "published",
+      "formats": [
+        "html",
+        "epub"
+      ],
+      "created_at": "2026-12-09T19:03:20.604612+00:00"
+    }
+  },
+  "series": null,
+  "beginner_workspace": {
+    "status": "chapter_accepted",
+    "workspace_id": "workspace-p7-vision",
+    "title": "Before the winter ferry launches at dusk, apprentice watchkeeper Iri\u2026",
+    "session_version": 22,
+    "accepted_milestones": [
+      "story_direction",
+      "story_identity",
+      "whole_story_structure"
+    ],
+    "chapter_index": 1
+  },
+  "reconciliation": {
+    "status": "completed",
+    "inspection": "inspection_202612091",
+    "publication": null,
+    "acceptance": "book_acceptance_f6d2ad01c8fb535a",
+    "completion": "book_completion_bb549592252ddb56",
+    "routing": "routing_inspection_2",
+    "plan": "book_application_set"
+  },
+  "lifecycle": {},
+  "commitment": {},
+  "stale": [],
+  "blocks": [],
+  "suggested_command": null
+}

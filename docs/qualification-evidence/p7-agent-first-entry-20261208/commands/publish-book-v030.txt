@@ -1,0 +1,8 @@
+Command: auteur publish --project <disposable project> --format html,epub --output-dir .auteur/exports/book-v030
+Entry point: C:\Users\Admin\AppData\Roaming\Python\Python314\Scripts\auteur.exe
+PYTHONPATH: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src
+Result: Published The unraveling case (snapshot pub_4ab441d9bc16c8c9)
+HTML: .auteur/exports/book-v030/book.html (462746 bytes; SHA-256 d49e54901c500d8aed18cf149dd0c33fe5e5d34baf6b8b5420a77a3e5a30a8a4)
+EPUB: .auteur/exports/book-v030/book.epub (472658 bytes; SHA-256 df13e72238bcf27636238c37fa6ced8d392ed1e9182aacc98ca42f1570fddd52)
+EPUB inspection: 30 ZIP entries; META-INF/container.xml and OPF package present.
+Scope: local export of the disposable project; no external publication.
