@@ -1,0 +1,11 @@
+{
+  "authority_result": {
+    "accepted": true,
+    "reconciled_from_authority": true
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "bc91ca8ce8766b43296a9fa9b1ae3676632b24d67095c3f38c814a5045b6e362",
+  "chapter_index": 21,
+  "command_id": "p7-chapter-21-accept-draft-20261209",
+  "status": "complete"
+}

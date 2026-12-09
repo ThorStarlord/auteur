@@ -1,0 +1,128 @@
+id: scene_21_01
+chapter_id: chapter_21
+status: ready
+narrative_position: 1
+story_time: At the stated deadline as the current launch window closes; no exact clock
+  time is given.
+temporal_relation: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+- office_clerk
+- family_representative
+goal:
+  actor_id: iri
+  objective: help the families receive an accurate account of the station report and
+    the launch decision
+  rationale: The report can support only a bounded explanation, not a claim about
+    safe water or the chart?s cause.
+opposition:
+  source_id: external
+  pressure: The launch window is closing without a second verification, while the
+    time-bound station reading does not establish a verified safe crossing window.
+  rationale: null
+turn:
+  type: decision
+  event: The harbor master declines to launch the skiff in the current window, records
+    the limits of the station report, and signs his decision.
+  impact: The families get a definite no-go for this window, but neither the crossing
+    conditions nor a later opportunity are resolved.
+decision:
+  actor_id: harbor_master
+  choice: Keep the skiff from launching in this window and record that the decision
+    is his, without calling the water unsafe.
+  rationale: The report does not establish a verified safe crossing window, and the
+    harbor master is responsible for the launch decision.
+outcome:
+  result: partial
+  knowledge_added:
+  - No second verification arrives before the launch window closes.
+  - The harbor master decides the skiff will not launch in the current window and
+    signs the decision as his responsibility.
+  - The no-go decision does not establish that the water is unsafe or that a later
+    crossing will be possible.
+  - The families receive the station source, recorded time, and limits alongside the
+    launch decision.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The families miss the current launch window and receive the decision with its
+    evidence limits.
+  - The disputed chart entries, their cause, and the writer of the initials remain
+    unresolved.
+  - No later verification or crossing opportunity is promised.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The station sheet records separate north and inner inlet observations at
+      the time marked on the report.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The station report does not establish a verified safe crossing window, how
+      long the observations hold, whether they cover the skiff route, or whether the
+      winter chart applies.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The harbor master said he would decide before the launch window closes.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The families are waiting for an answer before the launch window closes.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional: {}
+exit_state:
+  knowledge:
+  - what: The station sheet records separate north and inner inlet observations at
+      the time marked on the report.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The station report does not establish a verified safe crossing window, how
+      long the observations hold, whether they cover the skiff route, or whether the
+      winter chart applies.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The harbor master said he would decide before the launch window closes.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The families are waiting for an answer before the launch window closes.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: No second verification arrives before the launch window closes.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The harbor master decides the skiff will not launch in the current window
+      and signs the decision as his responsibility.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The no-go decision does not establish that the water is unsafe or that a
+      later crossing will be possible.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The families receive the station source, recorded time, and limits alongside
+      the launch decision.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional: {}
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The report records separate inlet observations at its marked time but does
+  not establish a safe launch window or prove the water unsafe. Preserve uncertainty
+  about the chart, the initials, the earlier station reply, and whether a later crossing
+  will be available.
+tags:
+- decision
+- evidence-limits

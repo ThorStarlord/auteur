@@ -1,0 +1,129 @@
+scope: chapter
+chapter_index: 21
+chapter_summary: The launch window closes without a verification that can support
+  a crossing decision, and the harbor master declines to send the skiff on the time-bound
+  station reading alone. Iri helps record the decision and its limits for the waiting
+  families, accepting that a truthful account may leave them with a real loss while
+  the chart's cause and the disputed initials remain unknown.
+scenes:
+- scene_id: close-the-launch-window
+  pov_character: Iri
+  location: Harbor office and quay-side passage
+  summary: The stated launch deadline arrives without a second verification. The harbor
+    master decides not to send the skiff because the available reading does not establish
+    a safe crossing window, and he explains that the decision is his rather than a
+    conclusion about who altered the chart.
+  key_events:
+  - The launch deadline arrives while the station reading remains the only current
+    observation.
+  - The harbor master distinguishes the reading's recorded conditions from a verified
+    crossing window.
+  - He closes this launch window and records that the skiff will not go today, without
+    claiming the water is proven unsafe.
+  - The family representative hears that the delay has a cost for the waiting school
+    and asks for the basis to be made public.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 8
+  emotional_tone: rising urgency under a costly decision
+- scene_id: record-the-limit
+  pov_character: Iri
+  location: Harbor office, beside the inquiry folder
+  summary: The family representative asks whether Iri's account or the harbor master's
+    trust in her caused the missed crossing. Iri separates the decision from the unresolved
+    chart evidence, and helps make a record that names the station source, its time
+    and limits, and the harbor master's responsibility without assigning an unsupported
+    cause or handler.
+  key_events:
+  - The representative asks whether the chart, Iri, or the harbor master's judgment
+    is responsible for the closed launch window.
+  - Iri states that the current record establishes neither a safe crossing nor who
+    wrote the disputed initials or changed the chart.
+  - The harbor master confirms that the no-go decision belongs to him and asks the
+    clerk to attach the station source and time to the notice.
+  - Iri signs her separate account of what she compared and what she could not verify,
+    leaving the next source comparison open.
+  - The representative takes the notice to the families with the decision and its
+    evidence limits together.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 8
+  emotional_tone: rising urgency under a costly decision
+arc_pushes:
+- Iri acts on the limits she accepted in Chapter 20 by refusing to turn either trust
+  or suspicion into proof, even when a bounded answer cannot spare the families a
+  missed crossing.
+- The current launch window closes, but the chart's cause, the disputed initials'
+  writer, and what the harbor master did with the station's earlier reply remain unresolved.
+contract_compliance:
+- rule: content_rating = R
+  how_honored: The chapter centers on a difficult operational decision and contains
+    no material beyond the accepted rating.
+- rule: explicit_violence = implied_only
+  how_honored: No violence is depicted.
+- rule: explicit_sex = fade_to_black
+  how_honored: No sexual content is included.
+- rule: profanity = moderate
+  how_honored: No profanity is needed for the scenes.
+- rule: on_page_torture = False
+  how_honored: No torture occurs.
+- rule: child_harm = False
+  how_honored: No child is harmed or placed in direct peril on page.
+- rule: mandatory_ending_tone = bittersweet
+  how_honored: The chapter allows a real cost without settling the book's ending tone
+    or final outcome.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 8
+thematic_reinforcement: Pursuing the truth costs the families a missed crossing and
+  costs Iri the shelter of silence, yet the loss must not be turned into an accusation
+  the evidence cannot carry.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-chapter-21-plan-20261209
+  request_id: chapter-21-plan-p7-chapter-21-plan-20261209:d89c028a24d71c85
+  request_sha256: d89c028a24d71c856f41eb43fda377228d1addd7b0e4ec8113d3353b367bb3f0
+  source_fingerprint: 5a596faab38daa9b1285f79987db4d913fd6e5053997a0c2365b941db996dc43
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md

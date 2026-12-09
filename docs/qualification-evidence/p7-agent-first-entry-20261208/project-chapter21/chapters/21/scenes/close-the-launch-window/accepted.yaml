@@ -1,0 +1,39 @@
+candidate_id: close-the-launch-window:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: close-the-launch-window
+  revision: 1
+  content_hash: sha256:635c5b6fb7f8fea152a7a0aa778f5917327f01300019db93d7483266fa3e91de
+  path: chapters\21\scenes\close-the-launch-window.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: agent-assisted
+  provider: OpenAI
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:165d885fcc58be81785882859c897b5f9653c3208fcc3937e31fa55a2b5e6dc0
+generated_at: '2026-12-09T16:21:45.264945+00:00'
+accepted_at: '2026-12-09T16:21:49.222320+00:00'
+accepted_by: p7-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

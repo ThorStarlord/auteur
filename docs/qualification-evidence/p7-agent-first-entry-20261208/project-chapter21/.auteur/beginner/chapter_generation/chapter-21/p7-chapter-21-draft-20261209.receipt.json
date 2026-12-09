@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "command_id": "p7-chapter-21-draft-20261209",
+  "chapter_index": 21,
+  "candidate_id": "chapter-21-p7-chapter-21-draft-20261209",
+  "source_fingerprint": "50a4b69ae70e0d2e6bc570b9fe7100c30f177cb5205e1e49cb8e266968f60a4e",
+  "request_id": "chapter-21-p7-chapter-21-draft-20261209:9737fe7449d304eb",
+  "request_sha256": "9737fe7449d304ebdf6299604eecb7262ea359ff21e3c031f1f65d222dfa676e",
+  "selected_expression_refs": [
+    "chapters/20/final.md"
+  ],
+  "artistic_goal": "Realize the accepted plan in close third-person through Iri. Let the closing launch window and the families' response make the cost concrete; distinguish the time-bound reading from a verified safe window, and Iri's unresolved initials from blame. Keep the chart cause, culprit identity, harbor master's handling of the earlier reply, and the book's final outcome open.",
+  "draft_version": 1,
+  "candidate_sha256": "bc91ca8ce8766b43296a9fa9b1ae3676632b24d67095c3f38c814a5045b6e362",
+  "response_sha256": "7d69cb4bd6cf223a31462da5bbb762cf2856df6f5d5effbba1d07fe434f7647d",
+  "response_file": "p7-chapter-21-draft-20261209.response.json",
+  "provider": "host-agent/Codex/GPT-6.2",
+  "elapsed_seconds": null
+}

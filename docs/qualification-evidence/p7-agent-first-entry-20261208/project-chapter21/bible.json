@@ -1,0 +1,215 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "Turn the premise into an active problem: Before the winter ferry launches at dusk, apprentice watchkeeper Iri finds that the harbor wind chart gives two neighboring inlets the same safe crossing window. The harbor master relies on it to send a rescue skiff toward a stranded school; Iri wants to learn whether she copied an old tide marker, misread the chart, or someone used her name to alter it. I want a fair-clue mystery where uncertainty changes whether people can act together, and where the town must decide what to tell families before the truth is settled. Keep the culprit, exact chart mechanics, and outcome open.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:f0c21b26565d0010b34b39e25b51cb1704ddfea1f9742d03546f1ad53dc2395e"
+    },
+    {
+      "chapter_index": 2,
+      "summary": "Iri carries the bounded chart account into the town, where the still-open rescue decision gives uncertainty immediate social consequences. She then commits to investigate how the matching entries came to be without selecting a cause or deciding whether the skiff should sail.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f"
+    },
+    {
+      "chapter_index": 3,
+      "summary": "Iri compares the harbor chart with an earlier tide record. The older record distinguishes the inlets, but it predates the latest chart and cannot establish which window is safe. She records the discrepancy and asks for a direct comparison before anyone treats it as an explanation.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:006e03b77a7ed5e1ea8de0e44448e5cd1b5fc15ad368c0e322d5edf99c43c2a8"
+    },
+    {
+      "chapter_index": 3,
+      "summary": "Iri compares the harbor chart with an earlier tide record. The older record distinguishes the inlets, but it predates the latest chart and cannot establish which window is safe. She records the discrepancy and asks for a direct comparison before anyone treats it as an explanation.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:a20820ee9590ccc1b7981ace4ce6c740bbef4ee9d87235858bffa869711faf77"
+    },
+    {
+      "chapter_index": 4,
+      "summary": "Iri and the harbor master obtain a present observation of both inlets. The observation records current conditions but does not explain the chart revision or establish which crossing window is safe. Iri preserves the time, source, and limits of the reading and continues seeking the update note.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:62c64913a198ce570aac673aa46094855f0fd438d6be4f5b57bd8423a2e67c6f"
+    },
+    {
+      "chapter_index": 5,
+      "summary": "Iri follows the missing chart-update note into the records room. A register locates a revision packet sent to the harbor office but has no attached table or receipt, so she records the gap without turning it into proof of a cause and asks to trace the next handoff.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:126e2d6479862f712ae9b4fbe51340786138bae8a4fcd33b6c466b0a9135dc94"
+    },
+    {
+      "chapter_index": 6,
+      "summary": "Iri and the harbor master inspect the office receiving book and find an entry for the winter revision packet bearing the harbor master's initials. He recognizes the initials but cannot recall the packet's contents or whether he reviewed them, so Iri records the delivery and his limited recollection separately and asks to trace the routing reference.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:fbaabd11cc0b6529bbb4f48f1ef30223455ad1e28a359429a5f15fae873a0351"
+    },
+    {
+      "chapter_index": 7,
+      "summary": "Iri and the harbor master consult the winter-series routing index and find a route entry sending the revision packet to the North Signal Station log. The entry identifies a destination and date but names no recipient and says nothing about the packet's contents or review, so they agree to seek the station record before drawing a conclusion.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:edb1d5ac0068367fa8dea5c638067f7d34a694d4fd3564945b224d8f40d2a160"
+    },
+    {
+      "chapter_index": 8,
+      "summary": "Iri and the harbor master inspect the North Signal Station winter log. It records the revision packet's arrival and a later request bearing the harbor master's initials for clarification of the duplicated crossing window, but it does not preserve what the station returned. He recognizes his request without recalling the answer; Iri records his involvement and they seek the return register, leaving the chart's cause, safe window, and crossing outcome open.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:a48fa23ffb85e97f8307e3f68798b6888e9f4bc27f3f5a996c12fc050efe8bde"
+    },
+    {
+      "chapter_index": 9,
+      "summary": "Iri and the harbor master trace the North Signal Station return reference through the station register and harbor office receiving book. Matching entries show an envelope was dispatched and received but identify neither its contents nor a reader; Iri records the office's link without deciding whether the chart was changed or who knew what.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:4255f4fc7cb69ca30e29c59912aad7709d0a3444aa8f09b32b6144758b2f223d"
+    },
+    {
+      "chapter_index": 10,
+      "summary": "Iri and the harbor master trace the station return reference into the office correspondence file. A retained station copy asks the office to compare the duplicated crossing windows with a source tide table, but the file does not show who received or read it, what comparison followed, or why the chart came to carry the duplicate windows.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:b91c5ff5cfb36655f2a3f045f6132d8f0fb43e34f3e55dbf7347f3dde2be5e55"
+    },
+    {
+      "chapter_index": 11,
+      "summary": "At the North Signal Station, Iri and the harbor master locate the dated source tide table named in the retained station copy. Its two inlet entries are distinct, and a separate copying instruction says to preserve them independently; the table does not show when the office chart acquired duplicate windows or who prepared the later chart.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:467e05ac3181ea9145a788718c5d9864545427b16b2d1ba3d7b2cda6563ff84e"
+    },
+    {
+      "chapter_index": 12,
+      "summary": "Iri and the harbor master trace the source-table reference into the harbor office chart-copy and transfer record. The record identifies a route into the office but not who prepared or checked the chart, so the duplicate windows remain unexplained. When an inquiry from the families presses for certainty, Iri records what the records establish and what they do not, leaving the crossing decision with the harbor master and following the transfer trail onward.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:908c0a1059c3e99a78db5764d2398b9382a0b7c8763bce49d836e10f20860c56"
+    },
+    {
+      "chapter_index": 12,
+      "summary": "Iri and the harbor master trace the source-table reference into the harbor office chart-copy and transfer record. The record identifies a route into the office but not who prepared or checked the chart, so the duplicate windows remain unexplained. When an inquiry from the families presses for certainty, Iri records what the records establish and what they do not, leaving the crossing decision with the harbor master and following the transfer trail onward.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:73a52453c8e8d1321645f539b263ff971b5baae92fa6dd02f4fa5df687011c54"
+    },
+    {
+      "chapter_index": 13,
+      "summary": "Iri follows the office transfer entry to its linked copy-preparation register. The order lists the two inlet labels separately, but the file contains no completed chart comparison, named preparer, recipient, or copy, narrowing the inquiry to work after the order without establishing who introduced the duplicate windows or why. When the harbor master worries that the surviving order will be heard as proof of his personal involvement, Iri records the boundary between a documented instruction and an undocumented result, and requests the linked receipt counterfoil.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:2a555a0421dacbf60b78cfa67588c0754f53bf8be5c9ad26db9687c68163da18"
+    },
+    {
+      "chapter_index": 14,
+      "summary": "Iri and the clerk locate the preparation order's receipt counterfoil in the weekly outgoing bundle. Its serial matches the order and a dated office-received mark records the paper's return to harbor-office custody, but no individual recipient, finished chart, or comparison is named. Iri records the mark's limited meaning and asks to inspect the corresponding return-book folio, leaving the chart's handling and the crossing decision unresolved.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:eb7d8a6b12a51b201537dc8cb20fa650d18a08d63fa8d416884ae54e299faec4"
+    },
+    {
+      "chapter_index": 15,
+      "summary": "Iri and the clerk match the preparation order's counterfoil to its weekly return-book folio and find a later route to the shared chart desk, still without a named recipient or record of comparison. When a representative of the stranded-school families asks whether the chart was checked, Iri and the harbor master explain what the folio can establish and what it cannot. Iri records the office route and requests the chart-desk movement sheet, keeping responsibility and the crossing decision open.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:6125a264532c0ffadbfa2f31754696bb7161cd032c54d548a0f70046bb16f2bc"
+    },
+    {
+      "chapter_index": 16,
+      "summary": "Iri and the clerk examine the chart-desk movement sheet and find the duplicated-chart reference beside initials consistent with Iri's, with no authenticated handler or comparison result. Iri cannot dismiss the possibility that she handled the mark or claim that another person used her name; she preserves the uncertainty, keeps the harbor master's crossing authority intact, and gives the families a precise update that implicates her own reliability without resolving the cause.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:0043efcadb700337fcdd926e5dd4e3ebfaeacaab3d8db1b8a3e201aa7ff0b2f8"
+    },
+    {
+      "chapter_index": 17,
+      "summary": "Iri and the clerk check the movement-sheet date against the watch-book entry Iri used for comparison. The entry records her office watch on that date but does not mention the duplicated-chart reference or identify who wrote the disputed initials. Iri permits the separate source to be cross-referenced and tells the family representative that the new record places her on watch without proving she handled or altered the chart; the harbor master keeps the crossing decision open.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:c2b62c08dfa3efd702f8aadbfae339525ce71b64515099d85cf350d49e2438c5"
+    },
+    {
+      "chapter_index": 18,
+      "summary": "Iri and the clerk distinguish the office-watch and movement-sheet sources in the public account, then consult the office assignment roster for the same date. The roster places several people on the office watch but records no chart-desk task, so Iri declines to name a handler and asks the clerk to check whether a separate chart-room access record exists while the harbor master keeps the crossing decision pending a current reading.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:71d204fdc76ef1d8fe08aac1144a3d68c01b18600a59d3abb1193e290b0705f2"
+    },
+    {
+      "chapter_index": 19,
+      "summary": "Iri follows the clerk's index check for a chart-room access record and learns that no sign-out register is listed for the relevant period, a result that cannot establish whether access occurred. She carries that limit into a renewed conversation with the family representative and remains publicly available to continue the search while the harbor master retains the crossing decision pending a current reading.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:ea448ed876fcdaa67df21f69e2ca65e541e72bd1fc45fa69b8add7ebdc94fb57"
+    },
+    {
+      "chapter_index": 20,
+      "summary": "A time-stamped reading from the water station reaches the harbor office, forcing Iri and the harbor master to distinguish present observations from what remains unknown about the duplicated chart. When the families need a usable answer, Iri accepts that trust and the old record trail cannot settle the crossing decision; she helps give a bounded account while the harbor master retains authority pending verification.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:1efe5704a162bb3f52d8d3bacd0c535d21522c5bf7948ecb8a7b2abf37fa490c"
+    },
+    {
+      "chapter_index": 21,
+      "summary": "The launch window closes without a verification that can support a crossing decision, and the harbor master declines to send the skiff on the time-bound station reading alone. Iri helps record the decision and its limits for the waiting families, accepting that a truthful account may leave them with a real loss while the chart's cause and the disputed initials remain unknown.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:bc91ca8ce8766b43296a9fa9b1ae3676632b24d67095c3f38c814a5045b6e362"
+    }
+  ],
+  "realized_tension": [
+    null,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8
+  ]
+}
