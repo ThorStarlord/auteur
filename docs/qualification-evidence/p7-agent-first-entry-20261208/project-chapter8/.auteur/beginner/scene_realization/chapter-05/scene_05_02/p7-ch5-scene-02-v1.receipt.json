@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "workspace-p7-vision",
+  "chapter_index": 5,
+  "scene_id": "scene_05_02",
+  "command_id": "p7-ch5-scene-02-v1",
+  "request_id": "scene_05_02-p7-ch5-scene-02-v1:dc051ae8d2585e91",
+  "request_sha256": "dc051ae8d2585e9164487b8a21573c899f8b0d04fc4a65b808a28bd43e20e403",
+  "outline_sha256": "sha256:922930d412dabb0fe58e6d9317320a39149fa31ac7c09c930e47a17b4e2a8fe5",
+  "chapter_sha256": "126e2d6479862f712ae9b4fbe51340786138bae8a4fcd33b6c466b0a9135dc94",
+  "excerpt_sha256": "0a2d1efeb2ebdf926e00be90b1fa3c7b9f4e068eb84f434bc564034ee7d431e8",
+  "source_excerpt": "The keeper watched her write. \"You are recording the blank as well?\" the keeper asked.\n\n\"I am recording that there is no attachment with this entry.\"\n\n\"That is not the same thing.\"\n\n\"No. It is not the same thing as saying the paper is lost. It is not the same thing as saying there was never a paper.\"\n\n\"And if someone makes a copy of the page?\" The keeper's voice had gone flatter. \"They may write that the records room sent a packet with no table. They may decide I removed it. Or that I sent a chart without the note. People are already asking what happened to the crossing window. They will want a person to point at.\"\n\nIri looked down at the entry again. The destination was clear. The contents were not. It was possible that the keeper had made a mistake; it was possible that a note had been filed elsewhere; it was possible that no note had been attached to the packet. The entry alone could not distinguish among those things. None of those possibilities let her assign fault.",
+  "request_file": "p7-ch5-scene-02-v1.request.json",
+  "response_file": "p7-ch5-scene-02-v1.response.json",
+  "candidate_file": "p7-ch5-scene-02-v1.candidate.yaml",
+  "response_sha256": "b48aa48c5c7ba1c1e00c0261f0265975d712c1d2a8346ac862ca709a94f66a82",
+  "candidate_sha256": "340a10290aa9995365aed31f26fad69478fec6ca62b008c9ca3b8f1f9790c8cc",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:ef9be3e89503d65306cbb53d680f0eeb11bda86a0010ceeaa5db049976f3d8ae",
+  "accepted_revision": 1
+}

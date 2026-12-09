@@ -1,22 +1,22 @@
 {
-  "title": "P7 agent-first whole-story Architecture through a seven-Chapter working Book proposal",
-  "captured_at": "2026-12-08T21:35:48.352109-03:00",
+  "title": "P7 agent-first whole-story Architecture through an eight-Chapter working Book proposal",
+  "captured_at": "2026-12-08T22:13:20-03:00",
   "repository": {
     "root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206",
     "git_common_dir": "H:/GithubRepositories/auteur/.git",
     "branch": "codex/series-book7-20261206",
-    "source_commit": "65c71fbb3af93a1537bf45b90616bbd7b402a03e",
+    "source_commit": "1658b25b51f8f3b0864ca9ab81c481aaebba5dec",
     "integrated_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
     "pr": 703,
     "pr_state": "open_draft",
-    "local_code_head": "65c71fbb3af93a1537bf45b90616bbd7b402a03e"
+    "local_code_head": "1658b25b51f8f3b0864ca9ab81c481aaebba5dec"
   },
   "execution": {
     "python": "C:\\Python314\\python.exe",
     "imported_source": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
     "disposable_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
     "workspace_id": "workspace-p7-vision",
-    "project_snapshot": "project-chapter7/ is the current post-Chapter-7 state (420 non-lock files); project-chapter6/ and project-chapter4/ remain earlier retained checkpoints. Snapshot manifest: commands/project-chapter7-snapshot.json."
+    "project_snapshot": "project-chapter8/ is the current post-Chapter-8 state (485 non-lock files); project-chapter7/ and earlier snapshots remain retained. Snapshot manifest: commands/project-chapter8-snapshot.json."
   },
   "journey": {
     "entry": "one Story Vision, no manual graph construction required",
@@ -488,30 +488,271 @@
         "completed": false,
         "published": false
       }
+    },
+    "chapter_08": {
+      "plan": {
+        "status": "accepted",
+        "request_id": "chapter-08-plan-p7-chapter-8-plan:21c46525b595a447",
+        "request_sha256": "21c46525b595a447f7f861d77464d9f296c929c2687562a21673a3e36fa6659f",
+        "source_fingerprint": "361b27f702112308763fa563f3c28e39b87f463e903c682197fda67c47a00f2c",
+        "candidate_sha256": "89ef603924a0112b4d7869519984d18a50e843050e441fc37bfc1528032277c7",
+        "accepted_artifact_id": "chapter_08",
+        "accepted_revision": 1,
+        "accepted_artifact_content_hash": "sha256:03e975a81bc41b8914fcb483e229ce97007389262a1f4451e828b7d6b798c711",
+        "accepted_content_sha256": "89ef603924a0112b4d7869519984d18a50e843050e441fc37bfc1528032277c7",
+        "accepted_prior_chapters": 7
+      },
+      "draft": {
+        "status": "complete",
+        "request_id": "chapter-08-p7-chapter-8-draft-v1:9f015d4bcff10c4a",
+        "request_sha256": "9f015d4bcff10c4ac96e2d1fa3d3801e939fb533bc50cd8b062c85bed36ec1c1",
+        "candidate_sha256": "a48fa23ffb85e97f8307e3f68798b6888e9f4bc27f3f5a996c12fc050efe8bde",
+        "provider": "host-agent/Codex host agent/GPT-6.2",
+        "word_count": 3111,
+        "accepted": true,
+        "accepted_by_owner": true,
+        "acceptance_command_id": "p7-chapter-8-keep-v1",
+        "acceptance_candidate_sha256": "a48fa23ffb85e97f8307e3f68798b6888e9f4bc27f3f5a996c12fc050efe8bde",
+        "blocking_findings": [],
+        "warnings": [],
+        "stale_after_scene_acceptance": false,
+        "formal_critic_artifact_available": false,
+        "plan_alignment": {
+          "status": "unobservable",
+          "planned_scene_count": 3,
+          "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+        },
+        "creative_discoveries": []
+      },
+      "scene_realization_first_candidates_rejected_by_owner": [
+        {
+          "scene_id": "scene_08_01",
+          "command_id": "p7-ch8-scene-01-v1",
+          "acceptance_response": "HTTP 422: Scene Realization failed Layer 3 knowledge validation",
+          "violations": [
+            {
+              "type": "knowledge_gap",
+              "fact": "The receiver mark is too faint to identify, and the log does not show who reviewed the packet.",
+              "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+              "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+            },
+            {
+              "type": "knowledge_gap",
+              "fact": "The station winter log has a dated arrival entry matching the route code.",
+              "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+              "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+            }
+          ]
+        },
+        {
+          "scene_id": "scene_08_02",
+          "command_id": "p7-ch8-scene-02-v1",
+          "acceptance_response": "HTTP 422: Scene Realization failed Layer 3 knowledge validation",
+          "violations": [
+            {
+              "type": "inconsistent_entry_exit",
+              "fact": "The station log records an arrival but no identifiable receiver.",
+              "message": "Entry knowledge disappeared from the scene exit without an explicit questioned outcome.",
+              "suggestion": "Carry the exact fact into exit_state or list it in outcome.knowledge_questioned."
+            },
+            {
+              "type": "knowledge_gap",
+              "fact": "The harbor master identifies the initials as his but does not remember the response or whether a revised table accompanied it.",
+              "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+              "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+            },
+            {
+              "type": "knowledge_gap",
+              "fact": "The station log links a later request for clarification of the duplicated crossing window to the packet reference.",
+              "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+              "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+            }
+          ]
+        },
+        {
+          "scene_id": "scene_08_03",
+          "command_id": "p7-ch8-scene-03-v1",
+          "acceptance_response": "HTTP 422: Scene Realization failed Layer 3 knowledge validation",
+          "violations": [
+            {
+              "type": "inconsistent_entry_exit",
+              "fact": "The harbor master recognizes the station clarification request as his, but does not recall the response.",
+              "message": "Entry knowledge disappeared from the scene exit without an explicit questioned outcome.",
+              "suggestion": "Carry the exact fact into exit_state or list it in outcome.knowledge_questioned."
+            },
+            {
+              "type": "knowledge_gap",
+              "fact": "The return entry does not name the contents or recipient.",
+              "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+              "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+            },
+            {
+              "type": "knowledge_gap",
+              "fact": "The station return register links the packet reference to an item sent to the harbor office on a later date.",
+              "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+              "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+            }
+          ]
+        }
+      ],
+      "scene_realizations_and_expressions": [
+        {
+          "scene_id": "scene_08_01",
+          "slug": "station-log-entry",
+          "realization": {
+            "first_candidate": {
+              "command_id": "p7-ch8-scene-01-v1",
+              "candidate_sha256": "8448a037390bb4622b40440706fc90f917512b13e33be2be851b57d274676904",
+              "validation_rejected": true
+            },
+            "accepted_candidate": {
+              "command_id": "p7-ch8-scene-01-v2",
+              "request_id": "scene_08_01-p7-ch8-scene-01-v2:35f224c8653d185d",
+              "request_sha256": "35f224c8653d185dc33efbdb66fbb3cb93f5716a140c4d83a22894fec2134ffe",
+              "candidate_sha256": "07a236983be03675ee33f682b50f848f471abd1fd59e462c4d79466ac77e5a28",
+              "accepted_content_hash": "sha256:e47a14b3c9aa561f33c8dd760be7aaceb594420178a88514fe8fec318a446f77",
+              "accepted_revision": 1,
+              "lifecycle": "accepted",
+              "health": "valid",
+              "freshness": "fresh"
+            }
+          },
+          "expression": {
+            "candidate_id": "station-log-entry:prose_v001",
+            "revision": 1,
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh",
+            "content_hash": "sha256:927f18b4ff0e360de4044e27d40249c1031076834793b5f41f64e56b9eed2164",
+            "validation_findings": [],
+            "word_count": 960
+          }
+        },
+        {
+          "scene_id": "scene_08_02",
+          "slug": "clarification-request",
+          "realization": {
+            "first_candidate": {
+              "command_id": "p7-ch8-scene-02-v1",
+              "candidate_sha256": "2c4c1149c201801d509c76b60d480a229884c0304a87aeb4ff81c4de4694eec3",
+              "validation_rejected": true
+            },
+            "accepted_candidate": {
+              "command_id": "p7-ch8-scene-02-v2",
+              "request_id": "scene_08_02-p7-ch8-scene-02-v2:051866ee13c230da",
+              "request_sha256": "051866ee13c230da6c4ba0dde84b960be5ca109011014ade567b7e411ae2d0c9",
+              "candidate_sha256": "ecc1b1d9a6f63ec52f28d7dd5bb692d4c73877db6f1419c626ff392fab55b65b",
+              "accepted_content_hash": "sha256:de8defd3ee7a64e05fd7cb99c9aea4ea60749445828dfe75c3af704752f1d12b",
+              "accepted_revision": 1,
+              "lifecycle": "accepted",
+              "health": "valid",
+              "freshness": "fresh"
+            }
+          },
+          "expression": {
+            "candidate_id": "clarification-request:prose_v001",
+            "revision": 1,
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh",
+            "content_hash": "sha256:02a714652219aefe1b8c80f2d16f139b4c27ec240df4eae814b7598848353c4c",
+            "validation_findings": [],
+            "word_count": 842
+          }
+        },
+        {
+          "scene_id": "scene_08_03",
+          "slug": "record-the-trust-cost",
+          "realization": {
+            "first_candidate": {
+              "command_id": "p7-ch8-scene-03-v1",
+              "candidate_sha256": "2c7a151ed9005af0c5081df403e491459de9e5c7ad2283edc87b6449062a2b12",
+              "validation_rejected": true
+            },
+            "accepted_candidate": {
+              "command_id": "p7-ch8-scene-03-v2",
+              "request_id": "scene_08_03-p7-ch8-scene-03-v2:b682d7cd40455f32",
+              "request_sha256": "b682d7cd40455f322e91bd74c81ab881039c8f9da9506a61800837e7e2a452bc",
+              "candidate_sha256": "d459083eae7ce1ff0343c7b5209b75441febb5f07d6587843bff1fde95fe6bb7",
+              "accepted_content_hash": "sha256:91bf02a9740f156ac1e3d764a406c248fd40739f33a8090e5fdfc84d98fb2322",
+              "accepted_revision": 1,
+              "lifecycle": "accepted",
+              "health": "valid",
+              "freshness": "fresh"
+            }
+          },
+          "expression": {
+            "candidate_id": "record-the-trust-cost:prose_v001",
+            "revision": 1,
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh",
+            "content_hash": "sha256:8e48ba84b5c18208671384d4264a9c4eb355864f5500b321e25777db7d54e033",
+            "validation_findings": [],
+            "word_count": 1305
+          }
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_08:expression_v001",
+        "revision": 1,
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "health": "valid",
+        "review_state": "none",
+        "content_hash": "sha256:451ccdad2155bbbe3b2db144109f02a28a4c82af99945fa6046bda171d5d398f",
+        "scene_order": [
+          "station-log-entry",
+          "clarification-request",
+          "record-the-trust-cost"
+        ]
+      },
+      "book_v008": {
+        "id": "book_01:expression_v008",
+        "lifecycle": "proposed",
+        "authority": "derived",
+        "freshness": "fresh",
+        "chapters": [
+          "chapter_01",
+          "chapter_02",
+          "chapter_03",
+          "chapter_04",
+          "chapter_05",
+          "chapter_06",
+          "chapter_07",
+          "chapter_08"
+        ],
+        "export": "export/eight-chapter-working-book-v008.md",
+        "export_sha256": "e09bd0ea3ee00813dfb6b7502e90523d905bdfd9223b11c563b88ac77bef1696",
+        "export_word_count": 24766,
+        "accepted": false,
+        "completed": false,
+        "published": false
+      }
     }
   },
   "fresh_process_recovery": {
-    "processes": 5,
+    "processes": 3,
     "all_exit_codes_zero": true,
-    "source_commit": "65c71fbb3af93a1537bf45b90616bbd7b402a03e",
+    "source_commit": "1658b25b51f8f3b0864ca9ab81c481aaebba5dec",
     "current_stage": "reasoning",
-    "accepted_chapters": "7 of 25 planned Chapters accepted",
-    "accepted_scene_count": 16,
-    "proposed_book": "book_01:expression_v007",
+    "accepted_chapters": "8 of 25 planned Chapters accepted",
+    "accepted_scene_count": 19,
+    "proposed_book": "book_01:expression_v008",
     "book_freshness": "fresh",
     "structure_errors": 0,
     "structure_warnings": 4,
     "workflow_blockers": [],
     "workflow_errors": [],
     "next_action": {
-      "label": "Continue with Chapter 8",
-      "command": "auteur plan render blueprint.yaml 8",
+      "label": "Continue with Chapter 9",
+      "command": "auteur plan render blueprint.yaml 9",
       "authority": "read_only",
       "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
       "auto_executable": false
     },
     "warning": "Project schema v0 is older than current v1; no migration was applied.",
-    "evidence": "commands/fresh-process-product-recovery-chapter7.json"
+    "evidence": "commands/fresh-process-product-recovery-chapter8.json"
   },
   "validation": {
     "source_commit": "a34e2bdd36bcd6b09fa33267ec8e93f4dd7698ae",
@@ -585,6 +826,26 @@
       "ruff": "passed",
       "git_diff_check": "passed",
       "environment_note": "Pytest exited 0, then Windows emitted the known shared pytest-current cleanup PermissionError."
+    },
+    "chapter8_focused": {
+      "source_commit": "1658b25b51f8f3b0864ca9ab81c481aaebba5dec",
+      "command": "python -m pytest tests/test_beginner_post_draft.py tests/test_creative_divergence_relevance.py tests/test_beginner_post_draft_server.py -q -rA",
+      "collected": 32,
+      "passed": 32,
+      "skipped": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "failed": 0,
+      "errors": 0,
+      "ruff": "passed",
+      "git_diff_check": "passed",
+      "environment_note": "Pytest exited 0 and printed the known Windows pytest-current cleanup PermissionError afterward."
+    },
+    "creative_discovery_location_hint_repair": {
+      "finding": "Chapter 8 prose generated low-confidence place hints from referential phrases (for example 'our office', 'turn toward the office', and 'enter its records room').",
+      "repair": "Limit inferred location phrases to three words and stop at possessive pronouns; the Chapter 8 review now emits no additive discoveries for the accepted draft.",
+      "regression": "A TDD-first test failed before the repair for the exact referential/nested-place pattern; after the repair the complete focused post-draft, discovery, and served review slice passed 32/32.",
+      "commit": "1658b25b51f8f3b0864ca9ab81c481aaebba5dec"
     }
   },
   "obligations_advanced": [
@@ -598,12 +859,12 @@
   ],
   "claim_ceiling": [
     "Candidate-branch implementation only; PR #703 remains open and draft.",
-    "The disposable journey has seven of 25 planned Chapters, 16 accepted Scene Realizations, and a fresh proposed but unaccepted Book v007; this does not establish Book completion or C7/M4.",
+    "The disposable journey has eight of 25 planned Chapters, 19 accepted Scene Realizations, and a fresh proposed but unaccepted Book v008; this does not establish Book completion or C7/M4.",
     "C1-C12/M6 are not jointly reconciled. Human usability, independent creative effectiveness, full L3 regression, and release qualification are not established.",
-    "Chapter 7 has no formal critic artifact, and the prose Scene count is unobservable by heading count.",
-    "Project schema v0 is older than v1; no migration was applied."
+    "Chapter 8 has no formal critic artifact, and prose Scene count remains unobservable because it has no explicit Scene headings.",
+    "The project schema remains v0 against current schema v1; no migration was applied."
   ],
-  "next_responsibility": "Continue from the fresh-process workflow action to Chapter 8 through the existing Chapter planning owner; preserve accepted Story Identity and Blueprint and keep the chart cause, safe crossing window, culprit, and skiff outcome open.",
+  "next_responsibility": "Continue from the fresh-process workflow action to Chapter 9 through the existing Chapter planning owner; preserve accepted Story Identity and Blueprint and keep the chart cause, safe crossing window, culprit, and skiff outcome open.",
   "implementation": {
     "change": "Chapter-N Scene Realization uses current accepted Chapter plans and prose; the Studio now explicitly projects unaccepted Scene drafts before loading later-Chapter Scene state. Chapter draft freshness excludes the Chapter?s own acceptance event/final while retaining prior-Chapter evidence.",
     "regression": "First Chapter acceptance no longer stales its own draft; prior-Chapter Bible events still stale a later draft; served Chromium creates a Chapter-N projection without a manual helper call.",
@@ -619,7 +880,7 @@
     ],
     "latest_finding": "Chapter 7 review emitted false additive-discovery hints and downstream Scene acceptance marked accepted prose stale.",
     "latest_repair": "The deterministic hints ignore Markdown headings and stop at internal through; the Chapter prose freshness fingerprint excludes current-Chapter Scenes but continues tracking earlier accepted context.",
-    "latest_code_commit": "65c71fbb3af93a1537bf45b90616bbd7b402a03e",
+    "latest_code_commit": "1658b25b51f8f3b0864ca9ab81c481aaebba5dec",
     "post_draft_review_repair": "Filter Markdown heading text from additive named-entity hints; stop location candidates at an internal 'through' preposition; exclude current-Chapter Scene Realizations from the accepted prose freshness fingerprint.",
     "post_draft_review_repair_finding": "Chapter 7 review misclassified its title and an action phrase as story additions, and downstream Scene Realization acceptance incorrectly marked accepted prose stale.",
     "post_draft_review_repair_regressions": [
@@ -628,15 +889,18 @@
       "A real accepted current-Chapter Scene Realization does not stale accepted prose.",
       "A prior Chapter Bible event still stales the next Chapter draft."
     ],
-    "post_draft_review_repair_code_commit": "65c71fbb3af93a1537bf45b90616bbd7b402a03e"
+    "post_draft_review_repair_code_commit": "65c71fbb3af93a1537bf45b90616bbd7b402a03e",
+    "chapter8_location_hint_finding": "Chapter 8 prose generated low-confidence place hints from referential phrases (for example 'our office', 'turn toward the office', and 'enter its records room').",
+    "chapter8_location_hint_repair": "Limit inferred location phrases to three words and stop at possessive pronouns; the Chapter 8 review now emits no additive discoveries for the accepted draft.",
+    "chapter8_location_hint_regression": "A TDD-first test failed before the repair for the exact referential/nested-place pattern; after the repair the complete focused post-draft, discovery, and served review slice passed 32/32."
   },
   "snapshot": {
-    "path": "project-chapter7/",
-    "files": 420,
+    "path": "project-chapter8/",
+    "files": 485,
     "lock_files_excluded": 25,
-    "manifest": "commands/project-chapter7-snapshot.json",
-    "manifest_sha256": "e20bc2fdd2c77a20eeadf918db695bf0da129e55a81ad3b0d7509e1dcd30ddda",
+    "manifest": "commands/project-chapter8-snapshot.json",
+    "manifest_sha256": "129eb54bc5c8a09f15be8389c81878f5d77596228b0e60ab59dc4a9f2daa5d49",
     "byte_identical_non_lock_files": true,
-    "prior_snapshot": "project-chapter6/ (361 files; retained)"
+    "prior_snapshot": "project-chapter7/ (420 files) retained; project-chapter6/ and project-chapter4/ remain earlier checkpoints."
   }
 }

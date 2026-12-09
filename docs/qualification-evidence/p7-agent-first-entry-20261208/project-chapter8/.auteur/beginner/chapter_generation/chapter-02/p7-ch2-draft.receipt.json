@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "command_id": "p7-ch2-draft",
+  "chapter_index": 2,
+  "candidate_id": "chapter-02-p7-ch2-draft",
+  "source_fingerprint": "c952e786cea9c15830deed43220ff2638f3a429165f6d2a3cfb09e6e5f21e66d",
+  "request_id": "chapter-02-p7-ch2-draft:1cb40d76138d2506",
+  "request_sha256": "1cb40d76138d25064cb632ed7693884c07566f551614786980d8a7cea6b3915c",
+  "selected_expression_refs": [
+    "chapters/01/final.md"
+  ],
+  "artistic_goal": "Use close third-person through Iri. Let her careful attention distinguish what the chart states from what anyone infers. Continue from the accepted Chapter 1 note and town conversation; preserve the culprit, exact chart mechanics, and skiff outcome as unresolved. Avoid repeating Chapter 1; make this chapter advance the town communication and Iri's commitment to investigate.",
+  "draft_version": 1,
+  "candidate_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+  "response_sha256": "7f06681f02edd4b4128e694506e264c5f5468c14d8f90ab243989542f4c98a37",
+  "response_file": "p7-ch2-draft.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

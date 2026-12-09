@@ -1,0 +1,56 @@
+artifact_id: chapter-02-town-account
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:1be35da50255e8cdc6c026149f34c4683bca59fea5c68a87093d8fd8e7daeac4
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_02
+  projected_hash: sha256:5f728795d3d280251f6fb8936f478b09aa6bc15231b223c153caca736338b687
+  full_content_hash: sha256:6bd55365f53b36f4bd145c4e07f050e64d54a4b1744e6e777a9adcac3f984ade
+  fields:
+  - chapters.chapter_02
+  revision: null
+- artifact_id: chapter_02
+  artifact_type: chapter_outline
+  path: chapters\02\outline.yaml
+  kind: structural
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:c96abccbc55e3abb56273cd8cd513c0343b4d173648c12f96807bced78e0052d
+  full_content_hash: sha256:c96abccbc55e3abb56273cd8cd513c0343b4d173648c12f96807bced78e0052d
+  fields: []
+  revision: 1
+- artifact_id: chapter_02_accepted_prose
+  artifact_type: accepted_chapter_prose
+  path: chapters\02\final.md
+  kind: semantic
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:601e0f7980518327adfc8dcf48001f17be94692f2c41b2a43e08fb901c914a3b
+  full_content_hash: sha256:601e0f7980518327adfc8dcf48001f17be94692f2c41b2a43e08fb901c914a3b
+  fields: []
+  revision: null
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-08T21:13:00.633000+00:00'
+accepted_by: author
+rationale: Accepted after review in the Beginner Scene Realization handoff.
