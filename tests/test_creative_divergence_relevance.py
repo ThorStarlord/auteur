@@ -45,3 +45,15 @@ def test_ignores_action_phrase_before_a_place_head() -> None:
         "The book was built to move information through an office, not to say what it meant."
     )
     assert "move information through an office" not in discovered
+
+
+def test_ignores_referential_office_phrases_and_nested_place_mentions() -> None:
+    discovered = {
+        item["value"]
+        for item in infer_creative_discoveries(
+            "She carried the copy to our office, turned toward the office, "
+            "and entered its records room. The edge matched the harbor office route mark.",
+            baseline_text="the harbor office and the North Signal Station records room",
+        )
+    }
+    assert discovered == set()

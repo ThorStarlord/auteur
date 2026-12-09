@@ -13,12 +13,13 @@ from typing import Any, Iterable
 _NAME_RE = re.compile(r"\b([A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,2})\b")
 _LOCATION_RE = re.compile(
     r"\b(?:at|in|inside|into|to|from)\s+(?:the\s+)?"
-    r"([a-z][a-z'-]*(?:\s+[a-z][a-z'-]*){0,4})",
+    r"([a-z][a-z'-]*(?:\s+[a-z][a-z'-]*){0,2})",
     re.IGNORECASE,
 )
 _STOP_LOCATION_WORDS = {
     "and", "but", "who", "that", "which", "where", "when", "while", "with",
     "after", "before", "because", "as", "then", "there", "here", "through",
+    "our", "their", "his", "her", "its",
 }
 _PLACE_HEAD_WORDS = {
     "alley", "apartment", "archive", "attic", "bar", "basement", "beach",
