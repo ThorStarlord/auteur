@@ -22,6 +22,8 @@ Chapter-owned Expression section.
 Only that heading is read from accepted Chapter prose; the Scene Expressions
 remain the source of the assembled Scene sections. The Chapter title is never
 copied into Scene prose or Realization.
+Composition rejects a Scene Expression that begins with the same heading so
+the assembled Chapter cannot render its title twice.
 
 ## Stable markers
 

@@ -101,6 +101,22 @@ def test_chapter_title_reconciliation_stays_at_chapter_scope(tmp_path: Path) -> 
     assert proposals["proposal_ids"] == []
 
 
+def test_chapter_composition_rejects_title_repeated_as_scene_heading(tmp_path: Path) -> None:
+    project, scenes, _ = make_project(tmp_path)
+    final = project / "chapters" / "07" / "final.md"
+    final.parent.mkdir(parents=True, exist_ok=True)
+    final.write_text("# The Column\n\nAccepted Chapter prose.\n", encoding="utf-8")
+    scene = next(path for path in scenes if path.stem == "scene_07_02")
+    expressions = ExpressionStore(project)
+    expressions.generate(scene, "# The Column\n\nProse for scene_07_02.")
+    expressions.accept("scene_07_02:prose_v002")
+
+    store = ChapterExpressionStore(project)
+    with pytest.raises(ValueError, match="Chapter title is also present in Scene Expression"):
+        store.compose("07")
+    assert not (store.chapter_dir("07") / "chapter_v001.yaml").exists()
+
+
 def test_chapter_composition_reads_cartographer_scene_id_fields(tmp_path: Path) -> None:
     project, _, _ = make_project(
         tmp_path,

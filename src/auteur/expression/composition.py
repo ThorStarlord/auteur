@@ -303,6 +303,11 @@ class ChapterExpressionStore:
             if scene_status.health != "valid":
                 raise ValueError(f"Scene Realization is invalid: {scene_id}")
             prose = prose_path.read_text(encoding="utf-8")
+            if chapter_title is not None and self._first_level_heading(prose) == chapter_title:
+                raise ValueError(
+                    "Chapter title is also present in Scene Expression; "
+                    f"remove the Chapter heading from Scene prose: {scene_id}"
+                )
             selected.append({"scene_id": scene_id, "expression_candidate_id": scene_meta["candidate_id"], "expression_revision": int(scene_meta["revision"]), "expression_content_hash": _hash_text(prose_path.read_text(encoding="utf-8")) if scene_overrides and scene_id in scene_overrides else scene_meta["content_hash"], "source_scene_revision": scene_status.revision, "source_scene_content_hash": chapter_store.content_hash(scene_path), "freshness": scene_freshness, "review_state": scene_meta.get("review_state", "none")})
             start = f"<!-- auteur:scene id={scene_id} expression_revision={int(scene_meta['revision'])} -->"
             end = f"<!-- auteur:end-scene id={scene_id} -->"
