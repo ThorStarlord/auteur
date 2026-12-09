@@ -1054,22 +1054,37 @@ def analyze_structure(
                 # No override: raise standard warning with rich recommendation flow
                 rec_flow = {
                     "selected_genre": contract_snap.genre_id.value if hasattr(contract_snap.genre_id, "value") else str(contract_snap.genre_id),
-                    "load_bearing_expectation": "emotional_runway_before_betrayal",
-                    "user_override": "remove_long_build_up",
+                    "load_bearing_expectation": "emotional_runway",
+                    "user_override": "compress_setup",
                     "auteur_diagnosis": "genre_contract_risk",
-                    "consequence": "Audience may not emotionally invest in the bond, weakening betrayal impact.",
+                    "consequence": (
+                        "The selected genre contract's expected setup may be underdeveloped, "
+                        "making its central stakes or relationships harder for readers to follow."
+                    ),
                     "options": {
                         "preserve_genre": {
-                            "recommendation": "Use compressed emotional runway instead of deleting setup."
+                            "recommendation": (
+                                "Use the selected contract's compression strategies to preserve its "
+                                "required setup beats in fewer scenes."
+                            )
                         },
                         "subvert_genre": {
-                            "recommendation": "Make the suddenness itself the product: shock, destabilization, brutality."
+                            "recommendation": (
+                                "If the author intends to change the expected audience effect, state that "
+                                "alternative promise and its cost while preserving the other selected commitments."
+                            )
                         },
                         "reclassify": {
-                            "recommendation": "Treat this as betrayal vignette / dark transgression rather than full netorare."
+                            "recommendation": (
+                                "Reassess whether the selected genre contract fits the intended story; "
+                                "name another contract only when it is explicitly chosen."
+                            )
                         },
                         "override_anyway": {
-                            "recommendation": "Proceed, but mark genre confidence lower."
+                            "recommendation": (
+                                "Proceed with an explicit author rationale and keep any unmet setup "
+                                "expectations visible."
+                            )
                         }
                     }
                 }
@@ -1089,11 +1104,11 @@ def analyze_structure(
                         ],
                         repair_options=RepairOptions(
                             preserve_intent=[
-                                "Increase story container length to a longer format (e.g., novel or novella) to give the emotional runway sufficient scene budget.",
-                                "Use compressed setup strategies to deliver the required emotional foundation in fewer scenes."
+                                "Increase story container length if needed to deliver the selected contract's required setup beats.",
+                                "Use its documented compression strategies to preserve required setup in fewer scenes."
                             ],
                             challenge_intent=[
-                                "Proceed with the short container but ensure maximum efficiency in establishing relationship/world baselines."
+                                "Revisit the selected genre or runway expectation if it conflicts with the accepted story direction."
                             ],
                         ),
                         genre_recommendation_flow=rec_flow
@@ -1102,31 +1117,39 @@ def analyze_structure(
             else:
                 # Override is present: suppress warning and output consequence warning/advice
                 from auteur.blueprint import OverrideType
-                if override.override_type in (OverrideType.SAFE_VARIATION, OverrideType.COMPRESSION):
+                if override.override_type == OverrideType.COMPRESSION:
                     rule_suffix = "compressed"
                     msg = (
                         f"The '{contract_snap.display_name}' runway expectation is overridden via compression: "
                         f"'{override.user_override}'. Use compressed setup strategies to deliver the "
-                        f"required emotional foundation in fewer scenes."
+                        f"required setup in fewer scenes."
                     )
-                    preserve = ["Establish the relationship through high-density scene work."]
+                    preserve = ["Preserve the selected contract's required setup beats through compressed scene work."]
+                elif override.override_type == OverrideType.SAFE_VARIATION:
+                    rule_suffix = "safe_variation"
+                    msg = (
+                        f"The '{contract_snap.display_name}' runway expectation is adapted through a safe variation: "
+                        f"'{override.user_override}'. Keep the intended audience promise legible and preserve "
+                        f"the other selected genre commitments."
+                    )
+                    preserve = ["Keep the varied setup expectation explicit while preserving other required beats."]
                 elif override.override_type == OverrideType.SUBVERSION:
                     rule_suffix = "subverted"
                     msg = (
                         f"The '{contract_snap.display_name}' runway expectation is overridden via subversion: "
-                        f"'{override.user_override}'. Make the suddenness itself the product: shock, "
-                        f"destabilization, or brutality."
+                        f"'{override.user_override}'. Make the intended alternative audience effect legible, "
+                        f"and preserve the other selected genre commitments."
                     )
-                    preserve = ["Deliver alternative transgressive products to satisfy the audience."]
+                    preserve = ["Make the intended alternative audience effect legible without implying unselected content."]
                 else: # RECLASSIFICATION
                     rule_suffix = "reclassified"
                     msg = (
                         f"The '{contract_snap.display_name}' runway expectation is overridden via reclassification: "
-                        f"'{override.user_override}'. This breaks the standard Netorare contract."
+                        f"'{override.user_override}'. Review whether another explicitly selected genre contract "
+                        f"better fits the intended story; Auteur does not infer a replacement genre."
                     )
                     preserve = [
-                        "Treat this as betrayal vignette, dark transgression, or corruption snapshot.",
-                        "Reclassify the story genre in the blueprint to a betrayal vignette / transgressive short."
+                        "Reconsider the genre selection or revise its contract to match the chosen narrative form."
                     ]
 
                 diagnostics.append(
