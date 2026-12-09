@@ -894,6 +894,24 @@ def test_cartographer_planning_omits_stale_or_pointer_mismatched_chapters(tmp_pa
     assert "Carry the story through Chapter 2." not in plan.user_message
 
 
+def test_pipeline_batch_planning_matches_individual_chapter_plans(tmp_path):
+    root = tmp_path / "batch-planning-book"
+    blueprint = StoryBlueprint.from_yaml(ROOT / "examples" / "sample_blueprint.yaml")
+    Project.init(root, blueprint)
+    accept_expression_chapter(root, 1, "Mara preserves the disputed measurement.")
+    accept_expression_chapter(root, 2, "Mara compares the copy with a fixed datum.")
+    runner = PipelineRunner(blueprint)
+
+    batch = runner.plan_chapters((2, 3), project=root)
+
+    assert tuple(batch) == (2, 3)
+    for chapter_index in (2, 3):
+        individual = runner.plan_chapter(chapter_index, project=root)
+        assert batch[chapter_index].call == individual.call
+        assert batch[chapter_index].system_prompt == individual.system_prompt
+        assert batch[chapter_index].user_message == individual.user_message
+
+
 def test_draft_pipeline_passes_project_continuity_to_cartographer(tmp_path):
     blueprint = StoryBlueprint.from_yaml(ROOT / "examples" / "sample_blueprint.yaml")
     project = Project.init(tmp_path / "planning-book", blueprint)

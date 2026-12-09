@@ -126,7 +126,15 @@ def _accepted_prior_pov_context(
     *,
     plan_cache: dict[int, tuple[str, str, str, dict[str, Any]]] | None = None,
     status_cache: dict[int, Any] | None = None,
+    book_orientation: Any | None = None,
+    project: Project | None = None,
+    runner: PipelineRunner | None = None,
+    pipeline_plans: dict[int, Any] | None = None,
 ) -> list[dict[str, Any]]:
+    if book_orientation is None:
+        from .book_orientation import project_book_orientation
+
+        book_orientation = project_book_orientation(root)
     if plan_cache is None:
         plan_cache = {}
     store = ArtifactStore(root)
@@ -163,11 +171,19 @@ def _accepted_prior_pov_context(
             isinstance(provenance, dict)
             and provenance.get("kind") == "accepted_prior_chapter_context"
         ):
+            if project is None:
+                project = Project.load(root)
+            if runner is None:
+                runner = PipelineRunner(project.blueprint)
             _, _, source_fingerprint, _ = _current_plan(
                 root,
                 prior_index,
                 _plan_cache=plan_cache,
                 _status_cache=status_cache,
+                _book_orientation=book_orientation,
+                _project=project,
+                _runner=runner,
+                _pipeline_plans=pipeline_plans,
             )
             if provenance.get("source_fingerprint") != source_fingerprint:
                 continue
@@ -352,12 +368,29 @@ def _current_plan(
     *,
     _plan_cache: dict[int, tuple[str, str, str, dict[str, Any]]] | None = None,
     _status_cache: dict[int, Any] | None = None,
+    _book_orientation: Any | None = None,
+    _project: Project | None = None,
+    _runner: PipelineRunner | None = None,
+    _pipeline_plans: dict[int, Any] | None = None,
 ) -> tuple[str, str, str, dict[str, Any]]:
     if _plan_cache is None:
         _plan_cache = {}
     cached = _plan_cache.get(chapter_index)
     if cached is not None:
         return cached
+    if _book_orientation is None:
+        from .book_orientation import project_book_orientation
+
+        _book_orientation = project_book_orientation(root)
+    if _project is None:
+        _project = Project.load(root)
+    if _runner is None:
+        _runner = PipelineRunner(_project.blueprint)
+    if _pipeline_plans is None:
+        _pipeline_plans = _runner.plan_chapters(
+            range(1, chapter_index + 1),
+            project=_project,
+        )
     if _status_cache is None:
         prior_outlines = []
         for prior_index in range(1, chapter_index):
@@ -370,9 +403,12 @@ def _current_plan(
         _status_cache = {index: statuses[path] for index, path in prior_outlines}
 
     _chapter_outline_path(root, chapter_index)
-    project = Project.load(root)
-    result = PipelineRunner(project.blueprint).plan_chapter(chapter_index, project=project)
-    context_plan = build_contextual_chapter_plan(root, chapter_index)
+    result = _pipeline_plans[chapter_index]
+    context_plan = build_contextual_chapter_plan(
+        root,
+        chapter_index,
+        book_orientation=_book_orientation,
+    )
     context = context_plan.context.get("author_context")
     if not isinstance(context, dict):
         raise ValueError("Chapter planning requires current accepted author context")
@@ -384,9 +420,13 @@ def _current_plan(
         chapter_index,
         plan_cache=_plan_cache,
         status_cache=_status_cache,
+        book_orientation=_book_orientation,
+        project=_project,
+        runner=_runner,
+        pipeline_plans=_pipeline_plans,
     )
     arc_crosswalk = _accepted_protagonist_arc_crosswalk(
-        project.blueprint,
+        _project.blueprint,
         result.call,
         accepted_prior_pov_context,
     )

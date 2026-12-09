@@ -310,14 +310,27 @@ def build_contextual_chapter_plan(
     *,
     selected_expression_refs: list[str] | tuple[str, ...] = (),
     artistic_goal: str | None = None,
+    book_orientation: Any | None = None,
 ) -> ContextualChapterPlan:
     """Build Chapter N planning context without mutating Structure or canon."""
     if chapter_index < 1:
         raise ValueError("chapter_index must be positive")
 
+    from .book_orientation import project_book_orientation
     from .post_draft import project_next_chapter_context
 
-    context = dict(project_next_chapter_context(project_root, chapter_index))
+    orientation = (
+        project_book_orientation(project_root)
+        if book_orientation is None
+        else book_orientation
+    )
+    context = dict(
+        project_next_chapter_context(
+            project_root,
+            chapter_index,
+            book_orientation=orientation,
+        )
+    )
     events = _accepted_bible_events(project_root)
     context["whole_story_structure"] = [
         ref
@@ -333,9 +346,6 @@ def build_contextual_chapter_plan(
     # accepted Chapter/event as addressable evidence. Book orientation already
     # owns current pending/stale projection, so reuse it instead of inventing a
     # second reconciliation owner here.
-    from .book_orientation import project_book_orientation
-
-    orientation = project_book_orientation(project_root)
     accepted_expressions: list[dict[str, Any]] = []
     for ref in prior_refs:
         if not isinstance(ref, dict):

@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 
+from auteur.beginner import book_orientation
 from auteur.beginner.continuation import (
     ChapterContinuationState,
     build_contextual_chapter_plan,
@@ -15,7 +16,10 @@ def _accepted_chapter(root: Path, index: int) -> Path:
     return chapter
 
 
-def test_contextual_plan_uses_accepted_prior_state(tmp_path: Path) -> None:
+def test_contextual_plan_uses_accepted_prior_state_and_reuses_orientation(
+    tmp_path: Path,
+    monkeypatch,
+) -> None:
     _accepted_chapter(tmp_path, 1)
     chapter_two = tmp_path / "chapters" / "02"
     chapter_two.mkdir()
@@ -38,8 +42,18 @@ def test_contextual_plan_uses_accepted_prior_state(tmp_path: Path) -> None:
         encoding="utf-8",
     )
 
+    real_project_book_orientation = book_orientation.project_book_orientation
+    projection_calls = 0
+
+    def count_projection_calls(*args, **kwargs):
+        nonlocal projection_calls
+        projection_calls += 1
+        return real_project_book_orientation(*args, **kwargs)
+
+    monkeypatch.setattr(book_orientation, "project_book_orientation", count_projection_calls)
     plan = build_contextual_chapter_plan(tmp_path, 2)
 
+    assert projection_calls == 1
     assert isinstance(plan.continuation, ChapterContinuationState)
     assert plan.continuation.current_chapter_index == 2
     assert plan.intended_role == "confront the hidden witness"

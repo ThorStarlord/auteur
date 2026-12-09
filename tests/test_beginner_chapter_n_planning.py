@@ -11,6 +11,7 @@ from urllib.error import HTTPError
 
 import auteur.beginner.chapter_planning as chapter_planning
 import auteur.beginner.chapter_generation as chapter_generation
+import auteur.beginner.book_orientation as book_orientation
 from auteur.beginner.chapter_generation import (
     complete_chapter_generation,
     main as chapter_generation_main,
@@ -35,7 +36,7 @@ from auteur.host_agent import (
     load_host_agent_request,
     write_host_agent_response,
 )
-from auteur.pipeline.runner import _accepted_prior_chapters
+from auteur.pipeline.runner import PipelineRunner, _accepted_prior_chapters
 from auteur.project import Project
 from auteur.provenance import ArtifactStore, Lifecycle
 from auteur.narrative_realization.schema.scene_outline import SceneOutline, SceneStatus
@@ -245,9 +246,15 @@ def test_chapter_plan_reuses_prior_freshness_within_single_operation(
         )
 
     real_build = chapter_planning.build_contextual_chapter_plan
+    real_orientation = book_orientation.project_book_orientation
+    real_project_load = Project.load.__func__
+    real_plan_chapters = PipelineRunner.plan_chapters
     calls: dict[int, int] = {}
     real_status = ArtifactStore.status
     direct_status_calls = 0
+    orientation_calls = 0
+    project_load_calls = 0
+    batch_plan_calls = 0
 
     def count_context_builds(project_root: Path, chapter_index: int, **kwargs: object):
         calls[chapter_index] = calls.get(chapter_index, 0) + 1
@@ -258,8 +265,26 @@ def test_chapter_plan_reuses_prior_freshness_within_single_operation(
         direct_status_calls += 1
         return real_status(store, path, artifact_type)
 
+    def count_orientation(root: Path, **kwargs: object):
+        nonlocal orientation_calls
+        orientation_calls += 1
+        return real_orientation(root, **kwargs)
+
+    def count_project_load(project_cls: type[Project], project_root: Path):
+        nonlocal project_load_calls
+        project_load_calls += 1
+        return real_project_load(project_cls, project_root)
+
+    def count_batch_plans(runner: PipelineRunner, chapter_indices, **kwargs: object):
+        nonlocal batch_plan_calls
+        batch_plan_calls += 1
+        return real_plan_chapters(runner, chapter_indices, **kwargs)
+
     monkeypatch.setattr(chapter_planning, "build_contextual_chapter_plan", count_context_builds)
     monkeypatch.setattr(ArtifactStore, "status", count_status)
+    monkeypatch.setattr(book_orientation, "project_book_orientation", count_orientation)
+    monkeypatch.setattr(Project, "load", classmethod(count_project_load))
+    monkeypatch.setattr(PipelineRunner, "plan_chapters", count_batch_plans)
 
     prepared = chapter_planning.prepare_chapter_plan(
         root,
@@ -270,6 +295,9 @@ def test_chapter_plan_reuses_prior_freshness_within_single_operation(
     assert prepared.request_path.is_file()
     assert calls == {2: 1, 3: 1, 4: 1}
     assert direct_status_calls == 0
+    assert orientation_calls == 1
+    assert project_load_calls == 1
+    assert batch_plan_calls == 1
 
 
 def test_chapter_plan_response_is_stale_after_accepted_prior_pov_changes(tmp_path: Path) -> None:

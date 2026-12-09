@@ -630,12 +630,20 @@ def project_chapter_outcome(project_root: Path, chapter_index: int) -> dict[str,
     }
 
 
-def project_next_chapter_context(project_root: Path, chapter_index: int) -> dict[str, Any]:
+def project_next_chapter_context(
+    project_root: Path,
+    chapter_index: int,
+    *,
+    book_orientation: Any | None = None,
+) -> dict[str, Any]:
     """Project context for planning N from accepted prior Chapter sources."""
-    from .book_orientation import project_book_orientation
+    if book_orientation is None:
+        from .book_orientation import project_book_orientation
+
+        book_orientation = project_book_orientation(project_root)
 
     prior_refs = []
-    for source_ref in project_book_orientation(project_root).accepted_chapter_refs:
+    for source_ref in book_orientation.accepted_chapter_refs:
         match = re.match(r"chapters/([0-9]+)/", source_ref)
         if not match:
             continue
