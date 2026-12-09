@@ -137,8 +137,9 @@ def chapter_review_upstream_fingerprint(project_root: Path, chapter_index: int) 
             paths.append(directory / "outline.yaml")
             if index < chapter_index:
                 paths.append(directory / "final.md")
-            paths.extend(directory.glob("scene*.yaml"))
-            paths.extend((directory / "scenes").glob("*.yaml"))
+                paths.extend(directory.glob("scene*.yaml"))
+                paths.extend((directory / "scenes").glob("*.yaml"))
+            # Current Chapter Scene Realizations are downstream of its prose.
     for path in sorted(paths):
         if path.is_file():
             digest.update(path.relative_to(project_root).as_posix().encode())

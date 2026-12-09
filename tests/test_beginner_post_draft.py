@@ -14,6 +14,7 @@ from auteur.beginner.post_draft import (
     project_draft_review,
 )
 from auteur.project import Project
+from auteur.provenance import ArtifactStore
 
 
 def _chapter(root: Path, index: int = 1) -> Path:
@@ -135,6 +136,42 @@ def test_first_acceptance_keeps_accepted_draft_fresh_after_bible_event(tmp_path:
     assert review.accepted is True
     assert review.stale is False
     assert metadata["upstream_fingerprint"] == chapter_review_upstream_fingerprint(root, 1)
+
+
+def test_current_chapter_scene_realization_does_not_stale_accepted_prose(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    blueprint_path = Path(__file__).resolve().parents[1] / "examples" / "sample_blueprint.yaml"
+    project = Project.init(root, StoryBlueprint.from_yaml(blueprint_path))
+    draft = project.write_draft(1, 1, "The watchkeeper records the unresolved crossing window.")
+    draft.with_suffix(".meta.json").write_text(
+        json.dumps({
+            "chapter_index": 1,
+            "draft_version": 1,
+            "candidate_sha256": hashlib.sha256(draft.read_bytes()).hexdigest(),
+            "upstream_fingerprint": chapter_review_upstream_fingerprint(root, 1),
+        }),
+        encoding="utf-8",
+    )
+
+    accept_latest_chapter(root, 1, command_id="keep-before-scenes")
+    scene = root / "chapters" / "01" / "scenes" / "scene_01_01.yaml"
+    scene.parent.mkdir(parents=True, exist_ok=True)
+    scene.write_text(
+        """
+id: scene_01_01
+chapter_id: chapter_01
+participants: [watchkeeper]
+pov_character_id: watchkeeper
+outcome: The watchkeeper preserves the unresolved crossing window.
+""".strip(),
+        encoding="utf-8",
+    )
+    ArtifactStore(root).accept(scene, "scene_realization", accepted_by="simulated-author")
+
+    review = project_draft_review(root, 1)
+
+    assert review.accepted is True
+    assert review.stale is False
 
 
 def test_prior_chapter_bible_event_stales_current_draft(tmp_path: Path) -> None:

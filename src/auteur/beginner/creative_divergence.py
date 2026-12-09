@@ -18,7 +18,7 @@ _LOCATION_RE = re.compile(
 )
 _STOP_LOCATION_WORDS = {
     "and", "but", "who", "that", "which", "where", "when", "while", "with",
-    "after", "before", "because", "as", "then", "there", "here",
+    "after", "before", "because", "as", "then", "there", "here", "through",
 }
 _PLACE_HEAD_WORDS = {
     "alley", "apartment", "archive", "attic", "bar", "basement", "beach",
@@ -45,9 +45,10 @@ def _normalize(value: str) -> str:
 
 
 def _names(text: str) -> set[str]:
+    body = re.sub(r"(?m)^\s*#{1,6}\s+.*$", "", text or "")
     return {
         value.strip()
-        for value in _NAME_RE.findall(text or "")
+        for value in _NAME_RE.findall(body)
         if value.strip() not in _FALSE_NAMES
     }
 

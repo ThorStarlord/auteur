@@ -31,3 +31,17 @@ def test_keeps_common_location_heads_without_general_noun_extraction() -> None:
     assert "restaurant" in discovered
     assert "police precinct" in discovered
     assert "an apartment" in discovered
+
+
+def test_ignores_markdown_chapter_title_as_a_named_element() -> None:
+    discovered = values(
+        "# The Winter Route\n\nIri checked the harbor office index again."
+    )
+    assert "The Winter Route" not in discovered
+
+
+def test_ignores_action_phrase_before_a_place_head() -> None:
+    discovered = values(
+        "The book was built to move information through an office, not to say what it meant."
+    )
+    assert "move information through an office" not in discovered
