@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 16,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Iri and the clerk examine the chart-desk movement sheet and find the duplicated-chart reference beside initials consistent with Iri's, with no authenticated handler or comparison result. Iri cannot dismiss the possibility that she handled the mark or claim that another person used her name; she preserves the uncertainty, keeps the harbor master's crossing authority intact, and gives the families a precise update that implicates her own reliability without resolving the cause.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "0043efcadb700337fcdd926e5dd4e3ebfaeacaab3d8db1b8a3e201aa7ff0b2f8",
+  "chapter_index": 16,
+  "command_id": "p7-chapter-16-accept-draft-v1",
+  "status": "complete"
+}

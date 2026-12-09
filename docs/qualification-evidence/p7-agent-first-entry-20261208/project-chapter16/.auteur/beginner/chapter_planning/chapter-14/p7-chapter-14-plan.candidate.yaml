@@ -1,0 +1,165 @@
+scope: chapter
+chapter_index: 14
+chapter_summary: Iri and the clerk locate the preparation order's receipt counterfoil
+  in the weekly outgoing bundle. Its serial matches the order and a dated office-received
+  mark records the paper's return to harbor-office custody, but no individual recipient,
+  finished chart, or comparison is named. Iri records the mark's limited meaning and
+  asks to inspect the corresponding return-book folio, leaving the chart's handling
+  and the crossing decision unresolved.
+scenes:
+- scene_id: trace-receipt-counterfoil
+  pov_character: Iri
+  location: Harbor office records room
+  summary: The clerk searches the referenced weekly outgoing bundle with Iri and locates
+    a counterfoil bearing the copy-preparation order's serial. A dated office-received
+    mark is present, while the recipient line and any attached chart or comparison
+    are absent.
+  key_events:
+  - The clerk finds the counterfoil in the weekly bundle using the serial from the
+    preparation register.
+  - Iri checks that the serial matches the order but does not treat the record as
+    the chart itself.
+  - The counterfoil carries a dated office-received mark but names no individual recipient.
+  - No finished chart or comparison accompanies the counterfoil.
+  character_state_changes:
+  - character: Iri
+    field: evidentiary position
+    before: She has a preparation order but no record showing whether its linked paper
+      moved onward.
+    after: She has a counterfoil with an office-received mark, but no named recipient
+      or proof of chart work.
+  - character: Office clerk
+    field: response to the search
+    before: He has agreed to search the weekly bundle but has not found the linked
+      counterfoil.
+    after: He produces the counterfoil while leaving the missing recipient and chart
+      records unresolved.
+  arc_advancements:
+  - character: Iri
+    milestone_touched: Commitment to search.
+    delta_pct: null
+  estimated_tension: 7
+  emotional_tone: pressured uncertainty
+- scene_id: distinguish-mark-from-handler
+  pov_character: Iri
+  location: Harbor office records room
+  summary: Iri compares the counterfoil's date and serial with the preparation register.
+    The harbor master hears the office-received mark as evidence touching his office,
+    but accepts that it does not identify who saw the paper or establish what was
+    done with the chart.
+  key_events:
+  - The counterfoil and preparation register carry the same order serial and a consistent
+    date.
+  - The mark records office receipt without a named recipient or personal signature.
+  - The harbor master asks whether the mark establishes that he reviewed or approved
+    the chart.
+  - Iri distinguishes recorded office custody from personal knowledge, chart contents,
+    and comparison.
+  - The harbor master agrees to preserve that distinction in the inquiry record.
+  character_state_changes:
+  - character: Iri
+    field: judgment under pressure
+    before: She has a matched order but no receipt evidence.
+    after: She records an office-received mark without assigning it to the harbor
+      master or a clerk.
+  - character: Harbor master
+    field: response to office evidence
+    before: The preparation order exposes an office route without showing that it
+      reached anyone.
+    after: The receipt mark makes office custody more concrete, while its missing
+      recipient leaves his own knowledge unestablished.
+  arc_advancements:
+  - character: Iri
+    milestone_touched: Commitment to search.
+    delta_pct: null
+  estimated_tension: 7
+  emotional_tone: guarded conflict
+- scene_id: request-return-book-folio
+  pov_character: Iri
+  location: Harbor office
+  summary: Iri records the serial, date, and office-received mark as a bounded custody
+    clue, then asks the clerk to compare the counterfoil with its corresponding weekly
+    return-book folio. The harbor master keeps the crossing decision and agrees to
+    leave personal responsibility open until the record is checked.
+  key_events:
+  - Iri copies the counterfoil's serial and date while noting that its recipient field
+    is blank.
+  - The clerk identifies the corresponding folio in the weekly return book for the
+    next check.
+  - Iri records that the mark establishes office receipt only, not chart contents,
+    review, or correction.
+  - The harbor master retains the crossing decision because no verified safe window
+    has been established.
+  character_state_changes:
+  - character: Iri
+    field: inquiry boundary
+    before: She has an order and a counterfoil showing a dated office-received mark.
+    after: She has a specific return-book folio to inspect without treating the office
+      mark as proof of chart work.
+  - character: Harbor master
+    field: crossing authority
+    before: The chart remains unverified and the office evidence is incomplete.
+    after: He retains the crossing decision while the return-book record remains unchecked.
+  arc_advancements:
+  - character: Iri
+    milestone_touched: Commitment to search.
+    delta_pct: null
+  estimated_tension: 7
+  emotional_tone: unresolved pressure
+arc_pushes:
+- Iri continues the committed search from the preparation order to a dated office-received
+  counterfoil.
+- The matching serial narrows the custody trail while leaving the recipient, chart
+  contents, comparison, cause, and intent unresolved.
+contract_compliance:
+- rule: third_person_limited_single POV
+  how_honored: Every scene remains with Iri; new information comes only from the records
+    she and the clerk examine.
+- rule: Preserve harbor-master decision authority
+  how_honored: Iri records the evidence limits while the harbor master retains the
+    crossing decision.
+- rule: Do not infer a chart cause, culprit, personal knowledge, or safe crossing
+    window from incomplete records
+  how_honored: The counterfoil establishes only a dated office-received mark and does
+    not identify a recipient, chart contents, comparison, or current conditions.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 7
+thematic_reinforcement: A custody mark makes the office more visible without making
+  any one person responsible, so Iri must preserve the difference between evidence
+  and accusation.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-chapter-14-plan
+  request_id: chapter-14-plan-p7-chapter-14-plan:3b0455467ae06ad5
+  request_sha256: 3b0455467ae06ad56a3923b6c61abe70fc79536c2706b21ad6b54a978d0b9ebe
+  source_fingerprint: 194c017dcfb992931cfa3cd6db8dc96ddc1e6422fd2e1be8c2ec87fbe992677b
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md

@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 15,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Iri and the clerk match the preparation order's counterfoil to its weekly return-book folio and find a later route to the shared chart desk, still without a named recipient or record of comparison. When a representative of the stranded-school families asks whether the chart was checked, Iri and the harbor master explain what the folio can establish and what it cannot. Iri records the office route and requests the chart-desk movement sheet, keeping responsibility and the crossing decision open.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "6125a264532c0ffadbfa2f31754696bb7161cd032c54d548a0f70046bb16f2bc",
+  "chapter_index": 15,
+  "command_id": "p7-chapter-15-accept-v1",
+  "status": "complete"
+}

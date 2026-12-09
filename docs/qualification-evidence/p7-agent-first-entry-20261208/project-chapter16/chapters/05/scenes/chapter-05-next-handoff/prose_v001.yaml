@@ -1,0 +1,39 @@
+candidate_id: chapter-05-next-handoff:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: chapter-05-next-handoff
+  revision: 1
+  content_hash: sha256:6e2b7f6579a797dd9802125ba5620d60ee9e163a23a4945fafe4dd15dcf7f6f8
+  path: chapters\05\scenes\chapter-05-next-handoff.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:22d927b3831a971f50eab1d94a58eeb42cfcfc961c1a63a82d12361be2629108
+generated_at: '2026-12-08T23:29:11.367852+00:00'
+accepted_at: '2026-12-08T23:29:11.985635+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

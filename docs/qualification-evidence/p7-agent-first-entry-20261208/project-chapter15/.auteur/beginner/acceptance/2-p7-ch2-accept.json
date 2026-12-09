@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 2,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Iri carries the bounded chart account into the town, where the still-open rescue decision gives uncertainty immediate social consequences. She then commits to investigate how the matching entries came to be without selecting a cause or deciding whether the skiff should sail.",
+      "tension": 5
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+  "chapter_index": 2,
+  "command_id": "p7-ch2-accept",
+  "status": "complete"
+}

@@ -1,0 +1,190 @@
+scope: chapter
+chapter_index: 16
+chapter_summary: Iri and the clerk examine the chart-desk movement sheet and find
+  the duplicated-chart reference beside initials consistent with Iri's, with no authenticated
+  handler or comparison result. Iri cannot dismiss the possibility that she handled
+  the mark or claim that another person used her name; she preserves the uncertainty,
+  keeps the harbor master's crossing authority intact, and gives the families a precise
+  update that implicates her own reliability without resolving the cause.
+scenes:
+- scene_id: read-movement-sheet
+  pov_character: Iri
+  location: Harbor office records room
+  summary: The clerk retrieves the daily movement sheet by the margin reference from
+    the return-book folio. Beside the duplicated-chart reference is a set of initials
+    consistent with Iri's usual form, but the record does not authenticate who wrote
+    them or record a comparison result.
+  key_events:
+  - The clerk brings the daily movement sheet requested at the end of Chapter 15.
+  - Iri matches its date and chart reference to the route recorded in the weekly return
+    book.
+  - An entry beside the duplicated-chart reference bears initials consistent with
+    Iri's usual form.
+  - The sheet contains no authenticated handler, attached chart, comparison result,
+    or safe crossing window.
+  - Iri cannot remember making the entry and refuses to turn that absence of memory
+    into proof that she did not.
+  character_state_changes:
+  - character: Iri
+    field: evidentiary position
+    before: The return-book folio routes the paper to the shared chart desk but names
+      no handler or work.
+    after: The movement sheet links the duplicated-chart reference to initials consistent
+      with Iri's, but does not authenticate the writer or establish what happened
+      to the chart.
+  - character: Office clerk
+    field: confidence in the register search
+    before: He expects the daily sheet to identify the next handoff.
+    after: He has found a more consequential entry whose initials and blank result
+      require verification rather than assumption.
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: exposed concentration
+- scene_id: leave-authorship-open
+  pov_character: Iri
+  location: Harbor office chart room
+  summary: Iri brings the sheet to the harbor master and compares its initials with
+    an ordinary watch entry, finding a resemblance she cannot authenticate as her
+    own handwriting. She acknowledges that the mark could implicate her while keeping
+    open whether she wrote it, someone copied it, or the register carries a different
+    ambiguity.
+  key_events:
+  - Iri places the movement sheet and an ordinary watch entry side by side without
+    altering either record.
+  - The initials look consistent with Iri's usual form, but the comparison cannot
+    establish who wrote them or when.
+  - The harbor master asks whether Iri can rule out her own involvement; she admits
+    she cannot do so from memory alone.
+  - Iri records both the resemblance and its limits instead of treating the entry
+    as an accusation or an exoneration.
+  - The harbor master keeps the crossing decision open because no current safe window
+    or chart comparison has been verified.
+  character_state_changes:
+  - character: Iri
+    field: judgment of her own reliability
+    before: She can keep her own handling separate from the record search because
+      no entry has named her.
+    after: She accepts that her initials may place her inside the chain and that she
+      must submit the possibility to the same verification she asks of others.
+  - character: Harbor master
+    field: response to Iri's disclosure
+    before: He knows the movement sheet may identify a handler but has not seen its
+      entry.
+    after: He sees that the initials implicate Iri only as an unverified possibility
+      and retains the crossing decision until current conditions are checked.
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: guarded unease
+- scene_id: report-the-unverified-mark
+  pov_character: Iri
+  location: Harbor office doorway
+  summary: When the family representative returns for the promised update, Iri says
+    the movement sheet carries initials consistent with hers but does not establish
+    who wrote them, what comparison occurred, or whether a crossing is safe. The harbor
+    master allows the record to be preserved and keeps his decision open; Iri gives
+    the representative the same qualified wording she entered in the file.
+  key_events:
+  - The family representative asks whether the newly retrieved sheet settles who handled
+    the chart.
+  - Iri states that the entry bears initials consistent with hers but that authorship,
+    chart work, and result remain unverified.
+  - The harbor master does not authorize the skiff and says the safe crossing window
+    remains unverified.
+  - Iri asks the clerk to preserve the original sheet and attach a dated copy of her
+    exact note without replacing the source.
+  - The representative receives a copy that includes Iri's own possible connection
+    and the limits of the evidence.
+  character_state_changes:
+  - character: Iri
+    field: response to personal exposure
+    before: She can give the families an office account without placing her own name
+      in the chain.
+    after: She discloses that the record may implicate her while refusing to disguise
+      uncertainty as a confession or a defense.
+  - character: Family representative
+    field: understanding of the office answer
+    before: They know a paper reached the shared chart desk but not what the movement
+      record contains.
+    after: They know the sheet carries an unverified mark consistent with Iri's initials,
+      while the chart result and crossing window remain unknown.
+  - character: Office clerk
+    field: custody of the source record
+    before: He has retrieved the movement sheet for inspection.
+    after: He preserves the original and attaches a dated, qualified copy without
+      substituting a new interpretation for the register.
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: costly honesty
+arc_pushes:
+- Iri accepts that her own initials may be part of the chart's history and submits
+  that possibility to verification rather than claiming innocence or assigning blame.
+- The daily movement sheet narrows the inquiry to an unverified mark beside the duplicated-chart
+  reference, while leaving authorship, chart work, culprit, and safe crossing window
+  unresolved.
+- Iri makes the personal cost of the inquiry visible to the families without taking
+  the harbor master's crossing authority.
+contract_compliance:
+- rule: third_person_limited_single POV
+  how_honored: Each scene follows Iri's observations, recollections, and speech; no
+    other character's private thoughts are stated.
+- rule: content_rating = R; explicit_violence = implied_only; explicit_sex = fade_to_black;
+    profanity = moderate
+  how_honored: The plan contains no sexual content, profanity, or violence.
+- rule: on_page_torture = False; child_harm = False
+  how_honored: No child is shown in danger or harmed; the families' representative
+    speaks about the uncertainty affecting the stranded school.
+- rule: mandatory_ending_tone = bittersweet
+  how_honored: Iri gives the families an honest record that may implicate her, but
+    no chart result or safe crossing window is established.
+- rule: Preserve harbor-master decision authority
+  how_honored: The harbor master retains the crossing decision and does not authorize
+    the skiff without a verified safe window.
+- rule: Do not infer a chart cause, culprit, authorship, comparison, personal knowledge,
+    or safe crossing window from an incomplete movement record
+  how_honored: The entry establishes only that initials consistent with Iri's are
+    beside a chart reference; it does not identify a writer or prove what work occurred.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 7
+thematic_reinforcement: The record's uncertainty becomes costly when Iri's own name
+  appears in the chain, and pursuing the truth requires her to expose that possibility
+  without pretending the paper can yet judge her.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-chapter-16-plan-v1
+  request_id: chapter-16-plan-p7-chapter-16-plan-v1:3ffdaf0c10fe8284
+  request_sha256: 3ffdaf0c10fe8284edefbac104c0557890cdf5a9c92345f1c3997a2df63e3ac6
+  source_fingerprint: 7f4f07e2b7a096f003210138d1a6cd93c3178efb8b4b35d7d8aee27d46422669
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md

@@ -1,0 +1,159 @@
+scope: chapter
+chapter_index: 13
+chapter_summary: Iri follows the office transfer entry to its linked copy-preparation
+  register. The order lists the two inlet labels separately, but the file contains
+  no completed chart comparison, named preparer, recipient, or copy, narrowing the
+  inquiry to work after the order without establishing who introduced the duplicate
+  windows or why. When the harbor master worries that the surviving order will be
+  heard as proof of his personal involvement, Iri records the boundary between a documented
+  instruction and an undocumented result, and requests the linked receipt counterfoil.
+scenes:
+- scene_id: locate-preparation-register
+  pov_character: Iri
+  location: Harbor office records room
+  summary: Iri and the harbor master trace the transfer serial into the office copy-preparation
+    register. Its winter entry lists the two inlet labels separately, but the accompanying
+    chart, preparer, recipient, and comparison fields are absent.
+  key_events:
+  - The records clerk locates the register by the serial in the accepted transfer
+    entry.
+  - The winter copy order names the two inlet labels on separate lines.
+  - No completed chart or attached comparison is present with the order.
+  - Iri copies the entry and notes its missing preparer and recipient fields.
+  character_state_changes:
+  - character: Iri
+    field: evidence record
+    before: The transfer entry establishes an office route but not what preparation
+      followed.
+    after: The preparation order records separate inlet labels, while the resulting
+      chart and its handling remain undocumented.
+  arc_advancements:
+  - character: Iri
+    milestone_touched: Continue the committed search by tracing the office copy-preparation
+      record and its linked receipt.
+    delta_pct: null
+  estimated_tension: 7
+  emotional_tone: pressured uncertainty
+- scene_id: distinguish-order-from-result
+  pov_character: Iri
+  location: Harbor office records room
+  summary: Iri compares the order's separate labels with the certified source table,
+    then refuses to treat the instruction as proof that the finished chart preserved
+    them. The harbor master hears the order as a possible vindication of the office,
+    but accepts Iri's account that it establishes neither a correct copy nor his personal
+    review.
+  key_events:
+  - Iri sets the copy order beside the certified table and confirms that the labels
+    match as separate entries.
+  - The order does not contain the chart or a signed comparison against the source.
+  - The harbor master asks whether the order shows his office followed the source.
+  - Iri distinguishes an instruction from evidence that it was carried out or checked.
+  - He agrees to preserve that distinction in the inquiry record.
+  character_state_changes:
+  - character: Iri
+    field: judgment under pressure
+    before: She has recorded the office route without a preparation instruction.
+    after: She preserves a more specific order without claiming it proves the copy's
+      contents or review.
+  - character: Harbor master
+    field: response to office evidence
+    before: The transfer entry touches his office but does not describe the ordered
+      work.
+    after: He accepts that the preparation order neither proves correct copying nor
+      establishes his personal knowledge.
+  arc_advancements:
+  - character: Iri
+    milestone_touched: Continue the search while preserving the difference between
+      an office instruction and a verified chart.
+    delta_pct: null
+  estimated_tension: 7
+  emotional_tone: guarded conflict
+- scene_id: request-linked-receipt
+  pov_character: Iri
+  location: Harbor office
+  summary: Iri asks the clerk for the receipt counterfoil linked to the preparation
+    order. The clerk agrees to search the weekly outgoing bundle, leaving the order
+    as evidence of what was requested but not of who received, copied, or checked
+    the chart; the harbor master keeps the crossing decision and records the inquiry's
+    unresolved status.
+  key_events:
+  - The preparation register cross-references a receipt counterfoil held with weekly
+    outgoing records.
+  - The clerk agrees to search the referenced bundle but cannot produce it during
+    this review.
+  - Iri records the counterfoil as sought rather than treating its current absence
+    as concealment or proof of loss.
+  - The harbor master keeps the crossing decision in his own authority and preserves
+    the unresolved status for families.
+  character_state_changes:
+  - character: Iri
+    field: inquiry boundary
+    before: She has a copy order but no evidence of delivery or completed comparison.
+    after: She has requested the linked receipt and recorded that its absence is not
+      itself an explanation.
+  - character: Harbor master
+    field: crossing authority
+    before: He has no verified safe window from the existing records.
+    after: He retains the decision while the receipt and comparison remain unverified.
+  arc_advancements:
+  - character: Iri
+    milestone_touched: Extend the search from preparation to receipt without deciding
+      who handled the chart.
+    delta_pct: null
+  estimated_tension: 7
+  emotional_tone: unresolved pressure
+arc_pushes:
+- Iri continues the committed search from office transfer to preparation and receipt
+  records.
+- The evidence narrows what the office ordered while leaving the finished chart, individual
+  handling, cause, and intent unresolved.
+contract_compliance:
+- rule: third_person_limited_single POV
+  how_honored: All scenes remain with Iri and limit facts to what she and the records
+    clerk establish.
+- rule: Preserve harbor-master decision authority
+  how_honored: Iri records evidence limits and the harbor master retains the crossing
+    decision.
+- rule: Do not infer a chart cause, culprit, personal knowledge, or safe crossing
+    window from incomplete records
+  how_honored: The order establishes separate labels at the instruction stage only;
+    no finished chart or comparison is present.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 7
+thematic_reinforcement: Pursuing the record costs trust when an incomplete office
+  instruction can be heard as either accusation or reassurance, so Iri must preserve
+  its limits.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-chapter-13-plan
+  request_id: chapter-13-plan-p7-chapter-13-plan:ececad229806cade
+  request_sha256: ececad229806cade9143e753caf4c214acd3639a5ad703552b47a4727d146287
+  source_fingerprint: f1005bfd0dd66aae9c986b6c40a59471e5c718f51cb64cece8cd9b4583c401f0
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md

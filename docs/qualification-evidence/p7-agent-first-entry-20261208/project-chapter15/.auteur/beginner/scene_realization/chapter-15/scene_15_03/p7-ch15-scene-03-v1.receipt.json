@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "workspace-p7-vision",
+  "chapter_index": 15,
+  "scene_id": "scene_15_03",
+  "command_id": "p7-ch15-scene-03-v1",
+  "request_id": "scene_15_03-p7-ch15-scene-03-v1:f026406bc30ea31b",
+  "request_sha256": "f026406bc30ea31bcda0aec597937d2b3222298cac1d90ac3d6c039c5083f676",
+  "outline_sha256": "sha256:ebbfb102ac0f9444b4f0bef2d182d0e38c0e4106d9d51b8fa359bbd77a961772",
+  "chapter_sha256": "6125a264532c0ffadbfa2f31754696bb7161cd032c54d548a0f70046bb16f2bc",
+  "excerpt_sha256": "9b6e5b4cdaa4506dc88f112889705315026738f768f479b44a70e9f3b8aeee81",
+  "source_excerpt": "When she left, the clerk folded the retrieval slip along the mark from the margin. \"I can find the daily sheet,\" he said. \"The old ones are in the working register. It may take me a little while.\"\n\n\"We can wait,\" Iri said.\n\nThe harbor master turned toward the chart through the doorway. The duplicated windows had not changed. He stood where the light from the passage fell across one sleeve and nowhere else. \"If the sheet shows a name, we will have a name to verify. If it shows only another route, we will have another route.\"\n\n\"And if it shows a comparison?\" the clerk asked.\n\n\"Then we read what was compared and what was recorded. We do not decide the result before the page is open.\"\n\nIri drew a fresh line in her notebook. Above it she wrote what the folio showed: returned to office; forwarded to chart desk. Beneath it she wrote what it did not: recipient; work; result. She copied the margin reference between the two lines, then boxed it lightly. The box was a reminder to look, not a conclusion waiting to be filled.\n\nThe woman would take the statement back to the families. It would not tell them which crossing window was safe. It would not tell them whether the harbor master had seen the paper, whether a clerk had compared the source table, or how the duplicate marks had reached the chart. It would tell them that the office's own book traced the paper one step farther than the counterfoil had, and no farther.\n\nIri left the return book open to the folio. The clerk took the retrieval slip toward the working register. The harbor master kept the folder, with the signed copy inside. Their records now gave the paper a destination and the town a sentence it could carry. Between the shared desk and the chart, there was still a space no mark had filled. The next sheet might give them a hand, another blank, or only the date repeated. Iri waited for the clerk to bring it, careful not to call the waiting an answer.",
+  "request_file": "p7-ch15-scene-03-v1.request.json",
+  "response_file": "p7-ch15-scene-03-v1.response.json",
+  "candidate_file": "p7-ch15-scene-03-v1.candidate.yaml",
+  "response_sha256": "5efbeb654f2f32eebd391f8e269609ae57de8724981bafa5855f796639959d5a",
+  "candidate_sha256": "0821f53a5ea366cd2976cbdd3722930bf78b55aa1b2cc3744036f2f37d54627a",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:02f44085dc07595183627a1c43eb241a485c39beaa114d03d841180e9a46fde1",
+  "accepted_revision": 1
+}

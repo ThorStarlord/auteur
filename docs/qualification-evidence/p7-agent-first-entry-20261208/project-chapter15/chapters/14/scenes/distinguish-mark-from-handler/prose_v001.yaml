@@ -1,0 +1,39 @@
+candidate_id: distinguish-mark-from-handler:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: distinguish-mark-from-handler
+  revision: 1
+  content_hash: sha256:5af0247d999d09b989535df76f6abc65f99abf6484b864affc1e87148d4365c4
+  path: chapters\14\scenes\distinguish-mark-from-handler.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:c0a33ccb99950c2c1abe74678d67a69388b2c8729b99649e2d4812e5eedd9850
+expression_constraints:
+  pov: Iri
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:4f3a1191cd8c023b88fe1cea95a93a126a2d4cbafcd537828155c421b87c72c0
+generated_at: '2026-12-09T05:34:24.373571+00:00'
+accepted_at: '2026-12-09T05:34:31.902525+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

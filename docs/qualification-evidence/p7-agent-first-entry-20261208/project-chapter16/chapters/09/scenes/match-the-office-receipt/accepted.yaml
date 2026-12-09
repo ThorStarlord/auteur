@@ -1,0 +1,39 @@
+candidate_id: match-the-office-receipt:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: match-the-office-receipt
+  revision: 1
+  content_hash: sha256:9071d5d36ad9fe5ab6eb89c279341993a6ecef67e207bd07b21e1e97cec5dc88
+  path: chapters\09\scenes\match-the-office-receipt.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:91e56256ce10a849d996c62ce301e07cc70f72c8d9bda95581cc0261cfc62e31
+generated_at: '2026-12-09T01:56:09.419099+00:00'
+accepted_at: '2026-12-09T01:56:27.161089+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

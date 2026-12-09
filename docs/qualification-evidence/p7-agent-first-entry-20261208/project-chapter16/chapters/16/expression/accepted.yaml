@@ -1,0 +1,59 @@
+artifact_id: chapter_16:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_16
+  revision: 1
+  content_hash: sha256:1723a22848f1d4b7fba1e066a262fee1c8cd4f5a1ab4f52357b715d4484a2ed1
+source_scenes:
+- scene_id: read-movement-sheet
+  expression_candidate_id: read-movement-sheet:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:da3834a3e2d9b1335c9f8e9cf759f4247e6a33312921c1ee15134746848962d0
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:a10f85f7db74e94d199e010708e8c38dc80c22f12e48063962f62b46c0be2dbf
+  freshness: fresh
+  review_state: none
+- scene_id: leave-authorship-open
+  expression_candidate_id: leave-authorship-open:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:fd1ec8cae550130b55636a9bddeedbdeb1f5705012df97bca57601257c98be3f
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:2fc882da97e46b29cef7811ca86f6245fdd03cdc3c7a8c171db3b903ef8d6298
+  freshness: fresh
+  review_state: none
+- scene_id: report-the-unverified-mark
+  expression_candidate_id: report-the-unverified-mark:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:9f123e9b7ad7f00e3418746ea21ddcd9c5a7f0650b41c06a3a3a9af02fc1d731
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:632bd40ea7f116956eec86786dfd00f2ef0802414d213af9127f895980ae5340
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- read-movement-sheet
+- leave-authorship-open
+- report-the-unverified-mark
+section_map:
+- section_id: read-movement-sheet
+  kind: scene
+  expression_revision: 2
+- section_id: leave-authorship-open
+  kind: scene
+  expression_revision: 2
+- section_id: report-the-unverified-mark
+  kind: scene
+  expression_revision: 2
+content_hash: sha256:13705f0823fa4da363c98e6f7eb482785fd90ffd727ec1ff286a1630561755ec
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-09T08:42:25.214904+00:00'
+accepted_by: delegated simulated author

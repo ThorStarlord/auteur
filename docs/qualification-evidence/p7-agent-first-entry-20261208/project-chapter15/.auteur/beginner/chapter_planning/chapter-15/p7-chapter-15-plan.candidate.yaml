@@ -1,0 +1,168 @@
+scope: chapter
+chapter_index: 15
+chapter_summary: Iri and the clerk match the preparation order's counterfoil to its
+  weekly return-book folio and find a later route to the shared chart desk, still
+  without a named recipient or record of comparison. When a representative of the
+  stranded-school families asks whether the chart was checked, Iri and the harbor
+  master explain what the folio can establish and what it cannot. Iri records the
+  office route and requests the chart-desk movement sheet, keeping responsibility
+  and the crossing decision open.
+scenes:
+- scene_id: match-return-book-folio
+  pov_character: Iri
+  location: Harbor office records room
+  summary: The clerk retrieves the weekly return-book folio identified by the counterfoil.
+    Its serial and date match, and a later notation routes the same paper to the shared
+    chart desk without naming a recipient or recording a completed comparison.
+  key_events:
+  - The clerk locates the folio from the counterfoil's serial and date.
+  - Iri verifies that the folio matches the office-received mark.
+  - A later notation routes the paper to the shared chart desk under the same serial.
+  - The folio names no individual and carries no comparison result or corrected chart.
+  character_state_changes:
+  - character: Iri
+    field: evidentiary position
+    before: She knows the paper returned to office custody but not where it went next.
+    after: She knows the folio routes it to the shared chart desk, but not who handled
+      it or what work followed.
+  - character: Office clerk
+    field: response to the record search
+    before: He has found the return-book folio but has not matched it to the counterfoil.
+    after: He confirms the serial and identifies the later desk-routing notation without
+      supplying a handler or result.
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: guarded concentration
+- scene_id: answer-families-without-verdict
+  pov_character: Iri
+  location: Harbor office doorway
+  summary: A representative of the stranded-school families asks whether the returned
+    paper means anyone checked the duplicated chart. The harbor master retains the
+    crossing decision while Iri explains that the folio proves a route to a shared
+    desk, not a comparison, safe window, or personal act by him.
+  key_events:
+  - A family representative asks whether the chart has been checked since the counterfoil
+    returned.
+  - The harbor master says no safe crossing window has been verified and does not
+    authorize the skiff.
+  - Iri distinguishes the desk-routing entry from a completed comparison or a named
+    reader.
+  - The representative presses for an answer that can be carried back to the families.
+  - Iri gives the exact limits of the record instead of reassuring them with an unsupported
+    conclusion.
+  character_state_changes:
+  - character: Iri
+    field: judgment under relational pressure
+    before: She has privately recorded the difference between a receipt and a result.
+    after: She states that difference publicly even though it leaves the families
+      without the certainty they requested.
+  - character: Harbor master
+    field: response to family pressure
+    before: He has kept the crossing decision open while the record is incomplete.
+    after: He continues to withhold a sailing decision and lets Iri state the office
+      record's limits.
+  - character: Family representative
+    field: understanding of the office answer
+    before: They seek to know whether the duplicated chart has been checked.
+    after: They hear that the paper reached a shared desk but that no comparison or
+      safe window is established.
+  arc_advancements: []
+  estimated_tension: 8
+  emotional_tone: pressured conflict
+- scene_id: request-chart-desk-movement-sheet
+  pov_character: Iri
+  location: Harbor office records room
+  summary: Iri records the folio's later desk-routing notation and asks the clerk
+    for the chart-desk movement sheet for that date. The shared location narrows the
+    next search without identifying a handler, establishing a comparison, or resolving
+    the crossing question.
+  key_events:
+  - Iri copies the serial, date, and chart-desk route into the inquiry record.
+  - The clerk identifies a separate daily movement sheet as the next record to check.
+  - Iri requests that sheet before assigning the paper to any person.
+  - The harbor master keeps the crossing decision open because neither the chart work
+    nor a safe window is verified.
+  - Iri leaves the culprit, chart cause, and personal knowledge unresolved.
+  character_state_changes:
+  - character: Iri
+    field: scope of the next inquiry
+    before: The return-book folio supplies a route but no individual handling or result.
+    after: She has a bounded next source, the dated chart-desk movement sheet, and
+      no conclusion about who acted.
+  - character: Harbor master
+    field: response to unresolved evidence
+    before: The folio shows office routing but no comparison result.
+    after: He agrees to keep the inquiry open while the movement sheet is retrieved.
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: wary resolve
+arc_pushes:
+- Iri advances the committed search from office receipt to a later route through the
+  shared chart desk.
+- Iri states the limits of uncertain evidence publicly, accepting the relational cost
+  of leaving the families without a verdict.
+- The dated chart-desk movement sheet becomes the next bounded source for tracing
+  handling without naming a culprit.
+contract_compliance:
+- rule: third_person_limited_single POV
+  how_honored: Every scene remains with Iri; the family question and office records
+    are presented through what she hears and examines.
+- rule: content_rating = R; explicit_violence = implied_only; explicit_sex = fade_to_black;
+    profanity = moderate
+  how_honored: No sexual content, profanity, or violence is included in the chapter
+    plan.
+- rule: on_page_torture = False; child_harm = False
+  how_honored: The family representative asks about the stranded school; no child
+    is shown in danger or harmed.
+- rule: mandatory_ending_tone = bittersweet
+  how_honored: The route is clearer, but the families still have no verified safe
+    window and Iri must leave their question unresolved.
+- rule: Preserve harbor-master decision authority
+  how_honored: The harbor master retains the crossing decision and does not authorize
+    the skiff.
+- rule: Do not infer a chart cause, culprit, personal knowledge, comparison, or safe
+    crossing window from incomplete records
+  how_honored: The folio establishes a route to a shared desk only; the named handler,
+    chart work, result, and safe window remain unverified.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 7
+thematic_reinforcement: A paper trail can narrow where the truth went while leaving
+  the cost of an honest answer with the people who still need to act.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-chapter-15-plan
+  request_id: chapter-15-plan-p7-chapter-15-plan:35de880e72b4f734
+  request_sha256: 35de880e72b4f7344bd5f76b3618b73d4720b9a1a3255322d3203bb03e48b877
+  source_fingerprint: 10d656d97166f30bb8d65aa8ea10303d8436c7aec6064577eeada5a75e25c003
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md

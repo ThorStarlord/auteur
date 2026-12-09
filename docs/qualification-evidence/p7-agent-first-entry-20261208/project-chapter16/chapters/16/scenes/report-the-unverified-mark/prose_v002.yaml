@@ -1,0 +1,39 @@
+candidate_id: report-the-unverified-mark:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: report-the-unverified-mark
+  revision: 1
+  content_hash: sha256:632bd40ea7f116956eec86786dfd00f2ef0802414d213af9127f895980ae5340
+  path: chapters\16\scenes\report-the-unverified-mark.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:0905b0b34b54908c4203318406fe9381ea251dea0e4e4e1090963184136f0263
+expression_constraints:
+  pov: iri
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:9f123e9b7ad7f00e3418746ea21ddcd9c5a7f0650b41c06a3a3a9af02fc1d731
+generated_at: '2026-12-09T08:42:11.786175+00:00'
+accepted_at: '2026-12-09T08:42:14.518893+00:00'
+accepted_by: delegated simulated author
+accepted_revision: 2
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

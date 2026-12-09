@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "workspace-p7-vision",
+  "chapter_index": 7,
+  "scene_id": "scene_07_01",
+  "command_id": "p7-ch7-scene-01-v1",
+  "request_id": "scene_07_01-p7-ch7-scene-01-v1:8675c8694c5c203b",
+  "request_sha256": "8675c8694c5c203b018f5d47f79ac1cc0ea984dc468be8963acab5c86e8bc497",
+  "outline_sha256": "sha256:4767ccf4ec9d1caaf54ab6c329162f741c496285e87f5c4092f28560f80e1f4b",
+  "chapter_sha256": "edb1d5ac0068367fa8dea5c638067f7d34a694d4fd3564945b224d8f40d2a160",
+  "excerpt_sha256": "8be5d2bced0c9526ea4a659a6558c9e9bd953d2d3128380f2f87735de307d7b5",
+  "source_excerpt": "The harbor master brought the routing index to the table before Iri had finished copying the date from the receiving book. It was a narrow volume with a cloth spine and a paper label at the top, where someone had written the winter series in a hand more careful than the entries inside. He set it between them and kept one palm on the cover.\n\n\"This is the index the margin points to,\" he said. \"It records where a dispatch was meant to go. It doesn't keep the contents.\"\n\nIri looked at the line she had copied the day before. The receiving book said winter revision packet. The date matched the records-room index. The signature showed that the harbor office had received something, though it did not say what. The routing mark had been only a small bend of pencil beside the word. She had thought it might be a shelf reference. It might still be. That was why the harbor master had checked the inside cover of the receiving book and brought this volume instead of a guess.\n\n\"May I see the mark again?\"\n\nHe turned the receiving book toward her. The page had been closed under its cord overnight; the old signature looked no clearer in the morning. Iri followed the faint mark with the end of her pencil, stopping before it touched the paper.\n\n\"This is the one?\"\n\n\"Yes. The second stroke is easy to miss.\"\n\nHe opened the routing index. Its pages were ruled in columns for date, description, destination, and a final space for a notation about the outgoing copy. The descriptions were short. Signal flags. Oil allotment. Winter lamp parts. A bundle of station notices. Iri saw no column for contents and no line for the person who carried anything away. The book was built to move information through an office, not to say what the information meant.\n\nThe harbor master ran his finger down the dates. He was careful not to drag it across the paper. At the previous week's entries, the descriptions were written in a narrow hand. Near the middle of the page, another hand had corrected a destination without changing the date.\n\nHe stopped at the matching day.\n\n\"Here.\"",
+  "request_file": "p7-ch7-scene-01-v1.request.json",
+  "response_file": "p7-ch7-scene-01-v1.response.json",
+  "candidate_file": "p7-ch7-scene-01-v1.candidate.yaml",
+  "response_sha256": "b73a49bcd7eeb7ebb4d45d94899d5e220b72a8f4c0bf64f86982e6a08ea245b6",
+  "candidate_sha256": "3b6c63ceb834192a0dc85e70e77f7538620e6fb5f2dc1210a9204801c30ed076",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:2fe6959aeee581d7dda46dbf2535636cc9465bb2c001b1306ead5bb5e9a5a976",
+  "accepted_revision": 1
+}

@@ -1,0 +1,137 @@
+id: scene_07_03
+chapter_id: chapter_07
+status: ready
+narrative_position: 3
+story_time: after Iri and the harbor master decide what to request
+temporal_relation: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+goal:
+  actor_id: iri
+  objective: request the station record without turning the route into a conclusion
+  rationale: make the next inquiry checkable and preserve what remains unknown
+opposition:
+  source_id: external
+  pressure: the station has not answered and the families still need a crossing decision
+  rationale: waiting for a record cannot itself establish a safe window
+turn:
+  type: decision
+  event: The harbor master agrees to send the date and route reference to the station,
+    and Iri keeps the limits beside her copy.
+  impact: The investigation has a specific next record to request; the missing station
+    entry and rescue decision remain unresolved.
+decision:
+  actor_id: iri
+  choice: seek the station log while keeping its future answer separate from the rescue
+    decision
+  rationale: the route identifies a question, not a safe crossing
+outcome:
+  result: partial
+  knowledge_added:
+  - The harbor master agrees to request the station's winter-log entry for the recorded
+    date and route; no station response is yet available.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The harbor master will request the station log; the packet's contents, chart cause,
+    safe window, and skiff outcome remain open.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The chart gives both inlets the same crossing window.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The older tide record lists different inlet windows and predates the chart
+      revision.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The present observation records conditions at both inlets but does not establish
+      which window is safe.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A winter revision packet is listed as received by the harbor office; its
+      contents and review are not specified.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master recognizes his receiving-book initials but does not remember
+      the packet or whether he inspected it.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The receiving-book routing mark points to the winter-series route index
+      kept in the harbor office.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The winter-series index lists North Signal Station, winter log, as the intended
+      destination for the packet on the matching date; it has no contents list or
+      outgoing receipt.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master says the route mark identifies a destination, not a person;
+      he recognizes the notation but does not remember this packet.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional: {}
+exit_state:
+  knowledge:
+  - what: The chart gives both inlets the same crossing window.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The older tide record lists different inlet windows and predates the chart
+      revision.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The present observation records conditions at both inlets but does not establish
+      which window is safe.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A winter revision packet is listed as received by the harbor office; its
+      contents and review are not specified.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master recognizes his receiving-book initials but does not remember
+      the packet or whether he inspected it.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The receiving-book routing mark points to the winter-series route index
+      kept in the harbor office.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The winter-series index lists North Signal Station, winter log, as the intended
+      destination for the packet on the matching date; it has no contents list or
+      outgoing receipt.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master says the route mark identifies a destination, not a person;
+      he recognizes the notation but does not remember this packet.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The harbor master agrees to request the station's winter-log entry for the
+      recorded date and route; no station response is yet available.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional: {}
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: This realization does not establish dispatch, station receipt or review, packet
+  contents, chart cause, the safe crossing window, or the skiff outcome.
+tags: []

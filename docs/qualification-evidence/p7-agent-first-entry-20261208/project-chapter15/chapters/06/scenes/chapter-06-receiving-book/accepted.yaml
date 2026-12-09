@@ -1,0 +1,39 @@
+candidate_id: chapter-06-receiving-book:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: chapter-06-receiving-book
+  revision: 1
+  content_hash: sha256:ad04c2f6c796837beebf0f6d1a21212f2a8ee87b1a9bd3c54f80b97fc66ef4ae
+  path: chapters\06\scenes\chapter-06-receiving-book.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:58d6e047d595786839ef556deec77a849a2c50f165a51757a73af5a6940249e3
+generated_at: '2026-12-08T23:48:11.923788+00:00'
+accepted_at: '2026-12-08T23:48:12.631013+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

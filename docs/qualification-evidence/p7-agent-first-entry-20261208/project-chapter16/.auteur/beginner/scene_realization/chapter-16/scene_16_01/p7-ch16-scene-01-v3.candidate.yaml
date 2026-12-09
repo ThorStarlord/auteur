@@ -1,0 +1,101 @@
+id: scene_16_01
+chapter_id: chapter_16
+status: ready
+narrative_position: 1
+story_time: the morning after the movement-sheet request
+temporal_relation: null
+pov_character_id: iri
+participants:
+- iri
+- office_clerk
+- harbor_master
+goal:
+  actor_id: iri
+  objective: Match the movement-sheet row to the return-book reference and record
+    what the entry can establish.
+  rationale: Trace the chart reference without turning initials into authenticated
+    authorship or a result.
+opposition:
+  source_id: external
+  pressure: The sheet places initials beside the chart reference but labels the field
+    only as initials and supplies no authenticated handler or result.
+  rationale: The resemblance invites a personal conclusion that the source record
+    cannot support.
+turn:
+  type: discovery
+  event: The daily movement sheet matches the date and chart reference and shows I.
+    R. beside the duplicated-chart entry under an initials column.
+  impact: The record may connect Iri to the chart route, but does not authenticate
+    who wrote the mark or establish any chart work.
+decision:
+  actor_id: iri
+  choice: Keep the entry recorded as initials and leave authorship unresolved.
+  rationale: Her lack of memory cannot prove that she did not write it, and resemblance
+    cannot prove that she did.
+outcome:
+  result: partial
+  knowledge_added:
+  - The movement sheet date and chart reference match the route reference in the weekly
+    return book.
+  - The duplicated-chart entry has I. R. beside it under a column labeled initials.
+  - The movement sheet does not identify the writer, attach the chart, record a comparison
+    result, or show a return notation.
+  - Iri cannot remember making the entry and cannot use that lack of memory to rule
+    out her involvement.
+  knowledge_questioned:
+  - The referenced daily movement sheet has not yet been inspected.
+  emotional_shifts: {}
+  consequences:
+  - The initials require verification; the movement sheet does not establish who handled
+    the chart or what work occurred.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The weekly return-book folio routes the paper to the shared chart desk but
+      names no handler or work.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The referenced daily movement sheet has not yet been inspected.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional: {}
+exit_state:
+  knowledge:
+  - what: The weekly return-book folio routes the paper to the shared chart desk but
+      names no handler or work.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The movement sheet date and chart reference match the route reference in
+      the weekly return book.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The duplicated-chart entry has I. R. beside it under a column labeled initials.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The movement sheet does not identify the writer, attach the chart, record
+      a comparison result, or show a return notation.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: Iri cannot remember making the entry and cannot use that lack of memory
+      to rule out her involvement.
+    how_known: perceived
+    degree: certain
+    source: character_id
+  emotional: {}
+realizes_arc_beats: []
+setups_created:
+- Compare the initials with an ordinary watch entry without treating resemblance as
+  authentication.
+payoffs_triggered: []
+notes: The movement sheet links initials to a chart reference but does not authenticate
+  a writer or establish chart work, comparison, cause, or result.
+tags:
+- investigation
+- records
+- uncertainty

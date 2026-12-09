@@ -1,0 +1,93 @@
+id: scene_08_01
+chapter_id: chapter_08
+status: ready
+narrative_position: 1
+story_time: four days after the station-log request was sent
+temporal_relation: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+- station_clerk
+goal:
+  actor_id: iri
+  objective: inspect the exact North Signal Station winter-log entry named by the
+    route index
+  rationale: confirm what the station recorded without turning arrival into proof
+    of review
+opposition:
+  source_id: external
+  pressure: the ledger records movements but the receiver mark is faint and not identifiable
+  rationale: the source can establish an entry while withholding who handled the packet
+turn:
+  type: discovery
+  event: The dated station-log line matches the route code and records the packet's
+    arrival, but its receiver mark is illegible.
+  impact: The route is confirmed at the level of an arrival entry, while identity
+    and review remain open.
+decision:
+  actor_id: iri
+  choice: copy the line with its source, date, and illegible receiver mark together
+  rationale: the evidence should preserve its limits beside the fact it supports
+outcome:
+  result: partial
+  knowledge_added:
+  - The station winter log has a dated arrival entry matching the route code.
+  - The receiver mark is too faint to identify, and the log does not show who reviewed
+    the packet.
+  knowledge_questioned: []
+  emotional_shifts:
+    iri: alert restraint
+  consequences:
+  - Iri and the harbor master continue through the related station notation.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The chart gives both inlets the same crossing window.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The routing index points to the North Signal Station winter log but does
+      not establish delivery.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional:
+    caution:
+      state: cautious
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The chart gives both inlets the same crossing window.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The routing index points to the North Signal Station winter log but does
+      not establish delivery.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The station winter log records the packet's arrival on the matching date,
+      but the receiver mark is illegible.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The station log does not establish review of the packet.
+    how_known: external_source
+    degree: certain
+    source: document
+  emotional:
+    caution:
+      state: alert
+      intensity: moderate
+      rationale: The arrival is confirmed without identifying who handled or reviewed
+        the packet.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The date is four days after the request; keep receipt, receiver identity, contents,
+  and review distinct.
+tags:
+- investigation
+- evidence

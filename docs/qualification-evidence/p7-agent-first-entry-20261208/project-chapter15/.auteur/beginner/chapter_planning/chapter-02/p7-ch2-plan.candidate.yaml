@@ -1,0 +1,88 @@
+scope: chapter
+chapter_index: 2
+chapter_summary: Iri carries the bounded chart account into the town, where the still-open
+  rescue decision gives uncertainty immediate social consequences. She then commits
+  to investigate how the matching entries came to be without selecting a cause or
+  deciding whether the skiff should sail.
+scenes:
+- scene_id: chapter-02-town-account
+  pov_character: Iri
+  location: town gathering
+  summary: Iri accompanies the harbor master to tell the town that the two chart entries
+    match and their cause is not established. Questions about the skiff and what families
+    should hear press them to distinguish what the chart says from what it proves;
+    the harbor master retains the crossing decision.
+  key_events:
+  - The harbor master shares the duplicate window and the limits recorded in Iri's
+    note.
+  - Residents ask what the matching entries mean for the rescue skiff and the families
+    waiting for an account.
+  - Iri states that the chart does not establish why the entries match or whether
+    either crossing is safe.
+  - The meeting ends without deciding the skiff's route or the chart's cause.
+  character_state_changes:
+  - character: Iri
+    field: response to uncertainty
+    before: Wants to provide an answer that will make her useful.
+    after: Separates the established duplicate from the explanations and decisions
+      it cannot settle.
+  arc_advancements:
+  - character: Iri
+    milestone_touched: Commitment to search
+    delta_pct: null
+  estimated_tension: 5
+  emotional_tone: restrained dread and public uncertainty
+- scene_id: chapter-02-investigation-commitment
+  pov_character: Iri
+  location: harbor workroom
+  summary: Back with the chart, Iri keeps the copied-marker, misreading, and deliberate-change
+    explanations distinct as possibilities. She commits to trace how the entries were
+    produced and to report what that inquiry establishes, while the skiff choice and
+    the cause remain unresolved.
+  key_events:
+  - Iri restates the three explanations already raised in the accepted Chapter 1 without
+    treating any as a finding.
+  - She identifies the entry's source and her own reading as questions to investigate.
+  - Iri asks the harbor master to keep the note with the chart so later findings can
+    be compared with the same account.
+  - Iri chooses to search for an explanation rather than let uncertainty become an
+    unsupported accusation.
+  character_state_changes:
+  - character: Iri
+    field: investigative commitment
+    before: Can report only that the entries match.
+    after: Chooses to investigate how the entries came to match while preserving each
+      possible explanation.
+  arc_advancements:
+  - character: Iri
+    milestone_touched: Commitment to search
+    delta_pct: null
+  estimated_tension: 5
+  emotional_tone: uneasy resolve without certainty
+arc_pushes:
+- Iri, designated here as the named protagonist corresponding to the Blueprint's generic
+  Detective role from the accepted Vision and Chapter 1, begins the Commitment to
+  search milestone.
+contract_compliance:
+- rule: Preserve the open mystery cause and outcome.
+  how_honored: The chapter distinguishes the duplicated entries from the copied-marker,
+    misreading, and deliberate-change possibilities and selects none.
+- rule: Keep the rescue-skiff decision with its existing owner.
+  how_honored: The harbor master retains the crossing decision; neither safety nor
+    route is resolved.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 5
+thematic_reinforcement: Pursuing the truth costs Iri the comfort of a simple answer
+  and makes the town act while its evidence is incomplete.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-ch2-plan
+  request_id: chapter-02-plan-p7-ch2-plan:85af964e6f1e62a8
+  request_sha256: 85af964e6f1e62a82feb39ed9cad93b5228da9217a945af4bd0e372e252ad864
+  source_fingerprint: 66ab2f1e7c61875f2a472a68c6b907521d58630948fd18f41fb6d4c59d8e5a32
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md

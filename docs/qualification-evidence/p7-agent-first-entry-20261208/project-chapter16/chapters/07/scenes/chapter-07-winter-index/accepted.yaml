@@ -1,0 +1,39 @@
+candidate_id: chapter-07-winter-index:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: chapter-07-winter-index
+  revision: 1
+  content_hash: sha256:2fe6959aeee581d7dda46dbf2535636cc9465bb2c001b1306ead5bb5e9a5a976
+  path: chapters\07\scenes\chapter-07-winter-index.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:ce0460a6ab9b249cd31f36e144699ae7110d29caefc267fc18c27f6d0a0e980a
+generated_at: '2026-12-09T00:16:52.197498+00:00'
+accepted_at: '2026-12-09T00:18:23.639447+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

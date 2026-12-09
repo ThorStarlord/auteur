@@ -1,23 +1,23 @@
 {
-  "title": "P7 agent-first Book continuation through Chapter 14",
-  "captured_at": "2026-12-09T05:50:00+00:00",
+  "title": "P7 agent-first Book continuation through Chapter 16",
+  "captured_at": "2026-12-09T08:59:25+00:00",
   "repository": {
     "root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206",
     "git_common_dir": "H:/GithubRepositories/auteur/.git",
     "branch": "codex/series-book7-20261206",
-    "source_commit": "7583a403e638e4e8fb1ab8327ca05f7cdb6d8911",
+    "source_commit": "bde35bb30c7fa85cf281e0da77a3e82c55898af6",
     "integrated_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
     "pr": 703,
     "pr_state": "open_draft",
-    "local_code_head": "7583a403e638e4e8fb1ab8327ca05f7cdb6d8911"
+    "local_code_head": "bde35bb30c7fa85cf281e0da77a3e82c55898af6"
   },
   "execution": {
     "python": "C:\\Python314\\python.exe",
     "imported_source": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
     "disposable_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
     "workspace_id": "workspace-p7-vision",
-    "project_snapshot": "project-chapter14/ is the current post-Chapter-14 state; 853 non-lock files are byte-identical to the disposable source project. Snapshot manifest: commands/project-chapter14-snapshot.json.",
-    "product_journey_source_commit": "c9841f7c17ffcab029dba0fdc570436c8913e7c1"
+    "project_snapshot": "project-chapter16/ is the current post-Chapter-16 state; 1,001 non-lock files are byte-identical to the disposable source project. Snapshot manifest: commands/project-chapter16-snapshot.json.",
+    "product_journey_source_commit": "bde35bb30c7fa85cf281e0da77a3e82c55898af6"
   },
   "journey": {
     "entry": "one Story Vision, no manual graph construction required",
@@ -68,23 +68,28 @@
       }
     },
     "book_expression": {
-      "id": "book_01:expression_v014",
+      "id": "book_01:expression_v016",
       "lifecycle": "accepted",
       "freshness": "fresh",
-      "chapters": 14,
-      "export": "export/fourteen-chapter-working-book-v014.md",
-      "export_sha256": "51df1274a36ed46c3db76a034bab153629b90fec73d4c7f6b0920d23e5e0b5d7",
-      "contains_exact_accepted_chapter_14_text_after_newline_normalization": true,
+      "chapters": 16,
+      "export": "export/sixteen-chapter-working-book-v016.md",
+      "export_sha256": "4e3e9cd894ee8f8d8a3ed15b5e46cca53c430cb1d6878554b6fffd12e062d823",
+      "chapter_16_scene_spans_exactly_once": [
+        true,
+        true,
+        true
+      ],
+      "chapter_16_title_in_scene_export": false,
       "completion_accepted": false,
       "reconciliation_complete": false,
       "published": false
     },
     "authorial_limits": [
-      "The disposable novel horizon remains 25 planned Chapters; fourteen are accepted and the Book is incomplete.",
-      "The chart cause, transfer proof, comparison, safe crossing window, culprit, correction, and skiff outcome remain open.",
+      "The disposable novel horizon remains 25 planned Chapters; sixteen are accepted and the Book is incomplete.",
+      "Chapter 16 retains uncertainty about the initials, authorship, chart work, comparison result, safe crossing window, culprit, correction, and skiff outcome.",
       "Story Identity and Blueprint remain unchanged; Chapter, Scene, and Expression lifecycle changes used existing owners.",
-      "Book Expression v014 is derived, fresh, and accepted from fourteen Chapter Expressions; Book reconciliation, completion acceptance, and publication have not occurred.",
-      "Chapters 13 and 14 have no formal critic artifact; Chapter 14 plan-to-prose Scene heading alignment and prose Scene count remain unobservable.",
+      "Book Expression v016 is derived, fresh, and accepted from sixteen Chapter Expressions. Book reconciliation, completion acceptance, and local HTML/EPUB export remain outstanding; publication has not occurred.",
+      "Chapters 13-16 have no formal critic artifact. Prose Scene-heading alignment is unobservable; Chapter 16 book export includes its three Scene spans once but omits the title outside those spans.",
       "The project schema remains v0 against current schema v1; no migration was applied."
     ],
     "chapter_03": {
@@ -1360,34 +1365,156 @@
         "Plan-to-prose Scene heading alignment is unobservable because accepted prose has no explicit Scene headings.",
         "Chapter review had no findings after a current-source deterministic review repair."
       ]
+    },
+    "chapter_16": {
+      "plan": {
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "request_id": "chapter-16-plan-p7-chapter-16-plan-v1:3ffdaf0c10fe8284",
+        "request_sha256": "3ffdaf0c10fe8284edefbac104c0557890cdf5a9c92345f1c3997a2df63e3ac6",
+        "outline_sha256": "51dc5a4a190f332a1f7c8596f21bf9960a58c24454b02a0dd1e5e761c47931cd"
+      },
+      "draft": {
+        "request_id": "chapter-16-p7-chapter-16-draft-v1:7ee85ece3d13cd59",
+        "request_sha256": "7ee85ece3d13cd5950824d5dded731966acb82fbc8510d7568de6e983ef5e42d",
+        "words": 3555,
+        "lifecycle": "accepted",
+        "prose_sha256": "0043efcadb700337fcdd926e5dd4e3ebfaeacaab3d8db1b8a3e201aa7ff0b2f8",
+        "review_blockers": 0,
+        "review_warnings": 0
+      },
+      "source_span_integrity": {
+        "chapter_prose_chars": 19522,
+        "scene_spans": [
+          {
+            "source_scene_id": "read-movement-sheet",
+            "start_offset": 14,
+            "end_offset": 3672,
+            "chars": 3658
+          },
+          {
+            "source_scene_id": "leave-authorship-open",
+            "start_offset": 3672,
+            "end_offset": 12085,
+            "chars": 8413
+          },
+          {
+            "source_scene_id": "report-the-unverified-mark",
+            "start_offset": 12085,
+            "end_offset": 19522,
+            "chars": 7437
+          }
+        ],
+        "adjacent_nonoverlapping": true,
+        "exact_cover_except_chapter_title": true
+      },
+      "scene_realizations": [
+        {
+          "scene_id": "scene_16_01",
+          "source_scene_id": "read-movement-sheet",
+          "status": "accepted",
+          "revision": 2,
+          "health": "valid",
+          "freshness": "fresh",
+          "command_id": "p7-ch16-scene-01-v3",
+          "request_sha256": "10428217befa4725c32ff840b4437afccd5e5e06ead0f84f844af2f073711c47",
+          "content_hash": "sha256:a10f85f7db74e94d199e010708e8c38dc80c22f12e48063962f62b46c0be2dbf"
+        },
+        {
+          "scene_id": "scene_16_02",
+          "source_scene_id": "leave-authorship-open",
+          "status": "accepted",
+          "revision": 2,
+          "health": "valid",
+          "freshness": "fresh",
+          "command_id": "p7-ch16-scene-02-v2",
+          "request_sha256": "925873e1fe09f5e1d535e7dc021448bec2730e4e2c75ab2af9922cbad4fcb712",
+          "content_hash": "sha256:2fc882da97e46b29cef7811ca86f6245fdd03cdc3c7a8c171db3b903ef8d6298"
+        },
+        {
+          "scene_id": "scene_16_03",
+          "source_scene_id": "report-the-unverified-mark",
+          "status": "accepted",
+          "revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "command_id": "p7-ch16-scene-03-v1",
+          "request_sha256": "92d35665a82452ff246626edcedaba2b1e9c85078ec4e4721f15f79146fc2f22",
+          "content_hash": "sha256:632bd40ea7f116956eec86786dfd00f2ef0802414d213af9127f895980ae5340"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "source_scene_id": "read-movement-sheet",
+          "candidate_id": "read-movement-sheet:prose_v002",
+          "lifecycle": "accepted",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:da3834a3e2d9b1335c9f8e9cf759f4247e6a33312921c1ee15134746848962d0"
+        },
+        {
+          "source_scene_id": "leave-authorship-open",
+          "candidate_id": "leave-authorship-open:prose_v002",
+          "lifecycle": "accepted",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:fd1ec8cae550130b55636a9bddeedbdeb1f5705012df97bca57601257c98be3f"
+        },
+        {
+          "source_scene_id": "report-the-unverified-mark",
+          "candidate_id": "report-the-unverified-mark:prose_v002",
+          "lifecycle": "accepted",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:9f123e9b7ad7f00e3418746ea21ddcd9c5a7f0650b41c06a3a3a9af02fc1d731"
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_16:expression_v001",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "content_hash": "sha256:13705f0823fa4da363c98e6f7eb482785fd90ffd727ec1ff286a1630561755ec",
+        "validation_findings": []
+      },
+      "book_expression": "book_01:expression_v016 accepted and fresh; accepted by delegated simulated author",
+      "limits": [
+        "No formal critic artifact.",
+        "Book completion, editorial reconciliation, Book completion acceptance, and HTML/EPUB export have not occurred.",
+        "Chapter title The Column is outside the three Scene prose spans and is absent from the current Book Expression export."
+      ]
     }
   },
   "fresh_process_recovery": {
     "evidence": [
-      "commands/fresh-process-status-chapter14.json",
-      "commands/fresh-process-workflow-next-chapter14.json"
+      "commands/fresh-process-status-chapter16.json",
+      "commands/fresh-process-workflow-next-chapter16.json"
     ],
-    "source_commit": "c9841f7c17ffcab029dba0fdc570436c8913e7c1",
+    "source_commit": "bde35bb30c7fa85cf281e0da77a3e82c55898af6",
+    "working_tree_dirty_at_capture": true,
+    "imported_source": "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206/src/auteur",
     "status_exit_code": 0,
     "workflow_exit_code": 0,
-    "accepted_chapters": 14,
+    "accepted_chapters": 16,
     "planned_chapters": 25,
-    "accepted_scenes": 37,
-    "book_expression": "accepted and fresh (rev 14)",
+    "accepted_scenes": 43,
+    "book_expression": "accepted and fresh (rev 16); 16 Chapter Expressions; local Markdown export",
     "structure_diagnostics": {
       "errors": 0,
       "warnings": 4,
       "total": 5
     },
     "workflow_next": {
-      "label": "Continue with Chapter 15",
-      "command": "auteur plan render blueprint.yaml 15",
+      "label": "Continue with Chapter 17",
+      "command": "auteur plan render blueprint.yaml 17",
       "authority": "read_only",
       "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
       "auto_executable": false
     },
     "alerts": [],
-    "note": "Independent status and workflow processes were gathered at 2026-12-09T05:41:10Z from the pre-repair runtime source; they report unaffected project counts and next action. Review-hint repairs were then committed and focused-tested at the current code head."
+    "note": "Independent status/workflow processes used PYTHONPATH for this exact worktree. Project-level progression is 16/25; the Beginner workspace status still reports chapter_index 1."
   },
   "validation": {
     "source_commit": "a34e2bdd36bcd6b09fa33267ec8e93f4dd7698ae",
@@ -1429,20 +1556,19 @@
       "test_scope": "L1 focused modules, including the served Chromium Chapter-N route; no L3/full regression or release qualification."
     },
     "latest_focused": {
-      "source_commit": "7583a403e638e4e8fb1ab8327ca05f7cdb6d8911",
-      "command": "python -m pytest -q --basetemp <unique> tests/test_expression_pilot.py tests/test_creative_divergence_relevance.py",
-      "collected": 22,
-      "passed": 22,
-      "skipped": 0,
+      "source_commit": "bde35bb30c7fa85cf281e0da77a3e82c55898af6",
+      "working_tree_dirty_at_capture": true,
+      "command": "python -m pytest -q -ra tests/test_beginner_chapter_n_planning.py tests/test_chapter_generation.py",
+      "collected": 53,
+      "passed": 52,
+      "skipped": 1,
       "xfailed": 0,
       "xpassed": 0,
       "failed": 0,
       "errors": 0,
       "ruff": "passed",
       "git_diff_check": "passed",
-      "finding": "Live Chapter 14 review produced false hints for a demonstrative place reference and a whether-question about remembered private knowledge.",
-      "repair": "Exclude demonstrative this from inferred place-name hints; avoid treating the phrase whether he remembered as an assertion of private knowledge.",
-      "scope": "Focused L1 regressions for the two observed deterministic review-hint defects; not full regression or release qualification."
+      "environment_note": "Exact-head run at bde35bb30c7fa85cf281e0da77a3e82c55898af6 with PYTHONPATH set to this worktree. The one skipped symlink test requires Windows symlink privilege (WinError 1314). Pytest exited 0; Windows then emitted a shared pytest-current cleanup PermissionError."
     },
     "draft_discovery_context_fix": {
       "finding": "The previous draft review compared additions only with the current Chapter outline, so established prior-story places could be mislabeled as new.",
@@ -1483,6 +1609,23 @@
       "repair": "Limit inferred location phrases to three words and stop at possessive pronouns; the Chapter 8 review now emits no additive discoveries for the accepted draft.",
       "regression": "A TDD-first test failed before the repair for the exact referential/nested-place pattern; after the repair the complete focused post-draft, discovery, and served review slice passed 32/32.",
       "commit": "1658b25b51f8f3b0864ca9ab81c481aaebba5dec"
+    },
+    "chapter16_generation_performance": {
+      "finding": "The served Chapter-N plan/draft path rebuilt contextual Chapter history four times for a minimal current-plan request.",
+      "tdd_regression": "The served route test failed before the implementation with 3 planning context builds and 1 generation context build; it now asserts one planning context build and no generation rebuild on the current-plan path.",
+      "repair": "Reuse current accepted-plan context and its source fingerprint through Chapter generation, while preserving the legacy path when plan provenance is absent.",
+      "focused_result": "tests/test_beginner_chapter_n_planning.py and tests/test_chapter_generation.py: 52 passed, 1 skipped, 0 failed/errors.",
+      "files": [
+        "src/auteur/beginner/chapter_generation.py",
+        "src/auteur/beginner/chapter_planning.py",
+        "src/auteur/beginner/server.py",
+        "tests/test_beginner_chapter_n_planning.py"
+      ],
+      "ruff": "passed",
+      "git_diff_check": "passed",
+      "scope": "L1 focused; actual served Chapter owner was also used for Chapter 16 planning, drafting and three Scene acceptance cycles. No L3 or release qualification.",
+      "source_commit": "bde35bb30c7fa85cf281e0da77a3e82c55898af6",
+      "exact_head_rerun": "52 passed, 1 skipped, 0 xfailed/xpassed/failed/errors; Ruff and git diff --check passed."
     }
   },
   "obligations_advanced": [
@@ -1496,15 +1639,15 @@
     "C11"
   ],
   "claim_ceiling": [
-    "Candidate-branch implementation and owner-mediated disposable-project use only; PR #703 remains open and draft.",
-    "Fresh-process recovery confirms fourteen of 25 planned Chapters, 37 accepted Scene Realizations, and a fresh accepted Book Expression v014 with a local 14-Chapter export; Book reconciliation and completion acceptance remain incomplete.",
+    "P7 agent-first construction has an accepted 16-Chapter / 43-Scene disposable project and fresh accepted Book Expression v016 with a local Markdown export; PR #703 remains open/draft.",
+    "Book reconciliation and completion acceptance remain incomplete; nine planned Chapters remain. The export is Markdown and omits the Chapter 16 title outside Scene prose.",
     "C1-C12/M6 are not jointly reconciled. Human usability, independent creative effectiveness, full L3 regression, and release qualification are not established.",
-    "Chapters 13-14 have no formal critic artifact; Chapter 14 plan-to-prose Scene alignment and prose Scene count are unobservable from headings.",
+    "Chapters 13-16 have no formal critic artifact; prose Scene heading alignment is unobservable.",
     "The project schema remains v0 against current schema v1; no migration was applied."
   ],
-  "next_responsibility": "Continue from the fresh-process workflow action through the existing Chapter planning owner to Chapter 15; preserve accepted Story Identity and Blueprint and keep the chart cause, transfer proof, comparison, safe crossing window, culprit, correction, and skiff outcome open.",
+  "next_responsibility": "Continue from the exact-worktree workflow action through the existing Chapter planning owner to Chapter 17; preserve accepted Story Identity/Blueprint and open mystery commitments. Revisit the Book export title/section representation during the remaining P5 completion work.",
   "implementation": {
-    "change": "Chapter-N Scene Realization uses current accepted Chapter plans and prose; the Studio now explicitly projects unaccepted Scene drafts before loading later-Chapter Scene state. Chapter draft freshness excludes the Chapter?s own acceptance event/final while retaining prior-Chapter evidence.",
+    "change": "Chapter-N Scene Realization uses current accepted Chapter plans and prose; the Studio now explicitly projects unaccepted Scene drafts before loading later-Chapter Scene state. Chapter draft freshness excludes the Chapter's own acceptance event/final while retaining prior-Chapter evidence.",
     "regression": "First Chapter acceptance no longer stales its own draft; prior-Chapter Bible events still stale a later draft; served Chromium creates a Chapter-N projection without a manual helper call.",
     "code_commit": "b84b63fe7d4315b415d11f691830cdee63589dd5",
     "files": [
@@ -1531,7 +1674,7 @@
     "chapter8_location_hint_finding": "Chapter 8 prose generated low-confidence place hints from referential phrases (for example 'our office', 'turn toward the office', and 'enter its records room').",
     "chapter8_location_hint_repair": "Limit inferred location phrases to three words and stop at possessive pronouns; the Chapter 8 review now emits no additive discoveries for the accepted draft.",
     "chapter8_location_hint_regression": "A TDD-first test failed before the repair for the exact referential/nested-place pattern; after the repair the complete focused post-draft, discovery, and served review slice passed 32/32.",
-    "current_code_commit": "7583a403e638e4e8fb1ab8327ca05f7cdb6d8911",
+    "current_code_commit": "bde35bb30c7fa85cf281e0da77a3e82c55898af6",
     "observed_product_use_repairs": [
       {
         "finding": "Chapter review interpreted \"this office\" as an additive place discovery.",
@@ -1543,15 +1686,28 @@
         "repair": "Do not match knowledge assertions when preceded by whether.",
         "regression": "tests/test_expression_pilot.py::test_private_knowledge_check_ignores_whether_questions"
       }
-    ]
+    ],
+    "chapter16_generation_performance": {
+      "finding": "A served current Chapter-N plan/draft request rebuilt accepted context multiple times and took about 100 seconds.",
+      "repair": "Reused the source-provenanced current plan/context and computed source fingerprint through drafting; retained the legacy branch for unprovenanced plans.",
+      "regression": "Focused served route measured four context builds before the repair and now asserts one planning build with no separate generation build.",
+      "files": [
+        "src/auteur/beginner/chapter_generation.py",
+        "src/auteur/beginner/chapter_planning.py",
+        "src/auteur/beginner/server.py",
+        "tests/test_beginner_chapter_n_planning.py"
+      ],
+      "code_commit": "bde35bb30c7fa85cf281e0da77a3e82c55898af6"
+    },
+    "source_import_identity_recovery": "A default Python import resolved the base checkout package. Chapter Expression composition rejected current dict-shaped Scene entries. The import path was inspected, then final Expression/Chapter/Book operations and exact-head fresh CLI recovery at bde35bb30c7fa85cf281e0da77a3e82c55898af6 were run with PYTHONPATH pointing at this isolated worktree; no product source change was made for the environment mismatch."
   },
   "snapshot": {
-    "path": "project-chapter14/",
-    "files": 853,
+    "path": "project-chapter16/",
+    "files": 1001,
     "lock_files_excluded": 25,
-    "manifest": "commands/project-chapter14-snapshot.json",
-    "manifest_sha256": "d42c233b0281134355f090c43f07b53961dcb51c08617c8ccb224a6c7f3d85df",
+    "manifest": "commands/project-chapter16-snapshot.json",
+    "manifest_sha256": "e3a8af127bbbc4ce23e4011ae468596080a3f741235a9a81926d13c5cff6c4aa",
     "byte_identical_non_lock_files": true,
-    "prior_snapshot": "project-chapter13/, project-chapter12/, and earlier checkpoints retained."
+    "prior_snapshot": "project-chapter15/ and earlier checkpoints retained."
   }
 }

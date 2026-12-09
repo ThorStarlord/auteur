@@ -1,0 +1,124 @@
+{
+  "status": "complete",
+  "command_id": "p7-chapter-6-draft-v1",
+  "chapter_index": 6,
+  "candidate_id": "chapter-06-p7-chapter-6-draft-v1",
+  "source_fingerprint": "198098bb4e0ff87673b05b449903d7f204a5ec3607c8393bd80af4ac068b42a7",
+  "request_id": "chapter-06-p7-chapter-6-draft-v1:541c8f7a7281fdcd",
+  "request_sha256": "541c8f7a7281fdcd3d782ee821edc65c682ffee689b38577dd180c91ded1b0b2",
+  "planning_source": {
+    "continuation_fingerprint": "55f6ec5acb7449912ca107036547e654aac62f869894dec9e146fcb2ed602be4"
+  },
+  "planning_outline": {
+    "scope": "chapter",
+    "chapter_index": 6,
+    "chapter_summary": "Iri and the harbor master inspect the office receiving book and find an entry for the winter revision packet bearing the harbor master's initials. He recognizes the initials but cannot recall the packet's contents or whether he reviewed them, so Iri records the delivery and his limited recollection separately and asks to trace the routing reference.",
+    "scenes": [
+      {
+        "scene_id": "chapter-06-receiving-book",
+        "pov_character": "Iri",
+        "location": "harbor office",
+        "summary": "The harbor master opens the receiving book and finds the winter revision packet entered on the date from the records-room index. The entry bears his initials but does not list the packet's contents.",
+        "key_events": [
+          "Iri and the harbor master compare the records-room index date with the harbor office receiving book.",
+          "The receiving book lists a winter revision packet on the matching date.",
+          "The entry bears the harbor master's initials but contains no inventory of the packet.",
+          "The harbor master recognizes the initials as his handwriting."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Iri",
+            "field": "evidence practice",
+            "before": "Has a records-room index entry naming a packet sent to the harbor office.",
+            "after": "Adds a matching receiving entry and distinguishes its initials from any proof of contents or review."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 6,
+        "emotional_tone": "alert restraint"
+      },
+      {
+        "scene_id": "chapter-06-receipt-and-review",
+        "pov_character": "Iri",
+        "location": "harbor office records table",
+        "summary": "The harbor master recalls receiving routine packets but cannot identify this one's contents or say whether he inspected its table. Iri asks him to separate the act of receipt from approval, and he resists wording that could make his initials sound like a safety decision.",
+        "key_events": [
+          "The harbor master says he does not remember the packet's contents or reviewing a chart table.",
+          "Iri asks whether his initials record receipt, review, or both; he says he cannot establish more than receipt from memory.",
+          "The harbor master worries that readers will treat his initials as proof he approved the duplicated windows.",
+          "Iri proposes recording his recollection separately from what the receiving book itself says."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Iri",
+            "field": "response to trusted authority",
+            "before": "Keeps the harbor master's crossing authority distinct from her evidence work.",
+            "after": "Records evidence that may implicate a trusted decision-maker without converting uncertainty into blame."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 6,
+        "emotional_tone": "guarded concern"
+      },
+      {
+        "scene_id": "chapter-06-routing-reference",
+        "pov_character": "Iri",
+        "location": "harbor office",
+        "summary": "Iri records the matching entry, the harbor master's initials, and the limits of his recollection. They agree to trace the routing reference before treating receipt as evidence of approval, while the crossing decision remains with him.",
+        "key_events": [
+          "Iri writes the ledger entry and the harbor master's recollection as separate sources.",
+          "The harbor master checks the wording and confirms that it does not claim he reviewed the packet.",
+          "A routing reference in the receiving book gives them another record to inspect.",
+          "They agree to check that reference before making a claim about who reviewed the chart or what it contained."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Iri",
+            "field": "investigative commitment",
+            "before": "Traces the packet from the records-room index to the harbor office.",
+            "after": "Continues from a documented receipt while preserving the difference between delivery, review, and approval."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 6,
+        "emotional_tone": "resolve under strain"
+      }
+    ],
+    "arc_pushes": [
+      "Iri extends the committed search into the harbor office while preserving source limits and the harbor master's decision authority."
+    ],
+    "contract_compliance": [],
+    "expected_elements_touched": [],
+    "forbidden_tropes_avoided": [],
+    "estimated_chapter_tension": 6,
+    "thematic_reinforcement": "Pursuing the record now exposes the judgment of someone Iri has trusted, while the difference between receipt and approval remains unresolved.",
+    "conflict_report": null,
+    "source_provenance": {
+      "kind": "accepted_prior_chapter_context",
+      "plan_command_id": "p7-chapter-6-plan",
+      "request_id": "chapter-06-plan-p7-chapter-6-plan:46b0a50ecfc5dce0",
+      "request_sha256": "46b0a50ecfc5dce02635072f44cbfda8a913a655b1307e461b8ffe1476c6c430",
+      "source_fingerprint": "55f6ec5acb7449912ca107036547e654aac62f869894dec9e146fcb2ed602be4",
+      "accepted_chapter_refs": [
+        "chapters/01/final.md",
+        "chapters/02/final.md",
+        "chapters/03/final.md",
+        "chapters/04/final.md",
+        "chapters/05/final.md"
+      ],
+      "accepted_expression_refs": [
+        "chapters/01/final.md",
+        "chapters/02/final.md",
+        "chapters/03/final.md",
+        "chapters/04/final.md",
+        "chapters/05/final.md"
+      ]
+    }
+  },
+  "draft_version": 1,
+  "candidate_sha256": "fbaabd11cc0b6529bbb4f48f1ef30223455ad1e28a359429a5f15fae873a0351",
+  "response_sha256": "b4e9d170cf3d53dffad721de0a72167044a54e99b1667049d8109c5d54f11a3b",
+  "response_file": "p7-chapter-6-draft-v1.response.json",
+  "provider": "host-agent/Codex/GPT-6",
+  "elapsed_seconds": null
+}

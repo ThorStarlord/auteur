@@ -1,0 +1,44 @@
+{
+  "chapter_index": 15,
+  "outline_path": "chapters/15/outline.yaml",
+  "scene_paths": [
+    "chapters/15/scenes/match-return-book-folio.yaml",
+    "chapters/15/scenes/answer-families-without-verdict.yaml",
+    "chapters/15/scenes/request-chart-desk-movement-sheet.yaml"
+  ],
+  "scene_id_map": {
+    "match-return-book-folio": "scene_15_01",
+    "answer-families-without-verdict": "scene_15_02",
+    "request-chart-desk-movement-sheet": "scene_15_03"
+  },
+  "continuation_fingerprint": "10d656d97166f30bb8d65aa8ea10303d8436c7aec6064577eeada5a75e25c003",
+  "observed_handoff_status": {
+    "chapter_accepted": true,
+    "outline_sha256": "sha256:ebbfb102ac0f9444b4f0bef2d182d0e38c0e4106d9d51b8fa359bbd77a961772",
+    "chapter_sha256": "6125a264532c0ffadbfa2f31754696bb7161cd032c54d548a0f70046bb16f2bc",
+    "author_acceptance_required": true,
+    "scenes": [
+      {
+        "scene_id": "scene_15_01",
+        "source_scene_id": "match-return-book-folio",
+        "status": "draft",
+        "health": "valid",
+        "freshness": "unknown"
+      },
+      {
+        "scene_id": "scene_15_02",
+        "source_scene_id": "answer-families-without-verdict",
+        "status": "draft",
+        "health": "valid",
+        "freshness": "unknown"
+      },
+      {
+        "scene_id": "scene_15_03",
+        "source_scene_id": "request-chart-desk-movement-sheet",
+        "status": "draft",
+        "health": "valid",
+        "freshness": "unknown"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+candidate_id: mark-the-unanswered-comparison:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: mark-the-unanswered-comparison
+  revision: 1
+  content_hash: sha256:4769dd4d9e69e085904cc2f22591faba4e324086e6391a6d572ba9c2b8e58483
+  path: chapters\10\scenes\mark-the-unanswered-comparison.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:80fd81d8498c81803482e0f20932c438ae17e90e42d0129e0974fc7bcf74443d
+generated_at: '2026-12-09T02:19:42.605073+00:00'
+accepted_at: '2026-12-09T02:19:43.950364+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings:
+- code: private_knowledge_exposure
+  severity: warning
+  confidence: high
+  message: limited POV prose exposes another character's private knowledge
+  recommended_action: attribute the knowledge to dialogue/action or make the perspective
+    explicit
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null
