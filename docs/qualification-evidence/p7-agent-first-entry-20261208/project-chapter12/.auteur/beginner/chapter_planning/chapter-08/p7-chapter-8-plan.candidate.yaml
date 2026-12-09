@@ -1,0 +1,120 @@
+scope: chapter
+chapter_index: 8
+chapter_summary: Iri and the harbor master inspect the North Signal Station winter
+  log. It records the revision packet's arrival and a later request bearing the harbor
+  master's initials for clarification of the duplicated crossing window, but it does
+  not preserve what the station returned. He recognizes his request without recalling
+  the answer; Iri records his involvement and they seek the return register, leaving
+  the chart's cause, safe window, and crossing outcome open.
+scenes:
+- scene_id: station-log-entry
+  pov_character: Iri
+  location: North Signal Station records desk
+  summary: The station clerk locates the winter log from the routing index. Its dated
+    entry confirms the packet arrived, while its receiver field is incomplete and
+    the log's scope does not establish who reviewed its contents.
+  key_events:
+  - Iri gives the clerk the exact date and route code from the winter-series index.
+  - The clerk finds an arrival entry for the revision packet in the station's winter
+    log.
+  - The receiver field is incomplete, and the log records movements rather than the
+    packet's contents.
+  - Iri copies the entry with its date, source, and missing fields kept together.
+  character_state_changes:
+  - character: Iri
+    field: evidence record
+    before: Has a destination mark but no station record.
+    after: Has a dated station arrival entry with its limits recorded.
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: alert restraint
+- scene_id: clarification-request
+  pov_character: Iri
+  location: North Signal Station records desk
+  summary: A later notation records a request to clarify the duplicated crossing window
+    and bears the harbor master's initials. He recognizes the request mark as his
+    but cannot recall what answer or attachment came back, bringing his own role inside
+    Iri's inquiry without establishing tampering.
+  key_events:
+  - The clerk finds a follow-up notation linked to the packet's station entry.
+  - The notation asks for clarification of the duplicated crossing window and bears
+    the harbor master's initials.
+  - The harbor master recognizes the request mark but cannot recall the station's
+    response or whether a revised table accompanied it.
+  - Iri distinguishes his recognition of the request from proof about what he received,
+    read, or approved.
+  character_state_changes:
+  - character: Iri
+    field: judgment of the harbor master
+    before: His initials mark the packet's arrival at the office, but his role in
+      the station handoff is unknown.
+    after: His own clarification request is in the record, while his knowledge of
+      the response remains uncertain.
+  - character: Harbor master
+    field: willingness to be recorded
+    before: Has described his recollection as limited to recognizing the office receipt.
+    after: Acknowledges his initials on the station request and accepts that it must
+      be included with its uncertainty.
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: strained candor
+- scene_id: record-the-trust-cost
+  pov_character: Iri
+  location: North Signal Station records desk
+  summary: Iri tells the harbor master that omitting his request would make her account
+    misleading, even though the entry does not prove he changed the chart. He agrees
+    to be named with the limits intact; they request the station's return register
+    as the next check on what was sent back.
+  key_events:
+  - Iri explains that she must report the harbor master's request and the gaps in
+    the record together.
+  - He asks her not to present a request for clarification as proof of alteration,
+    and she agrees to preserve that distinction.
+  - The station clerk identifies a return-register reference but cannot say what the
+    packet contained.
+  - Iri records the return register as the next source and leaves the cause, safe
+    window, and crossing decision unresolved.
+  character_state_changes:
+  - character: Iri
+    field: investigative practice
+    before: Can protect the trusted harbor master from an unproved implication by
+      leaving his request out.
+    after: Chooses a complete account that names his recorded action without treating
+      it as a verdict.
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: resolve under strain
+arc_pushes:
+- Iri's search reaches a station entry that places the harbor master's own clarification
+  request inside the packet's history.
+- The inquiry now carries a cost to Iri's judgment of someone she trusts; the record
+  still does not establish what the station returned or who altered the chart.
+contract_compliance: []
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 7
+thematic_reinforcement: Pursuing the record requires Iri to name a trusted person's
+  documented action while refusing to turn incomplete evidence into a verdict.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-chapter-8-plan
+  request_id: chapter-08-plan-p7-chapter-8-plan:21c46525b595a447
+  request_sha256: 21c46525b595a447f7f861d77464d9f296c929c2687562a21673a3e36fa6659f
+  source_fingerprint: 361b27f702112308763fa563f3c28e39b87f463e903c682197fda67c47a00f2c
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md

@@ -1,0 +1,155 @@
+scope: chapter
+chapter_index: 10
+chapter_summary: Iri and the harbor master trace the station return reference into
+  the office correspondence file. A retained station copy asks the office to compare
+  the duplicated crossing windows with a source tide table, but the file does not
+  show who received or read it, what comparison followed, or why the chart came to
+  carry the duplicate windows.
+scenes:
+- scene_id: trace-the-correspondence-file
+  pov_character: Iri
+  location: Harbor Office records room
+  summary: Iri and the harbor master search the office correspondence index using
+    the station return date and reference. The index points to a retained station
+    correspondence file but does not identify a handler, enclosure, or review.
+  key_events:
+  - Iri matches the return date and route reference against the correspondence index.
+  - The index locates a station correspondence file associated with the return reference.
+  - The entry names no person who received or reviewed the correspondence and lists
+    no enclosure.
+  - Iri records the cross-reference as a filing trail rather than proof of what the
+    harbor master knew.
+  character_state_changes:
+  - character: Iri
+    field: evidence record
+    before: The station return is recorded at the harbor office, but its contents
+      and handler are unknown.
+    after: The return reference leads to a station correspondence file, while receipt
+      by a particular person remains unestablished.
+  - character: Harbor master
+    field: cooperation with the inquiry
+    before: He cannot recall seeing or reading the returned envelope.
+    after: He participates in tracing the file without claiming that the index identifies
+      what he saw.
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: guarded cooperation
+- scene_id: read-the-station-copy
+  pov_character: Iri
+  location: Harbor Office records table
+  summary: The file contains a retained station copy asking the office to compare
+    the duplicated crossing windows against the source tide table before entering
+    a correction. The copy contains no completed comparison or corrected table and
+    bears no mark showing who received or read it.
+  key_events:
+  - Iri locates a retained copy associated with the return reference.
+  - The copy records that the station had noticed the duplicated crossing windows
+    and requested comparison against a source tide table.
+  - No source table, comparison result, correction, or named reader accompanies the
+    copy.
+  - The harbor master cannot use the copy to establish whether he saw the request
+    or what the station concluded.
+  - Iri distinguishes the station's request for comparison from evidence that the
+    comparison occurred.
+  character_state_changes:
+  - character: Iri
+    field: understanding of the return
+    before: The records establish an envelope's route but not its contents.
+    after: A retained copy shows that the station asked for a comparison, but the
+      result and any personal review remain unknown.
+  - character: Iri
+    field: judgment of the harbor master
+    before: The office received a return, and she does not know whether he read it.
+    after: The file adds a relevant station request without establishing that he received
+      or acted on it.
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: measured alarm
+- scene_id: mark-the-unanswered-comparison
+  pov_character: Iri
+  location: Harbor Office records table
+  summary: Iri records the station copy and its limits, then asks to locate the source
+    tide table or chart-room record named for comparison. The harbor master leaves
+    the crossing decision with himself and agrees to continue the search without treating
+    the copy as a verdict about the chart or his conduct.
+  key_events:
+  - Iri records the request to compare the duplicated windows separately from any
+    unknown result.
+  - She identifies the source tide table or related chart-room record as the next
+    evidence to seek, if it is retained.
+  - The harbor master does not claim to remember the returned envelope or the station
+    copy.
+  - The cause of the duplicated windows, the safe crossing window, and the harbor
+    master's decision remain open.
+  - Iri keeps the new evidence in the account even though it deepens the uncertainty
+    around someone she trusts.
+  character_state_changes:
+  - character: Iri
+    field: investigative practice
+    before: She has a route to an office file but no basis to say what the return
+      contained.
+    after: She records what the retained copy says and leaves its delivery, review,
+      and outcome unresolved.
+  - character: Harbor master
+    field: role in the crossing decision
+    before: He remains responsible for the skiff decision with the chart's cause unresolved.
+    after: He retains that responsibility while the investigation seeks the source
+      record.
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: resolve under strain
+arc_pushes:
+- A retained station copy establishes that the duplicated windows prompted a request
+  for comparison, but not that the source table was checked or a correction was made.
+- Iri continues the search while preserving the difference between evidence about
+  the harbor master's office and evidence of his personal knowledge.
+contract_compliance:
+- rule: content_rating = R
+  how_honored: The chapter uses procedural records and interpersonal tension without
+    material beyond the requested rating.
+- rule: explicit_violence = implied_only
+  how_honored: No violence is depicted on page.
+- rule: explicit_sex = fade_to_black
+  how_honored: No sexual material appears.
+- rule: profanity = moderate
+  how_honored: No profanity is needed in this chapter.
+- rule: on_page_torture = False
+  how_honored: No torture is depicted.
+- rule: child_harm = False
+  how_honored: No harm to a child is depicted.
+- rule: mandatory_ending_tone = bittersweet
+  how_honored: The chapter does not resolve or preempt the required whole-work ending
+    tone.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 7
+thematic_reinforcement: Pursuing the truth makes Iri preserve a record that may deepen
+  suspicion of a trusted person while refusing to turn missing delivery and review
+  evidence into an accusation.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-chapter-10-plan
+  request_id: chapter-10-plan-p7-chapter-10-plan:00f9e394be1678d0
+  request_sha256: 00f9e394be1678d0bc135ff5d9866131f9254b0aae9334622d79065b5e012b4d
+  source_fingerprint: 1d789dfc326b5e7f32b54a107398113b1e34d0b0c6659f80733fbf12481a1ded
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md

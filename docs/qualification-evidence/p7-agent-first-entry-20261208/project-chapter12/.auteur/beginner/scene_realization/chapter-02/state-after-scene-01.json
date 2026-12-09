@@ -1,0 +1,198 @@
+{
+  "chapter_index": 2,
+  "chapter_accepted": true,
+  "outline_sha256": "sha256:c96abccbc55e3abb56273cd8cd513c0343b4d173648c12f96807bced78e0052d",
+  "chapter_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+  "scenes": [
+    {
+      "scene_id": "scene_02_01",
+      "source_scene_id": "chapter-02-town-account",
+      "projection_scene_id": "chapter-02-town-account",
+      "plan": {
+        "scene_id": "chapter-02-town-account",
+        "pov_character": "Iri",
+        "location": "town gathering",
+        "summary": "Iri accompanies the harbor master to tell the town that the two chart entries match and their cause is not established. Questions about the skiff and what families should hear press them to distinguish what the chart says from what it proves; the harbor master retains the crossing decision.",
+        "key_events": [
+          "The harbor master shares the duplicate window and the limits recorded in Iri's note.",
+          "Residents ask what the matching entries mean for the rescue skiff and the families waiting for an account.",
+          "Iri states that the chart does not establish why the entries match or whether either crossing is safe.",
+          "The meeting ends without deciding the skiff's route or the chart's cause."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Iri",
+            "field": "response to uncertainty",
+            "before": "Wants to provide an answer that will make her useful.",
+            "after": "Separates the established duplicate from the explanations and decisions it cannot settle."
+          }
+        ],
+        "arc_advancements": [
+          {
+            "character": "Iri",
+            "milestone_touched": "Commitment to search",
+            "delta_pct": null
+          }
+        ],
+        "estimated_tension": 5,
+        "emotional_tone": "restrained dread and public uncertainty"
+      },
+      "status": "accepted",
+      "scene_status": "ready",
+      "health": "valid",
+      "freshness": "fresh",
+      "candidate": {
+        "command_id": "p7-ch2-town-scene-realization",
+        "candidate": {
+          "id": "scene_02_01",
+          "chapter_id": "chapter_02",
+          "status": "ready",
+          "narrative_position": 1,
+          "story_time": "At the town gathering before the ferry launch; exact time unspecified",
+          "temporal_relation": null,
+          "pov_character_id": "iri",
+          "participants": [
+            "iri",
+            "harbor_master"
+          ],
+          "goal": {
+            "actor_id": "iri",
+            "objective": "Give the town an accurate account of what the matching chart entries establish.",
+            "rationale": "The harbor master and families need to understand the evidence without treating it as a safety decision."
+          },
+          "opposition": {
+            "source_id": "external",
+            "pressure": "Residents ask for certainty about the rescue crossing and what to tell their families before the launch.",
+            "rationale": "The chart does not establish why the entries match or whether either crossing is safe."
+          },
+          "turn": {
+            "type": "complication",
+            "event": "The town?s request for assurance makes the limits of Iri?s note consequential beyond the workroom.",
+            "impact": "Iri must preserve the distinction between a matching entry and a proven cause or safe route."
+          },
+          "decision": {
+            "actor_id": "iri",
+            "choice": "Report that the entries match and their cause is not established, while leaving the crossing decision with the harbor master.",
+            "rationale": "A more reassuring or more decisive claim would exceed the evidence."
+          },
+          "outcome": {
+            "result": "partial",
+            "knowledge_added": [],
+            "knowledge_questioned": [],
+            "emotional_shifts": {},
+            "consequences": [
+              "The town hears the bounded report; the harbor master?s crossing decision and the cause remain unresolved."
+            ],
+            "arc_beats_realized": []
+          },
+          "entry_state": {
+            "knowledge": [
+              {
+                "what": "The chart lists the same safe crossing window for two neighboring inlets.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "document"
+              },
+              {
+                "what": "The harbor master plans to use the chart to send the rescue skiff toward the stranded school before the ferry launch.",
+                "how_known": "external_source",
+                "degree": "certain",
+                "source": "character_id"
+              }
+            ],
+            "emotional": {
+              "uncertainty": {
+                "state": "unsettled",
+                "intensity": "moderate",
+                "rationale": "Iri can see the duplicate but does not know what caused it."
+              }
+            }
+          },
+          "exit_state": {
+            "knowledge": [
+              {
+                "what": "The chart lists the same safe crossing window for two neighboring inlets.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "document"
+              },
+              {
+                "what": "The harbor master plans to use the chart to send the rescue skiff toward the stranded school before the ferry launch.",
+                "how_known": "external_source",
+                "degree": "certain",
+                "source": "character_id"
+              },
+              {
+                "what": "The chart lists the same safe crossing window for two neighboring inlets, but the chart does not establish why the entries match or whether either crossing is safe.",
+                "how_known": "inferred",
+                "degree": "certain",
+                "source": "inference"
+              }
+            ],
+            "emotional": {
+              "uncertainty": {
+                "state": "publicly pressured",
+                "intensity": "moderate",
+                "rationale": "The town asks for reassurance while the evidence remains bounded."
+              }
+            }
+          },
+          "realizes_arc_beats": [],
+          "setups_created": [],
+          "payoffs_triggered": [],
+          "notes": "The accepted prose carries Iri?s bounded report to town. This Scene does not establish the chart?s cause or mechanism, whether either crossing is safe, or what the harbor master decides.",
+          "tags": [
+            "public-account",
+            "uncertainty"
+          ]
+        },
+        "candidate_status": "accepted",
+        "request_id": "scene_02_01-p7-ch2-town-scene-realization:a5f3ec7ea3e7829d",
+        "request_sha256": "a5f3ec7ea3e7829dda9e611dc4fc13613aea85e89de2d44506c9bec637bae8c6",
+        "outline_sha256": "sha256:c96abccbc55e3abb56273cd8cd513c0343b4d173648c12f96807bced78e0052d",
+        "chapter_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+        "excerpt_sha256": "a4ff37e0e936200bec13cc7695db1cddb0d966496510b44136d8bcaab8f56648"
+      }
+    },
+    {
+      "scene_id": "scene_02_02",
+      "source_scene_id": "chapter-02-investigation-commitment",
+      "projection_scene_id": "chapter-02-investigation-commitment",
+      "plan": {
+        "scene_id": "chapter-02-investigation-commitment",
+        "pov_character": "Iri",
+        "location": "harbor workroom",
+        "summary": "Back with the chart, Iri keeps the copied-marker, misreading, and deliberate-change explanations distinct as possibilities. She commits to trace how the entries were produced and to report what that inquiry establishes, while the skiff choice and the cause remain unresolved.",
+        "key_events": [
+          "Iri restates the three explanations already raised in the accepted Chapter 1 without treating any as a finding.",
+          "She identifies the entry's source and her own reading as questions to investigate.",
+          "Iri asks the harbor master to keep the note with the chart so later findings can be compared with the same account.",
+          "Iri chooses to search for an explanation rather than let uncertainty become an unsupported accusation."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Iri",
+            "field": "investigative commitment",
+            "before": "Can report only that the entries match.",
+            "after": "Chooses to investigate how the entries came to match while preserving each possible explanation."
+          }
+        ],
+        "arc_advancements": [
+          {
+            "character": "Iri",
+            "milestone_touched": "Commitment to search",
+            "delta_pct": null
+          }
+        ],
+        "estimated_tension": 5,
+        "emotional_tone": "uneasy resolve without certainty"
+      },
+      "status": "draft",
+      "scene_status": "draft",
+      "health": "valid",
+      "freshness": "unknown",
+      "candidate": null
+    }
+  ],
+  "author_acceptance_required": true
+}

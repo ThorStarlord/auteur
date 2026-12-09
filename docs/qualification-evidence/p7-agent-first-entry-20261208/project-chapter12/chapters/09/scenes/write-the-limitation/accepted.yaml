@@ -1,0 +1,39 @@
+candidate_id: write-the-limitation:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: write-the-limitation
+  revision: 1
+  content_hash: sha256:b62118c18e882b12589b171519e583437bd93536b20f781449d177a762097baa
+  path: chapters\09\scenes\write-the-limitation.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:22a0f7fc73b877342ebcb5abb956cdfe2cb1ec7e37fd343aacb50072520365cf
+generated_at: '2026-12-09T01:56:10.426182+00:00'
+accepted_at: '2026-12-09T01:56:28.501759+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

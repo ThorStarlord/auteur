@@ -1,0 +1,60 @@
+book_expression_id: book_01:expression_v009
+book_id: book_01
+revision: 9
+authority: derived
+lifecycle: proposed
+freshness: fresh
+chapters: &id001
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:c3799cf7a0ebc9bc1332888d34b7c189090905eb7dbd5c4b331fbedd0fb871c3
+  position: 1
+- chapter_id: chapter_02
+  chapter_expression_id: chapter_02:expression_v002
+  accepted_revision: 2
+  content_hash: sha256:8314d1c5a7e0960335f3a76eff86c12bb3b95e1d82441dca124bace5f80abd7b
+  position: 2
+- chapter_id: chapter_03
+  chapter_expression_id: chapter_03:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:7fbfcfef92481d32d819fb30df4ebbf671053adda4da86c9408d08aa5379d449
+  position: 3
+- chapter_id: chapter_04
+  chapter_expression_id: chapter_04:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:0bf6f673b70c07661dacd107b809e6b0d78163bd7c24329676133651e77a1328
+  position: 4
+- chapter_id: chapter_05
+  chapter_expression_id: chapter_05:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:71b4001f07c3a28c8d38c4c18ea360424fd271508071fa3322a0173c7375b44a
+  position: 5
+- chapter_id: chapter_06
+  chapter_expression_id: chapter_06:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:1efb9954b1575f29cbc257a3934a2e9daca5d2909188c1707e4f0b7faa2c0b39
+  position: 6
+- chapter_id: chapter_07
+  chapter_expression_id: chapter_07:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:f53cbd9b0cb58f7e87fa0245414dc32607a8f6c2927dd65b9697ca645bbf5a79
+  position: 7
+- chapter_id: chapter_08
+  chapter_expression_id: chapter_08:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:451ccdad2155bbbe3b2db144109f02a28a4c82af99945fa6046bda171d5d398f
+  position: 8
+- chapter_id: chapter_09
+  chapter_expression_id: chapter_09:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:af7463e1560e08fcb41ecef93c14a215476bfdae3134673a5e8b838bc0862219
+  position: 9
+book_owned_content:
+  title: The unraveling case
+  separator: '---'
+transformation:
+  id: expression.compose_book
+  version: 1
+dependencies: *id001
+created_at: '2026-12-09T01:57:51.965050+00:00'

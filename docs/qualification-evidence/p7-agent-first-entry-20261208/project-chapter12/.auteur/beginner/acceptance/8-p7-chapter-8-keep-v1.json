@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 8,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Iri and the harbor master inspect the North Signal Station winter log. It records the revision packet's arrival and a later request bearing the harbor master's initials for clarification of the duplicated crossing window, but it does not preserve what the station returned. He recognizes his request without recalling the answer; Iri records his involvement and they seek the return register, leaving the chart's cause, safe window, and crossing outcome open.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "a48fa23ffb85e97f8307e3f68798b6888e9f4bc27f3f5a996c12fc050efe8bde",
+  "chapter_index": 8,
+  "command_id": "p7-chapter-8-keep-v1",
+  "status": "complete"
+}

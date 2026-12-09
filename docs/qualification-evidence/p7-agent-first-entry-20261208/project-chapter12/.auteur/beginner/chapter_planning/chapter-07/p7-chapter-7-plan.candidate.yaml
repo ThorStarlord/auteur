@@ -1,0 +1,105 @@
+scope: chapter
+chapter_index: 7
+chapter_summary: Iri and the harbor master consult the winter-series routing index
+  and find a route entry sending the revision packet to the North Signal Station log.
+  The entry identifies a destination and date but names no recipient and says nothing
+  about the packet's contents or review, so they agree to seek the station record
+  before drawing a conclusion.
+scenes:
+- scene_id: chapter-07-winter-index
+  pov_character: Iri
+  location: harbor office records table
+  summary: The harbor master retrieves the winter-series routing index and locates
+    the reference from the receiving book. Iri checks the date and routing mark against
+    her copy without treating the index as evidence of what was inside the packet.
+  key_events:
+  - The harbor master opens the winter-series routing index referenced by the receiving
+    book.
+  - Iri compares its entry date and routing mark with the receiving-book copy.
+  - The index contains a route entry for the winter revision packet but does not inventory
+    its contents.
+  character_state_changes:
+  - character: Iri
+    field: evidence practice
+    before: Has a matching receipt and a routing reference.
+    after: Adds the routing index as a distinct source and records only what its entry
+      says.
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: alert restraint
+- scene_id: chapter-07-station-route
+  pov_character: Iri
+  location: harbor office records table
+  summary: The routing entry sends the packet to the North Signal Station winter log,
+    but it does not name a recipient or show a review. The harbor master recognizes
+    the route code as a destination mark, not a statement about the packet's contents.
+  key_events:
+  - The winter-series index identifies the North Signal Station winter log as the
+    packet's destination.
+  - No named receiver, contents list, or review mark appears beside the route entry.
+  - Iri asks whether the destination mark establishes who handled or reviewed the
+    packet; the harbor master says the index cannot establish that.
+  - The station log becomes a new source to check, while the chart's cause and safe
+    window remain open.
+  character_state_changes:
+  - character: Iri
+    field: scope of inquiry
+    before: Traces a packet from the records room to the harbor office.
+    after: Follows the recorded route to a station log without treating delivery as
+      review.
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: guarded concern
+- scene_id: chapter-07-next-record
+  pov_character: Iri
+  location: harbor office
+  summary: Iri asks the harbor master to request the station's winter log entry. He
+    agrees to send the exact date and routing mark, while keeping the crossing decision
+    and any account of the packet's contents separate from the inquiry.
+  key_events:
+  - Iri proposes requesting the station log entry for the indexed date and route.
+  - The harbor master agrees to pass on the exact reference without claiming what
+    the station received.
+  - They agree that the station record must be read before anyone attributes review,
+    approval, or responsibility.
+  - Iri records the North Signal Station log as the next source and leaves the packet's
+    contents and chart cause unresolved.
+  character_state_changes:
+  - character: Iri
+    field: investigative commitment
+    before: Has a routing reference to another office record.
+    after: Pursues the station record while preserving the limits of each source and
+      the harbor master's authority.
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: resolve under strain
+arc_pushes:
+- Iri extends the committed search from the harbor office to the station log while
+  preserving the difference between destination, receipt, review, and approval.
+contract_compliance: []
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 6
+thematic_reinforcement: Following the record makes the circle of people who may be
+  judged wider, while Iri refuses to let a route entry become a verdict.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-chapter-7-plan
+  request_id: chapter-07-plan-p7-chapter-7-plan:30932a667f2338c7
+  request_sha256: 30932a667f2338c7b95628accfd41bf5bbd3eca828a30816dffccaa4fd48595e
+  source_fingerprint: a37b413fe6db4685f242431836a2593defd0c04bd3f55d70f2a128e75e290169
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md

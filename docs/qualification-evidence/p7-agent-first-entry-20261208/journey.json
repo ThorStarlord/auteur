@@ -1,22 +1,22 @@
 {
-  "title": "P7 agent-first whole-story Architecture through an eleven-Chapter working Book proposal",
-  "captured_at": "2026-12-08T23:51:06-03:00",
+  "title": "P7 agent-first product construction through Chapter 12",
+  "captured_at": "2026-12-09T03:55:00.830537+00:00",
   "repository": {
     "root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206",
     "git_common_dir": "H:/GithubRepositories/auteur/.git",
     "branch": "codex/series-book7-20261206",
-    "source_commit": "ee86f0576527d2766d29f7706c659436d42042fa",
+    "source_commit": "c9841f7c17ffcab029dba0fdc570436c8913e7c1",
     "integrated_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
     "pr": 703,
     "pr_state": "open_draft",
-    "local_code_head": "ee86f0576527d2766d29f7706c659436d42042fa"
+    "local_code_head": "c9841f7c17ffcab029dba0fdc570436c8913e7c1"
   },
   "execution": {
     "python": "C:\\Python314\\python.exe",
     "imported_source": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
     "disposable_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
     "workspace_id": "workspace-p7-vision",
-    "project_snapshot": "project-chapter11/ is the current post-Chapter-11 state (647 non-lock files); earlier checkpoints remain retained. Snapshot manifest: commands/project-chapter11-snapshot.json."
+    "project_snapshot": "project-chapter12/ is the current post-Chapter-12 state; non-lock files are byte-identical to the disposable source project. Snapshot manifest: commands/project-chapter12-snapshot.json."
   },
   "journey": {
     "entry": "one Story Vision, no manual graph construction required",
@@ -67,36 +67,23 @@
       }
     },
     "book_expression": {
-      "id": "book_01:expression_v011",
-      "lifecycle": "proposed",
-      "authority": "derived",
+      "id": "book_01:expression_v012",
+      "lifecycle": "accepted",
       "freshness": "fresh",
-      "chapters": [
-        "chapter_01",
-        "chapter_02",
-        "chapter_03",
-        "chapter_04",
-        "chapter_05",
-        "chapter_06",
-        "chapter_07",
-        "chapter_08",
-        "chapter_09",
-        "chapter_10",
-        "chapter_11"
-      ],
-      "export": "export/eleven-chapter-working-book-v011.md",
-      "export_sha256": "a204ba86f77d42edbb16e3d6174956388b09f13c9de901cfca394347ecc629fb",
-      "export_word_count": 34400,
-      "accepted": false,
-      "completed": false,
+      "chapters": 12,
+      "export": "export/the-unraveling-case-working-book-v012.md",
+      "export_sha256": "50a6a98c6a1be933f6fff9ea29485745938317ee4867ae6e2d9a86446255a20a",
+      "contains_exact_accepted_chapter_12_text_after_newline_normalization": true,
+      "completion_accepted": false,
+      "reconciliation_complete": false,
       "published": false
     },
     "authorial_limits": [
-      "The disposable novel horizon remains 25 planned Chapters; eleven accepted Chapters do not complete the Book.",
-      "The chart cause, mechanics, safe crossing window, culprit, and skiff outcome remain open.",
+      "The disposable novel horizon remains 25 planned Chapters; twelve accepted Chapters do not complete the Book.",
+      "The chart cause, transfer proof, comparison, safe crossing window, culprit, correction, and skiff outcome remain open.",
       "No Story Identity or Blueprint mutation occurred; Chapter, Scene, and Expression lifecycle changes used their existing owners.",
-      "Book v011 is derived, fresh, and proposed; no Book acceptance, reconciliation, completion, or publication occurred.",
-      "Chapters 9-11 have no formal critic artifact; prose Scene count remains unobservable from headings. Chapter 9 retained two low-confidence place hints as intentional non-canon suggestions.",
+      "Book Expression v012 is derived, fresh, and accepted with twelve Chapter Expressions; Book reconciliation, completion acceptance, completion, and publication have not occurred.",
+      "Chapter 12 has no formal critic artifact; prose Scene count remains unobservable from headings.",
       "The project schema remains v0 against current schema v1; no migration was applied."
     ],
     "chapter_03": {
@@ -1146,25 +1133,101 @@
         "completed": false,
         "published": false
       }
+    },
+    "chapter_12": {
+      "chapter": 12,
+      "plan": {
+        "lifecycle": "accepted",
+        "candidate_content_sha256": "3a0d5acc7e03dbb7b0642687939ed38e076610f9a4019d8d35a979c06178566b",
+        "request_id": "p7-chapter-12-plan",
+        "acceptance_owner": "Chapter planning owner"
+      },
+      "prose": {
+        "lifecycle": "accepted",
+        "original_generation_request_id": "chapter-12-p7-chapter-12-draft-v1:0d0c30eed5966148",
+        "punctuation_repair_request_id": "chapter-12-p7-ch12-punctuation-repair-v1:8e64eea3127f5cfc",
+        "punctuation_repair_request_sha256": "8e64eea3127f5cfc823e24003fb65103545faf7e0f51fdd4e8a60365005f182d",
+        "accepted_final_sha256": "73a52453c8e8d1321645f539b263ff971b5baae92fa6dd02f4fa5df687011c54",
+        "acceptance_command_id": "p7-ch12-punctuation-accept-v1",
+        "repair_scope": "apostrophe and quotation-mark substitutions only; after removing those punctuation characters, prior and accepted text is identical",
+        "review_status": "candidate_draft",
+        "blocking_findings": []
+      },
+      "scene_realizations": [
+        {
+          "scene_id": "scene_12_01",
+          "request_id": "scene_12_01-p7-ch12-scene-01-v2:59fe001e1b5e093c",
+          "request_sha256": "59fe001e1b5e093c289b9de60244a00883f5e367b9ddbeeb67438aea5cd1115d",
+          "candidate_sha256": "7b026398533958b75a842d56b5990328163441a3f7366ef2de08db79be224731",
+          "accepted_content_hash": "sha256:252a56a7f30ab386b150725078f9facbd54bdbffed95d5fea8d0ad737606684e",
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_12_02",
+          "request_id": "scene_12_02-p7-ch12-scene-02-v2:354f160ef293c320",
+          "request_sha256": "354f160ef293c32007f58d717fb1b776b01b2f74044161efc12056b0e92dff37",
+          "candidate_sha256": "09983674e2b1b3e9fcccfaab639d4962c1127c93739aff5204943687c4c3409f",
+          "accepted_content_hash": "sha256:04811e473fffcf9ad75f43749fca8a209bad651c3451fb5a2d703a66f906b674",
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_12_03",
+          "request_id": "scene_12_03-p7-ch12-scene-03-v2:e675999424d13823",
+          "request_sha256": "e675999424d1382369a829b7e8fefc1a09f78856992d82a5a575bd3c3dfce53c",
+          "candidate_sha256": "4da4f3aa9a71646fb0e0e3adabfc87b907c8f360417f0bd1a274e5dd15c5f08e",
+          "accepted_content_hash": "sha256:048ba4dc2b209a77de7deaed5af7351d9b9cd6b935e54faaf062f421697daf9d9",
+          "health": "valid",
+          "freshness": "fresh"
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_12:expression_v002",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "export": "export/chapter-12-accepted-expression-v002.md",
+        "export_sha256": "5fc263a5ec408201af950faafb4db81b61fe6570c7343e794fe8af6a0dcc5f69",
+        "logical_lines_match_accepted_prose_after_newline_normalization": true
+      },
+      "book_expression": {
+        "id": "book_01:expression_v012",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "chapters": 12,
+        "export": "export/the-unraveling-case-working-book-v012.md",
+        "export_sha256": "50a6a98c6a1be933f6fff9ea29485745938317ee4867ae6e2d9a86446255a20a",
+        "contains_exact_accepted_chapter_12_text_after_newline_normalization": true,
+        "completion_accepted": false,
+        "reconciliation_complete": false,
+        "published": false
+      },
+      "authorial_limits": [
+        "Story Identity and Blueprint remain unchanged.",
+        "The chart cause, transfer proof, comparison, safe crossing window, culprit, correction, and skiff outcome remain unresolved.",
+        "Prose Scene count remains unobservable from headings.",
+        "Project schema v0 was not migrated.",
+        "No formal critic artifact was created for Chapter 12."
+      ]
     }
   },
   "fresh_process_recovery": {
-    "evidence": "commands/fresh-process-product-recovery-chapter11.json",
-    "source_commit": "ee86f0576527d2766d29f7706c659436d42042fa",
+    "evidence": "commands/fresh-process-product-recovery-chapter12.json",
+    "source_commit": "c9841f7c17ffcab029dba0fdc570436c8913e7c1",
     "status_exit_code": 0,
     "workflow_exit_code": 0,
-    "accepted_chapters": 11,
+    "accepted_chapters": 12,
     "planned_chapters": 25,
-    "accepted_scenes": 28,
-    "book_expression": "proposed (rev 11)",
+    "accepted_scenes": 31,
+    "book_expression": "accepted and fresh (rev 12)",
     "structure_diagnostics": {
       "errors": 0,
       "warnings": 4,
       "total": 5
     },
     "workflow_next": {
-      "label": "Continue with Chapter 12",
-      "command": "auteur plan render blueprint.yaml 12",
+      "label": "Continue with Chapter 13",
+      "command": "auteur plan render blueprint.yaml 13",
       "authority": "read_only",
       "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
       "auto_executable": false
@@ -1267,21 +1330,22 @@
   },
   "obligations_advanced": [
     "C1",
+    "C10",
+    "C11",
     "C2",
     "C4",
     "C6",
-    "C8",
-    "C10",
-    "C11"
+    "C7",
+    "C8"
   ],
   "claim_ceiling": [
     "Candidate-branch implementation and product-use evidence only; PR #703 remains open and draft.",
-    "The disposable journey has eleven of 25 planned Chapters, 28 accepted Scene Realizations, and a fresh proposed but unaccepted Book v011 with an exact 34,400-word export; this does not establish Book completion or C7/M4.",
+    "The disposable project has twelve of 25 planned Chapters, 31 accepted Scene Realizations, and a fresh accepted Book Expression v012 with a local 12-Chapter export; this does not establish Book reconciliation, completion, or C7/M4.",
     "C1-C12/M6 are not jointly reconciled. Human usability, independent creative effectiveness, full L3 regression, and release qualification are not established.",
-    "Chapters 9-11 have no formal critic artifact, and prose Scene count remains unobservable because the prose has no explicit Scene headings; Chapter 9 has two low-confidence heuristic place hints that were intentionally kept non-canonical.",
+    "Chapter 12 had no formal critic artifact; prose Scene count remains unobservable from headings.",
     "The project schema remains v0 against current schema v1; no migration was applied."
   ],
-  "next_responsibility": "Continue from fresh-process workflow action to Chapter 12 through the existing Chapter planning owner; preserve accepted Story Identity and Blueprint and keep the chart cause, safe crossing window, culprit, and skiff outcome open.",
+  "next_responsibility": "Continue from fresh-process workflow action to Chapter 13 through the existing Chapter planning owner; preserve accepted Story Identity and Blueprint and keep the chart cause, transfer proof, comparison, safe crossing window, culprit, correction, and skiff outcome open.",
   "implementation": {
     "change": "Chapter-N Scene Realization uses current accepted Chapter plans and prose; the Studio now explicitly projects unaccepted Scene drafts before loading later-Chapter Scene state. Chapter draft freshness excludes the Chapter?s own acceptance event/final while retaining prior-Chapter evidence.",
     "regression": "First Chapter acceptance no longer stales its own draft; prior-Chapter Bible events still stale a later draft; served Chromium creates a Chapter-N projection without a manual helper call.",
@@ -1312,12 +1376,12 @@
     "chapter8_location_hint_regression": "A TDD-first test failed before the repair for the exact referential/nested-place pattern; after the repair the complete focused post-draft, discovery, and served review slice passed 32/32."
   },
   "snapshot": {
-    "path": "project-chapter11/",
-    "files": 647,
+    "path": "project-chapter12/",
+    "files": 731,
     "lock_files_excluded": 25,
-    "manifest": "commands/project-chapter11-snapshot.json",
-    "manifest_sha256": "9f120e37f32877096c87472004d83a6c45c4647ff96dca2a3e342a191ec914ef",
+    "manifest": "commands/project-chapter12-snapshot.json",
+    "manifest_sha256": "5b2a02f29111fa1c0b452371311ce867e599e537482bea10d8dd5377622f2409",
     "byte_identical_non_lock_files": true,
-    "prior_snapshot": "project-chapter8/ and earlier checkpoints retained."
+    "prior_snapshot": "project-chapter11/ and earlier checkpoints retained."
   }
 }

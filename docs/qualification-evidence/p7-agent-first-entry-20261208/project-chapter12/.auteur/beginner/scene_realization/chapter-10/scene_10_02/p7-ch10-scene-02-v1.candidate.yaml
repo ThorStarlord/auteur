@@ -1,0 +1,142 @@
+id: scene_10_02
+chapter_id: chapter_10
+status: ready
+narrative_position: 2
+story_time: the same afternoon, after the records exchange
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_10_01
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+goal:
+  actor_id: iri
+  objective: Read the retained station copy and establish exactly what the request
+    says.
+  rationale: Distinguish the copy's content from proof of delivery, review, or a completed
+    comparison.
+opposition:
+  source_id: external
+  pressure: The file holds a request but no source table, comparison result, correction,
+    or named reader.
+  rationale: The document records a request rather than its outcome.
+turn:
+  type: discovery
+  event: The retained copy says the station noticed duplicated crossing windows and
+    asked for comparison against the source tide table before correction.
+  impact: The return gains a possible content in the file, but no record establishes
+    that it reached or was read by the harbor master.
+decision:
+  actor_id: iri
+  choice: Record the request and the copy's missing delivery and review evidence separately.
+  rationale: Do not turn a filing association into a finding about what anyone knew.
+outcome:
+  result: partial
+  knowledge_added:
+  - A retained station copy associated with the return reference says the station
+    noticed duplicated crossing windows and asked the office to compare them against
+    the source tide table before entering a correction.
+  - The file copy has no attached source table, comparison result, corrected chart,
+    or named reader.
+  knowledge_questioned: []
+  emotional_shifts:
+    iri: measured alarm
+  consequences:
+  - Seek the source tide table or related chart-room record, if retained.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The North Signal Station return-register entry is marked returned and does
+      not specify the item's contents or recipient.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor office receiving book records the station envelope under the
+      matching reference as received.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The office receiving entry does not identify a handler, contents, or review.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master cannot recall seeing or reading the station envelope.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The office correspondence index associates the station return date and reference
+      with a station correspondence file.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The index entry names no recipient or reviewer and lists no enclosure.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional:
+    trust:
+      state: strained candor
+      intensity: moderate
+      rationale: null
+    caution:
+      state: guarded cooperation
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The North Signal Station return-register entry is marked returned and does
+      not specify the item's contents or recipient.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor office receiving book records the station envelope under the
+      matching reference as received.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The office receiving entry does not identify a handler, contents, or review.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master cannot recall seeing or reading the station envelope.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The office correspondence index associates the station return date and reference
+      with a station correspondence file.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The index entry names no recipient or reviewer and lists no enclosure.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: A retained station copy associated with the return reference says the station
+      noticed duplicated crossing windows and asked the office to compare them against
+      the source tide table before entering a correction.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The file copy has no attached source table, comparison result, corrected
+      chart, or named reader.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional:
+    trust:
+      state: strained candor
+      intensity: moderate
+      rationale: null
+    alarm:
+      state: measured alarm
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The copy shows what the station request says; its filing location does not
+  establish the envelope contents, delivery, review, or a completed comparison.
+tags:
+- investigation
+- evidence

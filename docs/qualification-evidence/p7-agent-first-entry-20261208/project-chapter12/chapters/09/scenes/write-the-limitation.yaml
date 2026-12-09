@@ -1,0 +1,109 @@
+id: scene_09_03
+chapter_id: chapter_09
+status: ready
+narrative_position: 3
+story_time: later the same day, at the harbor office
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_09_02
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+goal:
+  actor_id: iri
+  objective: Record the matched dispatch and receipt with their limits and identify
+    the next source to check.
+  rationale: Keep the account complete without converting an office receipt into an
+    accusation.
+opposition:
+  source_id: harbor_master
+  pressure: He fears the receipt will be treated as proof that he ignored or concealed
+    an answer, while Iri knows omitting it would make her account incomplete.
+  rationale: Their trust is under strain because the evidence reaches his office but
+    does not identify a reader.
+turn:
+  type: decision
+  event: Iri records both entries with the unknown contents and handler, and names
+    the retained correspondence file as the next source.
+  impact: The search advances without assigning the chart's cause or transferring
+    the crossing decision from the harbor master.
+decision:
+  actor_id: iri
+  choice: Include the office receipt and its limits together, then check retained
+    correspondence.
+  rationale: Do not omit a supported fact or enlarge it into a verdict.
+outcome:
+  result: partial
+  knowledge_added: []
+  knowledge_questioned: []
+  emotional_shifts:
+    iri: resolve under strain
+    harbor_master: wary cooperation
+  consequences:
+  - Check the office correspondence file for a retained copy or enclosure; leave the
+    crossing decision with the harbor master.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The clerk confirms that the return-register entry records an item leaving
+      the station for the harbor office, not proof that the office received it.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The harbor office receiving book records an envelope from the station under
+      the matching reference as received.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The receiving entry does not identify a handler, contents, or review.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master cannot recall seeing or reading the envelope.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional:
+    trust:
+      state: strained candor
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The clerk confirms that the return-register entry records an item leaving
+      the station for the harbor office, not proof that the office received it.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The harbor office receiving book records an envelope from the station under
+      the matching reference as received.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The receiving entry does not identify a handler, contents, or review.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master cannot recall seeing or reading the envelope.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional:
+    resolve:
+      state: resolve under strain
+      intensity: moderate
+      rationale: null
+    wary_cooperation:
+      state: wary cooperation
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The record is complete only through the office receipt. The envelope's contents,
+  reader, chart cause, safe window, and crossing decision remain open.
+tags:
+- investigation
+- trust
+- records
