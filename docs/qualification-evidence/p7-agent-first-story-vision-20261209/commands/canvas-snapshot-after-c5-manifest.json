@@ -1,0 +1,98 @@
+{
+  "source_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-live-story-vision-20261209-ne56y8yv",
+  "canvas_id": "canvas-mxgq4h70-1",
+  "excluded_ephemeral_file": ".canvas.lock",
+  "file_count": 18,
+  "files": [
+    {
+      "path": "architecture/current.json",
+      "bytes": 22283,
+      "sha256": "394ff905c18369906734f1ee6fe0e8a3f3fd62c442cc26d1156d98623c9944f4"
+    },
+    {
+      "path": "architecture/inquiries/latest_request.json",
+      "bytes": 94,
+      "sha256": "2d42795f591b9618850e777df17442f7ab4e5f588ee678a54490a2b182d8e21d"
+    },
+    {
+      "path": "architecture/inquiries/requests/6cc8c9a167e6b7f1321e0fbb8728e24cd93bf2134640b19d63acc8b6b7dc481e/request.json",
+      "bytes": 46389,
+      "sha256": "4b97a6696384e36997422e09663edd148735a85179f87f3782e921085af8e5b3"
+    },
+    {
+      "path": "architecture/inquiries/requests/6cc8c9a167e6b7f1321e0fbb8728e24cd93bf2134640b19d63acc8b6b7dc481e/response.json",
+      "bytes": 4158,
+      "sha256": "0cccfd630f689d031c5898067134618bba9e3d008519266f9835038bcd4fa917"
+    },
+    {
+      "path": "architecture/inquiries/requests/6cc8c9a167e6b7f1321e0fbb8728e24cd93bf2134640b19d63acc8b6b7dc481e/result.json",
+      "bytes": 6124,
+      "sha256": "5273657b75c2d4ff969d4f015a86e0d52b9d60c34c9a22ef53d3d76882c550e9"
+    },
+    {
+      "path": "architecture/inquiries/requests/b51771b71bd94ef32e01b2f14f80715083e14c6243d9eee0b8f4eb53515134d5/request.json",
+      "bytes": 50667,
+      "sha256": "c3d712b27c85450b5124ab7e21952c9ff29b452fd308be1a11a0f6c829207e69"
+    },
+    {
+      "path": "architecture/inquiries/requests/b51771b71bd94ef32e01b2f14f80715083e14c6243d9eee0b8f4eb53515134d5/response.json",
+      "bytes": 2721,
+      "sha256": "8fa4983458ff4b5f074b42dcf055a78a62736f1fbb9b567b74c6c9801a5ef67a"
+    },
+    {
+      "path": "architecture/inquiries/requests/b51771b71bd94ef32e01b2f14f80715083e14c6243d9eee0b8f4eb53515134d5/result.json",
+      "bytes": 4473,
+      "sha256": "fab62e41b69b245c32893719f34b1ee343464062cb9bebfa3e4b3cff6d596f69"
+    },
+    {
+      "path": "architecture/latest_request.json",
+      "bytes": 94,
+      "sha256": "977a6d2d5d9776ae12c1c8dd6376a4d0afe5d4649207954c9d434938f4925214"
+    },
+    {
+      "path": "architecture/requests/99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb/request.json",
+      "bytes": 70015,
+      "sha256": "7e3788f4438a25dbba945b44107a8c9c67cc2a86625e407af7bdd297704f8aa4"
+    },
+    {
+      "path": "architecture/requests/99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb/response.json",
+      "bytes": 22005,
+      "sha256": "4d5464ff959a4658e57c97fe8ca5f41f24878ce293f25c76d0316308e6fcd150"
+    },
+    {
+      "path": "architecture/requests/99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb/review.json",
+      "bytes": 44513,
+      "sha256": "3bf3b370200d06529c4960796344c0ab5372cef01c1f44272ae2db8da0321ee8"
+    },
+    {
+      "path": "architecture/requests/c2b9cf3acee694e88f796cf27895805b8f06f092d9d5964f4e1ba1ab711e1ae8/request.json",
+      "bytes": 52927,
+      "sha256": "3255ee973b6566c2646f4b5c107a8735839bf1326637af2b403604cf8461845e"
+    },
+    {
+      "path": "architecture/requests/c2b9cf3acee694e88f796cf27895805b8f06f092d9d5964f4e1ba1ab711e1ae8/response.json",
+      "bytes": 20233,
+      "sha256": "e925769cde06e64adc2092649010a112d2e4bf0c4cc829ddd14a13cf072794b6"
+    },
+    {
+      "path": "architecture/requests/c392ddbc3dbc1c914df7abb2772d037712923eff46e0394cd695b97a7bff5278/request.json",
+      "bytes": 73982,
+      "sha256": "a3adcf8f3d94a79bee3e72aa910ed1dab3bcc35ddbefb5bbcd6cb8cbe0487683"
+    },
+    {
+      "path": "architecture/requests/c392ddbc3dbc1c914df7abb2772d037712923eff46e0394cd695b97a7bff5278/response.json",
+      "bytes": 19274,
+      "sha256": "0ceef3bcaded47f8c4304d23fe68bcdbb70877c82a445c528d8746517a2c44f7"
+    },
+    {
+      "path": "architecture/requests/c392ddbc3dbc1c914df7abb2772d037712923eff46e0394cd695b97a7bff5278/review.json",
+      "bytes": 46774,
+      "sha256": "e95649f804977602b2d1b79b749ee2f33c5f8ccb619a9a5894462e57846aa694"
+    },
+    {
+      "path": "canvas.json",
+      "bytes": 1004,
+      "sha256": "5c8ed6207d37d1195c3990839c06f4983c5d7a33cc8da647d57b7c89d5bcf85c"
+    }
+  ]
+}

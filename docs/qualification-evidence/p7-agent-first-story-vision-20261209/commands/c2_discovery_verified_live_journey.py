@@ -1,0 +1,177 @@
+﻿from __future__ import annotations
+
+import json
+import tempfile
+import urllib.request
+from pathlib import Path
+
+from auteur.beginner.server import BeginnerWorkspaceServer
+import auteur
+
+EVIDENCE = Path(__file__).parent
+PROJECT = Path(tempfile.mkdtemp(prefix="auteur-c2-verified-discovery-20261209-"))
+WORKSPACE_ID = "workspace-c2-verified-discovery"
+INITIAL_PREMISE = (
+    "I want a mystery about two former ferry partners and a wind chart that is no longer complete. "
+    "I want curiosity and a hopeful turn, but I have not decided why the chart changed or what either "
+    "person needs from it."
+)
+REFINEMENT = (
+    "After seeing the options, I want the wind chart and old ferry partnership to matter together. "
+    "Keep the story focused on how they decide what to trust and share, not on identifying a culprit. "
+    "Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs."
+)
+
+
+def save_json(name: str, value: object) -> None:
+    (EVIDENCE / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def call(base: str, name: str, method: str, path: str, payload: dict | None = None) -> dict:
+    request_bytes = None if payload is None else json.dumps(payload, ensure_ascii=False).encode("utf-8")
+    headers = {} if payload is None else {"Content-Type": "application/json"}
+    req = urllib.request.Request(base + path, data=request_bytes, headers=headers, method=method)
+    save_json(name + "-request.json", {"method": method, "path": path, "payload": payload})
+    with urllib.request.urlopen(req, timeout=20) as response:
+        body = json.loads(response.read().decode("utf-8"))
+        save_json(name + "-response.json", {"http_status": response.status, "body": body})
+        return body
+
+
+save_json("c2-verified-project.json", {
+    "project_root": str(PROJECT),
+    "workspace_id": WORKSPACE_ID,
+    "python": __import__("sys").version,
+    "package_import": str(Path(auteur.__file__).resolve()),
+})
+server = BeginnerWorkspaceServer(PROJECT, port=0)
+server.start_in_thread()
+base = f"http://127.0.0.1:{server.port}"
+try:
+    call(base, "c2-verified-health", "GET", "/api/beginner/health")
+    created = call(
+        base,
+        "c2-verified-create",
+        "POST",
+        "/api/beginner/workspaces",
+        {
+            "command_id": "c2-verified-create",
+            "workspace_id": WORKSPACE_ID,
+            "project_id": "project-c2-verified-discovery",
+            "premise": INITIAL_PREMISE,
+            "guidance_genre": "mystery",
+        },
+    )
+    initial = call(
+        base,
+        "c2-verified-initial-discovery",
+        "POST",
+        f"/api/beginner/workspaces/{WORKSPACE_ID}/commands/continue-architecture",
+        {
+            "workspace_id": WORKSPACE_ID,
+            "expected_session_version": created["session_version"],
+            "command_id": "c2-verified-initial-directions",
+            "payload": {},
+        },
+    )
+    initial_id = initial["discovery"]["recommendation_id"]
+    refined = call(
+        base,
+        "c2-verified-refine",
+        "POST",
+        f"/api/beginner/workspaces/{WORKSPACE_ID}/commands/reanalyze-premise",
+        {
+            "workspace_id": WORKSPACE_ID,
+            "expected_session_version": initial["session_version"],
+            "command_id": "c2-verified-author-refinement",
+            "payload": {"premise": REFINEMENT},
+        },
+    )
+    regenerated = call(
+        base,
+        "c2-verified-regenerated-discovery",
+        "POST",
+        f"/api/beginner/workspaces/{WORKSPACE_ID}/commands/continue-architecture",
+        {
+            "workspace_id": WORKSPACE_ID,
+            "expected_session_version": refined["session_version"],
+            "command_id": "c2-verified-regenerated-directions",
+            "payload": {},
+        },
+    )
+    direction = next(
+        item for item in regenerated["discovery"]["directions"]
+        if item["title"] == "The inward cost"
+    )
+    selected = call(
+        base,
+        "c2-verified-selected-direction",
+        "POST",
+        f"/api/beginner/workspaces/{WORKSPACE_ID}/commands/select-direction",
+        {
+            "workspace_id": WORKSPACE_ID,
+            "expected_session_version": regenerated["session_version"],
+            "command_id": "c2-verified-select-direction",
+            "payload": {"direction_id": direction["direction_id"]},
+        },
+    )
+    accepted = call(
+        base,
+        "c2-verified-accepted-direction",
+        "POST",
+        f"/api/beginner/workspaces/{WORKSPACE_ID}/commands/accept-direction",
+        {
+            "workspace_id": WORKSPACE_ID,
+            "expected_session_version": selected["session_version"],
+            "command_id": "c2-verified-accept-direction",
+            "payload": {},
+        },
+    )
+    reopened = call(
+        base,
+        "c2-verified-fresh-reentry",
+        "GET",
+        f"/api/beginner/workspaces/{WORKSPACE_ID}",
+    )
+    session_path = PROJECT / ".auteur" / "beginner" / "workspaces" / WORKSPACE_ID / "session.json"
+    session = json.loads(session_path.read_text(encoding="utf-8"))
+    milestones = session.get("accepted_milestones", [])
+    accepted_story_direction = [item for item in milestones if item.get("milestone_id") == "story_direction"]
+    accepted_identity = [item for item in milestones if item.get("milestone_id") == "story_identity"]
+    if regenerated["discovery"]["supersedes_recommendation_id"] != initial_id:
+        raise RuntimeError("refined Discovery did not preserve supersession lineage")
+    if selected["discovery"]["selected_direction_id"] != direction["direction_id"]:
+        raise RuntimeError("selected direction was not persisted")
+    if not accepted_story_direction or accepted_identity:
+        raise RuntimeError("explicit direction acceptance crossed or missed its intended authority boundary")
+    save_json("c2-verified-summary.json", {
+        "initial_premise": INITIAL_PREMISE,
+        "author_refinement": REFINEMENT,
+        "initial_recommendation_id": initial_id,
+        "initial_directions": initial["discovery"]["directions"],
+        "refined_recommendation_id": regenerated["discovery"]["recommendation_id"],
+        "supersedes_recommendation_id": regenerated["discovery"]["supersedes_recommendation_id"],
+        "refined_directions": regenerated["discovery"]["directions"],
+        "selected_direction": direction,
+        "direction_acceptance": accepted.get("acceptance"),
+        "accepted_story_direction_milestones": accepted_story_direction,
+        "accepted_story_identity_milestones": accepted_identity,
+        "fresh_reentry_primary_surface": reopened.get("primary_surface"),
+        "fresh_reentry_identity_candidate": reopened.get("identity_candidate"),
+        "fresh_reentry_canonical_refs": reopened.get("canonical_refs"),
+    })
+    print(json.dumps({
+        "project_root": str(PROJECT),
+        "initial_recommendation_id": initial_id,
+        "initial_direction_titles": [x["title"] for x in initial["discovery"]["directions"]],
+        "refined_recommendation_id": regenerated["discovery"]["recommendation_id"],
+        "supersedes_recommendation_id": regenerated["discovery"]["supersedes_recommendation_id"],
+        "refined_direction_titles": [x["title"] for x in regenerated["discovery"]["directions"]],
+        "selected_direction": direction["title"],
+        "accepted_story_direction_count": len(accepted_story_direction),
+        "accepted_identity_count": len(accepted_identity),
+        "fresh_reentry_primary_surface": reopened.get("primary_surface"),
+        "fresh_reentry_canonical_refs": reopened.get("canonical_refs"),
+    }, ensure_ascii=False, indent=2))
+finally:
+    server.stop()

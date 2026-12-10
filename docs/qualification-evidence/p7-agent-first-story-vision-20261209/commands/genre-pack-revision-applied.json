@@ -1,0 +1,44 @@
+{
+  "status": "ready",
+  "request_sha256": "4feb4b9cf5624b73517c98c5ccf46e9fddc717fe2fe2f7097b597b563fbc43a1",
+  "genre_context_request_sha256": "4feb4b9cf5624b73517c98c5ccf46e9fddc717fe2fe2f7097b597b563fbc43a1",
+  "live_matches_applied": true,
+  "genre_contributions": {
+    "negative_space": [
+      {
+        "pack_id": "mystery",
+        "section": "audience_promises",
+        "item_id": "participation",
+        "role": "adapt",
+        "application": "The same compact key gives readers the three route states before the mapmaker decides what to share, supporting revisable hypotheses without assigning a cause.",
+        "tradeoff": "A repeatable key can make the charts feel like a code puzzle or imply that every mystery is mechanically solvable; keep the key compact and the cause open."
+      }
+    ],
+    "festival_pressure_engine": [
+      {
+        "pack_id": "superhero",
+        "section": "narrative_engines",
+        "item_id": "power_responsibility",
+        "role": "decline",
+        "application": "This engine depends on exceptional capacity creating extraordinary options and obligations, which the ordinary mapmaker does not have. Use the Mystery trust_boundary instead: what the mapmaker shares before the tide has interpersonal costs.",
+        "tradeoff": "Declining the power engine loses spectacle and extraordinary rescue possibilities; it preserves the finite, intimate Mystery and does not invent a new ability or hero role."
+      }
+    ],
+    "trust_disclosure_thread": [
+      {
+        "pack_id": "horror",
+        "section": "core_conventions",
+        "item_id": "quiet_dread",
+        "role": "adapt",
+        "application": "Keep the annual crossing and chart use familiar; let the withheld pattern and changed trust carry low-intensity unease without adding an incident or spectacle.",
+        "tradeoff": "Even quiet dread could push the requested unease toward horror or weaken earned hope; keep it subordinate to the Mystery and decline it if it changes the intended experience."
+      }
+    ]
+  },
+  "open_question_ids": [
+    "q-chart-pattern-cause",
+    "q-sibling-route-need"
+  ],
+  "accepted_story_identity": null,
+  "page_errors": []
+}

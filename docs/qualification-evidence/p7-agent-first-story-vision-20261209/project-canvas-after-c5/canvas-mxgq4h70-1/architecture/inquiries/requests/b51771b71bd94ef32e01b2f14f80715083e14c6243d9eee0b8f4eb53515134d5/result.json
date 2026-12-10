@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "analysis": "The two designs are h1 and h2 in inquiry 6cc8c9a167e6b7f1321e0fbb8728e24cd93bf2134640b19d63acc8b6b7dc481e, on the same whole-Architecture baseline. The record fixes the chart-comparison engine and the mapmaker's choice, but not the reader's access rule. h1 better supports independent, revisable hypotheses and makes a later trust choice legible; it also risks making the charts feel like a code puzzle. h2 gives more tactile intimacy and gradual recognition, but readers cannot compare evidence independently and may mistake restricted presentation for withheld decisive information. Both can complete the finite festival decision; neither creates a new renewing engine or changes the cause. The Vision asks for wonder, unease and earned hope but does not decide between active reader access and controlled revelation. A scene can test whether a reader can distinguish what a chart records from what the mapmaker interprets before the sharing choice, without resolving the cause. No observed reader response or single purpose-implied winner is established.",
+  "recorded_observations": [
+    {
+      "kind": "node",
+      "id": "mystery_contract",
+      "claim": "The current working Architecture proposes Mystery as governing, but accepted Identity is absent.",
+      "sourceRef": "nodes/0",
+      "observed_in": "current_architecture",
+      "interpretation_status": "agent_claim_not_causal_proof"
+    },
+    {
+      "kind": "node",
+      "id": "recurring_chart_engine",
+      "claim": "The current engine renews through chart comparisons after an old-route request; the presentation choice does not replace that engine.",
+      "sourceRef": "nodes/7",
+      "observed_in": "current_architecture",
+      "interpretation_status": "agent_claim_not_causal_proof"
+    },
+    {
+      "kind": "phase",
+      "id": "compare_route_records",
+      "claim": "This phase already compares route evidence while leaving cause open.",
+      "sourceRef": "phases/1",
+      "observed_in": "current_architecture",
+      "interpretation_status": "agent_claim_not_causal_proof"
+    },
+    {
+      "kind": "question",
+      "id": "q-chart-pattern-cause",
+      "claim": "The cause question remains open in the working proposal.",
+      "sourceRef": "open_questions/0",
+      "observed_in": "current_architecture",
+      "interpretation_status": "agent_claim_not_causal_proof"
+    },
+    {
+      "kind": "question",
+      "id": "q-sibling-route-need",
+      "claim": "The sibling?s further need is still unresolved.",
+      "sourceRef": "open_questions/1",
+      "observed_in": "current_architecture",
+      "interpretation_status": "agent_claim_not_causal_proof"
+    }
+  ],
+  "hypotheses": [],
+  "uncertainties": [
+    "Whether the author wants readers to form chart hypotheses independently or discover mark distinctions with the mapmaker.",
+    "Whether a compact key would support comparison or make the chart reading feel overly analytical.",
+    "What the marks and records can establish about cause remains open."
+  ],
+  "authority": "noncanonical_inquiry",
+  "baseline_candidate_request_sha256": "99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb",
+  "review_request_sha256": null,
+  "inquiry_target": "current",
+  "intent": {
+    "anchors": [],
+    "author_text": "Compare the two alternatives from inquiry 6cc8c9a167e6b7f1321e0fbb8728e24cd93bf2134640b19d63acc8b6b7dc481e#h1 and #h2 against the Story Vision and current Architecture. Weigh reader participation and fair access against controlled revelation and intimate wonder; keep the cause of the chart changes and the sibling's unstated need open. Which conditions best support the requested wonder in charts, unease around trust and earned hope without adding a clue or event? State what is recorded, what you infer, the artistic cost of each option, and what a later scene could test. If the author's purpose does not resolve the tradeoff, preserve that uncertainty rather than inventing a winner. Do not apply or accept anything.",
+    "between": {
+      "relations": [],
+      "status": "not_applicable"
+    },
+    "canvas_id": "canvas-mxgq4h70-1",
+    "expected_candidate_request_sha256": "99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb",
+    "operation": "compare",
+    "recorded_relations": [],
+    "scope": "whole_architecture",
+    "target": "current",
+    "version": 1
+  }
+}

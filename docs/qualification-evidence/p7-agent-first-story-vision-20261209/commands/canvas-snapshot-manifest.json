@@ -1,0 +1,48 @@
+{
+  "source_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-live-story-vision-20261209-ne56y8yv",
+  "canvas_id": "canvas-mxgq4h70-1",
+  "excluded_ephemeral_file": ".canvas.lock",
+  "file_count": 8,
+  "files": [
+    {
+      "path": "architecture/current.json",
+      "bytes": 21689,
+      "sha256": "37ea08db073be8221cdc36f0b807d8225569c1a9df356783bd07596228040c1d"
+    },
+    {
+      "path": "architecture/latest_request.json",
+      "bytes": 94,
+      "sha256": "bb75a96c72867396b559cb986a077e35066297701792f2bf6fa0f760dfb47911"
+    },
+    {
+      "path": "architecture/requests/99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb/request.json",
+      "bytes": 70015,
+      "sha256": "7e3788f4438a25dbba945b44107a8c9c67cc2a86625e407af7bdd297704f8aa4"
+    },
+    {
+      "path": "architecture/requests/99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb/response.json",
+      "bytes": 22005,
+      "sha256": "4d5464ff959a4658e57c97fe8ca5f41f24878ce293f25c76d0316308e6fcd150"
+    },
+    {
+      "path": "architecture/requests/99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb/review.json",
+      "bytes": 44513,
+      "sha256": "3bf3b370200d06529c4960796344c0ab5372cef01c1f44272ae2db8da0321ee8"
+    },
+    {
+      "path": "architecture/requests/c2b9cf3acee694e88f796cf27895805b8f06f092d9d5964f4e1ba1ab711e1ae8/request.json",
+      "bytes": 52927,
+      "sha256": "3255ee973b6566c2646f4b5c107a8735839bf1326637af2b403604cf8461845e"
+    },
+    {
+      "path": "architecture/requests/c2b9cf3acee694e88f796cf27895805b8f06f092d9d5964f4e1ba1ab711e1ae8/response.json",
+      "bytes": 20233,
+      "sha256": "e925769cde06e64adc2092649010a112d2e4bf0c4cc829ddd14a13cf072794b6"
+    },
+    {
+      "path": "canvas.json",
+      "bytes": 1004,
+      "sha256": "5c8ed6207d37d1195c3990839c06f4983c5d7a33cc8da647d57b7c89d5bcf85c"
+    }
+  ]
+}

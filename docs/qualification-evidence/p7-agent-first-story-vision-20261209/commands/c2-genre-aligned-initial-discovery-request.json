@@ -1,0 +1,10 @@
+{
+  "method": "POST",
+  "path": "/api/beginner/workspaces/workspace-c2-genre-aligned-discovery/commands/continue-architecture",
+  "payload": {
+    "workspace_id": "workspace-c2-genre-aligned-discovery",
+    "expected_session_version": 1,
+    "command_id": "c2-genre-aligned-initial-directions",
+    "payload": {}
+  }
+}

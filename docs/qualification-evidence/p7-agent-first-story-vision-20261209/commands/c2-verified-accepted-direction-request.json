@@ -1,0 +1,10 @@
+{
+  "method": "POST",
+  "path": "/api/beginner/workspaces/workspace-c2-verified-discovery/commands/accept-direction",
+  "payload": {
+    "workspace_id": "workspace-c2-verified-discovery",
+    "expected_session_version": 5,
+    "command_id": "c2-verified-accept-direction",
+    "payload": {}
+  }
+}

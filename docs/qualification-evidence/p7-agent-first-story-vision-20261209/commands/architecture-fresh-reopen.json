@@ -1,0 +1,26 @@
+{
+  "source_head": "a36939c79b347d90f3bdd62c238aabbd725a528b",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "package_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "canvas_id": "canvas-mxgq4h70-1",
+  "canvas_revision": 1,
+  "architecture_status": "ready",
+  "architecture_node_count": 13,
+  "architecture_link_count": 13,
+  "open_questions": [
+    "Is the changing chart pattern caused by natural route change, recordkeeping limits, deliberate alteration, or something else?",
+    "What does the returning sibling need from the old route beyond having it charted?"
+  ],
+  "working_items": [
+    "story-vision"
+  ],
+  "accepted_story_identity": null,
+  "story_vision_unchanged": true,
+  "page_errors": [],
+  "url": "http://127.0.0.1:62256/studio.html?canvas=canvas-mxgq4h70-1",
+  "http_status": 200,
+  "rendered_node_count": 13,
+  "chart_mark_terms_visible": true,
+  "screenshot": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p7-agent-first-story-vision-20261209\\commands\\architecture-fresh-reopen.png"
+}

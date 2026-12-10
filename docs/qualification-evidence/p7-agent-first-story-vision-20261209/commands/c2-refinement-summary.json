@@ -1,0 +1,47 @@
+{
+  "refinement": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.",
+  "superseded_recommendation_id": null,
+  "session_version": 4,
+  "discovery": {
+    "recommendation_id": "discovery:b6626fe1700ae303",
+    "status": "needs_author_choice",
+    "recommended_direction_id": null,
+    "selected_direction_id": null,
+    "rationale": "Deterministic curated directions derived from the current working architecture and retaining the supplied premise; choose the direction this story should take.",
+    "directions": [
+      {
+        "direction_id": "direction:4103e2679907a171",
+        "title": "The inward cost",
+        "summary": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\n\nPossible focus: The real battle is what the protagonist must become to see it through.",
+        "recommended": false,
+        "selected": false,
+        "tradeoffs": [
+          "The protagonist's own fear and self-protection."
+        ],
+        "risks": [
+          "The need to act against the fear of what acting will cost."
+        ],
+        "authority_status": "DERIVED / NOT CANON"
+      },
+      {
+        "direction_id": "direction:a1d290a6501fbb56",
+        "title": "The outward reckoning",
+        "summary": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\n\nPossible focus: The pressure must be answered in the world, not only inside the protagonist.",
+        "recommended": false,
+        "selected": false,
+        "tradeoffs": [
+          "The world pushes back harder with every move."
+        ],
+        "risks": [
+          "The cost of acting against the cost of doing nothing."
+        ],
+        "authority_status": "DERIVED / NOT CANON"
+      }
+    ],
+    "blockers": [],
+    "supersedes_recommendation_id": null,
+    "authority_status": "DERIVED / NOT CANON"
+  },
+  "identity_candidate": null,
+  "accepted_milestones": null
+}

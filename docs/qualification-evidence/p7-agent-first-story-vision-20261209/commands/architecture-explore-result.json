@@ -1,0 +1,125 @@
+{
+  "status": "ready",
+  "book_evidence_status": "none",
+  "request": null,
+  "result": {
+    "schema_version": 1,
+    "analysis": "The Vision fixes the concealed pattern, festival horizon, returning sibling's request and the mapmaker's pre-tide sharing choice. The working candidate already distinguishes recorded, provisional and blank states, but it does not choose how a reader encounters those distinctions. The stable legend gives the reader a fair basis for comparing records before the cause is known; the drawing-hand presentation makes recognition intimate and gradual but withholds a reliable comparison rule. These are presentation alternatives with events fixed, not causes or new clues. Both keep the mapmaker's disclosure consequential; the tradeoff is reader participation versus controlled access.",
+    "recorded_observations": [
+      {
+        "kind": "node",
+        "id": "blank_route_trope",
+        "claim": "The current working proposal lets a route move among recorded, provisional and blank states; the blank does not prove concealment or cause.",
+        "sourceRef": "nodes/5",
+        "observed_in": "current_architecture",
+        "interpretation_status": "agent_claim_not_causal_proof"
+      },
+      {
+        "kind": "phase",
+        "id": "compare_route_records",
+        "claim": "The current phase asks readers to compare route evidence while keeping its cause open.",
+        "sourceRef": "phases/1",
+        "observed_in": "current_architecture",
+        "interpretation_status": "agent_claim_not_causal_proof"
+      },
+      {
+        "kind": "node",
+        "id": "trust_disclosure_thread",
+        "claim": "The working proposal makes access to an uncertain chart part of the mapmaker?s sharing choice.",
+        "sourceRef": "nodes/10",
+        "observed_in": "current_architecture",
+        "interpretation_status": "agent_claim_not_causal_proof"
+      },
+      {
+        "kind": "question",
+        "id": "q-chart-pattern-cause",
+        "claim": "The author has not selected a cause for the changing chart pattern.",
+        "sourceRef": "open_questions/0",
+        "observed_in": "current_architecture",
+        "interpretation_status": "agent_claim_not_causal_proof"
+      },
+      {
+        "kind": "question",
+        "id": "q-sibling-route-need",
+        "claim": "The sibling?s need beyond having the old route charted remains open.",
+        "sourceRef": "open_questions/1",
+        "observed_in": "current_architecture",
+        "interpretation_status": "agent_claim_not_causal_proof"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "h1",
+        "title": "A Stable Key, an Open Cause",
+        "description": "Keep the same events and cause question. Give each chart the same compact key for recorded, provisional and blank route marks, so readers can compare what each version supports before the mapmaker decides what to share. The intended craft effect is active, revisable hypothesis-making: wonder comes from patterns, and unease comes from the mapmaker withholding the comparison rather than from assuming a blank proves tampering. The gain is fair access and a legible basis for later recognition. The cost is a more analytical reading rhythm; if every blank is over-signalled, readers may mistake the key for a promise that the mystery has a neat solution. The sibling?s motive and any deliberate alteration stay unresolved.",
+        "divergence_axis": "reader_emotion"
+      },
+      {
+        "id": "h2",
+        "title": "Recognition in the Drawing Hand",
+        "description": "Keep the same events and cause question, but let the reader encounter successive marks through the mapmaker?s overlays and redraws, without a stable legend. The reader notices a difference as the mapmaker notices or hesitates over it; wonder comes from close, tactile attention and unease from sharing the mapmaker?s restricted view. The gain is intimacy and gradual recognition without adding a clue or event. The cost is weaker reader ability to compare charts independently: a withheld mark distinction could feel like withheld decisive information, and the reader may infer concealment from presentation alone. Later sharing can still support earned hope, but only if the text makes the limits of the mapmaker?s record legible. Neither alternative establishes the cause or the sibling?s need.",
+        "divergence_axis": "structure"
+      }
+    ],
+    "uncertainties": [
+      "Whether the Story Vision intends readers to form hypotheses alongside the mapmaker or discover mark distinctions only with them.",
+      "What the sibling needs from the old route remains open.",
+      "Whether route absences arise naturally, from recordkeeping limits, deliberate alteration, or another cause remains open."
+    ],
+    "authority": "noncanonical_inquiry",
+    "baseline_candidate_request_sha256": "99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb",
+    "review_request_sha256": null,
+    "inquiry_target": "current",
+    "intent": {
+      "anchors": [],
+      "author_text": "Explore materially different ways readers could participate in comparing the changing tide charts while their cause remains open. Keep the events fixed: the mapmaker hides the pattern so neighbors can finish the annual crossing festival; the returning sibling asks for their old route; the mapmaker decides what to share before the next tide. Compare a stable visible legend that distinguishes recorded, provisional and blank route marks with a presentation where differences emerge only as the mapmaker overlays or redraws successive charts and no stable legend is given. Explain what each preserves or changes in reader knowledge, wonder, unease around trust and earned hope; state artistic gains, costs and unknowns. Keep the culprit, deliberate alteration and sibling's unstated motive unresolved. Do not turn either possibility into story fact.",
+      "between": {
+        "relations": [],
+        "status": "not_applicable"
+      },
+      "canvas_id": "canvas-mxgq4h70-1",
+      "expected_candidate_request_sha256": "99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb",
+      "operation": "explore",
+      "recorded_relations": [],
+      "scope": "whole_architecture",
+      "target": "current",
+      "version": 1
+    }
+  },
+  "request_sha256": "6cc8c9a167e6b7f1321e0fbb8728e24cd93bf2134640b19d63acc8b6b7dc481e",
+  "baseline_candidate_request_sha256": "99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb",
+  "history": [
+    {
+      "request_sha256": "6cc8c9a167e6b7f1321e0fbb8728e24cd93bf2134640b19d63acc8b6b7dc481e",
+      "created_at": "2026-12-09T23:21:28.533103+00:00",
+      "baseline_candidate_request_sha256": "99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb",
+      "target": "current",
+      "scope": "whole_architecture",
+      "operation": "explore",
+      "author_question": "Explore materially different ways readers could participate in comparing the changing tide charts while their cause remains open. Keep the events fixed: the mapmaker hides the pattern so neighbors can finish the annual crossing festival; the returning sibling asks for their old route; the mapmaker decides what to share before the next tide. Compare a stable visible legend that distinguishes recorded, provisional and blank route marks with a presentation where differences emerge only as the mapmaker overlays or redraws successive charts and no stable legend is given. Explain what each preserves or changes in reader knowledge, wonder, unease around trust and earned hope; state artistic gains, costs and unknowns. Keep the culprit, deliberate alteration and sibling's unstated motive unresolved. Do not turn either possibility into story fact.",
+      "anchors": [],
+      "analysis": "The Vision fixes the concealed pattern, festival horizon, returning sibling's request and the mapmaker's pre-tide sharing choice. The working candidate already distinguishes recorded, provisional and blank states, but it does not choose how a reader encounters those distinctions. The stable legend gives the reader a fair basis for comparing records before the cause is known; the drawing-hand presentation makes recognition intimate and gradual but withholds a reliable comparison rule. These are presentation alternatives with events fixed, not causes or new clues. Both keep the mapmaker's disclosure consequential; the tradeoff is reader participation versus controlled access.",
+      "hypotheses": [
+        {
+          "id": "h1",
+          "title": "A Stable Key, an Open Cause",
+          "description": "Keep the same events and cause question. Give each chart the same compact key for recorded, provisional and blank route marks, so readers can compare what each version supports before the mapmaker decides what to share. The intended craft effect is active, revisable hypothesis-making: wonder comes from patterns, and unease comes from the mapmaker withholding the comparison rather than from assuming a blank proves tampering. The gain is fair access and a legible basis for later recognition. The c",
+          "divergence_axis": "reader_emotion"
+        },
+        {
+          "id": "h2",
+          "title": "Recognition in the Drawing Hand",
+          "description": "Keep the same events and cause question, but let the reader encounter successive marks through the mapmaker?s overlays and redraws, without a stable legend. The reader notices a difference as the mapmaker notices or hesitates over it; wonder comes from close, tactile attention and unease from sharing the mapmaker?s restricted view. The gain is intimacy and gradual recognition without adding a clue or event. The cost is weaker reader ability to compare charts independently: a withheld mark distin",
+          "divergence_axis": "structure"
+        }
+      ],
+      "uncertainties": [
+        "Whether the Story Vision intends readers to form hypotheses alongside the mapmaker or discover mark distinctions only with them.",
+        "What the sibling needs from the old route remains open.",
+        "Whether route absences arise naturally, from recordkeeping limits, deliberate alteration, or another cause remains open."
+      ]
+    }
+  ],
+  "superseded_history": [],
+  "authority": "noncanonical_inquiry_not_working_architecture"
+}
