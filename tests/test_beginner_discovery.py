@@ -242,6 +242,9 @@ def test_deterministic_discovery_grounds_chart_and_trust_refinement_in_distinct_
     assert all(direction.identity_candidate.core_answer == premise for direction in result.directions)
     assert "wind chart" in " ".join(chart_direction.identity_candidate.central_engine.model_dump().values()).casefold()
     assert "trust and share" in " ".join(sharing_direction.identity_candidate.central_engine.model_dump().values()).casefold()
+    sharing_focus = sharing_direction.summary.split("Possible focus:", 1)[1].casefold()
+    assert "wind chart" in sharing_focus
+    assert "former ferry partners" not in sharing_focus
     engine_text = " ".join(
         str(value)
         for direction in result.directions
@@ -250,8 +253,53 @@ def test_deterministic_discovery_grounds_chart_and_trust_refinement_in_distinct_
     assert "fear" not in engine_text
     assert "self-protection" not in engine_text
     assert any("chart" in tradeoff.casefold() for tradeoff in chart_direction.tradeoffs)
-    assert any("partnership" in tradeoff.casefold() for tradeoff in sharing_direction.tradeoffs)
+    assert any("relationship" in tradeoff.casefold() for tradeoff in sharing_direction.tradeoffs)
     assert all("cause" in " ".join(direction.identity_candidate.central_engine.model_dump().values()).casefold()
                for direction in result.directions)
-    assert all("private need" in " ".join(direction.identity_candidate.central_engine.model_dump().values()).casefold()
-               for direction in result.directions)
+    assert sharing_direction.identity_candidate.core_answer == premise
+    assert "private need" not in " ".join(
+        sharing_direction.identity_candidate.central_engine.model_dump().values()
+    ).casefold()
+
+
+def test_deterministic_discovery_grounds_sibling_direction_without_inventing_fear() -> None:
+    from auteur.beginner.architecture_analysis import DeterministicArchitectureAnalyzer
+    from auteur.beginner.discovery import DeterministicDiscoveryRecommender
+
+    premise = (
+        "A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. "
+        "They hide the pattern so neighbors can finish their annual crossing festival. Before the next tide, "
+        "a sibling asks for the old route to be charted. The mapmaker will compare the marks they can support, "
+        "but the chart's cause and the sibling's private need remain open. I want wonder, unease around trust, "
+        "and earned hope in a finite story."
+    )
+    analysis = DeterministicArchitectureAnalyzer().analyze(premise=premise, source_provenance=())
+    result = DeterministicDiscoveryRecommender().recommend(
+        premise=premise,
+        analysis=analysis,
+        guidance_genre="mystery",
+    )
+
+    assert result.status is DiscoveryRecommendationStatus.NEEDS_AUTHOR_CHOICE
+    assert [direction.title for direction in result.directions] == [
+        "What the chart leaves blank",
+        "A choice about what to share",
+    ]
+    assert all(
+        direction.identity_candidate.target_experience.primary == "wonder"
+        for direction in result.directions
+    )
+    chart_direction, sharing_direction = result.directions
+    chart_engine = " ".join(chart_direction.identity_candidate.central_engine.model_dump().values()).casefold()
+    assert "tide chart" in chart_engine
+    chart_focus = chart_direction.summary.split("Possible focus:", 1)[1].casefold()
+    assert "tide chart" in chart_focus
+    assert "wind chart" not in chart_focus
+    sharing_engine = " ".join(sharing_direction.identity_candidate.central_engine.model_dump().values()).casefold()
+    assert "trust and share" in sharing_engine
+    assert "fear" not in sharing_engine
+    assert "self-protection" not in sharing_engine
+    sharing_focus = sharing_direction.summary.split("Possible focus:", 1)[1].casefold()
+    assert "tide chart" in sharing_focus
+    assert "ferry partner" not in sharing_focus
+    assert len({direction.source_component_ids for direction in result.directions}) == 2

@@ -1,0 +1,30 @@
+{
+  "http_status": 200,
+  "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+  "session_version": 15,
+  "proposal_id": "outline:workspace-mapmaker-c2-grounded-v4:1",
+  "source_refs": [
+    "story_identity",
+    "whole_story_structure"
+  ],
+  "source_fingerprint": "084bde75b94dfd385719002fbf9437bd4114c4eb42031c9f81c65c9277a926e5",
+  "chapter_count": 1,
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "role": "Open the story's central pressure",
+      "purpose": "Turn the premise into an active problem: A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. They hide the pattern so neighbors can finish their annual crossing festival. Before the next tide, a sibling asks for the old route to be charted. The mapmaker will compare the marks they can support, but the chart's cause and the sibling's private need remain open. I want wonder, unease around trust, and earned hope in a finite story.",
+      "advancing_threads": [
+        "main"
+      ],
+      "character_pressure": "The protagonist must respond to the first meaningful disruption.",
+      "setup": [
+        "The premise's unanswered question"
+      ],
+      "payoff": [],
+      "reader_after": "The reader understands what can no longer remain safely unchanged."
+    }
+  ],
+  "outline_accepted": false,
+  "primary_surface": "complete"
+}

@@ -1,0 +1,81 @@
+{
+  "git_head": "0fbe886d3313851f5f72c7914ee8896bf74a2306",
+  "working_tree_changes_present": true,
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "package_import_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "runtime": [
+    {
+      "path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\beginner\\architecture_analysis.py",
+      "sha256": "77ffc9d9108121f57cbd2622c00dbb2c2fcd4b1ad39bf8c4938c277f536a2b31"
+    },
+    {
+      "path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\beginner\\discovery.py",
+      "sha256": "e6569260808ace4a12020b96fc02e3d83a6782d0ff14389233fcf7d7b34c84d5"
+    },
+    {
+      "path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\beginner\\mapping.py",
+      "sha256": "24ede286e00c68c2e4ee6d0f0a968cb7a61a3603478b26390ad8b7f864fb311f"
+    }
+  ],
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-current-8c7d587908b34a2ba5ec3c3861fc3aa0",
+  "workspace_id": "workspace-mapmaker-c2-grounded-v3",
+  "server_url": "http://127.0.0.1:49745",
+  "routes": [
+    "POST /api/beginner/workspaces",
+    "POST .../continue-architecture",
+    "POST .../select-direction",
+    "POST .../open-review",
+    "POST .../accept-direction"
+  ],
+  "primary_surface": "story_identity",
+  "accepted_direction_id": "direction:6fbdcde22f1d271c",
+  "accepted_story_direction": true,
+  "story_identity_candidate_title": "A choice about what to share",
+  "identity_candidate_experience": "curiosity",
+  "identity_preview_ready_to_accept": false,
+  "mapping_records": [
+    {
+      "source_dimension_id": "architecture:genre_constellation:d4968dbab50f",
+      "destination_field": null,
+      "proposed_value": null,
+      "disposition": "GUIDANCE_CONTEXT",
+      "remainder": [
+        "Mystery"
+      ]
+    },
+    {
+      "source_dimension_id": "architecture:narrative_engine:f22c07f560cf",
+      "destination_field": "story_type.genre",
+      "proposed_value": "other",
+      "disposition": "MAPS_TO_CANON",
+      "remainder": []
+    },
+    {
+      "source_dimension_id": "architecture:relationship_dynamic:e29703c2c23f",
+      "destination_field": null,
+      "proposed_value": null,
+      "disposition": "GUIDANCE_CONTEXT",
+      "remainder": [
+        "Relationship trust and sharing"
+      ]
+    }
+  ],
+  "tensions": [
+    {
+      "tension_id": "tension:75516d198b57b5da",
+      "dimension_ids": [
+        "architecture:narrative_engine:f22c07f560cf",
+        "architecture:relationship_dynamic:e29703c2c23f"
+      ],
+      "explanation": "The mystery engine's fair inference contract may pull against relationship-driven uncertainty.",
+      "affected_decision_or_contract": "story_identity.information-contract",
+      "acknowledged": false,
+      "blocks_acceptance": true
+    }
+  ],
+  "available_actions": [
+    "open-revision:discover",
+    "open-review:story_identity"
+  ],
+  "canonical_story_identity_created": false
+}

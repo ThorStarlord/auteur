@@ -1,0 +1,39 @@
+{
+  "executable_source_sha": "3a35264abacadd7faa832ed6488efee6c0c45673",
+  "evidence_head": "0fbe886d3313851f5f72c7914ee8896bf74a2306",
+  "server_restarted": true,
+  "browser_context_fresh": true,
+  "url": "http://127.0.0.1:49745/studio.html?canvas=canvas-mxhdivld-1",
+  "http_status": 200,
+  "vision_with_explicit_pack_versions_restored": true,
+  "architecture_status": "ready",
+  "architecture_request_sha256": "b4b444454d89b207b871d80d250849c7c2e5dd94b260a5d8356e0bc36718f36f",
+  "graph_nodes": 13,
+  "graph_links": 13,
+  "accepted_identity": null,
+  "single_genre_contract": [
+    "mystery_contract"
+  ],
+  "current_inquiry_request_sha256": "d7490639b30c1767f46ded4e8c4d4b1e4799687d6c2f170a1dacd41bd986c1fd",
+  "current_inquiry_baseline": "b4b444454d89b207b871d80d250849c7c2e5dd94b260a5d8356e0bc36718f36f",
+  "realization_status": "ready",
+  "realization_context_ref": "inquiry_alternative:d7490639b30c1767f46ded4e8c4d4b1e4799687d6c2f170a1dacd41bd986c1fd#h1",
+  "realization_visible_in_Studio": true,
+  "working_not_accepted_message": true,
+  "inspector_checks": [
+    {
+      "node_id": "chart_evidence_thread",
+      "source_item_id": "competing_accounts",
+      "captured_hash_visible": true,
+      "text": "Story details\nWhat the charts can establish\n\nthread · AGENT CANDIDATE / NOT ACCEPTED\n\nFor this working pass, the mapmaker and sibling inspect recorded, provisional and blank marks side by side before the next tide, comparing what each permits without choosing whether nature or a person changed the charts.\n\nWorking scope: whole_story · Agent response b4b444454d89b207b871d80d250849c7c2e5dd94b260a5d8356e0bc36718f36f\n\nGenre contributions · agent-proposed / not accepted\nadapt · Competing accounts\n\nSource mechanism: Evidence has more than one credible account; further observations discriminate or qualify the accounts.\n\nProposed application: Keep natural route change and deliberate alteration as competing accounts. Place the existing recorded, provisional and blank marks together so each may qualify an account without establishing a culprit.\n\nArtistic tradeoff: Side-by-side evidence supports fair comparison before the sharing decision, but adds an analytical pause and risks making chart wonder feel like a puzzle board.\n\nCaptured source: mystery@0.2.0 / narrative_engines/competing_accounts · SHA-256 2c705e2026ebea9076176b278a8f0901cad7650d7d03659ba16230b9b65ecfcc\n\nOutgoing to Mystery: separates supported readings from guesses\nIncoming from Negative space on tide charts: Places recorded, provisional and blank marks together so their evidentiary limits are visible without assigning cause.\nFocus on connected ideas Copy as editable working idea\n\nContinue by developing concrete working proposals from this component. Opening Story Realization will not run the agent or accept story content.\n\nDevelop this in Story Realization\n\nDerived evidence is read-only. Use the existing story workspace to change accepted meaning.\n\nWorking canvas saves on this computer. Use the current Auteur workspace for accepted story decisions."
+    },
+    {
+      "node_id": "charts_wonder",
+      "source_item_id": "wonder_mystery",
+      "captured_hash_visible": true,
+      "text": "Story details\nWonder in the charts\n\nreader_experience · AGENT CANDIDATE / NOT ACCEPTED\n\nThe author asks for wonder in the charts. Pattern, tide and visible absence invite attention while their meaning remains open.\n\nWorking scope: whole_story · Agent response b4b444454d89b207b871d80d250849c7c2e5dd94b260a5d8356e0bc36718f36f\n\nGenre contributions · agent-proposed / not accepted\ncontrast · Compose with mystery\n\nSource mechanism: A mystery can deepen wonder when uncertainty invites encounter; explanation may narrow wonder if every encounter becomes evidence.\n\nProposed application: Let tide rhythms, negative space and route marks remain worth noticing even when they do not advance the Mystery; the lens supports wonder without asserting magic or changing the open cause.\n\nArtistic tradeoff: Keeping wonder distinct from clue utility protects the requested quiet texture but means some chart moments offer aesthetic value without narrowing an account.\n\nCaptured source: fantasy@0.2.0 / revision_strategies/wonder_mystery · SHA-256 f75264294cd4b4e428000179f02e4d2b77257fe417b3f8b182bb224887a94c14\n\nIncoming from Chart comparison engine: rewards attentive comparison\nFocus on connected ideas Copy as editable working idea\n\nContinue by developing concrete working proposals from this component. Opening Story Realization will not run the agent or accept story content.\n\nDevelop this in Story Realization\n\nDerived evidence is read-only. Use the existing story workspace to change accepted meaning.\n\nWorking canvas saves on this computer. Use the current Auteur workspace for accepted story decisions."
+    }
+  ],
+  "page_errors": [],
+  "scope": "fresh server and browser recovery of one disposable current-source journey; not human usability, full M6 or release qualification"
+}

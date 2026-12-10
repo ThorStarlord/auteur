@@ -1,0 +1,95 @@
+{
+  "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+  "accepted_structure": true,
+  "choices": [
+    {
+      "card_id": "structure.investigation-disruption",
+      "option": "Steady rhythm of discovery",
+      "why": "Preserves measured comparison, gives evidence room to support trust decisions, and leaves the chart cause open as the premise requires."
+    },
+    {
+      "card_id": "structure.clue-distribution",
+      "option": "Even clue distribution",
+      "why": "Preserves measured comparison, gives evidence room to support trust decisions, and leaves the chart cause open as the premise requires."
+    },
+    {
+      "card_id": "structure.final-revelation",
+      "option": "Solution is one of several reasonable readings",
+      "why": "Preserves measured comparison, gives evidence room to support trust decisions, and leaves the chart cause open as the premise requires."
+    }
+  ],
+  "primary_surface": "complete",
+  "canonical_refs": [
+    {
+      "milestone_id": "whole_story_structure",
+      "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:whole_story_structure",
+      "revision": 1
+    },
+    {
+      "milestone_id": "story_identity",
+      "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_identity",
+      "revision": 1
+    },
+    {
+      "milestone_id": "story_direction",
+      "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_direction",
+      "revision": 1
+    }
+  ],
+  "next_card": "How directly should the final revelation follow from the clues?",
+  "reviews": {
+    "stage": "story_structure",
+    "opened": true,
+    "review_available": true,
+    "ready_to_accept": true,
+    "blockers": [],
+    "synthesis": "Whole-Story Structure review: 3 of 3 decisions recorded. 3 of 3 follow guidance. 0 blocking tension(s). Assumptions current. Expand a card below for its evidence.",
+    "card_summaries": [
+      {
+        "card_id": "structure.investigation-disruption",
+        "label": "Disruption pacing",
+        "question": "What pacing rhythm should govern the investigation's disruption?",
+        "selected_option": "Steady rhythm of discovery",
+        "recommendation": "Steady rhythm of discovery",
+        "guidance_alignment": "follows_guidance",
+        "evidence": [
+          "Mystery design model · pacing rhythm"
+        ]
+      },
+      {
+        "card_id": "structure.clue-distribution",
+        "label": "Clue and reversal distribution",
+        "question": "How should major clues and reversals be distributed?",
+        "selected_option": "Even clue distribution",
+        "recommendation": "Even clue distribution",
+        "guidance_alignment": "follows_guidance",
+        "evidence": [
+          "Mystery design model · clue distribution",
+          "howdunit.structure.solution_derivable"
+        ]
+      },
+      {
+        "card_id": "structure.final-revelation",
+        "label": "Solution and revelation density",
+        "question": "How directly should the final revelation follow from the clues?",
+        "selected_option": "Solution is one of several reasonable readings",
+        "recommendation": "Solution is one of several reasonable readings",
+        "guidance_alignment": "follows_guidance",
+        "evidence": [
+          "Mystery design model · solution density",
+          "howdunit.structure.solution_derivable"
+        ]
+      }
+    ]
+  },
+  "available_actions": [
+    "open-revision:discover",
+    "open-revision:story_identity",
+    "open-revision:story_structure",
+    "seed-blueprint"
+  ],
+  "accepted_story_identity": null,
+  "accepted_structure_projection": null,
+  "accepted_identity": true,
+  "accepted_direction": true
+}

@@ -406,6 +406,201 @@
       "node_result": "19 passed; 0 skipped or failed; exit 0",
       "level": "L1 focused; not full regression or release qualification"
     },
-    "claim": "Exact-current-source served Studio evidence advances C1, C4, C8 and C11 observations for one disposable Story Vision-to-Architecture journey. It does not establish joint C1-C12/M2/M6, human usability, independent creative effectiveness, or release qualification."
+    "claim": "Exact-current-source served Studio evidence advances C1, C4, C8 and C11 observations for one disposable Story Vision-to-Architecture journey. It does not establish joint C1-C12/M2/M6, human usability, independent creative effectiveness, or release qualification.",
+    "genre_context": {
+      "source_sha": "3a35264abacadd7faa832ed6488efee6c0c45673",
+      "authority": "Selected genre packs and their contributions remain advisory; no genre or narrative meaning was accepted.",
+      "selection_panel": {
+        "status": "Current saved selection: mystery@0.2.0, fantasy@0.2.0. Advisory lenses; no genre is accepted.",
+        "text": "Supplied to the applied working Architecture (not canon)\n\nRequest: a3ff4f81b462b4d4801e4f66ada60aa54f09984934442050e7b99aa51015b72f\n\nMystery · 0.2.0\nFantasy · 0.2.0"
+      },
+      "selected_packs": [
+        {
+          "pack_id": "mystery",
+          "version": "0.2.0",
+          "content_hash": "2c705e2026ebea9076176b278a8f0901cad7650d7d03659ba16230b9b65ecfcc"
+        },
+        {
+          "pack_id": "fantasy",
+          "version": "0.2.0",
+          "content_hash": "f75264294cd4b4e428000179f02e4d2b77257fe417b3f8b182bb224887a94c14"
+        }
+      ],
+      "applied_working_contributions": [
+        {
+          "pack_id": "mystery",
+          "contribution": "competing_accounts",
+          "target_node_id": "chart_evidence_thread",
+          "source_hash": "2c705e2026ebea9076176b278a8f0901cad7650d7d03659ba16230b9b65ecfcc"
+        },
+        {
+          "pack_id": "fantasy",
+          "contribution": "wonder_mystery",
+          "target_node_id": "charts_wonder",
+          "source_hash": "f75264294cd4b4e428000179f02e4d2b77257fe417b3f8b182bb224887a94c14"
+        }
+      ],
+      "no_fit_route": {
+        "status": "no_applicable_pack",
+        "pack_id": "erotic_fiction",
+        "version": "0.1.0",
+        "pack_status": "not_applicable",
+        "mutated_state": false,
+        "alternative": "Run 'auteur story-discovery' to explore open-ended interpretations"
+      },
+      "fresh_reopen": {
+        "server_process_restarted": true,
+        "browser_context_fresh": true,
+        "http_status": 200,
+        "rendered_graph_node_count": 13,
+        "applied_request_sha256": "a3ff4f81b462b4d4801e4f66ada60aa54f09984934442050e7b99aa51015b72f",
+        "story_vision_explicit_lenses_restored": true,
+        "canvas_header_working_not_canonical": true,
+        "accepted_story_identity": null,
+        "page_errors": []
+      },
+      "evidence_refs": [
+        "commands/current-source/genre-pack-studio-projection.json",
+        "commands/current-source/genre-pack-revision-applied-projection.json",
+        "commands/current-source/genre-pack-no-fit.json",
+        "commands/current-source/fresh-reopen-after-c3.json",
+        "commands/current-source/genre-pack-studio-current.png",
+        "commands/current-source/genre-pack-fresh-after-reopen.png"
+      ],
+      "claim": "Actual served Studio composition used two selected pack lenses, preserved their hashes and advisory status, and showed a no-fit route without mutation. This is bounded P4/C3 product-use evidence, not a genre commitment or a claim that all creative knowledge is integrated."
+    },
+    "quick_draft": {
+      "source_sha": "3a35264abacadd7faa832ed6488efee6c0c45673",
+      "session_id": "quick-20261210T110720910379Z-61939c6e",
+      "request_sha256": "d246cbe816aab133ba7b9ac0440a335d46de42bdd59a418c45c75f465e4d0c2d",
+      "fresh_python_process_projection": true,
+      "draft_status": "draft_ready",
+      "review_status": "not_reviewed",
+      "accepted": false,
+      "word_count": 1154,
+      "file_sha256": "ca6fa40127083b7351ea56f4084355207d19e453fdacbe6ed629e43558917639",
+      "authority": "Working scene candidate only; no review, acceptance, or canonical mutation.",
+      "evidence_refs": [
+        "commands/current-source/c6-quick-draft-host-agent-request.json",
+        "commands/current-source/c6-quick-draft-host-agent-response.json",
+        "commands/current-source/c6-quick-draft-fresh-process-reopen.json",
+        "commands/current-source/c6-quick-draft-shape-handoff.yaml"
+      ],
+      "claim": "The existing Quick Draft owner prepared, completed, and reopened an actual scene candidate from the selected working Realization; it remains unreviewed and unaccepted."
+    }
+  },
+  "current_source_c2_replay": {
+    "source_identity": {
+      "git_head_before_implementation": "0fbe886d3313851f5f72c7914ee8896bf74a2306",
+      "working_tree_changes_present": true,
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "package_import_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "runtime_file_sha256": {
+        "architecture_analysis.py": "77ffc9d9108121f57cbd2622c00dbb2c2fcd4b1ad39bf8c4938c277f536a2b31",
+        "discovery.py": "3704b31a4eb31a331d0ea463aef002e17a24ce2a393466181cce143c4e015a09",
+        "mapping.py": "bd6d9d380e62626eadb4aa3d18024fbaaf5783819d16bfe3cd2c335a51f28b5c"
+      }
+    },
+    "reproduction": {
+      "initial_fallback": "The deterministic analyzer missed the sibling relationship and returned an unrelated fear/self-protection direction.",
+      "owning_repairs": [
+        "Detect explicit sibling trust/share dynamics in the deterministic architecture fallback.",
+        "Materialize chart and relationship references from the supplied premise.",
+        "Do not map a generic relationship lens to jealous uncertainty.",
+        "Do not map an unknown narrative-engine label to canonical genre other.",
+        "Preserve an explicitly requested target experience such as wonder before applying the Mystery curiosity default."
+      ],
+      "test_first_evidence": {
+        "red": "New sibling/mapping assertions failed against the blanket detector/mapping rules.",
+        "green_command": "$env:PYTHONPATH='H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src'; & C:\\Python314\\python.exe -m pytest tests/test_beginner_workspace_mapping.py tests/test_beginner_workspace_application.py tests/test_beginner_workspace_qualification.py tests/test_beginner_architecture_analysis.py tests/test_beginner_discovery.py --basetemp=.pytest-tmp-c2-product-fidelity-focused",
+        "green_result": "94 passed; exit 0",
+        "lint": "ruff check the six changed Python files: PASS; git diff --check: PASS"
+      }
+    },
+    "owner_product_use": {
+      "project": "disposable local mapmaker project; accepted artifacts retained under project-mapmaker-v4/",
+      "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+      "discovery_status": "needs_author_choice",
+      "direction_selected_and_accepted": "direction:6fbdcde22f1d271c",
+      "identity_candidate": "A choice about what to share",
+      "candidate_genre": "mystery",
+      "candidate_primary_experience": "wonder",
+      "identity_accepted": true,
+      "whole_story_structure_accepted": true,
+      "structure_choices": [
+        {
+          "card_id": "structure.investigation-disruption",
+          "option": "Steady rhythm of discovery"
+        },
+        {
+          "card_id": "structure.clue-distribution",
+          "option": "Even clue distribution"
+        },
+        {
+          "card_id": "structure.final-revelation",
+          "option": "Solution is one of several reasonable readings"
+        }
+      ],
+      "blueprint_seeded_and_validated": true,
+      "accepted_refs": [
+        {
+          "milestone_id": "whole_story_structure",
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:whole_story_structure",
+          "revision": 1
+        },
+        {
+          "milestone_id": "story_identity",
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_identity",
+          "revision": 1
+        },
+        {
+          "milestone_id": "story_direction",
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_direction",
+          "revision": 1
+        }
+      ]
+    },
+    "recovery": {
+      "fresh_server_process": true,
+      "http_status": 200,
+      "accepted_identity_sha256": "c83b8a6cc1b8405cbf94c231a8f4e6cb0ce1fba628e55826f42d72523c639b97",
+      "blueprint_sha256": "aa2e6ffeb2d1731240d2bac9612569b797b6a1c78df1739f93b3cc9538fed990",
+      "session_version": 15,
+      "accepted_refs_recovered": [
+        {
+          "milestone_id": "whole_story_structure",
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:whole_story_structure",
+          "revision": 1
+        },
+        {
+          "milestone_id": "story_identity",
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_identity",
+          "revision": 1
+        },
+        {
+          "milestone_id": "story_direction",
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_direction",
+          "revision": 1
+        }
+      ]
+    },
+    "outline_handoff": {
+      "proposal_id": "outline:workspace-mapmaker-c2-grounded-v4:1",
+      "source_refs": [
+        "story_identity",
+        "whole_story_structure"
+      ],
+      "chapter_count": 1,
+      "outline_accepted": false,
+      "finding": "The current fallback emits one generic Chapter 1 that restates the premise; it does not carry a multi-Chapter narrative progression. Left unaccepted."
+    },
+    "evidence_refs": [
+      "commands/current-source/c2-grounded-replay-v4-runtime.json",
+      "commands/current-source/c2-grounded-replay-v4-fresh-process-reopen-summary.json",
+      "commands/current-source/c2-grounded-replay-v4-outline-proposal-summary.json",
+      "project-mapmaker-v4/snapshot_manifest.json"
+    ],
+    "claim": "Current-source focused code tests and actual served Beginner owner use show corrected direction grounding, explicit Story Direction/Identity/whole-story Structure acceptance, Blueprint seeding, and recovery after a fresh server process. The one-Chapter generic outline remains unaccepted; M1/M4/M6 are not established by this journey.",
+    "next_responsibility": "Bridge accepted whole-story Architecture to an author-reviewable Book outline using existing Studio, Cartographer, and Chapter/Book owners; preserve unresolved story questions and avoid equating phases with Chapters. Compare this bounded integration with another broad architecture research pass; current owner evidence points to a product handoff gap, so integration has higher immediate decision value."
   }
 }

@@ -1,0 +1,8 @@
+{
+  "workspace_id": "workspace-mapmaker-c2-grounded-v2",
+  "expected_session_version": 3,
+  "command_id": "c2-grounded-replay-v2-open-discovery-review",
+  "payload": {
+    "stage": "discover"
+  }
+}

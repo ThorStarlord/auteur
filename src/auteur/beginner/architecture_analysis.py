@@ -294,7 +294,9 @@ _SIGNAL_GROUPS: tuple[_SignalGroup, ...] = (
     ),
 )
 
-_RELATIONSHIP_KEYWORDS: tuple[str, ...] = ("partner", "lover", "spouse", "relationship")
+_RELATIONSHIP_KEYWORDS: tuple[str, ...] = (
+    "partner", "lover", "spouse", "relationship", "sibling",
+)
 _BETRAYAL_KEYWORDS: tuple[str, ...] = ("betrayal", "affair", "betray")
 _TRUST_SHARING_KEYWORDS: tuple[str, ...] = ("trust", "share", "sharing", "disclose", "disclosure")
 _CHART_GAP_KEYWORDS: tuple[str, ...] = (
@@ -430,7 +432,7 @@ class DeterministicArchitectureAnalyzer:
                 "Relationship betrayal" if betrayal_present else "Relationship trust and sharing"
             )
             relationship_excerpt = "relationship" if "relationship" in lowered else next(
-                token for token in ("partner", "lover", "spouse") if token in lowered
+                token for token in ("partner", "lover", "spouse", "sibling") if token in lowered
             )
             evidence = [
                 ArchitectureEvidence(
@@ -459,7 +461,7 @@ class DeterministicArchitectureAnalyzer:
                     rationale=(
                         "Relationship and betrayal signals co-occur in the premise."
                         if betrayal_present
-                        else "The premise names a partnership and an explicit trust or sharing choice."
+                        else "The premise names an interpersonal relationship and an explicit trust or sharing choice."
                     ),
                     evidence=tuple(evidence),
                     source_provenance=source_provenance,

@@ -1,0 +1,191 @@
+{
+  "status": "ready",
+  "book_evidence_status": "none",
+  "request": null,
+  "result": {
+    "schema_version": 1,
+    "analysis": "The applied working Architecture now makes side-by-side proof boundaries the basis for this pass, but it does not establish what caused the blanks or how the sibling should participate. Mystery?s competing-accounts lens supports keeping each mark?s evidentiary status distinct; Fantasy?s wonder-with-mystery lens keeps the charts worth attending to beyond their value as clues. The options below hold the next-tide horizon, the sibling?s old-route request and the open cause fixed. They vary whether the scene teaches the mark distinctions first or makes the distinction itself a relationship question. Both are proposals for a scene prototype; neither establishes a new event or an author commitment.",
+    "recorded_observations": [
+      {
+        "kind": "node",
+        "id": "chart_evidence_thread",
+        "claim": "The current working Architecture places recorded, provisional and blank marks side by side before the next-tide sharing choice while leaving natural route change versus deliberate alteration unresolved.",
+        "sourceRef": "nodes/9",
+        "observed_in": "current_architecture",
+        "interpretation_status": "agent_claim_not_causal_proof"
+      },
+      {
+        "kind": "node",
+        "id": "charts_wonder",
+        "claim": "The current working Architecture retains chart attention as valuable beyond clue delivery, through the selected Fantasy wonder-with-mystery craft contribution.",
+        "sourceRef": "nodes/1",
+        "observed_in": "current_architecture",
+        "interpretation_status": "agent_claim_not_causal_proof"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "h1",
+        "title": "Three inks, no culprit",
+        "description": "In one bounded chart-reading moment, the mapmaker and sibling place the already recorded, provisional and blank marks side by side before the next tide. The mapmaker names what each mark records and what it cannot establish; the sibling?s old-route request stays the reason for looking. The reader can compare competing accounts without learning which one is true. The chart?s lines and gaps remain visually interesting in their own right. This foregrounds evidence clarity and satisfies the selected Mystery mechanism, at the cost of a more explanatory pause that can make the scene feel diagrammatic.",
+        "divergence_axis": "reader_emotion"
+      },
+      {
+        "id": "h2",
+        "title": "Who gets to name a blank?",
+        "description": "Keep the same charts, marks, route request and unresolved cause, but let the sibling ask how the mapmaker decides which marks count as recorded, provisional or blank. The mapmaker?s answer can show the side-by-side distinctions without deciding what caused them; the relationship tension comes from who may name uncertainty before the next-tide choice. The Fantasy lens leaves the blank space worth noticing even without a clue. This foregrounds shared attention and trust, at the cost of giving the sibling a more active investigative role than the author has selected.",
+        "divergence_axis": "character_agency"
+      }
+    ],
+    "uncertainties": [
+      "The chart cause and the final sharing decision remain open in the current Story Vision.",
+      "The sibling?s desired participation in judging chart evidence is not yet established.",
+      "No reader response has been observed; these are craft hypotheses with different costs."
+    ],
+    "authority": "noncanonical_inquiry",
+    "baseline_candidate_request_sha256": "b4b444454d89b207b871d80d250849c7c2e5dd94b260a5d8356e0bc36718f36f",
+    "review_request_sha256": null,
+    "inquiry_target": "current",
+    "intent": {
+      "anchors": [
+        {
+          "authority": "working_noncanonical",
+          "id": "chart_evidence_thread",
+          "kind": "node",
+          "recordedSupport": "{\"category\": \"thread\", \"genre_contributions\": [{\"application\": \"Keep natural route change and deliberate alteration as competing accounts. Place the existing recorded, provisional and blank marks together so each may qualify an account without establishing a culprit.\", \"item_id\": \"competing_accounts\", \"pack_id\": \"mystery\", \"role\": \"adapt\", \"section\": \"narrative_engines\", \"tradeoff\": \"Side-by-side evidence supports fair comparison before the sharing decision, but adds an analytical pause and risks making chart wonder feel like a puzzle board.\"}], \"id\": \"…",
+          "sourceRef": "nodes/9"
+        }
+      ],
+      "author_text": "Keep the cause and the author?s final sharing choice unresolved. Within the provisional side-by-side evidence presentation, explore two materially different small-scene realizations of the chart-evidence thread. One may make comparison explicit as the mapmaker and sibling distinguish recorded, provisional and blank marks before the next tide; the other may let the sibling test how the mapmaker distinguishes those marks, making trust and sharing more interpersonal without revealing a cause. Preserve the same story events and keep H2?s route-read-in-tide-time alternative available. Use Mystery?s competing-accounts and Fantasy?s wonder-with-mystery lenses only as advisory craft sources, with a distinct benefit and cost for each option. Do not add a clue, magic, culprit, or accepted fact.",
+      "between": {
+        "relations": [],
+        "status": "not_applicable"
+      },
+      "canvas_id": "canvas-mxhdivld-1",
+      "expected_candidate_request_sha256": "b4b444454d89b207b871d80d250849c7c2e5dd94b260a5d8356e0bc36718f36f",
+      "operation": "explore",
+      "recorded_relations": [
+        {
+          "authority": "recorded",
+          "function": "separates supported readings from guesses",
+          "id": "evidence-thread-clarifies-uncertainty",
+          "kind": "link",
+          "source": "chart_evidence_thread",
+          "sourceRef": "links/7",
+          "target": "mystery_contract"
+        },
+        {
+          "authority": "recorded",
+          "function": "Places recorded, provisional and blank marks together so their evidentiary limits are visible without assigning cause.",
+          "id": "chart-marks-clarify-evidence",
+          "kind": "link",
+          "source": "negative_space",
+          "sourceRef": "links/12",
+          "target": "chart_evidence_thread"
+        }
+      ],
+      "target": "current",
+      "version": 1
+    }
+  },
+  "request_sha256": "d7490639b30c1767f46ded4e8c4d4b1e4799687d6c2f170a1dacd41bd986c1fd",
+  "baseline_candidate_request_sha256": "b4b444454d89b207b871d80d250849c7c2e5dd94b260a5d8356e0bc36718f36f",
+  "history": [
+    {
+      "request_sha256": "d7490639b30c1767f46ded4e8c4d4b1e4799687d6c2f170a1dacd41bd986c1fd",
+      "created_at": "2026-12-10T10:45:38.952454+00:00",
+      "baseline_candidate_request_sha256": "b4b444454d89b207b871d80d250849c7c2e5dd94b260a5d8356e0bc36718f36f",
+      "target": "current",
+      "operation": "explore",
+      "author_question": "Keep the cause and the author?s final sharing choice unresolved. Within the provisional side-by-side evidence presentation, explore two materially different small-scene realizations of the chart-evidence thread. One may make comparison explicit as the mapmaker and sibling distinguish recorded, provisional and blank marks before the next tide; the other may let the sibling test how the mapmaker distinguishes those marks, making trust and sharing more interpersonal without revealing a cause. Preserve the same story events and keep H2?s route-read-in-tide-time alternative available. Use Mystery?s competing-accounts and Fantasy?s wonder-with-mystery lenses only as advisory craft sources, with a distinct benefit and cost for each option. Do not add a clue, magic, culprit, or accepted fact.",
+      "anchors": [
+        {
+          "kind": "node",
+          "id": "chart_evidence_thread"
+        }
+      ],
+      "analysis": "The applied working Architecture now makes side-by-side proof boundaries the basis for this pass, but it does not establish what caused the blanks or how the sibling should participate. Mystery?s competing-accounts lens supports keeping each mark?s evidentiary status distinct; Fantasy?s wonder-with-mystery lens keeps the charts worth attending to beyond their value as clues. The options below hold the next-tide horizon, the sibling?s old-route request and the open cause fixed. They vary whether the scene teaches the mark distinctions first or makes the distinction itself a relationship question. Both are proposals for a scene prototype; neither establishes a new event or an author commitment.",
+      "hypotheses": [
+        {
+          "id": "h1",
+          "title": "Three inks, no culprit",
+          "description": "In one bounded chart-reading moment, the mapmaker and sibling place the already recorded, provisional and blank marks side by side before the next tide. The mapmaker names what each mark records and what it cannot establish; the sibling?s old-route request stays the reason for looking. The reader can compare competing accounts without learning which one is true. The chart?s lines and gaps remain visually interesting in their own right. This foregrounds evidence clarity and satisfies the selected",
+          "divergence_axis": "reader_emotion"
+        },
+        {
+          "id": "h2",
+          "title": "Who gets to name a blank?",
+          "description": "Keep the same charts, marks, route request and unresolved cause, but let the sibling ask how the mapmaker decides which marks count as recorded, provisional or blank. The mapmaker?s answer can show the side-by-side distinctions without deciding what caused them; the relationship tension comes from who may name uncertainty before the next-tide choice. The Fantasy lens leaves the blank space worth noticing even without a clue. This foregrounds shared attention and trust, at the cost of giving the ",
+          "divergence_axis": "character_agency"
+        }
+      ],
+      "uncertainties": [
+        "The chart cause and the final sharing decision remain open in the current Story Vision.",
+        "The sibling?s desired participation in judging chart evidence is not yet established.",
+        "No reader response has been observed; these are craft hypotheses with different costs."
+      ]
+    }
+  ],
+  "superseded_history": [
+    {
+      "request_sha256": "7e72b3282afbb91018dc120c31a7e932448bc8c29d53bd2a6a186ed73ea6fe60",
+      "created_at": "2026-12-10T10:37:34.407836+00:00",
+      "baseline_candidate_request_sha256": "a3ff4f81b462b4d4801e4f66ada60aa54f09984934442050e7b99aa51015b72f",
+      "target": "current",
+      "operation": "compare",
+      "author_question": "Compare the two alternatives from prior inquiry d1277aacc712f78eae7de3686f3fc1f868fd4a75d85b6d3988c9ee9dd48148ca (h1 Side-by-side proof boundaries; h2 A route read in tide time) for this story's requested wonder, unease around trust, and bounded next-tide sharing decision. Keep events and the cause fixed and unresolved. Explain what must be true for each presentation to work, the reader-access and artistic tradeoffs, and whether combining them would preserve or dilute their distinct value. Make a conditional preference only if justified. Do not claim observed reader responses or revise the Architecture.",
+      "anchors": [
+        {
+          "kind": "link",
+          "id": "chart-marks-clarify-evidence"
+        },
+        {
+          "kind": "link",
+          "id": "pattern-carries-wonder"
+        }
+      ],
+      "analysis": "Both alternatives keep the sibling request, the same chart marks and the unresolved cause fixed. In prior exchange d1277aacc712f78eae7de3686f3fc1f868fd4a75d85b6d3988c9ee9dd48148ca, h1 (Side-by-side proof boundaries) puts recorded, provisional and blank marks in one view. This makes evidentiary limits easy to compare before the mapmaker shares anything; it serves fair hypothesis revision, at the cost of a more analytical pause that could make the chart feel like a puzzle board. h2 (A route read in tide time) lets the same marks become legible through the existing reading rhythm. It serves wonder and the sibling relationship by letting absence register before explanation, at the cost of slower comparison and a greater risk that atmosphere is mistaken for proof. The selected Mystery relationship chart-marks-clarify-evidence supports the distinction between what a mark records and what it can establish; pattern-carries-wonder links attentive comparison to the author-requested wonder. These conditions can be sequenced, but a full table inside every tide-reading moment could flatten the second alternative into clue delivery. For a bounded working passage centered on what the blank marks ",
+      "hypotheses": [],
+      "uncertainties": [
+        "Neither alternative establishes whether chart changes are natural or deliberate.",
+        "The author has not accepted either presentation as a lasting story direction.",
+        "No reader response has been observed; the described effects remain craft hypotheses."
+      ]
+    },
+    {
+      "request_sha256": "d1277aacc712f78eae7de3686f3fc1f868fd4a75d85b6d3988c9ee9dd48148ca",
+      "created_at": "2026-12-10T10:33:01.004801+00:00",
+      "baseline_candidate_request_sha256": "a3ff4f81b462b4d4801e4f66ada60aa54f09984934442050e7b99aa51015b72f",
+      "target": "current",
+      "operation": "explore",
+      "author_question": "Keep the culprit and deliberate chart alteration unchosen. Explore two materially different ways the chart-evidence thread could let readers compare what recorded, provisional, and blank marks do and do not establish, while preserving requested wonder in the charts and unease around trust. One option may foreground side-by-side evidence; the other may foreground a lived route-reading rhythm without turning every mark into a clue. Explain what stays fixed, how each presentation changes reader access or experience, and the distinct artistic tradeoff. Use the captured Mystery competing-accounts and Fantasy wonder-with-mystery lenses as advisory sources; do not add a genre commitment, magic, event, or accepted fact.",
+      "anchors": [
+        {
+          "kind": "node",
+          "id": "chart_evidence_thread"
+        }
+      ],
+      "analysis": "The request holds the sibling route and the unresolved cause fixed. The Mystery lens supports keeping natural route change and deliberate alteration as competing accounts, while the Fantasy lens protects chart attention from becoming only clue delivery. The first presentation puts evidence states beside one another so the reader can test what each mark warrants. The second lets the same marks arrive through the already established tide-chart reading rhythm, so attention and absence come before explicit comparison. These are different reader-access patterns, not different causes or added events. The first serves fair comparison but risks making the scene feel like a worksheet; the second serves wonder and intimacy but can leave evidence boundaries less immediately legible. A useful working choice depends on whether this passage should prioritize hypothesis comparison or lived uncertainty.",
+      "hypotheses": [
+        {
+          "id": "h1",
+          "title": "Side-by-side proof boundaries",
+          "description": "Keep the sibling request, tide charts and unresolved cause fixed. Present the already recorded, provisional and blank marks together in one chart-reading moment, making clear which marks support an account and which do not. The reader can compare natural drift and possible intervention without receiving a verdict. The Mystery lens gives this version a legible inquiry path; its cost is a more analytical pause that may make the chart feel like a puzzle board and narrow its wonder.",
+          "divergence_axis": "reader_emotion"
+        },
+        {
+          "id": "h2",
+          "title": "A route read in tide time",
+          "description": "Keep the same request, chart marks and unresolved cause fixed, but let the mapmaker encounter the same recorded, provisional and blank distinctions across the established tide-chart reading rhythm rather than in one comparative display. The reader first notices pattern, rhythm and absence, then weighs what those marks permit. The Fantasy lens keeps chart attention valuable even when it does not advance a clue; its cost is slower, less immediate evidence comparison and a greater chance that reade",
+          "divergence_axis": "structure"
+        }
+      ],
+      "uncertainties": [
+        "The record does not establish whether any person changed the charts or whether the blanks reflect natural route change.",
+        "The author has not selected which presentation should carry the current working passage.",
+        "The balance between immediately legible evidence and sustained wonder is a craft tradeoff, not an observed reader response."
+      ]
+    }
+  ],
+  "authority": "noncanonical_inquiry_not_working_architecture"
+}

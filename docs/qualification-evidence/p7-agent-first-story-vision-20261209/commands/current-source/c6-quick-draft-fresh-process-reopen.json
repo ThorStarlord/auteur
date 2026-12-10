@@ -1,0 +1,150 @@
+{
+  "session_id": "quick-20261210T110720910379Z-61939c6e",
+  "status": "inferred_provisional",
+  "draft_text": "# Three Inks, No Culprit\n\nThe tide light reached the chart before the water did. It moved in a pale band across the table, stopping at the folded edge of the older route sheet. The mapmaker drew that edge flat with two fingers and set the current chart beside it. The sibling had asked for the old route to be charted. Both sheets were here now, close enough to compare, and neither one offered the whole crossing.\n\nThe mapmaker kept the corners aligned. The paper shifted when they lifted a hand, so they held one edge down while moving the other sheet a little at a time. The lines met in places and parted in others. Alignment made comparison possible; it did not make the records agree. They checked the corners once more, then let the pages rest side by side. There was enough room between them for the sibling to see both without leaning over the mapmaker's shoulder.\n\nA line on the current chart recorded a crossing as observed. On the older sheet, another route reading was marked provisional. Between them lay a blank stretch where the chart made no claim. The marks did not fit into a single answer. They did fit beside one another, if neither sheet was asked to say more than it could. The mapmaker had placed the sheets this way to make that distinction visible, not to turn the blank into a message.\n\nThe sibling leaned nearer. A finger traveled along the recorded line, paused at the provisional mark, and then returned to the blank. The mapmaker watched the finger rather than the face above it. The blank had become familiar through repetition. Its familiarity made it easy to glance past, and easy to mistake for something understood.\n\n“Is that where you lose the route?” the sibling asked.\n\nThe mapmaker placed the pencil beside the blank without touching the paper. “That is where this chart stops making a claim.”\n\nThe words sounded careful even to them. They had practiced carefulness so often that it could resemble an answer. The sibling did not move the pencil. The tide light had climbed farther across the table, turning the paper’s grain visible without making any mark clearer.\n\n“Observed,” the mapmaker said, pointing to the first line. “This one was recorded as a crossing. Provisional means the reading was kept, but not treated as certain. Here”—they lifted the pencil, still not touching the sheet—“there is nothing on the chart to compare.”\n\nThe sibling looked from one sheet to the other. “Nothing there, or nothing written there?”\n\nThe question left space around itself. The mapmaker could have filled it with a cause. A missing entry invited one. A changing chart invited another. But a possible explanation was not a mark, and a mark was not a reason. The mapmaker had hidden the pattern from the neighbors preparing for the festival. That fact sat beside the sheets as plainly as the sibling’s request, but it did not explain what the blank meant.\n\n“Nothing this chart can establish,” they said.\nThe sibling looked at the pencil. The mapmaker drew it back from the blank so it could not be mistaken for the start of a line. There was no line to add yet; the chart did not show what lay beyond its last recorded mark. They had more to say about the edges of the records, but every added sentence risked making the blank sound like evidence for something. The mapmaker held that caution without turning it into a verdict, waiting to see what the sibling wanted to ask next.\n\nThe sentence did not settle the matter. It only drew a boundary around what could be said now. The mapmaker knew how unsatisfying a boundary could look when someone had asked for a route. A chart was expected to carry a line from one place to another. Here, the line ended in a record that had no continuation. To draw beyond it would give the paper a confidence it did not possess. To leave it blank could look like a refusal. Neither reading changed what was actually on the page.\n\nThe sibling rested a hand near the old route. “I still need it drawn.”\n\nThe mapmaker nodded, then stopped. The request was clear in one way and incomplete in another. The sibling wanted the old route charted. What else they needed from it remained theirs to say. The mapmaker could not make that need appear by studying the paper harder.\n\nThey turned the current sheet a fraction, then returned it to alignment. The observed crossing held its place. The provisional reading offered a line with a limit. The blank remained open. The three together did not make a path; they made the difference between a path recorded, a path tentatively read, and a place the record did not describe.\n\nThe sibling’s finger followed that difference again, more slowly. At the blank, it stopped. The mapmaker felt the old impulse to move the page, to let the edge of the current chart cover what the older one could not say. The impulse passed without becoming an action. The sheets stayed side by side.\n\nThe mapmaker had kept the pattern from the neighbors who were preparing for the annual crossing festival. They did not want the charts to speak with more certainty than the records allowed, but the hiding had not made the pattern disappear. It had only changed who could look at it with them. At this table, the sibling could see the blank and ask what it meant. The mapmaker could not decide from the question alone what should be carried beyond the table.\n\nOutside the paper, the tide kept its own time. The light shifted; the blank did not change. It held the eye because it interrupted the line, not because it promised a secret. For a moment the mapmaker could look at it without turning it into proof. The empty space was still striking. It did not have to explain itself in order to matter.\n\nThe sibling waited. The mapmaker knew the next choice would not be about what the charts contained alone. Before the next tide, they would have to decide what to share, and with whom. The neighbors were preparing for the crossing festival; the old route belonged to the sibling’s request; the pattern had been kept back. Those facts met at the table, but the mapmaker did not yet know which part could be put into words without promising more than the records supported.\n\n“Can you show me what you can stand behind?” the sibling asked.\n\nThe mapmaker looked once more at the two sheets. The answer was not ready. They kept the charts open between them, the recorded crossing visible, the provisional reading marked for what it was, and the blank left unfilled. The tide light moved beyond the paper’s edge. Neither of them reached to close the map.\n",
+  "draft": {
+    "status": "draft_ready",
+    "review_status": "not_reviewed",
+    "accepted": false,
+    "provider": "host-agent/codex/GPT-6",
+    "current_file": "scene_draft.md",
+    "edit_count": 0,
+    "backend_request": {
+      "file": "host_agent_request.json",
+      "request_id": "quick-20261210T110720910379Z-61939c6e:d246cbe816aab133",
+      "request_sha256": "d246cbe816aab133ba7b9ac0440a335d46de42bdd59a418c45c75f465e4d0c2d"
+    },
+    "candidate_sha256": "ca6fa40127083b7351ea56f4084355207d19e453fdacbe6ed629e43558917639",
+    "backend_response": {
+      "file": "host_agent_response.json",
+      "runtime": "codex",
+      "model": "GPT-6"
+    }
+  },
+  "discoveries": [],
+  "scaffold": {
+    "schema": "quick_draft_spike_v1",
+    "session_id": "quick-20261210T110720910379Z-61939c6e",
+    "status": "inferred_provisional",
+    "authority": {
+      "story_setup": "not_accepted",
+      "structure": "not_accepted",
+      "scene_draft": "working_only",
+      "canon_acceptance": "deferred_until_after_draft",
+      "structural_reconciliation": "deferred_until_after_draft"
+    },
+    "inputs": {
+      "premise": "A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. They hide the pattern so neighbors can finish their annual crossing festival. Before the next tide, a sibling asks for the old route to be charted. The mapmaker will compare the marks they can support, but the chart's cause and the sibling's private need remain open. I want wonder, unease around trust, and earned hope in a finite story.",
+      "first_scene_intent": "Before the next tide, the mapmaker lays the current chart beside the older route sheet the sibling asked them to update. They keep the sheets aligned and point out three different kinds of marks: a crossing recorded as observed, a route reading marked provisional, and a blank where the chart makes no claim. The sibling follows each line with one finger, then returns to the blank stretch of the old route. The mapmaker answers only what the marks can support; neither supplies a reason for the gaps. As the tide light shifts across the paper, the negative space remains striking even where it proves nothing. The sibling still needs the old route charted, and the mapmaker still has to decide what to share before the next tide. The scene ends with the charts open between them, before that decision. It proposes a way to make evidence limits visible, not a cause, a new clue, or an accepted sharing choice."
+    },
+    "inferred_scaffolding": {
+      "status": "inferred_provisional",
+      "lenses": [
+        {
+          "name": "Main Story Engine",
+          "status": "inferred_provisional"
+        },
+        {
+          "name": "Emotional & Aesthetic Framing",
+          "status": "inferred_provisional"
+        },
+        {
+          "name": "Common Tropes",
+          "status": "inferred_provisional"
+        },
+        {
+          "name": "Structural Shape",
+          "status": "inferred_provisional"
+        },
+        {
+          "name": "Reader Experience",
+          "status": "inferred_provisional"
+        }
+      ],
+      "identity_container": {
+        "status": "inferred_provisional",
+        "title": "A quiet coastal mystery about a mapmaker whose tide charts leave more pl",
+        "core_answer": "A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. They hide the pattern so neighbors can finish their annual crossing festival. Before the next tide, a sibling asks for the old route to be charted. The mapmaker will compare the marks they can support, but the chart's cause and the sibling's private need remain open. I want wonder, unease around trust, and earned hope in a finite story.",
+        "target_experience": {
+          "status": "inferred_provisional",
+          "value": {
+            "primary": "curiosity and forward momentum",
+            "progression": "curiosity -> tension -> change",
+            "secondary": [],
+            "avoid": [],
+            "primary_emotional_promise": "curiosity and forward momentum",
+            "secondary_palette": [],
+            "avoided_experiences": [],
+            "emotional_trajectory": null,
+            "genre_emotion_stack": null,
+            "pov_experience_contracts": null
+          }
+        },
+        "story_type": {
+          "status": "inferred_provisional",
+          "value": {
+            "medium": "short_story",
+            "mode": "other",
+            "genre": "other",
+            "subgenres": [],
+            "target_audience": "adult",
+            "length_class": "short_story"
+          }
+        },
+        "central_engine": {
+          "status": "inferred_provisional",
+          "value": {
+            "want": "Before the next tide, the mapmaker lays the current chart beside the older route sheet the sibling asked them to update. They keep the sheets aligned and point out three different kinds of marks: a crossing recorded as observed, a route reading marked provisional, and a blank where the chart makes no claim. The sibling follows each line with one finger, then returns to the blank stretch of the old route. The mapmaker answers only what the marks can support; neither supplies a reason for the gaps. As the tide light shifts across the paper, the negative space remains striking even where it proves nothing. The sibling still needs the old route charted, and the mapmaker still has to decide what to share before the next tide. The scene ends with the charts open between them, before that decision. It proposes a way to make evidence limits visible, not a cause, a new clue, or an accepted sharing choice.",
+            "resistance": "An immediate obstacle, uncertainty, or opposing desire prevents the opening intention from resolving cleanly.",
+            "conflict": "The first-scene intention meets resistance and forces a concrete choice or discovery.",
+            "stakes": "The opening must create a meaningful reason for the reader and the viewpoint character to continue.",
+            "change": "By the end of the first scene, the situation is meaningfully different from how it began."
+          }
+        },
+        "confidence": 0.25
+      },
+      "scene_plan": {
+        "status": "inferred_provisional",
+        "scene_id": "quick_scene_01",
+        "pov_character": "",
+        "location": "",
+        "summary": "Before the next tide, the mapmaker lays the current chart beside the older route sheet the sibling asked them to update. They keep the sheets aligned and point out three different kinds of marks: a crossing recorded as observed, a route reading marked provisional, and a blank where the chart makes no claim. The sibling follows each line with one finger, then returns to the blank stretch of the old route. The mapmaker answers only what the marks can support; neither supplies a reason for the gaps. As the tide light shifts across the paper, the negative space remains striking even where it proves nothing. The sibling still needs the old route charted, and the mapmaker still has to decide what to share before the next tide. The scene ends with the charts open between them, before that decision. It proposes a way to make evidence limits visible, not a cause, a new clue, or an accepted sharing choice.",
+        "key_events": [
+          "Before the next tide, the mapmaker lays the current chart beside the older route sheet the sibling asked them to update. They keep the sheets aligned and point out three different kinds of marks: a crossing recorded as observed, a route reading marked provisional, and a blank where the chart makes no claim. The sibling follows each line with one finger, then returns to the blank stretch of the old route. The mapmaker answers only what the marks can support; neither supplies a reason for the gaps. As the tide light shifts across the paper, the negative space remains striking even where it proves nothing. The sibling still needs the old route charted, and the mapmaker still has to decide what to share before the next tide. The scene ends with the charts open between them, before that decision. It proposes a way to make evidence limits visible, not a cause, a new clue, or an accepted sharing choice."
+        ],
+        "character_state_changes": [],
+        "arc_advancements": [],
+        "estimated_tension": 5,
+        "emotional_tone": "immediate, concrete, forward-moving",
+        "entry_state": "A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. They hide the pattern so neighbors can finish their annual crossing festival. Before the next tide, a sibling asks for the old route to be charted. The mapmaker will compare the marks they can support, but the chart's cause and the sibling's private need remain open. I want wonder, unease around trust, and earned hope in a finite story.",
+        "immediate_goal": "Before the next tide, the mapmaker lays the current chart beside the older route sheet the sibling asked them to update. They keep the sheets aligned and point out three different kinds of marks: a crossing recorded as observed, a route reading marked provisional, and a blank where the chart makes no claim. The sibling follows each line with one finger, then returns to the blank stretch of the old route. The mapmaker answers only what the marks can support; neither supplies a reason for the gaps. As the tide light shifts across the paper, the negative space remains striking even where it proves nothing. The sibling still needs the old route charted, and the mapmaker still has to decide what to share before the next tide. The scene ends with the charts open between them, before that decision. It proposes a way to make evidence limits visible, not a cause, a new clue, or an accepted sharing choice.",
+        "conflict": "Introduce a plausible immediate obstacle or uncertainty that arises naturally from the premise.",
+        "continuity_constraints": [
+          "Premise: A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. They hide the pattern so neighbors can finish their annual crossing festival. Before the next tide, a sibling asks for the old route to be charted. The mapmaker will compare the marks they can support, but the chart's cause and the sibling's private need remain open. I want wonder, unease around trust, and earned hope in a finite story.",
+          "Do not invent a whole-story ending or lock future structure.",
+          "If viewpoint or location is ambiguous, keep it flexible rather than treating an inference as established fact."
+        ]
+      }
+    },
+    "draft": {
+      "status": "draft_ready",
+      "review_status": "not_reviewed",
+      "accepted": false,
+      "provider": "host-agent/codex/GPT-6",
+      "current_file": "scene_draft.md",
+      "edit_count": 0,
+      "backend_request": {
+        "file": "host_agent_request.json",
+        "request_id": "quick-20261210T110720910379Z-61939c6e:d246cbe816aab133",
+        "request_sha256": "d246cbe816aab133ba7b9ac0440a335d46de42bdd59a418c45c75f465e4d0c2d"
+      },
+      "candidate_sha256": "ca6fa40127083b7351ea56f4084355207d19e453fdacbe6ed629e43558917639",
+      "backend_response": {
+        "file": "host_agent_response.json",
+        "runtime": "codex",
+        "model": "GPT-6"
+      }
+    },
+    "next_author_decision": "Read or edit the draft first. Story setup decisions and story updates remain intentionally deferred."
+  }
+}

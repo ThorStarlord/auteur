@@ -1,0 +1,9 @@
+{
+  "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+  "expected_session_version": 9,
+  "command_id": "c2-grounded-replay-v4-structure-select-2",
+  "payload": {
+    "card_id": "structure.clue-distribution",
+    "option": "Even clue distribution"
+  }
+}

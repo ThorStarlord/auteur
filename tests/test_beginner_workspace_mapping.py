@@ -88,6 +88,42 @@ def test_supported_contribution_and_contextual_mapping_preserve_source_provenanc
     assert any(item.destination_field == "target_experience.primary" for item in mappings)
 
 
+def test_relationship_trust_mapping_does_not_assume_jealous_uncertainty() -> None:
+    dimension = WorkingDimension(
+        dimension_id="sibling-trust-lens",
+        category=DimensionCategory.RELATIONSHIP_THEMATIC,
+        origin=DimensionOrigin.DETECTED_FROM_PACK,
+        status=DimensionStatus.PROPOSED,
+        label="Relationship trust and sharing",
+    )
+
+    mappings = map_dimension(dimension, empty_identity(), mystery_context())
+
+    assert len(mappings) == 1
+    assert mappings[0].destination_field is None
+    assert mappings[0].proposed_value is None
+    assert mappings[0].disposition is MappingDisposition.GUIDANCE_CONTEXT
+    assert mappings[0].unmapped_remainder == (dimension.label,)
+
+
+def test_unknown_primary_engine_does_not_replace_selected_genre_with_other() -> None:
+    dimension = WorkingDimension(
+        dimension_id="incomplete-chart-engine",
+        category=DimensionCategory.PRIMARY_ENGINE,
+        origin=DimensionOrigin.DETECTED_FROM_PACK,
+        status=DimensionStatus.PROPOSED,
+        label="Interpreting an incomplete chart",
+    )
+
+    mappings = map_dimension(dimension, empty_identity(), mystery_context())
+
+    assert len(mappings) == 1
+    assert mappings[0].destination_field is None
+    assert mappings[0].proposed_value is None
+    assert mappings[0].disposition is MappingDisposition.GUIDANCE_CONTEXT
+    assert mappings[0].unmapped_remainder == (dimension.label,)
+
+
 def test_unsupported_override_is_not_in_candidate_mapping() -> None:
     mapping = map_dimension(mystery_dimension(), empty_identity(), mystery_context())[0]
     result = validate_author_override(mapping, "invented-canonical-value", mystery_context().vocabulary)

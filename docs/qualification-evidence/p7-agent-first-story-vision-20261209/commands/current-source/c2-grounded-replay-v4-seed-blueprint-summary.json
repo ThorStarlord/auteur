@@ -1,0 +1,35 @@
+{
+  "http_status": 200,
+  "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+  "session_version": 14,
+  "primary_surface": "complete",
+  "blueprint_exists": true,
+  "blueprint_sha256": "aa2e6ffeb2d1731240d2bac9612569b797b6a1c78df1739f93b3cc9538fed990",
+  "available_actions": [
+    "open-revision:discover",
+    "open-revision:story_identity",
+    "open-revision:story_structure",
+    "propose-outline"
+  ],
+  "canonical_refs": [
+    {
+      "milestone_id": "whole_story_structure",
+      "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:whole_story_structure",
+      "revision": 1
+    },
+    {
+      "milestone_id": "story_identity",
+      "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_identity",
+      "revision": 1
+    },
+    {
+      "milestone_id": "story_direction",
+      "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_direction",
+      "revision": 1
+    }
+  ],
+  "blueprint_path": "blueprint.yaml",
+  "identity_path": "story_identity.yaml",
+  "identity_sha256": "c83b8a6cc1b8405cbf94c231a8f4e6cb0ce1fba628e55826f42d72523c639b97",
+  "blueprint_validated_by_owner": true
+}

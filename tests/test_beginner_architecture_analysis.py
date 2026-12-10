@@ -186,6 +186,25 @@ def test_deterministic_fallback_does_not_invent_erotic_psychology() -> None:
     assert analysis.availability_note is not None
 
 
+def test_deterministic_fallback_detects_explicit_sibling_trust_dynamic() -> None:
+    premise = (
+        "A mapmaker and their sibling compare incomplete tide charts and decide what to share. "
+        "The mapmaker wants trust without settling why the route is blank."
+    )
+    analysis = DeterministicArchitectureAnalyzer().analyze(
+        premise=premise,
+        source_provenance=(),
+    )
+
+    relationship = next(
+        component
+        for component in analysis.components
+        if component.facet.value == "relationship_dynamic"
+    )
+    assert relationship.label == "Relationship trust and sharing"
+    assert {item.excerpt.casefold() for item in relationship.evidence} == {"sibling", "trust"}
+
+
 def test_resilient_analyzer_falls_back_after_malformed_rich_analysis() -> None:
     primary = ProviderArchitectureAnalyzer(
         FakeClient([LLMResponse(text="{not json", input_tokens=1, output_tokens=1)]),

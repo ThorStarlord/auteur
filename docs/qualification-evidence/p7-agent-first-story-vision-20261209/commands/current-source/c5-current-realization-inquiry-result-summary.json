@@ -1,0 +1,26 @@
+{
+  "http_status": 200,
+  "request_sha256": "d7490639b30c1767f46ded4e8c4d4b1e4799687d6c2f170a1dacd41bd986c1fd",
+  "baseline_architecture_sha256": "b4b444454d89b207b871d80d250849c7c2e5dd94b260a5d8356e0bc36718f36f",
+  "status": "ready",
+  "authority": "noncanonical_inquiry",
+  "hypotheses": [
+    {
+      "id": "h1",
+      "title": "Three inks, no culprit",
+      "divergence_axis": "reader_emotion"
+    },
+    {
+      "id": "h2",
+      "title": "Who gets to name a blank?",
+      "divergence_axis": "character_agency"
+    }
+  ],
+  "genre_pack_ids": [
+    "mystery",
+    "fantasy"
+  ],
+  "prior_exchanges": [],
+  "page_errors": [],
+  "provider_called": false
+}

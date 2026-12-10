@@ -1,0 +1,40 @@
+{
+  "fresh_server_process": true,
+  "http_status": 200,
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "package_import_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+  "session_version": 15,
+  "primary_surface": "complete",
+  "canonical_refs": [
+    {
+      "milestone_id": "whole_story_structure",
+      "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:whole_story_structure",
+      "revision": 1
+    },
+    {
+      "milestone_id": "story_identity",
+      "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_identity",
+      "revision": 1
+    },
+    {
+      "milestone_id": "story_direction",
+      "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_direction",
+      "revision": 1
+    }
+  ],
+  "accepted_identity_title": "A choice about what to share",
+  "accepted_identity_sha256": "c83b8a6cc1b8405cbf94c231a8f4e6cb0ce1fba628e55826f42d72523c639b97",
+  "accepted_identity_validated": true,
+  "blueprint_sha256": "aa2e6ffeb2d1731240d2bac9612569b797b6a1c78df1739f93b3cc9538fed990",
+  "blueprint_validated": true,
+  "outline_proposal_id": "outline:workspace-mapmaker-c2-grounded-v4:1",
+  "outline_chapter_count": 1,
+  "outline_accepted": false,
+  "available_actions": [
+    "open-revision:discover",
+    "open-revision:story_identity",
+    "open-revision:story_structure",
+    "accept-outline"
+  ]
+}
