@@ -40,11 +40,26 @@ def test_ignores_markdown_chapter_title_as_a_named_element() -> None:
     assert "The Winter Route" not in discovered
 
 
+def test_ignores_sentence_initial_weekday_as_a_named_element() -> None:
+    discovered = values("On Thursday afternoon, Inez returned to the courtyard.")
+    assert "On Thursday" not in discovered
+
+
 def test_ignores_action_phrase_before_a_place_head() -> None:
     discovered = values(
         "The book was built to move information through an office, not to say what it meant."
     )
     assert "move information through an office" not in discovered
+
+
+def test_ignores_infinitive_action_before_a_place_head() -> None:
+    discovered = values("She had not been assigned to study the building.")
+    assert "study the building" not in discovered
+
+
+def test_keeps_a_destination_after_to() -> None:
+    discovered = values("She walked to the abandoned building.")
+    assert "abandoned building" in discovered
 
 
 def test_ignores_referential_office_phrases_and_nested_place_mentions() -> None:

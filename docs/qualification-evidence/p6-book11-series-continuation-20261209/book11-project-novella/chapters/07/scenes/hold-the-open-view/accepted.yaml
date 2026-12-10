@@ -1,0 +1,39 @@
+candidate_id: hold-the-open-view:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: hold-the-open-view
+  revision: 1
+  content_hash: sha256:5d151a7fa0c35bc2dc181cd37661d4123c303a5d4a5f2302d06a808124a20854
+  path: chapters\07\scenes\hold-the-open-view.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:2be1d52021721c4b9fc219e2cc590dda74c06e6504e9c391ad287f7aec9b24f5
+generated_at: '2026-12-10T06:35:54.485033+00:00'
+accepted_at: '2026-12-10T06:36:28.246508+00:00'
+accepted_by: delegated-simulated-author-Codex
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

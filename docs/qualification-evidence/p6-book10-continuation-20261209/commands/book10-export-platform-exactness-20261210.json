@@ -1,0 +1,15 @@
+{
+  "operation": "BookExpressionStore.export",
+  "project": "The Dark Landing",
+  "accepted_book_expression_id": "book_01:expression_v006",
+  "revision": 6,
+  "platform": "win32",
+  "python": "3.14.3",
+  "actual_bytes": 24567,
+  "expected_bytes": 24567,
+  "actual_sha256": "15b02d5c7f9e7dd34d1a169d3d5e3ed2ca04a5b770c58d75f2fc7ff5126bca4f",
+  "expected_sha256": "15b02d5c7f9e7dd34d1a169d3d5e3ed2ca04a5b770c58d75f2fc7ff5126bca4f",
+  "byte_equal": true,
+  "crlf_pairs": 0,
+  "lf_count": 267
+}

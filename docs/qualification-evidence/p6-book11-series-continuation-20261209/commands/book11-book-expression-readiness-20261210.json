@@ -1,0 +1,123 @@
+{
+  "project_name": "The Courtyard Compass",
+  "book_expression_id": "book_01",
+  "chapter_order": [
+    "chapter_01",
+    "chapter_02",
+    "chapter_03",
+    "chapter_04",
+    "chapter_05",
+    "chapter_06",
+    "chapter_07",
+    "chapter_08"
+  ],
+  "chapter_sources": [
+    {
+      "chapter_id": "chapter_01",
+      "ready": false,
+      "reason": "Chapter has no accepted Chapter Expression: chapter_01"
+    },
+    {
+      "chapter_id": "chapter_02",
+      "accepted_expression_id": "chapter_02:expression_v001",
+      "revision": 1,
+      "content_hash": "sha256:a4dc2842ec44d23d24c4745f9f41091c5c01c973406bbe626518a006d58b97c1",
+      "status": {
+        "artifact_id": "chapter_02:expression_v001",
+        "freshness": "fresh",
+        "review_state": "none",
+        "lifecycle": "accepted",
+        "stale_reasons": [],
+        "health": "valid"
+      }
+    },
+    {
+      "chapter_id": "chapter_03",
+      "accepted_expression_id": "chapter_03:expression_v001",
+      "revision": 1,
+      "content_hash": "sha256:f162ccfd48af65bf6208765d0bed662a93734dd7518ef2fd535fe477738e3548",
+      "status": {
+        "artifact_id": "chapter_03:expression_v001",
+        "freshness": "fresh",
+        "review_state": "none",
+        "lifecycle": "accepted",
+        "stale_reasons": [],
+        "health": "valid"
+      }
+    },
+    {
+      "chapter_id": "chapter_04",
+      "accepted_expression_id": "chapter_04:expression_v002",
+      "revision": 2,
+      "content_hash": "sha256:44f7a1dd7fef4c46ecddfebd030f22cea986731a56c2aeaf9b344375a5ad372f",
+      "status": {
+        "artifact_id": "chapter_04:expression_v002",
+        "freshness": "fresh",
+        "review_state": "none",
+        "lifecycle": "accepted",
+        "stale_reasons": [],
+        "health": "valid"
+      }
+    },
+    {
+      "chapter_id": "chapter_05",
+      "accepted_expression_id": "chapter_05:expression_v001",
+      "revision": 1,
+      "content_hash": "sha256:59c3e7291d1045bc2f233195e0a4e2577b1546415258244f24b83b5cb2f4a733",
+      "status": {
+        "artifact_id": "chapter_05:expression_v001",
+        "freshness": "fresh",
+        "review_state": "none",
+        "lifecycle": "accepted",
+        "stale_reasons": [],
+        "health": "valid"
+      }
+    },
+    {
+      "chapter_id": "chapter_06",
+      "accepted_expression_id": "chapter_06:expression_v001",
+      "revision": 1,
+      "content_hash": "sha256:c1fe73fa407bd74c8e5315c1f6f79fdf61225a1898e0e4b3d3ed500975e8d659",
+      "status": {
+        "artifact_id": "chapter_06:expression_v001",
+        "freshness": "fresh",
+        "review_state": "none",
+        "lifecycle": "accepted",
+        "stale_reasons": [],
+        "health": "valid"
+      }
+    },
+    {
+      "chapter_id": "chapter_07",
+      "accepted_expression_id": "chapter_07:expression_v001",
+      "revision": 1,
+      "content_hash": "sha256:885472e6dd1faf8e5603e13bc1970501f3fa23df9891ee06653e2317ae48b4ea",
+      "status": {
+        "artifact_id": "chapter_07:expression_v001",
+        "freshness": "fresh",
+        "review_state": "none",
+        "lifecycle": "accepted",
+        "stale_reasons": [],
+        "health": "valid"
+      }
+    },
+    {
+      "chapter_id": "chapter_08",
+      "accepted_expression_id": "chapter_08:expression_v001",
+      "revision": 1,
+      "content_hash": "sha256:a84764f569c33e618e35cc3b3b2f7738a1eb98210d4e957ecc2fb90bf2bc3375",
+      "status": {
+        "artifact_id": "chapter_08:expression_v001",
+        "freshness": "fresh",
+        "review_state": "none",
+        "lifecycle": "accepted",
+        "stale_reasons": [],
+        "health": "valid"
+      }
+    }
+  ],
+  "ready": false,
+  "book_expression_exists": false,
+  "reconciliation_started": false,
+  "completion_started": false
+}

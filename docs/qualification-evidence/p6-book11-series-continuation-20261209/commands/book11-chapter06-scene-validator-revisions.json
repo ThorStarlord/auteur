@@ -1,0 +1,20 @@
+[
+  {
+    "scene_id": "scene_06_01",
+    "request_id": "scene_06_01-book11-ch06-scene_06_01-validator-revision-20261210:1bbd3c592ce18c8b",
+    "candidate_status": "awaiting_author_acceptance",
+    "candidate_sha256": "fdc383b5eb3185cd58e0fcf653840acf732c985b549f49e0f5a0241fcde56f05",
+    "knowledge_valid": true,
+    "violations": [],
+    "completed": true
+  },
+  {
+    "scene_id": "scene_06_02",
+    "request_id": "scene_06_02-book11-ch06-scene_06_02-validator-revision-20261210:d3ea0ccd37638b73",
+    "candidate_status": "awaiting_author_acceptance",
+    "candidate_sha256": "0fb5d43954b27f0d4e6c058a56866530b3ddd8c84ea97ddfbd72b75d83cc5f8c",
+    "knowledge_valid": true,
+    "violations": [],
+    "completed": true
+  }
+]

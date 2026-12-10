@@ -1,0 +1,39 @@
+candidate_id: compare-maps-once:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: compare-maps-once
+  revision: 2
+  content_hash: sha256:0235a6313d43d9192d3ac6afeb6773194b25a2a796fdc6be1a1f9e8daae4a409
+  path: chapters\08\scenes\compare-maps-once.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:401c3d96cafd999ea163e9efd97bd6b03610415f04a75049d24597565219702b
+expression_constraints:
+  pov: Inez Vale
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: bittersweet recognition
+  content_boundaries: []
+content_hash: sha256:5a1e6be53c8e551d6ab04ae9252fedfc332b5181329617537091b01bfd4737a5
+generated_at: '2026-12-10T07:14:40.585856+00:00'
+accepted_at: '2026-12-10T07:15:43.989162+00:00'
+accepted_by: delegated-simulated-author-Codex
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

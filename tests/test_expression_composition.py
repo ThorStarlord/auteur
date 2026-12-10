@@ -311,6 +311,7 @@ def test_export_and_chapter_comparison_cli(tmp_path: Path, capsys) -> None:
     output = tmp_path / "clean.md"
     assert main(["expression", "export-chapter", first.artifact_id, "--project", str(project), "--output", str(output), "--clean"]) == 0
     assert "auteur:scene" not in output.read_text(encoding="utf-8")
+    assert output.read_bytes() == store.clean_export(first.artifact_id).encode("utf-8")
     assert main(["expression", "compare-chapters", first.artifact_id, second.artifact_id, "--project", str(project)]) == 0
     assert "transitions_a" in capsys.readouterr().out
 

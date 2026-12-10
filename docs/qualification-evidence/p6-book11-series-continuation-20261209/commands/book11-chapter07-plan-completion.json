@@ -1,0 +1,13 @@
+{
+  "candidate_id": "book11-chapter07-plan-20261210",
+  "status": "proposed",
+  "candidate_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\.auteur\\beginner\\chapter_planning\\chapter-07\\book11-chapter07-plan-20261210.candidate.yaml",
+  "chapter_summary": "Inez uses one bounded comparison from shared public ground to distinguish the open breeze from air curling along the neighboring parapet. The same local turn accounts for the courtyard ribbon's contrary reading while the visible vane remains aligned with the broader breeze; she records a physical explanation without labeling the vane faulty or assigning responsibility to a resident.",
+  "scene_ids": [
+    "hold-the-open-view",
+    "follow-the-local-turn",
+    "record-the-boundary"
+  ],
+  "request_id": "chapter-07-plan-book11-chapter07-plan-20261210:16adb62e5c654120",
+  "request_sha256": "16adb62e5c654120657f55370f55fc6e02404cd961b01cd692e3bca122f44a64"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "scene_id": "scene_07_01",
+    "command_id": "book11-ch07-scene01-20261210",
+    "source_file": "book11-ch07-scene_07_01-expression-source.md",
+    "source_sha256": "2be1d52021721c4b9fc219e2cc590dda74c06e6504e9c391ad287f7aec9b24f5",
+    "excerpt_sha256": "2be1d52021721c4b9fc219e2cc590dda74c06e6504e9c391ad287f7aec9b24f5",
+    "accepted_scene_sha256": "sha256:5d151a7fa0c35bc2dc181cd37661d4123c303a5d4a5f2302d06a808124a20854",
+    "bytes": 6962,
+    "matches_handoff": true
+  },
+  {
+    "scene_id": "scene_07_02",
+    "command_id": "book11-ch07-scene02-20261210",
+    "source_file": "book11-ch07-scene_07_02-expression-source.md",
+    "source_sha256": "623419f089fb71735ce2a6ed433928df2ebabc9121d8466a37cb79908d4fd2f8",
+    "excerpt_sha256": "623419f089fb71735ce2a6ed433928df2ebabc9121d8466a37cb79908d4fd2f8",
+    "accepted_scene_sha256": "sha256:1d728fd79e60fe57fe22c9ef66ab98a52be07fb25a77a8d9eebf99cd68636fb0",
+    "bytes": 5960,
+    "matches_handoff": true
+  },
+  {
+    "scene_id": "scene_07_03",
+    "command_id": "book11-ch07-scene03-20261210",
+    "source_file": "book11-ch07-scene_07_03-expression-source.md",
+    "source_sha256": "1879c2fab88088400cab3b46c034f21fd3685e7617bda9682b2971d0ab6ea15e",
+    "excerpt_sha256": "1879c2fab88088400cab3b46c034f21fd3685e7617bda9682b2971d0ab6ea15e",
+    "accepted_scene_sha256": "sha256:d0480f2a79338f50d20e40ef7f6a663436df511a690cca85c6a9bcd45d53eb8a",
+    "bytes": 6644,
+    "matches_handoff": true
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "command_id": "book11-chapter08-revision-weather-map-20261210",
+  "chapter_index": 8,
+  "candidate_id": "chapter-08-book11-chapter08-revision-weather-map-20261210",
+  "source_fingerprint": "eb366df6d0563e1eacaa943c48fc47013cc14473480ec06964e00b91950908b0",
+  "request_id": "chapter-08-book11-chapter08-revision-weather-map-20261210:e3f4da1a9c0ae3a9",
+  "request_sha256": "e3f4da1a9c0ae3a9286fae4686a060a1c3b9a980bc44835f31f49e6828962701",
+  "artistic_goal": "Align the coda with the accepted Story Identity by making Nessa?s drawing an informal weather map based only on her one previously shared public observation. Keep it a memory rather than a record or new clue. Preserve the single tea, her freedom to choose what to share, and her private career intent.",
+  "draft_version": 3,
+  "candidate_sha256": "56f99dc6e62a3eab508aeb846a0296a5f061b8dd43731d43e595ed0d1ff3379a",
+  "response_sha256": "40b44b008f51964b70470cbacb546fbfe536003b7f8a3a73c4da07cfe74a5c39",
+  "response_file": "book11-chapter08-revision-weather-map-20261210.response.json",
+  "provider": "host-agent/native-development/GPT-6",
+  "elapsed_seconds": null
+}

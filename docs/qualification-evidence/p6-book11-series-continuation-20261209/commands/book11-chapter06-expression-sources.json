@@ -1,0 +1,18 @@
+[
+  {
+    "scene_id": "scene_06_01",
+    "source_file": "book11-ch06-scene_06_01-expression-source.md",
+    "source_sha256": "ee255ec5a728d90449c4c21ce9a222ad1d8e77f61b119b104b8d28163d501310",
+    "bytes": 5714,
+    "accepted_scene_sha256": "sha256:4d2d897f02c4bf8723c433ea89b0ae061a3551ae846e74ec337ad109ec3d5df7",
+    "excerpt_sha256": "ee255ec5a728d90449c4c21ce9a222ad1d8e77f61b119b104b8d28163d501310"
+  },
+  {
+    "scene_id": "scene_06_02",
+    "source_file": "book11-ch06-scene_06_02-expression-source.md",
+    "source_sha256": "d44ec044c58ba60021b3c3d7c31758203bb28287b8478b5c3c7be433b7e9ae4b",
+    "bytes": 14660,
+    "accepted_scene_sha256": "sha256:b83f4aa100ac8e1f610d90c8be297a6b348ce1646831138300dee9bc4ce9c344",
+    "excerpt_sha256": "d44ec044c58ba60021b3c3d7c31758203bb28287b8478b5c3c7be433b7e9ae4b"
+  }
+]

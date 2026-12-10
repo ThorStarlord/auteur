@@ -58,7 +58,7 @@ def test_plan_alignment_does_not_infer_scene_count_from_unheaded_prose(tmp_path:
     assert review.plan_alignment == {
         "status": "unobservable",
         "planned_scene_count": 2,
-        "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred.",
+        "reason": "The prose has no explicit Scene headings or recognized scene breaks, so its scene count cannot be inferred.",
     }
 
 
@@ -70,6 +70,25 @@ def test_plan_alignment_counts_explicit_scene_headings(tmp_path: Path) -> None:
     )
     (chapter / "draft_v1.md").write_text(
         "## Scene 1\nMara checked the copied mark.\n\n## Scene 2\nShe recorded the uncertainty.\n",
+        encoding="utf-8",
+    )
+
+    review = project_draft_review(tmp_path, 2)
+
+    assert review.plan_alignment["status"] == "observed"
+    assert review.plan_alignment["planned_scene_count"] == 2
+    assert review.plan_alignment["observed_scene_count"] == 2
+    assert review.plan_alignment["scene_count_matches"] is True
+
+
+def test_plan_alignment_counts_markdown_scene_breaks(tmp_path: Path) -> None:
+    chapter = _chapter(tmp_path, 2)
+    (chapter / "outline.yaml").write_text(
+        "scope: chapter\nscenes:\n  - scene_id: scene_02_01\n  - scene_id: scene_02_02\n",
+        encoding="utf-8",
+    )
+    (chapter / "draft_v1.md").write_text(
+        "Mara checked the copied mark.\n\n* * *\n\nShe recorded the uncertainty.\n",
         encoding="utf-8",
     )
 

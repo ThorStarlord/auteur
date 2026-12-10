@@ -1,0 +1,22 @@
+[
+  {
+    "scene_id": "scene_06_01",
+    "candidate_sha256": "5cb5d1ab6ecca65851fae7dd4d5e5ad517132010c1bdc84d868289eeeff9cec4",
+    "is_valid": false,
+    "violations": [
+      "KnowledgeViolation(scene_id='scene_06_01', violation_type=<KnowledgeViolationType.KNOWLEDGE_GAP: 'knowledge_gap'>, character_id='inez_vale', fact_what='The existing map now includes the Chapter 5 fixed-view observation with its attention and sequence limits.', message='Outcome records knowledge_added but exit_state does not contain the exact fact.', suggestion='Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added.')",
+      "KnowledgeViolation(scene_id='scene_06_01', violation_type=<KnowledgeViolationType.KNOWLEDGE_GAP: 'knowledge_gap'>, character_id='inez_vale', fact_what=\"Nessa's single earlier observation remains an independent, bounded source rather than confirmation of a cause.\", message='Outcome records knowledge_added but exit_state does not contain the exact fact.', suggestion='Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added.')"
+    ],
+    "warnings": []
+  },
+  {
+    "scene_id": "scene_06_02",
+    "candidate_sha256": "4cdba6fce44fc2d44446646527e2ea701a4f960de7e305f81bb5ab84306654de",
+    "is_valid": false,
+    "violations": [
+      "KnowledgeViolation(scene_id='scene_06_02', violation_type=<KnowledgeViolationType.KNOWLEDGE_GAP: 'knowledge_gap'>, character_id='inez_vale', fact_what='The notes do not establish whether local airflow, a changing gust, ribbon height or attachment, attention, or vane response explains the difference.', message='Outcome records knowledge_added but exit_state does not contain the exact fact.', suggestion='Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added.')",
+      "KnowledgeViolation(scene_id='scene_06_02', violation_type=<KnowledgeViolationType.KNOWLEDGE_GAP: 'knowledge_gap'>, character_id='inez_vale', fact_what='The accepted observations differ by place and recorded interval, but do not share a proven common instant.', message='Outcome records knowledge_added but exit_state does not contain the exact fact.', suggestion='Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added.')"
+    ],
+    "warnings": []
+  }
+]

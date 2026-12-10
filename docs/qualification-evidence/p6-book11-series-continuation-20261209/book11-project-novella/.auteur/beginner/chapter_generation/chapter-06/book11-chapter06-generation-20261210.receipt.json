@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "command_id": "book11-chapter06-generation-20261210",
+  "chapter_index": 6,
+  "candidate_id": "chapter-06-book11-chapter06-generation-20261210",
+  "source_fingerprint": "f8a8bb4444f44cdbffa7d775b59e9c7fdae59b93ae5e8fcb7c865cb11e4d8be9",
+  "request_id": "chapter-06-book11-chapter06-generation-20261210:d54e7dc85056ace8",
+  "request_sha256": "d54e7dc85056ace86bc2c7d406991a7a89b00769e7e9f3bc0a2b4e5316ea2579",
+  "draft_version": 1,
+  "candidate_sha256": "a2c3c72b41da2f84f63ffd1180fd2a8eb2b995e1c9548e66ebe13e978ae8b513",
+  "response_sha256": "0ee6c28f6e809ce81c474c1c245566508a320f6e745a15d52fccea10284ed3fb",
+  "response_file": "book11-chapter06-generation-20261210.response.json",
+  "provider": "host-agent/Codex/GPT-6",
+  "elapsed_seconds": null
+}

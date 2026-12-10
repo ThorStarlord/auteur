@@ -1,0 +1,109 @@
+id: scene_07_01
+chapter_id: chapter_07
+status: ready
+narrative_position: 1
+story_time: Chapter 7, morning, adjoining public walkway
+temporal_relation: null
+pov_character_id: inez_vale
+participants:
+- inez_vale
+goal:
+  actor_id: inez_vale
+  objective: Compare the same held strip at one height on the open walkway and beside
+    the parapet lee.
+  rationale: The accepted map leaves the physical difference between those positions
+    unresolved.
+opposition:
+  source_id: environment
+  pressure: A strengthening gust moves the strip and threatens to lift the open notebook,
+    while Inez cannot watch every object at once.
+  rationale: The changing air and her moving attention limit any claim of simultaneity.
+turn:
+  type: discovery
+  event: The strip points west at the open position and curls inward as Inez reaches
+    the parapet lee.
+  impact: The edge produces a distinct local movement, but the first pass remains
+    incomplete.
+decision:
+  actor_id: inez_vale
+  choice: Keep the strip at the same height, record order rather than exact time,
+    and stop after a bounded pass.
+  rationale: Changing only location gives the clearest comparison available from public
+    ground.
+outcome:
+  result: partial
+  knowledge_added:
+  - At the open walkway the hand-held strip points west like the visible vane, while
+    beside the parapet's public lee it curls inward.
+  - A gust lifted the notebook map during the first edge observation, so that movement
+    does not supply an exact simultaneous comparison.
+  knowledge_questioned: []
+  emotional_shifts:
+    inez_vale: methodical caution becomes urgent concentration
+  consequences:
+  - The map now marks the open position and the parapet lee separately.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: Inez's accepted map keeps the earlier observations tied to distinct places
+      and recorded order, without claiming exact simultaneity.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The weather vane is visible from the adjoining public walkway above the
+      roofline.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The fixed courtyard ribbon is visible through the shared gate from the public
+      walkway.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: methodical caution
+      intensity: moderate
+      rationale: Inez is preparing one final bounded comparison.
+exit_state:
+  knowledge:
+  - what: Inez's accepted map keeps the earlier observations tied to distinct places
+      and recorded order, without claiming exact simultaneity.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The weather vane is visible from the adjoining public walkway above the
+      roofline.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The fixed courtyard ribbon is visible through the shared gate from the public
+      walkway.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: At the open walkway the hand-held strip points west like the visible vane,
+      while beside the parapet's public lee it curls inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A gust lifted the notebook map during the first edge observation, so that
+      movement does not supply an exact simultaneous comparison.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: urgent concentration
+      intensity: moderate
+      rationale: The first edge movement is visible, but its sequence and timing remain
+        limited.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The accepted passage includes the scene break as manuscript formatting; the
+  Scene source remains an exact contiguous span.
+tags:
+- airflow
+- public-ground
+- bounded-observation

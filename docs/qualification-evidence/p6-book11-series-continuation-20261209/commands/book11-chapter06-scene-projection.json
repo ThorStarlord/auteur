@@ -1,0 +1,74 @@
+{
+  "chapter_index": 6,
+  "chapter_accepted": true,
+  "outline_sha256": "sha256:3eec314ad805f91cf81133803897de5cc6d556325117c1e6a337b5f1a439e528",
+  "chapter_sha256": "a2c3c72b41da2f84f63ffd1180fd2a8eb2b995e1c9548e66ebe13e978ae8b513",
+  "scenes": [
+    {
+      "scene_id": "scene_06_01",
+      "source_scene_id": "sort-observations-by-place",
+      "projection_scene_id": "sort-observations-by-place",
+      "plan": {
+        "scene_id": "sort-observations-by-place",
+        "pov_character": "Inez Vale",
+        "location": "adjoining public walkway by the shared courtyard gate",
+        "summary": "Inez opens her existing notebook at the public walkway and gathers the accepted notes from her earlier comparisons, including Nessa's one freely shared observation. She marks where each observation was made and records whether its order was actually witnessed, without arranging another test or asking Nessa to observe again.",
+        "key_events": [
+          "Inez uses her existing notebook and the accepted Chapter 2-5 records; she introduces no new measuring equipment or source of evidence.",
+          "She marks the courtyard threshold, adjoining walkway, and fixed-view vantage separately rather than combining them into one reading.",
+          "She includes Nessa's single earlier observation only for the limited movement order Nessa chose to share; she does not treat it as a simultaneous measurement or continuing offer."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Inez Vale",
+            "field": "investigative method",
+            "before": "She has compared individual observations while keeping each result's limits visible.",
+            "after": "She organizes the accepted observations by location and recorded order before drawing a broader conclusion."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 5,
+        "emotional_tone": "careful concentration"
+      },
+      "status": "draft",
+      "scene_status": "draft",
+      "health": "valid",
+      "freshness": "unknown",
+      "candidate": null
+    },
+    {
+      "scene_id": "scene_06_02",
+      "source_scene_id": "keep-the-cause-open",
+      "projection_scene_id": "keep-the-cause-open",
+      "plan": {
+        "scene_id": "keep-the-cause-open",
+        "pov_character": "Inez Vale",
+        "location": "adjoining public walkway",
+        "summary": "Inez sketches separate arrows for the courtyard ribbon, her hand-held ribbon, and the visible vane, then notices that the records cannot be collapsed into one simultaneous direction. The map supports a difference among places and intervals, but leaves local airflow, gust timing, attention, and instrument response as unresolved explanations.",
+        "key_events": [
+          "Inez places the fixed courtyard ribbon, hand-held ribbon, visible vane, and parapet edge on the same simple hand-drawn map without claiming they were observed at the same instant.",
+          "She distinguishes what the accepted notes show from what they cannot establish about cause, timing, or vane response.",
+          "She keeps the parapet as a possible spatial factor, not a proven cause, and does not label the vane faulty or moved.",
+          "She decides that the assembled record still does not justify an inspection request, resident inference, or another observer's involvement."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Inez Vale",
+            "field": "interpretation of the discrepancy",
+            "before": "The fixed view strengthened the location question but left timing, attention, and instrument response unresolved.",
+            "after": "The accepted observations can be described by place and sequence, but their limits still prevent a causal conclusion."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 6,
+        "emotional_tone": "unresolved but steadier"
+      },
+      "status": "draft",
+      "scene_status": "draft",
+      "health": "valid",
+      "freshness": "unknown",
+      "candidate": null
+    }
+  ],
+  "author_acceptance_required": true
+}

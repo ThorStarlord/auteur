@@ -1,0 +1,132 @@
+id: scene_07_02
+chapter_id: chapter_07
+status: ready
+narrative_position: 2
+story_time: Chapter 7, same morning, one continuing breeze
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_07_01
+pov_character_id: inez_vale
+participants:
+- inez_vale
+goal:
+  actor_id: inez_vale
+  objective: Check whether the inward turn at the parapet repeats during the next
+    brief pulse.
+  rationale: A repeated spatial pattern would distinguish a local airflow change from
+    one accidental movement of cloth.
+opposition:
+  source_id: environment
+  pressure: The broad breeze continues while the parapet edge redirects the local
+    movement and Inez must change her gaze between points.
+  rationale: The observation still records a sequence, not a synchronized measurement.
+turn:
+  type: revelation
+  event: A second brief pulse repeats the curl at the parapet while the open-side
+    strip and visible vane remain west.
+  impact: The repeated pattern makes a local physical explanation more consistent
+    than a vane fault.
+decision:
+  actor_id: inez_vale
+  choice: Make one repeat at the same height and then stop without extending the observation
+    into a series.
+  rationale: The comparison has a clear stopping point and does not require another
+    observer.
+outcome:
+  result: partial
+  knowledge_added:
+  - A second brief pulse repeats the hand-held strip's inward curl at the parapet's
+    public lee while it points west at the open position.
+  - The fixed courtyard ribbon turns inward after the local curl, but the sequence
+    remains approximate.
+  knowledge_questioned: []
+  emotional_shifts:
+    inez_vale: urgent concentration becomes recognition
+  consequences:
+  - The map can now connect the open breeze, parapet edge, and courtyard response
+    without merging their times.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: Inez's accepted map keeps the earlier observations tied to distinct places
+      and recorded order, without claiming exact simultaneity.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The weather vane is visible from the adjoining public walkway above the
+      roofline.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The fixed courtyard ribbon is visible through the shared gate from the public
+      walkway.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: At the open walkway the hand-held strip points west like the visible vane,
+      while beside the parapet's public lee it curls inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A gust lifted the notebook map during the first edge observation, so that
+      movement does not supply an exact simultaneous comparison.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: urgent concentration
+      intensity: moderate
+      rationale: Inez has a first location-bound observation and its stated timing
+        limit.
+exit_state:
+  knowledge:
+  - what: Inez's accepted map keeps the earlier observations tied to distinct places
+      and recorded order, without claiming exact simultaneity.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The weather vane is visible from the adjoining public walkway above the
+      roofline.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The fixed courtyard ribbon is visible through the shared gate from the public
+      walkway.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: At the open walkway the hand-held strip points west like the visible vane,
+      while beside the parapet's public lee it curls inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A gust lifted the notebook map during the first edge observation, so that
+      movement does not supply an exact simultaneous comparison.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A second brief pulse repeats the hand-held strip's inward curl at the parapet's
+      public lee while it points west at the open position.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The fixed courtyard ribbon turns inward after the local curl, but the sequence
+      remains approximate.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: recognition
+      intensity: moderate
+      rationale: The local turn repeats, although exact simultaneity remains unmeasured.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: Two short pulses establish a repeatable local pattern without claiming a shared
+  instant.
+tags:
+- airflow
+- repeat-pattern
+- public-ground

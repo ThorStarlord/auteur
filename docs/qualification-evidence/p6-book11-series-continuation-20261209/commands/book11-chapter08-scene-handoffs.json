@@ -1,0 +1,22 @@
+[
+  {
+    "chapter_index": 8,
+    "scene_id": "scene_08_01",
+    "command_id": "book11-chapter08-scene_08_01-realization-prepare-20261210",
+    "request_id": "scene_08_01-book11-chapter08-scene_08_01-realization-prepare-20261210:f4e11c3f98c76e63",
+    "request_sha256": "f4e11c3f98c76e632ae2176d1a7e8ecff208bb0e0a1164c0ebea9326af79193c",
+    "request_path": ".auteur/beginner/scene_realization/chapter-08/scene_08_01/book11-chapter08-scene_08_01-realization-prepare-20261210.request.json",
+    "response_path": ".auteur/beginner/scene_realization/chapter-08/scene_08_01/book11-chapter08-scene_08_01-realization-prepare-20261210.response.json",
+    "agent_message": "Develop a reviewable Layer 3 Scene Realization for scene_08_01 from the exact request at .auteur/beginner/scene_realization/chapter-08/scene_08_01/book11-chapter08-scene_08_01-realization-prepare-20261210.request.json. Return one HostAgentResponse bound to the request id and SHA. Do not accept the Scene; Auteur will show the candidate for author review."
+  },
+  {
+    "chapter_index": 8,
+    "scene_id": "scene_08_02",
+    "command_id": "book11-chapter08-scene_08_02-realization-prepare-20261210",
+    "request_id": "scene_08_02-book11-chapter08-scene_08_02-realization-prepare-20261210:b6443e1f1323b1e7",
+    "request_sha256": "b6443e1f1323b1e720dc0cc5d6ea14430dcb04e97ca3b26b19e2991b35e4605f",
+    "request_path": ".auteur/beginner/scene_realization/chapter-08/scene_08_02/book11-chapter08-scene_08_02-realization-prepare-20261210.request.json",
+    "response_path": ".auteur/beginner/scene_realization/chapter-08/scene_08_02/book11-chapter08-scene_08_02-realization-prepare-20261210.response.json",
+    "agent_message": "Develop a reviewable Layer 3 Scene Realization for scene_08_02 from the exact request at .auteur/beginner/scene_realization/chapter-08/scene_08_02/book11-chapter08-scene_08_02-realization-prepare-20261210.request.json. Return one HostAgentResponse bound to the request id and SHA. Do not accept the Scene; Auteur will show the candidate for author review."
+  }
+]

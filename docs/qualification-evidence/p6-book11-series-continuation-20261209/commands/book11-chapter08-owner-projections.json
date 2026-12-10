@@ -1,0 +1,51 @@
+{
+  "chapter_index": 8,
+  "projection": {
+    "chapter_index": 8,
+    "chapter_outline_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\08\\outline.yaml",
+    "scene_paths": [
+      "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\08\\scenes\\leave-the-question-bounded.yaml",
+      "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\08\\scenes\\compare-maps-once.yaml"
+    ],
+    "scene_id_map": {
+      "leave-the-question-bounded": "scene_08_01",
+      "compare-maps-once": "scene_08_02"
+    },
+    "continuation_fingerprint": "ff8e82666745c84a093b00ac8987d2aac253859465a2d04c93f42627ab207062"
+  },
+  "accepted_chapter_outcome": {
+    "accepted_expression": "final.md",
+    "chapter_index": 8,
+    "events": [
+      {
+        "chapter_index": 8,
+        "summary": "After the bounded comparison explains how the parapet can turn the local air, Inez records what the observation resolves and what it cannot establish. She offers Nessa one tea to compare their hand-drawn maps; Nessa accepts, and they part as peers without a future appointment or new obligation.",
+        "deltas": {
+          "manually_accepted": true
+        },
+        "accepted_content_sha256": "sha256:07139c033fe3592cb3d6a71641d941081f3e8aef5f6fe9a3ffb1583ca01a1b97"
+      }
+    ],
+    "realization_delta": "review_required",
+    "source_refs": [
+      "chapters/08/final.md"
+    ]
+  },
+  "review": {
+    "production_status": "accepted",
+    "accepted": true,
+    "review_available": false,
+    "review_error": "review artifact missing for draft_v2",
+    "blocking_findings": [],
+    "warnings": [],
+    "plan_alignment": {
+      "status": "unobservable",
+      "planned_scene_count": 2,
+      "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+    },
+    "stale": false,
+    "review_stale": false,
+    "creative_discoveries": []
+  },
+  "book_progress": "current_chapter=8 current_chapter_state='Kept' recent_changes=(StoryNotice(summary='After the bounded comparison explains how the parapet can turn the local air, Inez records what the observation resolves and what it cannot establish. She offers Nessa one tea to compare their hand-drawn maps; Nessa accepts, and they part as peers without a future appointment or new obligation.', source_ref='bible.json#/events/7', state='Kept', chapter_index=8, blocking=False), StoryNotice(summary=\"Inez uses one bounded comparison from shared public ground to distinguish the open breeze from air curling along the neighboring parapet. The same local turn accounts for the courtyard ribbon's contrary reading while the visible vane remains aligned with the broader breeze; she records a physical explanation without labeling the vane faulty or assigning responsibility to a resident.\", source_ref='bible.json#/events/6', state='Kept', chapter_index=7, blocking=False), StoryNotice(summary='Inez lays the accepted observations beside one another on a hand-drawn map, including the earlier single public observation Nessa chose to share. Sorting the notes by place and recorded order makes the difference easier to describe, but does not make them simultaneous or establish why the vane and courtyard ribbon differ; Inez keeps the physical cause unresolved.', source_ref='bible.json#/events/5', state='Kept', chapter_index=6, blocking=False), StoryNotice(summary='Inez carries out one fixed-view comparison from the adjoining public walkway, keeping the courtyard ribbon, hand-held ribbon, and visible vane within sight during a single gust. The repeated difference makes location more consequential but leaves timing, attention, and instrument response unresolved, so she records a stronger question rather than a cause.', source_ref='bible.json#/events/4', state='Kept', chapter_index=5, blocking=False), StoryNotice(summary='Inez moves from comparing the instruments to testing whether the visible neighboring parapet marks a meaningful change in the air. A single ground-level comparison near that edge strengthens the location question but leaves timing unresolved, forcing her to choose between a convenient diagnosis and one final bounded inquiry.', source_ref='bible.json#/events/3', state='Kept', chapter_index=4, blocking=False)) pending_updates=() needs_attention=() accepted_chapter_refs=('chapters/01/final.md', 'chapters/02/final.md', 'chapters/03/final.md', 'chapters/04/final.md', 'chapters/05/final.md', 'chapters/06/final.md', 'chapters/07/final.md', 'chapters/08/final.md') next_story_action='Review your Book' next_action_chapter=None orientation_reason='Every planned Chapter has a kept version and no newer working draft.' planned_chapters=8 discovered_chapters=8 accepted_chapters=8 book_expression='missing' reconciliation_status='not_started' publication_ready=False publication_blocker=\"No accepted Book Expression found at H:\\\\GithubRepositories\\\\auteur\\\\.worktrees\\\\series-book7-20261206\\\\docs\\\\qualification-evidence\\\\p6-book11-series-continuation-20261209\\\\book11-project-novella\\\\book\\\\expression\\\\accepted.yaml. Use 'auteur book accept' first.\" next_command='auteur expression compose-book --project H:\\\\GithubRepositories\\\\auteur\\\\.worktrees\\\\series-book7-20261206\\\\docs\\\\qualification-evidence\\\\p6-book11-series-continuation-20261209\\\\book11-project-novella --chapter chapter_01 --chapter chapter_02 --title \"My Novel\"' publish_commands=() authority_status='DERIVED / NOT CANON'"
+}

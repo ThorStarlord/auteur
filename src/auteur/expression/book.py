@@ -196,5 +196,5 @@ class BookExpressionStore:
         )
         text = re.sub(r"\n{3,}", "\n\n", text)
         text = text.rstrip() + "\n"
-        output.write_text(text, encoding="utf-8")
+        output.write_bytes(text.encode("utf-8"))
         return output

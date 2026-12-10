@@ -218,16 +218,24 @@ def _plan_alignment(chapter_dir: Path, draft: Path | None) -> dict[str, Any]:
             "planned_scene_count": planned_scene_count,
             "reason": "Chapter prose is not available to compare.",
         }
+    lines = draft.read_text(encoding="utf-8").splitlines()
     observed = sum(
-        1
-        for line in draft.read_text(encoding="utf-8").splitlines()
-        if re.match(r"^\s*#{0,3}\s*scene\b", line, re.I)
+        1 for line in lines if re.match(r"^\s*#{0,3}\s*scene\b", line, re.I)
     )
+    if observed == 0:
+        scene_breaks = sum(
+            1 for line in lines if re.fullmatch(r"\s*\*\s+\*\s+\*\s*", line)
+        )
+        if scene_breaks:
+            observed = scene_breaks + 1
     if observed == 0 and planned_scene_count:
         return {
             "status": "unobservable",
             "planned_scene_count": planned_scene_count,
-            "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred.",
+            "reason": (
+                "The prose has no explicit Scene headings or recognized scene breaks, "
+                "so its scene count cannot be inferred."
+            ),
         }
     return {
         "status": "observed",

@@ -1,0 +1,144 @@
+{
+  "workspace_id": "book11-chapter07-realization",
+  "chapter_accepted": true,
+  "projection": {
+    "chapter_index": 7,
+    "chapter_accepted": true,
+    "outline_sha256": "sha256:565ee96ba2b2bae8199ab209a5ef025f7528aa3831e22d088c6ad5e0508e4d38",
+    "chapter_sha256": "5a96ba503e27b2f41788b7fa19a64b9909090f0054ec7e8439a6e4ca72644624",
+    "scenes": [
+      {
+        "scene_id": "scene_07_01",
+        "source_scene_id": "hold-the-open-view",
+        "projection_scene_id": "hold-the-open-view",
+        "plan": {
+          "scene_id": "hold-the-open-view",
+          "pov_character": "Inez Vale",
+          "location": "adjoining public walkway beside the neighboring parapet",
+          "summary": "Inez brings her existing map and temporary strip to the public edge, keeping her observation within the walkway and courtyard. A strengthening gust lifts the map corner as she selects one final comparison at the same height, with the visible vane and courtyard ribbon as references.",
+          "key_events": [
+            "Inez uses only her existing notebook map, temporary hand-held ribbon, visible vane, and fixed courtyard ribbon.",
+            "She compares the same strip at the open side and beside the parapet's public-ground-level lee, holding its height and grip constant.",
+            "A gust catches the notebook; Inez steadies the page without stepping toward the roof or maintenance area.",
+            "She records only the order in which the visible motions occur, not an exact shared instant."
+          ],
+          "character_state_changes": [
+            {
+              "character": "Inez Vale",
+              "field": "inquiry method",
+              "before": "The map keeps earlier places and sequences separate, but the physical explanation remains unresolved.",
+              "after": "She isolates the parapet edge as the remaining spatial condition to compare while keeping the observation bounded."
+            }
+          ],
+          "arc_advancements": [],
+          "estimated_tension": 8,
+          "emotional_tone": "urgent concentration"
+        },
+        "status": "draft",
+        "scene_status": "draft",
+        "health": "valid",
+        "freshness": "unknown",
+        "candidate": null
+      },
+      {
+        "scene_id": "scene_07_02",
+        "source_scene_id": "follow-the-local-turn",
+        "projection_scene_id": "follow-the-local-turn",
+        "plan": {
+          "scene_id": "follow-the-local-turn",
+          "pov_character": "Inez Vale",
+          "location": "public walkway along the parapet and shared courtyard gate",
+          "summary": "During one sustained prevailing breeze, the hand-held strip follows the visible vane at the open position, then curls back in the parapet's lee; the fixed courtyard ribbon shows the same inward turn. A second brief pulse repeats the spatial pattern before the gust weakens.",
+          "key_events": [
+            "Inez watches the same hand-held strip at the same height as she moves only between the open walkway and the parapet's public lee.",
+            "The strip stays aligned with the vane on the open side and turns back near the parapet while the courtyard ribbon responds inward.",
+            "A second brief pulse repeats the turn at the parapet edge without making the timed observations simultaneous.",
+            "Inez compares the visible pattern with the accepted map and keeps the vane in view from ground level."
+          ],
+          "character_state_changes": [
+            {
+              "character": "Inez Vale",
+              "field": "physical explanation",
+              "before": "A vane fault, courtyard sheltering, and a parapet effect remain competing explanations.",
+              "after": "A localized airflow eddy at the parapet best explains the repeated difference between the open side and courtyard."
+            }
+          ],
+          "arc_advancements": [],
+          "estimated_tension": 9,
+          "emotional_tone": "recognition under pressure"
+        },
+        "status": "draft",
+        "scene_status": "draft",
+        "health": "valid",
+        "freshness": "unknown",
+        "candidate": null
+      },
+      {
+        "scene_id": "scene_07_03",
+        "source_scene_id": "record-the-boundary",
+        "projection_scene_id": "record-the-boundary",
+        "plan": {
+          "scene_id": "record-the-boundary",
+          "pov_character": "Inez Vale",
+          "location": "adjoining public walkway by the shared courtyard gate",
+          "summary": "Inez marks the repeated turn on her existing map and names the parapet's local eddy as the explanation supported by the visible comparison. She closes the inquiry without requesting a vane repair, entering restricted space, or making any claim about a resident.",
+          "key_events": [
+            "Inez marks the open-side direction, the local turn beside the parapet, and the courtyard ribbon's inward response as distinct positions.",
+            "She records the parapet's local eddy as the physical explanation, while keeping the sequence limits visible.",
+            "She rejects the unsupported alternatives of a faulty or moved vane and makes no repair request.",
+            "Inez closes the notebook and leaves the vane, residents, and Nessa's private choices outside the conclusion."
+          ],
+          "character_state_changes": [
+            {
+              "character": "Inez Vale",
+              "field": "judgment",
+              "before": "She has preserved the discrepancy without a supported physical explanation.",
+              "after": "She accepts the location-based airflow explanation and refuses to convert uncertainty into blame."
+            }
+          ],
+          "arc_advancements": [],
+          "estimated_tension": 9,
+          "emotional_tone": "recognition with restraint"
+        },
+        "status": "draft",
+        "scene_status": "draft",
+        "health": "valid",
+        "freshness": "unknown",
+        "candidate": null
+      }
+    ],
+    "author_acceptance_required": true
+  },
+  "scene_handoffs": [
+    {
+      "position": 1,
+      "scene_id": "scene_07_01",
+      "command_id": "book11-ch07-scene01-20261210",
+      "request_id": "scene_07_01-book11-ch07-scene01-20261210:637a9271efadda8a",
+      "request_sha256": "637a9271efadda8a4d4adfbfe16de0baf2c1051f8e76adb8a82a325936378d2e",
+      "excerpt_sha256": "2be1d52021721c4b9fc219e2cc590dda74c06e6504e9c391ad287f7aec9b24f5",
+      "excerpt_chars": 6962,
+      "request_path": ".auteur/beginner/scene_realization/chapter-07/scene_07_01/book11-ch07-scene01-20261210.request.json"
+    },
+    {
+      "position": 2,
+      "scene_id": "scene_07_02",
+      "command_id": "book11-ch07-scene02-20261210",
+      "request_id": "scene_07_02-book11-ch07-scene02-20261210:b9108fb41f9b82a8",
+      "request_sha256": "b9108fb41f9b82a8c44e8073aa834b0f35be9bf0e5406e271f6f2f5aa6889c6f",
+      "excerpt_sha256": "623419f089fb71735ce2a6ed433928df2ebabc9121d8466a37cb79908d4fd2f8",
+      "excerpt_chars": 5960,
+      "request_path": ".auteur/beginner/scene_realization/chapter-07/scene_07_02/book11-ch07-scene02-20261210.request.json"
+    },
+    {
+      "position": 3,
+      "scene_id": "scene_07_03",
+      "command_id": "book11-ch07-scene03-20261210",
+      "request_id": "scene_07_03-book11-ch07-scene03-20261210:6c20acbff75ddc1d",
+      "request_sha256": "6c20acbff75ddc1d5fd86c1903795ca4155d5bcc8680e5333a4b4c5587862f6c",
+      "excerpt_sha256": "1879c2fab88088400cab3b46c034f21fd3685e7617bda9682b2971d0ab6ea15e",
+      "excerpt_chars": 6644,
+      "request_path": ".auteur/beginner/scene_realization/chapter-07/scene_07_03/book11-ch07-scene03-20261210.request.json"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "chapter_index": 8,
+    "scene_id": "scene_08_01",
+    "accepted": true,
+    "replayed": false,
+    "revision": 1,
+    "content_hash": "sha256:679f61ff8da44b34164f9e5ab75a673415bc44c5cb922e69cad2adc4ab5d95f1",
+    "health": "valid",
+    "freshness": "fresh"
+  },
+  {
+    "chapter_index": 8,
+    "scene_id": "scene_08_02",
+    "accepted": true,
+    "replayed": false,
+    "revision": 1,
+    "content_hash": "sha256:243c053b277491b0aba0e6c8b31cf73cfc25ecbc4fa6b5006102ffb6bd8be68a",
+    "health": "valid",
+    "freshness": "fresh"
+  }
+]

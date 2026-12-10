@@ -1,0 +1,96 @@
+id: scene_08_01
+chapter_id: chapter_08
+status: ready
+narrative_position: 1
+story_time: From the day after Chapter 7 through a later late-afternoon courtyard
+  invitation, about a week afterward.
+temporal_relation: null
+pov_character_id: inez_vale
+participants:
+- inez_vale
+- nessa_flores
+goal:
+  actor_id: inez_vale
+  objective: Keep the airflow explanation and its limits in her own map, then offer
+    Nessa one peer meeting over tea.
+  rationale: Inez wants to close the question without turning her curiosity or Nessa?s
+    contribution into an ongoing duty.
+opposition:
+  source_id: epistemic_uncertainty
+  pressure: The comparison explains the different locations but not every detail of
+    the air; Nessa?s earlier contribution must remain bounded.
+  rationale: A satisfying conclusion could become too broad if Inez drops the observation
+    limits.
+turn:
+  type: decision
+  event: Inez leaves the explanation tied to the observed parapet turn, then makes
+    one invitation that Nessa freely accepts.
+  impact: The physical question closes within its evidence while the neighbors begin
+    one chosen exchange.
+decision:
+  actor_id: inez_vale
+  choice: Keep the map and its limits, and invite Nessa once to compare their maps
+    over tea.
+  rationale: Inez chooses a peer conversation without assigning Nessa a role or asking
+    about private intentions.
+outcome:
+  result: success
+  knowledge_added:
+  - Nessa accepts one invitation from Inez to compare their hand-drawn weather maps
+    over tea.
+  knowledge_questioned: []
+  emotional_shifts:
+    inez_vale: settled restraint opens into quiet curiosity
+  consequences:
+  - The local airflow explanation remains bounded by the comparison.
+  - One tea invitation is accepted without creating an ongoing arrangement.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The Chapter 7 comparison supports a local airflow turn at the neighboring
+      parapet, within the limits of that comparison.
+    how_known: inferred
+    degree: probable
+    source: inference
+  - what: Nessa once chose to share one public observation about the order in which
+      the ribbons moved.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional:
+    curiosity:
+      state: settled restraint
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The Chapter 7 comparison supports a local airflow turn at the neighboring
+      parapet, within the limits of that comparison.
+    how_known: inferred
+    degree: probable
+    source: inference
+  - what: Nessa once chose to share one public observation about the order in which
+      the ribbons moved.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: Nessa accepts one invitation from Inez to compare their hand-drawn weather
+      maps over tea.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: quiet openness
+      intensity: low
+      rationale: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The accepted prose groups reflection across ordinary days with the later threshold
+  invitation in one visual scene segment. Nessa?s career remains private; her acceptance
+  creates no continuing task.
+tags:
+- coda
+- bounded-conclusion
+- single-invitation

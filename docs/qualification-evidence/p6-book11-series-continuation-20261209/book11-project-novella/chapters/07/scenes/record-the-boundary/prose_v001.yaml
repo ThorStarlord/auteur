@@ -1,0 +1,39 @@
+candidate_id: record-the-boundary:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: record-the-boundary
+  revision: 1
+  content_hash: sha256:d0480f2a79338f50d20e40ef7f6a663436df511a690cca85c6a9bcd45d53eb8a
+  path: chapters\07\scenes\record-the-boundary.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:1879c2fab88088400cab3b46c034f21fd3685e7617bda9682b2971d0ab6ea15e
+generated_at: '2026-12-10T06:35:59.586042+00:00'
+accepted_at: '2026-12-10T06:36:40.447547+00:00'
+accepted_by: delegated-simulated-author-Codex
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

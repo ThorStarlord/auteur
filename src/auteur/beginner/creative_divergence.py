@@ -12,10 +12,11 @@ from typing import Any, Iterable
 
 _NAME_RE = re.compile(r"\b([A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,2})\b")
 _LOCATION_RE = re.compile(
-    r"\b(?:at|in|inside|into|to|from)\s+(?:the\s+)?"
-    r"([a-z][a-z'-]*(?:\s+[a-z][a-z'-]*){0,2})",
+    r"\b(?P<preposition>at|in|inside|into|to|from)\s+(?:the\s+)?"
+    r"(?P<phrase>[a-z][a-z'-]*(?:\s+[a-z][a-z'-]*){0,2})",
     re.IGNORECASE,
 )
+_TO_LOCATION_START_WORDS = {"the", "a", "an", "my", "our", "his", "her", "their", "some"}
 _STOP_LOCATION_WORDS = {
     "and", "but", "who", "that", "which", "where", "when", "while", "with",
     "after", "before", "because", "as", "then", "there", "here", "this", "through",
@@ -39,6 +40,12 @@ _FALSE_NAMES = {
     "Chapter One", "Chapter Two", "Scene One", "Scene Two",
     "Quick Draft", "Story Identity", "Story Structure",
 }
+_TIME_INTRODUCERS = {"at", "by", "during", "in", "last", "next", "on", "this"}
+_TIME_WORDS = {
+    "january", "february", "march", "april", "may", "june", "july", "august",
+    "september", "october", "november", "december", "monday", "tuesday",
+    "wednesday", "thursday", "friday", "saturday", "sunday",
+}
 
 
 def _normalize(value: str) -> str:
@@ -51,6 +58,11 @@ def _names(text: str) -> set[str]:
         value.strip()
         for value in _NAME_RE.findall(body)
         if value.strip() not in _FALSE_NAMES
+        and not (
+            len(value.split()) == 2
+            and value.split()[0].casefold() in _TIME_INTRODUCERS
+            and value.split()[1].casefold() in _TIME_WORDS
+        )
     }
 
 
@@ -62,7 +74,16 @@ def _looks_like_place(phrase: str) -> bool:
 def _location_phrases(text: str) -> set[str]:
     phrases: set[str] = set()
     for match in _LOCATION_RE.finditer(text or ""):
-        words = match.group(1).strip().split()
+        if match.group("preposition").casefold() == "to":
+            after_preposition = match.group(0).split(None, 1)[1]
+            first_word = after_preposition.split(None, 1)[0]
+            if (
+                first_word.casefold() not in _TO_LOCATION_START_WORDS
+                and first_word.casefold() not in _PLACE_HEAD_WORDS
+                and not first_word[:1].isupper()
+            ):
+                continue
+        words = match.group("phrase").strip().split()
         kept: list[str] = []
         for word in words:
             if word.casefold() in _STOP_LOCATION_WORDS:
