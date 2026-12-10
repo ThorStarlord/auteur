@@ -1,0 +1,144 @@
+{
+  "initial_premise": "I want a mystery about two former ferry partners and a wind chart that is no longer complete. I want curiosity and a hopeful turn, but I have not decided why the chart changed or what either person needs from it.",
+  "author_refinement": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.",
+  "initial_recommendation_id": "discovery:38eff39095c42fde",
+  "initial_directions": [
+    {
+      "direction_id": "direction:8cd53bd5fa4cdd7e",
+      "title": "What the chart leaves blank",
+      "summary": "I want a mystery about two former ferry partners and a wind chart that is no longer complete. I want curiosity and a hopeful turn, but I have not decided why the chart changed or what either person needs from it.\n\nPossible focus: The wind chart's gaps can carry a fair question about what former ferry partners may trust and share, without deciding why it changed or what either person privately needs.",
+      "recommended": false,
+      "selected": false,
+      "tradeoffs": [
+        "Chart-first: keeps visible evidence and curiosity central; the former partnership must matter through decisions about what that evidence means."
+      ],
+      "risks": [
+        "If the missing entries offer no observable pattern, this focus may leave the chart's mystery without a fair clue."
+      ],
+      "authority_status": "DERIVED / NOT CANON"
+    },
+    {
+      "direction_id": "direction:d7a05d759ed214e3",
+      "title": "The inward cost",
+      "summary": "I want a mystery about two former ferry partners and a wind chart that is no longer complete. I want curiosity and a hopeful turn, but I have not decided why the chart changed or what either person needs from it.\n\nPossible focus: The real battle is what the protagonist must become to see it through.",
+      "recommended": false,
+      "selected": false,
+      "tradeoffs": [
+        "The protagonist's own fear and self-protection."
+      ],
+      "risks": [
+        "The need to act against the fear of what acting will cost."
+      ],
+      "authority_status": "DERIVED / NOT CANON"
+    }
+  ],
+  "refined_recommendation_id": "discovery:82a2850b982b2368",
+  "supersedes_recommendation_id": "discovery:38eff39095c42fde",
+  "refined_directions": [
+    {
+      "direction_id": "direction:abf4d3e863047a16",
+      "title": "What the chart leaves blank",
+      "summary": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\n\nPossible focus: The wind chart's gaps can carry a fair question about what former ferry partners may trust and share, without deciding why it changed or what either person privately needs.",
+      "recommended": false,
+      "selected": false,
+      "tradeoffs": [
+        "Chart-first: keeps visible evidence and curiosity central; the former partnership must matter through decisions about what that evidence means."
+      ],
+      "risks": [
+        "If the missing entries offer no observable pattern, this focus may leave the chart's mystery without a fair clue."
+      ],
+      "authority_status": "DERIVED / NOT CANON"
+    },
+    {
+      "direction_id": "direction:4f2411891d8f2853",
+      "title": "A choice about what to share",
+      "summary": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\n\nPossible focus: The former ferry partners decide what to trust and share about the incomplete wind chart, leaving its cause and each person's private needs unresolved.",
+      "recommended": false,
+      "selected": false,
+      "tradeoffs": [
+        "Partnership-first: gives trust and sharing immediate weight, with less emphasis on explaining the chart's cause, which remains open."
+      ],
+      "risks": [
+        "Keep the wind chart materially involved in their choice so trust and sharing do not become abstract."
+      ],
+      "authority_status": "DERIVED / NOT CANON"
+    }
+  ],
+  "selected_direction": {
+    "direction_id": "direction:4f2411891d8f2853",
+    "title": "A choice about what to share",
+    "summary": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\n\nPossible focus: The former ferry partners decide what to trust and share about the incomplete wind chart, leaving its cause and each person's private needs unresolved.",
+    "recommended": false,
+    "selected": false,
+    "tradeoffs": [
+      "Partnership-first: gives trust and sharing immediate weight, with less emphasis on explaining the chart's cause, which remains open."
+    ],
+    "risks": [
+      "Keep the wind chart materially involved in their choice so trust and sharing do not become abstract."
+    ],
+    "authority_status": "DERIVED / NOT CANON"
+  },
+  "direction_acceptance": null,
+  "accepted_story_direction_milestones": [
+    {
+      "milestone_id": "story_direction",
+      "revision": {
+        "artifact_id": "beginner:workspace-c2-discovery-grounding-source-qualified:story_direction",
+        "revision": 1
+      },
+      "accepted_content": "{\"direction_id\":\"direction:4f2411891d8f2853\",\"identity_candidate\":{\"alternatives\":[],\"architecture_preferences\":null,\"author_overrides\":[],\"best_basis\":\"genre_aligned\",\"central_engine\":{\"change\":\"The former partners choose what they can share and trust now, while the chart's cause and their private needs remain open.\",\"conflict\":\"Use the old partnership to guide a shared choice without turning the chart's missing information into a claim about its cause or either person's motive.\",\"resistance\":\"The wind chart is incomplete, and neither partner's private need has been established.\",\"stakes\":\"Whether trust can support a hopeful choice while some information in the wind chart remains unknown.\",\"want\":\"Decide what to trust and share about the incomplete wind chart.\"},\"characters\":[],\"confidence\":null,\"core_answer\":\"After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\",\"genre_contract_snapshot\":{\"audience_product\":\"Intellectual satisfaction, epistemic certainty, revelation.\",\"common_failure_modes\":[\"The detective spends more time in therapy than investigating clues\",\"The puzzle is resolved by a magic coincidence rather than deduction\"],\"core_truth\":\"The truth exists, can be discovered through logic, and has a cost.\",\"default_engine_biases\":[\"Deductive logic and plot progression are primary; interiority serves clue logic\"],\"display_name\":\"Mystery\",\"forbidden_mismatches\":[\"no logical explanation\",\"unsolvable puzzle\",\"the real mystery is forgiving oneself\",\"random culprit introduced at the last minute without clues\"],\"genre_id\":\"mystery\",\"optional_tropes\":[\"noir detective\",\"locked room puzzle\",\"unreliable witness\"],\"primary_excitement_beats\":[\"the crime or puzzle presented\",\"red herring or false lead\",\"key clue discovered\",\"the detective endangered or high stakes\",\"the final revelation or confrontation\"],\"psychology_budget\":{\"character_texture\":\"encouraged\",\"level\":\"functional\",\"motivation_clarity\":\"required\",\"psychological_depth\":\"optional\",\"reason\":\"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"},\"recommended_subversions\":[\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"],\"required_tropes\":[\"clue logic\",\"clever deduction\",\"suspect pool\"],\"scope_profile\":{\"cast_load\":\"medium\",\"compression_strategies\":[\"Use a compact suspect pool.\",\"Limit clue logic to one central chain.\",\"Avoid parallel timelines unless length expands.\"],\"default_length\":\"novel\",\"expansion_strategies\":[\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"],\"mechanical_load\":\"medium\",\"minimum_viable_length\":\"short_story\",\"narrative_runway\":\"medium\",\"natural_lengths\":[\"short_story\",\"novella\",\"novel\"],\"recommended_complexity\":\"standard\",\"scope_failure_modes\":[\"Too many suspects for the chosen length.\",\"Layered clue logic has no room for fair setup and payoff.\"],\"worldbuilding_load\":\"low\"},\"setup_contract\":{\"baseline_world_establishment\":\"required\",\"compression_strategies\":[\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"],\"emotional_runway\":\"medium\",\"forbidden_shortcuts\":[\"Stating the crime's significance without showing why the community/victim mattered\"],\"minimum_setup_beats\":[\"Establish the detective's context or state of the world\",\"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\",\"Establish the legitimacy of the investigation\"],\"relationship_establishment\":\"optional\"}},\"genre_profile\":null,\"hard_constraints\":[],\"not_this\":[],\"open_questions\":[],\"recommendation_mode\":\"open_ended\",\"rejected_directions\":[],\"story_type\":{\"genre\":\"mystery\",\"length_class\":null,\"medium\":\"novel\",\"mode\":\"other\",\"subgenres\":[],\"target_audience\":\"adult\"},\"target_experience\":{\"avoid\":[],\"avoided_experiences\":[],\"emotional_trajectory\":null,\"genre_emotion_stack\":null,\"pov_experience_contracts\":null,\"primary\":\"curiosity\",\"primary_emotional_promise\":\"curiosity\",\"progression\":\"rising\",\"secondary\":[],\"secondary_palette\":[]},\"title\":\"A choice about what to share\",\"why_this_is_best\":null},\"source_analysis_id\":\"analysis:fallback:6cb38fb2649ebe77\"}",
+      "fingerprint": "24df443e94ac314a8688725d19239b045cadefcc9ba483c5310eb00af8fc2203",
+      "selected_option": "direction:4f2411891d8f2853"
+    }
+  ],
+  "accepted_story_identity_milestones": [],
+  "fresh_reentry_primary_surface": "story_identity",
+  "fresh_reentry_identity_candidate": {
+    "direction_id": "direction:4f2411891d8f2853",
+    "title": "A choice about what to share",
+    "core_answer": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.",
+    "story_type": {
+      "medium": "novel",
+      "mode": "other",
+      "genre": "mystery",
+      "subgenres": [],
+      "target_audience": "adult",
+      "length_class": null
+    },
+    "target_experience": {
+      "primary": "curiosity",
+      "progression": "rising",
+      "secondary": [],
+      "avoid": [],
+      "primary_emotional_promise": "curiosity",
+      "secondary_palette": [],
+      "avoided_experiences": [],
+      "emotional_trajectory": null,
+      "genre_emotion_stack": null,
+      "pov_experience_contracts": null
+    },
+    "central_engine": {
+      "want": "Decide what to trust and share about the incomplete wind chart.",
+      "resistance": "The wind chart is incomplete, and neither partner's private need has been established.",
+      "conflict": "Use the old partnership to guide a shared choice without turning the chart's missing information into a claim about its cause or either person's motive.",
+      "stakes": "Whether trust can support a hopeful choice while some information in the wind chart remains unknown.",
+      "change": "The former partners choose what they can share and trust now, while the chart's cause and their private needs remain open."
+    },
+    "source_component_ids": [
+      "relationship_dynamic:e29703c2c23f"
+    ],
+    "authority_status": "PROPOSED / NOT CANON"
+  },
+  "fresh_reentry_canonical_refs": [
+    {
+      "milestone_id": "story_direction",
+      "revision": {
+        "artifact_id": "beginner:workspace-c2-discovery-grounding-source-qualified:story_direction",
+        "revision": 1
+      },
+      "accepted_content": "{\"direction_id\":\"direction:4f2411891d8f2853\",\"identity_candidate\":{\"alternatives\":[],\"architecture_preferences\":null,\"author_overrides\":[],\"best_basis\":\"genre_aligned\",\"central_engine\":{\"change\":\"The former partners choose what they can share and trust now, while the chart's cause and their private needs remain open.\",\"conflict\":\"Use the old partnership to guide a shared choice without turning the chart's missing information into a claim about its cause or either person's motive.\",\"resistance\":\"The wind chart is incomplete, and neither partner's private need has been established.\",\"stakes\":\"Whether trust can support a hopeful choice while some information in the wind chart remains unknown.\",\"want\":\"Decide what to trust and share about the incomplete wind chart.\"},\"characters\":[],\"confidence\":null,\"core_answer\":\"After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\",\"genre_contract_snapshot\":{\"audience_product\":\"Intellectual satisfaction, epistemic certainty, revelation.\",\"common_failure_modes\":[\"The detective spends more time in therapy than investigating clues\",\"The puzzle is resolved by a magic coincidence rather than deduction\"],\"core_truth\":\"The truth exists, can be discovered through logic, and has a cost.\",\"default_engine_biases\":[\"Deductive logic and plot progression are primary; interiority serves clue logic\"],\"display_name\":\"Mystery\",\"forbidden_mismatches\":[\"no logical explanation\",\"unsolvable puzzle\",\"the real mystery is forgiving oneself\",\"random culprit introduced at the last minute without clues\"],\"genre_id\":\"mystery\",\"optional_tropes\":[\"noir detective\",\"locked room puzzle\",\"unreliable witness\"],\"primary_excitement_beats\":[\"the crime or puzzle presented\",\"red herring or false lead\",\"key clue discovered\",\"the detective endangered or high stakes\",\"the final revelation or confrontation\"],\"psychology_budget\":{\"character_texture\":\"encouraged\",\"level\":\"functional\",\"motivation_clarity\":\"required\",\"psychological_depth\":\"optional\",\"reason\":\"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"},\"recommended_subversions\":[\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"],\"required_tropes\":[\"clue logic\",\"clever deduction\",\"suspect pool\"],\"scope_profile\":{\"cast_load\":\"medium\",\"compression_strategies\":[\"Use a compact suspect pool.\",\"Limit clue logic to one central chain.\",\"Avoid parallel timelines unless length expands.\"],\"default_length\":\"novel\",\"expansion_strategies\":[\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"],\"mechanical_load\":\"medium\",\"minimum_viable_length\":\"short_story\",\"narrative_runway\":\"medium\",\"natural_lengths\":[\"short_story\",\"novella\",\"novel\"],\"recommended_complexity\":\"standard\",\"scope_failure_modes\":[\"Too many suspects for the chosen length.\",\"Layered clue logic has no room for fair setup and payoff.\"],\"worldbuilding_load\":\"low\"},\"setup_contract\":{\"baseline_world_establishment\":\"required\",\"compression_strategies\":[\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"],\"emotional_runway\":\"medium\",\"forbidden_shortcuts\":[\"Stating the crime's significance without showing why the community/victim mattered\"],\"minimum_setup_beats\":[\"Establish the detective's context or state of the world\",\"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\",\"Establish the legitimacy of the investigation\"],\"relationship_establishment\":\"optional\"}},\"genre_profile\":null,\"hard_constraints\":[],\"not_this\":[],\"open_questions\":[],\"recommendation_mode\":\"open_ended\",\"rejected_directions\":[],\"story_type\":{\"genre\":\"mystery\",\"length_class\":null,\"medium\":\"novel\",\"mode\":\"other\",\"subgenres\":[],\"target_audience\":\"adult\"},\"target_experience\":{\"avoid\":[],\"avoided_experiences\":[],\"emotional_trajectory\":null,\"genre_emotion_stack\":null,\"pov_experience_contracts\":null,\"primary\":\"curiosity\",\"primary_emotional_promise\":\"curiosity\",\"progression\":\"rising\",\"secondary\":[],\"secondary_palette\":[]},\"title\":\"A choice about what to share\",\"why_this_is_best\":null},\"source_analysis_id\":\"analysis:fallback:6cb38fb2649ebe77\"}",
+      "fingerprint": "24df443e94ac314a8688725d19239b045cadefcc9ba483c5310eb00af8fc2203",
+      "selected_option": "direction:4f2411891d8f2853"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "method": "POST",
+  "path": "/api/beginner/workspaces/workspace-c2-discovery-grounding/commands/accept-direction",
+  "payload": {
+    "workspace_id": "workspace-c2-discovery-grounding",
+    "expected_session_version": 6,
+    "command_id": "c2-grounding-accept-story-direction-6",
+    "payload": {}
+  }
+}

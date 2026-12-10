@@ -158,3 +158,100 @@ def test_deterministic_discovery_candidate_identity_is_valid() -> None:
                 if diagnostic.severity.value == "error"
             ]
             assert errors == [], f"{premise}: {[d.message for d in errors]}"
+
+
+def test_deterministic_mystery_direction_uses_curiosity_target_experience() -> None:
+    from auteur.beginner.architecture_analysis import DeterministicArchitectureAnalyzer
+    from auteur.beginner.discovery import DeterministicDiscoveryRecommender
+
+    premise = (
+        "I want a mystery about two former ferry partners and a wind chart that is no longer complete. "
+        "I want curiosity and a hopeful turn, but I have not decided why the chart changed."
+    )
+    analysis = DeterministicArchitectureAnalyzer().analyze(premise=premise, source_provenance=())
+    result = DeterministicDiscoveryRecommender().recommend(
+        premise=premise,
+        analysis=analysis,
+        guidance_genre="mystery",
+    )
+
+    chart_component = next(
+        component
+        for component in analysis.components
+        if component.facet.value == "narrative_engine"
+    )
+    mystery_direction = next(
+        direction
+        for direction in result.directions
+        if chart_component.component_id in direction.source_component_ids
+    )
+    assert mystery_direction.identity_candidate.target_experience.primary == "curiosity"
+
+
+def test_deterministic_generic_mystery_alternatives_use_curiosity_target_experience() -> None:
+    from auteur.beginner.architecture_analysis import DeterministicArchitectureAnalyzer
+    from auteur.beginner.discovery import DeterministicDiscoveryRecommender
+
+    premise = (
+        "I want a mystery about two former ferry partners and a wind chart that is no longer complete. "
+        "I want curiosity and a hopeful turn, but I have not decided why the chart changed."
+    )
+    analysis = DeterministicArchitectureAnalyzer().analyze(premise=premise, source_provenance=())
+    result = DeterministicDiscoveryRecommender().recommend(
+        premise=premise,
+        analysis=analysis,
+        guidance_genre="mystery",
+    )
+
+    assert all(
+        direction.identity_candidate.target_experience.primary == "curiosity"
+        for direction in result.directions
+    )
+
+def test_deterministic_discovery_grounds_chart_and_trust_refinement_in_distinct_directions() -> None:
+    from auteur.beginner.architecture_analysis import DeterministicArchitectureAnalyzer
+    from auteur.beginner.discovery import DeterministicDiscoveryRecommender
+
+    premise = (
+        "After seeing the options, I want the wind chart and old ferry partnership to matter together. "
+        "Keep the story focused on how they decide what to trust and share, not on identifying a culprit. "
+        "Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs."
+    )
+    analysis = DeterministicArchitectureAnalyzer().analyze(premise=premise, source_provenance=())
+    labels = {component.label for component in analysis.components}
+
+    assert "Interpreting an incomplete chart" in labels
+    assert "Relationship trust and sharing" in labels
+
+    result = DeterministicDiscoveryRecommender().recommend(
+        premise=premise,
+        analysis=analysis,
+        guidance_genre="mystery",
+    )
+
+    assert result.status is DiscoveryRecommendationStatus.NEEDS_AUTHOR_CHOICE
+    assert result.recommended_direction_id is None
+    assert len(result.directions) == 2
+    assert all(direction.source_component_ids for direction in result.directions)
+    assert len({direction.identity_candidate.central_engine.want for direction in result.directions}) == 2
+
+    chart_direction, sharing_direction = result.directions
+    assert chart_direction.identity_candidate.target_experience.primary == "curiosity"
+    assert sharing_direction.identity_candidate.target_experience.primary == "curiosity"
+    assert all(direction.identity_candidate.story_type.genre.value == "mystery" for direction in result.directions)
+    assert all(direction.identity_candidate.core_answer == premise for direction in result.directions)
+    assert "wind chart" in " ".join(chart_direction.identity_candidate.central_engine.model_dump().values()).casefold()
+    assert "trust and share" in " ".join(sharing_direction.identity_candidate.central_engine.model_dump().values()).casefold()
+    engine_text = " ".join(
+        str(value)
+        for direction in result.directions
+        for value in direction.identity_candidate.central_engine.model_dump().values()
+    ).casefold()
+    assert "fear" not in engine_text
+    assert "self-protection" not in engine_text
+    assert any("chart" in tradeoff.casefold() for tradeoff in chart_direction.tradeoffs)
+    assert any("partnership" in tradeoff.casefold() for tradeoff in sharing_direction.tradeoffs)
+    assert all("cause" in " ".join(direction.identity_candidate.central_engine.model_dump().values()).casefold()
+               for direction in result.directions)
+    assert all("private need" in " ".join(direction.identity_candidate.central_engine.model_dump().values()).casefold()
+               for direction in result.directions)

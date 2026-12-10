@@ -1,0 +1,6 @@
+{
+  "http_status": 422,
+  "body": {
+    "error": "discovery recommendation is stale; regenerate Discovery before accepting"
+  }
+}

@@ -296,6 +296,10 @@ _SIGNAL_GROUPS: tuple[_SignalGroup, ...] = (
 
 _RELATIONSHIP_KEYWORDS: tuple[str, ...] = ("partner", "lover", "spouse", "relationship")
 _BETRAYAL_KEYWORDS: tuple[str, ...] = ("betrayal", "affair", "betray")
+_TRUST_SHARING_KEYWORDS: tuple[str, ...] = ("trust", "share", "sharing", "disclose", "disclosure")
+_CHART_GAP_KEYWORDS: tuple[str, ...] = (
+    "incomplete", "no longer complete", "not complete", "missing", "blank", "gap", "changed",
+)
 _SECRET_IDENTITY_KEYWORDS: tuple[str, ...] = (
     "secret identity", "secret identities", "masked identity", "public identity",
     "hidden identity", "hidden identities", "dual identity", "double identity", "double life",
@@ -322,6 +326,9 @@ class DeterministicArchitectureAnalyzer:
         if not premise.strip():
             raise ArchitectureAnalysisError("premise must not be blank")
         components: list[ArchitectureComponent] = []
+        chart_signal = _first_signal(premise, ("chart",))
+        chart_gap_signal = _first_signal(premise, _CHART_GAP_KEYWORDS)
+        has_incomplete_chart = chart_signal is not None and chart_gap_signal is not None
 
         detected: list[tuple[_SignalGroup, str]] = []
         for group in _SIGNAL_GROUPS:
@@ -361,7 +368,11 @@ class DeterministicArchitectureAnalyzer:
                     label=primary_group.engine,
                     normalized_concept=_normalized_concept(primary_group.engine),
                     derivation=ArchitectureDerivation.CURATED_MATCH,
-                    role=ArchitectureRole.PRIMARY,
+                    role=(
+                        ArchitectureRole.SUPPORTING
+                        if has_incomplete_chart
+                        else ArchitectureRole.PRIMARY
+                    ),
                     certainty=ArchitectureCertainty.LIKELY,
                     rationale=(
                         f"{primary_group.label} guidance supports a bounded "
@@ -378,30 +389,79 @@ class DeterministicArchitectureAnalyzer:
                 )
             )
 
-        lowered = premise.casefold()
-        relationship_present = any(token in lowered for token in _RELATIONSHIP_KEYWORDS)
-        betrayal_present = any(token in lowered for token in _BETRAYAL_KEYWORDS)
-        if relationship_present and betrayal_present:
-            excerpt = "relationship" if "relationship" in lowered else next(
-                token for token in ("partner", "lover", "spouse") if token in lowered
-            )
+        if has_incomplete_chart:
             components.append(
                 ArchitectureComponent(
-                    component_id=_component_id(ArchitectureFacet.RELATIONSHIP_DYNAMIC, "Relationship betrayal"),
-                    facet=ArchitectureFacet.RELATIONSHIP_DYNAMIC,
-                    label="Relationship betrayal",
-                    normalized_concept="relationship_betrayal",
+                    component_id=_component_id(
+                        ArchitectureFacet.NARRATIVE_ENGINE, "Interpreting an incomplete chart"
+                    ),
+                    facet=ArchitectureFacet.NARRATIVE_ENGINE,
+                    label="Interpreting an incomplete chart",
+                    normalized_concept="incomplete_chart_interpretation",
                     derivation=ArchitectureDerivation.CURATED_MATCH,
-                    role=ArchitectureRole.SUPPORTING,
-                    certainty=ArchitectureCertainty.CLEAR,
-                    rationale="Relationship and betrayal signals co-occur in the premise.",
+                    role=ArchitectureRole.PRIMARY,
+                    certainty=ArchitectureCertainty.LIKELY,
+                    rationale=(
+                        "The premise explicitly names an incomplete or changed chart; "
+                        "what its visible gaps can support remains a working question."
+                    ),
                     evidence=(
                         ArchitectureEvidence(
                             source_kind="premise",
-                            label="relationship signal",
-                            excerpt=excerpt,
+                            label="chart signal",
+                            excerpt=chart_signal,
+                        ),
+                        ArchitectureEvidence(
+                            source_kind="premise",
+                            label="incomplete or changed signal",
+                            excerpt=chart_gap_signal,
                         ),
                     ),
+                    source_provenance=source_provenance,
+                )
+            )
+
+        lowered = premise.casefold()
+        relationship_present = any(token in lowered for token in _RELATIONSHIP_KEYWORDS)
+        betrayal_present = any(token in lowered for token in _BETRAYAL_KEYWORDS)
+        trust_sharing_signal = _first_signal(premise, _TRUST_SHARING_KEYWORDS)
+        if relationship_present and (betrayal_present or trust_sharing_signal is not None):
+            relationship_label = (
+                "Relationship betrayal" if betrayal_present else "Relationship trust and sharing"
+            )
+            relationship_excerpt = "relationship" if "relationship" in lowered else next(
+                token for token in ("partner", "lover", "spouse") if token in lowered
+            )
+            evidence = [
+                ArchitectureEvidence(
+                    source_kind="premise",
+                    label="relationship signal",
+                    excerpt=relationship_excerpt,
+                )
+            ]
+            if trust_sharing_signal is not None:
+                evidence.append(
+                    ArchitectureEvidence(
+                        source_kind="premise",
+                        label="trust or sharing signal",
+                        excerpt=trust_sharing_signal,
+                    )
+                )
+            components.append(
+                ArchitectureComponent(
+                    component_id=_component_id(ArchitectureFacet.RELATIONSHIP_DYNAMIC, relationship_label),
+                    facet=ArchitectureFacet.RELATIONSHIP_DYNAMIC,
+                    label=relationship_label,
+                    normalized_concept=_normalized_concept(relationship_label),
+                    derivation=ArchitectureDerivation.CURATED_MATCH,
+                    role=ArchitectureRole.SUPPORTING,
+                    certainty=ArchitectureCertainty.CLEAR,
+                    rationale=(
+                        "Relationship and betrayal signals co-occur in the premise."
+                        if betrayal_present
+                        else "The premise names a partnership and an explicit trust or sharing choice."
+                    ),
+                    evidence=tuple(evidence),
                     source_provenance=source_provenance,
                 )
             )

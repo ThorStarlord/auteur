@@ -4265,6 +4265,7 @@ class BeginnerWorkspaceApplication:
             "basis_digest": None,
             "cursor_override": None,
             "acceptance_log": [],
+            "pending_discovery_supersedes": None,
         }
 
     def _load_journey(self) -> dict[str, Any]:

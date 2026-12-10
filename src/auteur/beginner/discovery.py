@@ -346,13 +346,47 @@ class _DirectionTemplate:
     stakes: str
     change: str
     genre: Genre
+    tradeoff: str | None = None
+    risk: str | None = None
 
 
 _ENGINE_TEMPLATES: dict[str, _DirectionTemplate] = {
+    "Interpreting an incomplete chart": _DirectionTemplate(
+        title="What the chart leaves blank",
+        core_answer=(
+            "The wind chart's gaps can carry a fair question about what former ferry partners may trust and share, "
+            "without deciding why it changed or what either person privately needs."
+        ),
+        target_experience="curiosity",
+        want="Understand what the wind chart's visible gaps can support.",
+        resistance=(
+            "The chart is incomplete, while its cause and either partner's private need remain unestablished."
+        ),
+        conflict=(
+            "The wish for a complete explanation against the limit of what the wind chart actually shows."
+        ),
+        stakes=(
+            "Whether the former ferry partners can rely on the same chart without claiming more than its entries "
+            "establish."
+        ),
+        change=(
+            "They decide what can be trusted about the incomplete wind chart while leaving its cause and private needs "
+            "open."
+        ),
+        genre=Genre.OTHER,
+        tradeoff=(
+            "Chart-first: keeps visible evidence and curiosity central; the former partnership must matter through "
+            "decisions about what that evidence means."
+        ),
+        risk=(
+            "If the missing entries offer no observable pattern, this focus may leave the chart's mystery without a "
+            "fair clue."
+        ),
+    ),
     "Investigation and revelation": _DirectionTemplate(
         title="The unraveling case",
         core_answer="The truth will surface, and knowing it will cost the protagonist something.",
-        target_experience="dread",
+        target_experience="curiosity",
         want="Uncover what actually happened.",
         resistance="The truth is buried under misdirection and self-protection.",
         conflict="The need for certainty against the cost of exposure.",
@@ -452,6 +486,39 @@ _RELATIONSHIP_TEMPLATE = _DirectionTemplate(
     change="The protagonist chooses what to believe and lives with the cost.",
     genre=Genre.OTHER,
 )
+
+_TRUST_SHARING_TEMPLATE = _DirectionTemplate(
+    title="A choice about what to share",
+    core_answer=(
+        "The former ferry partners decide what to trust and share about the incomplete wind chart, leaving its cause "
+        "and each person's private needs unresolved."
+    ),
+    target_experience="curiosity",
+    want="Decide what to trust and share about the incomplete wind chart.",
+    resistance=(
+        "The wind chart is incomplete, and neither partner's private need has been established."
+    ),
+    conflict=(
+        "Use the old partnership to guide a shared choice without turning the chart's missing information into a "
+        "claim about its cause or either person's motive."
+    ),
+    stakes=(
+        "Whether trust can support a hopeful choice while some information in the wind chart remains unknown."
+    ),
+    change=(
+        "The former partners choose what they can share and trust now, while the chart's cause and their private needs "
+        "remain open."
+    ),
+    genre=Genre.OTHER,
+    tradeoff=(
+        "Partnership-first: gives trust and sharing immediate weight, with less emphasis on explaining the chart's "
+        "cause, which remains open."
+    ),
+    risk=(
+        "Keep the wind chart materially involved in their choice so trust and sharing do not become abstract."
+    ),
+)
+
 
 _IDENTITY_TEMPLATE = _DirectionTemplate(
     title="The exposed self",
@@ -561,7 +628,12 @@ class DeterministicDiscoveryRecommender:
         if engine_component is not None:
             frames.append((engine_component, engine_template or _GENERIC_OUTWARD_TEMPLATE))
         if relationship_component is not None:
-            frames.append((relationship_component, _RELATIONSHIP_TEMPLATE))
+            relationship_template = (
+                _RELATIONSHIP_TEMPLATE
+                if relationship_component.label == "Relationship betrayal"
+                else _TRUST_SHARING_TEMPLATE
+            )
+            frames.append((relationship_component, relationship_template))
         if identity_component is not None:
             frames.append((identity_component, _IDENTITY_TEMPLATE))
         if len(frames) < 2:
@@ -570,12 +642,14 @@ class DeterministicDiscoveryRecommender:
             frames.append((None, _GENERIC_OUTWARD_TEMPLATE))
 
         architecture_summary = _architecture_summary(analysis)
-        # When a relationship dynamic is active it supplies the emotional
-        # promise, matching the composition rule in mapping.py so the
-        # synthesized candidate integrates instead of raising a spurious
-        # composition tension.
+        # Preserve a relationship direction's emotional promise. Otherwise,
+        # keep deterministic Mystery candidates on the genre's curiosity-led
+        # reader experience instead of inheriting a generic template's dread.
         experience_override = (
-            "jealous uncertainty" if relationship_component is not None else None
+            "jealous uncertainty"
+            if relationship_component is not None and relationship_component.label == "Relationship betrayal"
+            else "curiosity" if primary_genre in {Genre.MYSTERY, Genre.COZY_MYSTERY}
+            else None
         )
         directions: list[DiscoveryDirection] = []
         for component, template in frames:
@@ -601,8 +675,8 @@ class DeterministicDiscoveryRecommender:
                     summary=summary,
                     identity_candidate=identity_candidate,
                     architecture_summary=architecture_summary,
-                    tradeoffs=(template.resistance,),
-                    risks=(template.conflict,),
+                    tradeoffs=(template.tradeoff or template.resistance,),
+                    risks=(template.risk or template.conflict,),
                     source_analysis_id=analysis.analysis_id,
                     source_component_ids=source_ids,
                 )
