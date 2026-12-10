@@ -134,6 +134,12 @@ def _project_block(call: PlanningCall) -> str:
 
 def _scope_block(call: PlanningCall) -> str:
     if call.scope == PlanningScope.CHAPTER:
+        if call.estimated_chapters == 1:
+            return (
+                "Plan the complete work as a single chapter (chapter index 1). "
+                "This chapter spans the story from setup through escalation, "
+                "climax, and resolution."
+            )
         return (
             f"Plan ONE chapter at index {call.chapter_index} "
             f"(act {call.act_index} of {call.act_structure.value})."
@@ -164,7 +170,13 @@ def _contract_block(call: PlanningCall) -> str:
 
 def _tension_block(call: PlanningCall) -> str:
     if call.tension_target is None:
-        target_line = "Target: (none specified — choose a score consistent with the act tone)"
+        target_line = "Target: (none specified \u2014 choose a score consistent with the act tone)"
+    elif call.estimated_chapters == 1:
+        target_line = (
+            f"Target score: {call.tension_target}/10  "
+            f"(label: {call.tension_target_label or 'unlabeled'}; chapter-wide target "
+            "across the complete story, with scene tension varying as the story develops)"
+        )
     else:
         target_line = (
             f"Target score: {call.tension_target}/10  "

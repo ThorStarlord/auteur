@@ -121,6 +121,28 @@ def test_accepted_chapter_title_is_a_fresh_chapter_section_and_survives_book_exp
     assert any(item["code"] == "chapter_prose_changed" for item in status["stale_reasons"])
 
 
+def test_book_title_matching_first_chapter_title_is_rendered_once(tmp_path: Path) -> None:
+    project, _, _ = make_project(tmp_path)
+    final = project / "chapters" / "07" / "final.md"
+    final.parent.mkdir(parents=True, exist_ok=True)
+    final.write_text("# The Column\n\nAccepted Chapter prose.\n", encoding="utf-8")
+    chapters = ChapterExpressionStore(project)
+    chapter = chapters.compose("07")
+    chapters.accept(chapter.artifact_id)
+
+    books = BookExpressionStore(project)
+    book = books.compose(["chapter_07"], title="The Column")
+    manuscript = books._path(book["revision"], "md").read_text(encoding="utf-8")
+    exported = books.export(book["book_expression_id"], tmp_path / "book-export.md").read_text(
+        encoding="utf-8"
+    )
+
+    assert manuscript.count("# The Column") == 1
+    assert exported.count("# The Column") == 1
+    assert book["transformation"]["version"] == 2
+    assert "Prose for scene_07_02." in exported
+
+
 def test_chapter_title_reconciliation_stays_at_chapter_scope(tmp_path: Path) -> None:
     project, _, _ = make_project(tmp_path)
     final = project / "chapters" / "07" / "final.md"
