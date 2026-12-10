@@ -1,0 +1,55 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "Inez finds that the shared courtyard ribbon and the rooftop weather vane appear to point in different directions. She checks the ribbon's tie and watches the mismatch recur, but keeps the two observations separate instead of inferring that anyone moved the vane. She decides to compare the courtyard with the adjoining public walkway before naming a cause.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:84173a08d0bb3c4b98154c5703a5839c2e3f563746e47a3f61048ec307e1b088"
+    },
+    {
+      "chapter_index": 2,
+      "summary": "From the adjoining public walkway, Inez compares a hand-held ribbon with the courtyard ribbon and the visible vane. The readings support a difference between locations but do not establish its cause. Nessa independently shares one observation about the order in which the ribbons move; Inez accepts it without turning it into a duty or a conclusion.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:2fe20f7027446710f6109afc0aa9db6131b77edaef853f6740a394a11711bd76"
+    },
+    {
+      "chapter_index": 3,
+      "summary": "Inez commits to one bounded follow-up comparison that keeps the hand-held ribbon at the same height while she checks the adjoining public walkway against the shared courtyard threshold. The paired observations strengthen the possibility that location matters, but leave gust timing and instrument behavior unresolved.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:00e20b50daccb978305ee029b2dbae073570b2cb0cf452dc39c1bd7e2c12ce7d"
+    },
+    {
+      "chapter_index": 4,
+      "summary": "Inez moves from comparing the instruments to testing whether the visible neighboring parapet marks a meaningful change in the air. A single ground-level comparison near that edge strengthens the location question but leaves timing unresolved, forcing her to choose between a convenient diagnosis and one final bounded inquiry.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:fa2cc51840baadda17e4a73de5ae58816832547933db049111b68466ec54f68c"
+    },
+    {
+      "chapter_index": 5,
+      "summary": "Inez carries out one fixed-view comparison from the adjoining public walkway, keeping the courtyard ribbon, hand-held ribbon, and visible vane within sight during a single gust. The repeated difference makes location more consequential but leaves timing, attention, and instrument response unresolved, so she records a stronger question rather than a cause.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:41af473b36974f28c94109cd44b5a0cd25aadb117bb5eb763296a6ef2e2b5808"
+    }
+  ],
+  "realized_tension": [
+    4,
+    3,
+    4,
+    7,
+    6
+  ]
+}

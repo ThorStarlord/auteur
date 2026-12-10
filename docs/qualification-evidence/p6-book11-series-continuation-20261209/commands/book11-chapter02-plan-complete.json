@@ -1,0 +1,10 @@
+﻿{
+  "chapter_index": 2,
+  "status": "proposed",
+  "candidate_id": "book11-chapter02-plan",
+  "candidate_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\.auteur\\beginner\\chapter_planning\\chapter-02\\book11-chapter02-plan.candidate.yaml",
+  "chapter_summary": "From the adjoining public walkway, Inez compares a hand-held ribbon with the courtyard ribbon and the visible vane. The readings support a difference between locations but do not establish its cause. Nessa independently shares one observation about the order in which the ribbons move; Inez accepts it without turning it into a duty or a conclusion.",
+  "request_sha256": "050374fa6a9aad3dbceca30c8e05b36e078f46c5932c3ce219416973c099d239",
+  "source_fingerprint": "733bd2744e883326b113b89b2483c8369991bc7142912b9eaabf7811db3d1f52",
+  "package_import": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "accepted",
+  "chapter_index": 4,
+  "command_id": "book11-chapter04-plan",
+  "candidate_id": "book11-chapter04-plan",
+  "request_id": "chapter-04-plan-book11-chapter04-plan:a9dcf0b068d40c89",
+  "request_sha256": "a9dcf0b068d40c896fdeca540daf4261fe9b094b26a3bbb9b5bfeb198cedf2c7",
+  "source_fingerprint": "d53044a116874f33c8469356c06af8cfc0962c05bf669e5eb15b82fab2f02e71",
+  "accepted_chapter_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md",
+    "chapters/03/final.md"
+  ],
+  "accepted_expression_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md",
+    "chapters/03/final.md"
+  ],
+  "request_path": ".auteur/beginner/chapter_planning/chapter-04/book11-chapter04-plan.request.json",
+  "response_path": ".auteur/beginner/chapter_planning/chapter-04/book11-chapter04-plan.response.json",
+  "candidate_path": ".auteur/beginner/chapter_planning/chapter-04/book11-chapter04-plan.candidate.yaml",
+  "candidate_sha256": "8a6a99a8fe65afa543f5327ce262da702fd388161d5aefb4656a445f96c38d66",
+  "response_sha256": "ca9e2d58843ec455bbed5d3b52ab7c416356ddad396efd570cfd02e9f08a9c97",
+  "acceptance_command_id": "book11-chapter04-plan-accept",
+  "accepted_artifact_id": "chapter_04",
+  "accepted_revision": 1,
+  "accepted_artifact_content_hash": "sha256:bc586ec21ba778c9b024d06ca62e15051f0ff92c201c1a2706eb511e2ffdf279",
+  "accepted_content_sha256": "8a6a99a8fe65afa543f5327ce262da702fd388161d5aefb4656a445f96c38d66"
+}

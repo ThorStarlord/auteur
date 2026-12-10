@@ -1,0 +1,19 @@
+{
+  "expected_revision": 7,
+  "command_id": "book11-update-story-vision-v1",
+  "payload": {
+    "item": {
+      "id": "story-vision",
+      "kind": "note",
+      "title": "Story Vision",
+      "content": "Rooms in Common remains an ongoing Series of fair, bounded mysteries in one shared building. Each answer should come from evidence a reader can follow and should change how neighbors make room for care without treating consensual care as suspicious. Shared practices preserve each affected resident's choice and keep private details out of public view; access remains bounded by purpose and interval, and an end date never renews itself. Books 1-6 established the history of dated offers and open intervals. Book 7, The Quiet Basin, resolved a rain-basin seep through measured physical evidence and a bounded inspection. Book 8, The Extra Turn, distinguished the washer's tub-clean cycle from a resident wash. Book 9, The Missing Cue, resolved a rehearsal-page version mismatch without identifying the performer or private reason; Inez and Nessa chose one dinner. Book 10, The Dark Landing, resolved a motion-sensor blind spot by a bounded repeat test; Inez and Nessa had one bounded conversation, and Nessa's career decision remains open. The accepted Book 11 Direction, The Courtyard Compass, selects a rooftop weather-vane and sheltered-courtyard airflow discrepancy, explained by a local eddy at a neighboring parapet. Inez and Nessa may pursue separate choices, with at most one freely chosen later meeting and no continuing obligation. The Series remains ongoing. These statements are a noncanonical working Story Vision; accepted Series and Book Directions retain their own authority.",
+      "scene_premise": "",
+      "scene_intent": "",
+      "quick_draft_session_id": "",
+      "group": "",
+      "architecture_role": null,
+      "proposal_origin": null,
+      "intention_status": null
+    }
+  }
+}

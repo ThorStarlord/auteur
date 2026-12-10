@@ -1,0 +1,1564 @@
+{
+  "status": "review_ready",
+  "changed_sources": [],
+  "downstream_changed": false,
+  "request": null,
+  "handoff": {
+    "show": "python -m auteur.beginner.studio_architecture --project \"H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\series-project\" --canvas rooms-in-common-series show",
+    "resume": "python -m auteur.beginner.studio_architecture --project \"H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\series-project\" --canvas rooms-in-common-series resume",
+    "guide": "docs/agents/studio-architecture-bridge.md",
+    "apply": "python -m auteur.beginner.studio_architecture --project \"H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\series-project\" --canvas rooms-in-common-series apply-review --request-sha256 1ec09f956c0c875024f0fadac4433dfb425772771b7e99deb16b896c2d7ceffd",
+    "message": "A revision for the Auteur canvas \"rooms-in-common-series\" is ready for the author to review.\n1. Read the review: python -m auteur.beginner.studio_architecture --project \"H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\series-project\" --canvas rooms-in-common-series show\n2. Apply it only when the author asks you to: python -m auteur.beginner.studio_architecture --project \"H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\series-project\" --canvas rooms-in-common-series apply-review --request-sha256 1ec09f956c0c875024f0fadac4433dfb425772771b7e99deb16b896c2d7ceffd\nApplying changes the working architecture only; accepted story meaning is never changed."
+  },
+  "candidate": {
+    "schema_version": 2,
+    "summary": "Rooms in Common remains an ongoing Series of fair, bounded mysteries in one shared building. Each Book answers a local discrepancy from evidence the reader can inspect, then changes a shared practice without exposing residents or making consensual care suspicious. Books 1-6 established the history of dated offers and open intervals. Accepted Book 7, The Quiet Basin, resolved a distinct rain-basin seep through measured physical evidence and a bounded inspection. The accepted Book 8 Direction, The Extra Turn, selects a different machine-count mystery: the washer display includes a scheduled tub-clean cycle. This selected Book remains part of an open Series, not its conclusion.",
+    "nodes": [
+      {
+        "id": "local_mystery_engine",
+        "title": "Fair bounded local mystery",
+        "category": "engine",
+        "summary": "Main Series engine. Neighbors explain fair, bounded discrepancies in shared building practices through evidence available to the reader. Privacy and partial records resist easy attribution. The answer changes a practice while preserving resident choice and keeping the Series open. Accepted Book 7 used measured evidence to identify a rain-basin seep; accepted Book 8 selects a different mechanism, a washer counter that includes a scheduled tub-clean program.",
+        "scope": "series",
+        "parent_id": null
+      },
+      {
+        "id": "mystery_genre",
+        "title": "Fair-play mystery",
+        "category": "genre",
+        "summary": "The Series Direction promises a fair, bounded mystery in every Book; its answer must be inferable from evidence presented in the story.",
+        "scope": "series",
+        "parent_id": null
+      },
+      {
+        "id": "offer_interval_thread",
+        "title": "Purpose and interval of care",
+        "category": "thread",
+        "summary": "Longitudinal Series thread: access and care offers remain bounded by purpose, person and interval; an end date does not renew itself. Books 1-6 carry this history forward. It informs later Books without forcing every local mystery to repeat a rota or permission puzzle.",
+        "scope": "series",
+        "parent_id": null
+      },
+      {
+        "id": "resident_choice_theme",
+        "title": "Care with resident-controlled choice",
+        "category": "theme",
+        "summary": "Shared practices can make care dependable only when affected residents retain choice, private details stay private, and an end date does not renew itself.",
+        "scope": "series",
+        "parent_id": null
+      },
+      {
+        "id": "fair_time_clue",
+        "title": "Fair time-bound clue",
+        "category": "trope",
+        "summary": "Fair, inspectable records or measurements let the reader distinguish what a count or interval actually covers from what it cannot establish about a person. Book 7 uses dated water levels and a physical test; Book 8 uses the washer display, its visible tub-clean indicator and a dated maintenance notice.",
+        "scope": "series",
+        "parent_id": null
+      },
+      {
+        "id": "bounded_public_record",
+        "title": "Bounded public record",
+        "category": "trope",
+        "summary": "A shared public record states what its evidence measures without exposing who acted or why. In Book 8, the washer display counts machine programs, not residents; the notice distinguishes a maintenance cycle from a wash without becoming a people-count.",
+        "scope": "series",
+        "parent_id": null
+      },
+      {
+        "id": "curious_reader",
+        "title": "Curiosity moving toward recognition",
+        "category": "reader_experience",
+        "summary": "The reader follows a precise discrepancy through uncertainty and a fair test to recognition, then sees neighbors preserve clarity, tenderness and choice. A later Book can change the shared practice without turning the answer into a standing promise.",
+        "scope": "series",
+        "parent_id": null
+      },
+      {
+        "id": "book8_machine_cycle",
+        "title": "Book 8 machine-cycle discrepancy",
+        "category": "engine",
+        "summary": "The accepted Book 8 Direction selects a washer total one cycle above the wash sign-up. The scheduled tub-clean program advances the same machine counter; the discrepancy does not establish an unrecorded resident wash.",
+        "scope": "book 8",
+        "parent_id": "local_mystery_engine"
+      },
+      {
+        "id": "service_cycle_clue",
+        "title": "Visible maintenance-cycle evidence",
+        "category": "structure",
+        "summary": "A visible tub-clean indicator and dated maintenance notice allow the reader to test whether the extra count is a machine program rather than a resident wash.",
+        "scope": "book 8",
+        "parent_id": "book8_machine_cycle"
+      },
+      {
+        "id": "count_scope_preserves_privacy",
+        "title": "A count is not a person",
+        "category": "theme",
+        "summary": "The display measures machine programs, not residents. The explanation remains useful without names, motives, sign-ins or surveillance.",
+        "scope": "book 8",
+        "parent_id": "bounded_public_record"
+      }
+    ],
+    "links": [
+      {
+        "id": "engine_uses_mystery",
+        "source": "local_mystery_engine",
+        "target": "mystery_genre",
+        "function": "is structured as"
+      },
+      {
+        "id": "engine_tracks_intervals",
+        "source": "local_mystery_engine",
+        "target": "offer_interval_thread",
+        "function": "repeatedly tests"
+      },
+      {
+        "id": "thread_protects_choice",
+        "source": "offer_interval_thread",
+        "target": "resident_choice_theme",
+        "function": "makes concrete"
+      },
+      {
+        "id": "clue_supports_fairness",
+        "source": "fair_time_clue",
+        "target": "mystery_genre",
+        "function": "enables fair inference in"
+      },
+      {
+        "id": "record_preserves_privacy",
+        "source": "bounded_public_record",
+        "target": "resident_choice_theme",
+        "function": "supports"
+      },
+      {
+        "id": "engine_builds_curiosity",
+        "source": "local_mystery_engine",
+        "target": "curious_reader",
+        "function": "elicits and resolves"
+      },
+      {
+        "id": "book8_is_local_mystery",
+        "source": "local_mystery_engine",
+        "target": "book8_machine_cycle",
+        "function": "takes a distinct current form in"
+      },
+      {
+        "id": "maintenance_clue_tests_count",
+        "source": "service_cycle_clue",
+        "target": "book8_machine_cycle",
+        "function": "fairly explains"
+      },
+      {
+        "id": "machine_count_not_person",
+        "source": "book8_machine_cycle",
+        "target": "count_scope_preserves_privacy",
+        "function": "is limited by"
+      },
+      {
+        "id": "public_label_preserves_privacy",
+        "source": "bounded_public_record",
+        "target": "count_scope_preserves_privacy",
+        "function": "makes the distinction usable through"
+      }
+    ],
+    "phases": [
+      {
+        "id": "discrepancy",
+        "title": "A bounded discrepancy",
+        "order": 1,
+        "scope": "series",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "Curiosity: a record or shared practice invites a precise question.",
+        "aesthetic": "Keep the relevant object, count or date legible; protect private details that are unnecessary to the inference.",
+        "narrative_function": "Each Book begins with a local discrepancy that can be answered fairly from available evidence; the mechanism may vary across Books.",
+        "transition": "A small mismatch makes the stated purpose or interval matter.",
+        "parallel_with": []
+      },
+      {
+        "id": "fair_inquiry",
+        "title": "Inquiry within privacy",
+        "order": 2,
+        "scope": "series",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "Unease without easy accusation; the reader tests plausible explanations alongside the neighbors.",
+        "aesthetic": "Keep the relevant object, count or date legible; protect private details that are unnecessary to the inference.",
+        "narrative_function": "Neighbors test what the evidence measures and distinguishes without inferring an identity, motive or future consent.",
+        "transition": "A fair clue resolves the local question without turning care into wrongdoing.",
+        "parallel_with": []
+      },
+      {
+        "id": "practice_changes",
+        "title": "A practice changes",
+        "order": 3,
+        "scope": "series",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "Recognition, followed by tenderness and earned trust.",
+        "aesthetic": "Keep the relevant object, count or date legible; protect private details that are unnecessary to the inference.",
+        "narrative_function": "The answer changes how the shared building makes room for care while preserving the affected resident's choice and keeping private details out of public display.",
+        "transition": "The local mystery closes; its learning may inform later Books without imposing a standing duty or closing the ongoing Series.",
+        "parallel_with": []
+      }
+    ],
+    "open_questions": [
+      "How can shared practices preserve affected residents' choices and keep private details out of public display?"
+    ],
+    "open_question_ids": [
+      "q-series-practice-privacy"
+    ],
+    "opportunities": [],
+    "interpretations": [],
+    "emotion_targets": [
+      {
+        "id": "curiosity",
+        "emotion": "surprise",
+        "role": "primary",
+        "intended_effect": "Invite the reader to ask what the shared record actually says about the interval.",
+        "eliciting_condition": "A visible discrepancy can be explained by more than one fair account of dates or scope.",
+        "aesthetic_strategy": "Present the relevant clue plainly and let the reader compare it with the stated interval.",
+        "provenance": "author_declared"
+      },
+      {
+        "id": "unease",
+        "emotion": "fear",
+        "role": "supporting",
+        "intended_effect": "Make the consequences of mistaken assumptions felt without suggesting that consensual care is sinister.",
+        "eliciting_condition": "An outdated count could be mistaken for a current offer, while asking for a name would violate privacy.",
+        "aesthetic_strategy": "Keep the pressure practical and interpersonal; do not manufacture a villain or threat.",
+        "provenance": "author_declared"
+      },
+      {
+        "id": "recognition",
+        "emotion": "surprise",
+        "role": "supporting",
+        "intended_effect": "Give the reader the pleasure of seeing how the dates and stated boundaries explain the discrepancy.",
+        "eliciting_condition": "Earlier evidence connects to the precise interval and purpose of the offer.",
+        "aesthetic_strategy": "Make the resolution follow from clues already available and keep its scope bounded.",
+        "provenance": "author_declared"
+      }
+    ],
+    "complex_emotions": [
+      {
+        "id": "tender_recognition",
+        "title": "Tender recognition",
+        "basic_emotions": [
+          "surprise",
+          "joy"
+        ],
+        "context": "The reader understands the fair answer and sees neighbors respond with care without converting the resident's choice into a public claim."
+      },
+      {
+        "id": "earned_trust",
+        "title": "Earned trust",
+        "basic_emotions": [
+          "joy",
+          "fear"
+        ],
+        "context": "Confidence grows because neighbors respect the limits of what an offer says, even while the reader remains aware that future care is not guaranteed."
+      }
+    ],
+    "genre_contracts": [
+      {
+        "genre_node_id": "mystery_genre",
+        "role": "governing",
+        "emotion_target_ids": [
+          "curiosity",
+          "unease",
+          "recognition"
+        ],
+        "complex_emotion_ids": [
+          "tender_recognition",
+          "earned_trust"
+        ],
+        "trope_functions": [
+          "A visible, fair clue lets the reader determine what a shared count or record actually includes.",
+          "A useful public record communicates the scope of evidence without identifying the person whose action is not established."
+        ],
+        "trope_function_refs": [
+          {
+            "function_index": 0,
+            "trope_node_id": "fair_time_clue"
+          },
+          {
+            "function_index": 1,
+            "trope_node_id": "bounded_public_record"
+          }
+        ],
+        "narrative_engine": "A bounded discrepancy in a shared practice prompts a fair inquiry; visible evidence resolves the local question, and the answer changes the practice without making consensual care a villain.",
+        "structural_pattern": "Establish the discrepancy, preserve plausible readings, use a visible record or mechanism to test them, reveal what the evidence does and does not establish, then make a proportionate practice change.",
+        "aesthetic_strategies": [
+          "Make dates, counts and mechanisms readable as clues.",
+          "Keep identities and reasons private when they are not needed to solve the question.",
+          "Allow social tenderness alongside intellectual satisfaction."
+        ],
+        "payoff_expectations": [
+          "Each Book resolves its central local mystery through evidence available to the reader.",
+          "The answer preserves resident choice and does not imply that an expired offer renews itself.",
+          "A changed practice carries learning forward without closing the accepted ongoing Series."
+        ]
+      }
+    ],
+    "genre_interactions": []
+  },
+  "candidate_request_sha256": "e8fc228a92c22915fe054e53fdba6393a0a2107ea2fa65c9b28da5a3f02434f5",
+  "review": {
+    "request_sha256": "1ec09f956c0c875024f0fadac4433dfb425772771b7e99deb16b896c2d7ceffd",
+    "source_sha256": "63a5bb94e5b9fa9924cf5603cf271f62ea80b64d1b417c805b685a874f9f1b00",
+    "candidate": {
+      "schema_version": 2,
+      "summary": "Rooms in Common remains an ongoing Series of fair, bounded mysteries in one shared building. Books 1-6 established purpose-bound offers and open intervals. Books 7-11 then use distinct local engines: a rain-basin seep, a washer machine-cycle count, a theatre cue-version mismatch, a landing sensor blind zone, and a rooftop/courtyard airflow discrepancy. Across these cases, inspectable evidence resolves what the local clue establishes while resident identity, private reasons, and future consent remain outside public inference. Inez's evidence practice and her changing, freely chosen connection with Nessa can continue without creating a standing duty. Book 11, The Courtyard Compass, is the current selected Book; the Series remains open.",
+      "nodes": [
+        {
+          "id": "local_mystery_engine",
+          "title": "Fair bounded local mystery",
+          "category": "engine",
+          "summary": "Neighbors explain distinct local discrepancies through fair evidence available to the reader. Privacy, partial records, and bounded access resist easy attribution. An answer changes only what the local evidence warrants and keeps the Series open.",
+          "scope": "series",
+          "parent_id": null
+        },
+        {
+          "id": "mystery_genre",
+          "title": "Fair-play mystery",
+          "category": "genre",
+          "summary": "Every Book resolves its central local puzzle through evidence available in the story, without making consensual care a villainous act.",
+          "scope": "series",
+          "parent_id": null
+        },
+        {
+          "id": "offer_interval_thread",
+          "title": "Purpose and interval of care",
+          "category": "thread",
+          "summary": "Books 1-6 establish that access and care offers are bounded by person, purpose, and interval; an end date does not renew itself. This remains a constraint where relevant without making every later Book repeat a rota or permission puzzle.",
+          "scope": "series",
+          "parent_id": null
+        },
+        {
+          "id": "resident_choice_theme",
+          "title": "Care with resident-controlled choice",
+          "category": "theme",
+          "summary": "Shared practices can make care dependable only when affected residents retain choice, private details stay private, and an end date does not renew itself.",
+          "scope": "series",
+          "parent_id": null
+        },
+        {
+          "id": "fair_time_clue",
+          "title": "Fair, scope-aware clue",
+          "category": "trope",
+          "summary": "A reader can test what an observation, record, or mechanism establishes and what it cannot establish about a person. Books 7-11 vary the evidence form rather than repeat one count or record puzzle.",
+          "scope": "series",
+          "parent_id": null
+        },
+        {
+          "id": "bounded_public_record",
+          "title": "Evidence with an explicit scope",
+          "category": "trope",
+          "summary": "A clue communicates its scope without exposing who acted or why. It may be a record, visible mechanism, version history, or comparison of airflow at permitted public points.",
+          "scope": "series",
+          "parent_id": null
+        },
+        {
+          "id": "curious_reader",
+          "title": "Curiosity moving toward recognition",
+          "category": "reader_experience",
+          "summary": "The reader follows a legible local discrepancy through uncertainty and fair comparison to recognition, then sees neighbors preserve tenderness and choice.",
+          "scope": "series",
+          "parent_id": null
+        },
+        {
+          "id": "book7_basin_seep",
+          "title": "Book 7 rain-basin seep",
+          "category": "engine",
+          "summary": "The Quiet Basin resolves a rain-basin seep through measured water levels and a bounded physical test; inspection permission ends with the inspection.",
+          "scope": "book 7",
+          "parent_id": null
+        },
+        {
+          "id": "book8_machine_cycle",
+          "title": "Book 8 machine-cycle discrepancy",
+          "category": "engine",
+          "summary": "The Extra Turn resolves a washer total one cycle above the wash sign-up: the scheduled tub-clean program advances the same machine counter. A visible indicator and dated maintenance notice make the distinction fair; the count does not identify a resident wash.",
+          "scope": "book 8",
+          "parent_id": null
+        },
+        {
+          "id": "service_cycle_clue",
+          "title": "Visible maintenance-cycle evidence",
+          "category": "structure",
+          "summary": "The tub-clean indicator and dated maintenance notice let the reader test whether the extra display count is a machine program rather than a resident wash.",
+          "scope": "book 8",
+          "parent_id": "book8_machine_cycle"
+        },
+        {
+          "id": "count_scope_preserves_privacy",
+          "title": "A count is not a person",
+          "category": "theme",
+          "summary": "The display measures machine programs, not residents. The explanation remains useful without names, motives, sign-ins, or surveillance.",
+          "scope": "book 8",
+          "parent_id": "book8_machine_cycle"
+        },
+        {
+          "id": "book9_cue_version",
+          "title": "Book 9 rehearsal-page version",
+          "category": "engine",
+          "summary": "The Missing Cue resolves a rehearsal cue mismatch through the superseded prompt page and current script without naming the performer or disclosing the private reason. Inez and Nessa choose one dinner.",
+          "scope": "book 9",
+          "parent_id": null
+        },
+        {
+          "id": "book10_sensor_blind_zone",
+          "title": "Book 10 landing-sensor blind zone",
+          "category": "engine",
+          "summary": "The Dark Landing resolves a motion-sensor blind zone through one bounded repeat test at the same position. Inez and Nessa share one bounded interview conversation; Nessa's career decision remains open.",
+          "scope": "book 10",
+          "parent_id": null
+        },
+        {
+          "id": "book11_airflow_discrepancy",
+          "title": "Book 11 rooftop/courtyard airflow discrepancy",
+          "category": "engine",
+          "summary": "The Courtyard Compass selects a rooftop vane that appears to disagree with a sheltered courtyard ribbon. A neighboring parapet redirects prevailing air into a local rooftop eddy; the question concerns different observation points, not resident behavior.",
+          "scope": "book 11",
+          "parent_id": null
+        },
+        {
+          "id": "book11_airflow_comparison",
+          "title": "Book 11 permitted airflow comparison",
+          "category": "structure",
+          "summary": "Visible comparison at two permitted public locations supports the accepted airflow answer. The exact observation sequence and one-time access decision remain Book-level work; no monitoring duty is implied.",
+          "scope": "book 11",
+          "parent_id": "book11_airflow_discrepancy"
+        },
+        {
+          "id": "inez_evidence_practice",
+          "title": "Inez checks the scope of evidence",
+          "category": "thread",
+          "summary": "Across Books 8-11, Inez checks what a count, version mark, sensor test, or airflow observation establishes before attributing a discrepancy to a person. This carries forward as judgment, not a mandatory investigator role.",
+          "scope": "series",
+          "parent_id": null
+        },
+        {
+          "id": "nessa_open_career_choice",
+          "title": "Nessa's career choice remains hers",
+          "category": "thread",
+          "summary": "Accepted Book 10 leaves Nessa's possible interview and career choice open. Book 11 keeps that decision separate from its mystery and from any invitation to meet.",
+          "scope": "series",
+          "parent_id": null
+        },
+        {
+          "id": "inez_nessa_optional_contact",
+          "title": "Inez and Nessa's unpromised contact",
+          "category": "thread",
+          "summary": "The accepted Books establish one chosen dinner and one bounded conversation. Book 11 may allow one freely chosen meeting that changes their significance without becoming a standing plan, assignment, or pressure on Nessa's career choice.",
+          "scope": "series",
+          "parent_id": null
+        }
+      ],
+      "links": [
+        {
+          "id": "engine_uses_mystery",
+          "source": "local_mystery_engine",
+          "target": "mystery_genre",
+          "function": "is structured as"
+        },
+        {
+          "id": "engine_tracks_intervals",
+          "source": "local_mystery_engine",
+          "target": "offer_interval_thread",
+          "function": "retains as a constraint where relevant without requiring repetition"
+        },
+        {
+          "id": "thread_protects_choice",
+          "source": "offer_interval_thread",
+          "target": "resident_choice_theme",
+          "function": "makes concrete"
+        },
+        {
+          "id": "clue_supports_fairness",
+          "source": "fair_time_clue",
+          "target": "mystery_genre",
+          "function": "enables fair inference in"
+        },
+        {
+          "id": "record_preserves_privacy",
+          "source": "bounded_public_record",
+          "target": "resident_choice_theme",
+          "function": "states only what evidence establishes"
+        },
+        {
+          "id": "engine_builds_curiosity",
+          "source": "local_mystery_engine",
+          "target": "curious_reader",
+          "function": "elicits and resolves curiosity through distinct evidence forms"
+        },
+        {
+          "id": "book7_is_local_mystery",
+          "source": "local_mystery_engine",
+          "target": "book7_basin_seep",
+          "function": "takes a measured physical form in"
+        },
+        {
+          "id": "book8_is_local_mystery",
+          "source": "local_mystery_engine",
+          "target": "book8_machine_cycle",
+          "function": "takes a machine-cycle form in"
+        },
+        {
+          "id": "maintenance_clue_tests_count",
+          "source": "service_cycle_clue",
+          "target": "book8_machine_cycle",
+          "function": "fairly explains the machine-cycle discrepancy in"
+        },
+        {
+          "id": "machine_count_not_person",
+          "source": "book8_machine_cycle",
+          "target": "count_scope_preserves_privacy",
+          "function": "is limited by"
+        },
+        {
+          "id": "public_label_preserves_privacy",
+          "source": "bounded_public_record",
+          "target": "count_scope_preserves_privacy",
+          "function": "makes the evidence distinction usable through"
+        },
+        {
+          "id": "book9_is_local_mystery",
+          "source": "local_mystery_engine",
+          "target": "book9_cue_version",
+          "function": "takes a version-history form in"
+        },
+        {
+          "id": "book10_is_local_mystery",
+          "source": "local_mystery_engine",
+          "target": "book10_sensor_blind_zone",
+          "function": "takes a bounded repeat-test form in"
+        },
+        {
+          "id": "book11_is_local_mystery",
+          "source": "local_mystery_engine",
+          "target": "book11_airflow_discrepancy",
+          "function": "takes a spatial airflow form in"
+        },
+        {
+          "id": "book11_clue_supports_answer",
+          "source": "book11_airflow_comparison",
+          "target": "book11_airflow_discrepancy",
+          "function": "fairly distinguishes local air flows in"
+        },
+        {
+          "id": "evidence_practice_informs_engine",
+          "source": "inez_evidence_practice",
+          "target": "local_mystery_engine",
+          "function": "carries forward as a check on attribution across"
+        },
+        {
+          "id": "evidence_practice_checks_scope",
+          "source": "inez_evidence_practice",
+          "target": "bounded_public_record",
+          "function": "asks what each clue can establish"
+        },
+        {
+          "id": "nessa_choice_not_a_clue",
+          "source": "nessa_open_career_choice",
+          "target": "book11_airflow_discrepancy",
+          "function": "is kept separate from"
+        },
+        {
+          "id": "contact_history_book9",
+          "source": "inez_nessa_optional_contact",
+          "target": "book9_cue_version",
+          "function": "begins with one chosen dinner in"
+        },
+        {
+          "id": "contact_history_book10",
+          "source": "inez_nessa_optional_contact",
+          "target": "book10_sensor_blind_zone",
+          "function": "continues as one bounded conversation in"
+        },
+        {
+          "id": "contact_choice_book11",
+          "source": "inez_nessa_optional_contact",
+          "target": "book11_airflow_discrepancy",
+          "function": "may continue through one freely chosen meeting in"
+        },
+        {
+          "id": "contact_preserves_open_choice",
+          "source": "inez_nessa_optional_contact",
+          "target": "nessa_open_career_choice",
+          "function": "does not decide or pressure"
+        }
+      ],
+      "phases": [
+        {
+          "id": "discrepancy",
+          "title": "A legible local discrepancy",
+          "order": 1,
+          "scope": "series",
+          "genres": [
+            {
+              "genre": "mystery",
+              "role": "governing"
+            }
+          ],
+          "genre_activations": [],
+          "reader_experience": "Curiosity: a visible object, record, or shared practice invites a precise question.",
+          "aesthetic": "Let the reader inspect the relevant evidence; do not imply that different measures are interchangeable.",
+          "narrative_function": "Each Book establishes one bounded local mystery with a distinct, readable evidence domain. The Series varies its mechanisms instead of repeating one puzzle format.",
+          "transition": "A discrepancy offers more than one plausible explanation without making private life the evidence.",
+          "parallel_with": []
+        },
+        {
+          "id": "fair_inquiry",
+          "title": "Inquiry within the evidence boundary",
+          "order": 2,
+          "scope": "series",
+          "genres": [
+            {
+              "genre": "mystery",
+              "role": "governing"
+            }
+          ],
+          "genre_activations": [],
+          "reader_experience": "Unease without easy accusation; the reader tests plausible explanations alongside the neighbors.",
+          "aesthetic": "Keep the relevant measurement, record, or version legible; protect identities, schedules, and reasons unnecessary to the inference.",
+          "narrative_function": "Neighbors compare what public evidence establishes and what it leaves open. Permission is current and purpose-bound; Nessa's private decision is never inferred from the mystery.",
+          "transition": "A fair clue resolves the local question without making consensual care wrongdoing.",
+          "parallel_with": []
+        },
+        {
+          "id": "practice_changes",
+          "title": "A proportionate answer and chosen response",
+          "order": 3,
+          "scope": "series",
+          "genres": [
+            {
+              "genre": "mystery",
+              "role": "governing"
+            }
+          ],
+          "genre_activations": [],
+          "reader_experience": "Recognition, followed by tenderness and earned trust.",
+          "aesthetic": "Let the answer clarify the local discrepancy; allow relationships to change through specific choices without making those choices public obligations.",
+          "narrative_function": "The local answer changes only what the evidence warrants. Neighbors preserve resident choice; accumulated Series meaning informs later Books without imposing a standing role, promise, or ending.",
+          "transition": "The local mystery closes while the ongoing Series remains open to a different bounded question.",
+          "parallel_with": []
+        }
+      ],
+      "open_questions": [
+        "How can shared practices preserve affected residents' choices and keep private details out of public display?"
+      ],
+      "open_question_ids": [
+        "q-series-practice-privacy"
+      ],
+      "opportunities": [],
+      "interpretations": [],
+      "emotion_targets": [
+        {
+          "id": "curiosity",
+          "emotion": "surprise",
+          "role": "primary",
+          "intended_effect": "Invite the reader to ask what a visible local discrepancy actually establishes.",
+          "eliciting_condition": "Different public observations, records, or mechanisms support more than one plausible account.",
+          "aesthetic_strategy": "Present evidence plainly; let the reader compare its scope before attribution.",
+          "provenance": "author_declared"
+        },
+        {
+          "id": "unease",
+          "emotion": "fear",
+          "role": "supporting",
+          "intended_effect": "Make the cost of a mistaken inference felt without presenting consensual care as sinister.",
+          "eliciting_condition": "A public discrepancy could be misread as someone's act, or one bounded answer could be mistaken for continuing consent.",
+          "aesthetic_strategy": "Keep pressure practical and interpersonal; do not manufacture a villain or standing duty.",
+          "provenance": "author_declared"
+        },
+        {
+          "id": "recognition",
+          "emotion": "surprise",
+          "role": "supporting",
+          "intended_effect": "Give the reader satisfaction in seeing how local evidence fairly explains the discrepancy.",
+          "eliciting_condition": "An earlier visible clue connects to the precise scope of the final explanation.",
+          "aesthetic_strategy": "Make resolution follow from evidence already available and keep its claim proportionate.",
+          "provenance": "author_declared"
+        }
+      ],
+      "complex_emotions": [
+        {
+          "id": "tender_recognition",
+          "title": "Tender recognition",
+          "basic_emotions": [
+            "surprise",
+            "joy"
+          ],
+          "context": "The reader understands a fair local answer and sees neighbors respond with tenderness without converting a person's choice into a public claim."
+        },
+        {
+          "id": "earned_trust",
+          "title": "Earned trust",
+          "basic_emotions": [
+            "joy",
+            "fear"
+          ],
+          "context": "Confidence grows because neighbors respect the limits of evidence, permission, and future consent while leaving the ongoing Series open."
+        }
+      ],
+      "genre_contracts": [
+        {
+          "genre_node_id": "mystery_genre",
+          "role": "governing",
+          "emotion_target_ids": [
+            "curiosity",
+            "unease",
+            "recognition"
+          ],
+          "complex_emotion_ids": [
+            "tender_recognition",
+            "earned_trust"
+          ],
+          "trope_functions": [
+            "A visible, fair clue lets the reader test what a local observation or mechanism establishes.",
+            "Public evidence communicates its scope without identifying the person whose action or reason is not established."
+          ],
+          "trope_function_refs": [
+            {
+              "function_index": 0,
+              "trope_node_id": "fair_time_clue"
+            },
+            {
+              "function_index": 1,
+              "trope_node_id": "bounded_public_record"
+            }
+          ],
+          "narrative_engine": "A distinct bounded discrepancy prompts a fair inquiry; visible evidence resolves the local question and preserves resident choice without making consensual care a villain.",
+          "structural_pattern": "Establish a legible discrepancy, preserve plausible readings, compare evidence within permitted scope, reveal what it does and does not establish, then make only a proportionate response.",
+          "aesthetic_strategies": [
+            "Make the relevant object, measurement, or version difference readable as a clue.",
+            "Keep identities and reasons private when they are not needed to solve the question.",
+            "Allow social tenderness alongside intellectual satisfaction."
+          ],
+          "payoff_expectations": [
+            "Each Book resolves its central local mystery through evidence available to the reader.",
+            "The answer preserves resident choice and does not imply that an expired offer or one-time permission renews itself.",
+            "A proportionate response carries learning forward without closing the accepted ongoing Series."
+          ]
+        }
+      ],
+      "genre_interactions": []
+    },
+    "governing_objective": {
+      "authority": "author_expressed",
+      "story_vision": "Rooms in Common remains an ongoing Series of fair, bounded mysteries in one shared building. Each answer should come from evidence a reader can follow and should change how neighbors make room for care without treating consensual care as suspicious. Shared practices preserve each affected resident's choice and keep private details out of public view; access remains bounded by purpose and interval, and an end date never renews itself. Books 1-6 established the history of dated offers and open intervals. Book 7, The Quiet Basin, resolved a rain-basin seep through measured physical evidence and a bounded inspection. Book 8, The Extra Turn, distinguished the washer's tub-clean cycle from a resident wash. Book 9, The Missing Cue, resolved a rehearsal-page version mismatch without identifying the performer or private reason; Inez and Nessa chose one dinner. Book 10, The Dark Landing, resolved a motion-sensor blind spot by a bounded repeat test; Inez and Nessa had one bounded conversation, and Nessa's career decision remains open. The accepted Book 11 Direction, The Courtyard Compass, selects a rooftop weather-vane and sheltered-courtyard airflow discrepancy, explained by a local eddy at a neighboring parapet. Inez and Nessa may pursue separate choices, with at most one freely chosen later meeting and no continuing obligation. The Series remains ongoing. These statements are a noncanonical working Story Vision; accepted Series and Book Directions retain their own authority.",
+      "instruction": "Revise the whole Series Architecture to reconcile accepted Books 1-10 and the accepted Book 11 Direction. Keep the Series ongoing and preserve the fair local mystery, bounded current permission, resident privacy, and resident-controlled choice. Treat Books 7-10 as distinct accepted history: rain-basin seep, washer machine-cycle count, theatre cue-version mismatch, and landing motion-sensor blind zone. Preserve Book 8's exact visible tub-clean indicator, dated maintenance notice, and the limit that a machine-program count does not identify a resident wash; retain those as historical Book 8 evidence rather than dropping their architecture nodes. Preserve the longitudinal evidence practice without making every future Book another interval/count puzzle. Integrate Book 9's one dinner, Book 10's one bounded interview conversation, Nessa's still-open career choice, and Book 11's accepted rooftop-vane/courtyard-ribbon airflow mystery. Book 11 should be the current selected Book, with Inez and Nessa pursuing independent choices and at most one freely chosen meeting that creates no standing obligation. Preserve the accepted parapet-eddy answer, curiosity and earned-trust experience, and limits on private evidence. Keep Book-specific implementation open: do not invent Chapters, scenes, suspects, prose, a permission grant, or a new Series ending. Update whole-architecture nodes, relationships, phases and experience projections so current accepted history and selected Book 11 fit coherently.",
+      "note": "The author's expressed creative objective for this working proposal. It is not accepted Story Identity, and the candidate summary is an interpretation of it rather than the objective itself."
+    },
+    "premise_status": {
+      "authority": "working_architecture_not_canon",
+      "author_expressed": {
+        "source": "story_vision_and_author_named_emotion_targets",
+        "emotion_targets": [
+          "curiosity",
+          "recognition",
+          "unease"
+        ],
+        "note": "A source-origin claim only: the author's own text names this emotion. It is not acceptance of the agent's elaboration."
+      },
+      "accepted": {
+        "source": null,
+        "commitments": {}
+      },
+      "provisional_agent_interpretation": {
+        "summary": true,
+        "nodes": [
+          "book10_sensor_blind_zone",
+          "book11_airflow_comparison",
+          "book11_airflow_discrepancy",
+          "book7_basin_seep",
+          "book8_machine_cycle",
+          "book9_cue_version",
+          "bounded_public_record",
+          "count_scope_preserves_privacy",
+          "curious_reader",
+          "fair_time_clue",
+          "inez_evidence_practice",
+          "inez_nessa_optional_contact",
+          "local_mystery_engine",
+          "mystery_genre",
+          "nessa_open_career_choice",
+          "offer_interval_thread",
+          "resident_choice_theme",
+          "service_cycle_clue"
+        ],
+        "links": [
+          "book10_is_local_mystery",
+          "book11_clue_supports_answer",
+          "book11_is_local_mystery",
+          "book7_is_local_mystery",
+          "book8_is_local_mystery",
+          "book9_is_local_mystery",
+          "clue_supports_fairness",
+          "contact_choice_book11",
+          "contact_history_book10",
+          "contact_history_book9",
+          "contact_preserves_open_choice",
+          "engine_builds_curiosity",
+          "engine_tracks_intervals",
+          "engine_uses_mystery",
+          "evidence_practice_checks_scope",
+          "evidence_practice_informs_engine",
+          "machine_count_not_person",
+          "maintenance_clue_tests_count",
+          "nessa_choice_not_a_clue",
+          "public_label_preserves_privacy",
+          "record_preserves_privacy",
+          "thread_protects_choice"
+        ],
+        "note": "Every node, link and the summary are noncanonical working material proposed by the agent."
+      },
+      "unresolved": {
+        "open_questions": [
+          "How can shared practices preserve affected residents' choices and keep private details out of public display?"
+        ]
+      }
+    },
+    "working_interpretations": {
+      "authority": "agent_interpretation",
+      "count": 0,
+      "items": [],
+      "requires_author_decision": [],
+      "note": "Consequential readings the agent is using while proposing this architecture. They are recommendations, not author-established commitments, and none becomes canon without the existing acceptance path."
+    },
+    "author_emotion_grounding": [
+      {
+        "id": "curiosity",
+        "emotion": "surprise",
+        "experience_named_by_author": false,
+        "emotion_named_by_author": false
+      },
+      {
+        "id": "unease",
+        "emotion": "fear",
+        "experience_named_by_author": false,
+        "emotion_named_by_author": false
+      },
+      {
+        "id": "recognition",
+        "emotion": "surprise",
+        "experience_named_by_author": false,
+        "emotion_named_by_author": false
+      }
+    ],
+    "question_changes": {
+      "identity_introduced": false,
+      "questions": [
+        {
+          "id": "q-series-practice-privacy",
+          "index": 0,
+          "text": "How can shared practices preserve affected residents' choices and keep private details out of public display?",
+          "status": "unchanged",
+          "previous_index": 0,
+          "previous_text": "How can shared practices preserve affected residents' choices and keep private details out of public display?"
+        }
+      ],
+      "removed": []
+    },
+    "design_guidance_sha256": "df6d5adc303abb96c19f65f5f9e3330e0802d1fc1c7cb6db04d42e15af1160b0",
+    "authority": "working_architecture_comparison_not_story_impact",
+    "requested_change": "Revise the whole Series Architecture to reconcile accepted Books 1-10 and the accepted Book 11 Direction. Keep the Series ongoing and preserve the fair local mystery, bounded current permission, resident privacy, and resident-controlled choice. Treat Books 7-10 as distinct accepted history: rain-basin seep, washer machine-cycle count, theatre cue-version mismatch, and landing motion-sensor blind zone. Preserve Book 8's exact visible tub-clean indicator, dated maintenance notice, and the limit that a machine-program count does not identify a resident wash; retain those as historical Book 8 evidence rather than dropping their architecture nodes. Preserve the longitudinal evidence practice without making every future Book another interval/count puzzle. Integrate Book 9's one dinner, Book 10's one bounded interview conversation, Nessa's still-open career choice, and Book 11's accepted rooftop-vane/courtyard-ribbon airflow mystery. Book 11 should be the current selected Book, with Inez and Nessa pursuing independent choices and at most one freely chosen meeting that creates no standing obligation. Preserve the accepted parapet-eddy answer, curiosity and earned-trust experience, and limits on private evidence. Keep Book-specific implementation open: do not invent Chapters, scenes, suspects, prose, a permission grant, or a new Series ending. Update whole-architecture nodes, relationships, phases and experience projections so current accepted history and selected Book 11 fit coherently.",
+    "changes": {
+      "nodes": {
+        "added": [
+          "book10_sensor_blind_zone",
+          "book11_airflow_comparison",
+          "book11_airflow_discrepancy",
+          "book7_basin_seep",
+          "book9_cue_version",
+          "inez_evidence_practice",
+          "inez_nessa_optional_contact",
+          "nessa_open_career_choice"
+        ],
+        "removed": [],
+        "changed": [
+          "book8_machine_cycle",
+          "bounded_public_record",
+          "count_scope_preserves_privacy",
+          "curious_reader",
+          "fair_time_clue",
+          "local_mystery_engine",
+          "mystery_genre",
+          "offer_interval_thread",
+          "service_cycle_clue"
+        ]
+      },
+      "links": {
+        "added": [
+          "book10_is_local_mystery",
+          "book11_clue_supports_answer",
+          "book11_is_local_mystery",
+          "book7_is_local_mystery",
+          "book9_is_local_mystery",
+          "contact_choice_book11",
+          "contact_history_book10",
+          "contact_history_book9",
+          "contact_preserves_open_choice",
+          "evidence_practice_checks_scope",
+          "evidence_practice_informs_engine",
+          "nessa_choice_not_a_clue"
+        ],
+        "removed": [],
+        "changed": [
+          "book8_is_local_mystery",
+          "engine_builds_curiosity",
+          "engine_tracks_intervals",
+          "maintenance_clue_tests_count",
+          "public_label_preserves_privacy",
+          "record_preserves_privacy"
+        ]
+      },
+      "phases": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "discrepancy",
+          "fair_inquiry",
+          "practice_changes"
+        ]
+      },
+      "emotion_targets": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "curiosity",
+          "recognition",
+          "unease"
+        ]
+      },
+      "complex_emotions": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "earned_trust",
+          "tender_recognition"
+        ]
+      },
+      "genre_contracts": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "mystery_genre"
+        ]
+      },
+      "genre_interactions": {
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "summary_changed": true,
+      "note": "Working architecture proposal only. Accepted Identity, Structure, Book, relations and prose remain unchanged. Any real downstream impact needs the existing source-backed impact/revision workflows."
+    },
+    "changed_components": [
+      {
+        "kind": "summary",
+        "id": "summary",
+        "title": "Governing summary",
+        "change": "changed",
+        "before": "Rooms in Common remains an ongoing Series of fair, bounded mysteries in one shared building. Each Book answers a local discrepancy from evidence the reader can inspect, then changes a shared practice without exposing residents or making consensual care suspicious. Books 1-6 established the history of dated offers and open intervals. Accepted Book 7, The Quiet Basin, resolved a distinct rain-basin seep through measured physical evidence and a bounded inspection. The accepted Book 8 Direction, The Extra Turn, selects a different machine-count mystery: the washer display includes a scheduled tub-clean cycle. This selected Book remains part of an open Series, not its conclusion.",
+        "after": "Rooms in Common remains an ongoing Series of fair, bounded mysteries in one shared building. Books 1-6 established purpose-bound offers and open intervals. Books 7-11 then use distinct local engines: a rain-basin seep, a washer machine-cycle count, a theatre cue-version mismatch, a landing sensor blind zone, and a rooftop/courtyard airflow discrepancy. Across these cases, inspectable evidence resolves what the local clue establishes while resident identity, private reasons, and future consent remain outside public inference. Inez's evidence practice and her changing, freely chosen connection with Nessa can continue without creating a standing duty. Book 11, The Courtyard Compass, is the current selected Book; the Series remains open.",
+        "changed_fields": [
+          "summary"
+        ]
+      },
+      {
+        "kind": "node",
+        "id": "book10_sensor_blind_zone",
+        "title": "Book 10 landing-sensor blind zone",
+        "change": "added",
+        "before": "(not present)",
+        "after": "The Dark Landing resolves a motion-sensor blind zone through one bounded repeat test at the same position. Inez and Nessa share one bounded interview conversation; Nessa's career decision remains open.",
+        "changed_fields": []
+      },
+      {
+        "kind": "node",
+        "id": "book11_airflow_comparison",
+        "title": "Book 11 permitted airflow comparison",
+        "change": "added",
+        "before": "(not present)",
+        "after": "Visible comparison at two permitted public locations supports the accepted airflow answer. The exact observation sequence and one-time access decision remain Book-level work; no monitoring duty is implied.",
+        "changed_fields": []
+      },
+      {
+        "kind": "node",
+        "id": "book11_airflow_discrepancy",
+        "title": "Book 11 rooftop/courtyard airflow discrepancy",
+        "change": "added",
+        "before": "(not present)",
+        "after": "The Courtyard Compass selects a rooftop vane that appears to disagree with a sheltered courtyard ribbon. A neighboring parapet redirects prevailing air into a local rooftop eddy; the question concerns different observation points, not resident behavior.",
+        "changed_fields": []
+      },
+      {
+        "kind": "node",
+        "id": "book7_basin_seep",
+        "title": "Book 7 rain-basin seep",
+        "change": "added",
+        "before": "(not present)",
+        "after": "The Quiet Basin resolves a rain-basin seep through measured water levels and a bounded physical test; inspection permission ends with the inspection.",
+        "changed_fields": []
+      },
+      {
+        "kind": "node",
+        "id": "book9_cue_version",
+        "title": "Book 9 rehearsal-page version",
+        "change": "added",
+        "before": "(not present)",
+        "after": "The Missing Cue resolves a rehearsal cue mismatch through the superseded prompt page and current script without naming the performer or disclosing the private reason. Inez and Nessa choose one dinner.",
+        "changed_fields": []
+      },
+      {
+        "kind": "node",
+        "id": "inez_evidence_practice",
+        "title": "Inez checks the scope of evidence",
+        "change": "added",
+        "before": "(not present)",
+        "after": "Across Books 8-11, Inez checks what a count, version mark, sensor test, or airflow observation establishes before attributing a discrepancy to a person. This carries forward as judgment, not a mandatory investigator role.",
+        "changed_fields": []
+      },
+      {
+        "kind": "node",
+        "id": "inez_nessa_optional_contact",
+        "title": "Inez and Nessa's unpromised contact",
+        "change": "added",
+        "before": "(not present)",
+        "after": "The accepted Books establish one chosen dinner and one bounded conversation. Book 11 may allow one freely chosen meeting that changes their significance without becoming a standing plan, assignment, or pressure on Nessa's career choice.",
+        "changed_fields": []
+      },
+      {
+        "kind": "node",
+        "id": "nessa_open_career_choice",
+        "title": "Nessa's career choice remains hers",
+        "change": "added",
+        "before": "(not present)",
+        "after": "Accepted Book 10 leaves Nessa's possible interview and career choice open. Book 11 keeps that decision separate from its mystery and from any invitation to meet.",
+        "changed_fields": []
+      },
+      {
+        "kind": "node",
+        "id": "book8_machine_cycle",
+        "title": "Book 8 machine-cycle discrepancy",
+        "change": "changed",
+        "before": "The accepted Book 8 Direction selects a washer total one cycle above the wash sign-up. The scheduled tub-clean program advances the same machine counter; the discrepancy does not establish an unrecorded resident wash.",
+        "after": "The Extra Turn resolves a washer total one cycle above the wash sign-up: the scheduled tub-clean program advances the same machine counter. A visible indicator and dated maintenance notice make the distinction fair; the count does not identify a resident wash.",
+        "changed_fields": [
+          "parent_id",
+          "summary"
+        ]
+      },
+      {
+        "kind": "node",
+        "id": "bounded_public_record",
+        "title": "Evidence with an explicit scope",
+        "change": "changed",
+        "before": "A shared public record states what its evidence measures without exposing who acted or why. In Book 8, the washer display counts machine programs, not residents; the notice distinguishes a maintenance cycle from a wash without becoming a people-count.",
+        "after": "A clue communicates its scope without exposing who acted or why. It may be a record, visible mechanism, version history, or comparison of airflow at permitted public points.",
+        "changed_fields": [
+          "summary",
+          "title"
+        ]
+      },
+      {
+        "kind": "node",
+        "id": "count_scope_preserves_privacy",
+        "title": "A count is not a person",
+        "change": "changed",
+        "before": "The display measures machine programs, not residents. The explanation remains useful without names, motives, sign-ins or surveillance.",
+        "after": "The display measures machine programs, not residents. The explanation remains useful without names, motives, sign-ins, or surveillance.",
+        "changed_fields": [
+          "parent_id",
+          "summary"
+        ]
+      },
+      {
+        "kind": "node",
+        "id": "curious_reader",
+        "title": "Curiosity moving toward recognition",
+        "change": "changed",
+        "before": "The reader follows a precise discrepancy through uncertainty and a fair test to recognition, then sees neighbors preserve clarity, tenderness and choice. A later Book can change the shared practice without turning the answer into a standing promise.",
+        "after": "The reader follows a legible local discrepancy through uncertainty and fair comparison to recognition, then sees neighbors preserve tenderness and choice.",
+        "changed_fields": [
+          "summary"
+        ]
+      },
+      {
+        "kind": "node",
+        "id": "fair_time_clue",
+        "title": "Fair, scope-aware clue",
+        "change": "changed",
+        "before": "Fair, inspectable records or measurements let the reader distinguish what a count or interval actually covers from what it cannot establish about a person. Book 7 uses dated water levels and a physical test; Book 8 uses the washer display, its visible tub-clean indicator and a dated maintenance notice.",
+        "after": "A reader can test what an observation, record, or mechanism establishes and what it cannot establish about a person. Books 7-11 vary the evidence form rather than repeat one count or record puzzle.",
+        "changed_fields": [
+          "summary",
+          "title"
+        ]
+      },
+      {
+        "kind": "node",
+        "id": "local_mystery_engine",
+        "title": "Fair bounded local mystery",
+        "change": "changed",
+        "before": "Main Series engine. Neighbors explain fair, bounded discrepancies in shared building practices through evidence available to the reader. Privacy and partial records resist easy attribution. The answer changes a practice while preserving resident choice and keeping the Series open. Accepted Book 7 used measured evidence to identify a rain-basin seep; accepted Book 8 selects a different mechanism, a washer counter that includes a scheduled tub-clean program.",
+        "after": "Neighbors explain distinct local discrepancies through fair evidence available to the reader. Privacy, partial records, and bounded access resist easy attribution. An answer changes only what the local evidence warrants and keeps the Series open.",
+        "changed_fields": [
+          "summary"
+        ]
+      },
+      {
+        "kind": "node",
+        "id": "mystery_genre",
+        "title": "Fair-play mystery",
+        "change": "changed",
+        "before": "The Series Direction promises a fair, bounded mystery in every Book; its answer must be inferable from evidence presented in the story.",
+        "after": "Every Book resolves its central local puzzle through evidence available in the story, without making consensual care a villainous act.",
+        "changed_fields": [
+          "summary"
+        ]
+      },
+      {
+        "kind": "node",
+        "id": "offer_interval_thread",
+        "title": "Purpose and interval of care",
+        "change": "changed",
+        "before": "Longitudinal Series thread: access and care offers remain bounded by purpose, person and interval; an end date does not renew itself. Books 1-6 carry this history forward. It informs later Books without forcing every local mystery to repeat a rota or permission puzzle.",
+        "after": "Books 1-6 establish that access and care offers are bounded by person, purpose, and interval; an end date does not renew itself. This remains a constraint where relevant without making every later Book repeat a rota or permission puzzle.",
+        "changed_fields": [
+          "summary"
+        ]
+      },
+      {
+        "kind": "node",
+        "id": "service_cycle_clue",
+        "title": "Visible maintenance-cycle evidence",
+        "change": "changed",
+        "before": "A visible tub-clean indicator and dated maintenance notice allow the reader to test whether the extra count is a machine program rather than a resident wash.",
+        "after": "The tub-clean indicator and dated maintenance notice let the reader test whether the extra display count is a machine program rather than a resident wash.",
+        "changed_fields": [
+          "summary"
+        ]
+      },
+      {
+        "kind": "link",
+        "id": "book10_is_local_mystery",
+        "title": "local_mystery_engine -> book10_sensor_blind_zone",
+        "change": "added",
+        "before": "(not present)",
+        "after": "takes a bounded repeat-test form in",
+        "changed_fields": []
+      },
+      {
+        "kind": "link",
+        "id": "book11_clue_supports_answer",
+        "title": "book11_airflow_comparison -> book11_airflow_discrepancy",
+        "change": "added",
+        "before": "(not present)",
+        "after": "fairly distinguishes local air flows in",
+        "changed_fields": []
+      },
+      {
+        "kind": "link",
+        "id": "book11_is_local_mystery",
+        "title": "local_mystery_engine -> book11_airflow_discrepancy",
+        "change": "added",
+        "before": "(not present)",
+        "after": "takes a spatial airflow form in",
+        "changed_fields": []
+      },
+      {
+        "kind": "link",
+        "id": "book7_is_local_mystery",
+        "title": "local_mystery_engine -> book7_basin_seep",
+        "change": "added",
+        "before": "(not present)",
+        "after": "takes a measured physical form in",
+        "changed_fields": []
+      },
+      {
+        "kind": "link",
+        "id": "book9_is_local_mystery",
+        "title": "local_mystery_engine -> book9_cue_version",
+        "change": "added",
+        "before": "(not present)",
+        "after": "takes a version-history form in",
+        "changed_fields": []
+      },
+      {
+        "kind": "link",
+        "id": "contact_choice_book11",
+        "title": "inez_nessa_optional_contact -> book11_airflow_discrepancy",
+        "change": "added",
+        "before": "(not present)",
+        "after": "may continue through one freely chosen meeting in",
+        "changed_fields": []
+      },
+      {
+        "kind": "link",
+        "id": "contact_history_book10",
+        "title": "inez_nessa_optional_contact -> book10_sensor_blind_zone",
+        "change": "added",
+        "before": "(not present)",
+        "after": "continues as one bounded conversation in",
+        "changed_fields": []
+      },
+      {
+        "kind": "link",
+        "id": "contact_history_book9",
+        "title": "inez_nessa_optional_contact -> book9_cue_version",
+        "change": "added",
+        "before": "(not present)",
+        "after": "begins with one chosen dinner in",
+        "changed_fields": []
+      },
+      {
+        "kind": "link",
+        "id": "contact_preserves_open_choice",
+        "title": "inez_nessa_optional_contact -> nessa_open_career_choice",
+        "change": "added",
+        "before": "(not present)",
+        "after": "does not decide or pressure",
+        "changed_fields": []
+      },
+      {
+        "kind": "link",
+        "id": "evidence_practice_checks_scope",
+        "title": "inez_evidence_practice -> bounded_public_record",
+        "change": "added",
+        "before": "(not present)",
+        "after": "asks what each clue can establish",
+        "changed_fields": []
+      },
+      {
+        "kind": "link",
+        "id": "evidence_practice_informs_engine",
+        "title": "inez_evidence_practice -> local_mystery_engine",
+        "change": "added",
+        "before": "(not present)",
+        "after": "carries forward as a check on attribution across",
+        "changed_fields": []
+      },
+      {
+        "kind": "link",
+        "id": "nessa_choice_not_a_clue",
+        "title": "nessa_open_career_choice -> book11_airflow_discrepancy",
+        "change": "added",
+        "before": "(not present)",
+        "after": "is kept separate from",
+        "changed_fields": []
+      },
+      {
+        "kind": "link",
+        "id": "book8_is_local_mystery",
+        "title": "local_mystery_engine -> book8_machine_cycle",
+        "change": "changed",
+        "before": "takes a distinct current form in",
+        "after": "takes a machine-cycle form in",
+        "changed_fields": [
+          "function"
+        ]
+      },
+      {
+        "kind": "link",
+        "id": "engine_builds_curiosity",
+        "title": "local_mystery_engine -> curious_reader",
+        "change": "changed",
+        "before": "elicits and resolves",
+        "after": "elicits and resolves curiosity through distinct evidence forms",
+        "changed_fields": [
+          "function"
+        ]
+      },
+      {
+        "kind": "link",
+        "id": "engine_tracks_intervals",
+        "title": "local_mystery_engine -> offer_interval_thread",
+        "change": "changed",
+        "before": "repeatedly tests",
+        "after": "retains as a constraint where relevant without requiring repetition",
+        "changed_fields": [
+          "function"
+        ]
+      },
+      {
+        "kind": "link",
+        "id": "maintenance_clue_tests_count",
+        "title": "service_cycle_clue -> book8_machine_cycle",
+        "change": "changed",
+        "before": "fairly explains",
+        "after": "fairly explains the machine-cycle discrepancy in",
+        "changed_fields": [
+          "function"
+        ]
+      },
+      {
+        "kind": "link",
+        "id": "public_label_preserves_privacy",
+        "title": "bounded_public_record -> count_scope_preserves_privacy",
+        "change": "changed",
+        "before": "makes the distinction usable through",
+        "after": "makes the evidence distinction usable through",
+        "changed_fields": [
+          "function"
+        ]
+      },
+      {
+        "kind": "link",
+        "id": "record_preserves_privacy",
+        "title": "bounded_public_record -> resident_choice_theme",
+        "change": "changed",
+        "before": "supports",
+        "after": "states only what evidence establishes",
+        "changed_fields": [
+          "function"
+        ]
+      },
+      {
+        "kind": "phase",
+        "id": "discrepancy",
+        "title": "A legible local discrepancy",
+        "change": "changed",
+        "before": "Each Book begins with a local discrepancy that can be answered fairly from available evidence; the mechanism may vary across Books. | Reader experience: Curiosity: a record or shared practice invites a precise question. | Transition: A small mismatch makes the stated purpose or interval matter.",
+        "after": "Each Book establishes one bounded local mystery with a distinct, readable evidence domain. The Series varies its mechanisms instead of repeating one puzzle format. | Reader experience: Curiosity: a visible object, record, or shared practice invites a precise question. | Transition: A discrepancy offers more than one plausible explanation without making private life the evidence.",
+        "changed_fields": [
+          "aesthetic",
+          "narrative_function",
+          "reader_experience",
+          "title",
+          "transition"
+        ]
+      },
+      {
+        "kind": "phase",
+        "id": "fair_inquiry",
+        "title": "Inquiry within the evidence boundary",
+        "change": "changed",
+        "before": "Neighbors test what the evidence measures and distinguishes without inferring an identity, motive or future consent. | Reader experience: Unease without easy accusation; the reader tests plausible explanations alongside the neighbors. | Transition: A fair clue resolves the local question without turning care into wrongdoing.",
+        "after": "Neighbors compare what public evidence establishes and what it leaves open. Permission is current and purpose-bound; Nessa's private decision is never inferred from the mystery. | Reader experience: Unease without easy accusation; the reader tests plausible explanations alongside the neighbors. | Transition: A fair clue resolves the local question without making consensual care wrongdoing.",
+        "changed_fields": [
+          "aesthetic",
+          "narrative_function",
+          "title",
+          "transition"
+        ]
+      },
+      {
+        "kind": "phase",
+        "id": "practice_changes",
+        "title": "A proportionate answer and chosen response",
+        "change": "changed",
+        "before": "The answer changes how the shared building makes room for care while preserving the affected resident's choice and keeping private details out of public display. | Reader experience: Recognition, followed by tenderness and earned trust. | Transition: The local mystery closes; its learning may inform later Books without imposing a standing duty or closing the ongoing Series.",
+        "after": "The local answer changes only what the evidence warrants. Neighbors preserve resident choice; accumulated Series meaning informs later Books without imposing a standing role, promise, or ending. | Reader experience: Recognition, followed by tenderness and earned trust. | Transition: The local mystery closes while the ongoing Series remains open to a different bounded question.",
+        "changed_fields": [
+          "aesthetic",
+          "narrative_function",
+          "title",
+          "transition"
+        ]
+      },
+      {
+        "kind": "emotion_target",
+        "id": "curiosity",
+        "title": "surprise · primary",
+        "change": "changed",
+        "before": "Invite the reader to ask what the shared record actually says about the interval. | Elicited by: A visible discrepancy can be explained by more than one fair account of dates or scope.",
+        "after": "Invite the reader to ask what a visible local discrepancy actually establishes. | Elicited by: Different public observations, records, or mechanisms support more than one plausible account.",
+        "changed_fields": [
+          "aesthetic_strategy",
+          "eliciting_condition",
+          "intended_effect"
+        ]
+      },
+      {
+        "kind": "emotion_target",
+        "id": "recognition",
+        "title": "surprise · supporting",
+        "change": "changed",
+        "before": "Give the reader the pleasure of seeing how the dates and stated boundaries explain the discrepancy. | Elicited by: Earlier evidence connects to the precise interval and purpose of the offer.",
+        "after": "Give the reader satisfaction in seeing how local evidence fairly explains the discrepancy. | Elicited by: An earlier visible clue connects to the precise scope of the final explanation.",
+        "changed_fields": [
+          "aesthetic_strategy",
+          "eliciting_condition",
+          "intended_effect"
+        ]
+      },
+      {
+        "kind": "emotion_target",
+        "id": "unease",
+        "title": "fear · supporting",
+        "change": "changed",
+        "before": "Make the consequences of mistaken assumptions felt without suggesting that consensual care is sinister. | Elicited by: An outdated count could be mistaken for a current offer, while asking for a name would violate privacy.",
+        "after": "Make the cost of a mistaken inference felt without presenting consensual care as sinister. | Elicited by: A public discrepancy could be misread as someone's act, or one bounded answer could be mistaken for continuing consent.",
+        "changed_fields": [
+          "aesthetic_strategy",
+          "eliciting_condition",
+          "intended_effect"
+        ]
+      },
+      {
+        "kind": "complex_emotion",
+        "id": "earned_trust",
+        "title": "Earned trust",
+        "change": "changed",
+        "before": "Confidence grows because neighbors respect the limits of what an offer says, even while the reader remains aware that future care is not guaranteed. (joy, fear)",
+        "after": "Confidence grows because neighbors respect the limits of evidence, permission, and future consent while leaving the ongoing Series open. (joy, fear)",
+        "changed_fields": [
+          "context"
+        ]
+      },
+      {
+        "kind": "complex_emotion",
+        "id": "tender_recognition",
+        "title": "Tender recognition",
+        "change": "changed",
+        "before": "The reader understands the fair answer and sees neighbors respond with care without converting the resident's choice into a public claim. (surprise, joy)",
+        "after": "The reader understands a fair local answer and sees neighbors respond with tenderness without converting a person's choice into a public claim. (surprise, joy)",
+        "changed_fields": [
+          "context"
+        ]
+      },
+      {
+        "kind": "genre_contract",
+        "id": "mystery_genre",
+        "title": "mystery_genre",
+        "change": "changed",
+        "before": "Role: governing; engine: A bounded discrepancy in a shared practice prompts a fair inquiry; visible evidence resolves the local question, and the answer changes the practice without making consensual care a villain.; structure: Establish the discrepancy, preserve plausible readings, use a visible record or mechanism to test them, reveal what the evidence does and does not establish, then make a proportionate practice change.",
+        "after": "Role: governing; engine: A distinct bounded discrepancy prompts a fair inquiry; visible evidence resolves the local question and preserves resident choice without making consensual care a villain.; structure: Establish a legible discrepancy, preserve plausible readings, compare evidence within permitted scope, reveal what it does and does not establish, then make only a proportionate response.",
+        "changed_fields": [
+          "aesthetic_strategies",
+          "narrative_engine",
+          "payoff_expectations",
+          "structural_pattern",
+          "trope_functions"
+        ]
+      }
+    ],
+    "preserved": {
+      "ids": {
+        "nodes": [
+          "resident_choice_theme"
+        ],
+        "links": [
+          "clue_supports_fairness",
+          "engine_uses_mystery",
+          "machine_count_not_person",
+          "thread_protects_choice"
+        ],
+        "phases": [],
+        "emotion_targets": [],
+        "complex_emotions": [],
+        "genre_contracts": [],
+        "genre_interactions": []
+      },
+      "counts": {
+        "nodes": 1,
+        "links": 4,
+        "phases": 0,
+        "emotion_targets": 0,
+        "complex_emotions": 0,
+        "genre_contracts": 0,
+        "genre_interactions": 0
+      },
+      "author_declared_emotion_targets": [],
+      "author_declared_emotion_changes": [
+        {
+          "id": "curiosity",
+          "before": "primary",
+          "after": "primary",
+          "changed_fields": [
+            "aesthetic_strategy",
+            "eliciting_condition",
+            "intended_effect"
+          ],
+          "status": "changed"
+        },
+        {
+          "id": "unease",
+          "before": "supporting",
+          "after": "supporting",
+          "changed_fields": [
+            "aesthetic_strategy",
+            "eliciting_condition",
+            "intended_effect"
+          ],
+          "status": "changed"
+        },
+        {
+          "id": "recognition",
+          "before": "supporting",
+          "after": "supporting",
+          "changed_fields": [
+            "aesthetic_strategy",
+            "eliciting_condition",
+            "intended_effect"
+          ],
+          "status": "changed"
+        }
+      ],
+      "author_declared_label_meaning": "Source-origin claim: the author's own text names this emotion. The intended effect, eliciting condition and aesthetic strategy are the agent's elaboration until the author reviews them; the label is not author acceptance.",
+      "accepted_constraints": [],
+      "accepted_not_this": []
+    },
+    "proposed_rationale": {
+      "status": "provided",
+      "source": "candidate.summary",
+      "text": "Rooms in Common remains an ongoing Series of fair, bounded mysteries in one shared building. Books 1-6 established purpose-bound offers and open intervals. Books 7-11 then use distinct local engines: a rain-basin seep, a washer machine-cycle count, a theatre cue-version mismatch, a landing sensor blind zone, and a rooftop/courtyard airflow discrepancy. Across these cases, inspectable evidence resolves what the local clue establishes while resident identity, private reasons, and future consent remain outside public inference. Inez's evidence practice and her changing, freely chosen connection with Nessa can continue without creating a standing duty. Book 11, The Courtyard Compass, is the current selected Book; the Series remains open."
+    },
+    "note": "This is a review of a noncanonical working proposal. It does not change accepted Identity, Structure, Realization, Expression or shared ontology.",
+    "prior_request_sha256": "e8fc228a92c22915fe054e53fdba6393a0a2107ea2fa65c9b28da5a3f02434f5"
+  },
+  "governing_objective": null,
+  "premise_status": null,
+  "collaboration": null,
+  "opportunities": {
+    "authority": "noncanonical_opportunity",
+    "count": 0,
+    "items": [],
+    "comparison": {
+      "governing_purpose_authority": "author_expressed",
+      "alternative_count": 0,
+      "alternatives": [],
+      "requires_author_decision": [],
+      "provisional_primary": null,
+      "working_selection_is_not_acceptance": true,
+      "note": "Artistic potential and intention fidelity are separate claims. An alternative is not better because it is more developed, and the expressed direction is not superior because it came first. Any alternative that would replace the author's purpose requires an explicit author decision. A provisional primary direction is a working selection under delegated goal discovery, never accepted Story Identity."
+    },
+    "note": "Incidental creative possibilities the agent noticed while doing the requested work. They are not defects, not required author decisions, and not accepted narrative meaning. Ignoring them is a complete response."
+  },
+  "working_interpretations": {
+    "authority": "agent_interpretation",
+    "count": 0,
+    "items": [],
+    "requires_author_decision": [],
+    "note": "Consequential readings the agent is using while proposing this architecture. They are recommendations, not author-established commitments, and none becomes canon without the existing acceptance path."
+  },
+  "author_emotion_grounding": null,
+  "question_changes": {
+    "identity_introduced": false,
+    "questions": [
+      {
+        "id": "q-series-practice-privacy",
+        "index": 0,
+        "text": "How can shared practices preserve affected residents' choices and keep private details out of public display?",
+        "status": "unchanged",
+        "previous_index": 0,
+        "previous_text": "How can shared practices preserve affected residents' choices and keep private details out of public display?"
+      }
+    ],
+    "removed": []
+  }
+}

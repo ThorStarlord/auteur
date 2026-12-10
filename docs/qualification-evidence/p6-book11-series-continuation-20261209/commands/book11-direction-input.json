@@ -1,0 +1,70 @@
+{
+  "book_number": 11,
+  "identity": {
+    "title": "The Courtyard Compass",
+    "core_answer": "The rooftop weather vane has not been moved or tampered with. A neighboring parapet redirects the prevailing breeze into a localized rooftop eddy, so the vane and the sheltered courtyard's fixed ribbon measure different air flows. Inez follows the difference through two permitted, public observations; no resident's movements, identity, or private reason is evidence.",
+    "target_experience": {
+      "primary": "curiosity",
+      "progression": "odd indication -> conflicting observations -> spatial comparison -> recognition",
+      "secondary": ["tenderness", "earned trust"],
+      "avoid": ["easy accusation", "forced disclosure", "false certainty"]
+    },
+    "story_type": {
+      "medium": "short_story",
+      "mode": "intimate",
+      "genre": "mystery",
+      "subgenres": [],
+      "target_audience": "adult",
+      "length_class": "short_story"
+    },
+    "central_engine": {
+      "want": "Inez wants to understand why the shared building's rooftop weather vane turns toward a different direction than a simple ribbon in the sheltered courtyard, without turning the discrepancy into a claim about a resident.",
+      "resistance": "The two observations appear to contradict each other, the parapet changes the roof's exposure, and access to the roof must remain limited to a current, permitted purpose.",
+      "conflict": "Inez compares the vane with a fixed courtyard ribbon and a second permitted rooftop observation; Nessa pursues her own choice about how much of the investigation to join. Their spatial comparison shows the parapet's local eddy, while any later meeting remains one freely chosen occasion rather than an assignment or standing plan.",
+      "stakes": "Treating a local air flow as a moved or faulty vane could lead to needless work and an unsupported accusation. Treating Nessa's separate choices as clues or converting an optional meeting into an obligation would damage the boundaries their earlier conversations established.",
+      "change": "Inez learns that a discrepancy can come from different observation points rather than a person responsible. Nessa keeps her career choice open and makes her own decisions about participation. If they share one later meeting, it is freely chosen around something other than Nessa's private future and creates no continuing obligation."
+    },
+    "hard_constraints": [
+      "Resolve the vane discrepancy through visible, fair comparison of air flow at two permitted public points; do not reveal the cause through coincidence or an unexplained confession.",
+      "The explanation is a local airflow eddy caused by the neighboring parapet, not a resident moving or tampering with the vane.",
+      "Do not use resident identities, schedules, private reasons, or private spaces as evidence; do not add recording equipment or a continuing observation duty.",
+      "Any roof access is limited to the present, permitted observation and does not renew itself.",
+      "Nessa's career decision remains hers and is not the mystery, a clue, or a reason she must stay.",
+      "If Inez and Nessa meet again, it is one optional, freely chosen occasion with no standing arrangement, assignment, or pressure to disclose.",
+      "Keep the Series commitments to fair local mysteries, current-only permission, and resident-controlled choices.",
+      "Use an airflow and spatial-observation engine distinct from the prior water, washer, theatre-cue, count/rota, and entry-sensor mysteries."
+    ],
+    "not_this": [
+      "A resident secretly moving the vane or manipulating weather records.",
+      "A repeat of the rain, washer, cue-version, rota/count, or entry-light mechanisms.",
+      "Inferring Nessa's career choice or any other private intention from observation.",
+      "A permanent weather-monitoring role or a recurring neighbor coordination duty."
+    ],
+    "open_questions": [
+      "Which two permitted comparison points give the reader an early, fair clue to the parapet's local effect?",
+      "What one-time permission is needed for the rooftop observation, and who owns that decision in the story?",
+      "How can Inez and Nessa's independent choices remain active even if one optional meeting happens?",
+      "What specific invitation or acceptance makes a later meeting feel different from the earlier dinner and interview conversation without promising another?"
+    ],
+    "confidence": null,
+    "alternatives": [],
+    "recommendation_mode": "opinionated",
+    "best_basis": "faithful_to_input",
+    "why_this_is_best": "The selected Book 11 Focus asks for separate character choices around a new shared-building mystery and permits one freely chosen meeting. A rooftop airflow discrepancy gives the Series a different external engine from the established water, washer, theatre-cue, count/rota, and entry-sensor cases. The explanation can be tested using public locations without tracking residents or converting Nessa's career choice into evidence. This is a delegated simulated-author choice in a disposable Series project, not a market or audience claim.",
+    "rejected_directions": [
+      "Make Nessa's possible career move the mystery or infer it from private behavior.",
+      "Treat the vane's reading as evidence that a resident moved it before comparing observation points.",
+      "Make one optional meeting into a recurring plan or shared assignment."
+    ],
+    "author_overrides": [],
+    "characters": [
+      {"name": "Inez Vale", "structural_role": "protagonist", "undergoes_central_change": true, "arc_type": "growth"},
+      {"name": "Nessa Flores", "structural_role": "supporting", "undergoes_central_change": true, "arc_type": "growth"}
+    ]
+  },
+  "series_commitment_ids": [
+    "fair_local_mystery",
+    "permission_current_only",
+    "resident_controlled_practice"
+  ]
+}

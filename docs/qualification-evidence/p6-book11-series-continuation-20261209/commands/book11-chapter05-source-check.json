@@ -1,0 +1,36 @@
+{
+  "generation_replay": {
+    "chapter_index": 5,
+    "draft_version": 1,
+    "draft_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\05\\draft_v1.md",
+    "metadata_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\05\\draft_v1.meta.json",
+    "response_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\.auteur\\beginner\\chapter_generation\\chapter-05\\book11-chapter05-agent.response.json",
+    "candidate_sha256": "41af473b36974f28c94109cd44b5a0cd25aadb117bb5eb763296a6ef2e2b5808",
+    "provider": "host-agent/Codex/GPT-6",
+    "elapsed_seconds": null
+  },
+  "accepted_plan": {
+    "lifecycle": "accepted",
+    "health": "valid",
+    "freshness": "fresh",
+    "content_hash": "sha256:7eddea8e13378dbd2460a4aac3e4fc14edad928e9049e6fc83fd6b991670cbcd"
+  },
+  "chapter5_acceptance_receipt": {
+    "authority_result": {
+      "data": {
+        "chapter_index": 5,
+        "latest_draft_name": "draft_v1.md",
+        "summary": "Inez carries out one fixed-view comparison from the adjoining public walkway, keeping the courtyard ribbon, hand-held ribbon, and visible vane within sight during a single gust. The repeated difference makes location more consequential but leaves timing, attention, and instrument response unresolved, so she records a stronger question rather than a cause.",
+        "tension": 6
+      },
+      "error": null,
+      "exit_code": 0,
+      "suggestion": null
+    },
+    "candidate": "draft_v1.md",
+    "candidate_sha256": "41af473b36974f28c94109cd44b5a0cd25aadb117bb5eb763296a6ef2e2b5808",
+    "chapter_index": 5,
+    "command_id": "book11-chapter05-accept",
+    "status": "complete"
+  }
+}\n

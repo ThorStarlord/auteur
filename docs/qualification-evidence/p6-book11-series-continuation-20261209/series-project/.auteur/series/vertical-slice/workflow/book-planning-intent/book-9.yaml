@@ -1,0 +1,13 @@
+book_number: 9
+intent: For a distinct Book 9, I want an intimate relationship mystery that moves
+  Inez and Nessa beyond practical neighborliness. Nessa may be considering a job move;
+  ambiguous signs are incomplete evidence, and Inez must decide whether to risk saying
+  she values their friendship rather than investigate or recruit other residents.
+  Resolve Inez asking directly and leave Nessa free to decide about her work. Carry
+  forward Book 8 trust and the practice of asking before attributing meaning, while
+  preserving privacy and non-obligatory care. Do not revisit the washer or rain-garden
+  mechanisms, create a standing community role, or assign Ren future verification.
+relevance_refs:
+- artifact_id: realization-bundle-rooms-in-common-book-8-extra-turn-v3
+  revision: 1
+  fact_id: book8-inez-tests-the-unit-before-attribution

@@ -1,0 +1,204 @@
+{
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "layer": "theme",
+      "rule": "theme.thesis_unrepresented",
+      "message": "The theme thesis is not echoed by any thread thematic_function.",
+      "evidence": [
+        "theme.thesis = The pursuit of Inez wants to understand why\u2026 leads to Inez compares the fixed\u2026, resulting in Inez learns that one\u2026.",
+        "No meaningful thesis terms appear in story_engine thematic functions."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Revise one thread thematic_function to explicitly test the thesis."
+        ],
+        "challenge_intent": [
+          "Revise the thesis if the threads are already expressing the real thematic argument."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.identity.missing",
+      "message": "Character 'Inez Vale' has no character identity defined.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "character.identity is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Define a CharacterIdentity for 'Inez Vale' with archetype and psychology layers."
+        ],
+        "challenge_intent": [
+          "Skip identity for minor characters with no significant dramatic function."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.identity.missing",
+      "message": "Character 'Nessa Flores' has no character identity defined.",
+      "evidence": [
+        "character.name = Nessa Flores",
+        "character.identity is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Define a CharacterIdentity for 'Nessa Flores' with archetype and psychology layers."
+        ],
+        "challenge_intent": [
+          "Skip identity for minor characters with no significant dramatic function."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "characters.no_antagonist",
+      "message": "No antagonist character declared.",
+      "evidence": [
+        "No character with role=antagonist in characters list."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add an antagonist character to personify the central resistance."
+        ],
+        "challenge_intent": [
+          "Keep antagonist-free if conflict is entirely internal or environmental."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "character.arc.too_steep",
+      "message": "Character 'Inez Vale' arc covers 100% over 1 chapters (~100% per chapter). The arc may feel rushed.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "arc_start_percentage = 0",
+        "arc_end_percentage = 100",
+        "estimated_chapters = 1"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Increase chapter count or adjust arc percentages for more gradual progression.",
+          "Add intermediate milestones to ensure the arc does not skip stages."
+        ],
+        "challenge_intent": [
+          "Keep steep arc if the transformation is meant to be abrupt or crisis-driven."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "character.arc.too_steep",
+      "message": "Character 'Nessa Flores' arc covers 100% over 1 chapters (~100% per chapter). The arc may feel rushed.",
+      "evidence": [
+        "character.name = Nessa Flores",
+        "arc_start_percentage = 0",
+        "arc_end_percentage = 100",
+        "estimated_chapters = 1"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Increase chapter count or adjust arc percentages for more gradual progression.",
+          "Add intermediate milestones to ensure the arc does not skip stages."
+        ],
+        "challenge_intent": [
+          "Keep steep arc if the transformation is meant to be abrupt or crisis-driven."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "genre.setup_contract.insufficient_runway",
+      "message": "The 'Mystery' genre contract requires a 'medium' emotional runway, but the story container length is 'short_story'.",
+      "evidence": [
+        "genre = Mystery",
+        "emotional_runway = medium",
+        "length_class = short_story"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Increase story container length if needed to deliver the selected contract's required setup beats.",
+          "Use its documented compression strategies to preserve required setup in fewer scenes."
+        ],
+        "challenge_intent": [
+          "Revisit the selected genre or runway expectation if it conflicts with the accepted story direction."
+        ]
+      },
+      "genre_recommendation_flow": {
+        "selected_genre": "mystery",
+        "load_bearing_expectation": "emotional_runway",
+        "user_override": "compress_setup",
+        "auteur_diagnosis": "genre_contract_risk",
+        "consequence": "The selected genre contract's expected setup may be underdeveloped, making its central stakes or relationships harder for readers to follow.",
+        "options": {
+          "preserve_genre": {
+            "recommendation": "Use the selected contract's compression strategies to preserve its required setup beats in fewer scenes."
+          },
+          "subvert_genre": {
+            "recommendation": "If the author intends to change the expected audience effect, state that alternative promise and its cost while preserving the other selected commitments."
+          },
+          "reclassify": {
+            "recommendation": "Reassess whether the selected genre contract fits the intended story; name another contract only when it is explicitly chosen."
+          },
+          "override_anyway": {
+            "recommendation": "Proceed with an explicit author rationale and keep any unmet setup expectations visible."
+          }
+        }
+      }
+    },
+    {
+      "severity": "warning",
+      "layer": "theme",
+      "rule": "theme.motifs_unrepresented",
+      "message": "None of the declared motifs (clues, secrets, shadows) appear in the story engine or character data. Motifs that never surface in the narrative machinery may feel decorative.",
+      "evidence": [
+        "theme.motifs = ['clues', 'secrets', 'shadows']",
+        "No motif terms found in story engine author_text, thematic functions, or character data."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Incorporate one or more motifs into thread thematic_functions or character milestones.",
+          "Revise the motif list to match the actual thematic levers of the story."
+        ],
+        "challenge_intent": [
+          "Keep motifs abstract if they function as author-guiding themes rather than explicit narrative signals."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "theme",
+      "rule": "theme.thesis_looks_auto_generated",
+      "message": "The theme thesis appears to be auto-generated from template fields (contains 'pursuit of' + 'leads to' + 'resulting in'). Auto-generated theses are structurally correct but read as filler. Replace with a purpose-written thesis that argues the story's actual stance.",
+      "evidence": [
+        "theme.thesis = The pursuit of Inez wants to understand why\u2026 leads to Inez compares the fixed\u2026, resulting in Inez learns that one\u2026.",
+        "thesis matches the auto-compile template pattern"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Rewrite the thesis as a direct, opinionated statement of the story's argument.",
+          "Use the central question and motifs as raw material for the thesis."
+        ],
+        "challenge_intent": [
+          "Keep the generated thesis if it genuinely captures the intended argument."
+        ]
+      },
+      "genre_recommendation_flow": null
+    }
+  ]
+}

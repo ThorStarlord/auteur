@@ -1,0 +1,4 @@
+Imported accepted Book 10 Expression reference into the Series project.
+Source: book_01:accepted_v007
+Receipt ID: book-expression-source-dfb449d585ca0331bb70d8c1949d218e
+This records a Book reference; it does not accept a Series outcome.

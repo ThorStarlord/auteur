@@ -1,0 +1,74 @@
+plan_id: plan_c36918cf27a5d09e6a98d959
+project: book11-project-novella
+source_ids:
+- book11-relationship-thread-pressures-main-20261210
+target_ids:
+- blueprint
+target_hashes:
+  blueprint: sha256:4885e4d52b74556b87610cce25b1e22bce36e41c324c865969acd36af6558318
+diagnostic_ref: null
+proposal_path: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-book11-series-continuation-20261209\book11-project-novella\structure\proposals\book11-relationship-thread-pressures-main-20261210.yaml
+operations:
+- operation_id: op_0
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.threads
+    value:
+    - name: One chosen peer exchange
+      type: relationship_arc
+      want:
+        author_text: Inez wants a peer connection with Nessa that grows from shared
+          curiosity rather than a request for career disclosure or an ongoing plan.
+        checkable_claims: []
+      resistance:
+        author_text: Their earlier dinner and career interview remain bounded history.
+          Nessa's career choice is hers, and observation cannot establish what she
+          wants for her future.
+        checkable_claims: []
+      conflict:
+        author_text: Nessa chooses one public observation during the inquiry. Inez
+          must use it only within its physical scope, not as a signal about Nessa's
+          career. After the mystery, Inez invites her once to compare hand-drawn weather
+          maps over tea, and Nessa accepts; that single invitation is relational change,
+          not evidence of a future meeting.
+        checkable_claims: []
+      stakes:
+        author_text: Treating Nessa's observation or acceptance as evidence of career
+          intent or future availability could turn curiosity into pressure and damage
+          trust.
+        checkable_claims: []
+      change:
+        author_text: Their earlier neighborly and interview interactions become a
+          chosen peer conversation organized around shared curiosity, while Nessa's
+          career and any future meeting remain undecided.
+        checkable_claims: []
+      supports_main_by:
+      - pressures_change
+      - mirrors
+      thematic_function: 'Pressures Inez''s change in judgment: she must distinguish
+        an observation''s physical value from any claim about Nessa''s private plans.
+        It also mirrors the mystery''s limit on what can be inferred.'
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 0
+scope:
+  target_artifact_ids:
+  - blueprint
+  allowed_fields: []
+  allowed_operations: []
+  protected_artifact_ids: []
+state: applied
+preconditions:
+- target_id: blueprint
+  expected_hash: sha256:4885e4d52b74556b87610cce25b1e22bce36e41c324c865969acd36af6558318
+  actual_hash: sha256:4885e4d52b74556b87610cce25b1e22bce36e41c324c865969acd36af6558318
+  met: true
+  message: ''
+supersedes: null
+superseded_by: null
+created_at: '2026-12-10T03:26:02.672445+00:00'
+updated_at: '2026-12-10T03:26:26.434580+00:00'

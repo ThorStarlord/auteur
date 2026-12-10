@@ -1,0 +1,117 @@
+id: scene_03_02
+chapter_id: chapter_03
+status: ready
+narrative_position: 2
+story_time: Chapter 3 morning, during the single bounded comparison
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_03_01
+pov_character_id: inez_vale
+participants:
+- inez_vale
+goal:
+  actor_id: inez_vale
+  objective: Compare how the same hand-held ribbon responds at the public walkway
+    and courtyard threshold.
+  rationale: She wants to learn whether position may matter while keeping the remaining
+    timing difference visible.
+opposition:
+  source_id: external
+  pressure: The gusts are brief, the move between positions takes time, and the vane
+    is visible only from changing ground-level angles.
+  rationale: The conditions cannot be made simultaneous or fully controlled during
+    this short check.
+turn:
+  type: discovery
+  event: The same hand-held ribbon streams west at the open walkway and curls inward
+    at the courtyard threshold; the fixed strip also curls inward while the visible
+    vane appears west.
+  impact: The pair strengthens the possibility that location matters but does not
+    distinguish a local eddy from gust timing or instrument response.
+decision:
+  actor_id: inez_vale
+  choice: Record the observations separately by place and time, note that the pair
+    is not a matched trial, and stop after this check.
+  rationale: A result with an explicit limitation is more useful than a confident
+    cause unsupported by the morning.
+outcome:
+  result: partial
+  knowledge_added:
+  - From the public walkway, the hand-held ribbon streamed west in a clear gust while
+    the visible vane turned a fraction and settled west and the fixed courtyard ribbon
+    curled inward.
+  - At the courtyard threshold, the same hand-held ribbon and the fixed courtyard
+    ribbon turned inward while the visible vane appeared west from Inez's view.
+  knowledge_questioned:
+  - Different readings prove that the vane is faulty or that the neighboring parapet
+    caused the curl.
+  emotional_shifts:
+    inez_vale: determination gives way to alert uncertainty without closing the question
+  consequences:
+  - Any later comparison would need to separate position from timing before naming
+    a cause.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: From the courtyard, the vane pointed west while the fixed ribbon streamed
+      east on an earlier observation.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: On the earlier walkway comparison, Inez's hand-held ribbon and the visible
+      vane pointed west while the fixed courtyard ribbon curled inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Nessa said the hand-held ribbon moved before the courtyard strip turned
+      back during one earlier observation.
+    how_known: external_source
+    degree: probable
+    source: character_id
+  emotional:
+    curiosity:
+      state: determined curiosity
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: From the courtyard, the vane pointed west while the fixed ribbon streamed
+      east on an earlier observation.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: On the earlier walkway comparison, Inez's hand-held ribbon and the visible
+      vane pointed west while the fixed courtyard ribbon curled inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Nessa said the hand-held ribbon moved before the courtyard strip turned
+      back during one earlier observation.
+    how_known: external_source
+    degree: probable
+    source: character_id
+  - what: From the public walkway, the hand-held ribbon streamed west in a clear gust
+      while the visible vane turned a fraction and settled west and the fixed courtyard
+      ribbon curled inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: At the courtyard threshold, the same hand-held ribbon and the fixed courtyard
+      ribbon turned inward while the visible vane appeared west from Inez's view.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: alert uncertainty
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The ground-level pair supports a location question only. Timing remains uncontrolled;
+  no roof access, resident evidence, cause, or continuing observation role is established.
+tags:
+- spatial-comparison
+- bounded-evidence
+- open-cause

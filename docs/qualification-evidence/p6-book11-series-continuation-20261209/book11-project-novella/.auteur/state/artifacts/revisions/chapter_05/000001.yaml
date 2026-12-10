@@ -1,0 +1,74 @@
+artifact_id: chapter_05
+artifact_type: chapter_outline
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:7eddea8e13378dbd2460a4aac3e4fc14edad928e9049e6fc83fd6b991670cbcd
+dependencies:
+- artifact_id: story_identity
+  artifact_type: story_identity
+  path: story_identity.yaml
+  kind: semantic
+  source: inferred
+  projection:
+    id: story_identity.structural
+    version: 1
+    fields:
+    - genre
+    - emotional_core
+    - target_experience
+    - story_type
+    - central_engine
+    - core_answer
+    - not_this
+    - open_questions
+    - recommendation_mode
+    - best_basis
+    - why_this_is_best
+    - rejected_directions
+    - author_overrides
+    - characters
+    - genre_contract_snapshot
+  projected_hash: sha256:7c4e8e71130c7efa68a3f0ab1bd14fce25200dae0cdda5f388fbe22f52a137b1
+  full_content_hash: sha256:b217142fd83267e27300eae2a6554e9907326bf9c712b5688dceb51f3cc48ac9
+  fields:
+  - genre
+  - emotional_core
+  - target_experience
+  - story_type
+  - central_engine
+  - core_answer
+  - not_this
+  - open_questions
+  - recommendation_mode
+  - best_basis
+  - why_this_is_best
+  - rejected_directions
+  - author_overrides
+  - characters
+  - genre_contract_snapshot
+  revision: null
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_05
+  projected_hash: sha256:ae8a6610e65f152bc622f8923e5104d5355851669791f7497dd4ae0261748146
+  full_content_hash: sha256:2071acfd55c4f117286c77ef9e69472292ae286bde7b28ebe43d8c3433283880
+  fields:
+  - chapters.chapter_05
+  revision: null
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-10T04:59:24.179028+00:00'
+accepted_by: author
+rationale: Explicitly accepted Chapter planning proposal book11-chapter05-plan (command
+  book11-chapter05-plan-accept).

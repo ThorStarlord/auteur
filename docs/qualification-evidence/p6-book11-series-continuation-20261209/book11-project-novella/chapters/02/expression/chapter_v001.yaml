@@ -1,0 +1,52 @@
+artifact_id: chapter_02:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_02
+  revision: 1
+  content_hash: sha256:fdda3fc1b343601e9adc08a63418ee0279fd2fb51ff9de64048f540670e6ad39
+source_chapter_prose:
+  path: chapters/02/final.md
+  exists: true
+  content_hash: sha256:2fe20f7027446710f6109afc0aa9db6131b77edaef853f6740a394a11711bd76
+  title: null
+source_scenes:
+- scene_id: scene-02-01
+  expression_candidate_id: scene-02-01:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:c5af0e6c8fdeac663856ff4b984d8cf34a87fddf62b7e2fc812d80bb6b028d9a
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:410897ace75b6cf19ede6356c3bae91280fc151222d9c88ebe4918aebb6d34e4
+  freshness: fresh
+  review_state: none
+- scene_id: scene-02-02
+  expression_candidate_id: scene-02-02:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:18c7bac9bb822caf3f880ed72b5d02227a045c8d4bf7f1e915af93e8b26aebcf
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:68a82ca43a5ac113757ffe8266f6ae943ce35d5d2dbe85dd42db796bed499d50
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- scene-02-01
+- scene-02-02
+section_map:
+- section_id: scene-02-01
+  kind: scene
+  expression_revision: 1
+- section_id: scene-02-02
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:a4dc2842ec44d23d24c4745f9f41091c5c01c973406bbe626518a006d58b97c1
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-10T04:15:44.016195+00:00'
+accepted_by: delegated-simulated-author-Codex

@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "book8-ch1-punctuation",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-book8-ch1-punctuation",
+  "source_fingerprint": "9cc1dfcab9699a9751f0df3f7f6aab45a0a18bc403e4e2b17e3a04fcd0c1f3a5",
+  "request_id": "chapter-01-book8-ch1-punctuation:1f209e08f234f37e",
+  "request_sha256": "1f209e08f234f37e196e3a8147e746c0e2efde18de9188414bcea5d3d45c0d65",
+  "artistic_goal": "Repair the punctuation encoding in accepted draft_v2: restore apostrophes in contractions and possessives, restore quote marks around spoken and quoted text, and make the heading WASHER: THIS WEEK. Preserve every word and all four accepted scene boundaries, meaning, order, evidence, and remaining uncertainty; preserve actual question marks; add no content or narrative change.",
+  "revision_draft_version": 2,
+  "draft_version": 3,
+  "candidate_sha256": "ec44a91bb9b4789c970244bd23e16ae231ebb2aca7f39d19094e2e068a2fd4eb",
+  "response_sha256": "1069d3a03869d1f0672383bf569dd1544a0b1b9a1223678e950f3c897e543628",
+  "response_file": "book8-ch1-punctuation.response.json",
+  "provider": "host-agent/Codex/GPT-6",
+  "elapsed_seconds": null
+}

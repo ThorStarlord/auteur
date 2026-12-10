@@ -1,0 +1,620 @@
+book_number: 11
+generated_from:
+- artifact_id: series-direction
+  revision: 1
+- artifact_id: book-1-direction
+  revision: 1
+- artifact_id: book-2-direction
+  revision: 1
+- artifact_id: book-3-direction
+  revision: 1
+- artifact_id: book-4-direction
+  revision: 2
+- artifact_id: book-5-direction
+  revision: 1
+- artifact_id: book-6-direction
+  revision: 1
+- artifact_id: book-7-direction
+  revision: 1
+- artifact_id: book-8-direction
+  revision: 2
+- artifact_id: book-9-direction
+  revision: 1
+- artifact_id: book-10-direction
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-4-open-square-v2
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-6-open-interval-v3
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-7-quiet-basin-v1
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-8-extra-turn-v3
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2
+  revision: 1
+- artifact_id: realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9
+  revision: 1
+groups: []
+entries:
+- entry_id: fair_local_mystery
+  kind: commitment
+  summary: Every Book resolves its central local mystery through evidence available
+    in the story, without making consensual care a villainous act.
+  why_matters_now: Accepted Series commitment fair_local_mystery is carried by accepted
+    Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7, Book 8, Book 9, Book 10
+    direction history, so it remains a constraint on Book 11 planning.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  - artifact_id: book-4-direction
+    revision: 2
+  - artifact_id: book-5-direction
+    revision: 1
+  - artifact_id: book-6-direction
+    revision: 1
+  - artifact_id: book-7-direction
+    revision: 1
+  - artifact_id: book-8-direction
+    revision: 2
+  - artifact_id: book-9-direction
+    revision: 1
+  - artifact_id: book-10-direction
+    revision: 1
+  disposition: active
+  group_id: null
+  is_current_constraint: false
+- entry_id: permission_current_only
+  kind: commitment
+  summary: Access given for care remains bounded by the named person, purpose, and
+    interval; an end date does not renew itself.
+  why_matters_now: Accepted Series commitment permission_current_only is carried by
+    accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7, Book 8, Book
+    9, Book 10 direction history, so it remains a constraint on Book 11 planning.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  - artifact_id: book-4-direction
+    revision: 2
+  - artifact_id: book-5-direction
+    revision: 1
+  - artifact_id: book-6-direction
+    revision: 1
+  - artifact_id: book-7-direction
+    revision: 1
+  - artifact_id: book-8-direction
+    revision: 2
+  - artifact_id: book-9-direction
+    revision: 1
+  - artifact_id: book-10-direction
+    revision: 1
+  disposition: active
+  group_id: null
+  is_current_constraint: false
+- entry_id: resident_controlled_practice
+  kind: commitment
+  summary: Shared practices preserve the affected resident's choice and keep private
+    details out of public display.
+  why_matters_now: Accepted Series commitment resident_controlled_practice is carried
+    by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7, Book 8, Book
+    9, Book 10 direction history, so it remains a constraint on Book 11 planning.
+  source_refs:
+  - artifact_id: series-direction
+    revision: 1
+  - artifact_id: book-1-direction
+    revision: 1
+  - artifact_id: book-2-direction
+    revision: 1
+  - artifact_id: book-3-direction
+    revision: 1
+  - artifact_id: book-4-direction
+    revision: 2
+  - artifact_id: book-5-direction
+    revision: 1
+  - artifact_id: book-6-direction
+    revision: 1
+  - artifact_id: book-7-direction
+    revision: 1
+  - artifact_id: book-8-direction
+    revision: 2
+  - artifact_id: book-9-direction
+    revision: 1
+  - artifact_id: book-10-direction
+    revision: 1
+  disposition: active
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9@1/book10-nessa-interview-choice-remains-open
+  kind: fact
+  summary: Nessa.career decision is Nessa may attend to hear more, but has not decided
+    whether to take a role or move..
+  why_matters_now: Book 11 planning explicitly references accepted fact book10-nessa-interview-choice-remains-open;
+    its current Nessa.career decision state is Nessa may attend to hear more, but
+    has not decided whether to take a role or move., so this current fact constrains
+    Book 11.
+  source_refs:
+  - artifact_id: realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9
+    revision: 1
+    fact_id: book10-nessa-interview-choice-remains-open
+  disposition: active
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9@1/book10-inez-nessa-bounded-interview-conversation
+  kind: fact
+  summary: Inez Vale and Nessa.shared plan is The Book 9 dinner remains a single choice,
+    and in Book 10 Inez and Nessa share one bounded conversation about Nessa's interview.
+    Nessa chooses what to share; no standing arrangement or obligation follows..
+  why_matters_now: Book 11 planning explicitly references accepted fact book10-inez-nessa-bounded-interview-conversation;
+    its current Inez Vale and Nessa.shared plan state is The Book 9 dinner remains
+    a single choice, and in Book 10 Inez and Nessa share one bounded conversation
+    about Nessa's interview. Nessa chooses what to share; no standing arrangement
+    or obligation follows., so this current fact constrains Book 11.
+  source_refs:
+  - artifact_id: realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9
+    revision: 1
+    fact_id: book10-inez-nessa-bounded-interview-conversation
+  disposition: active
+  group_id: null
+  is_current_constraint: true
+history_entries:
+- entry_id: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains
+  kind: fact
+  summary: resident volunteer offer.repair_interval is confirmed open.
+  why_matters_now: Accepted fact book3-offer-remains sets current resident volunteer
+    offer.repair_interval to confirmed open, but Book 11 planning does not reference
+    it, so it remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-offer-remains
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded
+  kind: fact
+  summary: Ren witness role.scope is record checks when asked.
+  why_matters_now: Accepted fact book3-witness-bounded sets current Ren witness role.scope
+    to record checks when asked, but Book 11 planning does not reference it, so it
+    remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-witness-bounded
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open
+  kind: fact
+  summary: shared-building rota.post_repair_renewal is unresolved.
+  why_matters_now: Accepted fact book3-post-repair-renewal-open is superseded for
+    Book 11 by current fact book4-renewal-by-asking, which sets shared-building rota.post_repair_renewal
+    to each future interval requires a fresh ask; current offers do not renew themselves.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+    revision: 1
+    fact_id: book3-post-repair-renewal-open
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source
+  kind: fact
+  summary: post-repair rota.apparent assignments is marks copied from the temporary
+    lift-repair rota; current offers are not established by those marks.
+  why_matters_now: Accepted fact book4-rota-copy-source sets current post-repair rota.apparent
+    assignments to marks copied from the temporary lift-repair rota; current offers
+    are not established by those marks, but Book 11 planning does not reference it,
+    so it remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-4-open-square-v2
+    revision: 1
+    fact_id: book4-rota-copy-source
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid
+  kind: fact
+  summary: public rota.coverage visibility is covered intervals are counted while
+    names and reasons remain private.
+  why_matters_now: Accepted fact book4-resident-controlled-grid is superseded for
+    Book 11 by current fact book6-uncovered-interval-is-not-an-offer, which sets public
+    rota.coverage visibility to this copy shows the ended offer, the uncovered interval,
+    and the separate later invitation; its total counts only the offered interval.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-4-open-square-v2
+    revision: 1
+    fact_id: book4-resident-controlled-grid
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking
+  kind: fact
+  summary: shared-building rota.post_repair_renewal is each future interval requires
+    a fresh ask; current offers do not renew themselves.
+  why_matters_now: Accepted fact book4-renewal-by-asking sets current shared-building
+    rota.post_repair_renewal to each future interval requires a fresh ask; current
+    offers do not renew themselves, but Book 11 planning does not reference it, so
+    it remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-4-open-square-v2
+    revision: 1
+    fact_id: book4-renewal-by-asking
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count
+  kind: fact
+  summary: public rota.coverage visibility is each count names its interval and the
+    next invitation date is separate; names and reasons remain private.
+  why_matters_now: Accepted fact book5-window-labeled-count is superseded for Book
+    11 by current fact book6-uncovered-interval-is-not-an-offer, which sets public
+    rota.coverage visibility to this copy shows the ended offer, the uncovered interval,
+    and the separate later invitation; its total counts only the offered interval.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+    revision: 1
+    fact_id: book5-window-labeled-count
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window
+  kind: fact
+  summary: anonymous resident offer.interval choice is one-week offer ended Sunday;
+    the resident declined the next interval and left a later invitation open.
+  why_matters_now: Accepted fact book5-anonymous-offer-window is superseded for Book
+    11 by current fact book7-fresh-inspection-permission-ends, which sets anonymous
+    resident offer.interval choice to A fresh one-day inspection offer is made separately
+    and ends when inspection is complete; no next interval, repair, or later access
+    is offered..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+    revision: 1
+    fact_id: book5-anonymous-offer-window
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary
+  kind: fact
+  summary: Ren witness role.verification limit is when asked, Ren can confirm posted
+    dates but cannot establish consent or future availability.
+  why_matters_now: Accepted fact book5-ren-date-check-boundary is superseded for Book
+    11 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness
+    role.verification limit to Ren confirms only the one requested posted date; no
+    continuing verification follows, and any later change still needs its own evidence..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+    revision: 1
+    fact_id: book5-ren-date-check-boundary
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-uncovered-interval-is-not-an-offer
+  kind: fact
+  summary: public rota.coverage visibility is this copy shows the ended offer, the
+    uncovered interval, and the separate later invitation; its total counts only the
+    offered interval.
+  why_matters_now: Accepted fact book6-uncovered-interval-is-not-an-offer sets current
+    public rota.coverage visibility to this copy shows the ended offer, the uncovered
+    interval, and the separate later invitation; its total counts only the offered
+    interval, but Book 11 planning does not reference it, so it remains derived support
+    only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-6-open-interval-v3
+    revision: 1
+    fact_id: book6-uncovered-interval-is-not-an-offer
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-ren-check-is-not-standing
+  kind: fact
+  summary: Ren witness role.verification limit is Ren confirms one posted date when
+    asked; no further check is needed, and any later change needs its own evidence.
+  why_matters_now: Accepted fact book6-ren-check-is-not-standing is superseded for
+    Book 11 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness
+    role.verification limit to Ren confirms only the one requested posted date; no
+    continuing verification follows, and any later change still needs its own evidence..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-6-open-interval-v3
+    revision: 1
+    fact_id: book6-ren-check-is-not-standing
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-dates-suffice-without-a-name
+  kind: fact
+  summary: public count.necessary evidence is the dates establish which interval was
+    covered; the resident's name and reason are not needed.
+  why_matters_now: Accepted fact book6-dates-suffice-without-a-name is superseded
+    for Book 11 by current fact book8-public-note-defines-count-units, which sets
+    public count.necessary evidence to For Book 8's laundry-room notice, the washer
+    total is labeled as machine programs, including tub-clean, while the sign-up is
+    labeled as resident washes; no resident name, reason, or recurring attendance
+    check is added..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-6-open-interval-v3
+    revision: 1
+    fact_id: book6-dates-suffice-without-a-name
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-rain-garden-seep-identified
+  kind: fact
+  summary: courtyard rain garden.observed water-loss cause is A measured refill and
+    paper-wick test identify a fracture beneath the overflow as the observed seep
+    into the gravel, without explaining earlier interval use..
+  why_matters_now: Accepted fact book7-rain-garden-seep-identified sets current courtyard
+    rain garden.observed water-loss cause to A measured refill and paper-wick test
+    identify a fracture beneath the overflow as the observed seep into the gravel,
+    without explaining earlier interval use., but Book 11 planning does not reference
+    it, so it remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-7-quiet-basin-v1
+    revision: 1
+    fact_id: book7-rain-garden-seep-identified
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-fresh-inspection-permission-ends
+  kind: fact
+  summary: anonymous resident offer.interval choice is A fresh one-day inspection
+    offer is made separately and ends when inspection is complete; no next interval,
+    repair, or later access is offered..
+  why_matters_now: Accepted fact book7-fresh-inspection-permission-ends sets current
+    anonymous resident offer.interval choice to A fresh one-day inspection offer is
+    made separately and ends when inspection is complete; no next interval, repair,
+    or later access is offered., but Book 11 planning does not reference it, so it
+    remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-7-quiet-basin-v1
+    revision: 1
+    fact_id: book7-fresh-inspection-permission-ends
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-ren-date-check-is-sufficient
+  kind: fact
+  summary: Ren witness role.verification limit is Ren confirms only the one requested
+    posted date; no continuing verification follows, and any later change still needs
+    its own evidence..
+  why_matters_now: Accepted fact book7-ren-date-check-is-sufficient sets current Ren
+    witness role.verification limit to Ren confirms only the one requested posted
+    date; no continuing verification follows, and any later change still needs its
+    own evidence., but Book 11 planning does not reference it, so it remains derived
+    support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-7-quiet-basin-v1
+    revision: 1
+    fact_id: book7-ren-date-check-is-sufficient
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-physical-record-needs-no-resident-name
+  kind: fact
+  summary: public count.necessary evidence is For this public notice, the fracture
+    and measured seep explain the local water loss; the resident's name and reason
+    are not needed, and earlier interval use remains unproven..
+  why_matters_now: Accepted fact book7-physical-record-needs-no-resident-name is superseded
+    for Book 11 by current fact book8-public-note-defines-count-units, which sets
+    public count.necessary evidence to For Book 8's laundry-room notice, the washer
+    total is labeled as machine programs, including tub-clean, while the sign-up is
+    labeled as resident washes; no resident name, reason, or recurring attendance
+    check is added..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-7-quiet-basin-v1
+    revision: 1
+    fact_id: book7-physical-record-needs-no-resident-name
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-8-extra-turn-v3@1/book8-washer-program-count-explained
+  kind: fact
+  summary: shared washer.program-count discrepancy is The manual and dated service
+    record establish that the scheduled Tub Clean program falls inside the counter
+    interval and accounts for one additional machine program. The sign-up remains
+    a record of written resident washes and does not establish whether every wash
+    was listed..
+  why_matters_now: Accepted fact book8-washer-program-count-explained sets current
+    shared washer.program-count discrepancy to The manual and dated service record
+    establish that the scheduled Tub Clean program falls inside the counter interval
+    and accounts for one additional machine program. The sign-up remains a record
+    of written resident washes and does not establish whether every wash was listed.,
+    but Book 11 planning does not reference it, so it remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-8-extra-turn-v3
+    revision: 1
+    fact_id: book8-washer-program-count-explained
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-8-extra-turn-v3@1/book8-public-note-defines-count-units
+  kind: fact
+  summary: public count.necessary evidence is For Book 8's laundry-room notice, the
+    washer total is labeled as machine programs, including tub-clean, while the sign-up
+    is labeled as resident washes; no resident name, reason, or recurring attendance
+    check is added..
+  why_matters_now: Accepted fact book8-public-note-defines-count-units sets current
+    public count.necessary evidence to For Book 8's laundry-room notice, the washer
+    total is labeled as machine programs, including tub-clean, while the sign-up is
+    labeled as resident washes; no resident name, reason, or recurring attendance
+    check is added., but Book 11 planning does not reference it, so it remains derived
+    support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-8-extra-turn-v3
+    revision: 1
+    fact_id: book8-public-note-defines-count-units
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-8-extra-turn-v3@1/book8-inez-tests-the-unit-before-attribution
+  kind: fact
+  summary: Inez Vale.response to a count discrepancy is In Book 8, Inez asks what
+    the machine display and sign-up each measure before attributing their difference
+    to a resident; she accepts the dated maintenance explanation for one program and
+    leaves the completeness of all resident washes unresolved..
+  why_matters_now: 'Accepted fact book8-inez-tests-the-unit-before-attribution is
+    superseded for Book 11 by current fact book9-inez-evidence-practice-extends-to-theatre,
+    which sets Inez Vale.response to a count discrepancy to In Book 8, Inez asks what
+    the machine display and sign-up each measure before attributing their difference
+    to a resident; she accepts the dated maintenance explanation for one program and
+    leaves the completeness of all resident washes unresolved. In Book 9, she carries
+    that bounded evidence practice into the theatre: she compares R2 and R3 records,
+    corrects the cue sheet without assigning an unsupported motive, and asks Nessa
+    directly about a possible move rather than inferring her intent..'
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-8-extra-turn-v3
+    revision: 1
+    fact_id: book8-inez-tests-the-unit-before-attribution
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-cue-version-discrepancy-resolved
+  kind: fact
+  summary: community-theatre cue discrepancy.cause and correction is The prompt sheet
+    was an R2 page carried forward after the performer-requested line cut for R3.
+    The pause remains; the stage manager replaces the old sheet with a current cue
+    that marks the pause, while the former page is archived without identifying the
+    performer or private reason..
+  why_matters_now: Accepted fact book9-cue-version-discrepancy-resolved sets current
+    community-theatre cue discrepancy.cause and correction to The prompt sheet was
+    an R2 page carried forward after the performer-requested line cut for R3. The
+    pause remains; the stage manager replaces the old sheet with a current cue that
+    marks the pause, while the former page is archived without identifying the performer
+    or private reason., but Book 11 planning does not reference it, so it remains
+    derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2
+    revision: 1
+    fact_id: book9-cue-version-discrepancy-resolved
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-inez-evidence-practice-extends-to-theatre
+  kind: fact
+  summary: 'Inez Vale.response to a count discrepancy is In Book 8, Inez asks what
+    the machine display and sign-up each measure before attributing their difference
+    to a resident; she accepts the dated maintenance explanation for one program and
+    leaves the completeness of all resident washes unresolved. In Book 9, she carries
+    that bounded evidence practice into the theatre: she compares R2 and R3 records,
+    corrects the cue sheet without assigning an unsupported motive, and asks Nessa
+    directly about a possible move rather than inferring her intent..'
+  why_matters_now: 'Accepted fact book9-inez-evidence-practice-extends-to-theatre
+    sets current Inez Vale.response to a count discrepancy to In Book 8, Inez asks
+    what the machine display and sign-up each measure before attributing their difference
+    to a resident; she accepts the dated maintenance explanation for one program and
+    leaves the completeness of all resident washes unresolved. In Book 9, she carries
+    that bounded evidence practice into the theatre: she compares R2 and R3 records,
+    corrects the cue sheet without assigning an unsupported motive, and asks Nessa
+    directly about a possible move rather than inferring her intent., but Book 11
+    planning does not reference it, so it remains derived support only.'
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2
+    revision: 1
+    fact_id: book9-inez-evidence-practice-extends-to-theatre
+  disposition: dormant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-inez-asks-about-nessas-private-intention
+  kind: fact
+  summary: Inez Vale.response to another person's private intention is Inez asks Nessa
+    directly whether she is considering a job move and lets Nessa choose how much
+    to share; Inez leaves the decision with Nessa rather than inferring or steering
+    it..
+  why_matters_now: Accepted fact book9-inez-asks-about-nessas-private-intention is
+    superseded for Book 11 by current fact book10-inez-accepts-limited-disclosure,
+    which sets Inez Vale.response to another person's private intention to Inez accepts
+    Nessa's limited answer without advice or a renewed request for follow-up..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2
+    revision: 1
+    fact_id: book9-inez-asks-about-nessas-private-intention
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-nessa-career-choice-remains-open
+  kind: fact
+  summary: Nessa.career decision is Nessa is considering a job interview but has not
+    decided whether she would take a role or move; she chooses what to share, and
+    Inez does not press for a decision..
+  why_matters_now: Accepted fact book9-nessa-career-choice-remains-open is superseded
+    for Book 11 by current fact book10-nessa-interview-choice-remains-open, which
+    sets Nessa.career decision to Nessa may attend to hear more, but has not decided
+    whether to take a role or move..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2
+    revision: 1
+    fact_id: book9-nessa-career-choice-remains-open
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-inez-nessa-choose-one-dinner
+  kind: fact
+  summary: Inez Vale and Nessa.shared plan is Inez tells Nessa she looks forward to
+    seeing her whether or not she stays. Nessa reciprocates; they choose one dinner
+    after the next reading, with no standing arrangement or promise about the future..
+  why_matters_now: Accepted fact book9-inez-nessa-choose-one-dinner is superseded
+    for Book 11 by current fact book10-inez-nessa-bounded-interview-conversation,
+    which sets Inez Vale and Nessa.shared plan to The Book 9 dinner remains a single
+    choice, and in Book 10 Inez and Nessa share one bounded conversation about Nessa's
+    interview. Nessa chooses what to share; no standing arrangement or obligation
+    follows..
+  source_refs:
+  - artifact_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2
+    revision: 1
+    fact_id: book9-inez-nessa-choose-one-dinner
+  disposition: superseded
+  group_id: null
+  is_current_constraint: false
+- entry_id: realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9@1/book10-landing-sensor-blind-zone-corrected
+  kind: fact
+  summary: ground-floor landing sensor.coverage at Nessa's pause point is A small
+    sensor adjustment clears the relevant edge, and Nessa's bounded repeat movement
+    at the same pause point restores the light..
+  why_matters_now: Accepted fact book10-landing-sensor-blind-zone-corrected sets current
+    ground-floor landing sensor.coverage at Nessa's pause point to A small sensor
+    adjustment clears the relevant edge, and Nessa's bounded repeat movement at the
+    same pause point restores the light., but Book 11 planning does not reference
+    it, so it remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9
+    revision: 1
+    fact_id: book10-landing-sensor-blind-zone-corrected
+  disposition: irrelevant
+  group_id: null
+  is_current_constraint: true
+- entry_id: realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9@1/book10-inez-accepts-limited-disclosure
+  kind: fact
+  summary: Inez Vale.response to another person's private intention is Inez accepts
+    Nessa's limited answer without advice or a renewed request for follow-up..
+  why_matters_now: Accepted fact book10-inez-accepts-limited-disclosure sets current
+    Inez Vale.response to another person's private intention to Inez accepts Nessa's
+    limited answer without advice or a renewed request for follow-up., but Book 11
+    planning does not reference it, so it remains derived support only.
+  source_refs:
+  - artifact_id: realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9
+    revision: 1
+    fact_id: book10-inez-accepts-limited-disclosure
+  disposition: irrelevant
+  group_id: null
+  is_current_constraint: true
+trigger_refs:
+- artifact_id: realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9
+  revision: 1
+  fact_id: book10-inez-nessa-bounded-interview-conversation
+- artifact_id: realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9
+  revision: 1
+  fact_id: book10-nessa-interview-choice-remains-open
+derivation_version: repeated-map-focus-v2-r1

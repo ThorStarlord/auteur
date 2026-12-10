@@ -1,0 +1,16 @@
+{
+  "chapter_index": 5,
+  "command_id": "book11-chapter05-accept",
+  "reconciled": false,
+  "authority_result": {
+    "exit_code": 0,
+    "data": {
+      "chapter_index": 5,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Inez carries out one fixed-view comparison from the adjoining public walkway, keeping the courtyard ribbon, hand-held ribbon, and visible vane within sight during a single gust. The repeated difference makes location more consequential but leaves timing, attention, and instrument response unresolved, so she records a stronger question rather than a cause.",
+      "tension": 6
+    },
+    "error": null,
+    "suggestion": null
+  }
+}\n

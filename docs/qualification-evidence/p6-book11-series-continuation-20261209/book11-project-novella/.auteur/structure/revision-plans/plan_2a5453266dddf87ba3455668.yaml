@@ -1,0 +1,125 @@
+plan_id: plan_2a5453266dddf87ba3455668
+project: book11-project-novella
+source_ids:
+- book11-whole-story-peer-thread-20261210
+target_ids:
+- blueprint
+target_hashes:
+  blueprint: sha256:237450c7b32b47b5c9e454966dbb5a52e4cf4b25895df0af2d344cdd242a4f03
+diagnostic_ref: null
+proposal_path: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-book11-series-continuation-20261209\book11-project-novella\structure\proposals\book11-whole-story-peer-thread-20261210.yaml
+operations:
+- operation_id: op_0
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.central_question
+    value: How can neighbors make sense of a shared place without turning incomplete
+      observations into claims about one another?
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 0
+- operation_id: op_1
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.thesis
+    value: Trust grows when neighbors compare what they can see without treating incomplete
+      evidence as a claim on someone else's life.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 1
+- operation_id: op_2
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.motifs
+    value:
+    - ribbons
+    - weather maps
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 2
+- operation_id: op_3
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.thematic_function
+    value: Tests whether curiosity can resolve a public physical discrepancy through
+      fair, bounded observation while respecting what remains private.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 3
+- operation_id: op_4
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.threads
+    value:
+    - name: One chosen peer exchange
+      type: relationship_arc
+      want:
+        author_text: Inez wants a peer connection with Nessa that grows from shared
+          curiosity rather than a request for career disclosure or an ongoing plan.
+        checkable_claims: []
+      resistance:
+        author_text: Their earlier dinner and career interview remain bounded history.
+          Nessa's career choice is hers, and observation cannot establish what she
+          wants for her future.
+        checkable_claims: []
+      conflict:
+        author_text: Nessa chooses one public observation during the inquiry. After
+          the mystery, Inez invites her once to compare hand-drawn weather maps over
+          tea, and Nessa accepts; the exchange must matter as one meeting without
+          becoming a promise.
+        checkable_claims: []
+      stakes:
+        author_text: Treating Nessa's observation or acceptance as evidence of career
+          intent or future availability could turn curiosity into pressure and damage
+          trust.
+        checkable_claims: []
+      change:
+        author_text: Their earlier neighborly and interview interactions become a
+          chosen peer conversation organized around shared curiosity, while Nessa's
+          career and any future meeting remain undecided.
+        checkable_claims: []
+      supports_main_by:
+      - mirrors
+      thematic_function: 'Mirrors the mystery''s evidence boundary in a relationship:
+        curiosity can deepen connection when each person remains free to choose what
+        to observe and share.'
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 4
+scope:
+  target_artifact_ids:
+  - blueprint
+  allowed_fields: []
+  allowed_operations: []
+  protected_artifact_ids: []
+state: applied
+preconditions:
+- target_id: blueprint
+  expected_hash: sha256:237450c7b32b47b5c9e454966dbb5a52e4cf4b25895df0af2d344cdd242a4f03
+  actual_hash: sha256:237450c7b32b47b5c9e454966dbb5a52e4cf4b25895df0af2d344cdd242a4f03
+  met: true
+  message: ''
+supersedes: null
+superseded_by: null
+created_at: '2026-12-10T03:23:27.222118+00:00'
+updated_at: '2026-12-10T03:23:52.908282+00:00'

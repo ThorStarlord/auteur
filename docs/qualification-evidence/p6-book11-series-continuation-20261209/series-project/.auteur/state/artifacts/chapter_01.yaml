@@ -1,0 +1,74 @@
+artifact_id: chapter_01
+artifact_type: chapter_outline
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:920ce6b9b9369845d2bdbb2ae1f55bc70dca081db8bb1e09529559149f60b0f8
+dependencies:
+- artifact_id: story_identity
+  artifact_type: story_identity
+  path: story_identity.yaml
+  kind: semantic
+  source: inferred
+  projection:
+    id: story_identity.structural
+    version: 1
+    fields:
+    - genre
+    - emotional_core
+    - target_experience
+    - story_type
+    - central_engine
+    - core_answer
+    - not_this
+    - open_questions
+    - recommendation_mode
+    - best_basis
+    - why_this_is_best
+    - rejected_directions
+    - author_overrides
+    - characters
+    - genre_contract_snapshot
+  projected_hash: sha256:7b18b500cfaa41e481b581f6ad4ee4737f83065af727642e697c9f098cbecc91
+  full_content_hash: sha256:e79c3e9dbd006359fa846b143c798383da74189e48dfb57b34bff8aa15e65178
+  fields:
+  - genre
+  - emotional_core
+  - target_experience
+  - story_type
+  - central_engine
+  - core_answer
+  - not_this
+  - open_questions
+  - recommendation_mode
+  - best_basis
+  - why_this_is_best
+  - rejected_directions
+  - author_overrides
+  - characters
+  - genre_contract_snapshot
+  revision: null
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_01
+  projected_hash: sha256:1b4552fc072d0972a10f2feb3167858246609417c17894e7949a43cda5ac54d0
+  full_content_hash: sha256:18bea2fb5ef6f7282ad39c6934c81d93ff1c6da64be638d32268ebb46ba20857
+  fields:
+  - chapters.chapter_01
+  revision: null
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-06T10:43:23.070242+00:00'
+accepted_by: Delegated simulated author
+rationale: Accept the disposable Book 6 Chapter plan for the bounded dated-interval
+  story; this does not settle Series-level open decisions.

@@ -1,0 +1,74 @@
+{
+  "chapter_index": 5,
+  "chapter_accepted": true,
+  "outline_sha256": "sha256:7eddea8e13378dbd2460a4aac3e4fc14edad928e9049e6fc83fd6b991670cbcd",
+  "chapter_sha256": "41af473b36974f28c94109cd44b5a0cd25aadb117bb5eb763296a6ef2e2b5808",
+  "scenes": [
+    {
+      "scene_id": "scene_05_01",
+      "source_scene_id": "scene-05-01",
+      "projection_scene_id": "scene-05-01",
+      "plan": {
+        "scene_id": "scene-05-01",
+        "pov_character": "Inez Vale",
+        "location": "shared courtyard gate and adjoining public walkway",
+        "summary": "Inez chooses the ground-level point she described in her notebook, checking that she can see the courtyard ribbon and the vane without moving her feet. She keeps the same hand-held strip at the same low height and writes the view's limits before watching for one useful gust.",
+        "key_events": [
+          "Inez checks the fixed public-ground sightline from which the parapet edge, courtyard ribbon, and vane are visible.",
+          "She uses the same hand-held ribbon and notebook, keeps the ribbon below window height, and records what the gate and roofline obscure.",
+          "She chooses one bounded interval and does not add equipment, another observer, or a repeated schedule."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Inez Vale",
+            "field": "investigative method",
+            "before": "Her nearest-edge comparison changed position and time together.",
+            "after": "She chooses a fixed view that removes her own movement between the visible observations while preserving the remaining limits."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 5,
+        "emotional_tone": "focused anticipation"
+      },
+      "status": "draft",
+      "scene_status": "draft",
+      "health": "valid",
+      "freshness": "unknown",
+      "candidate": null
+    },
+    {
+      "scene_id": "scene_05_02",
+      "source_scene_id": "scene-05-02",
+      "projection_scene_id": "scene-05-02",
+      "plan": {
+        "scene_id": "scene-05-02",
+        "pov_character": "Inez Vale",
+        "location": "adjoining public walkway",
+        "summary": "During one gust, Inez watches from the fixed point as the hand-held ribbon streams west, the courtyard ribbon curls inward, and the vane appears to hold west. The pattern is easier to compare without crossing between locations, but her attention still moves among three different objects.",
+        "key_events": [
+          "Inez remains at the selected public-ground point and observes only one bounded gust.",
+          "The hand-held ribbon streams west while the fixed courtyard ribbon turns inward; the visible vane appears to hold west, though she cannot place every movement at the same instant.",
+          "She records the sequence and sightline limits without naming the parapet as a proven cause or the vane as faulty.",
+          "She decides the fixed-view pattern strengthens the location question but does not justify a repair request or another uncontrolled repeat."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Inez Vale",
+            "field": "interpretation of the location difference",
+            "before": "A near-edge comparison suggests the threshold changes the reading, but Inez crossed between observations.",
+            "after": "The apparent difference persists from one fixed view, while attention and instrument response remain possible confounds."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 6,
+        "emotional_tone": "alert uncertainty"
+      },
+      "status": "draft",
+      "scene_status": "draft",
+      "health": "valid",
+      "freshness": "unknown",
+      "candidate": null
+    }
+  ],
+  "author_acceptance_required": true
+}\n

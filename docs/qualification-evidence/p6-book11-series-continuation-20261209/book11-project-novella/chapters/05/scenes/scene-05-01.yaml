@@ -1,0 +1,155 @@
+id: scene_05_01
+chapter_id: chapter_05
+status: ready
+narrative_position: 1
+story_time: Chapter 5 morning, at the courtyard gate before the bounded gust
+temporal_relation: null
+pov_character_id: inez_vale
+participants:
+- inez_vale
+goal:
+  actor_id: inez_vale
+  objective: Set up one fair comparison from a fixed public-ground view without adding
+    equipment or another observer.
+  rationale: Her earlier near-edge check changed her position and the time of observation
+    together.
+opposition:
+  source_id: external
+  pressure: The gate and roofline clip parts of the view, the three objects sit at
+    different distances, and a fixed stance cannot make her attention simultaneous.
+  rationale: The new vantage removes one source of change while preserving other limits.
+turn:
+  type: discovery
+  event: Inez recognizes that one public-ground position can keep the courtyard ribbon
+    and vane in the same frame without her moving, although she must still shift her
+    attention.
+  impact: The fixed view can narrow the comparison without turning it into simultaneous
+    measurement or proof of a cause.
+decision:
+  actor_id: inez_vale
+  choice: Record the sightline limits, choose one finite interval, and remain at the
+    selected point for no more than one useful gust.
+  rationale: A bounded check can refine the question without repeating it until the
+    result feels certain.
+outcome:
+  result: partial
+  knowledge_added:
+  - From the selected public-ground position, Inez can keep the courtyard ribbon and
+    visible vane within one frame, although the gate and roofline obscure parts of
+    the view.
+  - A fixed position removes Inez's movement between the observations, but her attention
+    still shifts among objects at different distances.
+  knowledge_questioned: []
+  emotional_shifts:
+    inez_vale: determined restraint becomes focused anticipation
+  consequences:
+  - One bounded fixed-view observation is prepared; no equipment, additional observer,
+    or repeat schedule is added.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: From the courtyard, the vane pointed west while the fixed ribbon streamed
+      east on an earlier observation.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: On the earlier walkway comparison, Inez's hand-held ribbon and the visible
+      vane pointed west while the fixed courtyard ribbon curled inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Nessa said the hand-held ribbon moved before the courtyard strip turned
+      back during one earlier observation.
+    how_known: external_source
+    degree: probable
+    source: character_id
+  - what: The dated observations do not compare the walkway and threshold at the same
+      instant.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The visible neighboring parapet is a testable location hypothesis, not a
+      proven airflow path.
+    how_known: inferred
+    degree: suspected
+    source: inference
+  - what: During one bounded near-edge comparison, the hand-held ribbon streamed west
+      on the open side and curled inward at the courtyard threshold after Inez crossed
+      between positions.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The comparison changed position and time together, so it does not establish
+      that the parapet caused the inward turn.
+    how_known: inferred
+    degree: certain
+    source: inference
+  emotional:
+    curiosity:
+      state: determined restraint
+      intensity: moderate
+      rationale: The evidence sharpens the question but does not settle it.
+exit_state:
+  knowledge:
+  - what: From the courtyard, the vane pointed west while the fixed ribbon streamed
+      east on an earlier observation.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: On the earlier walkway comparison, Inez's hand-held ribbon and the visible
+      vane pointed west while the fixed courtyard ribbon curled inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Nessa said the hand-held ribbon moved before the courtyard strip turned
+      back during one earlier observation.
+    how_known: external_source
+    degree: probable
+    source: character_id
+  - what: The dated observations do not compare the walkway and threshold at the same
+      instant.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The visible neighboring parapet is a testable location hypothesis, not a
+      proven airflow path.
+    how_known: inferred
+    degree: suspected
+    source: inference
+  - what: During one bounded near-edge comparison, the hand-held ribbon streamed west
+      on the open side and curled inward at the courtyard threshold after Inez crossed
+      between positions.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The comparison changed position and time together, so it does not establish
+      that the parapet caused the inward turn.
+    how_known: inferred
+    degree: certain
+    source: inference
+  - what: From the selected public-ground position, Inez can keep the courtyard ribbon
+      and visible vane within one frame, although the gate and roofline obscure parts
+      of the view.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A fixed position removes Inez's movement between the observations, but her
+      attention still shifts among objects at different distances.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: focused anticipation
+      intensity: moderate
+      rationale: The one fixed-view interval is ready, but the evidence remains open.
+realizes_arc_beats: []
+setups_created:
+- one bounded fixed-view interval
+payoffs_triggered: []
+notes: This scene establishes conditions and waits; the single useful gust occurs
+  in Scene 2. The fixed view does not make the three observations simultaneous.
+tags:
+- fixed-view
+- bounded-observation
+- evidence-limits

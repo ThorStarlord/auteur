@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "book_number": 11,
+  "title": "The Courtyard Compass",
+  "function": {
+    "id": "function-11",
+    "text": "A compact, curiosity-led mystery lets Inez establish why the rooftop vane and courtyard ribbon seem to disagree. Its fair answer comes from comparing local air flows, and the investigation never treats a resident's identity, movements, or private reason as evidence.",
+    "refs": [
+      {"kind": "series_node", "id": "mystery_genre"},
+      {"kind": "series_node", "id": "book11_airflow_discrepancy"},
+      {"kind": "series_node", "id": "inez_evidence_practice"}
+    ],
+    "attribution": "derived",
+    "epistemic_status": "asserted",
+    "interpretation": "This combines the accepted bounded mystery direction with Inez's established practice of checking what evidence measures before assigning cause.",
+    "question": "Why does the rooftop vane point differently from the sheltered courtyard ribbon, and what can those observations actually establish?",
+    "pressure": "The mismatch invites an accusation or an assumption that the vane is faulty. Inez must distinguish local airflow from evidence about a person, while any rooftop observation remains limited to current permission."
+  },
+  "inherited": [
+    {
+      "id": "inez-bounded-evidence-practice",
+      "text": "Inez compares what records and observations measure before attributing a discrepancy to a person. Her prior work supports checking the observation points and conditions first.",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-c40ae3fa2b17"},
+        {"kind": "series_node", "id": "inez_evidence_practice"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted"
+    },
+    {
+      "id": "nessa-career-choice-open",
+      "text": "Nessa's career decision remains open. This mystery does not use her private future as a clue, pressure, or explanation for how much she participates.",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-c40ae3fa2b17"},
+        {"kind": "series_node", "id": "nessa_open_career_choice"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted"
+    },
+    {
+      "id": "inez-nessa-contact-bounded",
+      "text": "The Book 9 dinner and Book 10 interview conversation remain separate, bounded past events. This proposal creates no standing plan or presumed later meeting.",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-c40ae3fa2b17"},
+        {"kind": "series_node", "id": "inez_nessa_optional_contact"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted"
+    }
+  ],
+  "engines": [
+    {
+      "id": "local-airflow-discrepancy",
+      "text": "A rooftop vane and a fixed ribbon in the sheltered courtyard appear to disagree. A neighboring parapet redirects the breeze into a local eddy, so the two points can measure different air flows without any tampering.",
+      "refs": [
+        {"kind": "series_node", "id": "book11_airflow_discrepancy"},
+        {"kind": "series_node", "id": "book11_airflow_comparison"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "The accepted answer grounds the puzzle in a physical difference between observation points; the Book's evidence still has to earn the conclusion.",
+      "condition": "The rooftop vane's direction seems inconsistent with the courtyard ribbon's movement.",
+      "choice": "Inez compares only permitted public observations and checks the local conditions before attributing the difference.",
+      "consequence": "The readings resolve into evidence about the neighboring parapet's local airflow rather than evidence that a resident moved the vane.",
+      "changed_state": "The mismatch moves from unexplained discrepancy to a bounded physical explanation supported at the observed points.",
+      "new_possibility": "The building can retain a fair, low-stakes mystery whose answer does not expose or speculate about a resident."
+    },
+    {
+      "id": "independent-participation",
+      "text": "Nessa's possible participation is a separate choice from Inez's investigation. The case can proceed without turning Nessa's career question or response into a clue.",
+      "refs": [
+        {"kind": "series_node", "id": "nessa_open_career_choice"},
+        {"kind": "series_node", "id": "inez_nessa_optional_contact"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "condition": "Inez develops the physical comparison while Nessa has her own unresolved priorities.",
+      "consequence": "No observation, meeting, or career decision is presumed on Nessa's behalf.",
+      "changed_state": "The mystery can be complete even if Nessa's participation and future remain unselected."
+    }
+  ],
+  "agents": [
+    {
+      "id": "inez",
+      "name": "Inez Vale",
+      "name_source": {"kind": "source_item", "id": "series-book-direction-11-c40ae3fa2b17"},
+      "text": "Inez wants to explain the vane and ribbon discrepancy without accusing a resident. She needs to compare what each permitted observation measures and keep the conclusion no broader than the evidence.",
+      "refs": [
+        {"kind": "series_node", "id": "inez_evidence_practice"},
+        {"kind": "series_node", "id": "book11_airflow_comparison"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted"
+    },
+    {
+      "id": "nessa",
+      "name": "Nessa Flores",
+      "name_source": {"kind": "source_item", "id": "series-book-direction-11-c40ae3fa2b17"},
+      "text": "Nessa retains control of her still-open career choice and of any participation in the investigation. This proposal does not specify her answer, attendance, or a later meeting.",
+      "refs": [
+        {"kind": "series_node", "id": "nessa_open_career_choice"},
+        {"kind": "series_node", "id": "inez_nessa_optional_contact"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted"
+    }
+  ],
+  "choice": {
+    "id": "bounded-public-comparison",
+    "text": "The working architecture favors a fair physical comparison within current permission, while leaving access and the observation sequence to later construction.",
+    "refs": [
+      {"kind": "series_node", "id": "book11_airflow_comparison"},
+      {"kind": "series_node", "id": "book11_airflow_comparison"}
+    ],
+    "attribution": "derived",
+    "epistemic_status": "asserted",
+    "options": [
+      {
+        "id": "compare-permitted-points",
+        "text": "Inez compares the vane and ribbon at the specified public points, using a second rooftop observation only if current permission allows it.",
+        "refs": [
+          {"kind": "series_node", "id": "book11_airflow_comparison"},
+          {"kind": "series_node", "id": "book11_airflow_comparison"}
+        ],
+        "attribution": "derived",
+        "epistemic_status": "asserted"
+      },
+      {
+        "id": "hold-the-discrepancy-open",
+        "text": "If a needed rooftop observation is not currently permitted, Inez records the mismatch without claiming the full cause and leaves the remaining comparison for a permitted opportunity.",
+        "refs": [
+          {"kind": "series_node", "id": "book11_airflow_comparison"}
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical"
+      }
+    ],
+    "chosen_option_id": "compare-permitted-points",
+    "costs_kept_visible": [
+      {
+        "id": "permission-may-limit-evidence",
+        "text": "A permission boundary can delay or limit the comparison; that cost remains visible and cannot be solved by presuming access.",
+        "refs": [
+          {"kind": "series_node", "id": "book11_airflow_comparison"}
+        ],
+        "attribution": "derived",
+        "epistemic_status": "asserted"
+      },
+      {
+        "id": "local-conclusion-only",
+        "text": "Even a successful comparison supports a conclusion about these observation points, not a general claim about every air current or any resident's behavior.",
+        "refs": [
+          {"kind": "series_node", "id": "book11_airflow_comparison"},
+          {"kind": "series_node", "id": "resident_choice_theme"}
+        ],
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted"
+      }
+    ],
+    "transformation": {
+      "id": "discrepancy-to-local-explanation",
+      "text": "Inez's understanding shifts from treating an unexplained difference as a possible sign of interference to asking how the two observation points shape the air they measure. The explanation remains bounded to the comparison.",
+      "refs": [
+        {"kind": "series_node", "id": "book11_airflow_discrepancy"},
+        {"kind": "series_node", "id": "inez_evidence_practice"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted"
+    }
+  },
+  "local_resolution": [
+    {
+      "id": "airflow-case-resolution",
+      "text": "The proposed case closes with the neighboring parapet's local eddy explaining why the vane and sheltered courtyard ribbon differ; the explanation is supported by permitted public observations and does not require tampering or a resident's private reason.",
+      "refs": [
+        {"kind": "series_node", "id": "book11_airflow_discrepancy"},
+        {"kind": "series_node", "id": "book11_airflow_comparison"},
+        {"kind": "series_node", "id": "fair_time_clue"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "closure": true
+    },
+    {
+      "id": "realized-evidence-still-open",
+      "text": "The architecture proposes a bounded explanation but does not yet provide realized observations. The scene-level order, permission confirmation, and exact evidence that will make the conclusion fair remain to be developed.",
+      "refs": [
+        {"kind": "series_node", "id": "book11_airflow_comparison"},
+        {"kind": "series_node", "id": "book11_airflow_comparison"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "closure": false
+    }
+  ],
+  "series_consequences": [
+    {
+      "id": "preserve-privacy-and-permission",
+      "text": "Book 11 preserves the Series commitments to a fair local mystery, current-purpose permission, and resident-controlled practice. Public physical observations carry the case; names, movements, and private reasons do not become evidence.",
+      "refs": [
+        {"kind": "series_node", "id": "fair_time_clue"},
+        {"kind": "series_node", "id": "book11_airflow_comparison"},
+        {"kind": "series_node", "id": "resident_choice_theme"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "kind": "preserves"
+    },
+    {
+      "id": "protect-open-career-choice",
+      "text": "Nessa's career decision remains open and separate from the mystery. The architecture creates no obligation to participate or meet and no continuing plan between Nessa and Inez.",
+      "refs": [
+        {"kind": "series_node", "id": "nessa_open_career_choice"},
+        {"kind": "series_node", "id": "inez_nessa_optional_contact"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "kind": "preserves"
+    }
+  ],
+  "later_possibilities": [
+    {
+      "id": "optional-bounded-meeting",
+      "text": "One freely chosen later meeting around something other than Nessa's private future remains possible, but this Book architecture neither schedules nor presumes it.",
+      "refs": [
+        {"kind": "series_node", "id": "inez_nessa_optional_contact"},
+        {"kind": "series_node", "id": "nessa_open_career_choice"}
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "kind": "enabled"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "two-observations-suffice",
+      "text": "Two non-invasive observations at permitted points can make the local airflow difference intelligible without collecting information about residents.",
+      "refs": [
+        {"kind": "series_node", "id": "book11_airflow_comparison"},
+        {"kind": "series_node", "id": "resident_choice_theme"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "reversal": "If the observed points do not support the parapet explanation or cannot be observed under current permission, do not assert the explanation in realized prose; keep the mismatch open or seek a separately permitted comparison."
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "nessa-joins-a-bounded-observation",
+      "text": "A hypothetical path lets Nessa independently choose one bounded observational contribution without making her participation evidence of a career decision or a promise of future contact.",
+      "refs": [
+        {"kind": "series_node", "id": "nessa_open_career_choice"},
+        {"kind": "series_node", "id": "inez_nessa_optional_contact"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "title": "Independent participation",
+      "status": "hypothetical",
+      "rationale": "It could let the two characters pursue separate choices while keeping the physical puzzle central; no response or attendance is selected here."
+    },
+    {
+      "id": "nessa-keeps-a-separate-focus",
+      "text": "A hypothetical path lets Inez complete the comparison while Nessa keeps her attention on her own priorities, leaving any later contact entirely unpresumed.",
+      "refs": [
+        {"kind": "series_node", "id": "nessa_open_career_choice"},
+        {"kind": "series_node", "id": "inez_nessa_optional_contact"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "title": "Separate investigation",
+      "status": "hypothetical",
+      "rationale": "The mystery need not depend on Nessa's participation or turn her still-open future into a plot device."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "current-roof-permission",
+      "text": "The two public observation points are part of the accepted direction, but no one-time roof access grant is present in the current Series record. Confirm current permission before any rooftop observation; otherwise keep the case unresolved or develop a permitted alternative.",
+      "refs": [
+        {"kind": "series_node", "id": "book11_airflow_comparison"},
+        {"kind": "series_node", "id": "book11_airflow_comparison"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "clue-order-and-ending",
+      "text": "This architecture does not select the exact clue order, reveal scene, chapter arrangement, or ending beat. Those remain for subsequent Book Structure and realization work.",
+      "refs": [
+        {"kind": "series_node", "id": "mystery_genre"},
+        {"kind": "series_node", "id": "book11_airflow_comparison"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "nessa-participation-and-contact",
+      "text": "Nessa's degree of participation and any optional later meeting remain open. Do not infer an answer from her career choice or treat the possibility of contact as an obligation.",
+      "refs": [
+        {"kind": "series_node", "id": "nessa_open_career_choice"},
+        {"kind": "series_node", "id": "inez_nessa_optional_contact"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "mystery-suspect-pool-fit",
+      "text": "The accepted direction resolves the puzzle through physical evidence and names no human suspect. Before detailed Structure, reconcile the Mystery pack's suspect-pool expectation with this non-accusatory mechanism without inventing a resident suspect or turning private reasons into clues.",
+      "refs": [
+        {"kind": "series_node", "id": "mystery_genre"},
+        {"kind": "series_node", "id": "book11_airflow_discrepancy"},
+        {"kind": "series_node", "id": "resident_choice_theme"}
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    }
+  ],
+  "open_author_decisions": [],
+  "typed_edges": []
+}

@@ -1,0 +1,8 @@
+{
+  "chapter_index": 3,
+  "request_id": "chapter-03-book11-chapter03-revision1:98d573e7443ff09e",
+  "request_sha256": "98d573e7443ff09ede371a6fe26bdf1b64d9ecd0e323f05216f7944cdf31d4ef",
+  "source_fingerprint": "d3eb593c84640ffb4b34ed397d903715f7c89ae8916782a14eb6bfdb7fb6e5cf",
+  "request_path": ".auteur/beginner/chapter_generation/chapter-03/book11-chapter03-revision1.request.json",
+  "receipt_path": ".auteur/beginner/chapter_generation/chapter-03/book11-chapter03-revision1.receipt.json"
+}

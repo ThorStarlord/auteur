@@ -1,0 +1,2135 @@
+{
+  "book_number": 11,
+  "request_sha256": "d48425e1e95b5153d5519e834f61d25d69d6bd052a544effbd9909dd18a9eb36",
+  "series_request_sha256": "1ec09f956c0c875024f0fadac4433dfb425772771b7e99deb16b896c2d7ceffd",
+  "source_sha256": "ac6e0b4be372cea049626c7c0841351bc7b0f17297fe1374ae3bdd537246ee52",
+  "series_nodes": {
+    "book11_airflow_comparison": "7d7705e99bb308db614703ff4621af801bdad48cd63c68f21ff89959ba2b6378",
+    "book11_airflow_discrepancy": "e420b4b754b9f7534a9a7c23838e553f095211c823a7f71b1f74fcc05f6e7ca1",
+    "fair_time_clue": "5766d9c93e6d9acc870718190cae762949555d57835c58dd3666112dd76bce77",
+    "inez_evidence_practice": "5e932d6dfa8e21589163a36ded587c848ea65d08fab066722b7eb083ab0c5151",
+    "inez_nessa_optional_contact": "dad024fad40b87a2c1a66c2758c24e2b9a5a02175bce190709353e4459f5113c",
+    "mystery_genre": "c7cecff073e810a0d495fc069685399a4940d62e50ed46da11fbda76f2b5cdfe",
+    "nessa_open_career_choice": "4126e204448e0cdbd8e6a099dec87b9998909c003f0a79646d5fbe59c7e76871",
+    "resident_choice_theme": "c505ac233fba30264f058ab792613efab93bda3442c423306e1e90bb1205ab87"
+  },
+  "content_sha256": "13ef0b16cb3193b44c1ca21f72df482494afb8be4f0321ec189493b8261d497a",
+  "authority": "working_noncanonical",
+  "artifact": {
+    "schema_version": 1,
+    "book_number": 11,
+    "title": "The Courtyard Compass",
+    "function": {
+      "id": "function-11",
+      "text": "A compact novella mystery gives one fair physical clue chain room to establish the shared-building context, make the ground-level airflow comparison intelligible, and realize Inez's bounded change in judgment and neighbor connection. It does not use a resident's identity, movements, or private reason as evidence.",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "mystery_genre"
+        },
+        {
+          "kind": "series_node",
+          "id": "book11_airflow_discrepancy"
+        },
+        {
+          "kind": "series_node",
+          "id": "inez_evidence_practice"
+        },
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-11-debe30fb380d"
+        }
+      ],
+      "provenance": null,
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "The accepted novella Direction sets the physical explanation and independent relationship choices; this working function reserves enough runway for one fair clue chain without adding parallel machinery.",
+      "question": "Why does the rooftop vane point differently from the sheltered courtyard ribbon, and what can those observations actually establish?",
+      "pressure": "The vane and courtyard ribbon appear to disagree, inviting a premature claim of fault or tampering. Inez must distinguish what the fixed courtyard ribbon and a hand-held public-walkway ribbon show, while keeping the explanation limited to the observed air flows."
+    },
+    "inherited": [
+      {
+        "id": "inez-bounded-evidence-practice",
+        "text": "Inez compares what records and observations measure before attributing a discrepancy to a person. Her prior work supports checking the observation points and conditions first.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          },
+          {
+            "kind": "series_node",
+            "id": "inez_evidence_practice"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": null
+      },
+      {
+        "id": "nessa-career-choice-open",
+        "text": "Nessa's career decision remains open. This mystery does not use her private future as a clue, pressure, or explanation for how much she participates.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          },
+          {
+            "kind": "series_node",
+            "id": "nessa_open_career_choice"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": null
+      },
+      {
+        "id": "inez-nessa-contact-bounded",
+        "text": "The Book 9 dinner and Book 10 interview conversation remain bounded history. The accepted Book 11 Direction adds one tea conversation around shared curiosity, with no scheduled future meeting or career disclosure.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          },
+          {
+            "kind": "series_node",
+            "id": "inez_nessa_optional_contact"
+          },
+          {
+            "kind": "source_item",
+            "id": "story-vision"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": "The Book 11 relationship change is limited to the one accepted invitation; prior events remain as recorded in the Story Vision."
+      }
+    ],
+    "engines": [
+      {
+        "id": "local-airflow-discrepancy",
+        "text": "The fixed ribbon in the sheltered courtyard and a temporary hand-held ribbon on the adjoining public walkway provide two ground-level observations; the visible vane is a reference, not a reason to enter the roof. The accepted explanation is a local eddy where the neighboring parapet redirects the breeze.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_discrepancy"
+          },
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_comparison"
+          },
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": "The current Direction supplies the two ground-level comparison points and the parapet explanation; the scene-level evidence remains to be realized.",
+        "condition": "The visible vane and sheltered courtyard ribbon appear to indicate different air flows.",
+        "choice": "Inez compares the fixed courtyard ribbon with a hand-held ribbon on the public walkway, without roof entry or resident-focused observation.",
+        "consequence": "A fair comparison can distinguish a local physical airflow difference from a claim about a resident.",
+        "changed_state": "The mismatch becomes a bounded spatial explanation only through an observable comparison that supports it.",
+        "new_possibility": "A single clue chain can deliver curiosity and recognition while leaving private lives outside the evidence."
+      },
+      {
+        "id": "independent-participation",
+        "text": "Nessa freely chooses to share one public observation and later accepts one tea invitation after the mystery. These choices support a peer connection without making her career decision evidence or creating a future obligation.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "nessa_open_career_choice"
+          },
+          {
+            "kind": "series_node",
+            "id": "inez_nessa_optional_contact"
+          },
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": "These are the choices in the accepted Book Direction; their scene-level realization remains working material.",
+        "condition": "Inez develops the physical comparison while Nessa has her own unresolved priorities.",
+        "choice": null,
+        "consequence": "No observation, meeting, or career decision is presumed on Nessa's behalf.",
+        "changed_state": "The mystery can be complete even if Nessa's participation and future remain unselected.",
+        "new_possibility": null
+      }
+    ],
+    "agents": [
+      {
+        "id": "inez",
+        "text": "Inez compares the fixed courtyard ribbon with the hand-held public-walkway ribbon, tests what each can establish, and keeps the conclusion no broader than the physical evidence.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "inez_evidence_practice"
+          },
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_comparison"
+          },
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": "The accepted Direction states these bounded roles; no additional motive or commitment is inferred.",
+        "name": "Inez Vale",
+        "name_source": {
+          "kind": "source_item",
+          "id": "series-book-direction-11-debe30fb380d"
+        }
+      },
+      {
+        "id": "nessa",
+        "text": "Nessa chooses whether and how to share one public observation, then accepts one tea invitation after the mystery. Her career remains hers, and neither choice promises future contact.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "nessa_open_career_choice"
+          },
+          {
+            "kind": "series_node",
+            "id": "inez_nessa_optional_contact"
+          },
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": "The accepted Direction states these bounded roles; no additional motive or commitment is inferred.",
+        "name": "Nessa Flores",
+        "name_source": {
+          "kind": "source_item",
+          "id": "series-book-direction-11-debe30fb380d"
+        }
+      }
+    ],
+    "choice": {
+      "id": "bounded-public-comparison",
+      "text": "The working architecture follows a ground-level comparison of the fixed courtyard ribbon and the hand-held public-walkway ribbon, while leaving the exact clue sequence and reader-facing pattern open.",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "book11_airflow_comparison"
+        },
+        {
+          "kind": "series_node",
+          "id": "book11_airflow_comparison"
+        },
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-11-debe30fb380d"
+        }
+      ],
+      "provenance": null,
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "interpretation": "The comparison points are accepted; this working choice keeps how the clue is presented unresolved.",
+      "options": [
+        {
+          "id": "compare-permitted-points",
+          "text": "Compare the fixed courtyard ribbon with a hand-held ribbon on the adjoining public walkway, using the visible vane as a reference and never entering the roof.",
+          "refs": [
+            {
+              "kind": "series_node",
+              "id": "book11_airflow_comparison"
+            },
+            {
+              "kind": "series_node",
+              "id": "book11_airflow_comparison"
+            },
+            {
+              "kind": "source_item",
+              "id": "series-book-direction-11-debe30fb380d"
+            }
+          ],
+          "provenance": null,
+          "attribution": "derived",
+          "epistemic_status": "asserted",
+          "interpretation": "This is the accepted ground-level comparison in the current Book Direction."
+        },
+        {
+          "id": "hold-the-discrepancy-open",
+          "text": "If the observable pattern does not support the parapet explanation, keep the cause unclaimed in the realized work rather than infer tampering or resident behavior.",
+          "refs": [
+            {
+              "kind": "series_node",
+              "id": "book11_airflow_comparison"
+            }
+          ],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "hypothetical",
+          "interpretation": null
+        }
+      ],
+      "chosen_option_id": "compare-permitted-points",
+      "costs_kept_visible": [
+        {
+          "id": "permission-may-limit-evidence",
+          "text": "Two ground-level observations may not make the physical pattern legible on their own; the work must not claim more than its visible evidence establishes.",
+          "refs": [
+            {
+              "kind": "series_node",
+              "id": "book11_airflow_comparison"
+            }
+          ],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "asserted",
+          "interpretation": null
+        },
+        {
+          "id": "local-conclusion-only",
+          "text": "Even a successful comparison supports a conclusion about these observation points, not a general claim about every air current or any resident's behavior.",
+          "refs": [
+            {
+              "kind": "series_node",
+              "id": "book11_airflow_comparison"
+            },
+            {
+              "kind": "series_node",
+              "id": "resident_choice_theme"
+            }
+          ],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "asserted",
+          "interpretation": null
+        }
+      ],
+      "transformation": {
+        "id": "discrepancy-to-local-explanation",
+        "text": "Inez's understanding shifts from treating a mismatch as possible interference to asking how location changes what each ribbon measures; the conclusion stays local to the comparison.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_discrepancy"
+          },
+          {
+            "kind": "series_node",
+            "id": "inez_evidence_practice"
+          },
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": "The accepted change is epistemic and relational, not a claim about any resident."
+      }
+    },
+    "local_resolution": [
+      {
+        "id": "airflow-case-resolution",
+        "text": "The proposed case closes with the neighboring parapet's local eddy explaining why the vane and sheltered courtyard ribbon differ; the explanation is supported by permitted public observations and does not require tampering or a resident's private reason.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_discrepancy"
+          },
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_comparison"
+          },
+          {
+            "kind": "series_node",
+            "id": "fair_time_clue"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "closure": true
+      },
+      {
+        "id": "realized-evidence-still-open",
+        "text": "The accepted physical explanation still needs a fair, observable pattern in the realized work. Its clue order, chapter arrangement, and ending remain for subsequent Structure and author review; no unsupported observation is supplied here.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_comparison"
+          },
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_comparison"
+          },
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": "The Direction fixes the explanation but leaves the reader-facing clue and ending for later construction.",
+        "closure": false
+      }
+    ],
+    "series_consequences": [
+      {
+        "id": "preserve-privacy-and-permission",
+        "text": "Book 11 preserves the Series commitments to a fair local mystery, current-purpose permission, and resident-controlled practice. Public physical observations carry the case; names, movements, and private reasons do not become evidence.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "fair_time_clue"
+          },
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_comparison"
+          },
+          {
+            "kind": "series_node",
+            "id": "resident_choice_theme"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "kind": "preserves"
+      },
+      {
+        "id": "protect-open-career-choice",
+        "text": "Nessa's career decision remains open and separate from the mystery. The architecture creates no obligation to participate or meet and no continuing plan between Nessa and Inez.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "nessa_open_career_choice"
+          },
+          {
+            "kind": "series_node",
+            "id": "inez_nessa_optional_contact"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "kind": "preserves"
+      }
+    ],
+    "later_possibilities": [
+      {
+        "id": "optional-bounded-meeting",
+        "text": "One freely chosen later meeting around something other than Nessa's private future remains possible, but this Book architecture neither schedules nor presumes it.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "inez_nessa_optional_contact"
+          },
+          {
+            "kind": "series_node",
+            "id": "nessa_open_career_choice"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "kind": "enabled"
+      }
+    ],
+    "assumptions": [
+      {
+        "id": "two-observations-suffice",
+        "text": "The fixed courtyard ribbon and hand-held public-walkway ribbon can make the local airflow difference intelligible without collecting information about residents.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_comparison"
+          },
+          {
+            "kind": "series_node",
+            "id": "resident_choice_theme"
+          },
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "reversal": "If the comparison does not make the airflow pattern observable, do not claim that the reader can infer it; preserve the accepted cause while leaving its presentation unclear for further Structure work."
+      }
+    ],
+    "alternatives": [
+      {
+        "id": "nessa-joins-a-bounded-observation",
+        "text": "A hypothetical path lets Nessa independently choose one bounded observational contribution without making her participation evidence of a career decision or a promise of future contact.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "nessa_open_career_choice"
+          },
+          {
+            "kind": "series_node",
+            "id": "inez_nessa_optional_contact"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "interpretation": null,
+        "title": "Independent participation",
+        "status": "hypothetical",
+        "rationale": "It could let the two characters pursue separate choices while keeping the physical puzzle central; no response or attendance is selected here.",
+        "responsibility": "in_service"
+      },
+      {
+        "id": "nessa-keeps-a-separate-focus",
+        "text": "A hypothetical path lets Inez complete the comparison while Nessa keeps her attention on her own priorities, leaving any later contact entirely unpresumed.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "nessa_open_career_choice"
+          },
+          {
+            "kind": "series_node",
+            "id": "inez_nessa_optional_contact"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "interpretation": null,
+        "title": "Separate investigation",
+        "status": "hypothetical",
+        "rationale": "The mystery need not depend on Nessa's participation or turn her still-open future into a plot device.",
+        "responsibility": "in_service"
+      }
+    ],
+    "unresolved": [
+      {
+        "id": "current-roof-permission",
+        "text": "The accepted Direction excludes roof entry. The exact sightlines and reader-legible measurements from the courtyard and adjoining public walkway remain for Structure; no rooftop permission is part of this Book.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_comparison"
+          },
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_comparison"
+          },
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "clue-order-and-ending",
+        "text": "The first visible clue, the fair order for distinguishing vane fault, courtyard sheltering, and the parapet's local eddy, the observable pattern that earns recognition, the novella's chapter arrangement, and the ending beat remain open for later Structure and author review.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "mystery_genre"
+          },
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_comparison"
+          },
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "nessa-participation-and-contact",
+        "text": "The accepted Direction includes one public observation Nessa chooses to share and one tea invitation she accepts. How the realized scenes make her separate priority legible without using her private career choice remains open.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "nessa_open_career_choice"
+          },
+          {
+            "kind": "series_node",
+            "id": "inez_nessa_optional_contact"
+          },
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "mystery-suspect-pool-fit",
+        "text": "The accepted Direction replaces human suspects with a compact pool of physical explanations. The fair order for distinguishing vane fault, courtyard sheltering, and the parapet's local eddy remains for Structure; do not use resident identity or private reasons as evidence.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "mystery_genre"
+          },
+          {
+            "kind": "series_node",
+            "id": "book11_airflow_discrepancy"
+          },
+          {
+            "kind": "series_node",
+            "id": "resident_choice_theme"
+          },
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-11-debe30fb380d"
+          }
+        ],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      }
+    ],
+    "open_author_decisions": [],
+    "typed_edges": []
+  },
+  "source_items": [
+    {
+      "content": "Source: accepted Series-owned Book 11 Direction book-direction-988c02f2fd15421f9f999d2657723e5b. Use its current accepted identity and commitments. The Book's central local mystery concerns a rooftop weather vane and a sheltered courtyard ribbon that appear to disagree because a neighboring parapet redirects the prevailing breeze into a local eddy. Preserve fair visible comparison, current permission only, resident privacy, Nessa's open career choice, and independent Inez/Nessa choices. The selected Focus allows one freely chosen meeting, not a standing plan or assignment.",
+      "group": "book-11",
+      "id": "book-11-source",
+      "title": "The Courtyard Compass - accepted Book 11 source"
+    },
+    {
+      "accepted_source": {
+        "accepted_series_direction": {
+          "artifact_id": "series-direction",
+          "content_hash": "sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483",
+          "revision": 1
+        },
+        "artifact_id": "book-11-direction",
+        "authority": "accepted_book_direction_read_only",
+        "content_hash": "sha256:c40ae3fa2b17c8af765e9c947a968e7361a657b7ce6a9972ba7937832f6ad483",
+        "current_series_direction": {
+          "artifact_id": "series-direction",
+          "content_hash": "sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483",
+          "revision": 1
+        },
+        "freshness": "current",
+        "lifecycle": "accepted",
+        "proposal_id": "book-direction-988c02f2fd15421f9f999d2657723e5b",
+        "revision": 1,
+        "snapshot_sha256": "89d2e7596404485f34c7915fa9a262856c5b94001b7e2471a1f74e66f4453d58"
+      },
+      "content": "{\"book_number\": 11, \"identity\": {\"alternatives\": [], \"architecture_preferences\": null, \"author_overrides\": [], \"best_basis\": \"faithful_to_input\", \"central_engine\": {\"change\": \"Inez learns that a discrepancy can come from different observation points rather than a person responsible. Nessa keeps her career choice open and makes her own decisions about participation. If they share one later meeting, it is freely chosen around something other than Nessa's private future and creates no continuing obligation.\", \"conflict\": \"Inez compares the vane with a fixed courtyard ribbon and a second permitted rooftop observation; Nessa pursues her own choice about how much of the investigation to join. Their spatial comparison shows the parapet's local eddy, while any later meeting remains one freely chosen occasion rather than an assignment or standing plan.\", \"resistance\": \"The two observations appear to contradict each other, the parapet changes the roof's exposure, and access to the roof must remain limited to a current, permitted purpose.\", \"stakes\": \"Treating a local air flow as a moved or faulty vane could lead to needless work and an unsupported accusation. Treating Nessa's separate choices as clues or converting an optional meeting into an obligation would damage the boundaries their earlier conversations established.\", \"want\": \"Inez wants to understand why the shared building's rooftop weather vane turns toward a different direction than a simple ribbon in the sheltered courtyard, without turning the discrepancy into a claim about a resident.\"}, \"characters\": [{\"arc_type\": \"growth\", \"name\": \"Inez Vale\", \"structural_role\": \"protagonist\", \"undergoes_central_change\": true}, {\"arc_type\": \"growth\", \"name\": \"Nessa Flores\", \"structural_role\": \"supporting\", \"undergoes_central_change\": true}], \"confidence\": null, \"core_answer\": \"The rooftop weather vane has not been moved or tampered with. A neighboring parapet redirects the prevailing breeze into a localized rooftop eddy, so the vane and the sheltered courtyard's fixed ribbon measure different air flows. Inez follows the difference through two permitted, public observations; no resident's movements, identity, or private reason is evidence.\", \"genre_contract_snapshot\": {\"audience_product\": \"Intellectual satisfaction, epistemic certainty, revelation.\", \"common_failure_modes\": [\"The detective spends more time in therapy than investigating clues\", \"The puzzle is resolved by a magic coincidence rather than deduction\"], \"core_truth\": \"The truth exists, can be discovered through logic, and has a cost.\", \"default_engine_biases\": [\"Deductive logic and plot progression are primary; interiority serves clue logic\"], \"display_name\": \"Mystery\", \"forbidden_mismatches\": [\"no logical explanation\", \"unsolvable puzzle\", \"the real mystery is forgiving oneself\", \"random culprit introduced at the last minute without clues\"], \"genre_id\": \"mystery\", \"optional_tropes\": [\"noir detective\", \"locked room puzzle\", \"unreliable witness\"], \"primary_excitement_beats\": [\"the crime or puzzle presented\", \"red herring or false lead\", \"key clue discovered\", \"the detective endangered or high stakes\", \"the final revelation or confrontation\"], \"psychology_budget\": {\"character_texture\": \"encouraged\", \"level\": \"functional\", \"motivation_clarity\": \"required\", \"psychological_depth\": \"optional\", \"reason\": \"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"}, \"recommended_subversions\": [\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"], \"required_tropes\": [\"clue logic\", \"clever deduction\", \"suspect pool\"], \"scope_profile\": {\"cast_load\": \"medium\", \"compression_strategies\": [\"Use a compact suspect pool.\", \"Limit clue logic to one central chain.\", \"Avoid parallel timelines unless length expands.\"], \"default_length\": \"novel\", \"expansion_strategies\": [\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"], \"mechanical_load\": \"medium\", \"minimum_viable_length\": \"short_story\", \"narrative_runway\": \"medium\", \"natural_lengths\": [\"short_story\", \"novella\", \"novel\"], \"recommended_complexity\": \"standard\", \"scope_failure_modes\": [\"Too many suspects for the chosen length.\", \"Layered clue logic has no room for fair setup and payoff.\"], \"worldbuilding_load\": \"low\"}, \"setup_contract\": {\"baseline_world_establishment\": \"required\", \"compression_strategies\": [\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"], \"emotional_runway\": \"medium\", \"forbidden_shortcuts\": [\"Stating the crime's significance without showing why the community/victim mattered\"], \"minimum_setup_beats\": [\"Establish the detective's context or state of the world\", \"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\", \"Establish the legitimacy of the investigation\"], \"relationship_establishment\": \"optional\"}}, \"genre_profile\": null, \"hard_constraints\": [\"Resolve the vane discrepancy through visible, fair comparison of air flow at two permitted public points; do not reveal the cause through coincidence or an unexplained confession.\", \"The explanation is a local airflow eddy caused by the neighboring parapet, not a resident moving or tampering with the vane.\", \"Do not use resident identities, schedules, private reasons, or private spaces as evidence; do not add recording equipment or a continuing observation duty.\", \"Any roof access is limited to the present, permitted observation and does not renew itself.\", \"Nessa's career decision remains hers and is not the mystery, a clue, or a reason she must stay.\", \"If Inez and Nessa meet again, it is one optional, freely chosen occasion with no standing arrangement, assignment, or pressure to disclose.\", \"Keep the Series commitments to fair local mysteries, current-only permission, and resident-controlled choices.\", \"Use an airflow and spatial-observation engine distinct from the prior water, washer, theatre-cue, count/rota, and entry-sensor mysteries.\"], \"not_this\": [\"A resident secretly moving the vane or manipulating weather records.\", \"A repeat of the rain, washer, cue-version, rota/count, or entry-light mechanisms.\", \"Inferring Nessa's career choice or any other private intention from observation.\", \"A permanent weather-monitoring role or a recurring neighbor coordination duty.\"], \"open_questions\": [\"Which two permitted comparison points give the reader an early, fair clue to the parapet's local effect?\", \"What one-time permission is needed for the rooftop observation, and who owns that decision in the story?\", \"How can Inez and Nessa's independent choices remain active even if one optional meeting happens?\", \"What specific invitation or acceptance makes a later meeting feel different from the earlier dinner and interview conversation without promising another?\"], \"recommendation_mode\": \"opinionated\", \"rejected_directions\": [\"Make Nessa's possible career move the mystery or infer it from private behavior.\", \"Treat the vane's reading as evidence that a resident moved it before comparing observation points.\", \"Make one optional meeting into a recurring plan or shared assignment.\"], \"story_type\": {\"genre\": \"mystery\", \"length_class\": \"short_story\", \"medium\": \"short_story\", \"mode\": \"intimate\", \"subgenres\": [], \"target_audience\": \"adult\"}, \"target_experience\": {\"avoid\": [\"easy accusation\", \"forced disclosure\", \"false certainty\"], \"avoided_experiences\": [\"easy accusation\", \"forced disclosure\", \"false certainty\"], \"emotional_trajectory\": null, \"genre_emotion_stack\": null, \"pov_experience_contracts\": null, \"primary\": \"curiosity\", \"primary_emotional_promise\": \"curiosity\", \"progression\": \"odd indication -> conflicting observations -> spatial comparison -> recognition\", \"secondary\": [\"tenderness\", \"earned trust\"], \"secondary_palette\": [\"tenderness\", \"earned trust\"]}, \"title\": \"The Courtyard Compass\", \"why_this_is_best\": \"The selected Book 11 Focus asks for separate character choices around a new shared-building mystery and permits one freely chosen meeting. A rooftop airflow discrepancy gives the Series a different external engine from the established water, washer, theatre-cue, count/rota, and entry-sensor cases. The explanation can be tested using public locations without tracking residents or converting Nessa's career choice into evidence. This is a delegated simulated-author choice in a disposable Series project, not a market or audience claim.\"}, \"series_commitment_ids\": [\"fair_local_mystery\", \"permission_current_only\", \"resident_controlled_practice\"]}",
+      "group": "book-11",
+      "id": "series-book-direction-11-c40ae3fa2b17",
+      "title": "Accepted Book 11 Direction"
+    }
+  ],
+  "accepted_book_direction": {
+    "accepted_series_direction": {
+      "artifact_id": "series-direction",
+      "content_hash": "sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483",
+      "revision": 1
+    },
+    "artifact_id": "book-11-direction",
+    "authority": "accepted_book_direction_read_only",
+    "content_hash": "sha256:debe30fb380d7ec2168dd85f88f4bc0aeb8c9b5e8c3c3e4d562d2abb581c2878",
+    "current_series_direction": {
+      "artifact_id": "series-direction",
+      "content_hash": "sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483",
+      "revision": 1
+    },
+    "direction": {
+      "book_number": 11,
+      "identity": {
+        "alternatives": [],
+        "architecture_preferences": null,
+        "author_overrides": [],
+        "best_basis": "faithful_to_input",
+        "central_engine": {
+          "change": "Inez learns that one discrepancy can reflect different observation points rather than a person responsible. Nessa chooses what to share and remains undecided about her career. A single accepted tea invitation lets them meet as peers around a shared curiosity, without scheduling another meeting.",
+          "conflict": "Inez compares the fixed courtyard ribbon with a temporary hand-held ribbon on the public walkway, using the visible vane as a reference without entering the roof. Nessa independently chooses to share one public observation. After the mystery, Inez invites Nessa once to compare hand-drawn weather maps over tea; Nessa accepts. Their exchange moves their earlier dinner and career interview toward a peer connection organized around shared curiosity, with no future meeting or career disclosure expected.",
+          "resistance": "The observations appear to disagree, while the parapet changes local airflow and the available comparison must stay within the courtyard and adjoining public walkway.",
+          "stakes": "Calling the vane faulty or moved before comparing air flows risks needless work and an unsupported accusation. Treating Nessa's contribution as a duty, a career signal, or a continuing invitation would erase the independent choices their earlier conversations established.",
+          "want": "Inez wants to understand why the shared building's rooftop weather vane and sheltered courtyard ribbon point differently, without treating the discrepancy as evidence about a resident."
+        },
+        "characters": [
+          {
+            "arc_type": "growth",
+            "name": "Inez Vale",
+            "structural_role": "protagonist",
+            "undergoes_central_change": true
+          },
+          {
+            "arc_type": "growth",
+            "name": "Nessa Flores",
+            "structural_role": "supporting",
+            "undergoes_central_change": true
+          }
+        ],
+        "confidence": null,
+        "core_answer": "The rooftop weather vane is undisturbed. A neighboring parapet redirects the prevailing breeze into a local eddy, so the vane and the sheltered courtyard ribbon report different air flows. Inez compares the vane as seen from the shared courtyard and adjoining public walkway; she never enters the roof, and no resident's identity, movement, or private reason is evidence.",
+        "genre_contract_snapshot": {
+          "audience_product": "Intellectual satisfaction, epistemic certainty, revelation.",
+          "common_failure_modes": [
+            "The detective spends more time in therapy than investigating clues",
+            "The puzzle is resolved by a magic coincidence rather than deduction"
+          ],
+          "core_truth": "The truth exists, can be discovered through logic, and has a cost.",
+          "default_engine_biases": [
+            "Deductive logic and plot progression are primary; interiority serves clue logic"
+          ],
+          "display_name": "Mystery",
+          "forbidden_mismatches": [
+            "no logical explanation",
+            "unsolvable puzzle",
+            "the real mystery is forgiving oneself",
+            "random culprit introduced at the last minute without clues"
+          ],
+          "genre_id": "mystery",
+          "optional_tropes": [
+            "noir detective",
+            "locked room puzzle",
+            "unreliable witness"
+          ],
+          "primary_excitement_beats": [
+            "the crime or puzzle presented",
+            "red herring or false lead",
+            "key clue discovered",
+            "the detective endangered or high stakes",
+            "the final revelation or confrontation"
+          ],
+          "psychology_budget": {
+            "character_texture": "encouraged",
+            "level": "functional",
+            "motivation_clarity": "required",
+            "psychological_depth": "optional",
+            "reason": "Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle."
+          },
+          "recommended_subversions": [
+            "The detective solves the mystery perfectly but the social/legal outcome is compromised"
+          ],
+          "required_tropes": [
+            "clue logic",
+            "clever deduction",
+            "suspect pool"
+          ],
+          "scope_profile": {
+            "cast_load": "medium",
+            "compression_strategies": [
+              "Use a compact suspect pool.",
+              "Limit clue logic to one central chain.",
+              "Avoid parallel timelines unless length expands."
+            ],
+            "default_length": "novel",
+            "expansion_strategies": [
+              "Add suspects, red herrings, procedural detail, or institutional coverup only with more runway."
+            ],
+            "mechanical_load": "medium",
+            "minimum_viable_length": "short_story",
+            "narrative_runway": "medium",
+            "natural_lengths": [
+              "short_story",
+              "novella",
+              "novel"
+            ],
+            "recommended_complexity": "standard",
+            "scope_failure_modes": [
+              "Too many suspects for the chosen length.",
+              "Layered clue logic has no room for fair setup and payoff."
+            ],
+            "worldbuilding_load": "low"
+          },
+          "setup_contract": {
+            "baseline_world_establishment": "required",
+            "compression_strategies": [
+              "Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues"
+            ],
+            "emotional_runway": "medium",
+            "forbidden_shortcuts": [
+              "Stating the crime's significance without showing why the community/victim mattered"
+            ],
+            "minimum_setup_beats": [
+              "Establish the detective's context or state of the world",
+              "Introduce the victim or situation before the crime is discovered (or right at the crime scene)",
+              "Establish the legitimacy of the investigation"
+            ],
+            "relationship_establishment": "optional"
+          }
+        },
+        "genre_profile": null,
+        "hard_constraints": [
+          "Resolve the vane discrepancy through fair, visible comparison from the shared courtyard and adjoining public walkway; do not reveal the answer through coincidence or confession.",
+          "The explanation is a local airflow eddy caused by the neighboring parapet, not a resident moving or tampering with the vane.",
+          "No one enters the roof or maintenance area. Observe the vane only from existing shared or public ground-level places.",
+          "For this non-accusatory mystery, use a compact pool of physical explanations rather than adding a resident suspect; keep clue logic fair and proportionate.",
+          "Do not use resident identities, schedules, private reasons, or private spaces as evidence; do not add recording equipment or a continuing observation duty.",
+          "Nessa's career decision remains hers and is not the mystery, a clue, or a reason she must stay.",
+          "Nessa freely chooses whether to share one observation; the single later tea invitation creates no standing arrangement, assignment, or pressure to disclose.",
+          "Keep the Series commitments to fair local mysteries, current-only permission, and resident-controlled choices.",
+          "Use an airflow and spatial-observation engine distinct from the prior water, washer, theatre-cue, count/rota, and entry-sensor mysteries."
+        ],
+        "not_this": [
+          "A resident secretly moving the vane or manipulating weather records.",
+          "A human culprit or resident-suspect pool; competing physical explanations carry the mystery instead.",
+          "A repeat of the rain, washer, cue-version, rota/count, or entry-light mechanisms.",
+          "Inferring Nessa's career choice or any other private intention from observation.",
+          "A permanent weather-monitoring role or a recurring neighbor coordination duty.",
+          "Roof entry, maintenance access, resident schedules, or private spaces as investigative evidence."
+        ],
+        "open_questions": [
+          "What early, visible clue lets the reader notice that the courtyard ribbon and the public walkway measure different air flows?",
+          "In what order does Inez fairly distinguish a vane fault, courtyard sheltering, and the parapet's local eddy?",
+          "What observable pattern lets the reader infer the parapet's effect before Inez names it?",
+          "How does Nessa's chosen contribution reflect a separate priority without explaining her private career decision?",
+          "Which ending beat shows their peer connection without scheduling future contact?"
+        ],
+        "recommendation_mode": "opinionated",
+        "rejected_directions": [
+          "Make Nessa's possible career move the mystery or infer it from private behavior.",
+          "Treat the vane's reading as evidence that a resident moved it before comparing observation points.",
+          "Make one optional meeting into a recurring plan or shared assignment."
+        ],
+        "story_type": {
+          "genre": "mystery",
+          "length_class": "novella",
+          "medium": "novella",
+          "mode": "intimate",
+          "subgenres": [],
+          "target_audience": "adult"
+        },
+        "target_experience": {
+          "avoid": [
+            "easy accusation",
+            "forced disclosure",
+            "false certainty"
+          ],
+          "avoided_experiences": [
+            "easy accusation",
+            "forced disclosure",
+            "false certainty"
+          ],
+          "emotional_trajectory": null,
+          "genre_emotion_stack": null,
+          "pov_experience_contracts": null,
+          "primary": "curiosity",
+          "primary_emotional_promise": "curiosity",
+          "progression": "odd indication -> conflicting observations -> spatial comparison -> recognition",
+          "secondary": [
+            "tenderness",
+            "earned trust"
+          ],
+          "secondary_palette": [
+            "tenderness",
+            "earned trust"
+          ]
+        },
+        "title": "The Courtyard Compass",
+        "why_this_is_best": "The selected Book 11 Focus asks for separate character choices around a new shared-building mystery and permits one freely chosen meeting. A rooftop airflow discrepancy gives the Series a different external engine from the established water, washer, theatre-cue, count/rota, and entry-sensor cases. The explanation can be tested using public locations without tracking residents or converting Nessa's career choice into evidence. This is a delegated simulated-author choice in a disposable Series project, not a market or audience claim."
+      },
+      "series_commitment_ids": [
+        "fair_local_mystery",
+        "permission_current_only",
+        "resident_controlled_practice"
+      ]
+    },
+    "freshness": "current",
+    "lifecycle": "accepted",
+    "proposal_id": "book-direction-a98500d0ff934d4b8fb62ac37c8580cb",
+    "revision": 4,
+    "snapshot_sha256": "8b4e72c3e974413da63eb5ea0c18dc6a53ed8d9b1fc06e7dcb0b324e58f83f97",
+    "source_item_id": "series-book-direction-11-debe30fb380d"
+  },
+  "accepted_series_history": {
+    "accepted_facts": [
+      {
+        "disposition": "active",
+        "entry_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9@1/book10-nessa-interview-choice-remains-open",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+          "fact_id": "book10-nessa-interview-choice-remains-open",
+          "revision": 1
+        },
+        "summary": "Nessa.career decision is Nessa may attend to hear more, but has not decided whether to take a role or move..",
+        "why_matters_now": "Book 11 planning explicitly references accepted fact book10-nessa-interview-choice-remains-open; its current Nessa.career decision state is Nessa may attend to hear more, but has not decided whether to take a role or move., so this current fact constrains Book 11."
+      },
+      {
+        "disposition": "active",
+        "entry_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9@1/book10-inez-nessa-bounded-interview-conversation",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+          "fact_id": "book10-inez-nessa-bounded-interview-conversation",
+          "revision": 1
+        },
+        "summary": "Inez Vale and Nessa.shared plan is The Book 9 dinner remains a single choice, and in Book 10 Inez and Nessa share one bounded conversation about Nessa's interview. Nessa chooses what to share; no standing arrangement or obligation follows..",
+        "why_matters_now": "Book 11 planning explicitly references accepted fact book10-inez-nessa-bounded-interview-conversation; its current Inez Vale and Nessa.shared plan state is The Book 9 dinner remains a single choice, and in Book 10 Inez and Nessa share one bounded conversation about Nessa's interview. Nessa chooses what to share; no standing arrangement or obligation follows., so this current fact constrains Book 11."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+          "fact_id": "book3-offer-remains",
+          "revision": 1
+        },
+        "summary": "resident volunteer offer.repair_interval is confirmed open.",
+        "why_matters_now": "Accepted fact book3-offer-remains sets current resident volunteer offer.repair_interval to confirmed open, but Book 11 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+          "fact_id": "book3-witness-bounded",
+          "revision": 1
+        },
+        "summary": "Ren witness role.scope is record checks when asked.",
+        "why_matters_now": "Accepted fact book3-witness-bounded sets current Ren witness role.scope to record checks when asked, but Book 11 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+          "fact_id": "book3-post-repair-renewal-open",
+          "revision": 1
+        },
+        "summary": "shared-building rota.post_repair_renewal is unresolved.",
+        "why_matters_now": "Accepted fact book3-post-repair-renewal-open is superseded for Book 11 by current fact book4-renewal-by-asking, which sets shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+          "fact_id": "book4-rota-copy-source",
+          "revision": 1
+        },
+        "summary": "post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.",
+        "why_matters_now": "Accepted fact book4-rota-copy-source sets current post-repair rota.apparent assignments to marks copied from the temporary lift-repair rota; current offers are not established by those marks, but Book 11 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+          "fact_id": "book4-resident-controlled-grid",
+          "revision": 1
+        },
+        "summary": "public rota.coverage visibility is covered intervals are counted while names and reasons remain private.",
+        "why_matters_now": "Accepted fact book4-resident-controlled-grid is superseded for Book 11 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+          "fact_id": "book4-renewal-by-asking",
+          "revision": 1
+        },
+        "summary": "shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.",
+        "why_matters_now": "Accepted fact book4-renewal-by-asking sets current shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves, but Book 11 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+          "fact_id": "book5-window-labeled-count",
+          "revision": 1
+        },
+        "summary": "public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.",
+        "why_matters_now": "Accepted fact book5-window-labeled-count is superseded for Book 11 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+          "fact_id": "book5-anonymous-offer-window",
+          "revision": 1
+        },
+        "summary": "anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.",
+        "why_matters_now": "Accepted fact book5-anonymous-offer-window is superseded for Book 11 by current fact book7-fresh-inspection-permission-ends, which sets anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered.."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+          "fact_id": "book5-ren-date-check-boundary",
+          "revision": 1
+        },
+        "summary": "Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.",
+        "why_matters_now": "Accepted fact book5-ren-date-check-boundary is superseded for Book 11 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence.."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-uncovered-interval-is-not-an-offer",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+          "fact_id": "book6-uncovered-interval-is-not-an-offer",
+          "revision": 1
+        },
+        "summary": "public rota.coverage visibility is this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.",
+        "why_matters_now": "Accepted fact book6-uncovered-interval-is-not-an-offer sets current public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval, but Book 11 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-ren-check-is-not-standing",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+          "fact_id": "book6-ren-check-is-not-standing",
+          "revision": 1
+        },
+        "summary": "Ren witness role.verification limit is Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence.",
+        "why_matters_now": "Accepted fact book6-ren-check-is-not-standing is superseded for Book 11 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence.."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-dates-suffice-without-a-name",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+          "fact_id": "book6-dates-suffice-without-a-name",
+          "revision": 1
+        },
+        "summary": "public count.necessary evidence is the dates establish which interval was covered; the resident's name and reason are not needed.",
+        "why_matters_now": "Accepted fact book6-dates-suffice-without-a-name is superseded for Book 11 by current fact book8-public-note-defines-count-units, which sets public count.necessary evidence to For Book 8's laundry-room notice, the washer total is labeled as machine programs, including tub-clean, while the sign-up is labeled as resident washes; no resident name, reason, or recurring attendance check is added.."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-rain-garden-seep-identified",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-rain-garden-seep-identified",
+          "revision": 1
+        },
+        "summary": "courtyard rain garden.observed water-loss cause is A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use..",
+        "why_matters_now": "Accepted fact book7-rain-garden-seep-identified sets current courtyard rain garden.observed water-loss cause to A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use., but Book 11 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-fresh-inspection-permission-ends",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-fresh-inspection-permission-ends",
+          "revision": 1
+        },
+        "summary": "anonymous resident offer.interval choice is A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered..",
+        "why_matters_now": "Accepted fact book7-fresh-inspection-permission-ends sets current anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered., but Book 11 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-ren-date-check-is-sufficient",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-ren-date-check-is-sufficient",
+          "revision": 1
+        },
+        "summary": "Ren witness role.verification limit is Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..",
+        "why_matters_now": "Accepted fact book7-ren-date-check-is-sufficient sets current Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence., but Book 11 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-physical-record-needs-no-resident-name",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-physical-record-needs-no-resident-name",
+          "revision": 1
+        },
+        "summary": "public count.necessary evidence is For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven..",
+        "why_matters_now": "Accepted fact book7-physical-record-needs-no-resident-name is superseded for Book 11 by current fact book8-public-note-defines-count-units, which sets public count.necessary evidence to For Book 8's laundry-room notice, the washer total is labeled as machine programs, including tub-clean, while the sign-up is labeled as resident washes; no resident name, reason, or recurring attendance check is added.."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3@1/book8-washer-program-count-explained",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3",
+          "fact_id": "book8-washer-program-count-explained",
+          "revision": 1
+        },
+        "summary": "shared washer.program-count discrepancy is The manual and dated service record establish that the scheduled Tub Clean program falls inside the counter interval and accounts for one additional machine program. The sign-up remains a record of written resident washes and does not establish whether every wash was listed..",
+        "why_matters_now": "Accepted fact book8-washer-program-count-explained sets current shared washer.program-count discrepancy to The manual and dated service record establish that the scheduled Tub Clean program falls inside the counter interval and accounts for one additional machine program. The sign-up remains a record of written resident washes and does not establish whether every wash was listed., but Book 11 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3@1/book8-public-note-defines-count-units",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3",
+          "fact_id": "book8-public-note-defines-count-units",
+          "revision": 1
+        },
+        "summary": "public count.necessary evidence is For Book 8's laundry-room notice, the washer total is labeled as machine programs, including tub-clean, while the sign-up is labeled as resident washes; no resident name, reason, or recurring attendance check is added..",
+        "why_matters_now": "Accepted fact book8-public-note-defines-count-units sets current public count.necessary evidence to For Book 8's laundry-room notice, the washer total is labeled as machine programs, including tub-clean, while the sign-up is labeled as resident washes; no resident name, reason, or recurring attendance check is added., but Book 11 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3@1/book8-inez-tests-the-unit-before-attribution",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3",
+          "fact_id": "book8-inez-tests-the-unit-before-attribution",
+          "revision": 1
+        },
+        "summary": "Inez Vale.response to a count discrepancy is In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved..",
+        "why_matters_now": "Accepted fact book8-inez-tests-the-unit-before-attribution is superseded for Book 11 by current fact book9-inez-evidence-practice-extends-to-theatre, which sets Inez Vale.response to a count discrepancy to In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved. In Book 9, she carries that bounded evidence practice into the theatre: she compares R2 and R3 records, corrects the cue sheet without assigning an unsupported motive, and asks Nessa directly about a possible move rather than inferring her intent.."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-cue-version-discrepancy-resolved",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+          "fact_id": "book9-cue-version-discrepancy-resolved",
+          "revision": 1
+        },
+        "summary": "community-theatre cue discrepancy.cause and correction is The prompt sheet was an R2 page carried forward after the performer-requested line cut for R3. The pause remains; the stage manager replaces the old sheet with a current cue that marks the pause, while the former page is archived without identifying the performer or private reason..",
+        "why_matters_now": "Accepted fact book9-cue-version-discrepancy-resolved sets current community-theatre cue discrepancy.cause and correction to The prompt sheet was an R2 page carried forward after the performer-requested line cut for R3. The pause remains; the stage manager replaces the old sheet with a current cue that marks the pause, while the former page is archived without identifying the performer or private reason., but Book 11 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-inez-evidence-practice-extends-to-theatre",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+          "fact_id": "book9-inez-evidence-practice-extends-to-theatre",
+          "revision": 1
+        },
+        "summary": "Inez Vale.response to a count discrepancy is In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved. In Book 9, she carries that bounded evidence practice into the theatre: she compares R2 and R3 records, corrects the cue sheet without assigning an unsupported motive, and asks Nessa directly about a possible move rather than inferring her intent..",
+        "why_matters_now": "Accepted fact book9-inez-evidence-practice-extends-to-theatre sets current Inez Vale.response to a count discrepancy to In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved. In Book 9, she carries that bounded evidence practice into the theatre: she compares R2 and R3 records, corrects the cue sheet without assigning an unsupported motive, and asks Nessa directly about a possible move rather than inferring her intent., but Book 11 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-inez-asks-about-nessas-private-intention",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+          "fact_id": "book9-inez-asks-about-nessas-private-intention",
+          "revision": 1
+        },
+        "summary": "Inez Vale.response to another person's private intention is Inez asks Nessa directly whether she is considering a job move and lets Nessa choose how much to share; Inez leaves the decision with Nessa rather than inferring or steering it..",
+        "why_matters_now": "Accepted fact book9-inez-asks-about-nessas-private-intention is superseded for Book 11 by current fact book10-inez-accepts-limited-disclosure, which sets Inez Vale.response to another person's private intention to Inez accepts Nessa's limited answer without advice or a renewed request for follow-up.."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-nessa-career-choice-remains-open",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+          "fact_id": "book9-nessa-career-choice-remains-open",
+          "revision": 1
+        },
+        "summary": "Nessa.career decision is Nessa is considering a job interview but has not decided whether she would take a role or move; she chooses what to share, and Inez does not press for a decision..",
+        "why_matters_now": "Accepted fact book9-nessa-career-choice-remains-open is superseded for Book 11 by current fact book10-nessa-interview-choice-remains-open, which sets Nessa.career decision to Nessa may attend to hear more, but has not decided whether to take a role or move.."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-inez-nessa-choose-one-dinner",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+          "fact_id": "book9-inez-nessa-choose-one-dinner",
+          "revision": 1
+        },
+        "summary": "Inez Vale and Nessa.shared plan is Inez tells Nessa she looks forward to seeing her whether or not she stays. Nessa reciprocates; they choose one dinner after the next reading, with no standing arrangement or promise about the future..",
+        "why_matters_now": "Accepted fact book9-inez-nessa-choose-one-dinner is superseded for Book 11 by current fact book10-inez-nessa-bounded-interview-conversation, which sets Inez Vale and Nessa.shared plan to The Book 9 dinner remains a single choice, and in Book 10 Inez and Nessa share one bounded conversation about Nessa's interview. Nessa chooses what to share; no standing arrangement or obligation follows.."
+      },
+      {
+        "disposition": "irrelevant",
+        "entry_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9@1/book10-landing-sensor-blind-zone-corrected",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+          "fact_id": "book10-landing-sensor-blind-zone-corrected",
+          "revision": 1
+        },
+        "summary": "ground-floor landing sensor.coverage at Nessa's pause point is A small sensor adjustment clears the relevant edge, and Nessa's bounded repeat movement at the same pause point restores the light..",
+        "why_matters_now": "Accepted fact book10-landing-sensor-blind-zone-corrected sets current ground-floor landing sensor.coverage at Nessa's pause point to A small sensor adjustment clears the relevant edge, and Nessa's bounded repeat movement at the same pause point restores the light., but Book 11 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "irrelevant",
+        "entry_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9@1/book10-inez-accepts-limited-disclosure",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+          "fact_id": "book10-inez-accepts-limited-disclosure",
+          "revision": 1
+        },
+        "summary": "Inez Vale.response to another person's private intention is Inez accepts Nessa's limited answer without advice or a renewed request for follow-up..",
+        "why_matters_now": "Accepted fact book10-inez-accepts-limited-disclosure sets current Inez Vale.response to another person's private intention to Inez accepts Nessa's limited answer without advice or a renewed request for follow-up., but Book 11 planning does not reference it, so it remains derived support only."
+      }
+    ],
+    "accepted_sources": [
+      {
+        "artifact_id": "series-direction",
+        "artifact_type": "series_direction",
+        "content_hash": "sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-1-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:df242d80d8976666a6b179a0ef179b9a6270c839c70eba2bc0976afed3aed22e",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-2-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:1d23dd115984d9c672521b1fa30e950429cd8b1f72c1843651e3e42ea6929365",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-3-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:7d836a952e9d4664b182db3f4d54b5d8cb319465e80de50057953aabb9eadf28",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-4-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:a672d73a993445a2a105d2d314899a0d6b15ed61bb145da127140088e397653d",
+        "lifecycle": "accepted",
+        "revision": 2
+      },
+      {
+        "artifact_id": "book-5-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:7deb002cc971e48a9e5763d3bec89558232a561420d0c92c0f14b6fcff4a6ca3",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-6-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:9814e8cdf13499626091fa6ec0422adf4035f627bdf8134cefb0deccca35ead8",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-7-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:dbd97deee9152560383f1cdd30a4cd1f6fb062c852fd843af99b0c5cfec5ddd1",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-8-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:89c94f67a00b56aff0bebca96a04acd6727a51e632913d6b7d8d56cc92d3f020",
+        "lifecycle": "accepted",
+        "revision": 2
+      },
+      {
+        "artifact_id": "book-9-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:08f8f43c8a72c7f7203d42f66b5e82eef48bc01112adb84af5a6a22a20e181ff",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-10-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:90b695de6f6986535bae7f2e1e883ce0082fbd7d4fa15c078629ff7ea73d1f02",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+        "artifact_type": "accepted_realization_bundle",
+        "content_hash": "sha256:c4d71e111a448ca7a0fbee2142e81c766c9051783f444b489567e19d90b7527c",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+        "artifact_type": "accepted_realization_bundle",
+        "content_hash": "sha256:0040a442d57a0c8c22a6b752a4f871eb6c020e97c2e3ef839ede24e003de4fef",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+        "artifact_type": "accepted_realization_bundle",
+        "content_hash": "sha256:466c0019548caddef234b0da8e19ab53f30f751d435724820ce6bf73b64679c3",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+        "artifact_type": "accepted_realization_bundle",
+        "content_hash": "sha256:8e9118c57271e910b90d475afdde607169788a23352498d369dc62109e4a16a0",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+        "artifact_type": "accepted_realization_bundle",
+        "content_hash": "sha256:2e11a72738005ebd4b85925be054df3a6bb5bf5683db492102bc7efcfbae3685",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3",
+        "artifact_type": "accepted_realization_bundle",
+        "content_hash": "sha256:43405186c14c5e5ce7b4314c4565ffdb1e64e9ad77103063d6c8aa5cc7fc7575",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+        "artifact_type": "accepted_realization_bundle",
+        "content_hash": "sha256:b4483bbee63545dae6c7f2d855b3716b5c1a522309b742872634dd89e64eb8af",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+        "artifact_type": "accepted_realization_bundle",
+        "content_hash": "sha256:8b9d037b2c53f9cbd4b43941c262cbe27ce0c0c5f17cc3e336e5ea324114dd1e",
+        "lifecycle": "accepted",
+        "revision": 1
+      }
+    ],
+    "authority": "accepted_series_context_not_canon",
+    "book_number": 11,
+    "planning_intent": {
+      "book_number": 11,
+      "intent": "Develop Book 11 as a fair, bounded mystery in the shared building, with an external engine distinct from the past water, washer, theatre-cue, count/rota, and entry-sensor cases. I want Inez and Nessa to pursue independent choices, while Book 9's one dinner and Book 10's one bounded interview conversation make an optional later meeting feel different, without turning it into a standing plan, assignment, or pressure on Nessa's still-open career choice. Keep resident private reasons out of public evidence. Do not decide the new mystery's cause, suspect, or ending in this planning intent.",
+      "relevance_refs": [
+        {
+          "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+          "fact_id": "book10-inez-nessa-bounded-interview-conversation",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+          "fact_id": "book10-nessa-interview-choice-remains-open",
+          "revision": 1
+        }
+      ]
+    },
+    "repeated_context": {
+      "book_number": 11,
+      "derivation_version": "repeated-map-focus-v2-r1",
+      "entries": [
+        {
+          "disposition": "active",
+          "entry_id": "fair_local_mystery",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "commitment",
+          "source_refs": [
+            {
+              "artifact_id": "series-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-1-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-2-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-3-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-4-direction",
+              "revision": 2
+            },
+            {
+              "artifact_id": "book-5-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-6-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-7-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-8-direction",
+              "revision": 2
+            },
+            {
+              "artifact_id": "book-9-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-10-direction",
+              "revision": 1
+            }
+          ],
+          "summary": "Every Book resolves its central local mystery through evidence available in the story, without making consensual care a villainous act.",
+          "why_matters_now": "Accepted Series commitment fair_local_mystery is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7, Book 8, Book 9, Book 10 direction history, so it remains a constraint on Book 11 planning."
+        },
+        {
+          "disposition": "active",
+          "entry_id": "permission_current_only",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "commitment",
+          "source_refs": [
+            {
+              "artifact_id": "series-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-1-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-2-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-3-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-4-direction",
+              "revision": 2
+            },
+            {
+              "artifact_id": "book-5-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-6-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-7-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-8-direction",
+              "revision": 2
+            },
+            {
+              "artifact_id": "book-9-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-10-direction",
+              "revision": 1
+            }
+          ],
+          "summary": "Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.",
+          "why_matters_now": "Accepted Series commitment permission_current_only is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7, Book 8, Book 9, Book 10 direction history, so it remains a constraint on Book 11 planning."
+        },
+        {
+          "disposition": "active",
+          "entry_id": "resident_controlled_practice",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "commitment",
+          "source_refs": [
+            {
+              "artifact_id": "series-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-1-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-2-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-3-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-4-direction",
+              "revision": 2
+            },
+            {
+              "artifact_id": "book-5-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-6-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-7-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-8-direction",
+              "revision": 2
+            },
+            {
+              "artifact_id": "book-9-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-10-direction",
+              "revision": 1
+            }
+          ],
+          "summary": "Shared practices preserve the affected resident's choice and keep private details out of public display.",
+          "why_matters_now": "Accepted Series commitment resident_controlled_practice is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7, Book 8, Book 9, Book 10 direction history, so it remains a constraint on Book 11 planning."
+        },
+        {
+          "disposition": "active",
+          "entry_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9@1/book10-nessa-interview-choice-remains-open",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+              "fact_id": "book10-nessa-interview-choice-remains-open",
+              "revision": 1
+            }
+          ],
+          "summary": "Nessa.career decision is Nessa may attend to hear more, but has not decided whether to take a role or move..",
+          "why_matters_now": "Book 11 planning explicitly references accepted fact book10-nessa-interview-choice-remains-open; its current Nessa.career decision state is Nessa may attend to hear more, but has not decided whether to take a role or move., so this current fact constrains Book 11."
+        },
+        {
+          "disposition": "active",
+          "entry_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9@1/book10-inez-nessa-bounded-interview-conversation",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+              "fact_id": "book10-inez-nessa-bounded-interview-conversation",
+              "revision": 1
+            }
+          ],
+          "summary": "Inez Vale and Nessa.shared plan is The Book 9 dinner remains a single choice, and in Book 10 Inez and Nessa share one bounded conversation about Nessa's interview. Nessa chooses what to share; no standing arrangement or obligation follows..",
+          "why_matters_now": "Book 11 planning explicitly references accepted fact book10-inez-nessa-bounded-interview-conversation; its current Inez Vale and Nessa.shared plan state is The Book 9 dinner remains a single choice, and in Book 10 Inez and Nessa share one bounded conversation about Nessa's interview. Nessa chooses what to share; no standing arrangement or obligation follows., so this current fact constrains Book 11."
+        }
+      ],
+      "generated_from": [
+        {
+          "artifact_id": "series-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-1-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-2-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-3-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-4-direction",
+          "revision": 2
+        },
+        {
+          "artifact_id": "book-5-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-6-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-7-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-8-direction",
+          "revision": 2
+        },
+        {
+          "artifact_id": "book-9-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-10-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+          "revision": 1
+        }
+      ],
+      "groups": [],
+      "history_entries": [
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+              "fact_id": "book3-offer-remains",
+              "revision": 1
+            }
+          ],
+          "summary": "resident volunteer offer.repair_interval is confirmed open.",
+          "why_matters_now": "Accepted fact book3-offer-remains sets current resident volunteer offer.repair_interval to confirmed open, but Book 11 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+              "fact_id": "book3-witness-bounded",
+              "revision": 1
+            }
+          ],
+          "summary": "Ren witness role.scope is record checks when asked.",
+          "why_matters_now": "Accepted fact book3-witness-bounded sets current Ren witness role.scope to record checks when asked, but Book 11 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+              "fact_id": "book3-post-repair-renewal-open",
+              "revision": 1
+            }
+          ],
+          "summary": "shared-building rota.post_repair_renewal is unresolved.",
+          "why_matters_now": "Accepted fact book3-post-repair-renewal-open is superseded for Book 11 by current fact book4-renewal-by-asking, which sets shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+              "fact_id": "book4-rota-copy-source",
+              "revision": 1
+            }
+          ],
+          "summary": "post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.",
+          "why_matters_now": "Accepted fact book4-rota-copy-source sets current post-repair rota.apparent assignments to marks copied from the temporary lift-repair rota; current offers are not established by those marks, but Book 11 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+              "fact_id": "book4-resident-controlled-grid",
+              "revision": 1
+            }
+          ],
+          "summary": "public rota.coverage visibility is covered intervals are counted while names and reasons remain private.",
+          "why_matters_now": "Accepted fact book4-resident-controlled-grid is superseded for Book 11 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+              "fact_id": "book4-renewal-by-asking",
+              "revision": 1
+            }
+          ],
+          "summary": "shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.",
+          "why_matters_now": "Accepted fact book4-renewal-by-asking sets current shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves, but Book 11 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+              "fact_id": "book5-window-labeled-count",
+              "revision": 1
+            }
+          ],
+          "summary": "public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.",
+          "why_matters_now": "Accepted fact book5-window-labeled-count is superseded for Book 11 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+              "fact_id": "book5-anonymous-offer-window",
+              "revision": 1
+            }
+          ],
+          "summary": "anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.",
+          "why_matters_now": "Accepted fact book5-anonymous-offer-window is superseded for Book 11 by current fact book7-fresh-inspection-permission-ends, which sets anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered.."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+              "fact_id": "book5-ren-date-check-boundary",
+              "revision": 1
+            }
+          ],
+          "summary": "Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.",
+          "why_matters_now": "Accepted fact book5-ren-date-check-boundary is superseded for Book 11 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence.."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-uncovered-interval-is-not-an-offer",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+              "fact_id": "book6-uncovered-interval-is-not-an-offer",
+              "revision": 1
+            }
+          ],
+          "summary": "public rota.coverage visibility is this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.",
+          "why_matters_now": "Accepted fact book6-uncovered-interval-is-not-an-offer sets current public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval, but Book 11 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-ren-check-is-not-standing",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+              "fact_id": "book6-ren-check-is-not-standing",
+              "revision": 1
+            }
+          ],
+          "summary": "Ren witness role.verification limit is Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence.",
+          "why_matters_now": "Accepted fact book6-ren-check-is-not-standing is superseded for Book 11 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence.."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-dates-suffice-without-a-name",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+              "fact_id": "book6-dates-suffice-without-a-name",
+              "revision": 1
+            }
+          ],
+          "summary": "public count.necessary evidence is the dates establish which interval was covered; the resident's name and reason are not needed.",
+          "why_matters_now": "Accepted fact book6-dates-suffice-without-a-name is superseded for Book 11 by current fact book8-public-note-defines-count-units, which sets public count.necessary evidence to For Book 8's laundry-room notice, the washer total is labeled as machine programs, including tub-clean, while the sign-up is labeled as resident washes; no resident name, reason, or recurring attendance check is added.."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-rain-garden-seep-identified",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+              "fact_id": "book7-rain-garden-seep-identified",
+              "revision": 1
+            }
+          ],
+          "summary": "courtyard rain garden.observed water-loss cause is A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use..",
+          "why_matters_now": "Accepted fact book7-rain-garden-seep-identified sets current courtyard rain garden.observed water-loss cause to A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use., but Book 11 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-fresh-inspection-permission-ends",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+              "fact_id": "book7-fresh-inspection-permission-ends",
+              "revision": 1
+            }
+          ],
+          "summary": "anonymous resident offer.interval choice is A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered..",
+          "why_matters_now": "Accepted fact book7-fresh-inspection-permission-ends sets current anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered., but Book 11 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-ren-date-check-is-sufficient",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+              "fact_id": "book7-ren-date-check-is-sufficient",
+              "revision": 1
+            }
+          ],
+          "summary": "Ren witness role.verification limit is Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..",
+          "why_matters_now": "Accepted fact book7-ren-date-check-is-sufficient sets current Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence., but Book 11 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-physical-record-needs-no-resident-name",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+              "fact_id": "book7-physical-record-needs-no-resident-name",
+              "revision": 1
+            }
+          ],
+          "summary": "public count.necessary evidence is For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven..",
+          "why_matters_now": "Accepted fact book7-physical-record-needs-no-resident-name is superseded for Book 11 by current fact book8-public-note-defines-count-units, which sets public count.necessary evidence to For Book 8's laundry-room notice, the washer total is labeled as machine programs, including tub-clean, while the sign-up is labeled as resident washes; no resident name, reason, or recurring attendance check is added.."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3@1/book8-washer-program-count-explained",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3",
+              "fact_id": "book8-washer-program-count-explained",
+              "revision": 1
+            }
+          ],
+          "summary": "shared washer.program-count discrepancy is The manual and dated service record establish that the scheduled Tub Clean program falls inside the counter interval and accounts for one additional machine program. The sign-up remains a record of written resident washes and does not establish whether every wash was listed..",
+          "why_matters_now": "Accepted fact book8-washer-program-count-explained sets current shared washer.program-count discrepancy to The manual and dated service record establish that the scheduled Tub Clean program falls inside the counter interval and accounts for one additional machine program. The sign-up remains a record of written resident washes and does not establish whether every wash was listed., but Book 11 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3@1/book8-public-note-defines-count-units",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3",
+              "fact_id": "book8-public-note-defines-count-units",
+              "revision": 1
+            }
+          ],
+          "summary": "public count.necessary evidence is For Book 8's laundry-room notice, the washer total is labeled as machine programs, including tub-clean, while the sign-up is labeled as resident washes; no resident name, reason, or recurring attendance check is added..",
+          "why_matters_now": "Accepted fact book8-public-note-defines-count-units sets current public count.necessary evidence to For Book 8's laundry-room notice, the washer total is labeled as machine programs, including tub-clean, while the sign-up is labeled as resident washes; no resident name, reason, or recurring attendance check is added., but Book 11 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3@1/book8-inez-tests-the-unit-before-attribution",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-8-extra-turn-v3",
+              "fact_id": "book8-inez-tests-the-unit-before-attribution",
+              "revision": 1
+            }
+          ],
+          "summary": "Inez Vale.response to a count discrepancy is In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved..",
+          "why_matters_now": "Accepted fact book8-inez-tests-the-unit-before-attribution is superseded for Book 11 by current fact book9-inez-evidence-practice-extends-to-theatre, which sets Inez Vale.response to a count discrepancy to In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved. In Book 9, she carries that bounded evidence practice into the theatre: she compares R2 and R3 records, corrects the cue sheet without assigning an unsupported motive, and asks Nessa directly about a possible move rather than inferring her intent.."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-cue-version-discrepancy-resolved",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+              "fact_id": "book9-cue-version-discrepancy-resolved",
+              "revision": 1
+            }
+          ],
+          "summary": "community-theatre cue discrepancy.cause and correction is The prompt sheet was an R2 page carried forward after the performer-requested line cut for R3. The pause remains; the stage manager replaces the old sheet with a current cue that marks the pause, while the former page is archived without identifying the performer or private reason..",
+          "why_matters_now": "Accepted fact book9-cue-version-discrepancy-resolved sets current community-theatre cue discrepancy.cause and correction to The prompt sheet was an R2 page carried forward after the performer-requested line cut for R3. The pause remains; the stage manager replaces the old sheet with a current cue that marks the pause, while the former page is archived without identifying the performer or private reason., but Book 11 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-inez-evidence-practice-extends-to-theatre",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+              "fact_id": "book9-inez-evidence-practice-extends-to-theatre",
+              "revision": 1
+            }
+          ],
+          "summary": "Inez Vale.response to a count discrepancy is In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved. In Book 9, she carries that bounded evidence practice into the theatre: she compares R2 and R3 records, corrects the cue sheet without assigning an unsupported motive, and asks Nessa directly about a possible move rather than inferring her intent..",
+          "why_matters_now": "Accepted fact book9-inez-evidence-practice-extends-to-theatre sets current Inez Vale.response to a count discrepancy to In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved. In Book 9, she carries that bounded evidence practice into the theatre: she compares R2 and R3 records, corrects the cue sheet without assigning an unsupported motive, and asks Nessa directly about a possible move rather than inferring her intent., but Book 11 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-inez-asks-about-nessas-private-intention",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+              "fact_id": "book9-inez-asks-about-nessas-private-intention",
+              "revision": 1
+            }
+          ],
+          "summary": "Inez Vale.response to another person's private intention is Inez asks Nessa directly whether she is considering a job move and lets Nessa choose how much to share; Inez leaves the decision with Nessa rather than inferring or steering it..",
+          "why_matters_now": "Accepted fact book9-inez-asks-about-nessas-private-intention is superseded for Book 11 by current fact book10-inez-accepts-limited-disclosure, which sets Inez Vale.response to another person's private intention to Inez accepts Nessa's limited answer without advice or a renewed request for follow-up.."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-nessa-career-choice-remains-open",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+              "fact_id": "book9-nessa-career-choice-remains-open",
+              "revision": 1
+            }
+          ],
+          "summary": "Nessa.career decision is Nessa is considering a job interview but has not decided whether she would take a role or move; she chooses what to share, and Inez does not press for a decision..",
+          "why_matters_now": "Accepted fact book9-nessa-career-choice-remains-open is superseded for Book 11 by current fact book10-nessa-interview-choice-remains-open, which sets Nessa.career decision to Nessa may attend to hear more, but has not decided whether to take a role or move.."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-inez-nessa-choose-one-dinner",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+              "fact_id": "book9-inez-nessa-choose-one-dinner",
+              "revision": 1
+            }
+          ],
+          "summary": "Inez Vale and Nessa.shared plan is Inez tells Nessa she looks forward to seeing her whether or not she stays. Nessa reciprocates; they choose one dinner after the next reading, with no standing arrangement or promise about the future..",
+          "why_matters_now": "Accepted fact book9-inez-nessa-choose-one-dinner is superseded for Book 11 by current fact book10-inez-nessa-bounded-interview-conversation, which sets Inez Vale and Nessa.shared plan to The Book 9 dinner remains a single choice, and in Book 10 Inez and Nessa share one bounded conversation about Nessa's interview. Nessa chooses what to share; no standing arrangement or obligation follows.."
+        },
+        {
+          "disposition": "irrelevant",
+          "entry_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9@1/book10-landing-sensor-blind-zone-corrected",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+              "fact_id": "book10-landing-sensor-blind-zone-corrected",
+              "revision": 1
+            }
+          ],
+          "summary": "ground-floor landing sensor.coverage at Nessa's pause point is A small sensor adjustment clears the relevant edge, and Nessa's bounded repeat movement at the same pause point restores the light..",
+          "why_matters_now": "Accepted fact book10-landing-sensor-blind-zone-corrected sets current ground-floor landing sensor.coverage at Nessa's pause point to A small sensor adjustment clears the relevant edge, and Nessa's bounded repeat movement at the same pause point restores the light., but Book 11 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "irrelevant",
+          "entry_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9@1/book10-inez-accepts-limited-disclosure",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+              "fact_id": "book10-inez-accepts-limited-disclosure",
+              "revision": 1
+            }
+          ],
+          "summary": "Inez Vale.response to another person's private intention is Inez accepts Nessa's limited answer without advice or a renewed request for follow-up..",
+          "why_matters_now": "Accepted fact book10-inez-accepts-limited-disclosure sets current Inez Vale.response to another person's private intention to Inez accepts Nessa's limited answer without advice or a renewed request for follow-up., but Book 11 planning does not reference it, so it remains derived support only."
+        }
+      ],
+      "trigger_refs": [
+        {
+          "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+          "fact_id": "book10-inez-nessa-bounded-interview-conversation",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+          "fact_id": "book10-nessa-interview-choice-remains-open",
+          "revision": 1
+        }
+      ]
+    },
+    "snapshot_sha256": "52cf66eeeb2ea39e2240f4a4f64747ccdda7cdb17e956e90562665718a9faa9c"
+  },
+  "accepted_series_history_sha256": "52cf66eeeb2ea39e2240f4a4f64747ccdda7cdb17e956e90562665718a9faa9c",
+  "revision_number": 1,
+  "lineage": [
+    {
+      "revision": 0,
+      "request_sha256": "d66686d47ff3d105dc2853e1d69645935d7984400dad6368292e133c288d1992",
+      "content_sha256": "b356055122e8742ce103adec6c35c70dccae9847c7e8028f14c5d3edfed4099c",
+      "operation": "develop"
+    },
+    {
+      "revision": 1,
+      "request_sha256": "d48425e1e95b5153d5519e834f61d25d69d6bd052a544effbd9909dd18a9eb36",
+      "content_sha256": "13ef0b16cb3193b44c1ca21f72df482494afb8be4f0321ec189493b8261d497a",
+      "operation": "revise",
+      "baseline_request_sha256": "d66686d47ff3d105dc2853e1d69645935d7984400dad6368292e133c288d1992",
+      "currentness": "current",
+      "carried_lineage": []
+    }
+  ],
+  "applied_review": {
+    "mode": "holistic",
+    "decision_versions": [],
+    "added": [],
+    "changed": [
+      "bounded-public-comparison",
+      "clue-order-and-ending",
+      "compare-permitted-points",
+      "current-roof-permission",
+      "discrepancy-to-local-explanation",
+      "function-11",
+      "hold-the-discrepancy-open",
+      "independent-participation",
+      "inez",
+      "inez-bounded-evidence-practice",
+      "inez-nessa-contact-bounded",
+      "local-airflow-discrepancy",
+      "mystery-suspect-pool-fit",
+      "nessa",
+      "nessa-career-choice-open",
+      "nessa-participation-and-contact",
+      "permission-may-limit-evidence",
+      "realized-evidence-still-open",
+      "two-observations-suffice"
+    ],
+    "removed": [],
+    "preserved_count": 7,
+    "representation_only": [],
+    "consequence_candidates": [],
+    "author_decisions": [],
+    "question_associations": {
+      "added": [],
+      "removed": [],
+      "retained": [],
+      "authority": "association_only",
+      "note": "An association records that an element engages a question. It does not establish that the element answers, settles, develops or inherits from the question, and it changes no element's authority."
+    },
+    "requested_question_associations": null,
+    "withdrawal": null,
+    "currentness": "current"
+  }
+}

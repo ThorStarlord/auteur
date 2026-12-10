@@ -1,0 +1,31 @@
+{
+  "request_sha256": "9023d129912e78e5fd658e29cd29c9e8a67ee084149dc48615c2c4bec24e0fd7",
+  "source_sha256": "2c98b99aa19f8a8bd3ecc4bd2c54942bf175f3a216aef48237297fcfafd244c3",
+  "candidate": {
+    "schema_version": 2,
+    "summary": "A provisional Book 8 scene gives the reader a fair test of the one-cycle mismatch. The washer's visible tub-clean marker and dated maintenance record explain a machine program without identifying a resident. The indicator's exact presentation and the notice wording remain open.",
+    "elements": [
+      {
+        "id": "cycle_count_scene",
+        "kind": "scene",
+        "title": "A Count With a Unit",
+        "description": "At the shared laundry room display, Inez sees the total one machine cycle above the wash sign-up. Rather than infer an unlogged resident wash, she checks the washer's visible tub-clean marker, whose exact form remains open, against a dated maintenance notice. The scheduled cleaning cycle explains why the machine count exceeds the resident list; neither record names a person or gives a private reason. Nessa tests a draft note that says what the display measures, but its final wording stays open and she takes no continuing coordinator role. Ren is not asked to verify the next cycle. This bounded physical test carries forward Book 7's lesson that a public discrepancy can be explained without naming a neighbor, while keeping the washer mechanism distinct from the rain-basin seep.",
+        "scope": "Book 8",
+        "architecture_refs": [
+          "service_cycle_clue",
+          "fair_time_clue"
+        ],
+        "anchor_refs": [],
+        "context_refs": [
+          "book_element:book-8#washer_cycle_engine"
+        ]
+      }
+    ],
+    "links": [],
+    "architecture_feedback": [],
+    "open_questions": [
+      "Which visible form and timing of the tub-clean indicator lets the reader distinguish the scheduled cycle before the explanation?",
+      "What short notice wording explains that the display counts machine programs without collecting resident names or reasons?"
+    ]
+  }
+}

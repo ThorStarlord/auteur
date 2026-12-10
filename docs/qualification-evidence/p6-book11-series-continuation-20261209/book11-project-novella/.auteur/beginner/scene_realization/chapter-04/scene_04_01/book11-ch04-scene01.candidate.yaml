@@ -1,0 +1,106 @@
+id: scene_04_01
+chapter_id: chapter_04
+status: ready
+narrative_position: 1
+story_time: Chapter 4 morning, at the courtyard bench
+temporal_relation: null
+pov_character_id: inez_vale
+participants:
+- inez_vale
+goal:
+  actor_id: inez_vale
+  objective: Place each prior reading beside its location and time, then identify
+    what a fair comparison can test.
+  rationale: Her observations can suggest a pattern without explaining why it appeared.
+opposition:
+  source_id: external
+  pressure: The readings were not simultaneous, and a neat line from the parapet to
+    the courtyard could make a guess look like a cause.
+  rationale: The map can organize what Inez saw but cannot show the path of air.
+turn:
+  type: discovery
+  event: Inez recognizes the parapet as a specific location hypothesis while seeing
+    that the dated readings do not establish a route or a vane fault.
+  impact: She can make the boundary a subject for a bounded check without treating
+    the sketch as proof.
+decision:
+  actor_id: inez_vale
+  choice: Cross out the tentative vane-fault label and keep the parapet line marked
+    as a hypothesis.
+  rationale: An unsupported diagnosis could lead to needless work.
+outcome:
+  result: partial
+  knowledge_added:
+  - The dated observations do not compare the walkway and threshold at the same instant.
+  - The visible neighboring parapet is a testable location hypothesis, not a proven
+    airflow path.
+  knowledge_questioned:
+  - A difference in direction alone establishes that the vane is faulty.
+  emotional_shifts:
+    inez_vale: impatience with uncertainty settles into concentrated caution
+  consequences:
+  - A near-edge public-ground comparison is worth testing; no repair claim is supported.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: From the courtyard, the vane pointed west while the fixed ribbon streamed
+      east on an earlier observation.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: On the earlier walkway comparison, Inez's hand-held ribbon and the visible
+      vane pointed west while the fixed courtyard ribbon curled inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Nessa said the hand-held ribbon moved before the courtyard strip turned
+      back during one earlier observation.
+    how_known: external_source
+    degree: probable
+    source: character_id
+  emotional:
+    curiosity:
+      state: attentive curiosity
+      intensity: moderate
+      rationale: The physical cause remains open.
+exit_state:
+  knowledge:
+  - what: From the courtyard, the vane pointed west while the fixed ribbon streamed
+      east on an earlier observation.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: On the earlier walkway comparison, Inez's hand-held ribbon and the visible
+      vane pointed west while the fixed courtyard ribbon curled inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Nessa said the hand-held ribbon moved before the courtyard strip turned
+      back during one earlier observation.
+    how_known: external_source
+    degree: probable
+    source: character_id
+  - what: The dated observations do not compare the walkway and threshold at the same
+      instant.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The visible neighboring parapet is a testable location hypothesis, not a
+      proven airflow path.
+    how_known: inferred
+    degree: suspected
+    source: inference
+  emotional:
+    curiosity:
+      state: concentrated uncertainty
+      intensity: moderate
+      rationale: The parapet offers a testable question, not a verdict.
+realizes_arc_beats: []
+setups_created:
+- a single near-edge ground-level comparison
+payoffs_triggered: []
+notes: The plan and prose support a spatial hypothesis only. The sketch does not establish
+  airflow direction or a cause.
+tags:
+- spatial-hypothesis
+- evidence-limits

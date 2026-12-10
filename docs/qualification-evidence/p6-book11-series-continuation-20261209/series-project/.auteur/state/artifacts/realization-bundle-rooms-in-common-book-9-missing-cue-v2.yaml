@@ -1,0 +1,41 @@
+artifact_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2
+artifact_type: accepted_realization_bundle
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:b4483bbee63545dae6c7f2d855b3716b5c1a522309b742872634dd89e64eb8af
+dependencies:
+- artifact_id: book-9-direction
+  artifact_type: book_direction
+  path: .auteur\series\vertical-slice\accepted\book-9-direction.yaml
+  kind: semantic
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:08f8f43c8a72c7f7203d42f66b5e82eef48bc01112adb84af5a6a22a20e181ff
+  full_content_hash: sha256:08f8f43c8a72c7f7203d42f66b5e82eef48bc01112adb84af5a6a22a20e181ff
+  fields: []
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-8-extra-turn-v3
+  artifact_type: accepted_realization_bundle
+  path: .auteur\series\vertical-slice\accepted\realization\realization-bundle-rooms-in-common-book-8-extra-turn-v3.yaml
+  kind: state_order
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:43405186c14c5e5ce7b4314c4565ffdb1e64e9ad77103063d6c8aa5cc7fc7575
+  full_content_hash: sha256:43405186c14c5e5ce7b4314c4565ffdb1e64e9ad77103063d6c8aa5cc7fc7575
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-08T17:47:51.385195+00:00'
+accepted_by: author
+rationale: null

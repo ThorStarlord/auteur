@@ -1,0 +1,118 @@
+Accepted facts through Book 10
+Book Expression source declared for Series Book 3: book_01:accepted_v002 (project Book ID book_01, revision 2)
+  Acceptance: book_acceptance_548b67285bb15121c7d2e42ee805ce8f
+  Content hash: sha256:22e3614c9d96b29398bd6e9ccd544067b57842deceef0b80e709034768c82667
+  Currentness: current
+[B3-01~B9763E] resident volunteer offer.repair_interval is confirmed open.
+  Accepted in Book 3
+  Accepted source: artifact realization-bundle-rooms-in-common-book-3-open-shift, revision 1, fact book3-offer-remains
+[B3-02~5E18D5] Ren witness role.scope is record checks when asked.
+  Accepted in Book 3
+  Accepted source: artifact realization-bundle-rooms-in-common-book-3-open-shift, revision 1, fact book3-witness-bounded
+[B3-03~75BF6E] shared-building rota.post_repair_renewal is unresolved.
+  Accepted in Book 3
+  Accepted source: artifact realization-bundle-rooms-in-common-book-3-open-shift, revision 1, fact book3-post-repair-renewal-open
+Book Expression source declared for Series Book 4: book_01:accepted_v002 (project Book ID book_01, revision 2)
+  Acceptance: book_acceptance_60300253085cc9312da2d3ceb171a8aa
+  Content hash: sha256:861f894959a59b1610e27c17532c126d442b2f9be4108f9cae33744ef7892441
+  Currentness: current
+[B4-01~CD9CEC] post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.
+  Accepted in Book 4
+  Accepted source: artifact realization-bundle-rooms-in-common-book-4-open-square-v2, revision 1, fact book4-rota-copy-source
+[B4-02~B705A3] public rota.coverage visibility is covered intervals are counted while names and reasons remain private.
+  Accepted in Book 4
+  Accepted source: artifact realization-bundle-rooms-in-common-book-4-open-square-v2, revision 1, fact book4-resident-controlled-grid
+[B4-03~0F3E35] shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.
+  Accepted in Book 4
+  Accepted source: artifact realization-bundle-rooms-in-common-book-4-open-square-v2, revision 1, fact book4-renewal-by-asking
+Book Expression source declared for Series Book 5: book_01:accepted_v002 (project Book ID book_01, revision 2)
+  Acceptance: book_acceptance_6e6bc0c68704c178205a694db879224b
+  Content hash: sha256:b951670c61ef4533bb768d1489774c7b602a272928189ab202fb586275ba9f8a
+  Currentness: current
+[B5-01~E5F363] public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.
+  Accepted in Book 5
+  Accepted source: artifact realization-bundle-rooms-in-common-book-5-count-for-this-week, revision 1, fact book5-window-labeled-count
+[B5-02~59E923] anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.
+  Accepted in Book 5
+  Accepted source: artifact realization-bundle-rooms-in-common-book-5-count-for-this-week, revision 1, fact book5-anonymous-offer-window
+[B5-03~F99928] Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.
+  Accepted in Book 5
+  Accepted source: artifact realization-bundle-rooms-in-common-book-5-count-for-this-week, revision 1, fact book5-ren-date-check-boundary
+Book Expression source declared for Series Book 6: book_01:accepted_v002 (project Book ID book_01, revision 2)
+  Acceptance: book_acceptance_8dd9571d251fa02f8280435d93ee6234
+  Content hash: sha256:032ca6688b103ffc427b3553d8bdcd77bc1508d4f8b830169daf5c8ed8a6f46e
+  Currentness: current
+[B6-01~D65A2B] public rota.coverage visibility is this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.
+  Accepted in Book 6
+  Accepted source: artifact realization-bundle-rooms-in-common-book-6-open-interval-v3, revision 1, fact book6-uncovered-interval-is-not-an-offer
+[B6-02~B90D66] Ren witness role.verification limit is Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence.
+  Accepted in Book 6
+  Accepted source: artifact realization-bundle-rooms-in-common-book-6-open-interval-v3, revision 1, fact book6-ren-check-is-not-standing
+[B6-03~D31096] public count.necessary evidence is the dates establish which interval was covered; the resident's name and reason are not needed.
+  Accepted in Book 6
+  Accepted source: artifact realization-bundle-rooms-in-common-book-6-open-interval-v3, revision 1, fact book6-dates-suffice-without-a-name
+Book Expression source declared for Series Book 7: book_01:accepted_v002 (project Book ID book_01, revision 2)
+  Acceptance: book_acceptance_73eaded22d2e60b38930daf27a5f5c42
+  Content hash: sha256:4f0b4ff3c46ee2ec24c6acb070d6a4809e4165a07b6c609672ecb927384677da
+  Currentness: current
+[B7-01~CAE834] courtyard rain garden.observed water-loss cause is A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use..
+  Accepted in Book 7
+  Accepted source: artifact realization-bundle-rooms-in-common-book-7-quiet-basin-v1, revision 1, fact book7-rain-garden-seep-identified
+[B7-02~648ABE] anonymous resident offer.interval choice is A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered..
+  Accepted in Book 7
+  Accepted source: artifact realization-bundle-rooms-in-common-book-7-quiet-basin-v1, revision 1, fact book7-fresh-inspection-permission-ends
+[B7-03~F7A9AC] Ren witness role.verification limit is Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..
+  Accepted in Book 7
+  Accepted source: artifact realization-bundle-rooms-in-common-book-7-quiet-basin-v1, revision 1, fact book7-ren-date-check-is-sufficient
+[B7-04~2E20BB] public count.necessary evidence is For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven..
+  Accepted in Book 7
+  Accepted source: artifact realization-bundle-rooms-in-common-book-7-quiet-basin-v1, revision 1, fact book7-physical-record-needs-no-resident-name
+Book Expression source declared for Series Book 8: book_01:accepted_v002 (project Book ID book_01, revision 2)
+  Acceptance: book_acceptance_3b317367766a852f8672f1ba28dbe25c
+  Content hash: sha256:73b0842331a77a904b4649d5e4ef532545ab94c0789f485738ed838dee6b3955
+  Currentness: historical
+  Current accepted Book Expression: book_01:accepted_v003 (revision 3)
+[B8-01~AF961C] shared washer.program-count discrepancy is The manual and dated service record establish that the scheduled Tub Clean program falls inside the counter interval and accounts for one additional machine program. The sign-up remains a record of written resident washes and does not establish whether every wash was listed..
+  Accepted in Book 8
+  Accepted source: artifact realization-bundle-rooms-in-common-book-8-extra-turn-v3, revision 1, fact book8-washer-program-count-explained
+[B8-02~C50BDA] public count.necessary evidence is For Book 8's laundry-room notice, the washer total is labeled as machine programs, including tub-clean, while the sign-up is labeled as resident washes; no resident name, reason, or recurring attendance check is added..
+  Accepted in Book 8
+  Accepted source: artifact realization-bundle-rooms-in-common-book-8-extra-turn-v3, revision 1, fact book8-public-note-defines-count-units
+[B8-03~DA61B9] Inez Vale.response to a count discrepancy is In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved..
+  Accepted in Book 8
+  Accepted source: artifact realization-bundle-rooms-in-common-book-8-extra-turn-v3, revision 1, fact book8-inez-tests-the-unit-before-attribution
+Book Expression source declared for Series Book 9: book_01:accepted_v002 (project Book ID book_01, revision 2)
+  Acceptance: book_acceptance_b5136ea8157a1f2a04738050197d6c44
+  Content hash: sha256:1646fa147218c2d33a4fb8ce5f1ec8497526cc14090ed39eac46b43f0663c2e4
+  Currentness: current
+[B9-01~310485] community-theatre cue discrepancy.cause and correction is The prompt sheet was an R2 page carried forward after the performer-requested line cut for R3. The pause remains; the stage manager replaces the old sheet with a current cue that marks the pause, while the former page is archived without identifying the performer or private reason..
+  Accepted in Book 9
+  Accepted source: artifact realization-bundle-rooms-in-common-book-9-missing-cue-v2, revision 1, fact book9-cue-version-discrepancy-resolved
+[B9-02~B3A892] Inez Vale.response to a count discrepancy is In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved. In Book 9, she carries that bounded evidence practice into the theatre: she compares R2 and R3 records, corrects the cue sheet without assigning an unsupported motive, and asks Nessa directly about a possible move rather than inferring her intent..
+  Accepted in Book 9
+  Accepted source: artifact realization-bundle-rooms-in-common-book-9-missing-cue-v2, revision 1, fact book9-inez-evidence-practice-extends-to-theatre
+[B9-03~8BE960] Inez Vale.response to another person's private intention is Inez asks Nessa directly whether she is considering a job move and lets Nessa choose how much to share; Inez leaves the decision with Nessa rather than inferring or steering it..
+  Accepted in Book 9
+  Accepted source: artifact realization-bundle-rooms-in-common-book-9-missing-cue-v2, revision 1, fact book9-inez-asks-about-nessas-private-intention
+[B9-04~526EB2] Nessa.career decision is Nessa is considering a job interview but has not decided whether she would take a role or move; she chooses what to share, and Inez does not press for a decision..
+  Accepted in Book 9
+  Accepted source: artifact realization-bundle-rooms-in-common-book-9-missing-cue-v2, revision 1, fact book9-nessa-career-choice-remains-open
+[B9-05~1F3389] Inez Vale and Nessa.shared plan is Inez tells Nessa she looks forward to seeing her whether or not she stays. Nessa reciprocates; they choose one dinner after the next reading, with no standing arrangement or promise about the future..
+  Accepted in Book 9
+  Accepted source: artifact realization-bundle-rooms-in-common-book-9-missing-cue-v2, revision 1, fact book9-inez-nessa-choose-one-dinner
+Book Expression source declared for Series Book 10: book_01:accepted_v007 (project Book ID book_01, revision 7)
+  Acceptance: book_acceptance_3758bf51c4de859eb32ae09037f23d0c
+  Content hash: sha256:2130f60c2eabf3f4132f7ee81fe9664a859248a7342db02c927fcd7a7fd61935
+  Currentness: current
+[B10-01~DD7820] ground-floor landing sensor.coverage at Nessa's pause point is A small sensor adjustment clears the relevant edge, and Nessa's bounded repeat movement at the same pause point restores the light..
+  Accepted in Book 10
+  Accepted source: artifact realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9, revision 1, fact book10-landing-sensor-blind-zone-corrected
+[B10-02~C93EDE] Nessa.career decision is Nessa may attend to hear more, but has not decided whether to take a role or move..
+  Accepted in Book 10
+  Accepted source: artifact realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9, revision 1, fact book10-nessa-interview-choice-remains-open
+[B10-03~64CB4C] Inez Vale.response to another person's private intention is Inez accepts Nessa's limited answer without advice or a renewed request for follow-up..
+  Accepted in Book 10
+  Accepted source: artifact realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9, revision 1, fact book10-inez-accepts-limited-disclosure
+[B10-04~EE97EE] Inez Vale and Nessa.shared plan is The Book 9 dinner remains a single choice, and in Book 10 Inez and Nessa share one bounded conversation about Nessa's interview. Nessa chooses what to share; no standing arrangement or obligation follows..
+  Accepted in Book 10
+  Accepted source: artifact realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9, revision 1, fact book10-inez-nessa-bounded-interview-conversation

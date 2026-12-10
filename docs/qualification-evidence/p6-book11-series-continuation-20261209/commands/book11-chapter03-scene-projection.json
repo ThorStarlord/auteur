@@ -1,0 +1,92 @@
+{
+  "chapter_index": 3,
+  "scene_paths": [
+    "chapters/03/scenes/scene-03-01.yaml",
+    "chapters/03/scenes/scene-03-02.yaml"
+  ],
+  "scene_id_map": {
+    "scene-03-01": "scene_03_01",
+    "scene-03-02": "scene_03_02"
+  },
+  "continuation_fingerprint": "46f7767236eb26ac10e1f2ba9c21ef9d27af1ca7d7804c5e9a44e710fec2689d",
+  "handoff_projection": {
+    "chapter_index": 3,
+    "chapter_accepted": true,
+    "outline_sha256": "sha256:a40c217f925212b6f84ca3bd4b77f0feef80207664517a453bfa7461f2123b4d",
+    "chapter_sha256": "00e20b50daccb978305ee029b2dbae073570b2cb0cf452dc39c1bd7e2c12ce7d",
+    "scenes": [
+      {
+        "scene_id": "scene_03_01",
+        "source_scene_id": "scene-03-01",
+        "projection_scene_id": "scene-03-01",
+        "plan": {
+          "scene_id": "scene-03-01",
+          "pov_character": "Inez Vale",
+          "location": "adjoining public walkway",
+          "summary": "Inez reviews the limits she recorded in her first comparison and chooses one short follow-up that keeps the same ribbon and height while changing only her ground-level position. She decides not to ask Nessa or another resident to repeat or extend an observation.",
+          "key_events": [
+            "Inez sees that the first comparison varied position and timing, so she chooses one bounded check rather than adding equipment or a continuing schedule.",
+            "She marks the public walkway and shared courtyard threshold as the two observation points and keeps the ribbon at one height.",
+            "She commits to the comparison as her own next step while leaving room for the result to contradict her expectation."
+          ],
+          "character_state_changes": [
+            {
+              "character": "Inez Vale",
+              "field": "investigative commitment",
+              "before": "She has one useful comparison but has not chosen a next method.",
+              "after": "She chooses one bounded ground-level comparison without claiming that it will settle the cause."
+            }
+          ],
+          "arc_advancements": [
+            {
+              "character": "Inez Vale",
+              "milestone_touched": "Commitment to search.",
+              "delta_pct": 25
+            }
+          ],
+          "estimated_tension": 4,
+          "emotional_tone": "determined curiosity"
+        },
+        "status": "draft",
+        "scene_status": "draft",
+        "health": "valid",
+        "freshness": "unknown",
+        "candidate": null
+      },
+      {
+        "scene_id": "scene_03_02",
+        "source_scene_id": "scene-03-02",
+        "projection_scene_id": "scene-03-02",
+        "plan": {
+          "scene_id": "scene-03-02",
+          "pov_character": "Inez Vale",
+          "location": "adjoining public walkway and shared courtyard threshold",
+          "summary": "Inez carries the same narrow ribbon between the public walkway and the courtyard threshold at a steady height. In one brief sequence it points west on the open side and curls back toward the courtyard wall inside the gate, while the visible vane holds west; the readings suggest a local difference but do not control for timing or establish its cause.",
+          "key_events": [
+            "Inez observes the same hand-held ribbon at the public walkway and then at the shared courtyard threshold, keeping its height and her notes consistent.",
+            "A gust moves the ribbon west on the open side and curls it toward the inner wall after she moves to the threshold; the fixed courtyard ribbon also turns inward.",
+            "She records the sequence and places without treating the visible vane or either ribbon as a verdict.",
+            "She notes that timing and the vane's response remain possible confounds, so the neighboring parapet remains a hypothesis rather than a named answer."
+          ],
+          "character_state_changes": [
+            {
+              "character": "Inez Vale",
+              "field": "interpretation of the mismatch",
+              "before": "A single open-side comparison suggests that location may matter.",
+              "after": "A second bounded observation strengthens the location question but still does not distinguish a local eddy from timing or instrument behavior."
+            }
+          ],
+          "arc_advancements": [],
+          "estimated_tension": 4,
+          "emotional_tone": "alert uncertainty"
+        },
+        "status": "draft",
+        "scene_status": "draft",
+        "health": "valid",
+        "freshness": "unknown",
+        "candidate": null
+      }
+    ],
+    "author_acceptance_required": true
+  }
+}

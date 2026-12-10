@@ -1,0 +1,74 @@
+artifact_id: chapter_01
+artifact_type: chapter_outline
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:c4e216e7b0c516b17852c2cdd49d9a98bc1c917605edac64ddc0969c78be18b1
+dependencies:
+- artifact_id: story_identity
+  artifact_type: story_identity
+  path: story_identity.yaml
+  kind: semantic
+  source: inferred
+  projection:
+    id: story_identity.structural
+    version: 1
+    fields:
+    - genre
+    - emotional_core
+    - target_experience
+    - story_type
+    - central_engine
+    - core_answer
+    - not_this
+    - open_questions
+    - recommendation_mode
+    - best_basis
+    - why_this_is_best
+    - rejected_directions
+    - author_overrides
+    - characters
+    - genre_contract_snapshot
+  projected_hash: sha256:49814a1acb82af9999ee97938add01ad46ab5c2f363b3e418ee13da0006fc89e
+  full_content_hash: sha256:29a58c5c9e85aa9cc9203902853d8483d0edf2daed608403d907d94deb297c1a
+  fields:
+  - genre
+  - emotional_core
+  - target_experience
+  - story_type
+  - central_engine
+  - core_answer
+  - not_this
+  - open_questions
+  - recommendation_mode
+  - best_basis
+  - why_this_is_best
+  - rejected_directions
+  - author_overrides
+  - characters
+  - genre_contract_snapshot
+  revision: null
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_01
+  projected_hash: sha256:1b4552fc072d0972a10f2feb3167858246609417c17894e7949a43cda5ac54d0
+  full_content_hash: sha256:3e032d71e0573a594655e74015ca0468d7206ef40aba3215f8b910b8f5dfeb7f
+  fields:
+  - chapters.chapter_01
+  revision: null
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated-author/auteur-session
+rationale: 'Accepted the one-Chapter Book 8 outline: a fair machine-cycle test, a
+  bounded notice, and no resident identification or standing verification duty.'

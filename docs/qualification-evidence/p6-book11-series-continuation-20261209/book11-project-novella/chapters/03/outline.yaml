@@ -1,0 +1,109 @@
+scope: chapter
+chapter_index: 3
+chapter_summary: Inez commits to one bounded follow-up comparison that keeps the hand-held
+  ribbon at the same height while she checks the adjoining public walkway against
+  the shared courtyard threshold. The paired observations strengthen the possibility
+  that location matters, but leave gust timing and instrument behavior unresolved.
+scenes:
+- scene_id: scene-03-01
+  pov_character: Inez Vale
+  location: adjoining public walkway
+  summary: Inez reviews the limits she recorded in her first comparison and chooses
+    one short follow-up that keeps the same ribbon and height while changing only
+    her ground-level position. She decides not to ask Nessa or another resident to
+    repeat or extend an observation.
+  key_events:
+  - Inez sees that the first comparison varied position and timing, so she chooses
+    one bounded check rather than adding equipment or a continuing schedule.
+  - She marks the public walkway and shared courtyard threshold as the two observation
+    points and keeps the ribbon at one height.
+  - She commits to the comparison as her own next step while leaving room for the
+    result to contradict her expectation.
+  character_state_changes:
+  - character: Inez Vale
+    field: investigative commitment
+    before: She has one useful comparison but has not chosen a next method.
+    after: She chooses one bounded ground-level comparison without claiming that it
+      will settle the cause.
+  arc_advancements:
+  - character: Inez Vale
+    milestone_touched: Commitment to search.
+    delta_pct: 25
+  estimated_tension: 4
+  emotional_tone: determined curiosity
+- scene_id: scene-03-02
+  pov_character: Inez Vale
+  location: adjoining public walkway and shared courtyard threshold
+  summary: Inez carries the same narrow ribbon between the public walkway and the
+    courtyard threshold at a steady height. In one brief sequence it points west on
+    the open side and curls back toward the courtyard wall inside the gate, while
+    the visible vane holds west; the readings suggest a local difference but do not
+    control for timing or establish its cause.
+  key_events:
+  - Inez observes the same hand-held ribbon at the public walkway and then at the
+    shared courtyard threshold, keeping its height and her notes consistent.
+  - A gust moves the ribbon west on the open side and curls it toward the inner wall
+    after she moves to the threshold; the fixed courtyard ribbon also turns inward.
+  - She records the sequence and places without treating the visible vane or either
+    ribbon as a verdict.
+  - She notes that timing and the vane's response remain possible confounds, so the
+    neighboring parapet remains a hypothesis rather than a named answer.
+  character_state_changes:
+  - character: Inez Vale
+    field: interpretation of the mismatch
+    before: A single open-side comparison suggests that location may matter.
+    after: A second bounded observation strengthens the location question but still
+      does not distinguish a local eddy from timing or instrument behavior.
+  arc_advancements: []
+  estimated_tension: 4
+  emotional_tone: alert uncertainty
+arc_pushes:
+- Inez commits to a single fair, bounded comparison instead of leaving the question
+  at an unexplained discrepancy.
+- Inez changes one observation condition at a time and records the remaining uncertainty
+  rather than treating the result as proof.
+contract_compliance:
+- rule: Resolve the discrepancy through fair, visible comparison from the shared courtyard
+    and adjoining public walkway.
+  how_honored: Inez uses only the public walkway and shared courtyard threshold and
+    compares the same hand-held ribbon at one height.
+- rule: The local airflow explanation is the neighboring parapet, not a resident or
+    a moved vane.
+  how_honored: The paired reading makes location a stronger question but does not
+    name a cause; no resident is treated as evidence.
+- rule: No one enters the roof or maintenance area; observe the vane only from shared
+    or public ground-level places.
+  how_honored: Inez observes the visible vane from ground level and does not approach
+    the roof or maintenance area.
+- rule: Do not use resident identities, schedules, private reasons, or private spaces
+    as evidence; do not add recording equipment or a continuing observation duty.
+  how_honored: Inez carries only the same hand-held ribbon and notebook for one bounded
+    check and asks no resident to participate.
+- rule: Nessa freely chooses whether to share one observation; her career and private
+    intentions remain outside the mystery.
+  how_honored: Nessa is not asked for another observation, and Inez keeps the prior
+    report separate from this physical comparison.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- resident culprit or resident-suspect pool
+- roof or maintenance-area access
+- resident identity, schedule, or private reason used as physical evidence
+- recording equipment or a recurring observation assignment
+- Nessa's career or private intention used as a clue
+- the neighboring parapet named as a proven cause before a fair pattern is established
+estimated_chapter_tension: 4
+thematic_reinforcement: A careful shared-space comparison can sharpen a physical question
+  while keeping incomplete evidence from becoming a claim about a neighbor.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: book11-chapter03-plan
+  request_id: chapter-03-plan-book11-chapter03-plan:888c0b538ea453b2
+  request_sha256: 888c0b538ea453b2f51f34b9c83c3243500b1b6d6ccf20e1a97f8e33302699d8
+  source_fingerprint: 46f7767236eb26ac10e1f2ba9c21ef9d27af1ca7d7804c5e9a44e710fec2689d
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md

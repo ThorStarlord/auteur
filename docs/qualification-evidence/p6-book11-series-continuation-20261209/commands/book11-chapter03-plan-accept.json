@@ -1,0 +1,8 @@
+{
+  "chapter_index": 3,
+  "command_id": "book11-chapter03-plan-accept",
+  "status": "accepted",
+  "accepted_snapshot_path": ".auteur/beginner/chapter_planning/chapter-03/book11-chapter03-plan.candidate.yaml",
+  "canonical_outline_path": "chapters/03/outline.yaml",
+  "content_hash": "0bd2f3d0f300dd4ff5f9517468253d2600b4448317b6f45be09acd52cce579fb"
+}

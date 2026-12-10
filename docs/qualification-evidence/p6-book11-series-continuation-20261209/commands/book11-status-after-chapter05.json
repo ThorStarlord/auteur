@@ -1,0 +1,130 @@
+{
+  "project": "docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella",
+  "gathered_at": "2026-12-10T05:22:30.581057+00:00",
+  "identity": {
+    "status": "present",
+    "genre": "mystery",
+    "mode": "intimate",
+    "medium": "novella",
+    "title": "The Courtyard Compass"
+  },
+  "blueprint": {
+    "status": "present",
+    "chapters": 0,
+    "planned_chapters": 8
+  },
+  "structure_diagnostics": {
+    "errors": 0,
+    "warnings": 5,
+    "total": 6
+  },
+  "scenes": {
+    "total": 8,
+    "accepted": 8
+  },
+  "stages": {
+    "identity": {
+      "complete": true,
+      "detail": "The Courtyard Compass"
+    },
+    "structure": {
+      "complete": true,
+      "detail": "0 errors, 5 warnings"
+    },
+    "realization": {
+      "complete": true,
+      "detail": "8 of 8 scenes accepted"
+    },
+    "drafting": {
+      "complete": true,
+      "detail": "5 chapters with content"
+    },
+    "reasoning": {
+      "complete": false,
+      "detail": "4 of 8 planned Chapters accepted"
+    },
+    "reconciliation": {
+      "complete": false,
+      "detail": "not_started"
+    },
+    "acceptance": {
+      "complete": false,
+      "detail": "0 acceptances"
+    },
+    "assembly": {
+      "complete": false,
+      "detail": "missing"
+    },
+    "publishing": {
+      "complete": false,
+      "detail": "not published"
+    }
+  },
+  "current_stage": "reasoning",
+  "chapters": [
+    {
+      "chapter_id": "01",
+      "expression": "missing",
+      "prose": "accepted",
+      "reconciliation": "missing",
+      "scenes": 0
+    },
+    {
+      "chapter_id": "02",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "03",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "04",
+      "expression": "accepted (rev 2)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "05",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    }
+  ],
+  "book": {
+    "expression": "missing",
+    "manuscript": "missing",
+    "acceptances": 0,
+    "completions": 0,
+    "latest_acceptance": null,
+    "latest_completion": null,
+    "accepted": false,
+    "proposal": null,
+    "publication": {
+      "status": "not_published",
+      "formats": [],
+      "created_at": null
+    }
+  },
+  "series": null,
+  "beginner_workspace": null,
+  "reconciliation": {
+    "status": "not_started",
+    "inspection": null,
+    "publication": null,
+    "acceptance": null,
+    "completion": null
+  },
+  "lifecycle": {},
+  "commitment": {},
+  "stale": [],
+  "blocks": [],
+  "suggested_command": "auteur expression compose-book --project docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella --chapter chapter_01 --chapter chapter_02 --title \"My Novel\""
+}

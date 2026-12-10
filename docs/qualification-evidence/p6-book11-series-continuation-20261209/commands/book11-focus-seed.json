@@ -1,0 +1,19 @@
+{
+  "question": "How should Book 11 let one possible later Inez/Nessa meeting feel different while keeping their choices independent and the mystery locally driven?",
+  "recommended_option_id": "one_optional_meeting",
+  "options": [
+    {
+      "option_id": "one_optional_meeting",
+      "label": "Separate paths, one freely chosen meeting",
+      "summary": "Let Inez and Nessa pursue separate choices around a new shared-building mystery; if they meet again, make it one unplanned invitation or acceptance that neither owes the other.",
+      "tradeoff": "The relationship change stays quiet and must be carried by the particular choice and conversation, while the mystery's evidence and resolution remain independent of Nessa's career decision."
+    },
+    {
+      "option_id": "separate_without_meeting",
+      "label": "Keep the paths separate this time",
+      "summary": "Show each woman making an independent choice in relation to the new mystery, while their earlier dinner and bounded interview conversation remain meaningful history without another meeting in this Book.",
+      "tradeoff": "This avoids creating any expectation of follow-up, but leaves the optional relationship change for a later Book."
+    }
+  ],
+  "rationale": "The planning intent asks for independent choices and an optional later meeting whose significance differs from the one dinner and one bounded conversation. The first option can satisfy that if the meeting stays one-off, freely chosen, and separate from Nessa's career decision; the second is a coherent lower-contact alternative."
+}

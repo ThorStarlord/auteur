@@ -1,0 +1,23 @@
+{
+  "expected_revision": 8,
+  "command_id": "book11-add-direction-source-v1",
+  "payload": {
+    "item": {
+      "id": "book-11-source",
+      "kind": "note",
+      "title": "The Courtyard Compass - accepted Book 11 source",
+      "content": "Source: accepted Series-owned Book 11 Direction book-direction-988c02f2fd15421f9f999d2657723e5b. Use its current accepted identity and commitments. The Book's central local mystery concerns a rooftop weather vane and a sheltered courtyard ribbon that appear to disagree because a neighboring parapet redirects the prevailing breeze into a local eddy. Preserve fair visible comparison, current permission only, resident privacy, Nessa's open career choice, and independent Inez/Nessa choices. The selected Focus allows one freely chosen meeting, not a standing plan or assignment.",
+      "scene_premise": "",
+      "scene_intent": "",
+      "quick_draft_session_id": "",
+      "group": "book-11",
+      "architecture_role": null,
+      "proposal_origin": null,
+      "intention_status": null
+    },
+    "position": {
+      "x": 300.0,
+      "y": 760.0
+    }
+  }
+}

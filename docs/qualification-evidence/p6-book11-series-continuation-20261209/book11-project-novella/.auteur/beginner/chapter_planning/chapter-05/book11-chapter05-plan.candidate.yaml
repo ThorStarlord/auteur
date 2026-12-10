@@ -1,0 +1,112 @@
+scope: chapter
+chapter_index: 5
+chapter_summary: Inez carries out one fixed-view comparison from the adjoining public
+  walkway, keeping the courtyard ribbon, hand-held ribbon, and visible vane within
+  sight during a single gust. The repeated difference makes location more consequential
+  but leaves timing, attention, and instrument response unresolved, so she records
+  a stronger question rather than a cause.
+scenes:
+- scene_id: scene-05-01
+  pov_character: Inez Vale
+  location: shared courtyard gate and adjoining public walkway
+  summary: Inez chooses the ground-level point she described in her notebook, checking
+    that she can see the courtyard ribbon and the vane without moving her feet. She
+    keeps the same hand-held strip at the same low height and writes the view's limits
+    before watching for one useful gust.
+  key_events:
+  - Inez checks the fixed public-ground sightline from which the parapet edge, courtyard
+    ribbon, and vane are visible.
+  - She uses the same hand-held ribbon and notebook, keeps the ribbon below window
+    height, and records what the gate and roofline obscure.
+  - She chooses one bounded interval and does not add equipment, another observer,
+    or a repeated schedule.
+  character_state_changes:
+  - character: Inez Vale
+    field: investigative method
+    before: Her nearest-edge comparison changed position and time together.
+    after: She chooses a fixed view that removes her own movement between the visible
+      observations while preserving the remaining limits.
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: focused anticipation
+- scene_id: scene-05-02
+  pov_character: Inez Vale
+  location: adjoining public walkway
+  summary: During one gust, Inez watches from the fixed point as the hand-held ribbon
+    streams west, the courtyard ribbon curls inward, and the vane appears to hold
+    west. The pattern is easier to compare without crossing between locations, but
+    her attention still moves among three different objects.
+  key_events:
+  - Inez remains at the selected public-ground point and observes only one bounded
+    gust.
+  - The hand-held ribbon streams west while the fixed courtyard ribbon turns inward;
+    the visible vane appears to hold west, though she cannot place every movement
+    at the same instant.
+  - She records the sequence and sightline limits without naming the parapet as a
+    proven cause or the vane as faulty.
+  - She decides the fixed-view pattern strengthens the location question but does
+    not justify a repair request or another uncontrolled repeat.
+  character_state_changes:
+  - character: Inez Vale
+    field: interpretation of the location difference
+    before: A near-edge comparison suggests the threshold changes the reading, but
+      Inez crossed between observations.
+    after: The apparent difference persists from one fixed view, while attention and
+      instrument response remain possible confounds.
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: alert uncertainty
+arc_pushes:
+- Inez tests one fixed view that reduces the position change in her earlier comparison.
+- Inez records a repeated location difference without converting it into a proven
+  cause, a fault, or an accusation.
+contract_compliance:
+- rule: Resolve the discrepancy through fair, visible comparison from shared or public
+    ground-level places.
+  how_honored: Inez observes from the shared gate and adjoining public walkway without
+    entering restricted areas.
+- rule: The local airflow explanation is the neighboring parapet, not a resident or
+    a moved vane.
+  how_honored: Inez treats the spatial pattern as evidence about place and leaves
+    the physical cause unproven.
+- rule: No one enters the roof or maintenance area; observe the vane only from shared
+    or public ground-level places.
+  how_honored: The vane and parapet edge remain visible from the public walkway.
+- rule: Do not use resident identities, schedules, private reasons, or private spaces
+    as evidence; do not add recording equipment or a continuing observation duty.
+  how_honored: Inez uses her existing ribbon and notebook for one bounded interval
+    without involving residents.
+- rule: Nessa freely chooses whether to share one observation; her career and private
+    intentions remain outside the mystery.
+  how_honored: Nessa is not asked to observe again and no private intention is inferred.
+- rule: Calling the vane faulty or moved before comparing air flows risks needless
+    work and an unsupported accusation.
+  how_honored: Inez records what the fixed view supports and does not request an inspection.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- resident culprit or resident-suspect pool
+- roof or maintenance-area access
+- resident identity, schedule, or private reason used as physical evidence
+- recording equipment or a recurring observation assignment
+- Nessa's career or private intention used as a clue
+- the neighboring parapet named as a proven cause before a fair pattern is established
+estimated_chapter_tension: 6
+thematic_reinforcement: A fixed view can strengthen a shared observation while still
+  leaving room between what neighbors can see and what they can claim.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: book11-chapter05-plan
+  request_id: chapter-05-plan-book11-chapter05-plan:c01324fcdb68d4e4
+  request_sha256: c01324fcdb68d4e4a30e6ec4b80c4e57035ee7bb5a4226e6f87fbc6b490ebced
+  source_fingerprint: c5a73622c6f29a9b5d3bd349599ecc0ef859b30d5177b098d7cdfeaf63d9b3cc
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md

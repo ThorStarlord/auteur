@@ -1,0 +1,41 @@
+artifact_id: realization-bundle-rooms-in-common-book-8-extra-turn-v3
+artifact_type: accepted_realization_bundle
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:43405186c14c5e5ce7b4314c4565ffdb1e64e9ad77103063d6c8aa5cc7fc7575
+dependencies:
+- artifact_id: book-8-direction
+  artifact_type: book_direction
+  path: .auteur\series\vertical-slice\accepted\book-8-direction.yaml
+  kind: semantic
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:89c94f67a00b56aff0bebca96a04acd6727a51e632913d6b7d8d56cc92d3f020
+  full_content_hash: sha256:89c94f67a00b56aff0bebca96a04acd6727a51e632913d6b7d8d56cc92d3f020
+  fields: []
+  revision: 2
+- artifact_id: realization-bundle-rooms-in-common-book-7-quiet-basin-v1
+  artifact_type: accepted_realization_bundle
+  path: .auteur\series\vertical-slice\accepted\realization\realization-bundle-rooms-in-common-book-7-quiet-basin-v1.yaml
+  kind: state_order
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:2e11a72738005ebd4b85925be054df3a6bb5bf5683db492102bc7efcfbae3685
+  full_content_hash: sha256:2e11a72738005ebd4b85925be054df3a6bb5bf5683db492102bc7efcfbae3685
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-07T05:35:11.707073+00:00'
+accepted_by: author
+rationale: null

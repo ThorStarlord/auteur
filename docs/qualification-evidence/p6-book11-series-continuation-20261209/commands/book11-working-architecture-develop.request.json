@@ -1,0 +1,8 @@
+{
+  "expected_context": {
+    "series_request_sha256": "1ec09f956c0c875024f0fadac4433dfb425772771b7e99deb16b896c2d7ceffd",
+    "source_sha256": "8b53263707d33e0a286095c423b174d716c836711a4aeab65f7170204a170d95",
+    "accepted_book_direction_sha256": "89d2e7596404485f34c7915fa9a262856c5b94001b7e2471a1f74e66f4453d58",
+    "accepted_series_history_sha256": "52cf66eeeb2ea39e2240f4a4f64747ccdda7cdb17e956e90562665718a9faa9c"
+  }
+}

@@ -1,0 +1,30 @@
+artifact_id: book-8-direction
+artifact_type: book_direction
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:ecc8d723e1fe788e8f2bbe563970e44aef994c859c3ede9856d604534b2e3cc7
+dependencies:
+- artifact_id: series-direction
+  artifact_type: series_direction
+  path: .auteur\series\vertical-slice\accepted\series-direction.yaml
+  kind: semantic
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483
+  full_content_hash: sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-07T02:58:24.147258+00:00'
+accepted_by: simulated-author/auteur-session
+rationale: Accept a fair machine-cycle mystery distinct from Book 7; carry forward
+  the accepted no-name evidence principle, keep personal use private, and leave the
+  ongoing Series and resident choices open.

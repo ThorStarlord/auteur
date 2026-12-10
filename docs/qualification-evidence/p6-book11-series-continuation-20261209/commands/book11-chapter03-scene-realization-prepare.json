@@ -1,0 +1,28 @@
+{
+  "scene_03_01": {
+    "chapter_index": 3,
+    "scene_id": "scene_03_01",
+    "command_id": "book11-ch03-scene01",
+    "request_id": "scene_03_01-book11-ch03-scene01:9a77222fec4c9a8b",
+    "request_sha256": "9a77222fec4c9a8b6e8dc46ff7138632589cd323b4542527e72e1f8c9e249cad",
+    "request_path": ".auteur/beginner/scene_realization/chapter-03/scene_03_01/book11-ch03-scene01.request.json",
+    "response_path": ".auteur/beginner/scene_realization/chapter-03/scene_03_01/book11-ch03-scene01.response.json",
+    "agent_message": "Develop a reviewable Layer 3 Scene Realization for scene_03_01 from the exact request at .auteur/beginner/scene_realization/chapter-03/scene_03_01/book11-ch03-scene01.request.json. Return one HostAgentResponse bound to the request id and SHA. Do not accept the Scene; Auteur will show the candidate for author review.",
+    "source_excerpt_sha256": "25135a1df0e1937645c460e367dae0f22043fd316df9ba1c2bf8ffb89fd36cb3",
+    "source_excerpt_words": 1224,
+    "contains_scene_separator": true
+  },
+  "scene_03_02": {
+    "chapter_index": 3,
+    "scene_id": "scene_03_02",
+    "command_id": "book11-ch03-scene02",
+    "request_id": "scene_03_02-book11-ch03-scene02:d97e17b0f3e86b1d",
+    "request_sha256": "d97e17b0f3e86b1dea4b21b0633f43107f6aee267fbe4611431f665ef36fe9fd",
+    "request_path": ".auteur/beginner/scene_realization/chapter-03/scene_03_02/book11-ch03-scene02.request.json",
+    "response_path": ".auteur/beginner/scene_realization/chapter-03/scene_03_02/book11-ch03-scene02.response.json",
+    "agent_message": "Develop a reviewable Layer 3 Scene Realization for scene_03_02 from the exact request at .auteur/beginner/scene_realization/chapter-03/scene_03_02/book11-ch03-scene02.request.json. Return one HostAgentResponse bound to the request id and SHA. Do not accept the Scene; Auteur will show the candidate for author review.",
+    "source_excerpt_sha256": "39ae6ea66a023a699a9dc6b8ea7b825f4bd68d2ae343d1c2ba5283614f073032",
+    "source_excerpt_words": 2278,
+    "contains_scene_separator": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "chapter_index": 3,
+  "draft_version": 2,
+  "draft_path": "chapters/03/draft_v2.md",
+  "draft_sha256": "00e20b50daccb978305ee029b2dbae073570b2cb0cf452dc39c1bd7e2c12ce7d",
+  "request_id": "chapter-03-book11-chapter03-revision1:98d573e7443ff09e",
+  "request_sha256": "98d573e7443ff09ede371a6fe26bdf1b64d9ecd0e323f05216f7944cdf31d4ef",
+  "source_fingerprint": "98d573e7443ff09ede371a6fe26bdf1b64d9ecd0e323f05216f7944cdf31d4ef",
+  "provider": "host-agent/Codex/GPT-6",
+  "word_count": 3502,
+  "package_import": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py"
+}

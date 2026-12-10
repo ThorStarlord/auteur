@@ -1,0 +1,11 @@
+﻿{
+  "chapter_index": 2,
+  "draft_version": 1,
+  "draft_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\02\\draft_v1.md",
+  "draft_sha256": "2fe20f7027446710f6109afc0aa9db6131b77edaef853f6740a394a11711bd76",
+  "request_sha256": "d0141a719fe623883c86f758ee0bfb0a90ab2b5d1b5b760d018274998c90b51e",
+  "response_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\.auteur\\beginner\\chapter_generation\\chapter-02\\book11-chapter02-agent.response.json",
+  "provider_identity": "host-agent/Codex/GPT-6",
+  "word_count": 3541,
+  "package_import": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py"
+}
