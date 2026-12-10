@@ -1,0 +1,34 @@
+artifact_id: realization-bundle-studio-book-11-outcome-81fd6fa0b78a4907b24da870b225f5c2
+bundle_id: realization-bundle-studio-book-11-outcome-81fd6fa0b78a4907b24da870b225f5c2
+candidate_id: studio-book-11-outcome-81fd6fa0b78a4907b24da870b225f5c2
+book_number: 11
+transitions:
+- transition_id: book11-courtyard-eddy-established
+  subject: courtyard airflow discrepancy
+  attribute: bounded physical explanation
+  before: null
+  after: The neighboring parapet redirects the breeze into a local eddy, explaining
+    the differing observations from the public walkway and sheltered courtyard.
+  explanation: Inez compares airflow at the public walkway and courtyard, uses the
+    visible vane as a reference without entering the roof, and ends with an explanation
+    limited to the observed places.
+- transition_id: book11-inez-nessa-one-tea-conversation
+  subject: Inez Vale and Nessa
+  attribute: shared plan
+  before: The Book 9 dinner remains a single choice, and in Book 10 Inez and Nessa
+    share one bounded conversation about Nessa's interview. Nessa chooses what to
+    share; no standing arrangement or obligation follows.
+  after: The Book 9 dinner and Book 10 interview conversation remain bounded history.
+    Inez invites Nessa once to compare weather maps over tea; Nessa accepts; no future
+    meeting, career disclosure, or ongoing arrangement is created.
+  explanation: The accepted Book depicts one invitation, Nessa's acceptance, and a
+    completed tea; its ending makes no future meeting or career disclosure a condition.
+resolved_commitment_ids: []
+source_book_expression:
+  book_number: 11
+  book_id: book_01
+  revision: 2
+  expression_id: book_01:accepted_v002
+  acceptance_id: book_acceptance_5901e87d32133f033e89ab13f17df6ac
+  content_hash: sha256:6b817834c73b7751cf631d8185a49a4f78ebfb9d48701d7390a4902d0039f1cf
+  source_receipt_id: book-expression-source-ec9c9c757dfbebe17da682e73548731d

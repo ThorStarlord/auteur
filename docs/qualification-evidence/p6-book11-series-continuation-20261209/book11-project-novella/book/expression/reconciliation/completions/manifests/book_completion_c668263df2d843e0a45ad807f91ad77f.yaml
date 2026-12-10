@@ -1,0 +1,11 @@
+artifact_type: book_completion_transaction_manifest
+completion_id: book_completion_c668263df2d843e0a45ad807f91ad77f
+source_acceptance_id: book_acceptance_5901e87d32133f033e89ab13f17df6ac
+staged_artifacts:
+- completion_record.yaml
+targets:
+  completion_record: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-book11-series-continuation-20261209\book11-project-novella\book\expression\reconciliation\completions\book_completion_c668263df2d843e0a45ad807f91ad77f.yaml
+  manifest: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-book11-series-continuation-20261209\book11-project-novella\book\expression\reconciliation\completions\manifests\book_completion_c668263df2d843e0a45ad807f91ad77f.yaml
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

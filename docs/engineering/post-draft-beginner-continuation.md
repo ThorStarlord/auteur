@@ -285,3 +285,28 @@ L2/served Studio and governing validation remain unexecuted. The broader
 connected #673 and independent literary assessment remain distinct. Retain
 draft; no merge, release or real author canon transition. Resume the actual
 connected tests, not another speculative feature or isolated repetition.
+
+## Accepted Chapter 1 plan entry — 2026-12-10
+
+Actual Book 11 continuation exposed a Chapter 1 re-entry gap: its outline and
+prose are current accepted artifacts, but the project has no Beginner session
+for the earlier handoff. Starting a new Beginner session sends an already
+selected story back through Discovery choices that do not represent its
+accepted plan. Do not change the Story Identity, Blueprint, Chapter plan or
+prose to satisfy that session shape.
+
+The existing Chapter Structure owner may project Scene Realization drafts
+directly from a current accepted Chapter 1 outline. It must verify the outline
+through `ArtifactStore` as accepted, valid and fresh; keep the accepted plan
+byte-identical; retain source Scene IDs and the exact outline revision/hash in
+each draft projection; and refuse conflicting or stale projections. The
+existing Scene Realization handoff then binds each candidate to that plan and
+the current Chapter-owner-accepted prose. Scene Realization and Expression
+acceptance remain explicit. The existing Beginner-continuation path remains
+available and retains its current acceptance checks.
+
+This is a source-entry extension to the current Chapter/Scene owners. It adds
+no session, canonical owner, acceptance record, or new narrative meaning.
+Validation should cover an accepted Chapter 1 plan without a Beginner session,
+rejection of missing/stale plan authority, and the actual retained disposable
+Book 11 Chapter 1 sources.

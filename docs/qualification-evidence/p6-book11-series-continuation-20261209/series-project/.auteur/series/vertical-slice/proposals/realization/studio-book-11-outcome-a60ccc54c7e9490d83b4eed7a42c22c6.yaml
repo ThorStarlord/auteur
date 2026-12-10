@@ -1,0 +1,38 @@
+candidate_id: studio-book-11-outcome-a60ccc54c7e9490d83b4eed7a42c22c6
+book_number: 11
+summary: The accepted Book resolves the rooftop-vane and sheltered-courtyard-ribbon
+  discrepancy through a bounded public-ground comparison that establishes a local
+  eddy at the neighboring parapet. Inez and Nessa share one freely chosen tea conversation
+  around their maps; Nessa?s career choice and any future contact remain open.
+transitions:
+- transition_id: book11-courtyard-eddy-established
+  subject: courtyard airflow discrepancy
+  attribute: bounded physical explanation
+  before: The rooftop vane and sheltered-courtyard ribbon appear to disagree; the
+    local cause is unresolved.
+  after: The neighboring parapet redirects the breeze into a local eddy, explaining
+    the differing observations from the public walkway and sheltered courtyard.
+  explanation: Inez compares airflow at the public walkway and courtyard, uses the
+    visible vane as a reference without entering the roof, and ends with an explanation
+    limited to the observed places.
+- transition_id: book11-inez-nessa-one-tea-conversation
+  subject: Inez and Nessa
+  attribute: freely chosen contact
+  before: Their Book 10 conversation remains a bounded event without a scheduled next
+    meeting.
+  after: They share one tea conversation around weather maps by mutual choice; no
+    standing arrangement is created and Nessa?s career decision remains open.
+  explanation: The accepted Book depicts one invitation, Nessa?s acceptance, and a
+    completed tea; its ending makes no future meeting or career disclosure a condition.
+source_refs:
+- artifact_id: book-11-direction
+  revision: 4
+resolved_commitment_ids: []
+source_book_expression:
+  book_number: 11
+  book_id: book_01
+  revision: 2
+  expression_id: book_01:accepted_v002
+  acceptance_id: book_acceptance_5901e87d32133f033e89ab13f17df6ac
+  content_hash: sha256:6b817834c73b7751cf631d8185a49a4f78ebfb9d48701d7390a4902d0039f1cf
+  source_receipt_id: book-expression-source-ec9c9c757dfbebe17da682e73548731d

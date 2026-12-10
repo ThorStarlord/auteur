@@ -1,0 +1,22 @@
+run_type: publishing_run
+snapshot_id: pub_2611b05207fa6534
+source_book:
+  book_expression_id: book_01:accepted_v002
+  revision: 2
+  content_hash: sha256:6b817834c73b7751cf631d8185a49a4f78ebfb9d48701d7390a4902d0039f1cf
+title: The Courtyard Compass
+author: Unknown Author
+formats:
+- html
+- epub
+renderers:
+- format: html
+  version: 1
+  output_path: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-book11-series-continuation-20261209\book11-project-novella\exports\book11-accepted-v002\book.html
+  output_hash: sha256:c9a9eed0b7d346c50541ca2b8da454109725581244ed690912f7aef5cf73ac77
+- format: epub
+  version: 1
+  output_path: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-book11-series-continuation-20261209\book11-project-novella\exports\book11-accepted-v002\book.epub
+  output_hash: sha256:776c747e006122b4ae6cd5e15067834b490bc9efbc4aecc8c699ac9c7acade56
+  chapter_count: 8
+created_at: '2026-12-10T09:03:59.435286+00:00'

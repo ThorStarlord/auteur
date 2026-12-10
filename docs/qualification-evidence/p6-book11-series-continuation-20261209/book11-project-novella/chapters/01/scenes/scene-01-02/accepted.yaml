@@ -1,0 +1,41 @@
+candidate_id: scene-01-02:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: scene-01-02
+  revision: 1
+  content_hash: sha256:57cf8f47d80d8e008df70a8f0c5b775ea6e9ab0f95beab23fc22fb93057f9b76
+  path: chapters\01\scenes\scene-01-02.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: agent-extracted-from-accepted-chapter
+  provider: Codex
+  model: GPT-6.2 Astra
+  configuration_hash: sha256:53f5fb9e14d045aa4053d1aaa8383d26b9371cda95f87821748075fa5f732743
+expression_constraints:
+  pov: Inez Vale
+  tense: past
+  narrative_distance: close third person
+  voice_id: null
+  target_effect: restrained curiosity that leaves the cause unresolved
+  content_boundaries:
+  - Preserve the accepted Chapter passage verbatim.
+  - Do not identify a culprit or cause.
+content_hash: sha256:c2860f2f676541ff6a9909285c1e2d841e3e5dc1ad18a68c7f93aa7cf13aa12f
+generated_at: '2026-12-10T08:54:48.385841+00:00'
+accepted_at: '2026-12-10T08:54:49.323315+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

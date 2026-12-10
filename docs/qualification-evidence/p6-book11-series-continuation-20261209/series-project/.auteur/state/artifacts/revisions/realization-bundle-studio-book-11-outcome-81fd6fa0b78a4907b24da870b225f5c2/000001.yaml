@@ -1,0 +1,41 @@
+artifact_id: realization-bundle-studio-book-11-outcome-81fd6fa0b78a4907b24da870b225f5c2
+artifact_type: accepted_realization_bundle
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:8ed01ab56dfc5ed19d6ba4f1383358ef86634b45677311e780e1e0b098af1172
+dependencies:
+- artifact_id: book-11-direction
+  artifact_type: book_direction
+  path: .auteur\series\vertical-slice\accepted\book-11-direction.yaml
+  kind: semantic
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:debe30fb380d7ec2168dd85f88f4bc0aeb8c9b5e8c3c3e4d562d2abb581c2878
+  full_content_hash: sha256:debe30fb380d7ec2168dd85f88f4bc0aeb8c9b5e8c3c3e4d562d2abb581c2878
+  fields: []
+  revision: 4
+- artifact_id: realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9
+  artifact_type: accepted_realization_bundle
+  path: .auteur\series\vertical-slice\accepted\realization\realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9.yaml
+  kind: state_order
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:8b9d037b2c53f9cbd4b43941c262cbe27ce0c0c5f17cc3e336e5ea324114dd1e
+  full_content_hash: sha256:8b9d037b2c53f9cbd4b43941c262cbe27ce0c0c5f17cc3e336e5ea324114dd1e
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-10T09:12:24.790482+00:00'
+accepted_by: Studio author
+rationale: null

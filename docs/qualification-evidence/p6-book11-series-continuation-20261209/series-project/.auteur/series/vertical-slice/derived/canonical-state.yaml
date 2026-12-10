@@ -1,4 +1,4 @@
-state_version: 8
+state_version: 9
 values:
   resident volunteer offer.repair_interval: confirmed open
   Ren witness role.scope: record checks when asked
@@ -42,12 +42,16 @@ values:
     answer without advice or a renewed request for follow-up.
   Nessa.career decision: Nessa may attend to hear more, but has not decided whether
     to take a role or move.
-  Inez Vale and Nessa.shared plan: The Book 9 dinner remains a single choice, and
-    in Book 10 Inez and Nessa share one bounded conversation about Nessa's interview.
-    Nessa chooses what to share; no standing arrangement or obligation follows.
+  Inez Vale and Nessa.shared plan: The Book 9 dinner and Book 10 interview conversation
+    remain bounded history. Inez invites Nessa once to compare weather maps over tea;
+    Nessa accepts; no future meeting, career disclosure, or ongoing arrangement is
+    created.
   ground-floor landing sensor.coverage at Nessa's pause point: A small sensor adjustment
     clears the relevant edge, and Nessa's bounded repeat movement at the same pause
     point restores the light.
+  courtyard airflow discrepancy.bounded physical explanation: The neighboring parapet
+    redirects the breeze into a local eddy, explaining the differing observations
+    from the public walkway and sheltered courtyard.
 applied_bundle_ids:
 - realization-bundle-rooms-in-common-book-3-open-shift
 - realization-bundle-rooms-in-common-book-4-open-square-v2
@@ -57,4 +61,5 @@ applied_bundle_ids:
 - realization-bundle-rooms-in-common-book-8-extra-turn-v3
 - realization-bundle-rooms-in-common-book-9-missing-cue-v2
 - realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9
+- realization-bundle-studio-book-11-outcome-81fd6fa0b78a4907b24da870b225f5c2
 conflicts: []

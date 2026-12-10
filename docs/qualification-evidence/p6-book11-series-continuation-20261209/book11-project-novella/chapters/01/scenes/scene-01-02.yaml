@@ -1,0 +1,47 @@
+id: scene_01_02
+chapter_id: chapter_01
+status: ready
+narrative_position: 2
+story_time: a quiet morning in the courtyard and adjoining public walkway
+temporal_relation: null
+pov_character_id: inez_vale
+participants:
+- inez_vale
+goal:
+  actor_id: inez_vale
+  objective: choose a comparison that can distinguish location effects without implicating
+    a resident
+  rationale: null
+opposition:
+  source_id: external
+  pressure: checking the ribbon fastening cannot explain what the two locations report
+  rationale: null
+turn:
+  type: discovery
+  event: a second gust repeats the disagreement while the cause remains unknown
+  impact: Inez has a more precise question, but no settled explanation.
+decision:
+  actor_id: inez_vale
+  choice: Inez plans a same-time comparison from the public walkway with a hand-held
+    ribbon
+  rationale: null
+outcome:
+  result: partial
+  knowledge_added: []
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - the next step is a bounded test from public ground, with the cause unresolved
+  arc_beats_realized: []
+entry_state:
+  knowledge: []
+  emotional: {}
+exit_state:
+  knowledge: []
+  emotional: {}
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The accepted prose records observations and a proposed comparison; it does
+  not establish why the readings differ or implicate a resident.
+tags: []

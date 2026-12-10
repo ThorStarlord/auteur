@@ -1,0 +1,46 @@
+source_plan_id: book_application_set_ededf2c6f5356740
+source_inspection_id: inspection_20261210090227784861
+source_book_expression: book_01:expression_v001
+book_expression_id: book_01:expression_v001:application_preview
+revision: 1
+content_hash: sha256:9c18a06e5c8d28ee47959a921bed2bf44a9df2c803e44061411691412b248a38
+candidate_sources: []
+accepted_chapter_sources:
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:ffaeb2880f7dae4ccd130c1010bdd84298b01adb01e1108fb46c5c7c170a237e
+- chapter_id: chapter_02
+  chapter_expression_id: chapter_02:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:a4dc2842ec44d23d24c4745f9f41091c5c01c973406bbe626518a006d58b97c1
+- chapter_id: chapter_03
+  chapter_expression_id: chapter_03:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:f162ccfd48af65bf6208765d0bed662a93734dd7518ef2fd535fe477738e3548
+- chapter_id: chapter_04
+  chapter_expression_id: chapter_04:expression_v002
+  accepted_revision: 2
+  content_hash: sha256:44f7a1dd7fef4c46ecddfebd030f22cea986731a56c2aeaf9b344375a5ad372f
+- chapter_id: chapter_05
+  chapter_expression_id: chapter_05:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:59c3e7291d1045bc2f233195e0a4e2577b1546415258244f24b83b5cb2f4a733
+- chapter_id: chapter_06
+  chapter_expression_id: chapter_06:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:c1fe73fa407bd74c8e5315c1f6f79fdf61225a1898e0e4b3d3ed500975e8d659
+- chapter_id: chapter_07
+  chapter_expression_id: chapter_07:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:885472e6dd1faf8e5603e13bc1970501f3fa23df9891ee06653e2317ae48b4ea
+- chapter_id: chapter_08
+  chapter_expression_id: chapter_08:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:a84764f569c33e618e35cc3b3b2f7738a1eb98210d4e957ecc2fb90bf2bc3375
+applied_proposals: []
+authority: derived
+lifecycle: proposed
+role: application_preview
+canonical: false
+publication_id: book_publication_ededf2c6f5356740

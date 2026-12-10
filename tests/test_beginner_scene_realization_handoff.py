@@ -22,7 +22,15 @@ from auteur.beginner.chapter_planning import (
     complete_chapter_plan,
     prepare_chapter_plan,
 )
+from auteur.beginner.application import BeginnerWorkspaceApplication
+from auteur.beginner.drafting import accept_beginner_chapter
 from auteur.beginner.post_draft import accept_latest_chapter
+from auteur.beginner.scene_realization_handoff import (
+    accept_scene_realization_handoff,
+    complete_scene_realization_handoff,
+    prepare_scene_realization_handoff,
+    project_scene_realization_handoff,
+)
 from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.expression import ExpressionStore
 from auteur.host_agent import (
@@ -164,6 +172,160 @@ def _accepted_chapter_two(root: Path) -> None:
         ).model_dump(),
     )
     accept_latest_chapter(root, 2, command_id="scene-realization-accept-chapter-2")
+
+
+def _chapter_one_plan() -> dict:
+    return {
+        "scope": "chapter",
+        "chapter_index": 1,
+        "chapter_summary": "Inez records an instrument disagreement and chooses a bounded comparison.",
+        "scenes": [
+            {
+                "scene_id": "scene-01-01",
+                "pov_character": "Inez Vale",
+                "summary": "Inez observes the courtyard ribbon and rooftop vane pointing in different directions.",
+                "key_events": ["She records both observations by location."],
+            },
+            {
+                "scene_id": "scene-01-02",
+                "pov_character": "Inez Vale",
+                "summary": "Inez chooses a same-time comparison from the public walkway.",
+                "key_events": ["She leaves the cause open."],
+            },
+        ],
+        "arc_pushes": [],
+        "contract_compliance": [],
+        "expected_elements_touched": [],
+        "forbidden_tropes_avoided": [],
+    }
+
+
+def test_accepted_chapter_one_plan_enters_scene_realization_without_beginner_session(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    _workspace(root)
+    outline_path = root / "chapters" / "01" / "outline.yaml"
+    outline_path.parent.mkdir(parents=True, exist_ok=True)
+    outline_path.write_text(yaml.safe_dump(_chapter_one_plan(), sort_keys=False), encoding="utf-8")
+    plan_bytes = outline_path.read_bytes()
+    ArtifactStore(root).accept(
+        outline_path,
+        "chapter_outline",
+        accepted_by="author",
+        rationale="Accepted Chapter 1 plan for the disposable integration project.",
+    )
+    plan_status = ArtifactStore(root).status(outline_path, "chapter_outline")
+    assert plan_status.lifecycle is Lifecycle.ACCEPTED
+    assert plan_status.health == "valid"
+    assert plan_status.freshness == "fresh"
+
+    prose = (
+        "Inez sees the courtyard ribbon pull east while the rooftop vane points west. "
+        "She records each observation by location and leaves the cause open.\n\n"
+        "* * *\n\n"
+        "A second gust repeats the disagreement. Inez chooses a same-time comparison "
+        "from the public walkway without entering the maintenance area."
+    )
+    draft_path = root / "chapters" / "01" / "draft_v1.md"
+    draft_path.write_text(prose, encoding="utf-8", newline="\n")
+    owner_acceptance = accept_beginner_chapter(root, 1)
+    assert owner_acceptance.is_success
+    assert not list((root / ".auteur" / "beginner" / "acceptance").glob("1-*.json"))
+    accepted_hash = "sha256:" + hashlib.sha256((root / "chapters" / "01" / "final.md").read_bytes()).hexdigest()
+    bible = json.loads((root / "bible.json").read_text(encoding="utf-8"))
+    assert any(
+        event.get("chapter_index") == 1
+        and event.get("deltas", {}).get("manually_accepted") is True
+        and event.get("accepted_content_sha256") == accepted_hash
+        for event in bible["events"]
+    )
+
+    app = BeginnerWorkspaceApplication(root, "chapter-one-without-session")
+    assert not app.session_store.session_path.exists()
+    projected = prepare_accepted_chapter_plan_structure_projection(root, 1)
+    assert projected.scene_id_map == {
+        "scene-01-01": "scene_01_01",
+        "scene-01-02": "scene_01_02",
+    }
+    assert outline_path.read_bytes() == plan_bytes
+    for scene_path in projected.scene_paths:
+        scene_status = ArtifactStore(root).status(scene_path, "scene_realization")
+        assert scene_status.lifecycle is Lifecycle.DRAFT
+        scene = yaml.safe_load(scene_path.read_text(encoding="utf-8"))
+        assert scene["status"] == "draft"
+        assert "accepted_plan_content_hash" in scene["notes"]
+
+    handoff = project_scene_realization_handoff(app, chapter_index=1)
+    assert [item["scene_id"] for item in handoff["scenes"]] == [
+        "scene_01_01",
+        "scene_01_02",
+    ]
+    source_excerpt = (
+        "Inez sees the courtyard ribbon pull east while the rooftop vane points west. "
+        "She records each observation by location and leaves the cause open."
+    )
+    prepared = prepare_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="realize-direct-chapter-one-scene",
+        source_excerpt=source_excerpt,
+    )
+    request = load_host_agent_request(root / prepared["request_path"])
+    candidate = _ready_scene()
+    candidate["pov_character_id"] = "inez_vale"
+    candidate["participants"] = ["inez_vale"]
+    response = build_host_agent_response(
+        request,
+        json.dumps(candidate, ensure_ascii=False),
+        runtime="test-runtime",
+        model="test-model",
+    )
+    completed = complete_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="realize-direct-chapter-one-scene",
+        response_payload=response.model_dump(),
+    )
+    assert completed["candidate_status"] == "awaiting_author_acceptance"
+    accepted = accept_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="realize-direct-chapter-one-scene",
+    )
+    assert accepted["accepted"] is True
+    scene_status = ArtifactStore(root).status(
+        root / "chapters" / "01" / "scenes" / "scene-01-01.yaml",
+        "scene_realization",
+    )
+    assert scene_status.lifecycle is Lifecycle.ACCEPTED
+    assert scene_status.health == "valid"
+    assert scene_status.freshness == "fresh"
+    assert any(Path(item.path).as_posix() == "chapters/01/outline.yaml" for item in scene_status.dependencies)
+    assert any(Path(item.path).as_posix() == "chapters/01/final.md" for item in scene_status.dependencies)
+
+
+def test_accepted_chapter_one_plan_projection_rejects_stale_or_missing_source(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    _workspace(root)
+    with pytest.raises(FileNotFoundError, match="Chapter 1 plan is missing"):
+        prepare_accepted_chapter_plan_structure_projection(root, 1)
+
+    outline_path = root / "chapters" / "01" / "outline.yaml"
+    outline_path.parent.mkdir(parents=True, exist_ok=True)
+    outline_path.write_text(yaml.safe_dump(_chapter_one_plan(), sort_keys=False), encoding="utf-8")
+    ArtifactStore(root).accept(outline_path, "chapter_outline", accepted_by="author")
+    outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
+    outline["chapter_summary"] += " changed after acceptance"
+    outline_path.write_text(yaml.safe_dump(outline, sort_keys=False), encoding="utf-8")
+
+    with pytest.raises(ValueError, match="current accepted Chapter plan"):
+        prepare_accepted_chapter_plan_structure_projection(root, 1)
 
 
 def test_served_scene_realization_handoff_supports_accepted_chapter_n(

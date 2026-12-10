@@ -80,7 +80,24 @@ def _accepted_prose(root: Path, chapter_index: int) -> tuple[Path, bytes, str]:
             matching_receipt = True
             break
     if not matching_receipt:
-        raise ValueError("Chapter prose has no matching acceptance receipt from the existing Chapter owner")
+        bible_path = root / "bible.json"
+        try:
+            bible = json.loads(bible_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            bible = {}
+        events = bible.get("events", []) if isinstance(bible, dict) else []
+        if isinstance(events, list):
+            accepted_hash = f"sha256:{content_hash}"
+            matching_receipt = any(
+                isinstance(event, dict)
+                and event.get("chapter_index") == chapter_index
+                and isinstance(event.get("deltas"), dict)
+                and event["deltas"].get("manually_accepted") is True
+                and event.get("accepted_content_sha256") == accepted_hash
+                for event in events
+            )
+    if not matching_receipt:
+        raise ValueError("Chapter prose has no matching acceptance record from the existing Chapter owner")
     return final_path, content, content_hash
 
 
@@ -102,10 +119,12 @@ def _current_source(
     if not isinstance(outline, dict) or outline.get("chapter_index") != chapter_index:
         raise ValueError("Chapter plan projection belongs to a different Chapter")
     provenance = outline.get("source_provenance")
-    if not isinstance(provenance, dict):
-        raise ValueError("Chapter plan projection has no accepted-plan provenance")
+    direct_chapter_one = chapter_index == 1 and not (
+        isinstance(provenance, dict)
+        and provenance.get("kind") == "beginner_accepted_continuation"
+    )
 
-    if chapter_index == 1:
+    if chapter_index == 1 and not direct_chapter_one:
         session = app.session_store.load()
         current_index, accepted_plan, planning_source = app._chapter_generation_inputs(session)
         if current_index != chapter_index:
@@ -131,7 +150,101 @@ def _current_source(
             or not isinstance(scene_id_map, dict)
         ):
             raise ValueError("accepted Scene Plan projection does not match the current plan")
+    elif direct_chapter_one:
+        from auteur.cartographer_outline import CartographerOutline
+
+        from .chapter_generation import (
+            _canonical_scene_id,
+            _has_identity_and_blueprint_plan_dependencies,
+        )
+
+        if provenance is not None:
+            raise ValueError(
+                "direct Chapter 1 Scene Realization requires an accepted Chapter plan "
+                "without Beginner continuation provenance"
+            )
+        store = ArtifactStore(root)
+        plan_status = store.status(outline_path, "chapter_outline")
+        if (
+            plan_status.lifecycle is not Lifecycle.ACCEPTED
+            or plan_status.health != "valid"
+            or plan_status.freshness != "fresh"
+            or plan_status.content_hash != store.content_hash(outline_path)
+        ):
+            raise ValueError("Chapter 1 Scene Realization requires a current accepted Chapter plan")
+        if not _has_identity_and_blueprint_plan_dependencies(root, plan_status):
+            raise ValueError(
+                "accepted Chapter 1 plan must depend on the current Story Identity and Blueprint"
+            )
+        plan_model = CartographerOutline.model_validate(outline)
+        if plan_model.scope not in (None, "chapter"):
+            raise ValueError("accepted Chapter 1 plan has a different scope")
+        expected_scenes = outline.get("scenes")
+        if not isinstance(expected_scenes, list) or not expected_scenes:
+            raise ValueError("accepted Chapter 1 plan contains no Scene Plans")
+        scene_id_map = {}
+        projected_scenes = []
+        plan_hash = store.content_hash(outline_path)
+        for position, expected in enumerate(expected_scenes, start=1):
+            if not isinstance(expected, dict):
+                raise ValueError("accepted Chapter 1 plan contains an invalid Scene Plan")
+            source_id = expected.get("scene_id")
+            if not isinstance(source_id, str) or not re.fullmatch(
+                r"[A-Za-z0-9][A-Za-z0-9._-]*", source_id
+            ):
+                raise ValueError("accepted Chapter 1 plan Scene has an invalid source ID")
+            canonical_id = _canonical_scene_id(source_id, chapter_index, position=position)
+            if source_id in scene_id_map or canonical_id in scene_id_map.values():
+                raise ValueError("accepted Chapter 1 plan contains duplicate Scene IDs")
+            scene_id_map[source_id] = canonical_id
+            projected_scenes.append({"source_scene_id": source_id, "id": canonical_id})
+
+            scene_path = _project_path(
+                root,
+                chapter_dir / "scenes" / f"{source_id}.yaml",
+                "projected Scene Realization",
+            )
+            if not scene_path.is_file():
+                raise FileNotFoundError(f"projected Scene Realization is missing for {canonical_id}")
+            raw_scene = yaml.safe_load(scene_path.read_text(encoding="utf-8"))
+            if not isinstance(raw_scene, dict):
+                raise ValueError("projected Scene Realization is malformed")
+            projected_scene = SceneOutline.model_validate(raw_scene)
+            if (
+                projected_scene.id != canonical_id
+                or projected_scene.chapter_id != f"chapter_{chapter_index:02d}"
+            ):
+                raise ValueError("projected Scene Realization belongs to a different Scene or Chapter")
+            if store.status(scene_path, "scene_realization").lifecycle is Lifecycle.ACCEPTED:
+                continue
+            prefix = "Working Scene projection from the accepted Chapter 1 plan."
+            if not isinstance(projected_scene.notes, str) or not projected_scene.notes.startswith(prefix):
+                raise ValueError("Scene projection is not owned by the accepted Chapter 1 plan")
+            source = yaml.safe_load(projected_scene.notes.partition("\n")[2])
+            if (
+                not isinstance(source, dict)
+                or source.get("kind") != "accepted_chapter_one_plan"
+                or source.get("source_scene_id") != source_id
+                or source.get("canonical_scene_id") != canonical_id
+                or source.get("accepted_plan_path") != outline_path.relative_to(root).as_posix()
+                or source.get("accepted_plan_artifact_id") != plan_status.artifact_id
+                or source.get("accepted_plan_revision") != plan_status.revision
+                or source.get("accepted_plan_content_hash") != plan_hash
+                or source.get("plan_request_sha256") is not None
+                or source.get("scene_plan") != expected
+            ):
+                raise ValueError("Scene projection is stale; refresh it through the Chapter owner")
+        planning_source = {
+            "kind": "accepted_chapter_one_plan",
+            "accepted_plan_path": outline_path.relative_to(root).as_posix(),
+            "accepted_plan_artifact_id": plan_status.artifact_id,
+            "accepted_plan_revision": plan_status.revision,
+            "accepted_plan_content_hash": plan_hash,
+        }
+        accepted_plan = outline
     else:
+        if not isinstance(provenance, dict):
+            raise ValueError("Chapter plan projection has no accepted-plan provenance")
         from .chapter_generation import _canonical_scene_id
         from .chapter_planning import ensure_chapter_plan_current_for_drafting
 
@@ -176,7 +289,7 @@ def _current_source(
             or projected.get("source_scene_id") != source_id
             or projected.get("id") != canonical_id
             or (
-                chapter_index == 1
+                chapter_index == 1 and not direct_chapter_one
                 and any(projected.get(key) != value for key, value in expected.items() if key != "scene_id")
             )
         ):
@@ -185,7 +298,9 @@ def _current_source(
             {
                 "scene_id": canonical_id,
                 "source_scene_id": source_id,
-                "projection_scene_id": canonical_id if chapter_index == 1 else source_id,
+                "projection_scene_id": (
+                    source_id if direct_chapter_one else canonical_id if chapter_index == 1 else source_id
+                ),
                 "plan": expected,
             }
         )
@@ -197,6 +312,24 @@ def _current_source(
     outline_hash = ArtifactStore(root).content_hash(outline_path)
     final_path, prose_bytes, prose_hash = _accepted_prose(root, chapter_index)
     prose = prose_bytes.decode("utf-8")
+    if direct_chapter_one:
+        required = {
+            ("chapter_outline", outline_path.relative_to(root).as_posix()),
+            ("accepted_chapter_prose", final_path.relative_to(root).as_posix()),
+        }
+        store = ArtifactStore(root)
+        for item in plans:
+            scene_path = chapter_dir / "scenes" / f"{item['projection_scene_id']}.yaml"
+            scene_status = store.status(scene_path, "scene_realization")
+            if scene_status.lifecycle is Lifecycle.ACCEPTED:
+                dependencies = {
+                    (dependency.artifact_type, Path(dependency.path).as_posix())
+                    for dependency in scene_status.dependencies
+                }
+                if not required.issubset(dependencies):
+                    raise ValueError(
+                        "accepted Scene Realization is not bound to the current Chapter plan and prose"
+                    )
     if source_excerpt is None:
         if scene_id is not None and len(plans) != 1:
             raise ValueError("select the exact accepted-prose passage for a Chapter with multiple planned Scenes")

@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "scene_01_01-book11-ch01-scene_01_01-realization:992a18ad0077f682",
+  "candidate_id": "scene_01_01-book11-ch01-scene_01_01-realization",
+  "request_sha256": "992a18ad0077f68275ea97dbf942142e678438cf6f6dd34d559be073285b6cc2",
+  "text": "{\"id\": \"scene_01_01\", \"chapter_id\": \"chapter_01\", \"status\": \"ready\", \"narrative_position\": 1, \"story_time\": \"a quiet morning in the courtyard and adjoining public walkway\", \"pov_character_id\": \"inez_vale\", \"participants\": [\"inez_vale\"], \"goal\": {\"actor_id\": \"inez_vale\", \"objective\": \"record the courtyard ribbon and rooftop vane readings without assigning a cause\"}, \"opposition\": {\"source_id\": \"external\", \"pressure\": \"the two instruments report different directions from different positions\"}, \"turn\": {\"type\": \"discovery\", \"event\": \"Inez records the eastward ribbon and westward vane as separate observations\", \"impact\": \"Inez has a more precise question, but no settled explanation.\"}, \"decision\": {\"actor_id\": \"inez_vale\", \"choice\": \"Inez leaves the arrows unconnected and does not identify a cause\"}, \"outcome\": {\"result\": \"partial\", \"knowledge_added\": [], \"knowledge_questioned\": [], \"emotional_shifts\": {}, \"consequences\": [\"the discrepancy remains open in a dated record\"]}, \"entry_state\": {\"knowledge\": [], \"emotional\": {}}, \"exit_state\": {\"knowledge\": [], \"emotional\": {}}, \"notes\": \"The accepted prose records observations and a proposed comparison; it does not establish why the readings differ or implicate a resident.\"}",
+  "backend": "host-agent",
+  "runtime": "codex-worktree",
+  "model": "gpt-6.2-astra",
+  "completed_at": "2026-12-10T08:52:15.899197+00:00",
+  "elapsed_seconds": null
+}

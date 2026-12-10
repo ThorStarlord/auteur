@@ -1,0 +1,130 @@
+{
+  "project": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella",
+  "workspace_id": "book11-chapter1-direct-entry",
+  "session_exists": false,
+  "projected_state": {
+    "chapter_index": 1,
+    "chapter_accepted": true,
+    "outline_sha256": "sha256:0ac1f678ac3a45cfe03b4952f1652874c8d1668c54ff16e0a29d33ef43e688e9",
+    "chapter_sha256": "84173a08d0bb3c4b98154c5703a5839c2e3f563746e47a3f61048ec307e1b088",
+    "scenes": [
+      {
+        "scene_id": "scene_01_01",
+        "source_scene_id": "scene-01-01",
+        "projection_scene_id": "scene-01-01",
+        "plan": {
+          "scene_id": "scene-01-01",
+          "pov_character": "Inez Vale",
+          "location": "shared courtyard",
+          "summary": "In a quiet morning breeze, Inez sees the fixed courtyard ribbon pull one way while the visible rooftop vane points another. She checks the ribbon from the ground and records what each instrument shows, without treating the difference as evidence about a resident.",
+          "key_events": [
+            "The courtyard ribbon and rooftop vane give visibly different directions.",
+            "Inez checks the ribbon's fastening from the shared courtyard.",
+            "She records the two observations by location and leaves the cause open."
+          ],
+          "character_state_changes": [
+            {
+              "character": "Inez Vale",
+              "field": "investigative judgment",
+              "before": "A visible mismatch invites a quick explanation.",
+              "after": "The mismatch is a question that needs a fair comparison."
+            }
+          ],
+          "arc_advancements": [],
+          "estimated_tension": 3,
+          "emotional_tone": "curious, restrained"
+        },
+        "status": "draft",
+        "scene_status": "draft",
+        "health": "valid",
+        "freshness": "unknown",
+        "candidate": null
+      },
+      {
+        "scene_id": "scene_01_02",
+        "source_scene_id": "scene-01-02",
+        "projection_scene_id": "scene-01-02",
+        "plan": {
+          "scene_id": "scene-01-02",
+          "pov_character": "Inez Vale",
+          "location": "shared courtyard",
+          "summary": "A second gust repeats the disagreement. Inez realizes that checking the ribbon's fastening cannot explain what the two locations report, so she plans a same-time comparison from the public walkway with a hand-held ribbon, without entering the roof or maintenance area.",
+          "key_events": [
+            "A second gust leaves the two observations in disagreement.",
+            "Inez declines to call the vane faulty or moved without comparison.",
+            "She chooses a ground-level comparison from the adjoining public walkway."
+          ],
+          "character_state_changes": [
+            {
+              "character": "Inez Vale",
+              "field": "next investigative action",
+              "before": "Observe the mismatch from the courtyard.",
+              "after": "Compare the courtyard with the public walkway."
+            }
+          ],
+          "arc_advancements": [],
+          "estimated_tension": 4,
+          "emotional_tone": "patient curiosity"
+        },
+        "status": "draft",
+        "scene_status": "draft",
+        "health": "valid",
+        "freshness": "unknown",
+        "candidate": null
+      }
+    ],
+    "author_acceptance_required": true
+  },
+  "scene_acceptances": [
+    {
+      "scene_id": "scene_01_01",
+      "passage_sha256": "99f10d23fcf0a1ba9762833b8bccdccaf9f570c062d76f402643ec0e2f36fed5",
+      "outline_sha256": "sha256:0ac1f678ac3a45cfe03b4952f1652874c8d1668c54ff16e0a29d33ef43e688e9",
+      "chapter_sha256": "84173a08d0bb3c4b98154c5703a5839c2e3f563746e47a3f61048ec307e1b088",
+      "candidate_status": "awaiting_author_acceptance",
+      "acceptance": {
+        "chapter_index": 1,
+        "scene_id": "scene_01_01",
+        "accepted": true,
+        "replayed": false,
+        "revision": 1,
+        "content_hash": "sha256:98f77ceaa5c869c113f2f904fa5bd130b09ca69ad009f97fbd56533153ad2346",
+        "health": "valid",
+        "freshness": "fresh"
+      },
+      "artifact_status": {
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:98f77ceaa5c869c113f2f904fa5bd130b09ca69ad009f97fbd56533153ad2346"
+      }
+    },
+    {
+      "scene_id": "scene_01_02",
+      "passage_sha256": "c2860f2f676541ff6a9909285c1e2d841e3e5dc1ad18a68c7f93aa7cf13aa12f",
+      "outline_sha256": "sha256:0ac1f678ac3a45cfe03b4952f1652874c8d1668c54ff16e0a29d33ef43e688e9",
+      "chapter_sha256": "84173a08d0bb3c4b98154c5703a5839c2e3f563746e47a3f61048ec307e1b088",
+      "candidate_status": "awaiting_author_acceptance",
+      "acceptance": {
+        "chapter_index": 1,
+        "scene_id": "scene_01_02",
+        "accepted": true,
+        "replayed": false,
+        "revision": 1,
+        "content_hash": "sha256:57cf8f47d80d8e008df70a8f0c5b775ea6e9ab0f95beab23fc22fb93057f9b76",
+        "health": "valid",
+        "freshness": "fresh"
+      },
+      "artifact_status": {
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:57cf8f47d80d8e008df70a8f0c5b775ea6e9ab0f95beab23fc22fb93057f9b76"
+      }
+    }
+  ],
+  "evidence_hash_sources": {
+    "outline_sha256": "projected_state.outline_sha256",
+    "chapter_sha256": "projected_state.chapter_sha256"
+  }
+}

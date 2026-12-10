@@ -1,0 +1,60 @@
+{
+  "operation": "Studio Series owner read-only accepted Book source import",
+  "book_project": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella",
+  "series_project": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\series-project",
+  "book_project_file_count_before": 409,
+  "book_project_file_count_after": 409,
+  "book_project_unchanged": true,
+  "identity_candidate": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\series-project\\.auteur\\series\\identity-candidates\\book-11-series-r1-direction-r4.yaml",
+  "result": {
+    "source": {
+      "book_number": 11,
+      "book_id": "book_01",
+      "revision": 2,
+      "expression_id": "book_01:accepted_v002",
+      "acceptance_id": "book_acceptance_5901e87d32133f033e89ab13f17df6ac",
+      "content_hash": "sha256:6b817834c73b7751cf631d8185a49a4f78ebfb9d48701d7390a4902d0039f1cf",
+      "source_receipt_id": "book-expression-source-ec9c9c757dfbebe17da682e73548731d"
+    },
+    "receipt": {
+      "schema_version": 1,
+      "authority": "reference_noncanonical",
+      "receipt_id": "book-expression-source-ec9c9c757dfbebe17da682e73548731d",
+      "source": {
+        "book_number": 11,
+        "book_id": "book_01",
+        "revision": 2,
+        "expression_id": "book_01:accepted_v002",
+        "acceptance_id": "book_acceptance_5901e87d32133f033e89ab13f17df6ac",
+        "content_hash": "sha256:6b817834c73b7751cf631d8185a49a4f78ebfb9d48701d7390a4902d0039f1cf",
+        "source_receipt_id": null
+      },
+      "identity_candidate_filename": "book-11-series-r1-direction-r4.yaml",
+      "identity_candidate_sha256": "sha256:ad8474634a41f7e32c4995c16200ee94622e5f8a92dc7ff885861c6535192233",
+      "accepted_identity_sha256": "sha256:ad8474634a41f7e32c4995c16200ee94622e5f8a92dc7ff885861c6535192233",
+      "book_direction_source": {
+        "artifact_id": "book-11-direction",
+        "artifact_type": "book_direction",
+        "revision": 4,
+        "content_hash": "sha256:debe30fb380d7ec2168dd85f88f4bc0aeb8c9b5e8c3c3e4d562d2abb581c2878"
+      },
+      "series_direction_source": {
+        "artifact_id": "series-direction",
+        "artifact_type": "series_direction",
+        "revision": 1,
+        "content_hash": "sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483"
+      }
+    }
+  },
+  "current_source": {
+    "book_number": 11,
+    "book_id": "book_01",
+    "revision": 2,
+    "expression_id": "book_01:accepted_v002",
+    "acceptance_id": "book_acceptance_5901e87d32133f033e89ab13f17df6ac",
+    "content_hash": "sha256:6b817834c73b7751cf631d8185a49a4f78ebfb9d48701d7390a4902d0039f1cf",
+    "source_receipt_id": "book-expression-source-ec9c9c757dfbebe17da682e73548731d"
+  },
+  "accepted_series_direction_revision": 1,
+  "accepted_book_direction_revision": 4
+}
