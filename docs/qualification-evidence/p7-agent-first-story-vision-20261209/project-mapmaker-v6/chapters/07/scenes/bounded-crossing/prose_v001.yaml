@@ -1,0 +1,39 @@
+candidate_id: bounded-crossing:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: bounded-crossing
+  revision: 1
+  content_hash: sha256:b7facccc4051c4ea4c3abee69da6a5062dc8db6c89a0b45828db472a5f9073de
+  path: chapters\07\scenes\bounded-crossing.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: active-agent-local
+  model: local-session
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:558bed5f82ea947a31c1304881979de9e85a6d502002f1a7c97268ce15dfb474
+generated_at: '2026-12-10T17:28:27.000433+00:00'
+accepted_at: '2026-12-10T17:28:28.179326+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

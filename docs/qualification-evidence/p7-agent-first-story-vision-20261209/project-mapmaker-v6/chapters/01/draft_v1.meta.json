@@ -1,0 +1,14 @@
+{
+  "chapter_index": 1,
+  "draft_version": 1,
+  "status": "working",
+  "candidate_sha256": "6b8546e6b839eeccc9f44654a9c6f0d762a7b695c7ab260a5ec16623bcf59307",
+  "generation_request_id": "chapter-01-v6-prepare-chapter-1-draft:e9706f86e7a9ab9a",
+  "generation_request_sha256": "e9706f86e7a9ab9a95b4b73349f78b1199f46068016d9b9b1c3c57a89453a482",
+  "generation_response_sha256": "1768d9436429db38a68985e7b5737012728d839a0b6218cb35e610c3fec89ae4",
+  "generation_source_fingerprint": "e4ad51a071c0446f3bd86464fc8f15347ec958c015782e69344d4e1ed628f6b5",
+  "upstream_fingerprint": "c02d50b73f25111d942ef10bf56b9f0a59f474e7740a939c7b3dd48d7f3d57d7",
+  "generation_backend": "host-agent",
+  "generation_runtime": "active-agent-local",
+  "generation_model": "local-session"
+}

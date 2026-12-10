@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "v6-revise-chapter-7-length-and-scenes",
+  "chapter_index": 7,
+  "candidate_id": "chapter-07-v6-revise-chapter-7-length-and-scenes",
+  "source_fingerprint": "094e288c81160e4b5bcf7293c51c1b4c60dcb4af4c3508255511362f3c7a2d1c",
+  "request_id": "chapter-07-v6-revise-chapter-7-length-and-scenes:6154590c4d51ed2f",
+  "request_sha256": "6154590c4d51ed2fe6e9402629d98e14ffbdb7ac32a7ab8f2d45f7452c53dd0e",
+  "artistic_goal": "Expand the accepted two-scene Chapter plan into the target length, show the explicit scene boundary between the board decision and the bounded crossing, preserve the source limits and unresolved author-stated unknowns, and remove any claim about the tide direction.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "14dec1710e3fe564e9a0666c7a5b2271e794436222386b050e17875710d4b1a3",
+  "response_sha256": "cc56515c8811fc464b1000740775964c1af03de5559ff7cf2807d44d58bf64f1",
+  "response_file": "v6-revise-chapter-7-length-and-scenes.response.json",
+  "provider": "host-agent/local-agent/gpt-6.2",
+  "elapsed_seconds": null
+}

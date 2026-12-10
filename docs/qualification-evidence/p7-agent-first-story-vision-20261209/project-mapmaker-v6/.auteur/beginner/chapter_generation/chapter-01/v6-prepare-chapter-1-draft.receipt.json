@@ -1,0 +1,196 @@
+{
+  "status": "complete",
+  "command_id": "v6-prepare-chapter-1-draft",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-v6-prepare-chapter-1-draft",
+  "source_fingerprint": "e4ad51a071c0446f3bd86464fc8f15347ec958c015782e69344d4e1ed628f6b5",
+  "request_id": "chapter-01-v6-prepare-chapter-1-draft:e9706f86e7a9ab9a",
+  "request_sha256": "e9706f86e7a9ab9a95b4b73349f78b1199f46068016d9b9b1c3c57a89453a482",
+  "planning_source": {
+    "kind": "beginner_accepted_continuation",
+    "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+    "handoff_source_fingerprint": "fdf91afdca11b59727e5f127924ec3f5b9ac56bbb5c9538be361e99643eafd41",
+    "continuation_fingerprint": "32c3bae1449a887961446819181b226244f33ebe1fe7da3f824c1e0ef66629c4",
+    "accepted_inputs": [
+      "story_identity",
+      "whole_story_structure",
+      "outline",
+      "chapter_plan",
+      "scene_plan"
+    ],
+    "accepted_milestones": [
+      {
+        "milestone_id": "story_direction",
+        "revision": {
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_direction",
+          "revision": 1
+        },
+        "accepted_content": "{\"direction_id\":\"direction:6fbdcde22f1d271c\",\"identity_candidate\":{\"alternatives\":[],\"architecture_preferences\":null,\"author_overrides\":[],\"best_basis\":\"genre_aligned\",\"central_engine\":{\"change\":\"They choose what to share and trust now, without claiming to know what remains outside the record.\",\"conflict\":\"Make a shared choice without turning missing information about the incomplete tide chart into a claim about its cause or either person's motive.\",\"resistance\":\"Some information about the incomplete tide chart remains unestablished.\",\"stakes\":\"Whether trust can support a hopeful choice while some information about the incomplete tide chart remains unknown.\",\"want\":\"Decide what to trust and share about the incomplete tide chart.\"},\"characters\":[],\"confidence\":null,\"core_answer\":\"A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. They hide the pattern so neighbors can finish their annual crossing festival. Before the next tide, a sibling asks for the old route to be charted. The mapmaker will compare the marks they can support, but the chart's cause and the sibling's private need remain open. I want wonder, unease around trust, and earned hope in a finite story.\",\"genre_contract_snapshot\":{\"audience_product\":\"Intellectual satisfaction, epistemic certainty, revelation.\",\"common_failure_modes\":[\"The detective spends more time in therapy than investigating clues\",\"The puzzle is resolved by a magic coincidence rather than deduction\"],\"core_truth\":\"The truth exists, can be discovered through logic, and has a cost.\",\"default_engine_biases\":[\"Deductive logic and plot progression are primary; interiority serves clue logic\"],\"display_name\":\"Mystery\",\"forbidden_mismatches\":[\"no logical explanation\",\"unsolvable puzzle\",\"the real mystery is forgiving oneself\",\"random culprit introduced at the last minute without clues\"],\"genre_id\":\"mystery\",\"optional_tropes\":[\"noir detective\",\"locked room puzzle\",\"unreliable witness\"],\"primary_excitement_beats\":[\"the crime or puzzle presented\",\"red herring or false lead\",\"key clue discovered\",\"the detective endangered or high stakes\",\"the final revelation or confrontation\"],\"psychology_budget\":{\"character_texture\":\"encouraged\",\"level\":\"functional\",\"motivation_clarity\":\"required\",\"psychological_depth\":\"optional\",\"reason\":\"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"},\"recommended_subversions\":[\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"],\"required_tropes\":[\"clue logic\",\"clever deduction\",\"suspect pool\"],\"scope_profile\":{\"cast_load\":\"medium\",\"compression_strategies\":[\"Use a compact suspect pool.\",\"Limit clue logic to one central chain.\",\"Avoid parallel timelines unless length expands.\"],\"default_length\":\"novel\",\"expansion_strategies\":[\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"],\"mechanical_load\":\"medium\",\"minimum_viable_length\":\"short_story\",\"narrative_runway\":\"medium\",\"natural_lengths\":[\"short_story\",\"novella\",\"novel\"],\"recommended_complexity\":\"standard\",\"scope_failure_modes\":[\"Too many suspects for the chosen length.\",\"Layered clue logic has no room for fair setup and payoff.\"],\"worldbuilding_load\":\"low\"},\"setup_contract\":{\"baseline_world_establishment\":\"required\",\"compression_strategies\":[\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"],\"emotional_runway\":\"medium\",\"forbidden_shortcuts\":[\"Stating the crime's significance without showing why the community/victim mattered\"],\"minimum_setup_beats\":[\"Establish the detective's context or state of the world\",\"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\",\"Establish the legitimacy of the investigation\"],\"relationship_establishment\":\"optional\"}},\"genre_profile\":null,\"hard_constraints\":[],\"not_this\":[],\"open_questions\":[],\"recommendation_mode\":\"open_ended\",\"rejected_directions\":[],\"story_type\":{\"genre\":\"mystery\",\"length_class\":null,\"medium\":\"novel\",\"mode\":\"other\",\"subgenres\":[],\"target_audience\":\"adult\"},\"target_experience\":{\"avoid\":[],\"avoided_experiences\":[],\"emotional_trajectory\":null,\"genre_emotion_stack\":null,\"pov_experience_contracts\":null,\"primary\":\"wonder\",\"primary_emotional_promise\":\"wonder\",\"progression\":\"rising\",\"secondary\":[],\"secondary_palette\":[]},\"title\":\"A choice about what to share\",\"why_this_is_best\":null},\"source_analysis_id\":\"analysis:fallback:e803c48b296e4388\"}",
+        "fingerprint": "17cd03c10d50f051552f06d7183cd3a6f345eab7ae17d1a9873313031cfa86b3",
+        "selected_option": "direction:6fbdcde22f1d271c"
+      },
+      {
+        "milestone_id": "story_identity",
+        "revision": {
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_identity",
+          "revision": 1
+        },
+        "accepted_content": "{\"source\":\"selected_discovery_candidate\"}",
+        "fingerprint": "517fedcea69d1fd1b73aa66c77e9730b2530d06425b0531312e05ca1e19c9531",
+        "selected_option": null
+      },
+      {
+        "milestone_id": "whole_story_structure",
+        "revision": {
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:whole_story_structure",
+          "revision": 1
+        },
+        "accepted_content": "{\"structure.clue-distribution\":\"Even clue distribution\",\"structure.final-revelation\":\"Solution is one of several reasonable readings\",\"structure.investigation-disruption\":\"Steady rhythm of discovery\"}",
+        "fingerprint": "6fe1307e7c6aff427377801383509c6c591bbd5411a1c647622847cb1920823c",
+        "selected_option": null
+      },
+      {
+        "milestone_id": "story_identity",
+        "revision": {
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_identity",
+          "revision": 2
+        },
+        "accepted_content": "{\"source\":\"selected_discovery_candidate\"}",
+        "fingerprint": "cd21dacc2509b9563a3e35c648004483f910ae153048c7b39089e47067a02c8b",
+        "selected_option": null
+      }
+    ],
+    "source_cartographer_outline": {
+      "scope": "chapter",
+      "chapter_index": 1,
+      "chapter_summary": "The mapmaker separates dated marks from blank stretches while the sibling asks for the old route before the next tide.",
+      "scenes": [
+        {
+          "scene_id": "chart-room",
+          "pov_character": "Mapmaker",
+          "location": "coastal chart room or crossing festival setting",
+          "summary": "In the chart room, the mapmaker compares dated tide marks with the old route and labels only the points directly supported by the record.",
+          "key_events": [
+            "Compare the old route against dated marks",
+            "Keep unexplained blank stretches unlabelled"
+          ],
+          "character_state_changes": [],
+          "arc_advancements": [],
+          "estimated_tension": 3,
+          "emotional_tone": "wonder under growing uncertainty"
+        },
+        {
+          "scene_id": "festival-table",
+          "pov_character": "Mapmaker",
+          "location": "coastal chart room or crossing festival setting",
+          "summary": "The sibling asks for the old route before the next tide; the mapmaker offers a copy that distinguishes observed marks from unknown stretches.",
+          "key_events": [
+            "Receive the sibling?s request",
+            "Offer a bounded copy without claiming why the chart is incomplete"
+          ],
+          "character_state_changes": [],
+          "arc_advancements": [],
+          "estimated_tension": 3,
+          "emotional_tone": "wonder under growing uncertainty"
+        }
+      ],
+      "arc_pushes": [
+        "The main thread moves from private checking toward a bounded shared choice without claiming the unknown cause or motive."
+      ],
+      "contract_compliance": [
+        {
+          "rule": "Preserve the author-stated unknowns",
+          "how_honored": "The chart?s cause and the sibling?s private need remain unresolved."
+        },
+        {
+          "rule": "Use only evidence-supported route information",
+          "how_honored": "The mapmaker labels supported marks and leaves unsupported stretches open."
+        }
+      ],
+      "expected_elements_touched": [],
+      "forbidden_tropes_avoided": [],
+      "estimated_chapter_tension": 3,
+      "thematic_reinforcement": "The chapter distinguishes what the record can support from what remains open; it supplies no cause for the chart gaps or private motive for the sibling.",
+      "conflict_report": null,
+      "index": 1
+    }
+  },
+  "planning_outline": {
+    "scope": "chapter",
+    "chapter_index": 1,
+    "chapter_summary": "The mapmaker separates dated marks from blank stretches while the sibling asks for the old route before the next tide.",
+    "scenes": [
+      {
+        "scene_id": "chart-room",
+        "pov_character": "Mapmaker",
+        "location": "coastal chart room or crossing festival setting",
+        "summary": "In the chart room, the mapmaker compares dated tide marks with the old route and labels only the points directly supported by the record.",
+        "key_events": [
+          "Compare the old route against dated marks",
+          "Keep unexplained blank stretches unlabelled"
+        ],
+        "character_state_changes": [],
+        "arc_advancements": [],
+        "estimated_tension": 3,
+        "emotional_tone": "wonder under growing uncertainty",
+        "entry_state": "Continue from the accepted Chapter context without adding unrecorded state.",
+        "immediate_goal": "Compare the old route against dated marks",
+        "conflict": "In the chart room, the mapmaker compares dated tide marks with the old route and labels only the points directly supported by the record.",
+        "continuity_constraints": [
+          "Preserve accepted Story Identity and Structure commitments.",
+          "Clue distribution: Even clue distribution",
+          "Final revelation: Solution is one of several reasonable readings",
+          "Investigation disruption: Steady rhythm of discovery"
+        ]
+      },
+      {
+        "scene_id": "festival-table",
+        "pov_character": "Mapmaker",
+        "location": "coastal chart room or crossing festival setting",
+        "summary": "The sibling asks for the old route before the next tide; the mapmaker offers a copy that distinguishes observed marks from unknown stretches.",
+        "key_events": [
+          "Receive the sibling?s request",
+          "Offer a bounded copy without claiming why the chart is incomplete"
+        ],
+        "character_state_changes": [],
+        "arc_advancements": [],
+        "estimated_tension": 3,
+        "emotional_tone": "wonder under growing uncertainty",
+        "entry_state": "Continue from the accepted Chapter context without adding unrecorded state.",
+        "immediate_goal": "Receive the sibling?s request",
+        "conflict": "The sibling asks for the old route before the next tide; the mapmaker offers a copy that distinguishes observed marks from unknown stretches.",
+        "continuity_constraints": [
+          "Preserve accepted Story Identity and Structure commitments.",
+          "Clue distribution: Even clue distribution",
+          "Final revelation: Solution is one of several reasonable readings",
+          "Investigation disruption: Steady rhythm of discovery"
+        ]
+      }
+    ],
+    "arc_pushes": [
+      "The main thread moves from private checking toward a bounded shared choice without claiming the unknown cause or motive."
+    ],
+    "contract_compliance": [
+      {
+        "rule": "Preserve the author-stated unknowns",
+        "how_honored": "The chart?s cause and the sibling?s private need remain unresolved."
+      },
+      {
+        "rule": "Use only evidence-supported route information",
+        "how_honored": "The mapmaker labels supported marks and leaves unsupported stretches open."
+      }
+    ],
+    "expected_elements_touched": [],
+    "forbidden_tropes_avoided": [],
+    "estimated_chapter_tension": 3,
+    "thematic_reinforcement": "The chapter distinguishes what the record can support from what remains open; it supplies no cause for the chart gaps or private motive for the sibling.",
+    "conflict_report": null,
+    "index": 1
+  },
+  "draft_version": 1,
+  "candidate_sha256": "6b8546e6b839eeccc9f44654a9c6f0d762a7b695c7ab260a5ec16623bcf59307",
+  "response_sha256": "1768d9436429db38a68985e7b5737012728d839a0b6218cb35e610c3fec89ae4",
+  "response_file": "v6-prepare-chapter-1-draft.response.json",
+  "provider": "host-agent/active-agent-local/local-session",
+  "elapsed_seconds": null
+}

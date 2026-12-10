@@ -18,6 +18,7 @@
 
   var state = {
     workspaceId: null,
+    studioCanvasId: null,
     sessionVersion: 0,
     currentCardId: null,
     commandCounter: 0,
@@ -99,6 +100,7 @@
     $("app-shell").hidden = true;
     $("nav-toggle").hidden = true;
     $("home-button").hidden = true;
+    $("studio-button").hidden = true;
     $("workspace-meta").textContent = "";
     state.currentProjection = null;
     state.activeLensId = null;
@@ -122,13 +124,30 @@
     $("app-shell").hidden = false;
     $("nav-toggle").hidden = false;
     $("home-button").hidden = false;
+    updateStudioButton();
   }
 
-  function updateWorkspaceUrl(workspaceId) {
+  function updateStudioButton() {
+    var studioButton = $("studio-button");
+    if (!state.workspaceId) {
+      studioButton.hidden = true;
+      return;
+    }
+    var canvasId = state.studioCanvasId || state.workspaceId;
+    studioButton.href = "/studio.html?canvas=" + encodeURIComponent(canvasId) +
+      "&workspace=" + encodeURIComponent(state.workspaceId);
+    studioButton.hidden = false;
+  }
+
+  function updateWorkspaceUrl(workspaceId, studioCanvasId) {
     var url = new URL(window.location.href);
+    url.searchParams.delete("studio_canvas");
     if (workspaceId) {
       url.searchParams.set("workspace", workspaceId);
       url.searchParams.delete("quick_draft");
+      if (studioCanvasId && studioCanvasId !== workspaceId) {
+        url.searchParams.set("studio_canvas", studioCanvasId);
+      }
     } else {
       url.searchParams.delete("workspace");
     }
@@ -143,8 +162,13 @@
     window.history.pushState({}, "", url.pathname + url.search);
   }
 
-  function openWorkspace(workspaceId, updateUrl) {
+  function openWorkspace(workspaceId, updateUrl, sourceCanvasId) {
     if (!workspaceId) return;
+    if (sourceCanvasId) {
+      state.studioCanvasId = sourceCanvasId;
+    } else if (state.studioCanvasId && state.studioCanvasId !== workspaceId) {
+      state.studioCanvasId = null;
+    }
     state.workspaceId = workspaceId;
     state.chapterAgentHandoff = null;
     state.sceneRealization = null;
@@ -153,7 +177,7 @@
     state.structureCustomize = false;
     state.continuationCustomize = false;
     $("workspace-id").value = workspaceId;
-    if (updateUrl !== false) updateWorkspaceUrl(workspaceId);
+    if (updateUrl !== false) updateWorkspaceUrl(workspaceId, state.studioCanvasId);
     return loadProjection();
   }
 
@@ -545,6 +569,10 @@
       command_id: nextCommandId("create"),
       premise: premise
     };
+    if (state.studioCanvasId) {
+      payload.workspace_id = state.studioCanvasId;
+      payload.project_id = state.studioCanvasId;
+    }
     Object.keys(extra || {}).forEach(function (key) {
       payload[key] = extra[key];
     });
@@ -1841,9 +1869,13 @@
 
   function renderWorkingComposition(projection) {
     var body = $("composition-body");
+    var bookLengthPanel = $("book-length-panel");
+    var bookLengthBody = $("book-length-body");
     var orientation = projection.story_orientation;
     if (!orientation) {
       body.innerHTML = '<p class="muted">No story interpretation is available.</p>';
+      bookLengthPanel.hidden = true;
+      bookLengthBody.innerHTML = "";
       return;
     }
     var components = [];
@@ -1880,6 +1912,47 @@
       '</select></label><label>Label <input id="new-component-label"></label>' +
       '<button id="add-architecture-component">Add missing component</button></div>');
     var composition = projection.working_composition;
+    bookLengthPanel.hidden = !composition;
+    if (composition) {
+      var bookLengthOptions = [
+        { value: "short_story", label: "Short story (about 1 chapter / 5,000 words)" },
+        { value: "novella", label: "Novella (about 8 chapters / 35,000 words)" },
+        { value: "novel", label: "Novel (about 25 chapters / 90,000 words)" },
+        { value: "epic_novel", label: "Epic novel (about 45 chapters / 150,000 words)" },
+      ];
+      var currentBookLength = (composition.dimensions || []).find(function (dimension) {
+        return dimension.category === "BOOK_LENGTH" &&
+          dimension.status !== "SUPERSEDED" && dimension.status !== "REJECTED";
+      });
+      var currentBookLengthValue = currentBookLength
+        ? String(currentBookLength.label || "").trim().toLowerCase().replace(/[ -]+/g, "_")
+        : "";
+      var lengthSelectOptions = '<option value="" disabled' +
+        (bookLengthOptions.some(function (option) { return option.value === currentBookLengthValue; }) ? "" : " selected") +
+        '>Choose a single-Book length</option>';
+      bookLengthOptions.forEach(function (option) {
+        lengthSelectOptions += '<option value="' + option.value + '"' +
+          (option.value === currentBookLengthValue ? " selected" : "") + ">" + option.label + "</option>";
+      });
+      var identityAccepted = (projection.canonical_refs || []).some(function (reference) {
+        return reference.milestone_id === "story_identity";
+      });
+      var identityRevisionActive = projection.revision && projection.revision.active_revision_id;
+      var canSetBookLength = !identityAccepted || Boolean(identityRevisionActive);
+      var revisionAction = canSetBookLength ? "" :
+        '<button id="open-book-length-revision" type="button">Open a Story Identity revision</button>';
+      bookLengthBody.innerHTML = '<div class="book-length-control">' +
+        '<p class="hint">Optional author decision. Chapter and word counts are planning estimates, not fixed requirements. ' +
+        'This updates a working Identity proposal; Story Identity review and acceptance make it canonical.</p>' +
+        '<label for="book-length-choice">Single-Book length</label>' +
+        '<select id="book-length-choice">' + lengthSelectOptions + '</select>' +
+        '<button id="set-book-length-choice" type="button"' + (canSetBookLength ? "" : " disabled") +
+        '>Set Book length</button>' +
+        (canSetBookLength ? "" : '<p class="hint">Open a Story Identity revision before changing the accepted Book length.</p>' + revisionAction) +
+        '</div>';
+    } else {
+      bookLengthBody.innerHTML = "";
+    }
     if (composition && composition.mapping_records && composition.mapping_records.length) {
       parts.push(detailsRow("Advanced mapping details", "<ul>" + composition.mapping_records.map(function (mapping) {
         return "<li>" + escapeHtml(mapping.rationale) + " · " +
@@ -1933,6 +2006,23 @@
         rationale: "Author added a missing story component.",
       }, "Add missing component");
     });
+    var bookLengthButton = bookLengthBody.querySelector("#set-book-length-choice");
+    if (bookLengthButton) bookLengthButton.addEventListener("click", function () {
+      var selectedLength = $("book-length-choice").value;
+      if (!selectedLength) return;
+      sendAction("add-dimension", {
+        category: "BOOK_LENGTH",
+        label: selectedLength,
+        rationale: "The author explicitly selected this finite Book length in Studio.",
+      }, "Set Book length");
+    });
+    var openBookLengthRevisionButton = bookLengthBody.querySelector("#open-book-length-revision");
+    if (openBookLengthRevisionButton) openBookLengthRevisionButton.addEventListener("click", function () {
+      sendAction("open-revision", {
+        stage: "story_identity",
+        revision_id: nextCommandId("identity-revision"),
+      }, "Opening Story Identity revision");
+    });
   }
 
   function renderContinuation(projection) {
@@ -1959,7 +2049,8 @@
         '<section class="phase-transition chapter-launch" role="status" aria-label="Prepare the Blueprint">' +
         '<p class="phase-transition-kicker">One setup step remains</p>' +
         '<h3>Create the working Blueprint</h3>' +
-        '<p>Auteur will derive this Blueprint from the accepted Story Identity. This keeps the accepted Identity and Structure unchanged.</p>' +
+        '<p>Auteur will derive this Blueprint from the accepted Story Identity. This keeps the accepted Identity and Structure unchanged. ' +
+        'If no Book length was explicitly accepted, any seeded length is only a planning default. Set and accept a Book length in Story interpretation first if it should reflect author intent.</p>' +
         '<button type="button" class="continue-button primary-next-action" data-continuation-action="seed-blueprint">' +
         escapeHtml(stepByStepLabels["seed-blueprint"]) + " â†’</button>" +
         "</section>";
@@ -1982,6 +2073,14 @@
         escapeHtml(continuation.stale_reason || "The story changed; review the Chapter 1 plan before drafting.") +
         "</p>"
       );
+      if (available.indexOf("propose-outline") >= 0) {
+        html.push(
+          '<section class="phase-transition" aria-label="Refresh stale outline proposal">' +
+          '<p>The accepted Story Identity or Structure changed. Prepare a fresh working outline before continuing.</p>' +
+          '<button type="button" data-stale-outline-refresh>Prepare a fresh outline proposal</button>' +
+          '</section>'
+        );
+      }
     }
 
     var planningReady = continuation && continuation.draft_handoff &&
@@ -2124,6 +2223,12 @@
 
     body.innerHTML = html.join("");
 
+    var refreshOutlineButton = body.querySelector("[data-stale-outline-refresh]");
+    if (refreshOutlineButton) refreshOutlineButton.addEventListener("click", function () {
+      state.continuationCustomize = true;
+      sendAction("propose-outline", {}, refreshOutlineButton.textContent.trim());
+    });
+
     var planButton = body.querySelector('[data-chapter-launch="prepare"]');
     if (planButton) planButton.addEventListener("click", prepareChapterLaunch);
     var draftButton = body.querySelector('[data-chapter-launch="draft"]');
@@ -2218,6 +2323,10 @@
     );
     $("book-next-story-action").textContent =
       progress.next_story_action || "Continue writing";
+    $("book-review-copy").hidden = !(
+      progress.next_story_action === "Review your Book" &&
+      String(progress.book_expression || "").indexOf("accepted") === 0
+    );
     var openChapter = $("book-open-current-chapter");
     var actionChapter = Number(progress.next_action_chapter);
     if (Number.isInteger(actionChapter) && actionChapter > 0) {
@@ -2262,6 +2371,36 @@
         $("book-progress-summary").textContent =
           "Unable to load whole-book progress: " + error.message;
         return null;
+      });
+  }
+
+  function downloadBookReviewCopy() {
+    var button = $("book-review-copy");
+    var status = $("book-review-copy-status");
+    button.disabled = true;
+    status.textContent = "Preparing the current accepted Book…";
+    return fetch("/api/beginner/book/review-copy", {
+      headers: { Accept: "application/json" },
+    })
+      .then(readJson)
+      .then(function (reviewCopy) {
+        var blob = new Blob([reviewCopy.content], { type: "text/markdown;charset=utf-8" });
+        var url = window.URL.createObjectURL(blob);
+        var link = document.createElement("a");
+        link.href = url;
+        link.download = reviewCopy.filename;
+        link.hidden = true;
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        window.setTimeout(function () { window.URL.revokeObjectURL(url); }, 1000);
+        status.textContent = "Clean accepted Book downloaded for review. No story state changed.";
+      })
+      .catch(function (error) {
+        status.textContent = "Unable to prepare the Book review copy: " + error.message;
+      })
+      .finally(function () {
+        button.disabled = false;
       });
   }
 
@@ -3094,6 +3233,84 @@
     }
   }
 
+  function currentStudioCanvasFromQuery() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      return params.get("studio_canvas");
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function loadStudioCanvasHandoff(canvasId) {
+    if (!/^[a-z0-9][a-z0-9_-]{0,79}$/.test(canvasId || "")) {
+      $("home-status").textContent = "This Story Vision link is invalid. No workspace was created.";
+      return Promise.resolve(null);
+    }
+    return fetch("/api/beginner/workspaces", { headers: { Accept: "application/json" } })
+      .then(readJson)
+      .then(function (payload) {
+        var existing = ((payload && payload.workspaces) || []).find(function (workspace) {
+          return workspace.workspace_id === canvasId;
+        });
+        if (existing) {
+          if (existing.project_id !== canvasId) {
+            throw new Error("A different project already uses this canvas ID. No workspace was opened or changed.");
+          }
+          state.studioCanvasId = canvasId;
+          openWorkspace(canvasId);
+          return null;
+        }
+        var sameProject = ((payload && payload.workspaces) || []).filter(function (workspace) {
+          return workspace.project_id === canvasId;
+        });
+        if (sameProject.length === 1) {
+          openWorkspace(sameProject[0].workspace_id, true, canvasId);
+          return null;
+        }
+        if (sameProject.length > 1) {
+          throw new Error("Several workspaces use this project identity. Choose the intended workspace from Auteur Home.");
+        }
+        return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(canvasId), {
+          headers: { Accept: "application/json" },
+        }).then(readJson);
+      })
+      .then(function (canvas) {
+        if (!canvas) return null;
+        var vision = (canvas.items || []).find(function (item) {
+          return item.id === "story-vision";
+        });
+        if (!vision || !String(vision.content || "").trim()) {
+          throw new Error("This canvas has no saved Story Vision. No workspace was created.");
+        }
+        state.studioCanvasId = canvasId;
+        $("new-story-premise").value = vision.content;
+        $("home-status").textContent =
+          "Your saved Story Vision is ready as a working idea. No project or accepted story decisions have been created yet.";
+        return canvas;
+      })
+      .catch(function (error) {
+        $("home-status").textContent = "Could not open this Story Vision: " + error.message;
+        return null;
+      });
+  }
+
+  function restoreStudioCanvasForWorkspace(workspaceId, canvasId) {
+    if (!workspaceId || !canvasId || canvasId === workspaceId) return Promise.resolve(false);
+    return fetch("/api/beginner/workspaces", { headers: { Accept: "application/json" } })
+      .then(readJson)
+      .then(function (payload) {
+        var matches = ((payload && payload.workspaces) || []).filter(function (workspace) {
+          return workspace.workspace_id === workspaceId && workspace.project_id === canvasId;
+        });
+        if (matches.length !== 1) return false;
+        state.studioCanvasId = canvasId;
+        updateStudioButton();
+        return true;
+      })
+      .catch(function () { return false; });
+  }
+
   function initDrawer() {
     var toggle = $("nav-toggle");
     var nav = $("story-navigator");
@@ -3150,7 +3367,11 @@
     });
     var fromQuery = currentWorkspaceFromQuery();
     var quickDraftFromQuery = currentQuickDraftFromQuery();
+    var studioCanvasFromQuery = currentStudioCanvasFromQuery();
     if (fromQuery) {
+      if (studioCanvasFromQuery && studioCanvasFromQuery !== fromQuery) {
+        restoreStudioCanvasForWorkspace(fromQuery, studioCanvasFromQuery);
+      }
       state.workspaceId = fromQuery;
       $("workspace-id").value = fromQuery;
       loadProjection();
@@ -3164,8 +3385,12 @@
       loadPostDraftReview();
       loadBookProgress();
     } else {
+      state.studioCanvasId = studioCanvasFromQuery;
       showHome();
-      loadRecentStories();
+      var recentStoriesLoad = loadRecentStories();
+      if (studioCanvasFromQuery) {
+        recentStoriesLoad.then(function () { loadStudioCanvasHandoff(studioCanvasFromQuery); });
+      }
       if (quickDraftFromQuery) {
         state.quickDraftSessionId = quickDraftFromQuery;
         loadQuickDraftSession(quickDraftFromQuery);
@@ -3194,6 +3419,7 @@
     $("refresh-stories").addEventListener("click", loadRecentStories);
     $("home-button").addEventListener("click", function () {
       state.workspaceId = null;
+      state.studioCanvasId = null;
       updateWorkspaceUrl(null);
       showHome();
       loadRecentStories();
@@ -3212,11 +3438,21 @@
       var workspace = currentWorkspaceFromQuery();
       var quickDraft = currentQuickDraftFromQuery();
       if (workspace) {
+        var studioCanvas = currentStudioCanvasFromQuery();
+        state.studioCanvasId = null;
         openWorkspace(workspace, false);
+        if (studioCanvas && studioCanvas !== workspace) {
+          restoreStudioCanvasForWorkspace(workspace, studioCanvas);
+        }
       } else {
         state.workspaceId = null;
+        state.studioCanvasId = currentStudioCanvasFromQuery();
         showHome();
-        loadRecentStories();
+        var recentStoriesLoad = loadRecentStories();
+        if (state.studioCanvasId) {
+          var canvasToOpen = state.studioCanvasId;
+          recentStoriesLoad.then(function () { loadStudioCanvasHandoff(canvasToOpen); });
+        }
         if (quickDraft) {
           state.quickDraftSessionId = quickDraft;
           loadQuickDraftSession(quickDraft);
@@ -3279,6 +3515,7 @@
       var chapter = Number($("book-open-current-chapter").dataset.chapter);
       if (Number.isInteger(chapter) && chapter > 0) openChapterReview(chapter);
     });
+    $("book-review-copy").addEventListener("click", downloadBookReviewCopy);
   }
 
   if (document.readyState === "loading") {

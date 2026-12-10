@@ -1,0 +1,14 @@
+{
+  "chapter_index": 5,
+  "draft_version": 3,
+  "status": "working",
+  "candidate_sha256": "cbdaed4506ee0c0dc8d5439a96a780e51d71d05adbc506660bdaeb686c5f3908",
+  "generation_request_id": "chapter-05-v6-correct-chapter-5-scene-boundary:6ec99d6f3194a6bc",
+  "generation_request_sha256": "6ec99d6f3194a6bce39bdf0dddd90e0afb25632e3fa160685e723af634f0c749",
+  "generation_response_sha256": "8fc844b4cdd5e24df2a8cd846f0e3011b748aa992edb614167877f478b72a2e5",
+  "generation_source_fingerprint": "b5e458742da78bc8d5d5bc42011b031c391c4e95832d4bb5333fea826346c155",
+  "upstream_fingerprint": "157b1613d8d5bb50406e3a7a745c21774b76568bb391c13ebc9960e0f5588c6b",
+  "generation_backend": "host-agent",
+  "generation_runtime": "active-agent-local",
+  "generation_model": "local-session"
+}

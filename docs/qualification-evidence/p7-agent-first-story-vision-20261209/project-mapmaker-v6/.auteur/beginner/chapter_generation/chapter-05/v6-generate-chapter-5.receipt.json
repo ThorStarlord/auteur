@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "command_id": "v6-generate-chapter-5",
+  "chapter_index": 5,
+  "candidate_id": "chapter-05-v6-generate-chapter-5",
+  "source_fingerprint": "c6f812f7ac8b4e22da8c3258d8cfb33ee09e0737ace24bae23d2d29caf9c637c",
+  "request_id": "chapter-05-v6-generate-chapter-5:16b1a92028fec21a",
+  "request_sha256": "16b1a92028fec21a890581312637f0a999b373f5539794bad3f97e9402168342",
+  "draft_version": 1,
+  "candidate_sha256": "e166e0543b5a66080f01fbb4eb2911cb3b0d47ee42a21a0faeec8c636223b4d5",
+  "response_sha256": "77e80b3a9c48044813dcd5af691f1c5c792a3c822b1df471ad9d4960c106649a",
+  "response_file": "v6-generate-chapter-5.response.json",
+  "provider": "host-agent/active-agent-local/local-session",
+  "elapsed_seconds": null
+}

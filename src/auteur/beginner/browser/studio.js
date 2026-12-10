@@ -4377,6 +4377,19 @@
   });
   $("layer-view").value = state.view;
   render();
-  $("evidence-workspace").value = new URLSearchParams(window.location.search).get("workspace") || "";
+  var workspaceId = new URLSearchParams(window.location.search).get("workspace") || "";
+  $("evidence-workspace").value = workspaceId;
+  if (workspaceId) {
+    var returnLink = $("studio-workspace-return");
+    returnLink.href = "/index.html?workspace=" + encodeURIComponent(workspaceId);
+    returnLink.textContent = "Return to this Auteur workspace";
+  } else {
+    var canvasId = new URLSearchParams(window.location.search).get("canvas") || "";
+    if (canvasId) {
+      var visionLink = $("studio-workspace-return");
+      visionLink.href = "/index.html?studio_canvas=" + encodeURIComponent(canvasId);
+      visionLink.textContent = "Continue this Story Vision in Auteur";
+    }
+  }
   openRemote();
 }());

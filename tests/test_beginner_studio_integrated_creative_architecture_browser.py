@@ -1,13 +1,20 @@
 """Served Studio integration: the authored composition remains readable and source-bound."""
 from copy import deepcopy
+import json
 
+import pytest
 from playwright.sync_api import expect
 
 from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.beginner.studio_architecture import complete_architecture, prepare_architecture
 from test_beginner_studio_architecture import response, working_store
-from test_beginner_studio_architecture_to_realization_browser import browser  # noqa: F401
+from test_beginner_studio_architecture_to_realization_browser import browser as _browser_source_fixture  # noqa: F401
 from test_beginner_studio_integrated_creative_architecture import CASES
+
+
+@pytest.fixture(name="browser")
+def _browser_alias(request):
+    return request.getfixturevalue("_browser_source_fixture")
 
 
 def test_full_architecture_and_pending_revision_are_separate(tmp_path, browser):
@@ -96,6 +103,246 @@ def test_composition_handoff_stages_exact_source_without_sending(tmp_path, brows
         assert len(posts) == 1
         from auteur.beginner.studio_architecture import project_architecture
         assert project_architecture(store)["candidate_request_sha256"] == prior_sha
+    finally:
+        page.close()
+        server.stop()
+        thread.join(timeout=5)
+
+
+def test_workspace_and_studio_keep_the_same_project_context(tmp_path, browser):
+    case = next(row for row in CASES if row["id"] == "last-message")
+    working_store(tmp_path, case["vision"])
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        base_url = f"http://127.0.0.1:{server.port}"
+        created = page.request.post(
+            f"{base_url}/api/beginner/workspaces",
+            data=json.dumps({
+                "command_id": "shared-project-workspace",
+                "project_id": "shared-project",
+                "workspace_id": "shared-workspace",
+                "premise": "A mapmaker and her sibling decide what to share about an incomplete chart.",
+                "guidance_genre": "mystery",
+            }),
+            headers={"Content-Type": "application/json"},
+        )
+        assert created.status == 201
+        page.goto(f"{base_url}/index.html?workspace=shared-workspace")
+        expect(page.locator("#workspace-meta")).to_contain_text("shared-workspace")
+        studio_link = page.get_by_role("link", name="Open in Living Story Studio")
+        expect(studio_link).to_be_visible()
+        expect(studio_link).to_have_attribute(
+            "href", "/studio.html?canvas=shared-workspace&workspace=shared-workspace"
+        )
+        studio_link.click()
+        expect(page).to_have_url(
+            f"{base_url}/studio.html?canvas=shared-workspace&workspace=shared-workspace"
+        )
+        link = page.locator("#studio-workspace-return")
+        expect(page.locator("#evidence-workspace")).to_have_value("shared-workspace")
+        page.get_by_text("More tools", exact=True).click()
+        page.locator("#show-evidence").click()
+        expect(page.locator("#status")).to_contain_text("Read-only story evidence loaded")
+        expect(link).to_have_text("Return to this Auteur workspace")
+        expect(link).to_have_attribute("href", "/index.html?workspace=shared-workspace")
+        link.click()
+        expect(page).to_have_url(f"{base_url}/index.html?workspace=shared-workspace")
+        expect(page.locator("#workspace-meta")).to_contain_text("shared-workspace")
+        assert not errors
+    finally:
+        page.close()
+        server.stop()
+        thread.join(timeout=5)
+
+
+def test_story_vision_handoff_starts_the_same_working_project(tmp_path, browser):
+    case = next(row for row in CASES if row["id"] == "last-message")
+    store = working_store(tmp_path, case["vision"])
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        base_url = f"http://127.0.0.1:{server.port}"
+        page.goto(f"{base_url}/studio.html?canvas={store.canvas_id}")
+        continue_link = page.locator("#studio-workspace-return")
+        expect(continue_link).to_have_attribute(
+            "href", f"/index.html?studio_canvas={store.canvas_id}"
+        )
+        continue_link.click()
+        expect(page).to_have_url(
+            f"{base_url}/index.html?studio_canvas={store.canvas_id}"
+        )
+        expect(page.locator("#new-story-premise")).to_have_value(case["vision"])
+        expect(page.locator("#home-status")).to_contain_text(
+            "Your saved Story Vision is ready as a working idea"
+        )
+        assert page.request.get(f"{base_url}/api/beginner/workspaces").json()["workspaces"] == []
+
+        page.locator("#new-story-form button[type='submit']").click()
+        expect(page.locator("#workspace-meta")).to_contain_text(store.canvas_id)
+        studio_link = page.locator("#studio-button")
+        expect(studio_link).to_have_attribute(
+            "href", f"/studio.html?canvas={store.canvas_id}&workspace={store.canvas_id}"
+        )
+        workspaces = page.request.get(f"{base_url}/api/beginner/workspaces").json()["workspaces"]
+        assert len(workspaces) == 1
+        assert workspaces[0]["workspace_id"] == store.canvas_id
+        assert workspaces[0]["project_id"] == store.canvas_id
+        assert workspaces[0]["accepted_milestones"] == []
+
+        studio_link.click()
+        expect(page).to_have_url(
+            f"{base_url}/studio.html?canvas={store.canvas_id}&workspace={store.canvas_id}"
+        )
+        expect(page.locator("#vision-text")).to_have_value(case["vision"])
+        page.get_by_text("More tools", exact=True).click()
+        page.locator("#show-evidence").click()
+        expect(page.locator("#status")).to_contain_text("Read-only story evidence loaded")
+        return_link = page.locator("#studio-workspace-return")
+        expect(return_link).to_have_attribute(
+            "href", f"/index.html?workspace={store.canvas_id}"
+        )
+        return_link.click()
+        expect(page).to_have_url(f"{base_url}/index.html?workspace={store.canvas_id}")
+        expect(page.locator("#workspace-meta")).to_contain_text(store.canvas_id)
+        assert not errors
+    finally:
+        page.close()
+        server.stop()
+        thread.join(timeout=5)
+
+
+def test_story_vision_handoff_preserves_existing_project_identity(tmp_path, browser):
+    case = next(row for row in CASES if row["id"] == "last-message")
+    working_store(tmp_path, case["vision"])
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    try:
+        base_url = f"http://127.0.0.1:{server.port}"
+        created = page.request.post(
+            f"{base_url}/api/beginner/workspaces",
+            data=json.dumps({
+                "command_id": "existing-other-project",
+                "project_id": "some-other-project",
+                "workspace_id": "story-one",
+                "premise": "An existing author's project.",
+            }),
+            headers={"Content-Type": "application/json"},
+        )
+        assert created.status == 201
+        page.goto(f"{base_url}/index.html?studio_canvas=story-one")
+        expect(page).to_have_url(f"{base_url}/index.html?studio_canvas=story-one")
+        expect(page.locator("#home-status")).to_contain_text(
+            "A different project already uses this canvas ID"
+        )
+        expect(page.locator("#new-story-premise")).to_have_value("")
+        workspaces = page.request.get(f"{base_url}/api/beginner/workspaces").json()["workspaces"]
+        assert len(workspaces) == 1
+        assert workspaces[0]["project_id"] == "some-other-project"
+    finally:
+        page.close()
+        server.stop()
+        thread.join(timeout=5)
+
+
+def test_story_vision_handoff_resumes_unique_workspace_for_its_project(tmp_path, browser):
+    case = next(row for row in CASES if row["id"] == "last-message")
+    working_store(tmp_path, case["vision"])
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    try:
+        base_url = f"http://127.0.0.1:{server.port}"
+        created = page.request.post(
+            f"{base_url}/api/beginner/workspaces",
+            data=json.dumps({
+                "command_id": "existing-workspace-for-canvas-project",
+                "project_id": "story-one",
+                "workspace_id": "existing-workspace",
+                "premise": "A mapmaker compares the marks she can support.",
+            }),
+            headers={"Content-Type": "application/json"},
+        )
+        assert created.status == 201
+        page.goto(f"{base_url}/index.html?studio_canvas=story-one")
+        expect(page).to_have_url(
+            f"{base_url}/index.html?workspace=existing-workspace&studio_canvas=story-one"
+        )
+        expect(page.locator("#workspace-meta")).to_contain_text("existing-workspace")
+        page.reload()
+        expect(page).to_have_url(
+            f"{base_url}/index.html?workspace=existing-workspace&studio_canvas=story-one"
+        )
+        expect(page.locator("#workspace-meta")).to_contain_text("existing-workspace")
+        expect(page.locator("#studio-button")).to_have_attribute(
+            "href", "/studio.html?canvas=story-one&workspace=existing-workspace"
+        )
+        workspaces = page.request.get(f"{base_url}/api/beginner/workspaces").json()["workspaces"]
+        assert len(workspaces) == 1
+        assert workspaces[0]["workspace_id"] == "existing-workspace"
+        assert workspaces[0]["project_id"] == "story-one"
+    finally:
+        page.close()
+        server.stop()
+        thread.join(timeout=5)
+
+
+def test_story_vision_handoff_refuses_ambiguous_project_workspaces(tmp_path, browser):
+    case = next(row for row in CASES if row["id"] == "last-message")
+    working_store(tmp_path, case["vision"])
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    try:
+        base_url = f"http://127.0.0.1:{server.port}"
+        for workspace_id in ("first-workspace", "second-workspace"):
+            created = page.request.post(
+                f"{base_url}/api/beginner/workspaces",
+                data=json.dumps({
+                    "command_id": "create-" + workspace_id,
+                    "project_id": "story-one",
+                    "workspace_id": workspace_id,
+                    "premise": "A mapmaker compares the marks she can support.",
+                }),
+                headers={"Content-Type": "application/json"},
+            )
+            assert created.status == 201
+        page.goto(f"{base_url}/index.html?studio_canvas=story-one")
+        expect(page).to_have_url(f"{base_url}/index.html?studio_canvas=story-one")
+        expect(page.locator("#home-status")).to_contain_text(
+            "Several workspaces use this project identity"
+        )
+        workspaces = page.request.get(f"{base_url}/api/beginner/workspaces").json()["workspaces"]
+        assert {item["workspace_id"] for item in workspaces} == {
+            "first-workspace", "second-workspace"
+        }
+    finally:
+        page.close()
+        server.stop()
+        thread.join(timeout=5)
+
+
+def test_canvas_without_saved_story_vision_does_not_create_workspace(tmp_path, browser):
+    from auteur.beginner.studio_store import CanvasStore
+
+    CanvasStore(tmp_path, "empty-canvas").create()
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    try:
+        base_url = f"http://127.0.0.1:{server.port}"
+        page.goto(f"{base_url}/index.html?studio_canvas=empty-canvas")
+        expect(page.locator("#home-status")).to_contain_text(
+            "This canvas has no saved Story Vision. No workspace was created."
+        )
+        assert page.request.get(f"{base_url}/api/beginner/workspaces").json()["workspaces"] == []
     finally:
         page.close()
         server.stop()

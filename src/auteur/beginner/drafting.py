@@ -59,35 +59,49 @@ def outline_from_accepted_continuation(continuation: ContinuationState) -> dict[
         raise ValueError("accept the Chapter 1 plan before drafting")
     if not continuation.scene_plans or not continuation.scene_plans_accepted:
         raise ValueError("accept the Chapter 1 scene plans before drafting")
-    return {
-        "scope": "chapter",
-        "chapter_index": 1,
-        "chapter_summary": plan.what_changes,
-        "scenes": [
+    assert continuation.outline_proposal is not None
+    outline_chapter = continuation.outline_proposal.chapters[0]
+    source_outline = outline_chapter.source_cartographer_outline or {}
+    scenes = []
+    for scene in continuation.scene_plans:
+        source_scene = scene.source_cartographer_scene or {}
+        source_events = source_scene.get("key_events", [])
+        key_events = list(scene.key_events)
+        if not key_events and isinstance(source_events, list):
+            key_events = [event for event in source_events if isinstance(event, str)]
+        if not key_events:
+            key_events = [scene.important_change]
+        scenes.append(
             {
+                **source_scene,
                 "scene_id": scene.scene_id,
                 "pov_character": scene.pov,
-                "location": "",
+                "location": scene.location or source_scene.get("location") or "",
                 "summary": scene.purpose,
-                "key_events": [scene.important_change],
-                "character_state_changes": [],
-                "arc_advancements": [],
-                "estimated_tension": None,
+                "key_events": key_events,
+                "character_state_changes": source_scene.get("character_state_changes", []),
+                "arc_advancements": source_scene.get("arc_advancements", []),
+                "estimated_tension": source_scene.get("estimated_tension"),
                 "emotional_tone": scene.ending_state,
                 "entry_state": scene.entry_state,
                 "immediate_goal": scene.immediate_goal,
                 "conflict": scene.conflict,
                 "continuity_constraints": list(scene.continuity_constraints),
             }
-            for scene in continuation.scene_plans
-        ],
-        "arc_pushes": [],
-        "contract_compliance": [],
-        "expected_elements_touched": [],
-        "forbidden_tropes_avoided": [],
-        "estimated_chapter_tension": None,
-        "thematic_reinforcement": plan.reader_feels,
-        "conflict_report": None,
+        )
+    return {
+        **source_outline,
+        "scope": "chapter",
+        "chapter_index": 1,
+        "chapter_summary": plan.what_changes,
+        "scenes": scenes,
+        "arc_pushes": source_outline.get("arc_pushes", []),
+        "contract_compliance": source_outline.get("contract_compliance", []),
+        "expected_elements_touched": source_outline.get("expected_elements_touched", []),
+        "forbidden_tropes_avoided": source_outline.get("forbidden_tropes_avoided", []),
+        "estimated_chapter_tension": source_outline.get("estimated_chapter_tension"),
+        "thematic_reinforcement": source_outline.get("thematic_reinforcement") or plan.reader_feels,
+        "conflict_report": source_outline.get("conflict_report"),
     }
 
 

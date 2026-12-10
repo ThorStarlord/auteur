@@ -1,0 +1,54 @@
+artifact_id: chapter_08:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_08
+  revision: 1
+  content_hash: sha256:eda917b204e349ee95c0bede607e01c86f944d1dc541ec669a6754d20f50c0b6
+source_chapter_prose:
+  path: chapters/08/final.md
+  exists: true
+  content_hash: sha256:ee7e267c4b1ceabfd6f2a36e2b40e2334627444a210ea3b03f407a1e4e208207
+  title: '# The Copy to Keep'
+source_scenes:
+- scene_id: return-to-chart
+  expression_candidate_id: return-to-chart:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:afc71733505e59bd11acfa4c5a9fffa4eae381cb275510dbb52dbcb55604936c
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:f4234ffa21f7d36b320ce90788d078147865da1af27082bed1495cf9a5b9367b
+  freshness: fresh
+  review_state: none
+- scene_id: shared-copy-kept
+  expression_candidate_id: shared-copy-kept:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:ddfd2ef5c3981057143e15f3d8fd1e5057e871ca4ce40405f64902f93a546c1a
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:a7dd38aa525eeba4a25db814671abbb50c89ef6ed58d19adbfd8cbd180ee23fb
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- return-to-chart
+- shared-copy-kept
+section_map:
+- section_id: chapter_08:title
+  kind: chapter_title
+- section_id: return-to-chart
+  kind: scene
+  expression_revision: 1
+- section_id: shared-copy-kept
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:c422a2fbccec0089f0d828c322f9e55d9be08880236803371aa26e995708829b
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-10T17:40:25.878633+00:00'
+accepted_by: simulated-author

@@ -1,0 +1,54 @@
+artifact_id: chapter_03:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_03
+  revision: 1
+  content_hash: sha256:0e13ae41dcedc84a6629aa34d089fc0bc8accbab8ffd07b4762301c4e20c9130
+source_chapter_prose:
+  path: chapters/03/final.md
+  exists: true
+  content_hash: sha256:c72a412269bb3215f3f936b60d21b69140ac604c882fe88f161e233058cb8fae
+  title: '# The Column of Questions'
+source_scenes:
+- scene_id: shared-reading-method
+  expression_candidate_id: shared-reading-method:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:fbcda0734eb252829b9c31104c3cf475e9a49a0bb6d25aedc0433ad1aee3f719
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:4134e13fdf7fb425fe4cae728be224692fac720dc9240ee5fe1d23f4916ee7ec
+  freshness: fresh
+  review_state: none
+- scene_id: bounded-record-search
+  expression_candidate_id: bounded-record-search:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:17cbbed0c5853d5d88d7ccc23db85827ac7c1f932724eb803ed6fa9cac6fdee4
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:5987136afa9771b22e13beef749ff83fc8f5dabf4ff5da95166531c1cce92f47
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- shared-reading-method
+- bounded-record-search
+section_map:
+- section_id: chapter_03:title
+  kind: chapter_title
+- section_id: shared-reading-method
+  kind: scene
+  expression_revision: 1
+- section_id: bounded-record-search
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:bb29a4d2b513c202ec8d033906f74fce091f9dccf2babd902679c4ce99e50bc1
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-10T15:51:36.092859+00:00'
+accepted_by: simulated-author

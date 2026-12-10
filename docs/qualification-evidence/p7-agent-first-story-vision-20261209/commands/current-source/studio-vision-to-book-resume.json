@@ -1,0 +1,54 @@
+{
+  "artifact_id": "auteur_studio_vision_to_existing_accepted_book_resume",
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-10T19:03:36.180621+00:00",
+  "source": {
+    "repository_head": "661e268e2a49f9b046c008f1c7c95d8265562b6a",
+    "python": "3.14.3"
+  },
+  "project": {
+    "disposable": true,
+    "project_id": "mapmaker-c2-grounded-replay-v4",
+    "canvas_id": "mapmaker-c2-grounded-replay-v4",
+    "workspace_id": "workspace-mapmaker-c2-grounded-v4"
+  },
+  "vision": {
+    "source": "existing disposable project premise selected into the Studio Story Vision through the served UI",
+    "sha256": "e803c48b296e4388e6886fc034c0b2ad2a68b087cf7784464072b745a7a3ef6c",
+    "persisted_exactly": true,
+    "accepted_by_this_handoff": false
+  },
+  "book": {
+    "expression_id": "book_01:expression_v006",
+    "lifecycle": "accepted",
+    "freshness_before": "fresh",
+    "freshness_after": "fresh",
+    "accepted_pointer_sha256_before_after": "ade5c214afb0a02804752fa05654b58faf01f4b0402c54a29952186cce8e540d"
+  },
+  "workspace_index_before_after": {
+    "count_before": 5,
+    "count_after": 5,
+    "matching_project_workspaces": 1
+  },
+  "execution": {
+    "routes": [
+      "/studio.html?canvas=mapmaker-c2-grounded-replay-v4 -> /index.html?workspace=workspace-mapmaker-c2-grounded-v4&studio_canvas=mapmaker-c2-grounded-replay-v4",
+      "fresh browser context after server restart: http://127.0.0.1:65522/index.html?workspace=workspace-mapmaker-c2-grounded-v4&studio_canvas=mapmaker-c2-grounded-replay-v4"
+    ],
+    "page_errors": 0,
+    "accepted_session_and_book_pointer_unchanged": true
+  },
+  "book_review_action": {
+    "timestamp_utc": "2026-12-10T19:33:29.799613+00:00",
+    "next_story_action": "Review your Book",
+    "button": "Download a copy to review",
+    "download_filename": "accepted-book-v006-review.md",
+    "matches_existing_clean_accepted_export": true,
+    "sha256": "690b6bb29fa698a9fe378042d606062ea867978f765af83f7c2e480de4b501f1",
+    "bytes": 156980,
+    "accepted_pointer_and_workspace_hashes_unchanged": true,
+    "page_errors": 0,
+    "evidence": "commands/current-source/book-review-download.json"
+  },
+  "claim": "Served Studio carries the saved Story Vision to the unique existing Beginner workspace whose project identity matches the canvas, resumes its existing fresh accepted eight-Chapter Book after server restart, and exposes Review your Book as a clean accepted-export download. The download matches the current accepted export. The Book pre-existed the Vision handoff; this action does not accept or change Identity, Book, or canon, and does not perform reconciliation or completion."
+}

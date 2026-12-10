@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 5,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "The mapmaker and sibling locate the reported tide volume, compare its dated entries with the festival marks, and update the public copy to show what it can and cannot support; its pages do not explain the chart?s blank stretch.",
+      "tension": 6
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "ce446ebc4183d6410a23af58e9234432dbdeca3265411bf9fc12b9da8421df65",
+  "chapter_index": 5,
+  "command_id": "v6-author-accept-chapter-5",
+  "status": "complete"
+}

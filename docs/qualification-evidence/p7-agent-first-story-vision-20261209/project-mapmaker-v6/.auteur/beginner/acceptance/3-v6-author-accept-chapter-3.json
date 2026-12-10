@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 3,
+      "latest_draft_name": "draft_v3.md",
+      "summary": "The mapmaker and sibling make a shared record that separates dated marks from open questions, then commit to checking for another dated source without treating it as an answer in advance.",
+      "tension": 6
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v3.md",
+  "candidate_sha256": "c72a412269bb3215f3f936b60d21b69140ac604c882fe88f161e233058cb8fae",
+  "chapter_index": 3,
+  "command_id": "v6-author-accept-chapter-3",
+  "status": "complete"
+}

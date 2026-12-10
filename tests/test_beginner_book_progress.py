@@ -4,7 +4,9 @@ import json
 from pathlib import Path
 from urllib.request import urlopen
 
-from auteur.beginner.book_progress import project_book_progress
+import pytest
+
+from auteur.beginner.book_progress import accepted_book_review_copy, project_book_progress
 from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.expression.book import BookExpressionStore
 from conftest import copy_bootstrap_template
@@ -139,9 +141,9 @@ def test_book_progress_reuses_accepted_book_as_publication_preflight(tmp_path: P
 
     progress = project_book_progress(project)
 
-    # Accepted Book-expression sources are not Chapter final.md history used
-    # by the Book re-entry projection.
-    assert progress.accepted_chapters == 0
+    # Accepted Book-side Chapter Expressions remain continuity evidence when
+    # the standalone Chapter final.md files are absent.
+    assert progress.accepted_chapters == 2
     assert progress.book_expression.startswith("accepted")
     assert progress.publication_ready is True
     assert progress.publication_blocker is None
@@ -149,6 +151,21 @@ def test_book_progress_reuses_accepted_book_as_publication_preflight(tmp_path: P
         "auteur publish --project . --format html",
         "auteur publish --project . --format epub",
     )
+
+
+def test_book_review_copy_refuses_an_accepted_book_with_stale_chapter_order(
+    tmp_path: Path,
+) -> None:
+    project = _accepted_book_project(tmp_path)
+    store = BookExpressionStore(project)
+    accepted_pointer = project / "book" / "expression" / "accepted.yaml"
+    pointer_before = accepted_pointer.read_bytes()
+
+    store.compose(["chapter_02", "chapter_01"], title="A newer working order")
+
+    with pytest.raises(ValueError, match="stale"):
+        accepted_book_review_copy(project)
+    assert accepted_pointer.read_bytes() == pointer_before
 
 
 def test_book_progress_endpoint_is_read_only(tmp_path: Path) -> None:

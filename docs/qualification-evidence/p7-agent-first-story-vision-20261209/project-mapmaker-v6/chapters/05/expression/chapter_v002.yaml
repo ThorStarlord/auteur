@@ -1,0 +1,54 @@
+artifact_id: chapter_05:expression_v002
+artifact_type: expression_chapter
+revision: 2
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_05
+  revision: 1
+  content_hash: sha256:96b0ef7eab9117c067417aee470514d0b33ae145e074bb9ea07fe74289036fad
+source_chapter_prose:
+  path: chapters/05/final.md
+  exists: true
+  content_hash: sha256:cbdaed4506ee0c0dc8d5439a96a780e51d71d05adbc506660bdaeb686c5f3908
+  title: '# The Hours in the Book'
+source_scenes:
+- scene_id: inspect-north-steps-volume
+  expression_candidate_id: inspect-north-steps-volume:prose_v003
+  expression_revision: 3
+  expression_content_hash: sha256:0df3d66f035bcf451f8241789ff17a437ee7f98d6582c33e2a6df2b7f22437a1
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:a465844ec1c865638291b9195b3d6b88e17a5c718486a8d079de8c05bec42838
+  freshness: fresh
+  review_state: none
+- scene_id: revise-festival-copy
+  expression_candidate_id: revise-festival-copy:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:8f08d9f11d71ea61e9a54b7a0d342a1d4296b1d0f7068d1778fae1b25d05ba69
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:92b5cf4521dd2a40912caa07089aa8e2187740b2bbaf636e05c342a2ebb16c04
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- inspect-north-steps-volume
+- revise-festival-copy
+section_map:
+- section_id: chapter_05:title
+  kind: chapter_title
+- section_id: inspect-north-steps-volume
+  kind: scene
+  expression_revision: 3
+- section_id: revise-festival-copy
+  kind: scene
+  expression_revision: 2
+content_hash: sha256:ef450c14b7144ed528183c9bcf9d1f11283ffcd83f698e181fe13209fddd54dc
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-10T16:32:11.245795+00:00'
+accepted_by: simulated-author

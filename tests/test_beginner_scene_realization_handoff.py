@@ -536,6 +536,154 @@ def test_served_scene_realization_handoff_requires_review_and_tracks_both_source
         server.stop()
         thread.join(timeout=5)
 
+
+def test_scene_acceptance_refuses_impossible_prior_knowledge_without_mutating_scene(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    source_outline = {
+        "title": "A bounded record",
+        "total_chapters": 1,
+        "chapters": [
+            {
+                "index": 1,
+                "scope": "chapter",
+                "chapter_index": 1,
+                "chapter_summary": "Mara checks a record, then responds to a question.",
+                "scenes": [
+                    {
+                        "scene_id": "record-check",
+                        "pov_character": "Mara",
+                        "location": "chart room",
+                        "summary": "Mara checks the available record.",
+                        "key_events": ["Compare dated marks."],
+                        "character_state_changes": [],
+                        "arc_advancements": [],
+                        "estimated_tension": 3,
+                        "emotional_tone": "careful",
+                    },
+                    {
+                        "scene_id": "public-question",
+                        "pov_character": "Mara",
+                        "location": "festival board",
+                        "summary": "Mara records a question without claiming its answer.",
+                        "key_events": ["Keep the question distinct from the record."],
+                        "character_state_changes": [],
+                        "arc_advancements": [],
+                        "estimated_tension": 3,
+                        "emotional_tone": "careful",
+                    },
+                ],
+                "arc_pushes": [],
+                "contract_compliance": [],
+                "expected_elements_touched": [],
+                "forbidden_tropes_avoided": [],
+                "estimated_chapter_tension": 3,
+                "thematic_reinforcement": "Questions remain distinct from evidence.",
+                "conflict_report": None,
+            }
+        ],
+    }
+    app = _workspace(root, cartographer_outline=source_outline)
+    server = BeginnerWorkspaceServer(root, port=0)
+    thread = server.start_in_thread()
+    try:
+        _, _ = _accepted_chapter(root, server, app)
+        chapter_prose = (root / "chapters" / "01" / "final.md").read_text(encoding="utf-8")
+
+        first_request = prepare_scene_realization_handoff(
+            app,
+            chapter_index=1,
+            scene_id="scene_01_01",
+            command_id="accept-first-scene-before-knowledge-check",
+            source_excerpt=chapter_prose,
+        )
+        first_host_request = load_host_agent_request(root / first_request["request_path"])
+        first_response = build_host_agent_response(
+            first_host_request,
+            json.dumps(_ready_scene(), ensure_ascii=False),
+            runtime="test-runtime",
+            model="test-model",
+        )
+        complete_scene_realization_handoff(
+            app,
+            chapter_index=1,
+            scene_id="scene_01_01",
+            command_id="accept-first-scene-before-knowledge-check",
+            response_payload=first_response.model_dump(),
+        )
+        assert accept_scene_realization_handoff(
+            app,
+            chapter_index=1,
+            scene_id="scene_01_01",
+            command_id="accept-first-scene-before-knowledge-check",
+        )["accepted"]
+
+        second_request = prepare_scene_realization_handoff(
+            app,
+            chapter_index=1,
+            scene_id="scene_01_02",
+            command_id="reject-impossible-prior-scene-knowledge",
+            source_excerpt=chapter_prose,
+        )
+        second_host_request = load_host_agent_request(root / second_request["request_path"])
+        second_candidate = _ready_scene() | {
+            "id": "scene_01_02",
+            "narrative_position": 2,
+            "temporal_relation": {"follows_scene": "scene_01_01"},
+            "entry_state": {
+                "knowledge": [
+                    {
+                        "what": "Mara already knows an unsupported fact.",
+                        "how_known": "perceived",
+                        "degree": "certain",
+                        "source": "chapter_position",
+                    }
+                ],
+                "emotional": {},
+            },
+            "exit_state": {
+                "knowledge": [
+                    {
+                        "what": "Mara already knows an unsupported fact.",
+                        "how_known": "perceived",
+                        "degree": "certain",
+                        "source": "chapter_position",
+                    }
+                ],
+                "emotional": {},
+            },
+        }
+        second_response = build_host_agent_response(
+            second_host_request,
+            json.dumps(second_candidate, ensure_ascii=False),
+            runtime="test-runtime",
+            model="test-model",
+        )
+        complete_scene_realization_handoff(
+            app,
+            chapter_index=1,
+            scene_id="scene_01_02",
+            command_id="reject-impossible-prior-scene-knowledge",
+            response_payload=second_response.model_dump(),
+        )
+
+        scene_path = root / "chapters" / "01" / "scenes" / "scene_01_02.yaml"
+        original_scene = scene_path.read_bytes()
+        with pytest.raises(ValueError, match="Layer 3 knowledge validation"):
+            accept_scene_realization_handoff(
+                app,
+                chapter_index=1,
+                scene_id="scene_01_02",
+                command_id="reject-impossible-prior-scene-knowledge",
+            )
+
+        assert scene_path.read_bytes() == original_scene
+        assert ArtifactStore(root).status(scene_path, "scene_realization").lifecycle is Lifecycle.DRAFT
+    finally:
+        server.stop()
+        thread.join(timeout=5)
+
 def test_scene_realization_handoff_rejects_stale_plan_or_chapter_sources(
     tmp_path: Path,
 ) -> None:

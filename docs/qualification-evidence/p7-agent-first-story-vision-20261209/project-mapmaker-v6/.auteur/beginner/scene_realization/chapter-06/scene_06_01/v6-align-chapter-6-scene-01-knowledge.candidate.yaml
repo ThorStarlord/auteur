@@ -1,0 +1,103 @@
+id: scene_06_01
+chapter_id: chapter_06
+status: ready
+narrative_position: 1
+story_time: Morning before the festival crossing begins
+temporal_relation:
+  parallel_with: []
+  follows_scene: null
+pov_character_id: mapmaker
+participants:
+- mapmaker
+- sibling
+goal:
+  actor_id: mapmaker
+  objective: Clarify which dated sources support the shared copy and where their comparison
+    stops.
+  rationale: The copy may be shared only with its limits visible.
+opposition:
+  source_id: external
+  pressure: The records agree only at two dated points and do not explain the continuation
+    or the chart blank.
+  rationale: A reader could turn either the old line or the new blank into a direction.
+turn:
+  type: discovery
+  event: The sibling confirms the tide entry and dated chart marks match at the checked
+    points, while the comparison does not continue beyond the last one.
+  impact: The copy can distinguish supported marks from the unverified continuation
+    without presenting either as an answer.
+decision:
+  actor_id: mapmaker
+  choice: Prepare a source-labeled copy that names the comparison limit and leaves
+    the sibling private need outside the public account.
+  rationale: The sources support only the dated matches; the private reason was not
+    offered for publication.
+outcome:
+  result: partial
+  knowledge_added:
+  - The tide entry and chart marks match at two checked points, but the comparison
+    does not establish continuation.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The qualified copy is ready to be placed where festival participants can consult
+    it before the crossing.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The older chart shows a line beyond the last dated match, while the newer
+      chart leaves the corresponding stretch unmarked.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The tide volume contains dated entries and no route line.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The sibling has kept their private need outside the public account.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    uncertainty:
+      state: deliberate uncertainty under strained trust
+      intensity: moderate
+      rationale: The sources remain bounded while the public interpretation is unsettled.
+exit_state:
+  knowledge:
+  - what: The older chart shows a line beyond the last dated match, while the newer
+      chart leaves the corresponding stretch unmarked.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The tide volume contains dated entries and no route line.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The sibling has kept their private need outside the public account.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The tide entry and chart marks match at two checked points, but the comparison
+      does not establish continuation.
+    how_known: learned
+    degree: certain
+    source: document
+  - what: The sibling has kept their private need outside the public account.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    uncertainty:
+      state: deliberate uncertainty under strained trust
+      intensity: moderate
+      rationale: The copy can state what is checked without resolving what remains
+        unknown.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The chapter does not establish the route cause, continuation, or the sibling
+  private need.
+tags:
+- source-check
+- bounded-record

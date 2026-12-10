@@ -1,9 +1,11 @@
 from auteur.beginner.application import BeginnerWorkspaceApplication
 from auteur.beginner.contracts import AcceptedMilestoneReference, RevisionRef, SessionEnvelope
+from auteur.beginner.drafting import outline_from_accepted_continuation
 from auteur.beginner.drafting import accept_beginner_chapter
 from auteur.beginner.post_draft import accept_latest_chapter
 from auteur.llm import LLMResponse
 from auteur.llm.fake import FakeClient
+import yaml
 
 
 def _foundation_app(tmp_path, *, drafting_client=None):
@@ -69,6 +71,103 @@ def test_draft_handoff_records_accepted_inputs_without_writing_canon(tmp_path) -
     assert projection.continuation.draft_handoff.command == "auteur draft <project> 1"
     assert not (tmp_path / "story_identity.yaml").exists()
     assert not (tmp_path / "blueprint.yaml").exists()
+
+
+def test_cartographer_scenes_survive_the_accepted_chapter_handoff(tmp_path) -> None:
+    source_outline = {
+        "scope": "chapter",
+        "chapter_index": 1,
+        "chapter_summary": "The mapmaker marks what the dated chart supports.",
+        "scenes": [
+            {
+                "scene_id": "opening-record",
+                "pov_character": "mapmaker",
+                "location": "chart room",
+                "summary": "The mapmaker compares dated marks and leaves unexplained gaps open.",
+                "key_events": ["Compare the dated marks", "Mark the unsupported gaps"],
+                "character_state_changes": [
+                    {"character": "mapmaker", "field": "record_status", "before": "unreviewed", "after": "partial"}
+                ],
+                "arc_advancements": [],
+                "estimated_tension": 3,
+                "emotional_tone": "quiet unease",
+            },
+            {
+                "scene_id": "festival-request",
+                "pov_character": "mapmaker",
+                "location": "festival table",
+                "summary": "The sibling requests a bounded copy of the old route.",
+                "key_events": ["Receive the sibling's request", "Offer the marked partial copy"],
+                "character_state_changes": [],
+                "arc_advancements": [],
+                "estimated_tension": 4,
+                "emotional_tone": "cautious trust",
+            },
+        ],
+        "arc_pushes": ["Move from private checking toward a shared choice."],
+        "contract_compliance": [],
+        "expected_elements_touched": [],
+        "forbidden_tropes_avoided": [],
+        "estimated_chapter_tension": 3,
+        "thematic_reinforcement": "Share evidence without claiming what remains unknown.",
+        "conflict_report": None,
+    }
+    (tmp_path / "cartographer_outline.yaml").write_text(
+        yaml.safe_dump({"title": "A choice about what to share", "total_chapters": 1, "chapters": [source_outline]}),
+        encoding="utf-8",
+    )
+    app = _foundation_app(tmp_path)
+    projection = app.propose_outline(
+        expected_session_version=app.projection().session_version,
+        command_id="cartographer-outline",
+    )
+    projection = app.accept_outline(
+        expected_session_version=projection.session_version,
+        command_id="cartographer-outline-accept",
+    )
+    projection = app.propose_chapter_plan(
+        expected_session_version=projection.session_version,
+        command_id="cartographer-chapter",
+    )
+    projection = app.accept_chapter_plan(
+        expected_session_version=projection.session_version,
+        command_id="cartographer-chapter-accept",
+    )
+    projection = app.propose_scene_plans(
+        expected_session_version=projection.session_version,
+        command_id="cartographer-scenes",
+    )
+
+    assert [scene.scene_id for scene in projection.continuation.scene_plans] == [
+        "opening-record",
+        "festival-request",
+    ]
+    assert projection.continuation.scene_plans[0].source_cartographer_scene == source_outline["scenes"][0]
+
+    projection = app.accept_scene_plans(
+        expected_session_version=projection.session_version,
+        command_id="cartographer-scenes-accept",
+    )
+    chapter_outline = outline_from_accepted_continuation(projection.continuation)
+
+    assert chapter_outline["arc_pushes"] == source_outline["arc_pushes"]
+    assert chapter_outline["thematic_reinforcement"] == source_outline["thematic_reinforcement"]
+    assert chapter_outline["scenes"] == [
+        {
+            **source_outline["scenes"][0],
+            "entry_state": projection.continuation.scene_plans[0].entry_state,
+            "immediate_goal": projection.continuation.scene_plans[0].immediate_goal,
+            "conflict": projection.continuation.scene_plans[0].conflict,
+            "continuity_constraints": list(projection.continuation.scene_plans[0].continuity_constraints),
+        },
+        {
+            **source_outline["scenes"][1],
+            "entry_state": projection.continuation.scene_plans[1].entry_state,
+            "immediate_goal": projection.continuation.scene_plans[1].immediate_goal,
+            "conflict": projection.continuation.scene_plans[1].conflict,
+            "continuity_constraints": list(projection.continuation.scene_plans[1].continuity_constraints),
+        },
+    ]
 
 
 def test_projection_reorients_to_review_after_chapter_draft_exists(tmp_path) -> None:
@@ -158,6 +257,76 @@ def test_upstream_change_marks_downstream_continuation_stale(tmp_path) -> None:
     assert "review-stale-continuation" in stale.available_actions
     assert "prepare-host-agent-chapter" not in stale.available_actions
     assert "draft-chapter-1" not in stale.available_actions
+
+
+def test_stale_unaccepted_outline_can_be_reproposed_from_current_accepted_sources(tmp_path) -> None:
+    from auteur.beginner.continuation import accepted_milestone_fingerprint
+    from auteur.beginner.continuation_workflow import propose_outline
+
+    app = _foundation_app(tmp_path)
+    initial = app.propose_outline(
+        expected_session_version=app.projection().session_version,
+        command_id="stale-reproposal-initial",
+    )
+    session = app.session_store.load()
+    changed = session.accepted_milestones[0].model_copy(
+        update={"fingerprint": "updated-structure-fingerprint"}
+    )
+    app.session_store.update(
+        session.session_version,
+        lambda current: current.model_copy(update={"accepted_milestones": [changed]}),
+    )
+    stale = app.projection()
+
+    assert stale.continuation.stale is True
+    assert "propose-outline" in stale.available_actions
+    refreshed = propose_outline(
+        app.session_store.load(),
+        workspace_id=app.workspace_id,
+        identity_title="A locked room",
+        project_root=tmp_path,
+    )
+
+    assert refreshed.stale is False
+    assert refreshed.outline_accepted is False
+    assert refreshed.outline_proposal.proposal_id == (
+        initial.continuation.outline_proposal.proposal_id.rsplit(":", 1)[0] + ":2"
+    )
+    assert refreshed.outline_proposal.source_fingerprint == accepted_milestone_fingerprint(
+        app.session_store.load().accepted_milestones
+    )
+
+
+def test_stale_accepted_outline_is_not_silently_replaced(tmp_path) -> None:
+    import pytest
+
+    from auteur.beginner.continuation_workflow import ContinuationTransitionError, propose_outline
+
+    app = _foundation_app(tmp_path)
+    proposed = app.propose_outline(
+        expected_session_version=app.projection().session_version,
+        command_id="accepted-stale-outline-initial",
+    )
+    app.accept_outline(
+        expected_session_version=proposed.session_version,
+        command_id="accepted-stale-outline-accept",
+    )
+    session = app.session_store.load()
+    changed = session.accepted_milestones[0].model_copy(
+        update={"fingerprint": "updated-structure-fingerprint"}
+    )
+    app.session_store.update(
+        session.session_version,
+        lambda current: current.model_copy(update={"accepted_milestones": [changed]}),
+    )
+
+    with pytest.raises(ContinuationTransitionError, match="accepted outline is stale"):
+        propose_outline(
+            app.session_store.load(),
+            workspace_id=app.workspace_id,
+            identity_title="A locked room",
+            project_root=tmp_path,
+        )
 
 
 def test_restart_reload_preserves_continuation_and_replays_receipt(tmp_path) -> None:

@@ -23,6 +23,7 @@ class OutlineChapter(BaseModel):
     setup: tuple[str, ...] = ()
     payoff: tuple[str, ...] = ()
     reader_after: str = Field(min_length=1)
+    source_cartographer_outline: dict[str, Any] | None = None
 
 
 class OutlineProposal(BaseModel):
@@ -57,12 +58,15 @@ class ScenePlan(BaseModel):
     scene_id: str = Field(min_length=1)
     purpose: str = Field(min_length=1)
     pov: str = Field(min_length=1)
+    location: str | None = None
+    key_events: tuple[str, ...] = ()
     entry_state: str = Field(min_length=1)
     immediate_goal: str = Field(min_length=1)
     conflict: str = Field(min_length=1)
     important_change: str = Field(min_length=1)
     ending_state: str = Field(min_length=1)
     continuity_constraints: tuple[str, ...] = ()
+    source_cartographer_scene: dict[str, Any] | None = None
 
 
 class DraftHandoff(BaseModel):
@@ -144,6 +148,7 @@ def derive_outline_chapters(project_root, *, premise: str) -> tuple[OutlineChapt
                     setup=tuple(str(item) for item in raw.get("setup", ()) if item),
                     payoff=tuple(str(item) for item in raw.get("payoff", ()) if item),
                     reader_after=summary,
+                    source_cartographer_outline=dict(raw),
                 )
             )
         if chapters:

@@ -757,6 +757,24 @@ def build_workspace_projection(
                 elif continuation.draft_status != "accepted":
                     actions.append("prepare-host-agent-chapter")
                     actions.append("draft-chapter-1")
+        else:
+            structure_entry = next(
+                (entry for entry in navigator if entry.stage is DecisionStage.STORY_STRUCTURE),
+                None,
+            )
+            structure_current = structure_entry is None or not structure_entry.stale
+            if structure_current and active_revision_id is None:
+                if (
+                    not blueprint_available
+                    and {"story_identity", "whole_story_structure"}.issubset(accepted_ids)
+                ):
+                    actions.append("seed-blueprint")
+                if (
+                    continuation.outline_proposal is not None
+                    and not continuation.outline_accepted
+                    and "whole_story_structure" in accepted_ids
+                ):
+                    actions.append("propose-outline")
     primary_surface = _primary_surface(session)
     primary_action = _primary_action_projection(tuple(actions), primary_surface)
     decision_workspace = _decision_workspace_projection(

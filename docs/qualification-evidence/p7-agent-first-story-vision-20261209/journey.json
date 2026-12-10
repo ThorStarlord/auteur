@@ -487,6 +487,102 @@
         "commands/current-source/c6-quick-draft-shape-handoff.yaml"
       ],
       "claim": "The existing Quick Draft owner prepared, completed, and reopened an actual scene candidate from the selected working Realization; it remains unreviewed and unaccepted."
+    },
+    "studio_to_beginner_workspace_return": {
+      "status": "PASS in served browser",
+      "project_root": "one disposable server root containing the Studio canvas and Beginner workspace owners",
+      "canvas_id": "story-one",
+      "beginner_workspace_id": "story-one",
+      "route": "Studio saves one Story Vision -> same-origin Beginner handoff reads and pre-fills its exact text -> author explicitly starts the working workspace with the canvas ID as project and workspace identity -> Beginner opens the same canvas and source-bound workspace evidence in Studio -> Studio returns to that exact workspace",
+      "prefill_without_creation": true,
+      "workspace_created_only_after_author_action": "Explore this story",
+      "accepted_milestones_after_creation": [],
+      "existing_project_preflight": "resume the single workspace for the same project identity; refuse a conflicting workspace ID, multiple matching workspaces, or a canvas without a saved Vision",
+      "evidence_graph": "loaded read-only through the existing Studio workspace graph owner",
+      "page_errors": 0,
+      "test": "tests/test_beginner_studio_integrated_creative_architecture_browser.py",
+      "source_head": "661e268e2a49f9b046c008f1c7c95d8265562b6a",
+      "claim": "This browser-test record covers saved Vision prefill, explicit workspace creation, identity preflight, and the Studio/Beginner round-trip. The later same-project served-browser record below adds accepted Book resume and Book review-copy evidence; neither record establishes human usability or full C11.",
+      "test_cases_passed": 8,
+      "focused_browser_slice": {
+        "tests": [
+          "tests/test_beginner_studio_integrated_creative_architecture_browser.py",
+          "tests/test_beginner_book_length_browser.py",
+          "tests/test_beginner_workspace_browser.py"
+        ],
+        "passed": 56,
+        "skipped": 0,
+        "exit_code": 0,
+        "duration_seconds": 20.35,
+        "post_exit_environment_note": "Windows printed a pytest-current cleanup PermissionError after pytest reported 56 passed and exited 0."
+      },
+      "changed_file_checks": {
+        "ruff": "PASS",
+        "node_check_app_js": "PASS",
+        "node_check_studio_js": "PASS",
+        "git_diff_check": "PASS"
+      }
+    }
+    ,
+    "studio_vision_to_book_resume": {
+      "status": "PASS in served browser and a fresh server/browser visit",
+      "source_identity": {
+        "repository": "ThorStarlord/auteur",
+        "repository_head": "661e268e2a49f9b046c008f1c7c95d8265562b6a",
+        "working_tree_implementation_present": true,
+        "python": "3.14.3"
+      },
+      "project": {
+        "disposable": true,
+        "project_id": "mapmaker-c2-grounded-replay-v4",
+        "canvas_id": "mapmaker-c2-grounded-replay-v4",
+        "workspace_id": "workspace-mapmaker-c2-grounded-v4"
+      },
+      "vision": {
+        "persisted_exactly": true,
+        "sha256": "e803c48b296e4388e6886fc034c0b2ad2a68b087cf7784464072b745a7a3ef6c",
+        "handoff_acceptance": false
+      },
+      "book_resume": {
+        "expression_id": "book_01:expression_v006",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "accepted_pointer_sha256_before_after": "ade5c214afb0a02804752fa05654b58faf01f4b0402c54a29952186cce8e540d",
+        "workspace_count_before_after": 5,
+        "matching_project_workspaces": 1,
+        "page_errors": 0
+      },
+      "review_action": {
+        "visible_next_story_action": "Review your Book",
+        "button": "Download a copy to review",
+        "download_filename": "accepted-book-v006-review.md",
+        "download_matches_existing_clean_accepted_export": true,
+        "download_bytes": 156980,
+        "download_sha256": "690b6bb29fa698a9fe378042d606062ea867978f765af83f7c2e480de4b501f1",
+        "status": "No story state changed",
+        "accepted_book_and_workspace_hashes_unchanged": true
+      },
+      "fresh_reentry": {
+        "route": "/index.html?workspace=workspace-mapmaker-c2-grounded-v4&studio_canvas=mapmaker-c2-grounded-replay-v4",
+        "book_status": "accepted (rev 6)",
+        "next_story_action": "Review your Book",
+        "http_status": 200,
+        "page_errors": 0
+      },
+      "validation": {
+        "focused_tests": 68,
+        "skipped": 0,
+        "exit_code": 0,
+        "post_exit_environment_note": "Windows printed a pytest-current cleanup PermissionError after pytest reported 68 passed and exited 0.",
+        "ruff": "pending exact-head run",
+        "node_syntax": "pending exact-head run",
+        "git_diff_check": "pending exact-head run"
+      },
+      "evidence": [
+        "commands/current-source/studio-vision-to-book-resume.json",
+        "commands/current-source/book-review-download.json"
+      ],
+      "claim": "The saved Studio Story Vision routes to the unique matching Beginner workspace, resumes its existing fresh accepted eight-Chapter Book after server restart, and exposes Review your Book as a clean accepted-export download. The download matches the current accepted export and leaves the accepted pointer and workspace session unchanged. The Book pre-existed this Vision handoff; this observation does not claim the handoff created or accepted it, perform Book reconciliation, establish human usability, or discharge full C11/M6."
     }
   },
   "current_source_c2_replay": {
@@ -593,15 +689,79 @@
       ],
       "chapter_count": 1,
       "outline_accepted": false,
-      "finding": "The current fallback emits one generic Chapter 1 that restates the premise; it does not carry a multi-Chapter narrative progression. Left unaccepted."
+      "finding": "The current fallback emits one generic Chapter 1 that restates the premise; it does not carry a multi-Chapter narrative progression. Left unaccepted.",
+      "subsequent_evidence": "The initial unaccepted one-Chapter fallback finding was resolved in the v6 disposable project by an explicit novella Identity revision, eight-chapter Cartographer compilation, and separate continuation-owner acceptance. The historical v4 finding remains preserved."
     },
     "evidence_refs": [
       "commands/current-source/c2-grounded-replay-v4-runtime.json",
       "commands/current-source/c2-grounded-replay-v4-fresh-process-reopen-summary.json",
       "commands/current-source/c2-grounded-replay-v4-outline-proposal-summary.json",
-      "project-mapmaker-v4/snapshot_manifest.json"
+      "project-mapmaker-v4/snapshot_manifest.json",
+      "commands/book-scope-cartographer-run.json",
+      "project-mapmaker-v6/source-v4-snapshot-manifest.json",
+      "project-mapmaker-v6/book/expression/accepted.yaml",
+      "project-mapmaker-v6/book/exports/mapmaker-accepted-book-v006.md"
     ],
-    "claim": "Current-source focused code tests and actual served Beginner owner use show corrected direction grounding, explicit Story Direction/Identity/whole-story Structure acceptance, Blueprint seeding, and recovery after a fresh server process. The one-Chapter generic outline remains unaccepted; M1/M4/M6 are not established by this journey.",
-    "next_responsibility": "Bridge accepted whole-story Architecture to an author-reviewable Book outline using existing Studio, Cartographer, and Chapter/Book owners; preserve unresolved story questions and avoid equating phases with Chapters. Compare this bounded integration with another broad architecture research pass; current owner evidence points to a product handoff gap, so integration has higher immediate decision value."
+    "claim": "Current-source Discovery/Identity/Structure recovery plus the v6 explicit novella-scope journey now exercise eight accepted Chapters and an accepted fresh Book Expression with clean local Markdown export. This advances C2/C4/C6/C7/C8 evidence; it does not establish joint M1/M4/M6 or human usability.",
+    "next_responsibility": "P3/C11: exercise Story Vision, accepted Beginner/Cartographer work, and fresh re-entry in one author project; repair the lowest owning navigation or context handoff exposed by that path.",
+    "book_scope_handoff": {
+      "status": "bounded_owner_mediated_book_path_exercised",
+      "source_project": "project-mapmaker-v6/",
+      "scope_decision": {
+        "length_class": "novella",
+        "estimated_chapters": 8,
+        "estimated_word_count": 35000,
+        "accepted_through": "existing Story Identity owner"
+      },
+      "cartographer": {
+        "entrypoint": "auteur.cartographer_compiler.compile_outline",
+        "chapter_calls": 8,
+        "validation": "PASS",
+        "response_origin": "active-agent-authored responses replayed through production compiler",
+        "external_provider_calls": 0,
+        "compiler_output": "WORKING / NOT ACCEPTED"
+      },
+      "continuation_owners": {
+        "outline_proposal": "accepted",
+        "Chapter_scene_plans": "accepted",
+        "Chapter_prose_and_Expressions": "accepted for Chapters 1-8"
+      },
+      "book": {
+        "expression_id": "book_01:expression_v006",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "accepted_chapter_expressions": 8,
+        "word_count": 28061,
+        "planning_range": [
+          28000,
+          42000
+        ]
+      },
+      "clean_export": {
+        "path": "project-mapmaker-v6/book/exports/mapmaker-accepted-book-v006.md",
+        "bytes": 156980,
+        "sha256": "690b6bb29fa698a9fe378042d606062ea867978f765af83f7c2e480de4b501f1",
+        "marker_free": true,
+        "byte_identical_to_working_export": true
+      },
+      "open_questions_preserved": [
+        "cause of the incomplete chart",
+        "sibling private need"
+      ],
+      "fresh_process_reopen": {
+        "status": "accepted",
+        "freshness": "fresh",
+        "chapter_count": 8
+      },
+      "evidence_refs": [
+        "commands/book-scope-cartographer-run.json",
+        "project-mapmaker-v6/.auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/v6-accept-revised-identity.json",
+        "project-mapmaker-v6/.auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/v6-author-accept-outline.json",
+        "project-mapmaker-v6/.auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/v6-author-accept-cartographer-scenes.json",
+        "project-mapmaker-v6/book/expression/accepted.yaml",
+        "project-mapmaker-v6/book/exports/mapmaker-accepted-book-v006.md"
+      ],
+      "claim": "Exercises the selected explicit Book-scope handoff through existing owners. The whole Cartographer compiler output remains working and noncanonical; the continuation outline and Chapter plans were separately accepted through their owner."
+    }
   }
 }

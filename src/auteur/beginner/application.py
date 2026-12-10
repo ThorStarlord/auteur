@@ -95,7 +95,7 @@ from pathlib import Path
 from typing import Any, Mapping, cast
 
 from ..acceptance import AcceptanceRegistry
-from ..blueprint import Genre, StoryBlueprint
+from ..blueprint import Genre, LengthClass, StoryBlueprint
 from ..identity import StoryIdentity
 from ..llm import LLMClient
 from ..story_design_packs.registry import get_design_pack_registry
@@ -1049,6 +1049,11 @@ class BeginnerWorkspaceApplication:
                 reference.model_dump(mode="json")
                 for reference in session.accepted_milestones
             ],
+            "source_cartographer_outline": (
+                continuation.outline_proposal.chapters[0].source_cartographer_outline
+                if continuation.outline_proposal.chapters
+                else None
+            ),
         }
         return handoff.chapter_index, outline, source
 
@@ -3095,7 +3100,11 @@ class BeginnerWorkspaceApplication:
             self._require_ready_for_accept(stage, composition_ready=composition_ready)
         else:
             self._require_ready_for_revised_accept(
-                session=session, stage=stage, merged=merged, tensions=tensions
+                session=session,
+                stage=stage,
+                merged=merged,
+                tensions=tensions,
+                composition_ready=composition_ready,
             )
 
         if receipt_target is None:
@@ -3290,6 +3299,7 @@ class BeginnerWorkspaceApplication:
         stage: DecisionStage,
         merged: Mapping[str, str],
         tensions: Mapping[str, Any],
+        composition_ready: bool = False,
     ) -> None:
         """Gate revised acceptance on the merged overlay view being blocker-free."""
         from .projections import _blockers_for_stage
@@ -3298,6 +3308,12 @@ class BeginnerWorkspaceApplication:
             raise BeginnerWorkspaceError(
                 f"open a milestone review for {stage.value} before accepting its revision"
             )
+        if composition_ready and stage is DecisionStage.STORY_IDENTITY:
+            if any(
+                reference.milestone_id == "story_direction"
+                for reference in session.accepted_milestones
+            ) and session.discovery_recommendation is not None:
+                return
         inventory = self._inventory_for(session)
         stage_cards = cards_for_stage(inventory, stage)
         views = tuple(self._tension_view(raw) for raw in tensions.values() if isinstance(raw, dict))
@@ -4021,6 +4037,9 @@ class BeginnerWorkspaceApplication:
             vocabulary={
                 "story_type.genre": tuple(item.value for item in Genre),
                 "story_type.subgenres": ("superhero",),
+                "story_type.length_class": tuple(
+                    item.value for item in LengthClass if item is not LengthClass.SERIES
+                ),
                 "target_experience.primary": ("dread", "jealous uncertainty", "wonder", "curiosity"),
             },
             source_provenance=self._available_dimension_sources(session),

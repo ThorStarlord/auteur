@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "v6-revise-chapter-5-depth",
+  "chapter_index": 5,
+  "candidate_id": "chapter-05-v6-revise-chapter-5-depth",
+  "source_fingerprint": "ab6a0349cd12f639b02f8529d18c921b0ec053db6385bdce7d94e6bee37bf973",
+  "request_id": "chapter-05-v6-revise-chapter-5-depth:a2841acd59d7b40c",
+  "request_sha256": "a2841acd59d7b40c0e94101c567b98dd0e809be19941b340c259b23b837fbf94",
+  "artistic_goal": "Bring the existing source-bound draft into the approved Chapter length range by deepening, not repeating, the two accepted scenes. Clarify the physical inspection of the tide volume and the public-card wording choice. Preserve the accepted Chapter plan and all unresolved chart and sibling questions; add no scene, route answer, safety claim, motive, or unsupported source history.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "ce446ebc4183d6410a23af58e9234432dbdeca3265411bf9fc12b9da8421df65",
+  "response_sha256": "e21bfc153f64a156e63653f1db8605ba6e369acaa02bae1a2cc22a76906162f0",
+  "response_file": "v6-revise-chapter-5-depth.response.json",
+  "provider": "host-agent/active-agent-local/local-session",
+  "elapsed_seconds": null
+}

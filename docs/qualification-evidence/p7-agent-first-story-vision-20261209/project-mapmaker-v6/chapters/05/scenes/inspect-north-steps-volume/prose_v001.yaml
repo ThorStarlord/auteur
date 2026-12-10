@@ -1,0 +1,39 @@
+candidate_id: inspect-north-steps-volume:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: replaced
+authority: canonical
+source_scene:
+  artifact_id: inspect-north-steps-volume
+  revision: 1
+  content_hash: sha256:a465844ec1c865638291b9195b3d6b88e17a5c718486a8d079de8c05bec42838
+  path: chapters\05\scenes\inspect-north-steps-volume.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: active-agent-local
+  model: local-session
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:41e3f2fb4ca198f6bbd11b553724217ac187b0a735f81149d1cd59bd3a9d8cf8
+generated_at: '2026-12-10T16:26:24.414274+00:00'
+accepted_at: '2026-12-10T16:26:25.505959+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

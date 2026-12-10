@@ -1,0 +1,58 @@
+{
+  "artifact_id": "auteur_beginner_review_accepted_book_download",
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-10T19:33:29.799613+00:00",
+  "source": {
+    "repository_head": "661e268e2a49f9b046c008f1c7c95d8265562b6a",
+    "working_tree_implementation_present": true,
+    "python": "3.14.3"
+  },
+  "project": {
+    "disposable": true,
+    "project_id": "mapmaker-c2-grounded-replay-v4",
+    "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+    "canvas_id": "mapmaker-c2-grounded-replay-v4"
+  },
+  "entry": {
+    "route": "/index.html?workspace=workspace-mapmaker-c2-grounded-v4&studio_canvas=mapmaker-c2-grounded-replay-v4",
+    "http_status": 200,
+    "next_story_action": "Review your Book",
+    "author_action": "Download a copy to review",
+    "status_message": "Clean accepted Book downloaded for review. No story state changed.",
+    "page_errors": 0
+  },
+  "book": {
+    "expression_id": "book_01:expression_v006",
+    "lifecycle": "accepted",
+    "freshness": "fresh",
+    "download_filename": "accepted-book-v006-review.md",
+    "download_bytes": 156980,
+    "download_sha256": "690b6bb29fa698a9fe378042d606062ea867978f765af83f7c2e480de4b501f1",
+    "matches_existing_clean_accepted_export": true
+  },
+  "protected_project_state": {
+    "hashes_unchanged": true,
+    "accepted_book_pointer_sha256": "ade5c214afb0a02804752fa05654b58faf01f4b0402c54a29952186cce8e540d",
+    "workspace_session_sha256": "f74f1a9e64611d7180ff6d99f1a335246498fd2e9a9142e955a18231abb07804",
+    "existing_clean_export_sha256": "690b6bb29fa698a9fe378042d606062ea867978f765af83f7c2e480de4b501f1"
+  },
+  "validation": {
+    "focused_browser_slice": {
+      "tests": [
+        "tests/test_beginner_book_review_browser.py",
+        "tests/test_beginner_book_progress.py",
+        "tests/test_book_orientation_browser.py",
+        "tests/test_beginner_studio_integrated_creative_architecture_browser.py",
+        "tests/test_beginner_book_length_browser.py",
+        "tests/test_beginner_workspace_browser.py"
+      ],
+      "passed": 68,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "duration_seconds": 25.23,
+      "post_exit_environment_note": "Windows printed a pytest-current cleanup PermissionError after pytest reported 68 passed and exited 0."
+    }
+  },
+  "claim": "The served Beginner workspace exposes its Review your Book action as a clean local download from the fresh accepted Book Expression owner. The downloaded bytes match the existing accepted export exactly. The action changes no Identity, Book, or canon state; it does not itself perform Book reconciliation or completion, or establish human usability or full C11/M6."
+}

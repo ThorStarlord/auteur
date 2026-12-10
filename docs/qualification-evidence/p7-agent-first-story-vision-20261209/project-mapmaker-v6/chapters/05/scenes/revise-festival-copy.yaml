@@ -1,0 +1,175 @@
+id: scene_05_02
+chapter_id: chapter_05
+status: ready
+narrative_position: 2
+story_time: Later during the same festival, at the crossing boards.
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_05_01
+pov_character_id: mapmaker
+participants:
+- mapmaker
+- sibling
+- festival_worker
+goal:
+  actor_id: mapmaker
+  objective: Add the dated tide reading to the public copy while keeping its source
+    and limits visible.
+  rationale: The source improves the record but does not provide a route direction.
+opposition:
+  source_id: public_direction_need
+  pressure: A reader may take the tide hour as a direction for crossing, while the
+    small card has limited room.
+  rationale: The card can detach from the ledger and board.
+turn:
+  type: complication
+  event: The festival worker asks whether the tide entry supports a direction across
+    the crossing.
+  impact: The wording must distinguish a tide reading from a route instruction.
+decision:
+  actor_id: mapmaker
+  choice: Name the tide record and state that no route is recorded, leaving the route
+    question open.
+  rationale: The volume supports only its dated water reading.
+outcome:
+  result: partial
+  knowledge_added:
+  - The shared public copy now identifies the dated tide reading as a tide record
+    and states that the volume records no route.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The worker keeps the cards for further consideration rather than distributing
+    them immediately.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The cause of the chart gap remains unresolved.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The dated records checked here stop at the last matching mark.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The public record places supported dates and unanswered questions in separate
+      columns.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A woman reported seeing a bound tide volume near the north steps, but the
+      report is unverified.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: The opened crossings-and-repairs bundle contains rail measurements, not
+      route marks.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The two cabinet ledgers are marked for years outside the dates under comparison.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: Two public readers interpret the older chart line as a direction and the
+      newer chart blank as evidence that the route ends.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The two displayed copies omit the source labels and dates that distinguish
+      what each page records.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The mapmaker and sibling agree to publish source-specific descriptions and
+      keep route continuation as an open question.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: A man declines to use the qualified copy as a complete direction and says
+      he will wait for another account.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The located volume records tide hours for dates that include the festival
+      marks already recorded, and its pages show no route line.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional:
+    uncertainty:
+      state: deliberate uncertainty under strained trust
+      intensity: moderate
+      rationale: The record is qualified, but readers still choose how to interpret
+        it.
+exit_state:
+  knowledge:
+  - what: The cause of the chart gap remains unresolved.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The dated records checked here stop at the last matching mark.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The public record places supported dates and unanswered questions in separate
+      columns.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A woman reported seeing a bound tide volume near the north steps, but the
+      report is unverified.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: The opened crossings-and-repairs bundle contains rail measurements, not
+      route marks.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The two cabinet ledgers are marked for years outside the dates under comparison.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: Two public readers interpret the older chart line as a direction and the
+      newer chart blank as evidence that the route ends.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The two displayed copies omit the source labels and dates that distinguish
+      what each page records.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The mapmaker and sibling agree to publish source-specific descriptions and
+      keep route continuation as an open question.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: A man declines to use the qualified copy as a complete direction and says
+      he will wait for another account.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The located volume records tide hours for dates that include the festival
+      marks already recorded, and its pages show no route line.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The shared public copy now identifies the dated tide reading as a tide record
+      and states that the volume records no route.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional:
+    uncertainty:
+      state: deliberate uncertainty under strained trust
+      intensity: moderate
+      rationale: The record is qualified, but readers still choose how to interpret
+        it.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The wording does not claim the crossing is safe or passable. The cause of the
+  chart gap and the sibling?s private need remain unresolved.
+tags: []

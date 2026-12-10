@@ -1,0 +1,39 @@
+candidate_id: competing-readings:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: competing-readings
+  revision: 1
+  content_hash: sha256:0f950fdcbec751e042193f58fc5e85c98628fc792d77d6c501a077af8c7fe5f1
+  path: chapters\04\scenes\competing-readings.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:836b59033f9d703bd1246e45ee85f7e25bf03f03b8e8b97e476a8c5555fa9d5b
+generated_at: '2026-12-10T16:05:23.767368+00:00'
+accepted_at: '2026-12-10T16:05:24.153697+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -1,0 +1,50 @@
+book_expression_id: book_01:expression_v005
+book_id: book_01
+revision: 5
+authority: derived
+lifecycle: proposed
+freshness: fresh
+chapters: &id001
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:cbfa3698b53b26c3623e1055f7e018883801c9491c7ec8dc7f834c9faefe5c71
+  position: 1
+- chapter_id: chapter_02
+  chapter_expression_id: chapter_02:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:c31afa9d21980765838d08c87fb24dac9980f2f12a44e43d3765e41f068fd5bf
+  position: 2
+- chapter_id: chapter_03
+  chapter_expression_id: chapter_03:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:bb29a4d2b513c202ec8d033906f74fce091f9dccf2babd902679c4ce99e50bc1
+  position: 3
+- chapter_id: chapter_04
+  chapter_expression_id: chapter_04:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:f608b6444b6ae530ebcc68fd0df2923445cb2f3d0d0734798e296a644658d197
+  position: 4
+- chapter_id: chapter_05
+  chapter_expression_id: chapter_05:expression_v002
+  accepted_revision: 2
+  content_hash: sha256:ef450c14b7144ed528183c9bcf9d1f11283ffcd83f698e181fe13209fddd54dc
+  position: 5
+- chapter_id: chapter_06
+  chapter_expression_id: chapter_06:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:48ca0f4d4fc29803fbc5cdcba21cb8a3f943a34b1f69828310da193f835787e2
+  position: 6
+- chapter_id: chapter_07
+  chapter_expression_id: chapter_07:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:75945c4496c4cd50e8b042572ccfdde5dc12747aa3c621c5427cfc4ebca4bd80
+  position: 7
+book_owned_content:
+  title: A choice about what to share
+  separator: '---'
+transformation:
+  id: expression.compose_book
+  version: 1
+dependencies: *id001
+created_at: '2026-12-10T17:28:59.444732+00:00'

@@ -1,0 +1,28 @@
+{
+  "artifact_id": "auteur_studio_beginner_workspace_return",
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-10T18:16:23+00:00",
+  "source": {
+    "repository_head": "661e268e2a49f9b046c008f1c7c95d8265562b6a",
+    "tracked_working_tree_diff_sha256": "da80d28d5388c4bcdd2a6366f26603b7911a7b9c49f535d608e80ab464006230",
+    "python": "3.14.3"
+  },
+  "project": {
+    "disposable_root": true,
+    "canvas_id": "story-one",
+    "workspace_id": "shared-workspace",
+    "created_through": "POST /api/beginner/workspaces on the same BeginnerWorkspaceServer"
+  },
+  "execution": {
+    "route_opened": "/studio.html?canvas=story-one",
+    "navigation_link_href": "/index.html",
+    "workspace_list_observed_after_return": true,
+    "page_errors": 0,
+    "test": "tests/test_beginner_studio_integrated_creative_architecture_browser.py",
+    "result": "PASS",
+    "pytest_exit_code": 0,
+    "pytest_process_exit_note": "Windows printed a pytest-current cleanup PermissionError after the three passing tests completed and the process exited 0.",
+    "test_cases_passed": 3
+  },
+  "claim": "Served browser navigation returns from Studio to the Beginner workspace list on the same project server and recovers the previously created disposable workspace. This is a bounded navigation result, not human usability qualification or full C11 completion."
+}

@@ -1,0 +1,39 @@
+candidate_id: return-to-chart:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: return-to-chart
+  revision: 1
+  content_hash: sha256:f4234ffa21f7d36b320ce90788d078147865da1af27082bed1495cf9a5b9367b
+  path: chapters\08\scenes\return-to-chart.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: active-agent-local
+  model: local-session
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:afc71733505e59bd11acfa4c5a9fffa4eae381cb275510dbb52dbcb55604936c
+generated_at: '2026-12-10T17:39:59.617918+00:00'
+accepted_at: '2026-12-10T17:40:01.187805+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

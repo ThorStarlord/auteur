@@ -1,0 +1,63 @@
+id: scene_01_01
+chapter_id: chapter_01
+status: ready
+narrative_position: 1
+story_time: before the next tide
+temporal_relation: null
+pov_character_id: mapmaker
+participants:
+- mapmaker
+goal:
+  actor_id: mapmaker
+  objective: Compare the old route with dated marks
+  rationale: The accepted Scene Plan asks the mapmaker to label only points directly
+    supported by the record.
+opposition:
+  source_id: unmatched_old_route
+  pressure: The older line continues beyond the marks supported by the dated copy.
+  rationale: The available records do not explain the difference.
+turn:
+  type: discovery
+  event: The mapmaker finds matching dated marks and a stretch where the newer record
+    has no mark.
+  impact: The blank remains an absence in the record rather than an explanation.
+decision:
+  actor_id: mapmaker
+  choice: Keep the unsupported stretch open and label only directly supported points.
+  rationale: The mapmaker has no evidence for the cause of the difference.
+outcome:
+  result: partial
+  knowledge_added:
+  - The dated copy and current chart match at two points.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The cause of the difference remains outside the page.
+  arc_beats_realized: []
+entry_state:
+  knowledge: []
+  emotional:
+    uncertainty:
+      state: attentive uncertainty
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The dated copy and current chart match at two points.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The available records do not explain the difference.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    uncertainty:
+      state: attentive uncertainty
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: No cause, warning, or route history beyond the checked marks is established.
+tags: []

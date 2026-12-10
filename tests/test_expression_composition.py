@@ -47,6 +47,48 @@ def test_three_accepted_scene_expressions_compose_with_markers_and_section_map(t
     assert {scene: scene.read_text(encoding="utf-8") for scene in scenes} == before
 
 
+def test_chapter_composition_resolves_canonical_ids_in_source_slug_scene_files(
+    tmp_path: Path,
+) -> None:
+    project = tmp_path / "project"
+    outline = project / "chapters" / "02" / "outline.yaml"
+    write_yaml(
+        outline,
+        {
+            "id": "chapter_02",
+            "chapter_id": "chapter_02",
+            "scenes": ["scene_02_01", "scene_02_02"],
+        },
+    )
+    ArtifactStore(project).accept(outline, "chapter_outline")
+    expressions = ExpressionStore(project)
+    for filename, scene_id in (
+        ("festival-board.yaml", "scene_02_01"),
+        ("dated-records.yaml", "scene_02_02"),
+    ):
+        scene = project / "chapters" / "02" / "scenes" / filename
+        write_yaml(
+            scene,
+            {
+                "id": scene_id,
+                "chapter_id": "chapter_02",
+                "participants": ["mara"],
+                "pov_character_id": "mara",
+                "outcome": "the record remains incomplete",
+            },
+        )
+        ArtifactStore(project).accept(scene, "scene_realization")
+        candidate = expressions.generate(scene, f"Accepted prose for {scene_id}.")
+        expressions.accept(candidate.candidate_id)
+
+    assembly = ChapterExpressionStore(project).compose("02")
+
+    assert [item["scene_id"] for item in assembly.source_scenes] == [
+        "scene_02_01",
+        "scene_02_02",
+    ]
+
+
 def test_accepted_chapter_title_is_a_fresh_chapter_section_and_survives_book_export(tmp_path: Path) -> None:
     project, _, _ = make_project(tmp_path)
     final = project / "chapters" / "07" / "final.md"

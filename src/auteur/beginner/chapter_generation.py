@@ -240,7 +240,11 @@ def _scene_structure_projection(
         ),
     }
     return SceneOutline(
-        id=_canonical_scene_id(source_scene_id, chapter_index),
+        id=_canonical_scene_id(
+            source_scene_id,
+            chapter_index,
+            position=position,
+        ),
         chapter_id=f"chapter_{chapter_index:02d}",
         status=SceneStatus.INCOMPLETE,
         narrative_position=position,
@@ -295,7 +299,11 @@ def prepare_chapter_structure_projection(
         source_scene_id = raw.get("scene_id")
         if not isinstance(source_scene_id, str) or not source_scene_id.strip():
             raise ValueError("accepted Scene Plan has no Scene ID")
-        canonical_id = _canonical_scene_id(source_scene_id, chapter_index)
+        canonical_id = _canonical_scene_id(
+            source_scene_id,
+            chapter_index,
+            position=position,
+        )
         if canonical_id in scene_id_map.values():
             raise ValueError("accepted Scene Plans map to duplicate canonical Scene IDs")
         scene_id_map[source_scene_id] = canonical_id
@@ -336,6 +344,20 @@ def prepare_chapter_structure_projection(
             },
         },
     }
+    source_cartographer_outline = planning_source.get("source_cartographer_outline")
+    if isinstance(source_cartographer_outline, dict):
+        source_json = json.dumps(
+            source_cartographer_outline,
+            ensure_ascii=False,
+            sort_keys=True,
+            separators=(",", ":"),
+        ).encode("utf-8")
+        chapter_outline["source_provenance"]["cartographer_outline_ref"] = (
+            f"cartographer_outline.yaml#chapter-{chapter_index}"
+        )
+        chapter_outline["source_provenance"]["cartographer_outline_sha256"] = (
+            hashlib.sha256(source_json).hexdigest()
+        )
     outline_path = _chapter_dir(root, chapter_index) / "outline.yaml"
     scene_paths = tuple(
         _chapter_dir(root, chapter_index) / "scenes" / f"{scene.id}.yaml"
@@ -356,9 +378,35 @@ def prepare_chapter_structure_projection(
             for path, scene in zip(scene_paths, scene_models, strict=True)
         ),
     ]
+    split_cartographer_bytes: bytes | None = None
     for path, content in outputs:
-        if path.exists() and path.read_text(encoding="utf-8") != content:
-            raise FileExistsError(f"Chapter Structure projection target already exists: {path}")
+        if not path.exists():
+            continue
+        existing_bytes = path.read_bytes()
+        if existing_bytes.decode("utf-8") == content:
+            continue
+        if path == outline_path and isinstance(source_cartographer_outline, dict):
+            try:
+                existing_outline = yaml.safe_load(existing_bytes.decode("utf-8"))
+            except yaml.YAMLError:
+                existing_outline = None
+            if existing_outline == source_cartographer_outline:
+                split_cartographer_bytes = existing_bytes
+                continue
+        raise FileExistsError(f"Chapter Structure projection target already exists: {path}")
+
+    if split_cartographer_bytes is not None:
+        preserved_path = outline_path.with_name("cartographer_outline.yaml")
+        if preserved_path.exists():
+            if preserved_path.read_bytes() != split_cartographer_bytes:
+                raise FileExistsError(
+                    f"Cartographer outline preservation target already exists: {preserved_path}"
+                )
+        os.replace(outline_path, preserved_path)
+        outputs[0] = (
+            outline_path,
+            yaml.safe_dump(chapter_outline, sort_keys=False, allow_unicode=True),
+        )
 
     temporaries: list[Path] = []
     try:

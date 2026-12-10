@@ -521,6 +521,57 @@ def _outline_ready(metadata: Any | None, source_current: bool) -> bool:
     )
 
 
+def _matches_cartographer_chapter_split(
+    root: Path,
+    chapter_index: int,
+    outline: Any,
+) -> bool:
+    source_path = root / "cartographer_outline.yaml"
+    _validate_outline_path(root, source_path)
+    if not source_path.is_file():
+        return False
+    source = yaml.safe_load(source_path.read_text(encoding="utf-8"))
+    if not isinstance(source, dict) or not isinstance(source.get("chapters"), list):
+        return False
+    return any(
+        isinstance(chapter, dict)
+        and chapter.get("chapter_index") == chapter_index
+        and chapter == outline
+        for chapter in source["chapters"]
+    )
+
+
+def _preserve_cartographer_chapter_split(
+    root: Path,
+    chapter_index: int,
+    outline_path: Path,
+    command_id: str,
+) -> None:
+    archive_path = _chapter_dir(root, chapter_index) / "cartographer_outline.yaml"
+    _validate_outline_path(root, archive_path)
+    source_bytes = outline_path.read_bytes()
+    if archive_path.exists():
+        if archive_path.read_bytes() != source_bytes:
+            raise FileExistsError(
+                f"Chapter {chapter_index} Cartographer source archive already exists; it was preserved"
+            )
+        return
+    temporary = archive_path.with_name(f".{archive_path.name}.{command_id}.tmp")
+    if temporary.is_symlink():
+        raise ValueError("Chapter Cartographer source archive must stay inside the project")
+    temporary.write_bytes(source_bytes)
+    try:
+        try:
+            os.link(temporary, archive_path)
+        except FileExistsError:
+            if archive_path.read_bytes() != source_bytes:
+                raise FileExistsError(
+                    f"Chapter {chapter_index} Cartographer source archive already exists; it was preserved"
+                )
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
 def prepare_chapter_plan(
     project_root: Path,
     chapter_index: int,
@@ -797,6 +848,9 @@ def accept_chapter_plan(
         elif metadata is not None and metadata.lifecycle is Lifecycle.ACCEPTED:
             if _outline_ready(metadata, source_current):
                 raise FileExistsError(f"Chapter {chapter_index} already has a current accepted outline")
+            replace_stale_outline = True
+        elif _matches_cartographer_chapter_split(root, chapter_index, current):
+            _preserve_cartographer_chapter_split(root, chapter_index, outline_path, command_id)
             replace_stale_outline = True
         else:
             raise FileExistsError(f"Chapter {chapter_index} outline already exists; it was preserved")

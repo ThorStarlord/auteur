@@ -1,0 +1,39 @@
+candidate_id: festival-board:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: replaced
+authority: canonical
+source_scene:
+  artifact_id: festival-board
+  revision: 2
+  content_hash: sha256:42da21d1d557ea44416b902a6f568837772008481d45f282649eb20ddb427588
+  path: chapters\02\scenes\festival-board.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: active-agent-local
+  provider: host-agent
+  model: local-session
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:0c8fd6dd3c6cf482e412c474d8a07a1fe96c26161be82abf4f8b013f6ee26e5e
+generated_at: '2026-12-10T15:35:53.882674+00:00'
+accepted_at: '2026-12-10T15:35:54.124691+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -102,6 +102,16 @@ class ChapterExpressionStore:
     def _scene_path(self, scene_id: str) -> Path:
         matches = list(self.project.glob(f"chapters/*/scenes/{scene_id}.yaml"))
         if not matches:
+            for candidate in self.project.glob("chapters/*/scenes/*.yaml"):
+                try:
+                    raw = yaml.safe_load(candidate.read_text(encoding="utf-8"))
+                except (OSError, yaml.YAMLError):
+                    continue
+                if isinstance(raw, dict) and raw.get("id") == scene_id:
+                    matches.append(candidate)
+            if len(matches) > 1:
+                raise ValueError(f"Scene Realization ID is ambiguous: {scene_id}")
+        if not matches:
             matches = list(self.project.glob(f"**/{scene_id}.yaml"))
         if not matches:
             raise FileNotFoundError(f"Scene Realization not found: {scene_id}")

@@ -1,0 +1,46 @@
+scope: chapter
+chapter_index: 3
+chapter_summary: The mapmaker and sibling prepare a shared way to read the chart so
+  festival participants can tell supported marks from unresolved gaps.
+scenes:
+- scene_id: mark-key
+  pov_character: Mapmaker
+  location: coastal chart room or crossing festival setting
+  summary: The mapmaker proposes a simple key that distinguishes observed marks, copied
+    marks, and places with no reliable record.
+  key_events:
+  - Draft a shared mark key
+  - Invite the sibling to check whether the distinctions are legible
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: wonder under growing uncertainty
+- scene_id: route-copy
+  pov_character: Mapmaker
+  location: coastal chart room or crossing festival setting
+  summary: The sibling asks for a copy of the old route; the mapmaker marks the known
+    portions and leaves the gaps visible.
+  key_events:
+  - Prepare a partial route copy
+  - Leave the sibling?s private reason unstated
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: wonder under growing uncertainty
+arc_pushes:
+- The main thread moves from private checking toward a bounded shared choice without
+  claiming the unknown cause or motive.
+contract_compliance:
+- rule: Preserve the author-stated unknowns
+  how_honored: The chart?s cause and the sibling?s private need remain unresolved.
+- rule: Use only evidence-supported route information
+  how_honored: The mapmaker labels supported marks and leaves unsupported stretches
+    open.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 6
+thematic_reinforcement: The chapter distinguishes what the record can support from
+  what remains open; it supplies no cause for the chart gaps or private motive for
+  the sibling.
+conflict_report: null
+index: 3

@@ -69,13 +69,25 @@ def propose_outline(
             "accept whole-story Structure before proposing an outline"
         )
     current = session.continuation
+    source_fingerprint = accepted_milestone_fingerprint(session.accepted_milestones)
+    proposal_number = 1
     if current is not None and current.outline_proposal is not None:
-        return current
+        existing = current.outline_proposal
+        if existing.source_fingerprint == source_fingerprint:
+            return current
+        if current.outline_accepted:
+            raise ContinuationTransitionError(
+                "accepted outline is stale; resolve its current Chapter and Book owners before replanning"
+            )
+        try:
+            proposal_number = int(existing.proposal_id.rsplit(":", 1)[1]) + 1
+        except (IndexError, ValueError):
+            proposal_number = 2
     proposal = OutlineProposal(
-        proposal_id=f"outline:{workspace_id}:1",
+        proposal_id=f"outline:{workspace_id}:{proposal_number}",
         title=identity_title,
         source_refs=("story_identity", "whole_story_structure"),
-        source_fingerprint=accepted_milestone_fingerprint(session.accepted_milestones),
+        source_fingerprint=source_fingerprint,
         structure_constraints=_accepted_structure_constraints(session),
         chapters=derive_outline_chapters(project_root, premise=session.premise),
     )
@@ -135,6 +147,51 @@ def propose_scene_plans(current: ContinuationState | None) -> ContinuationState:
         return current
     assert current.chapter_plan is not None
     plan = current.chapter_plan
+    assert current.outline_proposal is not None
+    outline_chapter = current.outline_proposal.chapters[0]
+    source_outline = outline_chapter.source_cartographer_outline
+    raw_scenes = source_outline.get("scenes") if isinstance(source_outline, dict) else None
+    if isinstance(raw_scenes, list):
+        scene_plans = []
+        for raw_scene in raw_scenes:
+            if not isinstance(raw_scene, dict):
+                continue
+            scene_id = raw_scene.get("scene_id")
+            purpose = raw_scene.get("summary")
+            if not isinstance(scene_id, str) or not scene_id.strip():
+                continue
+            if not isinstance(purpose, str) or not purpose.strip():
+                continue
+            raw_events = raw_scene.get("key_events", [])
+            key_events = tuple(
+                event.strip()
+                for event in raw_events
+                if isinstance(event, str) and event.strip()
+            ) if isinstance(raw_events, list) else ()
+            raw_location = raw_scene.get("location")
+            raw_pov = raw_scene.get("pov_character")
+            raw_tone = raw_scene.get("emotional_tone")
+            scene_plans.append(
+                ScenePlan(
+                    scene_id=scene_id,
+                    purpose=purpose,
+                    pov=raw_pov.strip() if isinstance(raw_pov, str) and raw_pov.strip() else "protagonist",
+                    location=raw_location.strip() if isinstance(raw_location, str) and raw_location.strip() else None,
+                    key_events=key_events,
+                    entry_state="Continue from the accepted Chapter context without adding unrecorded state.",
+                    immediate_goal=key_events[0] if key_events else purpose,
+                    conflict=purpose,
+                    important_change=key_events[-1] if key_events else purpose,
+                    ending_state=raw_tone.strip() if isinstance(raw_tone, str) and raw_tone.strip() else purpose,
+                    continuity_constraints=(
+                        "Preserve accepted Story Identity and Structure commitments.",
+                        *current.outline_proposal.structure_constraints,
+                    ),
+                    source_cartographer_scene=dict(raw_scene),
+                )
+            )
+        if scene_plans:
+            return current.model_copy(update={"scene_plans": tuple(scene_plans)})
     scene = ScenePlan(
         scene_id="scene-01-01",
         purpose=plan.what_changes,

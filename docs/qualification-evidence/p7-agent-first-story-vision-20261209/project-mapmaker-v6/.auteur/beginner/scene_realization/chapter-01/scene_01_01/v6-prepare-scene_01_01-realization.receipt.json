@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+  "chapter_index": 1,
+  "scene_id": "scene_01_01",
+  "command_id": "v6-prepare-scene_01_01-realization",
+  "request_id": "scene_01_01-v6-prepare-scene_01_01-realization:4e37964cc6c6dcfd",
+  "request_sha256": "4e37964cc6c6dcfd3814c2ec62f1007d2519656df5a7c1414f629186addfce68",
+  "outline_sha256": "sha256:5b295d94200ca54fed0be267ea01476bd990301e134c69a5b6b9cdc81d238e22",
+  "chapter_sha256": "6b8546e6b839eeccc9f44654a9c6f0d762a7b695c7ab260a5ec16623bcf59307",
+  "excerpt_sha256": "a16713a893a576f370478bab9596f2e8d1d38fc183ab2da225ffecb63e962644",
+  "source_excerpt": "The mapmaker held the chart flat with two jars. The old route crossed the page in a sure blue line, then stopped where the paper showed only the pale fibers beneath the ink.\n\nOutside, the crossing festival was taking shape along the harbor. Boards leaned against the rail. Someone tested a bell and stopped after one clear note. The next tide would come before the festival was finished; everyone knew that much. The chart did not say what had happened to the marks beyond its last certain point.\n\nThe mapmaker set a dated copy beside the current chart. One by one, they compared the marks that appeared on both pages. A turn near the shore matched. A second mark, further along the route, matched too. Between them the old chart held a thin line; the newer one left room for the paper to show through.\n\nThey moved the lamp closer. The blank did not turn into a symbol. It did not become a warning simply because it interrupted the line. The mapmaker could say where the records agreed, and where they did not. The cause of the difference was outside the page.",
+  "request_file": "v6-prepare-scene_01_01-realization.request.json",
+  "response_file": "v6-prepare-scene_01_01-realization.response.json",
+  "candidate_file": "v6-prepare-scene_01_01-realization.candidate.yaml",
+  "response_sha256": "ed5f8890208bc0602405e0340c139854e944971a7d3df5d09de4f322725d33cd",
+  "candidate_sha256": "f11308754cebfb14c236bacc0aa416bdd952455b27a4cff217c75923cba7aa67",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:97de0298631c3c760d742f470fdff75391ec6b91d7160bd47ef35d6db487da8b",
+  "accepted_revision": 1
+}

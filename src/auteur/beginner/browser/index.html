@@ -16,6 +16,7 @@
       <p id="workspace-meta" aria-live="polite"></p>
     </div>
     <button id="home-button" type="button" hidden>Home</button>
+    <a id="studio-button" href="/studio.html" hidden>Open in Living Story Studio</a>
   </header>
 
   <section id="home-surface" class="home-surface" aria-label="Auteur Home">
@@ -265,6 +266,8 @@
         </div>
         <p><strong>Continue:</strong> <span id="book-next-story-action"></span></p>
         <button id="book-open-current-chapter" type="button" class="continue-button" hidden>Open current Chapter</button>
+        <button id="book-review-copy" type="button" class="continue-button" hidden>Download a copy to review</button>
+        <p id="book-review-copy-status" class="hint" role="status" aria-live="polite"></p>
 
         <details aria-label="Technical Book details" id="book-technical-details">
           <summary>Show details</summary>
@@ -276,6 +279,12 @@
           <div id="book-publication-status"></div>
           <p class="hint" id="book-authority-status"></p>
         </details>
+      </section>
+
+      <section aria-label="Book length" class="review-panel" id="book-length-panel" hidden>
+        <p class="card-position">One optional author decision</p>
+        <h2>Choose this Book’s length</h2>
+        <div id="book-length-body"></div>
       </section>
 
       <details id="refinement-panel" aria-label="Refine story interpretation" class="composition-panel">

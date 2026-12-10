@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "v6-revise-chapter-2-to-length",
+  "chapter_index": 2,
+  "candidate_id": "chapter-02-v6-revise-chapter-2-to-length",
+  "source_fingerprint": "29df7837a0211fbc668bcffb2a6078d494d25da50bedd6a04c3bf1a5ba764ea5",
+  "request_id": "chapter-02-v6-revise-chapter-2-to-length:b8135e6d84c65291",
+  "request_sha256": "b8135e6d84c6529115c87a72d490d7d8031ba742fcd63d2a507f2a6991d16218",
+  "artistic_goal": "Expand the embodied observation, exchanges, and dated-record checking already present so this Chapter falls within the Blueprint target of about 4,375 words (within 20 percent). Preserve the accepted two-scene outline and Chapter 1 history. Keep the chart cause and the sibling's private need unresolved; do not invent a route cause, danger claim, culprit, new named character, or extra scene. Keep all events inside the festival-board and chart-room scenes.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "741a4fd038168134fcefe95dc281e02aa16c75264eb7ce123c3a3b2937fc32cb",
+  "response_sha256": "a10935d6b098d9bdecc47071c8e9243ce12983c1426adfe7717bfbb7e5bcd5d0",
+  "response_file": "v6-revise-chapter-2-to-length.response.json",
+  "provider": "host-agent/active-agent-local/local-session",
+  "elapsed_seconds": null
+}

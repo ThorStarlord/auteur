@@ -221,7 +221,17 @@ def add_author_dimension(
         author_rationale=rationale,
         confirmed_by_author=True,
     )
-    return composition.model_copy(update={"dimensions": composition.dimensions + (dimension,)})
+    dimensions = composition.dimensions
+    if category is DimensionCategory.BOOK_LENGTH:
+        dimensions = tuple(
+            current.model_copy(update={"status": DimensionStatus.SUPERSEDED, "activation": GuidanceActivation.SUPPRESSED})
+            if current.category is DimensionCategory.BOOK_LENGTH
+            and current.origin in {DimensionOrigin.AUTHOR_DEFINED, DimensionOrigin.AUTHOR_MODIFIED}
+            and current.status is not DimensionStatus.SUPERSEDED
+            else current
+            for current in dimensions
+        )
+    return composition.model_copy(update={"dimensions": dimensions + (dimension,)})
 
 
 

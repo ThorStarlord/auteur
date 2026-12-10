@@ -24,7 +24,7 @@ from auteur.host_agent import (
 from auteur.narrative_realization.schema.scene_outline import SceneOutline, SceneStatus
 from auteur.narrative_realization.validator.knowledge_validator import KnowledgeValidator
 from auteur.project import resolve_chapter_directory
-from auteur.provenance import ArtifactStore, DependencyKind, DependencySource, DependencySpec, Lifecycle
+from auteur.provenance import ArtifactMetadata, ArtifactStore, DependencyKind, DependencySource, DependencySpec, Lifecycle
 
 from .application import BeginnerWorkspaceApplication
 from .post_draft import project_draft_review
@@ -835,31 +835,55 @@ def accept_scene_realization_handoff(
     scene_path = source["scene_path"]
     if scene_path is None:
         raise ValueError("Scene Realization target is missing")
-    _write_bytes_atomic(scene_path, candidate_content)
     store = ArtifactStore(source["root"])
-    dependencies = [
-        dependency
-        for dependency in store._infer_dependencies(scene_path, "scene_realization")
-        if dependency.artifact_type != "chapter_outline"
-    ]
-    dependencies.append(
-        DependencySpec(
-            artifact_id=store.artifact_id_for(source["outline_path"]),
-            artifact_type="chapter_outline",
-            path=source["outline_path"],
-            kind=DependencyKind.STRUCTURAL,
-            source=DependencySource.DECLARED,
-        )
+    descriptor, temporary_name = tempfile.mkstemp(
+        prefix=f".{scene_id}-preflight-",
+        suffix=".yaml",
+        dir=scene_path.parent,
     )
-    dependencies.append(
-        DependencySpec(
-            artifact_id=f"chapter_{chapter_index:02d}_accepted_prose",
-            artifact_type="accepted_chapter_prose",
-            path=source["final_path"],
-            kind=DependencyKind.SEMANTIC,
-            source=DependencySource.DECLARED,
+    os.close(descriptor)
+    preflight_path = Path(temporary_name)
+    try:
+        preflight_path.write_bytes(candidate_content)
+        dependencies = [
+            dependency
+            for dependency in store._infer_dependencies(preflight_path, "scene_realization")
+            if dependency.artifact_type != "chapter_outline"
+        ]
+        dependencies.append(
+            DependencySpec(
+                artifact_id=store.artifact_id_for(source["outline_path"]),
+                artifact_type="chapter_outline",
+                path=source["outline_path"],
+                kind=DependencyKind.STRUCTURAL,
+                source=DependencySource.DECLARED,
+            )
         )
-    )
+        dependencies.append(
+            DependencySpec(
+                artifact_id=f"chapter_{chapter_index:02d}_accepted_prose",
+                artifact_type="accepted_chapter_prose",
+                path=source["final_path"],
+                kind=DependencyKind.SEMANTIC,
+                source=DependencySource.DECLARED,
+            )
+        )
+        preflight = ArtifactMetadata(
+            artifact_id=store.artifact_id_for(scene_path),
+            artifact_type="scene_realization",
+            content_hash=store.content_hash(preflight_path),
+            dependencies=store._records(dependencies),
+        )
+        invalid_reasons = store._knowledge_invalid(preflight_path, preflight)
+        if invalid_reasons:
+            raise ValueError(
+                "Scene Realization failed Layer 3 knowledge validation: "
+                + "; ".join(invalid_reasons)
+            )
+    finally:
+        preflight_path.unlink(missing_ok=True)
+
+    _write_bytes_atomic(scene_path, candidate_content)
     metadata = store.accept(
         scene_path,
         "scene_realization",

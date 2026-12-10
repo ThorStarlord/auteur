@@ -1,0 +1,39 @@
+candidate_id: dated-records:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: replaced
+authority: canonical
+source_scene:
+  artifact_id: dated-records
+  revision: 2
+  content_hash: sha256:7ff270ef393276ee86e458af795995665b66643936f4e83cfcbeaf3ba54c791c
+  path: chapters\02\scenes\dated-records.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: active-agent-local
+  provider: host-agent
+  model: local-session
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:c9a40865f4052358718a0304c0f3a11ba39e0baefe16d90373982e737a71ed48
+generated_at: '2026-12-10T15:35:54.619046+00:00'
+accepted_at: '2026-12-10T15:35:54.883015+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

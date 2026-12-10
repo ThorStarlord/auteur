@@ -1,0 +1,54 @@
+artifact_id: chapter_04:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_04
+  revision: 1
+  content_hash: sha256:9cd6515d31ec3db543ef0036a26a458b014f6c6c37b92a469913dba6a2f952cf
+source_chapter_prose:
+  path: chapters/04/final.md
+  exists: true
+  content_hash: sha256:5a4424bd9593316f54a5dec97f8ef096664bf9f1835fe255a733c399f5d6896a
+  title: '# The Route on the Board'
+source_scenes:
+- scene_id: competing-readings
+  expression_candidate_id: competing-readings:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:836b59033f9d703bd1246e45ee85f7e25bf03f03b8e8b97e476a8c5555fa9d5b
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:0f950fdcbec751e042193f58fc5e85c98628fc792d77d6c501a077af8c7fe5f1
+  freshness: fresh
+  review_state: none
+- scene_id: qualified-public-record
+  expression_candidate_id: qualified-public-record:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:2732aff20aaf1ca52be4f28533887e8f4ca6fb9b29403cdece39dcdd1bcb19ad
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:7db15e9f68ae2bcb497e3b7e9b72b0cf9c09fa8c7f1e09d3f701195da3bccd26
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- competing-readings
+- qualified-public-record
+section_map:
+- section_id: chapter_04:title
+  kind: chapter_title
+- section_id: competing-readings
+  kind: scene
+  expression_revision: 1
+- section_id: qualified-public-record
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:f608b6444b6ae530ebcc68fd0df2923445cb2f3d0d0734798e296a644658d197
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-10T16:05:27.340236+00:00'
+accepted_by: simulated-author

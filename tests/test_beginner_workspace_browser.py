@@ -96,6 +96,34 @@ def test_browser_surfaces_explicit_blueprint_seed_before_chapter_work():
     assert "accepted Story Identity" in js
 
 
+def test_book_length_is_optional_author_identity_with_provisional_seed_disclosure():
+    js = _read(APP)
+    assert 'id="book-length-panel"' in _read(INDEX)
+    assert 'id="book-length-choice"' in js
+    assert 'value: "short_story"' in js
+    assert 'value: "novella"' in js
+    assert 'value: "novel"' in js
+    assert 'value: "epic_novel"' in js
+    assert 'category: "BOOK_LENGTH"' in js
+    assert 'sendAction("add-dimension"' in js
+    assert "Story Identity review and acceptance make it canonical." in js
+    assert "only a planning default" in js
+
+
+def test_accepted_book_length_opens_identity_revision_through_existing_owner():
+    js = _read(APP)
+    assert 'id="open-book-length-revision"' in js
+    assert 'sendAction("open-revision"' in js
+    assert 'stage: "story_identity"' in js
+
+
+def test_stale_outline_has_an_explicit_refresh_and_review_action():
+    js = _read(APP)
+    assert "data-stale-outline-refresh" in js
+    assert 'sendAction("propose-outline"' in js
+    assert "continuation.outline_proposal" in js
+
+
 def test_browser_files_exist_and_nonempty():
     for path in (INDEX, APP, STYLES):
         assert path.is_file(), f"missing browser file: {path}"

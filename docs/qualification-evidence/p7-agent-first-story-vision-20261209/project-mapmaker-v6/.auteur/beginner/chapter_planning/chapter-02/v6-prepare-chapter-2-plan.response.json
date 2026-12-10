@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-02-plan-v6-prepare-chapter-2-plan:26c90a32e79ad918",
+  "candidate_id": "chapter-02-plan-v6-prepare-chapter-2-plan",
+  "request_sha256": "26c90a32e79ad918b836660d97165fe9a41a1b81d5de372329df9fd6edf29bcb",
+  "text": "scope: chapter\nchapter_index: 2\nchapter_summary: \"At the crossing festival, the mapmaker records questions about the chart's blank stretch, then checks dated marks without turning absence into an explanation.\"\nscenes:\n  - scene_id: festival-board\n    pov_character: Mapmaker\n    location: crossing festival boards\n    summary: \"Neighbors ask whether the blank stretch means the route changed. The mapmaker records the question and leaves its cause and any danger unclaimed.\"\n    key_events:\n      - Record the question as unanswered.\n      - Keep the missing mark distinct from a claim about a route change.\n    emotional_tone: wonder under uncertainty\n    estimated_tension: 4\n  - scene_id: dated-records\n    pov_character: Mapmaker\n    location: coastal chart room\n    summary: \"The mapmaker compares the dated marks already available, copies only the points the record supports, and keeps the unsupported stretch open.\"\n    key_events:\n      - Find only partial support in the available dated records.\n      - Retain an open space for the unsupported segment.\n    emotional_tone: careful uncertainty\n    estimated_tension: 5\narc_pushes:\n  - \"The mapmaker moves from a private copy to handling a public question without claiming an explanation.\"\ncontract_compliance:\n  - rule: Preserve the author-stated unknowns\n    how_honored: \"The chart's cause and the sibling's private need remain open.\"\n  - rule: Use only evidence-supported route information\n    how_honored: \"The mapmaker copies supported marks and leaves the unsupported stretch open.\"\nexpected_elements_touched: []\nforbidden_tropes_avoided: []\nestimated_chapter_tension: 5\nthematic_reinforcement: \"Questions can be made public while explanations remain provisional.\"\nconflict_report: null\n",
+  "backend": "host-agent",
+  "runtime": "active-agent-local",
+  "model": "local-session",
+  "completed_at": "2026-12-10T14:49:49.995600+00:00",
+  "elapsed_seconds": null
+}

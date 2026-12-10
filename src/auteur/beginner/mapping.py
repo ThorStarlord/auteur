@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from collections.abc import Mapping
 
+from auteur.blueprint import LengthClass
 from auteur.identity import StoryIdentity
 
 from .contracts import (
@@ -35,7 +36,26 @@ def _candidate_for(
     dimension: WorkingDimension,
     vocabulary: Mapping[str, tuple[str, ...]],
 ) -> tuple[str, str, MappingStrength, MappingDisposition] | None:
-    if dimension.category is DimensionCategory.PRIMARY_ENGINE:
+    if dimension.category is DimensionCategory.BOOK_LENGTH:
+        normalized = "_".join(
+            dimension.label.casefold().replace("-", " ").replace("_", " ").split()
+        )
+        try:
+            length = LengthClass(normalized)
+        except ValueError:
+            candidate = None
+        else:
+            candidate = (
+                (
+                    "story_type.length_class",
+                    length.value,
+                    MappingStrength.DIRECT_DOMAIN_MAPPING,
+                    MappingDisposition.MAPS_TO_CANON,
+                )
+                if length is not LengthClass.SERIES
+                else None
+            )
+    elif dimension.category is DimensionCategory.PRIMARY_ENGINE:
         engine_genre = _ENGINE_GENRE.get(dimension.label)
         candidate = (
             (

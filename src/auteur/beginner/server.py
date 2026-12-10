@@ -103,7 +103,7 @@ from .chapter_planning import (
     prepare_chapter_plan,
     project_chapter_planning,
 )
-from .book_progress import project_book_progress
+from .book_progress import accepted_book_review_copy, project_book_progress
 from .post_draft import (
     accept_latest_chapter,
     prepare_creative_divergence_resolution,
@@ -569,6 +569,15 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 return
             if parts == ["api", "beginner", "book", "progress"]:
                 self._send_json(200, project_book_progress(self.project_root))
+                return
+            if parts == ["api", "beginner", "book", "review-copy"]:
+                try:
+                    review_copy = accepted_book_review_copy(self.project_root)
+                except FileNotFoundError as exc:
+                    raise BeginnerRequestError(404, str(exc)) from exc
+                except (OSError, ValueError, yaml.YAMLError) as exc:
+                    raise BeginnerRequestError(409, str(exc)) from exc
+                self._send_json(200, review_copy)
                 return
             if parts == ["api", "beginner", "workspaces"]:
                 self._send_json(

@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "command_id": "v6-correct-chapter-6-encoding",
+  "chapter_index": 6,
+  "candidate_id": "chapter-06-v6-correct-chapter-6-encoding",
+  "source_fingerprint": "21b347ed97561bc71a3b949a354df27723f7858592ed3e04938872faf162c329",
+  "request_id": "chapter-06-v6-correct-chapter-6-encoding:57c20d6b85dc07e9",
+  "request_sha256": "57c20d6b85dc07e9c229dddb0c72a500a7a5b3bc0ea2796267d55e43c82d59d3",
+  "draft_version": 2,
+  "candidate_sha256": "3212cb6f62e373b1f9efc1410fd614967f031ce44f5c8988fbafc8324de5808a",
+  "response_sha256": "cdc35cfe57309c10f4dab2ac723afab880fee40d8eba0c6f13ac5c8c3a9c8d2b",
+  "response_file": "v6-correct-chapter-6-encoding.response.json",
+  "provider": "host-agent/local-agent/gpt-6.2-encoding-repair",
+  "elapsed_seconds": null
+}
