@@ -373,3 +373,73 @@ def test_served_handoff_routes_review_and_accept_through_scene_owner(tmp_path: P
     finally:
         server.stop()
         thread.join(timeout=2)
+
+
+def test_browser_exposes_review_and_explicit_scene_acceptance_controls() -> None:
+    browser_dir = Path("src/auteur/beginner/browser")
+    html = (browser_dir / "index.html").read_text(encoding="utf-8")
+    app = (browser_dir / "app.js").read_text(encoding="utf-8")
+
+    assert 'id="scene-realization-prepare"' in html
+    assert 'id="scene-realization-review-response"' in html
+    assert 'id="scene-realization-accept"' in html
+    assert 'sceneRealizationUrl("prepare")' in app
+    assert 'sceneRealizationUrl("accept")' in app
+    assert "window.confirm" in app
+
+
+def test_served_browser_requires_fresh_scene_acceptance_before_chapter_two(
+    tmp_path: Path,
+) -> None:
+    playwright_api = pytest.importorskip("playwright.sync_api")
+    root = tmp_path / "project"
+    app = _accepted_chapter_workspace(root)
+    server = BeginnerWorkspaceServer(root, port=0)
+    thread = server.start_in_thread()
+    errors: list[str] = []
+
+    try:
+        with playwright_api.sync_playwright() as playwright:
+            browser = playwright.chromium.launch(headless=True, args=["--no-sandbox"])
+            page = browser.new_page()
+            page.on("pageerror", lambda error: errors.append(str(error)))
+            try:
+                page.goto(
+                    f"http://127.0.0.1:{server.port}/beginner.html"
+                    f"?workspace={app.workspace_id}&chapter=1"
+                )
+                page.locator("#scene-realization-handoff").wait_for(state="visible")
+                assert page.locator("#post-draft-plan-next").is_hidden()
+
+                with page.expect_response(
+                    lambda response: response.url.endswith("/scene-realization/prepare")
+                ) as prepared_response:
+                    page.locator("#scene-realization-prepare").click()
+                prepared = prepared_response.value.json()
+                page.locator("#scene-realization-agent-handoff").wait_for(state="visible")
+                request = load_host_agent_request(root / prepared["request_path"])
+                response = build_host_agent_response(request, json.dumps(_ready_scene()))
+                page.locator("#scene-realization-response").fill(
+                    json.dumps(response.model_dump())
+                )
+                page.locator("#scene-realization-review-response").click()
+                page.locator("#scene-realization-accept").wait_for(state="visible")
+                assert page.locator("#post-draft-plan-next").is_hidden()
+
+                page.on("dialog", lambda dialog: dialog.accept())
+                page.locator("#scene-realization-accept").click()
+                page.wait_for_function(
+                    "document.querySelector('#post-draft-plan-next').hidden === false"
+                )
+                assert "accepted, ready, valid, fresh" in page.locator(
+                    "#scene-realization-scenes"
+                ).inner_text()
+                page.locator("#post-draft-plan-next").click()
+                page.get_by_text("Chapter 2 context", exact=True).wait_for(state="visible")
+                assert errors == []
+            finally:
+                page.close()
+                browser.close()
+    finally:
+        server.stop()
+        thread.join(timeout=2)
