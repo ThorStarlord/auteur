@@ -15,13 +15,20 @@ from pathlib import Path
 from urllib.request import urlopen
 
 import pytest
+import yaml
 from playwright.sync_api import sync_playwright
 
 from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.beginner.studio_architecture import complete_architecture, project_architecture
 from auteur.beginner.studio_store import CanvasStore
 from auteur.host_agent import HostAgentRequest, build_host_agent_response
-from auteur.series.vertical_slice_models import ArtifactRef, RealizationCandidate, StateTransition
+from auteur.series.vertical_slice_models import (
+    ArtifactRef,
+    BookDirection,
+    RealizationCandidate,
+    SeriesDirection,
+    StateTransition,
+)
 from auteur.series.vertical_slice_service import SeriesVerticalSliceService
 
 REPO = Path(__file__).resolve().parents[1]
@@ -76,11 +83,17 @@ def projects(tmp_path_factory):
     accepted = damaged / ".auteur/series/vertical-slice/accepted/series-direction.yaml"
     accepted.write_text(accepted.read_text(encoding="utf-8").replace("Archive of Lies", "Archive of Truths"),
                         encoding="utf-8")
+    planning = root / "planning"
+    planning_service = _seed_later_book_planning(planning)
     servers = {}
-    for name in ("linked", "context", "none", "damaged"):
+    for name in ("linked", "context", "none", "damaged", "planning"):
         server = BeginnerWorkspaceServer(root / name, port=0)
         servers[name] = (server, server.start_in_thread())
-    yield {name: f"http://127.0.0.1:{server.port}" for name, (server, _thread) in servers.items()} | {"root": root}
+    yield {name: f"http://127.0.0.1:{server.port}" for name, (server, _thread) in servers.items()} | {
+        "root": root,
+        "planning_project": planning,
+        "planning_canonical_state": planning_service.load_canonical_state(),
+    }
     for server, thread in servers.values():
         server.stop()
         thread.join(timeout=5)
@@ -129,6 +142,45 @@ def accept_book_outcome(project):
     )
     service.propose_realization(candidate)
     service.accept_realization(candidate.candidate_id, accepted_by="browser test author")
+
+
+def _seed_later_book_planning(project):
+    seed_atelier(project, "atelier-small", SPECIMENS["atelier-small"])
+    service = SeriesVerticalSliceService(project)
+    series = SeriesDirection.model_validate(
+        yaml.safe_load((seed.SPARSE / "series_direction.yaml").read_text(encoding="utf-8"))
+    )
+    series_proposal = service.propose_series_direction(series)
+    service.accept_series_direction(series_proposal.proposal_id, accepted_by="browser test author")
+    book = BookDirection.model_validate(
+        yaml.safe_load((seed.SPARSE / "book_1_direction.yaml").read_text(encoding="utf-8"))
+    )
+    book_proposal = service.propose_book_direction(book)
+    accepted_book = service.accept_book_direction(book_proposal.proposal_id, accepted_by="browser test author")
+    outcome = RealizationCandidate(
+        candidate_id="studio-browser-planning-history",
+        book_number=1,
+        summary="A public choice establishes later pressure.",
+        transitions=[StateTransition(
+            transition_id="public-ledger-choice",
+            subject="the council",
+            attribute="ledger access",
+            after="the record is publicly readable",
+            explanation="The council accepts public access.",
+        )],
+        source_refs=[ArtifactRef(artifact_id=accepted_book.artifact_id, revision=1)],
+    )
+    service.accept_realization(
+        service.propose_realization(outcome).candidate_id,
+        accepted_by="browser test author",
+    )
+    return service
+
+
+def _accepted_digest(project):
+    root = project / ".auteur/series/vertical-slice/accepted"
+    return {str(path.relative_to(root)): hashlib.sha256(path.read_bytes()).hexdigest()
+            for path in sorted(root.rglob("*")) if path.is_file()}
 
 
 def test_a_concept_opens_the_book_that_records_it_and_returns(browser, projects):
@@ -221,6 +273,84 @@ def test_accepted_book_outcome_is_visible_in_served_series_context(browser, proj
     ):
         assert text in folio, text
     assert not writes and not errors
+
+
+def test_studio_records_later_book_intent_and_shows_current_map_and_focus(browser, projects):
+    project = projects["planning_project"]
+    accepted_before = _accepted_digest(project)
+    canonical_before = SeriesVerticalSliceService(project).load_canonical_state()
+    page, errors, writes, _ = open_atelier(browser, projects["planning"], "atelier-small")
+    planning_concept = page.evaluate(f"({SNAP}).concepts.find(c => c.facet === 'genres').id")
+    choose(page, planning_concept)
+    page.locator('#studio-atelier [data-key="series-open"]').click()
+    page.wait_for_function(f"({SNAP}).series.status === 'ready'", timeout=10000)
+
+    planning = page.locator(".atl-series-planning")
+    planning.get_by_label("Book number to plan").fill("2")
+    planning.locator('[data-key="series-planning-read"]').click()
+    planning.locator('input[type="checkbox"]').wait_for()
+    fact = planning.locator('input[type="checkbox"]').first
+    assert fact.is_visible()
+    planning.get_by_label("Planning intent for Book 2").fill(
+        "Carry the public record into a dispute about who may interpret it."
+    )
+    fact.check()
+    planning.locator('[data-key="series-planning-save"]').click()
+    page.wait_for_function(
+        "document.querySelector('.atl-repeat-plan')?.innerText.includes('Focus: current')",
+        timeout=10000,
+    )
+    folio = page.evaluate(FOLIO)
+    for text in (
+        "Noncanonical Series planning context",
+        "Carry the public record into a dispute about who may interpret it.",
+        "Global Map: current",
+        "Focus: current",
+        "public-ledger-choice",
+    ):
+        assert text in folio
+    assert any("series/books/2/planning" in url for url in writes)
+    assert _accepted_digest(project) == accepted_before
+    assert SeriesVerticalSliceService(project).load_canonical_state() == canonical_before
+
+    planning = page.locator(".atl-series-planning")
+    planning.get_by_label("Book number to plan").fill("2")
+    planning.locator('[data-key="series-planning-read"]').click()
+    fact = planning.locator('input[type="checkbox"]').first
+    fact.wait_for()
+    assert fact.is_checked()
+    owner = SeriesVerticalSliceService(project)
+    revision = RealizationCandidate(
+        candidate_id="studio-browser-planning-history-revised",
+        book_number=1,
+        summary="A revised accepted history fact.",
+        transitions=[StateTransition(
+            transition_id="public-ledger-choice",
+            subject="the council",
+            attribute="ledger access",
+            after="the record is publicly readable by residents",
+            explanation="The public record is preserved in a resident-accessible copy.",
+        )],
+        source_refs=[ArtifactRef(artifact_id="book-1-direction", revision=1)],
+    )
+    owner.propose_realization(revision)
+    owner.accept_realization_revision(
+        "realization-bundle-studio-browser-planning-history",
+        revision.candidate_id,
+        accepted_by="browser test author",
+    )
+    accepted_after_revision = _accepted_digest(project)
+    canonical_after_revision = owner.load_canonical_state()
+    planning.locator('[data-key="series-planning-save"]').click()
+    page.wait_for_function(
+        "document.querySelector('.atl-repeat-plan')?.innerText.includes('Focus: stale')",
+        timeout=10000,
+    )
+    assert "Not saved:" in page.locator(".atl-series-planning-status").inner_text()
+    assert "Global Map: stale" in page.locator(".atl-repeat-plan").inner_text()
+    assert _accepted_digest(project) == accepted_after_revision
+    assert SeriesVerticalSliceService(project).load_canonical_state() == canonical_after_revision
+    assert not errors, errors
 
 
 def test_damaged_and_stale_records_are_reported_and_withheld(browser, projects):

@@ -3874,6 +3874,17 @@
         },
         // Completed Book continuation is explicit and routed through the Series import/proposal/acceptance owners.
         seriesLifecycle: {
+          readPlanning: function(bookNumber){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/planning", {cache:"no-store"}).then(apiJson);
+          },
+          enterPlanning: function(bookNumber, intent, relevanceTokens){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/planning", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify({intent:intent, relevance_tokens:relevanceTokens||[]})}).then(apiJson);
+          },
           importBookSource: function(bookNumber, bookProject){
             if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
             return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +

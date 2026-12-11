@@ -38,6 +38,7 @@ from typing import Any
 
 
 from auteur.beginner.studio_store import CanvasStore
+from auteur.beginner.studio_series_planning import project_saved_repeated_planning
 from auteur.provenance.store import canonical_content_hash
 from auteur.series.continuity_validators import SetupPayoffValidator
 from auteur.series.graph import build_dependency_graph
@@ -51,7 +52,7 @@ from auteur.series.working_book_architecture import (
     book_accepted_series_history, book_develop_context, book_series_references,
 )
 
-SCHEMA = "studio-series-context/4"
+SCHEMA = "studio-series-context/5"
 SERIES_PLAN_PATH = "series_identity.yaml"
 NO_LINK = (
     "Nothing in the working Architecture or in these plans records that they refer to each other. "
@@ -678,12 +679,18 @@ def project_series_context(project_root: Path, canvas_id: str) -> dict[str, Any]
         "series_vertical_slice",
         "Unaccepted Book outcome proposals",
     )
+    repeated_planning = _guarded(
+        lambda: project_saved_repeated_planning(root),
+        "series_vertical_slice",
+        "Repeated Book planning",
+    )
     def read_planned_books() -> dict[str, Any]:
         books = _planned_books(root, store, direction)
         return {"state": "available" if books else "absent", "books": books}
 
     planned_books = _guarded(read_planned_books, "working_book_architecture", "Planned later Books")
-    sources = [working, plan, direction, outcomes, book_expression_sources, outcome_proposals]
+    sources = [working, plan, direction, outcomes, book_expression_sources, outcome_proposals,
+               repeated_planning]
     available = [s for s in sources if s["state"] not in {"absent"}]
     fingerprint = json.dumps([
         [(b.get("book_number"), b.get("state"), b.get("source", {}).get("content_hash"), b.get("freshness"),
@@ -704,6 +711,12 @@ def project_series_context(project_root: Path, canvas_id: str) -> dict[str, Any]
           p.get("candidate", {}).get("candidate_id", p.get("candidate_id")),
           p.get("candidate", {}).get("source_book_expression"), p.get("reason"))
          for p in outcome_proposals.get("proposals", [])],
+        [(b.get("book_number"), b.get("state"),
+          (b.get("planning_intent") or {}).get("intent"),
+          (b.get("sources") or {}).get("planning_intent", {}).get("content_hash"),
+          (b.get("global_map") or {}).get("freshness"),
+          (b.get("focus") or {}).get("state"))
+         for b in repeated_planning.get("books", [])],
         [(b.get("book_number"), b.get("state"), b.get("intent_source", {}).get("content_hash"),
           b.get("direction_source", {}).get("content_hash"), b.get("history_sha256"), b.get("expected_context"),
           b.get("reason")) for b in planned_books.get("books", [])],
@@ -724,6 +737,7 @@ def project_series_context(project_root: Path, canvas_id: str) -> dict[str, Any]
         "sources": {"working_books": working, "series_plan": plan, "series_direction": direction,
                     "series_outcomes": outcomes,
                     "book_expression_sources": book_expression_sources,
-                    "series_outcome_proposals": outcome_proposals,
+                     "series_outcome_proposals": outcome_proposals,
+                     "repeated_planning": repeated_planning,
                     "planned_books": planned_books},
     }

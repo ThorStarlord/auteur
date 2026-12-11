@@ -85,6 +85,10 @@ from .studio_projection import project_studio_graph
 from .studio_impact import preview_studio_impact
 from .studio_architecture_question_projection import project_architecture_questions
 from .studio_series_context import project_series_context
+from .studio_series_planning import (
+    enter_repeated_book_planning_from_studio,
+    project_repeated_book_planning,
+)
 from .studio_series_lifecycle import (
     accept_book_outcome,
     import_book_expression_source,
@@ -698,6 +702,23 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 except FileNotFoundError as exc:
                     raise BeginnerRequestError(404, "working canvas not found") from exc
                 return
+            if (len(parts) == 9 and parts[:4] == ["api", "beginner", "studio", "canvases"]
+                    and parts[5:7] == ["series", "books"] and parts[8] == "planning"):
+                try:
+                    book_number = int(parts[7])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "Book number must be an integer") from exc
+                if book_number <= 1:
+                    raise BeginnerRequestError(400, "Book number must be greater than 1")
+                try:
+                    CanvasStore(self.project_root, parts[4]).load()
+                except FileNotFoundError as exc:
+                    raise BeginnerRequestError(404, "working canvas not found") from exc
+                try:
+                    self._send_json(200, project_repeated_book_planning(self.project_root, book_number))
+                except (OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                return
             if (len(parts) == 6 and parts[:4] == ["api", "beginner", "studio", "canvases"]
                     and parts[5] == "architecture-questions"):
                 # Read-only: the working Architecture's open questions as recorded (continuing identities, earlier
@@ -846,6 +867,36 @@ class _RequestHandler(BaseHTTPRequestHandler):
         path = urlparse(self.path).path.rstrip("/") or "/"
         try:
             parts = [part for part in path.split("/") if part]
+            if (len(parts) == 9 and parts[:4] == ["api", "beginner", "studio", "canvases"]
+                    and parts[5:7] == ["series", "books"] and parts[8] == "planning"):
+                try:
+                    book_number = int(parts[7])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "Book number must be an integer") from exc
+                if book_number <= 1:
+                    raise BeginnerRequestError(400, "Book number must be greater than 1")
+                payload = self._read_json()
+                intent = payload.get("intent")
+                if not isinstance(intent, str) or not intent.strip():
+                    raise BeginnerRequestError(400, "intent must be a non-empty string")
+                relevance_tokens = payload.get("relevance_tokens", [])
+                if (not isinstance(relevance_tokens, list)
+                        or any(not isinstance(token, str) or not token for token in relevance_tokens)):
+                    raise BeginnerRequestError(400, "relevance_tokens must be a list of non-empty strings")
+                try:
+                    CanvasStore(self.project_root, parts[4]).load()
+                except FileNotFoundError as exc:
+                    raise BeginnerRequestError(404, "working canvas not found") from exc
+                try:
+                    self._send_json(200, enter_repeated_book_planning_from_studio(
+                        self.project_root,
+                        book_number,
+                        intent=intent,
+                        relevance_tokens=relevance_tokens,
+                    ))
+                except (OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                return
             if (len(parts) == 9 and parts[:4] == ["api", "beginner", "studio", "canvases"]
                     and parts[5:7] == ["series", "books"] and parts[8] == "source"):
                 try:

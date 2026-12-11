@@ -1507,10 +1507,16 @@ class SeriesVerticalSliceService:
         snapshot = self.store.load_global_map(book_number)
         if snapshot is None:
             return None
+        history = self.load_repeated_history_for_book(book_number)
+        current_source_revisions = [
+            history.series_ref,
+            *history.book_refs,
+            *history.realization_refs,
+        ]
         current_refs = {
             ref.artifact_id: ref.revision for ref in snapshot.source_revisions
         }
-        stale = any(
+        stale = current_source_revisions != snapshot.source_revisions or any(
             (metadata := self.store.artifact_store.current(artifact_id)) is None
             or metadata.revision != revision
             for artifact_id, revision in current_refs.items()
@@ -1750,9 +1756,13 @@ class SeriesVerticalSliceService:
         transition order. Only accepted facts are returned; proposed or
         unaccepted candidates never appear.
         """
-        return [ref for _book, _position, ref in self._accepted_fact_rows(
-            book_number
-        )]
+        return [ref for _book, _position, ref in self.list_accepted_fact_rows(book_number)]
+
+    def list_accepted_fact_rows(
+        self, book_number: int
+    ) -> list[tuple[int, int, AcceptedFactRef]]:
+        """Return accepted fact refs with their stable source-Book display position."""
+        return self._accepted_fact_rows(book_number)
 
     def _accepted_fact_rows(
         self, book_number: int
@@ -1800,7 +1810,7 @@ class SeriesVerticalSliceService:
         fallback and no alias system.
         """
         matches = []
-        for source_book, position, ref in self._accepted_fact_rows(book_number):
+        for source_book, position, ref in self.list_accepted_fact_rows(book_number):
             full = selection_token_display(
                 source_book, position, ref
             )

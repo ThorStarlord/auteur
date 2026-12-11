@@ -655,6 +655,28 @@ def test_global_map_revision_impact_keeps_downstream_accepted(tmp_path: Path) ->
     assert service.store.artifact_store.current("realization-bundle-book-3-realization").lifecycle.value == "accepted"
 
 
+def test_global_map_detects_a_newly_accepted_history_source(tmp_path: Path) -> None:
+    service = _prepare_three_books(tmp_path)
+    service.build_global_map(4)
+    added = RealizationCandidate(
+        candidate_id="book-3-additional-history",
+        book_number=3,
+        summary="Book 3 adds a separately accepted testimony fact.",
+        transitions=[StateTransition(
+            transition_id="witness-testimony-preserved",
+            subject="the witness",
+            attribute="testimony",
+            after="preserved in a public copy",
+            explanation="The witness chooses a public copy.",
+        )],
+        source_refs=[ArtifactRef(artifact_id="book-3-direction", revision=1)],
+    )
+    service.propose_realization(added)
+    service.accept_realization(added.candidate_id, accepted_by="author")
+
+    assert service.load_global_map(4).freshness == "stale"
+
+
 def test_series_revision_reports_each_affected_book_without_rewriting(tmp_path: Path) -> None:
     service = _prepare_three_books(tmp_path)
     series = service.load_accepted_series_direction()

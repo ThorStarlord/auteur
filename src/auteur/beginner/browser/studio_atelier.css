@@ -437,6 +437,12 @@
 .atl-tone-bad{border-left-color:#b0505a;color:#7a2f38}
 .atl-chip-accepted{background:#e7f1ea;border-color:#b9d4c1;color:#2f5a3d}
 .atl-series-owner{margin:4px 0 10px}
+.atl-series-planning,.atl-repeat-plan{margin:7px 0;padding:8px 10px;border:1px solid var(--atl-hair);border-radius:9px;background:#fbf8f2}
+.atl-repeat-plan .atl-series-subtitle{margin-top:0}
+.atl-series-planning-status{min-height:1.2em}
+.atl-repeat-sources,.atl-repeat-focus{margin:4px 0;padding-left:20px}
+.atl-repeat-sources li{overflow-wrap:anywhere}
+.atl-series-planning .atl-actions{display:flex;flex-wrap:wrap;gap:6px}
 .atl-series-record{margin:6px 0;padding:6px 9px;border:1px solid var(--atl-hair);border-radius:9px;background:var(--atl-card)}
 .atl-series-record>summary,.atl-series-sub>summary,.atl-series-how>summary{cursor:pointer;font:600 .8rem/1.35 var(--atl-sans);color:var(--atl-ink)}
 .atl-series-sub{margin:4px 0 4px 4px;padding:3px 0 3px 8px;border-left:1px solid var(--atl-hair)}
