@@ -14,6 +14,7 @@ from typing import Any
 
 import yaml
 
+from auteur.expression.book import BookExpressionStore
 from auteur.publish import PublishError, PublishingSnapshot
 
 
@@ -233,6 +234,7 @@ def _book_status(project_root: Path) -> dict[str, Any]:
         "latest_acceptance": None,
         "latest_completion": None,
         "accepted": False,
+        "proposal": None,
     }
 
     book_dir = project_root / "book" / "expression"
@@ -271,6 +273,50 @@ def _book_status(project_root: Path) -> dict[str, Any]:
             manuscripts = sorted(book_dir.glob("book_v*.md"))
             if manuscripts:
                 result["manuscript"] = f"exists ({manuscripts[-1].name})"
+
+    proposed_manifests = []
+    if book_dir.exists():
+        for path in book_dir.glob("book_v*.yaml"):
+            manifest = _read_yaml(path)
+            revision = manifest.get("revision") if manifest else None
+            if (
+                manifest
+                and manifest.get("lifecycle") == "proposed"
+                and type(revision) is int
+            ):
+                proposed_manifests.append((revision, path, manifest))
+
+    if proposed_manifests:
+        revision, manifest_path, manifest = max(
+            proposed_manifests, key=lambda item: item[0]
+        )
+        expression_id = manifest.get("book_expression_id")
+        try:
+            inspected = BookExpressionStore(project_root).inspect(expression_id)
+            freshness = inspected["freshness"]
+        except (
+            FileNotFoundError,
+            OSError,
+            AttributeError,
+            KeyError,
+            TypeError,
+            ValueError,
+            yaml.YAMLError,
+        ):
+            freshness = "unavailable"
+        manuscript_path = manifest_path.with_suffix(".md")
+        manuscript = manuscript_path.name if manuscript_path.exists() else "missing"
+        result["proposal"] = {
+            "expression_id": expression_id,
+            "revision": revision,
+            "freshness": freshness,
+            "manuscript": manuscript,
+        }
+        if not result["accepted"] and result["expression"] == "missing":
+            result["expression"] = f"proposed (rev {revision})"
+            result["manuscript"] = (
+                f"candidate ({manuscript})" if manuscript != "missing" else "missing"
+            )
 
     reconciliation_dir = _book_reconciliation_dir(project_root)
 
@@ -794,6 +840,13 @@ def format_status(status: dict[str, Any], verbose: bool = False) -> str:
     book = status.get("book", {})
     lines.append("\nBook:")
     lines.append(f"  Expression: {book.get('expression', 'missing')}")
+    proposal = book.get("proposal")
+    if isinstance(proposal, dict):
+        lines.append(
+            f"  Proposal: rev {proposal.get('revision', '?')} "
+            f"({proposal.get('freshness', 'unknown')}), candidate: "
+            f"{proposal.get('manuscript', 'missing')}"
+        )
     lines.append(f"  Acceptances: {book.get('acceptances', 0)}")
     if book.get("completions"):
         lines.append(f"  Completions: {book.get('completions', 0)}")

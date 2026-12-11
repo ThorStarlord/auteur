@@ -26,11 +26,78 @@ def _make_accepted_book(tmp_path: Path) -> Path:
     return project
 
 
+def _make_proposed_book(tmp_path: Path) -> Path:
+    project = tmp_path / "project"
+    project.mkdir(parents=True)
+    copy_bootstrap_template(project)
+    BookExpressionStore(project).compose(
+        ["chapter_01", "chapter_02"], title="The Lantern at Low Water"
+    )
+    return project
+
+
 def test_missing_blueprint_suggestion_uses_supported_init_syntax(tmp_path: Path) -> None:
     suggestion = _suggest_command(tmp_path)
 
     assert suggestion is not None
     assert "auteur init <project_path> --from blueprint.yaml" in suggestion
+
+
+def test_status_reports_proposed_book_expression_without_claiming_acceptance(
+    tmp_path: Path,
+) -> None:
+    project = _make_proposed_book(tmp_path)
+
+    status = gather_status(project)
+
+    assert status["book"]["expression"] == "proposed (rev 1)"
+    assert status["book"]["manuscript"] == "candidate (book_v001.md)"
+    assert status["book"]["proposal"] == {
+        "expression_id": "book_01:expression_v001",
+        "revision": 1,
+        "freshness": "fresh",
+        "manuscript": "book_v001.md",
+    }
+    assert status["book"]["accepted"] is False
+    assert status["stages"]["assembly"]["complete"] is False
+    assert "Proposal: rev 1 (fresh), candidate: book_v001.md" in format_status(
+        status
+    )
+
+
+def test_status_preserves_accepted_book_while_reporting_new_proposal(
+    tmp_path: Path,
+) -> None:
+    project = _make_accepted_book(tmp_path)
+    proposed = BookExpressionStore(project).compose(
+        ["chapter_01", "chapter_02"], title="A Different Lantern"
+    )
+
+    status = gather_status(project)
+
+    assert status["book"]["expression"] == "accepted (rev 1)"
+    assert status["book"]["accepted"] is True
+    assert status["book"]["proposal"] == {
+        "expression_id": proposed["book_expression_id"],
+        "revision": 2,
+        "freshness": "fresh",
+        "manuscript": "book_v002.md",
+    }
+    assert status["stages"]["assembly"]["complete"] is True
+
+
+def test_status_reports_proposed_book_freshness_from_current_sources(
+    tmp_path: Path,
+) -> None:
+    project = _make_proposed_book(tmp_path)
+    (project / "book" / "structure.yaml").write_text(
+        "book_id: book_01\nchapters:\n  - chapter_02\n  - chapter_01\n",
+        encoding="utf-8",
+    )
+
+    status = gather_status(project)
+
+    assert status["book"]["proposal"]["freshness"] == "stale"
 
 
 def test_status_counts_current_structure_diagnostic_reports(tmp_path: Path) -> None:

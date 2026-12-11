@@ -75,6 +75,13 @@ This promotes the latest `draft_v*.md` to `final.md`, then records a manual acce
 
 Use this when a human edits a rejected draft and wants to accept it.
 
+## Book Proposal Status
+
+`auteur status --project <project>` reports the latest proposed Book Expression
+and its current freshness separately from accepted Book content. Its manuscript
+is identified as a candidate. A proposal remains unaccepted and does not mark
+Book assembly complete until the Book owner accepts it.
+
 ## Retry Flow
 
 ```powershell
