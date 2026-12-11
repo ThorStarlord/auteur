@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Protocol
 
 from auteur.blueprint import Genre, StoryMode, TargetExperience
@@ -346,13 +346,45 @@ class _DirectionTemplate:
     stakes: str
     change: str
     genre: Genre
+    tradeoff: str | None = None
+    risk: str | None = None
 
 
 _ENGINE_TEMPLATES: dict[str, _DirectionTemplate] = {
+    "Interpreting an incomplete chart": _DirectionTemplate(
+        title="What the chart leaves blank",
+        core_answer=(
+            "The {chart}'s gaps can carry a fair question about what the records support, without deciding why "
+            "the chart changed or what its missing entries mean."
+        ),
+        target_experience="curiosity",
+        want="Understand what the {chart}'s visible gaps can support.",
+        resistance=(
+            "The {chart} is incomplete, while its cause remains unestablished."
+        ),
+        conflict=(
+            "The wish for a complete explanation against the limit of what the {chart} actually shows."
+        ),
+        stakes=(
+            "Whether anyone can rely on the {chart} without claiming more than its entries establish."
+        ),
+        change=(
+            "They decide what can be trusted about the incomplete {chart} while leaving its cause open."
+        ),
+        genre=Genre.OTHER,
+        tradeoff=(
+            "Chart-first: keeps visible evidence and curiosity central; the relationship matters through decisions "
+            "about what that evidence means."
+        ),
+        risk=(
+            "If the missing entries offer no observable pattern, this focus may leave the chart's mystery without a "
+            "fair clue."
+        ),
+    ),
     "Investigation and revelation": _DirectionTemplate(
         title="The unraveling case",
         core_answer="The truth will surface, and knowing it will cost the protagonist something.",
-        target_experience="dread",
+        target_experience="curiosity",
         want="Uncover what actually happened.",
         resistance="The truth is buried under misdirection and self-protection.",
         conflict="The need for certainty against the cost of exposure.",
@@ -453,6 +485,63 @@ _RELATIONSHIP_TEMPLATE = _DirectionTemplate(
     genre=Genre.OTHER,
 )
 
+_TRUST_SHARING_TEMPLATE = _DirectionTemplate(
+    title="A choice about what to share",
+    core_answer=(
+        "Trust and sharing become a choice about {focus}, leaving its cause and any private needs unresolved."
+    ),
+    target_experience="curiosity",
+    want="Decide what to trust and share about {focus}.",
+    resistance="Some information about {focus} remains unestablished.",
+    conflict=(
+        "Make a shared choice without turning missing information about {focus} into a claim about its cause or "
+        "either person's motive."
+    ),
+    stakes=(
+        "Whether trust can support a hopeful choice while some information about {focus} remains unknown."
+    ),
+    change=(
+        "They choose what to share and trust now, without claiming to know what remains outside the record."
+    ),
+    genre=Genre.OTHER,
+    tradeoff=(
+        "Relationship-first: gives trust and sharing immediate weight, with less emphasis on explaining {focus}."
+    ),
+    risk=(
+        "Keep {focus} materially involved in their choice so trust and sharing do not become abstract."
+    ),
+)
+
+
+def _chart_reference(premise: str) -> str:
+    lowered = premise.casefold()
+    return next(
+        (reference for reference in ("wind chart", "tide chart", "weather chart", "route chart")
+         if reference in lowered),
+        "chart",
+    )
+
+
+def _focus_reference(premise: str) -> str:
+    lowered = premise.casefold()
+    if "chart" not in lowered:
+        return "the shared situation"
+    chart = _chart_reference(premise)
+    if any(signal in lowered for signal in ("incomplete", "blank", "gap", "missing", "changed")):
+        return f"the incomplete {chart}"
+    return f"the {chart}"
+
+
+def _materialize_template(template: _DirectionTemplate, premise: str) -> _DirectionTemplate:
+    values = {
+        name: value.format(chart=_chart_reference(premise), focus=_focus_reference(premise))
+        if isinstance(value, str)
+        else value
+        for name, value in vars(template).items()
+    }
+    return replace(template, **values)
+
+
 _IDENTITY_TEMPLATE = _DirectionTemplate(
     title="The exposed self",
     core_answer="The hidden self cannot stay hidden, and exposure rewrites every relationship.",
@@ -492,6 +581,30 @@ def _identity_from_template(
         ),
         recommendation_mode=RecommendationMode.OPEN_ENDED,
     )
+
+
+def _explicit_experience_override(premise: str) -> str | None:
+    lowered = premise.casefold()
+    experiences = (
+        "wonder",
+        "curiosity",
+        "suspense",
+        "dread",
+        "tension",
+        "unease",
+        "hope",
+    )
+    matches = [
+        (position, experience)
+        for experience in experiences
+        for marker in (
+            f"i want {experience}",
+            f"i want to feel {experience}",
+            f"i want readers to feel {experience}",
+        )
+        if (position := lowered.find(marker)) >= 0
+    ]
+    return min(matches)[1] if matches else None
 
 
 class DeterministicDiscoveryRecommender:
@@ -561,7 +674,12 @@ class DeterministicDiscoveryRecommender:
         if engine_component is not None:
             frames.append((engine_component, engine_template or _GENERIC_OUTWARD_TEMPLATE))
         if relationship_component is not None:
-            frames.append((relationship_component, _RELATIONSHIP_TEMPLATE))
+            relationship_template = (
+                _RELATIONSHIP_TEMPLATE
+                if relationship_component.label == "Relationship betrayal"
+                else _TRUST_SHARING_TEMPLATE
+            )
+            frames.append((relationship_component, relationship_template))
         if identity_component is not None:
             frames.append((identity_component, _IDENTITY_TEMPLATE))
         if len(frames) < 2:
@@ -570,15 +688,18 @@ class DeterministicDiscoveryRecommender:
             frames.append((None, _GENERIC_OUTWARD_TEMPLATE))
 
         architecture_summary = _architecture_summary(analysis)
-        # When a relationship dynamic is active it supplies the emotional
-        # promise, matching the composition rule in mapping.py so the
-        # synthesized candidate integrates instead of raising a spurious
-        # composition tension.
-        experience_override = (
-            "jealous uncertainty" if relationship_component is not None else None
+        # Preserve a relationship direction's emotional promise. Otherwise,
+        # keep deterministic Mystery candidates on the genre's curiosity-led
+        # reader experience instead of inheriting a generic template's dread.
+        experience_override = _explicit_experience_override(premise) or (
+            "jealous uncertainty"
+            if relationship_component is not None and relationship_component.label == "Relationship betrayal"
+            else "curiosity" if primary_genre in {Genre.MYSTERY, Genre.COZY_MYSTERY}
+            else None
         )
         directions: list[DiscoveryDirection] = []
         for component, template in frames:
+            template = _materialize_template(template, premise)
             source_ids = (
                 tuple(item.component_id for item in active)
                 if component is None
@@ -601,8 +722,8 @@ class DeterministicDiscoveryRecommender:
                     summary=summary,
                     identity_candidate=identity_candidate,
                     architecture_summary=architecture_summary,
-                    tradeoffs=(template.resistance,),
-                    risks=(template.conflict,),
+                    tradeoffs=(template.tradeoff or template.resistance,),
+                    risks=(template.risk or template.conflict,),
                     source_analysis_id=analysis.analysis_id,
                     source_component_ids=source_ids,
                 )

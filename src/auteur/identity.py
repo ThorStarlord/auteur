@@ -955,7 +955,17 @@ def compile_to_blueprint(identity: StoryIdentity) -> StoryBlueprint:
     )
 
     # 7. Characters
-    if identity.story_type.mode == StoryMode.TRAGIC:
+    explicit_protagonist_arcs = [
+        character.arc_type
+        for character in identity.characters
+        if character.structural_role == CharacterRole.PROTAGONIST
+        and character.arc_type is not None
+    ]
+    if len(explicit_protagonist_arcs) == 1:
+        # A declared Identity arc is stronger than the compiler's genre-based
+        # placeholder. Ambiguous protagonist declarations stay unresolved.
+        protagonist_arc = explicit_protagonist_arcs[0]
+    elif identity.story_type.mode == StoryMode.TRAGIC:
         protagonist_arc = ArcType.CORRUPTION
     elif identity.story_type.genre == Genre.MYSTERY:
         protagonist_arc = ArcType.FLAT
@@ -1007,8 +1017,11 @@ def compile_to_blueprint(identity: StoryIdentity) -> StoryBlueprint:
     # 8. Tension Waveform
     tension_targets = []
     if constants.estimated_chapters <= 1:
+        # A one-chapter story uses the chapter as its whole-work container.
+        # Its single scalar tension target describes the chapter-wide average,
+        # not an opening climax or a chapter that starts at the ending.
         tension_targets = [
-            TensionTarget(chapter_index=1, score=9, label="opening_climax")
+            TensionTarget(chapter_index=1, score=5, label="whole_story")
         ]
     else:
         opening_idx = 1
