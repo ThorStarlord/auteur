@@ -5,6 +5,7 @@ project's Series plan and Directions are offered as context, never as related pl
 changes nothing, and Back (or Escape) returns to the same concept, trail and camera.
 """
 import copy
+import hashlib
 import json
 import os
 import shutil
@@ -25,8 +26,13 @@ from auteur.series.vertical_slice_service import SeriesVerticalSliceService
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "scripts"))
+sys.path.insert(0, str(REPO / "tests"))
 import seed_series_context_study as seed  # noqa: E402
 from seed_atelier_study import SPECIMENS, seed as seed_atelier  # noqa: E402
+from test_series_book_expression_import import (  # noqa: E402
+    _accept_reconciled_book,
+    _prepare_series_project,
+)
 
 LEDGER = "structure|structure-node:eng_ledger"
 SOURCE = "structure|structure-node:eng_source"
@@ -61,8 +67,7 @@ def projects(tmp_path_factory):
     context = root / "context"
     seed_atelier(context, "atelier-small", SPECIMENS["atelier-small"])
     shutil.copyfile(seed.FULL_PLAN, context / "series_identity.yaml")
-    seed.seed_sparse(context)
-    accept_book_outcome(context)
+    seed.seed_sparse(context, accepted_outcome=True)
     seed_atelier(root / "none", "atelier-small", SPECIMENS["atelier-small"])
     damaged = root / "damaged"
     seed.remove_node(seed.seed_spring(damaged), seed.REMOVED_NODE)
@@ -361,3 +366,145 @@ def test_a_new_hypothesis_replaces_an_untouched_suggestion_but_keeps_the_authors
     time.sleep(0.5)
     assert page.locator(FIELD).first.input_value() == "My own question."
     assert not writes and not errors
+
+
+def test_studio_connects_accepted_book_proposes_and_explicitly_accepts_series_outcome(browser, tmp_path):
+    series_project = tmp_path / "series-project"
+    identity_candidate = tmp_path / "identity-candidates" / "book-3.yaml"
+    service, identity_candidate, _source_record = _prepare_series_project(series_project, identity_candidate)
+    book_project = tmp_path / "book-project"
+    _accept_reconciled_book(book_project, identity_candidate)
+    book_before = {
+        path.relative_to(book_project): hashlib.sha256(path.read_bytes()).hexdigest()
+        for path in book_project.rglob("*") if path.is_file()
+    }
+    seed_atelier(series_project, "atelier-small", SPECIMENS["atelier-small"])
+    server = BeginnerWorkspaceServer(series_project, port=0)
+    thread = server.start_in_thread()
+    try:
+        page, errors, writes, _ = open_atelier(browser, f"http://127.0.0.1:{server.port}", "atelier-small")
+        genre = next(c["id"] for c in page.evaluate(SNAP)["concepts"] if c["facet"] == "genres")
+        choose(page, genre)
+        page.locator('#studio-atelier [data-key="series-open"]').click()
+        page.wait_for_function(f"({SNAP}).series.status === 'ready'", timeout=10000)
+        book = page.locator('#studio-atelier [data-key="series-lifecycle-book:3"]')
+        book.locator("summary").click()
+        book.locator('input[aria-label="Separate Book project folder"]').fill(str(book_project))
+        book.locator('[data-key="series-book-source-import:3"]').click()
+        page.wait_for_function(
+            "document.querySelector('#studio-atelier .atl-series-lifecycle').innerText.includes('Current accepted Book Expression')",
+            timeout=20000,
+        )
+        book = page.locator('#studio-atelier [data-key="series-lifecycle-book:3"]')
+        assert "Series receipt book-expression-source-" in book.inner_text()
+
+        book.locator('textarea[aria-label="What changed in this Book?"]').fill(
+            "Mara treats the inspection mark as evidence of a present condition, not proof of when it formed."
+        )
+        book.locator('input[aria-label="Who or what changed?"]').fill("Mara")
+        book.locator('input[aria-label="What changed?"]').fill("interpretation of the inspection mark")
+        book.locator('input[aria-label="New value"]').fill(
+            "The mark records a present condition; its formation time remains unknown."
+        )
+        book.locator('textarea[aria-label="Why this change matters"]').fill(
+            "The accepted Book distinguishes observation from a claim about cause or timing."
+        )
+        book.locator('button[type="submit"]').click()
+        page.wait_for_function(
+            "document.querySelector('#studio-atelier .atl-series-proposal') !== null",
+            timeout=20000,
+        )
+        proposal = page.locator('#studio-atelier .atl-series-proposal')
+        proposal.locator("summary").click()
+        assert "This is a proposal, not accepted Series state." in proposal.inner_text()
+        assert "Mara" in proposal.inner_text() and "formation time remains unknown" in proposal.inner_text()
+        assert service.store.load_accepted_realization_bundles() == []
+        proposal.locator('button[data-key^="series-outcome-accept:"]').click()
+        page.wait_for_function(
+            "document.querySelector('#studio-atelier .atl-series-owner[aria-label=\"Accepted Book outcomes · this project\"]')?.innerText.includes('Book 3 accepted outcome')",
+            timeout=20000,
+        )
+        accepted = service.store.load_accepted_realization_bundles()
+        assert len(accepted) == 1
+        source = accepted[0][0].source_book_expression
+        assert source is not None and source.source_receipt_id
+        assert len(writes) == 3 and all("/series/" in url for url in writes)
+        assert not errors, errors
+        book_after = {
+            path.relative_to(book_project): hashlib.sha256(path.read_bytes()).hexdigest()
+            for path in book_project.rglob("*") if path.is_file()
+        }
+        assert book_after == book_before
+        page.close()
+    finally:
+        server.stop()
+        thread.join(timeout=5)
+
+
+def test_studio_surfaces_unreadable_pending_series_outcome(browser, tmp_path):
+    series_project = tmp_path / "series-project"
+    seed_atelier(series_project, "atelier-small", SPECIMENS["atelier-small"])
+    shutil.copyfile(seed.FULL_PLAN, series_project / "series_identity.yaml")
+    seed.seed_sparse(series_project)
+    service = SeriesVerticalSliceService(series_project)
+    book_direction = service.load_accepted_book_direction(1)
+    assert book_direction is not None
+    refreshed_book = service.propose_book_direction(book_direction.direction)
+    service.accept_book_direction(refreshed_book.proposal_id, accepted_by="browser test author")
+    accept_book_outcome(series_project)
+
+    metadata = service.load_book_direction_metadata(1)
+    assert metadata is not None
+    candidate_id = "unreadable-studio-outcome"
+    service.propose_realization(RealizationCandidate(
+        candidate_id=candidate_id,
+        book_number=1,
+        summary="A pending proposal that will become unreadable.",
+        transitions=[StateTransition(
+            transition_id="unreadable-transition",
+            subject="Mara",
+            attribute="interpretation",
+            after="the mark remains unexplained",
+            explanation="The source does not establish when the mark formed.",
+        )],
+        source_refs=[ArtifactRef(artifact_id=metadata.artifact_id, revision=metadata.revision)],
+    ))
+    service.store.realization_candidate_path(candidate_id).write_text(
+        "candidate_id: [invalid", encoding="utf-8"
+    )
+    series_direction = service.store.accepted_series_direction_path
+    series_direction.write_text(
+        series_direction.read_text(encoding="utf-8").replace(
+            "Archive of Lies", "Archive of Truths", 1
+        ),
+        encoding="utf-8",
+    )
+    service.store.accepted_book_direction_path(1).write_text(
+        "direction: [invalid", encoding="utf-8"
+    )
+
+    server = BeginnerWorkspaceServer(series_project, port=0)
+    thread = server.start_in_thread()
+    try:
+        page, errors, _writes, _ = open_atelier(
+            browser, f"http://127.0.0.1:{server.port}", "atelier-small"
+        )
+        genre = next(c["id"] for c in page.evaluate(SNAP)["concepts"] if c["facet"] == "genres")
+        choose(page, genre)
+        page.locator('#studio-atelier [data-key="series-open"]').click()
+        diagnostic = page.locator("#studio-atelier .atl-series-unavailable-proposal")
+        page.wait_for_function(
+            "document.querySelector('#studio-atelier .atl-series-unavailable-proposal') !== null",
+            timeout=10000,
+        )
+        assert candidate_id in diagnostic.inner_text()
+        assert "could not be read" in diagnostic.inner_text()
+        assert diagnostic.locator("p").count() == 1
+        assert "accepted Series Directions cannot be verified" in page.locator(
+            "#studio-atelier .atl-series-lifecycle"
+        ).inner_text()
+        assert not errors, errors
+        page.close()
+    finally:
+        server.stop()
+        thread.join(timeout=5)
