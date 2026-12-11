@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import shlex
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -485,15 +486,111 @@ def _find_blocks(project_root: Path) -> list[dict[str, str]]:
     return blocks
 
 
-def _suggest_command(project_root: Path) -> str | None:
+def _beginner_workspace_progress(project_root: Path) -> dict[str, Any] | None:
+    """Project one unambiguous persisted Beginner workspace without changing it."""
+    from auteur.beginner.continuation import accepted_milestone_fingerprint
+    from auteur.beginner.persistence import BeginnerPersistenceError, BeginnerSessionStore
+    from auteur.beginner.workspace_index import list_workspace_summaries
+
+    root = Path(project_root).resolve()
+    summaries = list_workspace_summaries(root)
+    if not summaries:
+        return None
+    if len(summaries) > 1:
+        return {
+            "status": "ambiguous",
+            "workspace_ids": sorted(summary.workspace_id for summary in summaries),
+        }
+
+    summary = summaries[0]
+    try:
+        session = BeginnerSessionStore(root, summary.workspace_id).load()
+    except (BeginnerPersistenceError, OSError, ValueError):
+        return {
+            "status": "unavailable",
+            "workspace_id": summary.workspace_id,
+            "title": summary.title,
+        }
+
+    continuation = session.continuation
+    accepted_milestones = {
+        reference.milestone_id for reference in session.accepted_milestones
+    }
+    handoff = continuation.draft_handoff if continuation is not None else None
+    ready = (
+        (root / "blueprint.yaml").is_file()
+        and _read_yaml(root / "blueprint.yaml") is not None
+        and {"story_identity", "whole_story_structure"}.issubset(accepted_milestones)
+        and continuation is not None
+        and not continuation.stale
+        and continuation.outline_accepted
+        and continuation.chapter_plan_accepted
+        and continuation.scene_plans_accepted
+        and bool(continuation.scene_plans)
+        and handoff is not None
+        and handoff.status == "ready"
+        and handoff.chapter_index == 1
+        and handoff.source_fingerprint
+        == accepted_milestone_fingerprint(session.accepted_milestones)
+    )
+    chapter_one_accepted = (
+        ready and _legacy_chapter_prose_status(root, "01") == "accepted"
+    )
+
+    result: dict[str, Any] = {
+        "status": (
+            "chapter_accepted"
+            if chapter_one_accepted
+            else "chapter_draft_ready"
+            if ready
+            else "present"
+        ),
+        "workspace_id": summary.workspace_id,
+        "title": summary.title,
+        "session_version": session.session_version,
+        "accepted_milestones": sorted(accepted_milestones),
+    }
+    if ready:
+        result["chapter_index"] = 1
+    if ready and not chapter_one_accepted:
+        result["suggested_command"] = (
+            "python -m auteur.beginner.chapter_generation "
+            f"--project {shlex.quote(str(root))} --chapter 1 "
+            f"--workspace-id {summary.workspace_id} "
+            f"--expected-session-version {session.session_version} prepare "
+            f"--command-id workflow-chapter-01-{summary.workspace_id}-v{session.session_version}"
+        )
+    return result
+
+
+def _suggest_command(
+    project_root: Path,
+    beginner_workspace: dict[str, Any] | None = None,
+) -> str | None:
     """Suggest the next sensible CLI command based on project state."""
+    if (
+        isinstance(beginner_workspace, dict)
+        and beginner_workspace.get("status") == "ambiguous"
+    ):
+        return None
+    if (
+        isinstance(beginner_workspace, dict)
+        and beginner_workspace.get("status") == "chapter_draft_ready"
+        and isinstance(beginner_workspace.get("suggested_command"), str)
+    ):
+        return beginner_workspace["suggested_command"]
+
     bp_path = project_root / "blueprint.yaml"
-    identity_path = project_root / "story_identity.yaml"
+    identity_paths = [
+        project_root / "story_identity.yaml",
+        project_root / ".auteur" / "state" / "artifacts" / "story_identity.yaml",
+    ]
+    identity_path = next((path for path in identity_paths if _read_yaml(path)), None)
+    if identity_path is None:
+        return f"auteur story-discovery start --project {project_root}"
 
     if not bp_path.exists() or not bp_path.is_file():
-        if identity_path.exists():
-            return f"auteur blueprint seed {identity_path} --output {bp_path}"
-        return "auteur identity compile <story_identity.yaml> --output blueprint.yaml && auteur init <project_path> --from blueprint.yaml"
+        return f"auteur blueprint seed {identity_path} --output {bp_path}"
 
     chapter_dirs = sorted(project_root.glob("chapters/*"))
     has_accepted_chapters = False
@@ -751,7 +848,8 @@ def gather_status(project_root: Path) -> dict[str, Any]:
             break
 
     # Suggested command
-    suggested = _suggest_command(root)
+    beginner_workspace = _beginner_workspace_progress(root)
+    suggested = _suggest_command(root, beginner_workspace)
     if series and series.get("next_command"):
         suggested = str(series["next_command"])
 
@@ -769,6 +867,7 @@ def gather_status(project_root: Path) -> dict[str, Any]:
         "chapters": chapters,
         "book": book,
         "series": series,
+        "beginner_workspace": beginner_workspace,
         "reconciliation": reconciliation,
         "lifecycle": lifecycle_data,
         "commitment": commitment_data,
@@ -913,6 +1012,25 @@ def format_status(status: dict[str, Any], verbose: bool = False) -> str:
             lines.append(f"  {series['next_command']}")
         if series.get("error"):
             lines.append(f"  Detail: {series['error']}")
+
+    beginner_workspace = status.get("beginner_workspace")
+    if isinstance(beginner_workspace, dict):
+        workspace_status = beginner_workspace.get("status", "unavailable")
+        if workspace_status == "ambiguous":
+            ids = beginner_workspace.get("workspace_ids", [])
+            lines.append(f"\nBeginner workspace: choose a workspace ({', '.join(ids)})")
+        else:
+            lines.append(
+                "\nBeginner workspace: "
+                f"{beginner_workspace.get('title', beginner_workspace.get('workspace_id', 'unavailable'))} "
+                f"({workspace_status.replace('_', ' ')})"
+            )
+            if (
+                beginner_workspace.get("suggested_command")
+                and status.get("suggested_command")
+                == beginner_workspace["suggested_command"]
+            ):
+                lines.append(f"  Next: {beginner_workspace['suggested_command']}")
 
     # Reconciliation
     recon = status.get("reconciliation", {})

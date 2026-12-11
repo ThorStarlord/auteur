@@ -410,6 +410,28 @@ def recommend_actions(
     if decisions:
         decision_actions = integrate_decision_actions(decisions, cs)
 
+    beginner_workspace = status.get("beginner_workspace") if isinstance(status, dict) else None
+    beginner_action: WorkflowAction | None = None
+    series = status.get("series") if isinstance(status, dict) else None
+    series_has_priority = isinstance(series, dict) and bool(series.get("next_command"))
+    if (
+        cs in {WorkflowStage.REALIZATION, WorkflowStage.DRAFTING}
+        and not series_has_priority
+        and isinstance(beginner_workspace, dict)
+        and beginner_workspace.get("status") == "chapter_draft_ready"
+        and isinstance(beginner_workspace.get("suggested_command"), str)
+    ):
+        beginner_action = WorkflowAction(
+            label="Prepare Chapter 1 from accepted Beginner plans",
+            command=beginner_workspace["suggested_command"],
+            authority=AuthorityLevel.CANDIDATE_GENERATION,
+            description=(
+                "Prepare a noncanonical Chapter request from this workspace's fresh, "
+                "accepted Outline, Chapter plan, and Scene plans. This does not draft "
+                "or accept literary material."
+            ),
+        )
+
     # When no decisions are open, pure workflow behavior
     if not decision_actions:
         if cs is None:
@@ -419,6 +441,10 @@ def recommend_actions(
                 authority=AuthorityLevel.READ_ONLY,
                 description="All workflow stages are complete.",
             ))
+            return actions
+
+        if beginner_action is not None:
+            actions.append(beginner_action)
             return actions
 
         if cs == WorkflowStage.IDENTITY:
@@ -555,6 +581,9 @@ def recommend_actions(
 
     # Append current-stage workflow action if it exists (for context)
     if cs is not None:
+        if beginner_action is not None:
+            actions.append(beginner_action)
+            return actions
         stage_labels = {
             WorkflowStage.IDENTITY: "Current stage: Identity — continue with story definition",
             WorkflowStage.STRUCTURE: "Current stage: Structure — continue with structural planning",
