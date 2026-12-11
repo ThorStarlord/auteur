@@ -1658,7 +1658,7 @@ class SeriesVerticalSliceService:
         *,
         history: AcceptedHistorySnapshot | None = None,
     ) -> bool:
-        """Check a saved continuity context against current owner inputs without saving."""
+        """Check a saved continuity context or Map-derived Focus without saving."""
         if self.store.load_planning_entry(book_number) is None:
             return False
         saved = self.store.load_repeated_book_context(book_number)
@@ -1668,7 +1668,15 @@ class SeriesVerticalSliceService:
             expected = self.build_repeated_book_context(book_number, history=history)
         except ValueError:
             return False
-        return saved == expected
+        if saved == expected:
+            return True
+        if not saved.derivation_version.endswith("+global-map"):
+            return False
+        snapshot = self.load_global_map(book_number)
+        planning_intent = self.store.load_book_planning_intent(book_number)
+        if snapshot is None or snapshot.freshness != "fresh" or planning_intent is None:
+            return False
+        return saved == select_focus_from_global_map(snapshot, planning_intent)
 
     def selected_repeated_decision_context(
         self, proposal_id: str, book_number: int
@@ -1750,9 +1758,13 @@ class SeriesVerticalSliceService:
         transition order. Only accepted facts are returned; proposed or
         unaccepted candidates never appear.
         """
-        return [ref for _book, _position, ref in self._accepted_fact_rows(
-            book_number
-        )]
+        return [ref for _book, _position, ref in self.list_accepted_fact_rows(book_number)]
+
+    def list_accepted_fact_rows(
+        self, book_number: int
+    ) -> list[tuple[int, int, AcceptedFactRef]]:
+        """Return accepted fact refs with their stable source-Book display position."""
+        return self._accepted_fact_rows(book_number)
 
     def _accepted_fact_rows(
         self, book_number: int
@@ -1800,7 +1812,7 @@ class SeriesVerticalSliceService:
         fallback and no alias system.
         """
         matches = []
-        for source_book, position, ref in self._accepted_fact_rows(book_number):
+        for source_book, position, ref in self.list_accepted_fact_rows(book_number):
             full = selection_token_display(
                 source_book, position, ref
             )
