@@ -561,6 +561,9 @@ def project_series_context(project_root: Path, canvas_id: str) -> dict[str, Any]
     """
     root = Path(project_root).resolve()
     store = CanvasStore(root, canvas_id)
+    # Each Studio read gets one fresh store. Reuse the same immutable accepted-history snapshot when
+    # several owner projections ask about that Book; never retain it across requests or edits.
+    store._accepted_series_history_cache = {}
     store.load()
     working = _guarded(lambda: _working_books(store), "working_book_architecture", "Working Book architectures")
     plan = _guarded(lambda: _series_plan(root), "series_identity", "Series plan")
