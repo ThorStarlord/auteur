@@ -179,5 +179,41 @@
     },
     "result": "Studio saves and recovers the author's later-Book intent, derives current Map/Focus from accepted facts, rejects stale submissions before writes, and refreshes stale projections after newly accepted source history.",
     "limits": "focused exact-source validation only; not full regression, human usability, release qualification, or M6 completion"
+  },
+  "studio_series_book_direction_implementation": {
+    "issue": 707,
+    "accepted_decision": "Use saved later-Book intent and current owner-derived Map/Focus for a first-class Studio host-agent handoff; keep the response noncanonical, require explicit acceptance through the existing Series owner, refuse stale context, then continue through the existing Working Book owner.",
+    "served_routes": [
+      "GET /api/beginner/studio/canvases/{canvas}/series/books/{book_number}/direction",
+      "POST /api/beginner/studio/canvases/{canvas}/series/books/{book_number}/direction/prepare",
+      "POST /api/beginner/studio/canvases/{canvas}/series/books/{book_number}/direction/host-agent-response",
+      "POST /api/beginner/studio/canvases/{canvas}/series/books/{book_number}/direction/accept"
+    ],
+    "owner_path": "Studio host request -> BookDirection validation -> SeriesVerticalSliceService proposal and explicit acceptance -> existing Working Book Architecture owner",
+    "source_binding": [
+      "accepted Series Direction and revision",
+      "saved planning intent and source hash",
+      "selected accepted history facts",
+      "current Global Map",
+      "current Map-derived Focus"
+    ],
+    "authority": "The host response remains a proposal; acceptance is an explicit author action through SeriesVerticalSliceService. A changed source refuses response submission or acceptance before any canonical write. No model call is made by Auteur.",
+    "freshness_repair": "Map-derived Focus is validated against the exact current Global Map and planning intent; newly accepted history invalidates the previous Map and Focus.",
+    "served_journey": "The browser journey saves later-Book intent, prepares and submits a complete host response, explicitly accepts the Book Direction, starts a Working Book request through its owner, and recovers that pending request after Studio reload.",
+    "validation": {
+      "tests/test_beginner_studio_series_book_direction.py": "6 passed",
+      "tests/test_beginner_studio_series_planning.py": "6 passed",
+      "tests/test_beginner_studio_atelier_series_browser.py": "14 passed",
+      "tests/test_series_vertical_slice_global_map.py tests/test_series_repeated_map_focus.py tests/test_series_project_continuation.py": "passed",
+      "tests/test_series_working_book_architecture.py tests/test_beginner_studio_book_development.py tests/test_beginner_studio_series_context.py": "passed",
+      "ruff_changed_python_files": "passed",
+      "node_syntax_checks": "passed",
+      "node_test_studio_atelier_series": "7 passed",
+      "git_diff_check": "passed"
+    },
+    "candidate_source_commit": "6c141cc4b0b10b4fee0be14dc7e220d86e18d49e",
+    "remote_pr": 703,
+    "remote_pr_branch": "codex/series-book7-20261206",
+    "limits": "Focused source and served owner-flow evidence only. This does not establish joint C1-C12/M6, human usability, independent creative effectiveness, full L3 regression, or release qualification; Book 11 has no realized prose or accepted outcome. Pytest exited 0; Windows emitted a post-exit cleanup PermissionError for its shared pytest-current symlink."
   }
 }
