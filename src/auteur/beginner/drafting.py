@@ -39,7 +39,7 @@ def _write_json_atomic(path: Path, payload: dict[str, Any]) -> None:
     temporary.replace(path)
 
 
-def _outline_from_continuation(continuation: ContinuationState) -> dict[str, Any]:
+def outline_from_accepted_continuation(continuation: ContinuationState) -> dict[str, Any]:
     plan = continuation.chapter_plan
     if plan is None or not continuation.chapter_plan_accepted:
         raise ValueError("accept the Chapter 1 plan before drafting")
@@ -127,7 +127,7 @@ def draft_candidate_chapter(
 
     project_root = Path(project_root)
     project = _project_for_candidate(project_root)
-    outline = _outline_from_continuation(continuation)
+    outline = outline_from_accepted_continuation(continuation)
     project.write_outline(1, outline)
 
     receipt_path = project_root / ".auteur" / "beginner" / "drafting" / f"{command_id}.json"

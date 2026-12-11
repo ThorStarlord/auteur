@@ -150,6 +150,23 @@ def _load_outline(root: Path, chapter_index: int) -> dict[str, Any]:
     }
 
 
+def _projected_outline(value: dict[str, Any], chapter_index: int) -> dict[str, Any]:
+    if not isinstance(value, dict):
+        raise ValueError("accepted Chapter outline must be a mapping")
+    existing = value.get("chapter_index")
+    if existing is not None and existing != chapter_index:
+        raise ValueError("accepted Chapter outline belongs to a different Chapter")
+    scenes = value.get("scenes", [])
+    if not isinstance(scenes, list) or any(not isinstance(scene, dict) for scene in scenes):
+        raise ValueError("accepted Chapter outline scenes must be inline mappings")
+    return {
+        **value,
+        "scenes": scenes,
+        "scope": value.get("scope", "chapter"),
+        "chapter_index": chapter_index,
+    }
+
+
 def _revision_source(
     root: Path,
     chapter_index: int,
@@ -182,22 +199,28 @@ def _render(
     selected_expression_refs: list[str] | tuple[str, ...] = (),
     artistic_goal: str | None = None,
     revision_draft_version: int | None = None,
+    planning_outline: dict[str, Any] | None = None,
+    planning_source_fingerprint: str | None = None,
+    allow_empty_initial_bible: bool = False,
 ) -> tuple[str, str, dict[str, Any], str]:
+    if not (root / "bible.json").is_file():
+        if not allow_empty_initial_bible or chapter_index != 1:
+            raise FileNotFoundError("accepted story state is required before Chapter-N drafting")
+        # Project.load creates the same empty initial StoryBible as Project.init.
+        Project.load(root)
     plan = build_contextual_chapter_plan(
         root, chapter_index,
         selected_expression_refs=selected_expression_refs,
         artistic_goal=artistic_goal,
     )
     if not plan.draft_handoff_ready:
-        raise ValueError(f"Chapter {chapter_index} is not ready for drafting")
+        if planning_outline is None:
+            raise ValueError(f"Chapter {chapter_index} is not ready for drafting")
     author_context = plan.context.get("author_context")
     if not isinstance(author_context, dict):
         raise ValueError("Chapter-N contextual plan is missing author_context")
     if not (root / "blueprint.yaml").is_file():
         raise FileNotFoundError("accepted blueprint is required before Chapter drafting")
-    if not (root / "bible.json").is_file():
-        raise FileNotFoundError("accepted story state is required before Chapter-N drafting")
-
     prior_draft = None
     if revision_draft_version is not None:
         if not isinstance(artistic_goal, str) or not artistic_goal.strip():
@@ -207,7 +230,11 @@ def _render(
 
     project = Project.load(root)
     system, user = render_bard_prompt(
-        outline=_load_outline(root, chapter_index),
+        outline=(
+            _load_outline(root, chapter_index)
+            if planning_outline is None
+            else _projected_outline(planning_outline, chapter_index)
+        ),
         bible=project.bible,
         blueprint=project.blueprint,
         chapter_index=chapter_index,
@@ -224,6 +251,8 @@ def _render(
                 "system": system,
                 "user": user,
                 "settings": settings,
+                **({"planning_source_fingerprint": planning_source_fingerprint}
+                   if planning_source_fingerprint is not None else {}),
             },
             ensure_ascii=False,
             sort_keys=True,
@@ -250,10 +279,22 @@ def prepare_chapter_generation(
     selected_expression_refs: list[str] | tuple[str, ...] = (),
     artistic_goal: str | None = None,
     revision_draft_version: int | None = None,
+    planning_outline: dict[str, Any] | None = None,
+    planning_source: dict[str, Any] | None = None,
+    allow_empty_initial_bible: bool = False,
 ) -> PreparedChapterGeneration:
     """Prepare the exact Bard request for the active host coding agent."""
     if chapter_index < 1:
         raise ValueError("chapter_index must be positive")
+    if (planning_outline is None) != (planning_source is None):
+        raise ValueError("accepted Chapter planning outline and provenance must be supplied together")
+    if allow_empty_initial_bible and planning_source is None:
+        raise ValueError("empty initial story state is supported only for an accepted Chapter handoff")
+    if planning_outline is not None:
+        _projected_outline(planning_outline, chapter_index)
+        source_fingerprint = planning_source.get("continuation_fingerprint")
+        if not isinstance(source_fingerprint, str) or not re.fullmatch(r"[0-9a-f]{64}", source_fingerprint):
+            raise ValueError("accepted Chapter planning provenance requires its fingerprint")
     command_id = _safe_command_id(command_id)
     root = Path(project_root).resolve()
     artifacts = _generation_dir(root, chapter_index)
@@ -264,6 +305,12 @@ def prepare_chapter_generation(
         selected_expression_refs=selected_expression_refs,
         artistic_goal=artistic_goal,
         revision_draft_version=revision_draft_version,
+        planning_outline=planning_outline,
+        planning_source_fingerprint=(
+            planning_source.get("continuation_fingerprint")
+            if planning_source is not None else None
+        ),
+        allow_empty_initial_bible=allow_empty_initial_bible,
     )
 
     if receipt_path.is_file():
@@ -301,6 +348,8 @@ def prepare_chapter_generation(
                 **({"artistic_goal": artistic_goal} if artistic_goal is not None else {}),
                 **({"revision_draft_version": revision_draft_version}
                    if revision_draft_version is not None else {}),
+                **({"planning_source": planning_source} if planning_source is not None else {}),
+                **({"planning_outline": planning_outline} if planning_outline is not None else {}),
             },
         )
 
@@ -353,6 +402,8 @@ def complete_chapter_generation(
     *,
     command_id: str,
     response_payload: HostAgentResponse | dict[str, Any],
+    planning_outline: dict[str, Any] | None = None,
+    planning_source: dict[str, Any] | None = None,
 ) -> CompletedChapterGeneration:
     """Validate an exact, current response and write one Working draft."""
     if chapter_index < 1:
@@ -370,6 +421,12 @@ def complete_chapter_generation(
         raise ValueError("Chapter generation receipt belongs to another Chapter")
     request = load_host_agent_request(request_path)
     _assert_receipt_request(receipt, request)
+    recorded_planning_source = receipt.get("planning_source")
+    if recorded_planning_source != planning_source:
+        if recorded_planning_source is not None or planning_source is not None:
+            raise ValueError("accepted Chapter planning source changed after request preparation")
+    if (recorded_planning_source is None) != (planning_outline is None):
+        raise ValueError("accepted Chapter planning projection is required to complete this request")
     response = validate_host_agent_response(request, response_payload)
     prose = postprocess_draft(response.text)
     if not prose:
@@ -393,6 +450,11 @@ def complete_chapter_generation(
         selected_expression_refs=receipt.get("selected_expression_refs", ()),
         artistic_goal=receipt.get("artistic_goal"),
         revision_draft_version=receipt.get("revision_draft_version"),
+        planning_outline=planning_outline,
+        planning_source_fingerprint=(
+            planning_source.get("continuation_fingerprint")
+            if planning_source is not None else None
+        ),
     )
     if receipt.get("source_fingerprint") != current_fingerprint:
         raise ValueError("Chapter generation response is stale because story context changed")
@@ -455,7 +517,38 @@ def complete_chapter_generation(
     return _completed(root, _read_json(receipt_path))
 
 
-__all__ = ["CompletedChapterGeneration", "PreparedChapterGeneration", "complete_chapter_generation", "prepare_chapter_generation"]
+def replay_completed_chapter_generation(
+    project_root: Path,
+    chapter_index: int,
+    *,
+    command_id: str,
+    response_payload: HostAgentResponse | dict[str, Any],
+) -> CompletedChapterGeneration | None:
+    """Replay an exact completed response through the existing Chapter owner."""
+    root = Path(project_root).resolve()
+    receipt_path = _generation_dir(root, chapter_index) / f"{_safe_command_id(command_id)}.receipt.json"
+    if not receipt_path.is_file():
+        return None
+    receipt = _read_json(receipt_path)
+    if receipt.get("status") != "complete":
+        return None
+    return complete_chapter_generation(
+        root,
+        chapter_index,
+        command_id=command_id,
+        response_payload=response_payload,
+        planning_outline=receipt.get("planning_outline"),
+        planning_source=receipt.get("planning_source"),
+    )
+
+
+__all__ = [
+    "CompletedChapterGeneration",
+    "PreparedChapterGeneration",
+    "complete_chapter_generation",
+    "prepare_chapter_generation",
+    "replay_completed_chapter_generation",
+]
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -467,6 +560,15 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Inspect, prepare or complete a Chapter request.")
     parser.add_argument("--project", type=Path, required=True)
     parser.add_argument("--chapter", type=int, required=True)
+    parser.add_argument(
+        "--workspace-id",
+        help="Use the workspace's accepted Beginner Chapter/Scene plans as the request source.",
+    )
+    parser.add_argument(
+        "--expected-session-version",
+        type=int,
+        help="Required with --workspace-id to bind the command to the current workspace state.",
+    )
     actions = parser.add_subparsers(dest="action", required=True)
     actions.add_parser("inspect", help="Read the current accepted Expression index.")
     prepare = actions.add_parser("prepare", help="Prepare the existing host-agent request.")
@@ -486,7 +588,13 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     try:
+        if args.workspace_id is not None and args.expected_session_version is None:
+            raise ValueError("--expected-session-version is required with --workspace-id")
+        if args.workspace_id is not None and args.chapter != 1:
+            raise ValueError("the Beginner continuation currently hands off Chapter 1")
         if args.action == "inspect":
+            if args.workspace_id is not None:
+                raise ValueError("inspect currently reads the project Chapter owner directly")
             plan = build_contextual_chapter_plan(args.project.resolve(), args.chapter)
             context = plan.context["author_context"]
             result = {
@@ -496,17 +604,40 @@ def main(argv: list[str] | None = None) -> int:
                 "selection": context["selection"],
             }
         elif args.action == "prepare":
-            result = asdict(prepare_chapter_generation(
-                args.project, args.chapter, command_id=args.command_id,
-                selected_expression_refs=args.expression_ref,
-                artistic_goal=args.artistic_goal,
-                revision_draft_version=args.revision_draft_version,
-            ))
+            if args.workspace_id is None:
+                prepared = prepare_chapter_generation(
+                    args.project, args.chapter, command_id=args.command_id,
+                    selected_expression_refs=args.expression_ref,
+                    artistic_goal=args.artistic_goal,
+                    revision_draft_version=args.revision_draft_version,
+                )
+            else:
+                from .application import BeginnerWorkspaceApplication
+
+                prepared = BeginnerWorkspaceApplication(
+                    args.project, args.workspace_id
+                ).prepare_host_agent_chapter_generation(
+                    expected_session_version=args.expected_session_version,
+                    command_id=args.command_id,
+                )
+            result = asdict(prepared)
         else:
-            result = asdict(complete_chapter_generation(
-                args.project, args.chapter, command_id=args.command_id,
-                response_payload=_read_json(args.response_file),
-            ))
+            if args.workspace_id is None:
+                completed = complete_chapter_generation(
+                    args.project, args.chapter, command_id=args.command_id,
+                    response_payload=_read_json(args.response_file),
+                )
+            else:
+                from .application import BeginnerWorkspaceApplication
+
+                completed = BeginnerWorkspaceApplication(
+                    args.project, args.workspace_id
+                ).complete_host_agent_chapter_generation(
+                    expected_session_version=args.expected_session_version,
+                    command_id=args.command_id,
+                    response_payload=_read_json(args.response_file),
+                )
+            result = asdict(completed)
     except (OSError, ValueError, RuntimeError) as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 2
