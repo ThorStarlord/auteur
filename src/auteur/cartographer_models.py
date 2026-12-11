@@ -139,8 +139,19 @@ class PlanningCall(BaseModel):
                 f"1..{blueprint.structure.estimated_chapters}."
             )
 
-        act_idx = blueprint.current_act(chapter_index)
-        emotional_target = _emotional_target_for_act(blueprint, act_idx)
+        whole_work_chapter = blueprint.structure.estimated_chapters == 1
+        if whole_work_chapter:
+            act_idx = None
+            emotional_target = "\n".join(
+                f"{tone.label}: {tone.tone}"
+                for tone in sorted(
+                    blueprint.emotional_design.per_act_tones,
+                    key=lambda item: item.act_index,
+                )
+            ) or blueprint.emotional_design.overall_emotional_arc
+        else:
+            act_idx = blueprint.current_act(chapter_index)
+            emotional_target = _emotional_target_for_act(blueprint, act_idx)
         tension = blueprint.tension_waveform.target_for(chapter_index)
         contract = blueprint.contract
 
