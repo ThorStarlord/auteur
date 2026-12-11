@@ -2192,6 +2192,18 @@
       svg.appendChild(line);
     });
   }
+  function renderWorkingContentPreview(item) {
+    var scene = item.kind === "scene";
+    $("write").hidden = !scene;
+    $("scene-preview").hidden = !scene;
+    var preview = scene ? String(item.content || "").trim() : "";
+    $("scene-preview-text").textContent = preview
+      ? (preview.length > 280 ? preview.slice(0, 280).trimEnd() + "…" : preview)
+      : "No prose yet. Write this scene to start drafting.";
+    $("working-content-label").textContent = scene
+      ? "Working scene prose (same text as the writing editor)" : "Working note";
+    $("save").textContent = scene ? "Save working prose" : "Save working note";
+  }
   function renderInspector() {
     renderWritingReturn();
     var source = state.workspace === "realization" && state.derived &&
@@ -2360,12 +2372,7 @@
       : "Choose a visible working or source item to inspect it.";
     if (!item) return;
     $("title").value = item.title; $("group").value = item.group || ""; $("kind").value = item.kind; $("content").value = item.content;
-    $("write").hidden = item.kind !== "scene";
-    var preview = item.kind === "scene" ? String(item.content || "").trim() : "";
-    $("scene-preview").hidden = item.kind !== "scene";
-    $("scene-preview-text").textContent = preview
-      ? (preview.length > 280 ? preview.slice(0, 280).trimEnd() + "…" : preview)
-      : "No prose yet. Write this scene to start drafting.";
+    renderWorkingContentPreview(item);
     var target = $("target"); target.replaceChildren();
     state.items.filter(function (entry) { return entry.id !== item.id; }).forEach(function (entry) {
       var opt = document.createElement("option"); opt.value = entry.id; opt.textContent = entry.title; target.appendChild(opt);
@@ -3242,7 +3249,7 @@
     item.content = $("content").value;
     item.group = $("group").value.trim();
     if (item.id === "story-vision") $("vision-text").value = item.content;
-    $("write").hidden = item.kind !== "scene";
+    renderWorkingContentPreview(item);
     Array.prototype.forEach.call(document.querySelectorAll(".node"), function (node) {
       if (node.dataset.itemId !== item.id) return;
       var label = node.querySelector(".label");
@@ -3392,6 +3399,7 @@
     state.writingOrigin = null;
     $("scene-heading").textContent = item.title;
     renderSceneConnections(item);
+    renderSceneWorkingContext(item);
     renderSceneProposal(item, true);
     $("scene-text").value = item.content;
     $("scene-premise").value = item.scene_premise || "";
@@ -3635,6 +3643,33 @@
       suggestions.appendChild(none);
     }
     $("scene-proposal-notice").textContent = notices.join(" ");
+  }
+  function renderSceneWorkingContext(scene) {
+    var panel = $("scene-working-context"), list = $("scene-working-context-list");
+    panel.open = false; list.replaceChildren();
+    var seen = new Set();
+    state.connections.forEach(function (edge) {
+      if (edge.source !== scene.id && edge.target !== scene.id) return;
+      var otherId = edge.source === scene.id ? edge.target : edge.source;
+      if (seen.has(otherId)) return;
+      var other = state.items.find(function (item) { return item.id === otherId; });
+      if (!other || other.kind === "scene" || !String(other.content || "").trim()) return;
+      seen.add(otherId);
+      var entry = document.createElement("article"), heading = document.createElement("h3"), text = document.createElement("p");
+      heading.textContent = other.title + " (" + other.kind + ")";
+      entry.appendChild(heading);
+      var attribution = [];
+      if (other.source_authority === "operator_placeholder") attribution.push("Operator-supplied placeholder");
+      if (other.proposal_origin) attribution.push("Copied from a proposal");
+      if (other.intention_status) attribution.push(other.intention_status + " intention");
+      if (attribution.length) {
+        var provenance = document.createElement("p"); provenance.className = "muted";
+        provenance.textContent = attribution.join("; "); entry.appendChild(provenance);
+      }
+      text.className = "scene-context-text"; text.textContent = other.content;
+      entry.appendChild(text); list.appendChild(entry);
+    });
+    panel.hidden = !list.children.length;
   }
   function renderSceneConnections(scene) {
     var list = $("scene-connection-list"); list.replaceChildren();
