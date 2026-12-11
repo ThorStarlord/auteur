@@ -2,11 +2,13 @@
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import os
 import re
-from dataclasses import dataclass
+import sys
+from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
 
@@ -390,3 +392,260 @@ def complete_chapter_plan(
         chapter_index, command_id, "proposed", command_id, candidate_path,
         outline.get("chapter_summary"), None,
     )
+
+
+def accept_chapter_plan(
+    project_root: Path,
+    chapter_index: int,
+    *,
+    candidate_id: str,
+    command_id: str,
+) -> AcceptedChapterPlan:
+    if type(chapter_index) is not int or chapter_index <= 1:
+        raise ValueError("Chapter-N planning is for Chapters after the first accepted Chapter")
+    candidate_id = _safe_id(candidate_id)
+    command_id = _safe_id(command_id)
+    root = Path(project_root).resolve()
+    receipt_path = _receipt_path(root, chapter_index, candidate_id)
+    if not receipt_path.is_file():
+        raise FileNotFoundError("Chapter plan proposal does not exist")
+    receipt = _read_json(receipt_path)
+    if receipt.get("status") == "accepted":
+        existing = _chapter_outline_path(root, chapter_index)
+        snapshot_path = _candidate_path(root, receipt)
+        content_hash = receipt.get("accepted_content_sha256")
+        artifact_content_hash = receipt.get("accepted_artifact_content_hash")
+        acceptance_command_id = receipt.get("acceptance_command_id")
+        accepted_artifact_id = receipt.get("accepted_artifact_id")
+        accepted_revision = receipt.get("accepted_revision")
+        if not isinstance(content_hash, str) or not re.fullmatch(r"[0-9a-f]{64}", content_hash):
+            raise ValueError("accepted Chapter plan receipt has no valid content hash")
+        if not isinstance(acceptance_command_id, str) or not acceptance_command_id:
+            raise ValueError("accepted Chapter plan receipt has no acceptance command")
+        if not isinstance(accepted_artifact_id, str) or type(accepted_revision) is not int or accepted_revision < 1:
+            raise ValueError("accepted Chapter plan receipt has no valid accepted artifact identity")
+        historical = ArtifactStore(root).get_revision(accepted_artifact_id, accepted_revision)
+        if (
+            historical.artifact_id != accepted_artifact_id
+            or historical.revision != accepted_revision
+            or historical.lifecycle is not Lifecycle.ACCEPTED
+            or historical.content_hash != artifact_content_hash
+        ):
+            raise ValueError("accepted Chapter plan revision does not match its receipt")
+        if hashlib.sha256(snapshot_path.read_bytes()).hexdigest() != content_hash:
+            raise ValueError("accepted Chapter plan snapshot does not match its receipt")
+        return AcceptedChapterPlan(
+            chapter_index,
+            acceptance_command_id,
+            "accepted",
+            snapshot_path,
+            existing,
+            content_hash,
+        )
+    if receipt.get("status") != "proposed":
+        raise ValueError("only a current Chapter plan proposal can be accepted")
+    _, _, source_fingerprint, _ = _current_plan(root, chapter_index)
+    if receipt.get("source_fingerprint") != source_fingerprint:
+        raise ValueError("Chapter plan proposal is stale because accepted story context changed")
+    candidate_path = _candidate_path(root, receipt)
+    candidate_bytes = candidate_path.read_bytes()
+    candidate_hash = hashlib.sha256(candidate_bytes).hexdigest()
+    if candidate_hash != receipt.get("candidate_sha256"):
+        raise ValueError("Chapter plan proposal changed after validation")
+    outline_data = yaml.safe_load(candidate_bytes)
+    _outline_from_response(yaml.safe_dump({k: v for k, v in outline_data.items() if k != "source_provenance"}, sort_keys=False), chapter_index)
+
+    outline_path = _chapter_outline_path(root, chapter_index)
+    store = ArtifactStore(root)
+    replace_stale_outline = False
+    if outline_path.is_file() or outline_path.is_symlink():
+        metadata, source_current = _outline_state(root, chapter_index, outline_path)
+        current = yaml.safe_load(outline_path.read_text(encoding="utf-8")) or {}
+        provenance = current.get("source_provenance", {})
+        current_proposal = (
+            isinstance(provenance, dict)
+            and provenance.get("plan_command_id") == candidate_id
+            and outline_path.read_bytes() == candidate_bytes
+        )
+        if current_proposal:
+            if metadata is not None and metadata.lifecycle is Lifecycle.ACCEPTED:
+                if not _outline_ready(metadata, source_current):
+                    raise ValueError("accepted Chapter plan became stale; prepare a new proposal")
+                content_hash = hashlib.sha256(outline_path.read_bytes()).hexdigest()
+                _write_json(
+                    receipt_path,
+                    {
+                        **receipt,
+                        "status": "accepted",
+                        "acceptance_command_id": command_id,
+                        "accepted_artifact_id": metadata.artifact_id,
+                        "accepted_revision": metadata.revision,
+                        "accepted_artifact_content_hash": metadata.content_hash,
+                        "accepted_content_sha256": content_hash,
+                    },
+                )
+                return AcceptedChapterPlan(
+                    chapter_index,
+                    command_id,
+                    "accepted",
+                    candidate_path,
+                    outline_path,
+                    content_hash,
+                )
+            raise FileExistsError(f"Chapter {chapter_index} outline already exists; it was preserved")
+        elif metadata is not None and metadata.lifecycle is Lifecycle.ACCEPTED:
+            if _outline_ready(metadata, source_current):
+                raise FileExistsError(f"Chapter {chapter_index} already has a current accepted outline")
+            replace_stale_outline = True
+        else:
+            raise FileExistsError(f"Chapter {chapter_index} outline already exists; it was preserved")
+    else:
+        outline_path.parent.mkdir(parents=True, exist_ok=True)
+    if not outline_path.parent.resolve().is_relative_to(root):
+        raise ValueError("Chapter outline directory must stay inside the project")
+    temporary = outline_path.with_name(f".{outline_path.name}.{command_id}.tmp")
+    temporary.write_bytes(candidate_bytes)
+    try:
+        if replace_stale_outline:
+            os.replace(temporary, outline_path)
+        else:
+            try:
+                os.link(temporary, outline_path)
+            except FileExistsError as exc:
+                raise FileExistsError(f"Chapter {chapter_index} outline was created concurrently; it was preserved") from exc
+    finally:
+        temporary.unlink(missing_ok=True)
+    accepted = store.accept(
+        outline_path,
+        "chapter_outline",
+        accepted_by="author",
+        rationale=f"Explicitly accepted Chapter planning proposal {candidate_id} (command {command_id}).",
+        record_accepted_at=True,
+    )
+    if accepted is None or accepted.lifecycle is not Lifecycle.ACCEPTED:
+        raise ValueError("Chapter Outline owner did not accept the proposed plan")
+    content_hash = hashlib.sha256(outline_path.read_bytes()).hexdigest()
+    _write_json(
+        receipt_path,
+        {
+            **receipt,
+            "status": "accepted",
+            "acceptance_command_id": command_id,
+            "accepted_artifact_id": accepted.artifact_id,
+            "accepted_revision": accepted.revision,
+            "accepted_artifact_content_hash": accepted.content_hash,
+            "accepted_content_sha256": content_hash,
+        },
+    )
+    return AcceptedChapterPlan(
+        chapter_index,
+        command_id,
+        "accepted",
+        candidate_path,
+        outline_path,
+        content_hash,
+    )
+
+
+def project_chapter_planning(project_root: Path, chapter_index: int) -> dict[str, Any]:
+    if type(chapter_index) is not int or chapter_index <= 1:
+        raise ValueError("Chapter-N planning is for Chapters after the first accepted Chapter")
+    root = Path(project_root).resolve()
+    outline_path = _chapter_outline_path(root, chapter_index)
+    plan = build_contextual_chapter_plan(root, chapter_index)
+    outline = None
+    outline_status = "absent"
+    outline_health = "invalid"
+    outline_freshness = "unknown"
+    outline_source_current = False
+    if outline_path.is_file():
+        outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
+        metadata, outline_source_current = _outline_state(root, chapter_index, outline_path, outline)
+        if metadata is None:
+            raise ValueError("Chapter outline disappeared while projecting planning state")
+        outline_status = metadata.lifecycle.value
+        outline_health = metadata.health
+        outline_freshness = metadata.freshness
+        if not outline_source_current:
+            outline_freshness = "stale"
+    latest_receipt = None
+    latest_candidate = None
+    directory = _planning_dir(root, chapter_index)
+    if directory.is_dir():
+        receipts = sorted(directory.glob("*.receipt.json"), key=lambda path: path.stat().st_mtime_ns, reverse=True)
+        if receipts:
+            latest_receipt = _read_json(receipts[0])
+            if latest_receipt.get("candidate_path"):
+                try:
+                    candidate_path = _candidate_path(root, latest_receipt)
+                except ValueError:
+                    candidate_path = None
+                if candidate_path is not None:
+                    latest_candidate = yaml.safe_load(candidate_path.read_text(encoding="utf-8"))
+    return {
+        "chapter_index": chapter_index,
+        "intended_role": plan.intended_role,
+        "context": plan.context,
+        "source_refs": list(plan.source_refs),
+        "divergences": list(plan.divergences),
+        "draft_handoff_ready": plan.draft_handoff_ready,
+        "outline_status": outline_status,
+        "outline_health": outline_health,
+        "outline_freshness": outline_freshness,
+        "outline_source_current": outline_source_current,
+        "outline_ready": outline_status == Lifecycle.ACCEPTED.value
+        and outline_health == "valid"
+        and outline_freshness == "fresh"
+        and outline_source_current,
+        "outline": outline,
+        "latest_plan": latest_receipt,
+        "candidate": latest_candidate,
+    }
+
+def ensure_chapter_plan_current_for_drafting(project_root: Path, chapter_index: int) -> None:
+    """Reject a stale accepted prior-context plan on every Chapter drafting surface."""
+    if type(chapter_index) is not int or chapter_index <= 1:
+        return
+    root = Path(project_root).resolve()
+    outline_path = _chapter_outline_path(root, chapter_index)
+    if not outline_path.is_file():
+        return
+    outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
+    provenance = outline.get("source_provenance", {}) if isinstance(outline, dict) else {}
+    if not isinstance(provenance, dict) or provenance.get("kind") != "accepted_prior_chapter_context":
+        return
+    metadata, source_current = _outline_state(root, chapter_index, outline_path, outline)
+    if not _outline_ready(metadata, source_current):
+        raise ValueError(f"Chapter {chapter_index} accepted plan is stale or invalid; prepare a current plan first")
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Chapter-N Cartographer host-agent handoff.")
+    parser.add_argument("--project", type=Path, required=True)
+    parser.add_argument("--chapter", type=int, required=True)
+    actions = parser.add_subparsers(dest="action", required=True)
+    prepare = actions.add_parser("prepare")
+    prepare.add_argument("--command-id", required=True)
+    complete = actions.add_parser("complete")
+    complete.add_argument("--command-id", required=True)
+    complete.add_argument("--response-file", type=Path, required=True)
+    args = parser.parse_args(argv)
+    try:
+        if args.action == "prepare":
+            result = prepare_chapter_plan(args.project, args.chapter, command_id=args.command_id)
+        else:
+            response = json.loads(args.response_file.read_text(encoding="utf-8"))
+            result = complete_chapter_plan(
+                args.project,
+                args.chapter,
+                command_id=args.command_id,
+                response_payload=response,
+            )
+    except (OSError, RuntimeError, ValueError) as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 2
+    print(json.dumps(asdict(result), indent=2, ensure_ascii=False, default=str))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
