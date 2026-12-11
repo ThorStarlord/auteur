@@ -1372,6 +1372,8 @@ def handle_accept(
 
     latest = drafts[-1]
     project.write_final(chapter_index, latest.read_text(encoding="utf-8"))
+    final_path = chapter_dir / "final.md"
+    accepted_content_sha256 = "sha256:" + hashlib.sha256(final_path.read_bytes()).hexdigest()
 
     outline_path = chapter_dir / "outline.yaml"
     summary = ""
@@ -1387,6 +1389,7 @@ def handle_accept(
         chapter_index=chapter_index,
         summary=summary,
         deltas={"manually_accepted": True},
+        accepted_content_sha256=accepted_content_sha256,
     )
     if tension is not None:
         project.bible.record_tension(chapter_index, tension)

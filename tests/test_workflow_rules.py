@@ -155,6 +155,7 @@ class TestDetectStages:
     def test_reasoning_stage(self, accepted_project: Path) -> None:
         stages = detect_stages(accepted_project)
         assert stages[4].is_complete  # reasoning (has accepted)
+        assert current_stage(stages) == WorkflowStage.RECONCILIATION
 
     def test_reconciled_stage(self, reconciled_project: Path) -> None:
         stages = detect_stages(reconciled_project)
@@ -263,6 +264,38 @@ class TestRecommendActions:
         stages = detect_stages(outline_project)
         actions = recommend_actions(stages)
         assert any("Draft" in a.label for a in actions)
+
+    def test_partially_accepted_planned_book_routes_to_next_chapter(self, tmp_path: Path) -> None:
+        from auteur.status import gather_status
+
+        from auteur.workflow.models import WorkflowStage
+
+        root = tmp_path / "partial_book"
+        _write_yaml(root / "story_identity.yaml", {"title": "Test"})
+        _write_yaml(root / "blueprint.yaml", {
+            "project_identity": {"title": "Test", "genre": "mystery"},
+            "chapters": [],
+            "structure": {"estimated_chapters": 3},
+        })
+        _write_yaml(root / "chapters" / "01" / "expression" / "accepted.yaml", {
+            "revision": 1, "source_chapter": {"artifact_id": "chapter_01"},
+        })
+        _write_yaml(root / "chapters" / "01" / "outline.yaml", {"chapter_index": 1})
+        _write_text(root / "chapters" / "01" / "draft_v1.md", "# Chapter 1")
+
+        status = gather_status(root)
+        stages = detect_stages(root, status=status)
+        actions = recommend_actions(stages, status=status, project_root=root)
+
+        assert current_stage(stages) == WorkflowStage.REASONING
+        assert not stages[5].is_complete
+        assert not any(
+            blocker.category == BlockerCategory.UNRESOLVED_RECONCILIATION
+            for blocker in stages[5].blockers
+        )
+        assert actions[0].label == "Continue with Chapter 2"
+        assert actions[0].command == "auteur plan render blueprint.yaml 2"
+
 
     def test_all_complete_no_actions(self) -> None:
         from auteur.workflow.models import StageProgress, WorkflowStage
