@@ -112,10 +112,10 @@ def _handle_status(args) -> int:
             for e in entries:
                 did = e.decision_id[:26] + ".." if len(e.decision_id) > 26 else e.decision_id
                 sim = str(e.simulation_count)
-                port = "✓" if e.portfolio_ids else "─"
-                rv = e.review_session_id[:12] + ".." if len(e.review_session_id) > 12 else (e.review_session_id or "─")
-                cm = e.commitment_id[:8] + ".." if len(e.commitment_id) > 8 else (e.commitment_id or "─")
-                dv = "⚠" if e.diverged else "─"
+                port = "yes" if e.portfolio_ids else "-"
+                rv = e.review_session_id[:12] + ".." if len(e.review_session_id) > 12 else (e.review_session_id or "-")
+                cm = e.commitment_id[:8] + ".." if len(e.commitment_id) > 8 else (e.commitment_id or "-")
+                dv = "yes" if e.diverged else "-"
                 print(f"{did:<28} {e.stage.value:<20} {sim:<5} {port:<10} {rv:<14} {cm:<10} {dv:<9}")
         return 0
     except Exception as e:
