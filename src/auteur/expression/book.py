@@ -188,6 +188,13 @@ class BookExpressionStore:
         if output.exists():
             raise FileExistsError(f"output already exists: {output}")
         text = self._path(self._load(expression_id)["revision"], "md").read_text(encoding="utf-8")
-        text = re.sub(r"^<!-- auteur:(?:chapter|end-chapter|book-separator|end-book-separator).*?-->\s*$", "", text, flags=re.MULTILINE)
+        text = re.sub(
+            r"^<!-- auteur:(?:chapter|end-chapter|book-separator|end-book-separator).*?-->[ \t]*$",
+            "",
+            text,
+            flags=re.MULTILINE,
+        )
+        text = re.sub(r"\n{3,}", "\n\n", text)
+        text = text.rstrip() + "\n"
         output.write_text(text, encoding="utf-8")
         return output
