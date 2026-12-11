@@ -93,6 +93,30 @@ def _recompose_with_separator(store: BookReconciliationStore, book_id: str, proj
     return recomposed, publication["publication_id"]
 
 
+def test_recomposition_reuses_book_snapshot_for_each_chapter(
+    tmp_path: Path, monkeypatch
+) -> None:
+    project, book_id = _make_book(tmp_path)
+    store = BookReconciliationStore(project)
+    publication, _candidate = _publish_separator(store, book_id, project)
+
+    original_inspect = BookExpressionStore.inspect
+    inspected: list[str] = []
+
+    def count_inspections(book_store: BookExpressionStore, expression_id: str):
+        inspected.append(expression_id)
+        return original_inspect(book_store, expression_id)
+
+    monkeypatch.setattr(BookExpressionStore, "inspect", count_inspections)
+    ok, recomposed = store.recompose_book_from_accepted_sources(
+        publication["publication_id"]
+    )
+
+    assert ok
+    assert recomposed["lifecycle"] == "proposed"
+    assert inspected.count(book_id) <= 3
+
+
 # -- external manuscript builders --------------------------------------------
 
 def _faithful_manuscript(project: Path) -> Path:
@@ -909,7 +933,7 @@ def test_cli_compare_success(tmp_path: Path, capsys) -> None:
                "--external-manuscript", str(manuscript), "--project", str(project)])
     out = capsys.readouterr().out
     assert rc == 0
-    assert "derived, evaluated, noncanonical" in out
+    assert "working versions, reviewed, not accepted yet" in out
     assert "Ready for Book acceptance: yes" in out
     assert "Accepted pointers changed: no" in out
 

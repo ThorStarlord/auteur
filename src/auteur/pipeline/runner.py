@@ -65,13 +65,20 @@ def _accepted_arc_advancements(
 def _accepted_prior_chapters(project_path: Path, chapter_index: int) -> list[AcceptedPriorChapter]:
     artifact_store = ArtifactStore(project_path)
     expression_store = ChapterExpressionStore(project_path)
-    accepted: list[AcceptedPriorChapter] = []
+    prior_paths = {
+        prior_index: project_path / "chapters" / f"{prior_index:02d}" / "outline.yaml"
+        for prior_index in range(1, chapter_index)
+    }
+    outline_statuses = artifact_store.status_many(
+        [(path, "chapter_outline") for path in prior_paths.values()]
+    )
+    candidates: list[tuple[int, dict[str, Any], str, str]] = []
     for prior_index in range(1, chapter_index):
         chapter_id = f"chapter_{prior_index:02d}"
-        outline_path = project_path / "chapters" / f"{prior_index:02d}" / "outline.yaml"
+        outline_path = prior_paths[prior_index]
         pointer_path = expression_store.chapter_dir(prior_index) / "accepted.yaml"
         try:
-            outline_status = artifact_store.status(outline_path, "chapter_outline")
+            outline_status = outline_statuses[outline_path]
             # ArtifactStore.status checks upstream dependencies; this also guards
             # against edits to the accepted outline itself after its snapshot.
             if (
@@ -101,26 +108,32 @@ def _accepted_prior_chapters(project_path: Path, chapter_index: int) -> list[Acc
             stored = expression_store.inspect(pointer.artifact_id)
             if stored.model_dump(mode="json") != pointer.model_dump(mode="json"):
                 continue
-            expression_status = expression_store.status(pointer.artifact_id)
-            if (
-                expression_status["lifecycle"] != Lifecycle.ACCEPTED.value
-                or expression_status["health"] != "valid"
-                or expression_status["freshness"] != "fresh"
-            ):
-                continue
-
-            tension = outline.get("estimated_chapter_tension")
-            arc_advancements, milestones_touched = _accepted_arc_advancements(outline)
-            accepted.append(AcceptedPriorChapter(
-                chapter_index=prior_index,
-                summary=summary.strip(),
-                arc_advancements=arc_advancements,
-                milestones_touched=milestones_touched,
-                estimated_tension=tension if isinstance(tension, int) and 1 <= tension <= 10 else None,
-            ))
+            candidates.append((prior_index, outline, summary.strip(), pointer.artifact_id))
         except (OSError, ValueError, TypeError, KeyError, yaml.YAMLError):
             # Unavailable or malformed earlier evidence cannot be treated as accepted continuity.
             continue
+
+    expression_statuses = expression_store.status_many(
+        [expression_id for _, _, _, expression_id in candidates]
+    )
+    accepted: list[AcceptedPriorChapter] = []
+    for prior_index, outline, summary, expression_id in candidates:
+        expression_status = expression_statuses.get(expression_id, {})
+        if (
+            expression_status.get("lifecycle") != Lifecycle.ACCEPTED.value
+            or expression_status.get("health") != "valid"
+            or expression_status.get("freshness") != "fresh"
+        ):
+            continue
+        tension = outline.get("estimated_chapter_tension")
+        arc_advancements, milestones_touched = _accepted_arc_advancements(outline)
+        accepted.append(AcceptedPriorChapter(
+            chapter_index=prior_index,
+            summary=summary,
+            arc_advancements=arc_advancements,
+            milestones_touched=milestones_touched,
+            estimated_tension=tension if isinstance(tension, int) and 1 <= tension <= 10 else None,
+        ))
     return accepted
 
 # Lazy-global ReasoningRuntime, initialised on first use.

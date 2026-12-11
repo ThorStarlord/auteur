@@ -4,7 +4,7 @@ import hashlib
 import re
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import Any, Iterable
 
 import yaml
 from pydantic import BaseModel, ConfigDict, Field
@@ -139,11 +139,21 @@ class ChapterExpressionStore:
         path = self._metadata_path(expression_id)
         return ChapterExpression.model_validate(yaml.safe_load(path.read_text(encoding="utf-8")))
 
-    def _current_status(self, metadata: ChapterExpression) -> dict[str, Any]:
+    def _current_status(
+        self,
+        metadata: ChapterExpression,
+        artifact_statuses: dict[Path, Any] | None = None,
+    ) -> dict[str, Any]:
         stale_reasons: list[dict[str, Any]] = []
         chapter_path = self._chapter_outline(metadata.source_chapter["artifact_id"])
         chapter_store = ArtifactStore(self.project)
-        chapter_status = chapter_store.status(chapter_path, "chapter_outline")
+        if artifact_statuses is None:
+            artifact_statuses = self._source_artifact_statuses([metadata])
+        chapter_status = artifact_statuses.get(chapter_path)
+        if chapter_status is None:
+            chapter_status = chapter_store.status_many(
+                [(chapter_path, "chapter_outline")]
+            )[chapter_path]
         if chapter_status.revision != metadata.source_chapter["revision"] or chapter_store.content_hash(chapter_path) != metadata.source_chapter["content_hash"]:
             current_order = self._scene_order(yaml.safe_load(chapter_path.read_text(encoding="utf-8")) or {})
             stale_reasons.append({"code": "chapter_structure_changed", "previous_order": metadata.source_order, "current_order": current_order, "message": "Chapter Structure or Scene order changed"})
@@ -154,7 +164,11 @@ class ChapterExpressionStore:
             try:
                 scene_meta, _ = self._accepted_scene(item["scene_id"])
                 scene_path = self._scene_path(item["scene_id"])
-                scene_status = chapter_store.status(scene_path, "scene_realization")
+                scene_status = artifact_statuses.get(scene_path)
+                if scene_status is None:
+                    scene_status = chapter_store.status_many(
+                        [(scene_path, "scene_realization")]
+                    )[scene_path]
                 if scene_meta.get("revision") != item["expression_revision"] or scene_meta.get("content_hash") != item["expression_content_hash"]:
                     stale_reasons.append({"code": "scene_expression_changed", "scene_id": item["scene_id"], "message": f"Selected Expression changed for {item['scene_id']}"})
                 if scene_status.revision != item["source_scene_revision"] or chapter_store.content_hash(scene_path) != item["source_scene_content_hash"]:
@@ -165,7 +179,38 @@ class ChapterExpressionStore:
         return {"freshness": "stale" if stale_reasons else "fresh", "review_state": metadata.review_state.value, "lifecycle": metadata.lifecycle.value, "stale_reasons": stale_reasons, "health": "invalid" if metadata.validation_findings or invalid_transition else "valid"}
 
     def status(self, expression_id: str) -> dict[str, Any]:
-        return {"artifact_id": expression_id, **self._current_status(self.inspect(expression_id))}
+        return self.status_many([expression_id])[expression_id]
+
+    def status_many(self, expression_ids: Iterable[str]) -> dict[str, dict[str, Any]]:
+        """Project multiple Chapter Expression states against one source snapshot."""
+        identifiers = list(dict.fromkeys(expression_ids))
+        if not identifiers:
+            return {}
+        metadata = {identifier: self.inspect(identifier) for identifier in identifiers}
+        artifact_statuses = self._source_artifact_statuses(list(metadata.values()))
+        return {
+            identifier: {
+                "artifact_id": identifier,
+                **self._current_status(expression, artifact_statuses),
+            }
+            for identifier, expression in metadata.items()
+        }
+
+    def _source_artifact_statuses(
+        self,
+        expressions: Iterable[ChapterExpression],
+    ) -> dict[Path, Any]:
+        artifacts: dict[Path, str] = {}
+        for expression in expressions:
+            chapter_path = self._chapter_outline(expression.source_chapter["artifact_id"])
+            artifacts[chapter_path] = "chapter_outline"
+            for item in expression.source_scenes:
+                try:
+                    scene_path = self._scene_path(item["scene_id"])
+                except FileNotFoundError:
+                    continue
+                artifacts[scene_path] = "scene_realization"
+        return ArtifactStore(self.project).status_many(list(artifacts.items()))
 
     def compose(self, chapter: str | int, *, transitions: dict[str, dict[str, Any]] | None = None, scene_overrides: dict[str, Path] | None = None, persist_transitions: bool = True, transformation: dict[str, Any] | None = None, lifecycle: Lifecycle = Lifecycle.DRAFT, authority: str = "derived") -> ChapterExpression:
         outline_path = self._chapter_outline(chapter)

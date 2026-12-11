@@ -12,7 +12,12 @@ from auteur.impact.graph import DependencyGraph
 from auteur.impact.models import (
     ArtifactRef,
 )
-from auteur.provenance.store import ArtifactStore
+from auteur.provenance.store import (
+    ArtifactStore,
+    DependencyKind,
+    DependencySource,
+    DependencySpec,
+)
 
 
 def _write_yaml(path: Path, data: dict) -> None:
@@ -118,6 +123,88 @@ class TestChangeDetection:
         removed = [c for c in changes
                    if c.change_type.value == "artifact_removed"]
         assert len(removed) > 0
+
+    def test_removed_dependent_is_not_reported_as_affected(self, tmp_path: Path) -> None:
+        root = tmp_path / "project"
+        source = root / "chapters" / "22" / "scenes" / "scene_22_01.yaml"
+        dependent = root / "chapters" / "22" / "scenes" / "scene_22_02.yaml"
+        _write_yaml(source, {"id": "scene_22_01", "content": "old source"})
+        _write_yaml(dependent, {"id": "scene_22_02", "content": "old dependent"})
+
+        store = ArtifactStore(root)
+        store.accept(source, "scene_realization")
+        store.accept(
+            dependent,
+            "scene_realization",
+            dependencies=[
+                DependencySpec(
+                    "scene_22_01",
+                    "scene_realization",
+                    source,
+                    DependencyKind.STRUCTURAL,
+                    DependencySource.DECLARED,
+                )
+            ],
+        )
+        source.unlink()
+        dependent.unlink()
+
+        analyzer = ImpactAnalyzer(root)
+        graph = analyzer.build_graph()
+        changes = analyzer.detect_changes(graph)
+        removed_ids = {
+            change.artifact_ref.artifact_id
+            for change in changes
+            if change.artifact_ref and change.change_type.value == "artifact_removed"
+        }
+        findings = analyzer.analyze(graph, changes)
+
+        assert removed_ids == {"scene_22_01", "scene_22_02"}
+        assert not any(
+            finding.affected_artifact
+            and finding.affected_artifact.artifact_id == "scene_22_02"
+            and finding.severity.value != "none"
+            for finding in findings
+        )
+
+    def test_removed_source_still_impacts_existing_dependent(self, tmp_path: Path) -> None:
+        root = tmp_path / "project"
+        source = root / "chapters" / "22" / "scenes" / "scene_22_01.yaml"
+        dependent = root / "chapters" / "22" / "scenes" / "scene_22_02.yaml"
+        _write_yaml(source, {"id": "scene_22_01", "content": "old source"})
+        _write_yaml(dependent, {"id": "scene_22_02", "content": "current dependent"})
+
+        store = ArtifactStore(root)
+        store.accept(source, "scene_realization")
+        store.accept(
+            dependent,
+            "scene_realization",
+            dependencies=[
+                DependencySpec(
+                    "scene_22_01",
+                    "scene_realization",
+                    source,
+                    DependencyKind.STRUCTURAL,
+                    DependencySource.DECLARED,
+                )
+            ],
+        )
+        source.unlink()
+
+        analyzer = ImpactAnalyzer(root)
+        graph = analyzer.build_graph()
+        changes = analyzer.detect_changes(graph)
+        findings = analyzer.analyze(graph, changes)
+
+        assert any(
+            finding.source_change
+            and finding.source_change.artifact_ref
+            and finding.source_change.artifact_ref.artifact_id == "scene_22_01"
+            and finding.affected_artifact
+            and finding.affected_artifact.artifact_id == "scene_22_02"
+            and finding.severity.value == "review"
+            for finding in findings
+        )
 
 
 class TestImpactPropagation:
