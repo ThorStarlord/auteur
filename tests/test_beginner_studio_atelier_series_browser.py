@@ -20,6 +20,7 @@ from playwright.sync_api import sync_playwright
 
 from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.beginner.studio_architecture import complete_architecture, project_architecture
+from auteur.beginner.studio_book_development import project_book_development
 from auteur.beginner.studio_store import CanvasStore
 from auteur.host_agent import HostAgentRequest, build_host_agent_response
 from auteur.series.vertical_slice_models import (
@@ -85,13 +86,17 @@ def projects(tmp_path_factory):
                         encoding="utf-8")
     planning = root / "planning"
     planning_service = _seed_later_book_planning(planning)
+    handoff = root / "handoff"
+    _seed_later_book_handoff(handoff)
     servers = {}
-    for name in ("linked", "context", "none", "damaged", "planning"):
+    for name in ("linked", "context", "none", "damaged", "planning", "handoff"):
         server = BeginnerWorkspaceServer(root / name, port=0)
         servers[name] = (server, server.start_in_thread())
     yield {name: f"http://127.0.0.1:{server.port}" for name, (server, _thread) in servers.items()} | {
         "root": root,
         "planning_project": planning,
+        "handoff": f"http://127.0.0.1:{servers['handoff'][0].port}",
+        "handoff_project": handoff,
         "planning_canonical_state": planning_service.load_canonical_state(),
     }
     for server, thread in servers.values():
@@ -174,6 +179,36 @@ def _seed_later_book_planning(project):
         service.propose_realization(outcome).candidate_id,
         accepted_by="browser test author",
     )
+    return service
+
+
+def _seed_later_book_handoff(project):
+    """Use the current Working Series Architecture with accepted history, before a Book 2 Direction exists."""
+    seed.seed_spring(project)
+    service = SeriesVerticalSliceService(project)
+    series = SeriesDirection.model_validate(
+        yaml.safe_load((seed.SPARSE / "series_direction.yaml").read_text(encoding="utf-8"))
+    )
+    service.accept_series_direction(service.propose_series_direction(series).proposal_id,
+                                    accepted_by="browser handoff author")
+    book1 = BookDirection.model_validate(
+        yaml.safe_load((seed.SPARSE / "book_1_direction.yaml").read_text(encoding="utf-8"))
+    )
+    accepted_book1 = service.accept_book_direction(
+        service.propose_book_direction(book1).proposal_id, accepted_by="browser handoff author"
+    )
+    outcome = RealizationCandidate(
+        candidate_id="studio-browser-direction-history",
+        book_number=1,
+        summary="A public choice establishes a later interpretive conflict.",
+        transitions=[StateTransition(
+            transition_id="public-ledger-choice", subject="the council", attribute="ledger access",
+            after="the record is publicly readable", explanation="The council accepts public access.",
+        )],
+        source_refs=[ArtifactRef(artifact_id=accepted_book1.artifact_id, revision=1)],
+    )
+    service.accept_realization(service.propose_realization(outcome).candidate_id,
+                                accepted_by="browser handoff author")
     return service
 
 
@@ -350,6 +385,78 @@ def test_studio_records_later_book_intent_and_shows_current_map_and_focus(browse
     assert "Global Map: stale" in page.locator(".atl-repeat-plan").inner_text()
     assert _accepted_digest(project) == accepted_after_revision
     assert SeriesVerticalSliceService(project).load_canonical_state() == canonical_after_revision
+    assert not errors, errors
+
+
+def test_studio_hands_later_book_direction_to_author_for_explicit_acceptance(browser, projects):
+    project = projects["handoff_project"]
+    page, errors, writes, _ = open_atelier(browser, projects["handoff"], seed.SPRING)
+    choose(page, LEDGER)
+    page.locator('#studio-atelier [data-key="series-open"]').click()
+    page.wait_for_function(f"({SNAP}).series.status === 'ready'", timeout=10000)
+
+    planning = page.locator(".atl-series-planning")
+    planning.get_by_label("Book number to plan").fill("2")
+    planning.locator('[data-key="series-planning-read"]').click()
+    planning.locator('input[type="checkbox"]').first.wait_for()
+    planning.get_by_label("Planning intent for Book 2").fill(
+        "Carry the public record into a dispute about who may interpret it."
+    )
+    planning.locator('input[type="checkbox"]').first.check()
+    planning.locator('[data-key="series-planning-save"]').click()
+    card = page.locator('.atl-repeat-plan[aria-label="Book 2 planning context"]')
+    page.wait_for_function("document.querySelector('.atl-repeat-plan')?.innerText.includes('Focus: current')", timeout=10000)
+    card.locator('[data-key="series-book-direction-open:2"]').click()
+    card.locator('[data-key="series-book-direction-prepare:2"]').wait_for()
+    card.locator('[data-key="series-book-direction-prepare:2"]').click()
+    request_text = card.get_by_label("Exact host-agent request").input_value()
+    request = HostAgentRequest(**json.loads(request_text))
+
+    body = yaml.safe_load((seed.SPARSE / "book_1_direction.yaml").read_text(encoding="utf-8"))
+    body["book_number"] = 2
+    body["identity"]["title"] = "The Public Ledger"
+    response = build_host_agent_response(
+        request,
+        json.dumps(body, ensure_ascii=False, sort_keys=True),
+        backend="host-agent",
+        runtime="browser-test",
+        model="fixture",
+    )
+    card.get_by_label("Host-agent response JSON").fill(json.dumps(response.model_dump()))
+    card.locator('[data-key="series-book-direction-submit:2"]').click()
+    card.locator('[data-key="series-book-direction-accept:2"]').wait_for()
+    assert "noncanonical proposal" in card.inner_text()
+    assert SeriesVerticalSliceService(project).load_accepted_book_direction(2) is None
+
+    with page.expect_response(lambda response: response.request.method == "POST" and
+                              response.url.endswith("/series/books/2/direction/accept")) as accepted_response:
+        card.locator('[data-key="series-book-direction-accept:2"]').click()
+    assert accepted_response.value.status == 200
+    accepted = SeriesVerticalSliceService(project).load_accepted_book_direction(2)
+    assert accepted is not None
+    assert accepted.direction.identity.title == "The Public Ledger"
+    page.locator('[data-key="book-start:2"]').wait_for()
+    with page.expect_response(lambda response: response.request.method == "POST" and
+                              response.url.endswith("/books/2/develop")) as started_response:
+        page.locator('[data-key="book-start:2"]').click()
+    assert started_response.value.status == 202
+    working_book = project_book_development(project, seed.SPRING, 2)
+    assert working_book["state"] == "no_book"
+    assert working_book["phase"] == "awaiting_coding_agent"
+    packet = json.loads(working_book["request"]["user"])
+    assert packet["accepted_book_direction"]["direction"]["identity"]["title"] == "The Public Ledger"
+    assert packet["accepted_series_history"]["planning_intent"]["intent"].startswith("Carry the public record")
+    page.locator('[data-key="book-copy:2"]').wait_for()
+
+    page.reload(wait_until="networkidle")
+    page.wait_for_selector("#studio-atelier .atl-star", state="attached", timeout=20000)
+    choose(page, LEDGER)
+    page.locator('#studio-atelier [data-key="series-open"]').click()
+    page.wait_for_function(f"({SNAP}).series.status === 'ready'", timeout=10000)
+    page.locator('[data-key="book-copy:2"]').wait_for()
+    assert "The Public Ledger" in page.evaluate(FOLIO)
+    assert any("series/books/2/direction/host-agent-response" in url for url in writes)
+    assert any("series/books/2/direction/accept" in url for url in writes)
     assert not errors, errors
 
 

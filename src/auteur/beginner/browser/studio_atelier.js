@@ -1591,11 +1591,74 @@
       sec.append(el('h4','atl-section-title',title));if(note)sec.append(el('p','atl-note',note));folio.append(sec);return sec;}
     function readTime(c){return c&&c.readAt?c.readAt.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit',second:'2-digit'}):'';}
     function day(iso){var t=Date.parse(iso);return isNaN(t)?String(iso).slice(0,10):new Date(t).toLocaleDateString([],{year:'numeric',month:'short',day:'numeric'});}
+    function renderBookDirectionWorkflow(parent,n,lifecycle,result){
+      var box=el('section','atl-series-record atl-book-direction');box.setAttribute('aria-label','Book '+n+' Direction handoff');
+      box.append(el('h5','atl-series-subtitle','Book '+n+' Direction'));
+      function note(message,tone){box.append(toneLine({tone:tone||'info',text:message}));}
+      function jsonField(label,value,rows){
+        var field=el('textarea','atl-book-text');field.readOnly=true;field.rows=rows||8;
+        field.setAttribute('aria-label',label);field.value=JSON.stringify(value,null,2);
+        var wrap=el('label','atl-bookdev-label',label);wrap.append(field);box.append(wrap);return field;
+      }
+      if(result.state==='accepted'){
+        note('The Series owner accepted this Book Direction. Start a working Book from the current Series view.','ok');
+        jsonField('Accepted Book Direction',result.accepted,6);
+      }else if(result.state==='proposal_ready'){
+        var proposal=result.proposal,direction=proposal&&proposal.direction||{};
+        note('Review this noncanonical proposal. Nothing has been accepted; acceptance is a separate action through the Series owner.','warn');
+        box.append(el('p','atl-series-line',(direction.identity&&direction.identity.title)||('Book '+n+' Direction candidate')));
+        jsonField('Complete proposed Book Direction',direction,10);
+        var rationaleLabel=el('label','atl-bookdev-label','Acceptance rationale (optional)');
+        var rationale=el('textarea','atl-book-text');rationale.rows=2;rationale.maxLength=1200;
+        rationale.setAttribute('aria-label','Acceptance rationale');rationaleLabel.append(rationale);box.append(rationaleLabel);
+        var accept=actionButton(box,'Accept this Book Direction',function(){
+          accept.disabled=true;note('Checking that the Series Direction and planning context are still current…');
+          lifecycle.acceptDirection(n,proposal.proposal_id,rationale.value.trim()||null).then(function(){
+            S.seriesStale=true;readSeries(true,false,true);
+          }).catch(function(error){
+            accept.disabled=false;note('Not accepted: '+(error&&error.message||String(error))+'. Nothing was accepted.','bad');
+          });
+        },'series-book-direction-accept:'+n);accept.classList.add('atl-action-primary');
+      }else if(result.state==='awaiting_host_agent'){
+        note('Give this exact request to your host agent, then paste its complete HostAgentResponse JSON. The Studio does not call a model.','info');
+        var requestField=jsonField('Exact host-agent request',result.request,8);
+        actionButton(box,'Copy request',function(){
+          function select(){requestField.focus();requestField.select();}
+          try{global.navigator.clipboard.writeText(requestField.value).catch(select);}catch(_){select();}
+        },'series-book-direction-copy:'+n).classList.add('atl-action-quiet');
+        var responseLabel=el('label','atl-bookdev-label','Host-agent response JSON');
+        var response=el('textarea','atl-book-text');response.rows=7;response.setAttribute('aria-label','Host-agent response JSON');
+        response.placeholder='Paste the complete response envelope from your host agent.';responseLabel.append(response);box.append(responseLabel);
+        var submit=actionButton(box,'Review proposed Book Direction',function(){
+          var payload;try{payload=JSON.parse(response.value);}catch(_){note('Paste one complete HostAgentResponse JSON object. Nothing was submitted.','bad');return;}
+          submit.disabled=true;note('Checking the response and current planning sources…');
+          lifecycle.completeDirection(n,payload).then(function(updated){
+            var host=box.parentNode;box.remove();renderBookDirectionWorkflow(host,n,lifecycle,updated);
+          }).catch(function(error){
+            submit.disabled=false;note('Not reviewed: '+(error&&error.message||String(error))+'. No proposal was accepted.','bad');
+          });
+        },'series-book-direction-submit:'+n);submit.classList.add('atl-action-primary');
+      }else if(result.state==='current'){
+        note('Current planning sources are ready for a host-agent Book Direction request. Preparing it writes no proposal and accepts no narrative state.');
+        var prepare=actionButton(box,'Prepare Book Direction request',function(){
+          prepare.disabled=true;note('Binding the request to the current Series Direction, planning intent, Map and Focus…');
+          lifecycle.prepareDirection(n).then(function(updated){
+            var host=box.parentNode;box.remove();renderBookDirectionWorkflow(host,n,lifecycle,updated);
+          }).catch(function(error){
+            prepare.disabled=false;note('Request not prepared: '+(error&&error.message||String(error))+'.','bad');
+          });
+        },'series-book-direction-prepare:'+n);prepare.classList.add('atl-action-primary');
+      }else{
+        note(result.source_state&&result.source_state.reason||'Save current planning intent and refresh its Map and Focus before preparing this Direction.',
+          result.state==='stale'?'warn':'info');
+      }
+      parent.append(box);
+    }
     function renderRepeatedPlanning(parent,data,lifecycle){
       var source=data&&data.sources&&data.sources.repeated_planning;
       var saved=source&&source.books||[];
       if(saved.length){
-        var records=leafSection('Later-Book planning','Explicit planning intent and derived continuity context. These records are noncanonical and do not accept a Direction or Book.');
+      var records=leafSection('Later-Book planning','Explicit planning intent and derived continuity context are noncanonical. A separate Series-owner review is required before accepting a Book Direction.');
         saved.forEach(function(plan){
           var card=el('section','atl-repeat-plan');card.setAttribute('aria-label','Book '+plan.book_number+' planning context');
           card.append(el('h5','atl-series-subtitle','Book '+plan.book_number+' planning'));
@@ -1626,6 +1689,19 @@
                 return ref.artifact_id+' @ revision '+ref.revision+' / '+ref.fact_id;
               }).join('; ')+'.'));
             }
+          }
+          if(lifecycle&&lifecycle.readDirection&&plan.state==='current'){
+            actionButton(card,'Continue to Book '+plan.book_number+' Direction',function(){
+              var button=card.querySelector('[data-key="series-book-direction-open:'+plan.book_number+'"]');
+              button.disabled=true;
+              lifecycle.readDirection(plan.book_number).then(function(result){
+                var old=card.querySelector('.atl-book-direction');if(old)old.remove();
+                renderBookDirectionWorkflow(card,plan.book_number,lifecycle,result);
+              }).catch(function(error){
+                button.disabled=false;card.append(toneLine({tone:'bad',text:'Could not read the Book Direction handoff: '+
+                  (error&&error.message||String(error))}));
+              });
+            },'series-book-direction-open:'+plan.book_number).classList.add('atl-action-quiet');
           }
           records.append(card);
         });

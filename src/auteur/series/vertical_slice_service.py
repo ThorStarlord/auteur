@@ -1664,7 +1664,7 @@ class SeriesVerticalSliceService:
         *,
         history: AcceptedHistorySnapshot | None = None,
     ) -> bool:
-        """Check a saved continuity context against current owner inputs without saving."""
+        """Check a saved continuity context or Map-derived Focus against current owner inputs."""
         if self.store.load_planning_entry(book_number) is None:
             return False
         saved = self.store.load_repeated_book_context(book_number)
@@ -1674,7 +1674,16 @@ class SeriesVerticalSliceService:
             expected = self.build_repeated_book_context(book_number, history=history)
         except ValueError:
             return False
-        return saved == expected
+        if saved == expected:
+            return True
+        if not saved.derivation_version.endswith("+global-map"):
+            return False
+        # Map-derived Focus shares the persisted context slot, but its validity follows the exact current Map.
+        snapshot = self.load_global_map(book_number)
+        planning_intent = self.store.load_book_planning_intent(book_number)
+        if snapshot is None or snapshot.freshness != "fresh" or planning_intent is None:
+            return False
+        return saved == select_focus_from_global_map(snapshot, planning_intent)
 
     def selected_repeated_decision_context(
         self, proposal_id: str, book_number: int

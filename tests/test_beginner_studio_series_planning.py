@@ -13,6 +13,7 @@ import pytest
 import yaml
 
 from auteur.beginner.server import BeginnerWorkspaceServer
+from auteur.host_agent import HostAgentRequest, build_host_agent_response
 from auteur.series.repeated_map_focus import selection_token_display
 from auteur.series.vertical_slice_models import (
     AcceptedFactRef,
@@ -234,3 +235,74 @@ def test_planning_route_requires_a_real_canvas(served_project):
     with pytest.raises(HTTPError) as raised:
         _json_response(base + "/api/beginner/studio/canvases/missing/series/books/2/planning")
     assert raised.value.code == 404
+
+
+def test_studio_book_direction_request_proposal_and_acceptance_use_series_owner(served_project):
+    project, base, fact_ref = served_project
+    planning_url = base + "/api/beginner/studio/canvases/atelier-small/series/books/2/planning"
+    fact = _json_response(planning_url)["accepted_facts"][0]
+    _post_json(planning_url, {
+        "intent": "Carry the public record into a dispute about who may interpret it.",
+        "relevance_tokens": [fact["token"]],
+    })
+    direction_url = base + "/api/beginner/studio/canvases/atelier-small/series/books/2/direction"
+
+    state = _json_response(direction_url)
+    assert state["state"] == "current"
+    assert state["source_state"]["snapshot"]["accepted_facts"][0]["source"]["fact_id"] == fact_ref.fact_id
+
+    prepared = _post_json(direction_url + "/prepare", {})
+    assert prepared["state"] == "awaiting_host_agent"
+    request = HostAgentRequest(**prepared["request"])
+    body = yaml.safe_load((SPARSE / "book_1_direction.yaml").read_text(encoding="utf-8"))
+    body["book_number"] = 2
+    body["identity"]["title"] = "The Public Ledger"
+    response = build_host_agent_response(
+        request,
+        json.dumps(body, ensure_ascii=False, sort_keys=True),
+        backend="host-agent",
+        runtime="browser-test",
+        model="fixture",
+    )
+    proposal = _post_json(direction_url + "/host-agent-response", {"response": response.model_dump()})
+    assert proposal["state"] == "proposal_ready"
+    assert proposal["proposal"]["direction"]["identity"]["title"] == "The Public Ledger"
+    owner = SeriesVerticalSliceService(project)
+    assert owner.load_accepted_book_direction(2) is None
+
+    accepted = _post_json(direction_url + "/accept", {
+        "proposal_id": proposal["proposal"]["proposal_id"],
+        "rationale": "The direction follows the selected intent and current Series context.",
+    })
+    assert accepted["state"] == "accepted"
+    assert accepted["accepted"]["artifact_id"] == "book-2-direction"
+    assert owner.load_accepted_book_direction(2).direction.identity.title == "The Public Ledger"
+    context = _json_response(base + "/api/beginner/studio/canvases/atelier-small/series-context")
+    planned = context["sources"]["planned_books"]["books"]
+    assert any(book["book_number"] == 2 and book["direction_source"] for book in planned)
+
+
+def test_studio_book_direction_submission_refuses_changed_planning_sources(served_project):
+    _project, base, _fact_ref = served_project
+    planning_url = base + "/api/beginner/studio/canvases/atelier-small/series/books/2/planning"
+    fact = _json_response(planning_url)["accepted_facts"][0]
+    _post_json(planning_url, {
+        "intent": "Carry the public record into a dispute about who may interpret it.",
+        "relevance_tokens": [fact["token"]],
+    })
+    direction_url = base + "/api/beginner/studio/canvases/atelier-small/series/books/2/direction"
+    prepared = _post_json(direction_url + "/prepare", {})
+    request = HostAgentRequest(**prepared["request"])
+    _post_json(planning_url, {
+        "intent": "Revisit who may interpret the accepted public record.",
+        "relevance_tokens": [],
+    })
+    body = yaml.safe_load((SPARSE / "book_1_direction.yaml").read_text(encoding="utf-8"))
+    body["book_number"] = 2
+    response = build_host_agent_response(request, json.dumps(body, sort_keys=True))
+
+    with pytest.raises(HTTPError) as raised:
+        _post_json(direction_url + "/host-agent-response", {"response": response.model_dump()})
+    assert raised.value.code == 422
+    assert "planning context changed" in raised.value.read().decode("utf-8")
+    assert SeriesVerticalSliceService(_project).load_accepted_book_direction(2) is None

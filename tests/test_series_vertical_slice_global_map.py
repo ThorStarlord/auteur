@@ -657,7 +657,15 @@ def test_global_map_revision_impact_keeps_downstream_accepted(tmp_path: Path) ->
 
 def test_global_map_detects_a_newly_accepted_history_source(tmp_path: Path) -> None:
     service = _prepare_three_books(tmp_path)
+    service.enter_repeated_book_planning(
+        4,
+        entered_by="author",
+        intent="Carry the accepted history into Book 4.",
+        relevance_refs=[],
+    )
     service.build_global_map(4)
+    service.derive_focus_from_global_map(4)
+    assert service.repeated_book_context_is_current(4)
     added = RealizationCandidate(
         candidate_id="book-3-additional-history",
         book_number=3,
@@ -675,6 +683,7 @@ def test_global_map_detects_a_newly_accepted_history_source(tmp_path: Path) -> N
     service.accept_realization(added.candidate_id, accepted_by="author")
 
     assert service.load_global_map(4).freshness == "stale"
+    assert not service.repeated_book_context_is_current(4)
 
 
 def test_series_revision_reports_each_affected_book_without_rewriting(tmp_path: Path) -> None:
