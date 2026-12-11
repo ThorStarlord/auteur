@@ -29,6 +29,7 @@ from auteur.series.working_book_architecture import (
     book_accepted_series_history,
     book_apply_review,
     book_complete,
+    book_develop_context,
     book_elements,
     book_pending_state,
     book_observation_stewardship,
@@ -142,7 +143,8 @@ def project_book_development(project_root: Path, canvas_id: str, book_number: in
     if refs.get("status") == "not_started":
         out.update({"state": "no_book", "phase": _phase(owner, pending), "pending": pending,
                     "handoff": _handoff(project_root, canvas_id, book_number) if pending else None,
-                    "request": owner.get("request")})
+                    "request": owner.get("request"),
+                    "develop_context": book_develop_context(store, book_number)})
         return out
     phase = _phase(owner, pending)
     out.update({
@@ -223,6 +225,21 @@ def prepare_book_revision(project_root: Path, canvas_id: str, book_number: int, 
     with _owner_records(book_number):
         book_prepare(store, book_number, instruction=instruction, targets=targets, holistic=holistic, expect=expect,
                      associations=associations)
+    return project_book_development(project_root, canvas_id, book_number)
+
+
+def prepare_initial_book_development(project_root: Path, canvas_id: str, book_number: int, payload: dict) -> dict:
+    """Prepare a first later-Book request from exact current Series and author-source reads."""
+    store = _store(project_root, canvas_id)
+    expected = payload.get("expected_context") if isinstance(payload, dict) else None
+    keys = {"series_request_sha256", "source_sha256", "accepted_book_direction_sha256",
+            "accepted_series_history_sha256"}
+    if not isinstance(expected, dict) or set(expected) != keys or not all(
+        isinstance(value, str) and _SHA.fullmatch(value) for value in expected.values()
+    ):
+        raise ValueError("expected_context must identify the current Series, Book source, accepted direction and Series history")
+    with _owner_records(book_number):
+        book_prepare(store, book_number, expected_develop_context=expected)
     return project_book_development(project_root, canvas_id, book_number)
 
 
