@@ -8,6 +8,7 @@ from urllib.request import Request, urlopen
 import pytest
 import yaml
 
+import auteur.beginner.chapter_planning as chapter_planning
 from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.beginner.chapter_generation import (
     complete_chapter_generation,
@@ -45,6 +46,7 @@ def _accept_chapter(
     prose: str,
     *,
     pov_character: str = "Mara",
+    arc_advancements: list[dict[str, object]] | None = None,
 ) -> None:
     chapter_id = f"chapter_{chapter_index:02d}"
     scene_id = f"scene_{chapter_index:02d}_01"
@@ -65,6 +67,7 @@ def _accept_chapter(
                         "summary": prose,
                         "key_events": [prose],
                         "emotional_tone": "resolve",
+                        "arc_advancements": arc_advancements or [],
                     }
                 ],
             },
@@ -103,6 +106,7 @@ def _project(
     *,
     generic_archetypes: bool = False,
     pov_character: str = "Mara",
+    accepted_arc_milestone: str | None = None,
 ) -> None:
     from auteur.blueprint import StoryBlueprint
 
@@ -111,6 +115,9 @@ def _project(
         for character in blueprint.characters:
             if character.role.value == "protagonist":
                 character.name = "Detective"
+                if accepted_arc_milestone and character.key_milestones:
+                    character.key_milestones[0].description = f"{accepted_arc_milestone}."
+                    character.current_arc_percentage = 0
             elif character.role.value == "antagonist":
                 character.name = "Culprit"
     Project.init(root, blueprint)
@@ -119,6 +126,17 @@ def _project(
         1,
         "Mara copied the ledger entry before the ferry left.",
         pov_character=pov_character,
+        arc_advancements=(
+            [
+                {
+                    "character": pov_character,
+                    "milestone_touched": accepted_arc_milestone,
+                    "delta_pct": 0,
+                }
+            ]
+            if accepted_arc_milestone
+            else None
+        ),
     )
 
 
@@ -236,6 +254,41 @@ def test_accepted_chapter_plan_projects_through_scene_chapter_and_book_expressio
     assert books.inspect(book["book_expression_id"])["freshness"] == "fresh"
 
 
+def test_chapter_n_structure_projection_maps_descriptive_scene_ids_by_plan_order(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    _project(root)
+    prepared = prepare_chapter_plan(root, 2, command_id="descriptive-scene-plan")
+    request = load_host_agent_request(prepared.request_path)
+    outline = yaml.safe_load(_chapter_two_plan())
+    outline["scenes"][0]["scene_id"] = "records-check"
+    outline["scenes"][1]["scene_id"] = "charted-test"
+    proposed = complete_chapter_plan(
+        root,
+        2,
+        command_id="descriptive-scene-plan",
+        response_payload=build_host_agent_response(
+            request,
+            yaml.safe_dump(outline, sort_keys=False),
+        ).model_dump(),
+    )
+    accept_chapter_plan(
+        root,
+        2,
+        candidate_id=proposed.candidate_id,
+        command_id="accept-descriptive-scene-plan",
+    )
+
+    projected = prepare_accepted_chapter_plan_structure_projection(root, 2)
+
+    assert projected.scene_id_map == {
+        "records-check": "scene_02_01",
+        "charted-test": "scene_02_02",
+    }
+    assert all(path.is_file() for path in projected.scene_paths)
+
+
 def test_chapter_n_plan_rejects_response_after_accepted_context_changes(tmp_path: Path) -> None:
     root = tmp_path / "project"
     _project(root)
@@ -305,6 +358,79 @@ def test_chapter_plan_uses_named_pov_from_accepted_prior_outline(tmp_path: Path)
     assert "generic Blueprint archetype" in request.system
     assert "accepted prior Chapter POV evidence" in request.system
     assert "target was supplied" in request.system
+
+
+def test_generic_protagonist_arc_recognizes_accepted_named_pov_milestone(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    _project(
+        root,
+        generic_archetypes=True,
+        pov_character="Mara",
+        accepted_arc_milestone="Commitment to search",
+    )
+
+    prepared = prepare_chapter_plan(root, 2, command_id="chapter-2-arc-crosswalk")
+    request = load_host_agent_request(prepared.request_path)
+
+    assert "planning-only protagonist arc crosswalk" in request.user.lower()
+    assert "detective" in request.user.lower()
+    assert "mara" in request.user.lower()
+    assert "commitment to search" in request.user.lower()
+    assert "touched in chapter 1" in request.user.lower()
+    assert "preserve the authored blueprint label and percentage" in request.user.lower()
+    assert "does not rename the blueprint or identify the culprit" in request.user.lower()
+
+
+def test_chapter_plan_reuses_prior_freshness_within_single_operation(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    root = tmp_path / "project"
+    _project(root)
+
+    for chapter_index in (2, 3):
+        command_id = f"accepted-chapter-{chapter_index}-plan"
+        prepared = prepare_chapter_plan(root, chapter_index, command_id=command_id)
+        request = load_host_agent_request(prepared.request_path)
+        outline = yaml.safe_load(_chapter_two_plan())
+        outline["chapter_index"] = chapter_index
+        for scene_index, scene in enumerate(outline["scenes"], start=1):
+            scene["scene_id"] = f"scene-{chapter_index:02d}-{scene_index:02d}"
+        proposed = complete_chapter_plan(
+            root,
+            chapter_index,
+            command_id=command_id,
+            response_payload=build_host_agent_response(
+                request,
+                yaml.safe_dump(outline, sort_keys=False),
+            ).model_dump(),
+        )
+        accept_chapter_plan(
+            root,
+            chapter_index,
+            candidate_id=proposed.candidate_id,
+            command_id=f"accept-chapter-{chapter_index}-plan",
+        )
+
+    real_build = chapter_planning.build_contextual_chapter_plan
+    calls: dict[int, int] = {}
+
+    def count_context_builds(project_root: Path, chapter_index: int, **kwargs: object):
+        calls[chapter_index] = calls.get(chapter_index, 0) + 1
+        return real_build(project_root, chapter_index, **kwargs)
+
+    monkeypatch.setattr(chapter_planning, "build_contextual_chapter_plan", count_context_builds)
+
+    prepared = chapter_planning.prepare_chapter_plan(
+        root,
+        4,
+        command_id="chapter-4-context-cache",
+    )
+
+    assert prepared.request_path.is_file()
+    assert calls == {2: 1, 3: 1, 4: 1}
 
 
 def test_chapter_plan_response_is_stale_after_accepted_prior_pov_changes(tmp_path: Path) -> None:

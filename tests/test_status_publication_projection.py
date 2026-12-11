@@ -89,6 +89,14 @@ def test_non_mapping_proposal_cannot_hide_an_accepted_book(tmp_path: Path) -> No
     book = gather_status(project)["book"]
     assert book["accepted"] is True
     assert book["proposal"] is None
+def test_fresh_book_proposal_routes_status_to_workflow_next(
+    tmp_path: Path,
+) -> None:
+    project = _make_proposed_book(tmp_path)
+
+    status = gather_status(project)
+
+    assert status["suggested_command"] == f"auteur workflow next {project}"
 
 
 def test_status_preserves_accepted_book_while_reporting_new_proposal(
