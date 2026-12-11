@@ -8,9 +8,12 @@ import yaml
 from auteur.expression.book import BookExpressionStore
 from auteur.blueprint import StoryBlueprint
 from auteur.cli_handlers import handle_accept
+from auteur.expression.book_reconciliation import BookReconciliationStore
 from auteur.publish import publish
 from auteur.project import Project
+from auteur.provenance import ArtifactStore
 from auteur.status import _suggest_command, format_status, gather_status
+from auteur.workflow.engine import WorkflowEngine
 from auteur.workflow.rules import detect_stages
 from conftest import copy_bootstrap_template
 
@@ -174,6 +177,75 @@ def test_status_reports_a_current_local_publication(tmp_path: Path) -> None:
     assert status["stages"]["publishing"]["complete"] is True
     assert "html" in status["stages"]["publishing"]["detail"]
     assert "epub" in status["stages"]["publishing"]["detail"]
+
+
+def test_status_has_no_current_stage_when_completed_journey_is_complete(
+    tmp_path: Path,
+) -> None:
+    project = tmp_path / "completed-project"
+    project.mkdir()
+    copy_bootstrap_template(project)
+    blueprint_path = project / "blueprint.yaml"
+    blueprint = yaml.safe_load(blueprint_path.read_text(encoding="utf-8"))
+    blueprint["structure"]["estimated_chapters"] = 2
+    blueprint_path.write_text(
+        yaml.safe_dump(blueprint, sort_keys=False),
+        encoding="utf-8",
+    )
+    ArtifactStore(project).accept(blueprint_path, "blueprint")
+
+    book_store = BookExpressionStore(project)
+    book = book_store.compose(
+        ["chapter_01", "chapter_02"],
+        title="The Bowl Under the Lamp",
+    )
+    book_store.accept(book["book_expression_id"])
+    external = project / "external-title-change.md"
+    external.write_text(
+        (project / "book" / "expression" / "book_v001.md")
+        .read_text(encoding="utf-8")
+        .replace("# The Bowl Under the Lamp", "# A Lamp Left Burning", 1),
+        encoding="utf-8",
+    )
+
+    reconciliation = BookReconciliationStore(project)
+    inspection = reconciliation.inspect(external, book["book_expression_id"])
+    routed = reconciliation.route(inspection["inspection_id"])
+    plan = reconciliation.plan(inspection["inspection_id"], routed["book_proposals"])
+    publication = reconciliation.publish(plan["plan_id"])
+    candidate_id = publication["published_candidates"][0]
+    ok, _decision = reconciliation.decide_candidate(
+        candidate_id,
+        "approved",
+        "The revised title reflects the Book's accepted central image.",
+    )
+    assert ok
+    ok, recomposed = reconciliation.recompose_book_from_accepted_sources(
+        publication["publication_id"]
+    )
+    assert ok
+    ok, comparison = reconciliation.compare_book_recomposition(
+        recomposed["recomposition_id"],
+        external,
+    )
+    assert ok
+    ok, acceptance = reconciliation.accept_recomposed_book(
+        comparison["comparison_id"],
+        "The completed Book and external title match.",
+    )
+    assert ok
+    ok, _completion = reconciliation.complete_book_reconciliation(
+        acceptance["acceptance_record"]["acceptance_id"]
+    )
+    assert ok
+    publish(project, formats=["html", "epub"], output_dir=tmp_path / "exports")
+
+    status = gather_status(project)
+    workflow = WorkflowEngine(project).analyze()
+
+    assert all(stage["complete"] for stage in status["stages"].values())
+    assert workflow.current_stage is None
+    assert status["current_stage"] is None
 
 
 def test_status_reasoning_stage_matches_workflow_after_accepted_chapters(
