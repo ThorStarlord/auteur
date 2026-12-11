@@ -1,4 +1,4 @@
-from auteur.blueprint import Genre, StoryMedium, StoryMode, TargetAudience, TargetExperience
+from auteur.blueprint import Genre, LengthClass, StoryMedium, StoryMode, TargetAudience, TargetExperience
 from auteur.beginner import contracts
 from auteur.beginner.contracts import (
     DimensionCategory,
@@ -15,6 +15,7 @@ from auteur.beginner.contracts import (
 from auteur.beginner.mapping import map_dimension, validate_author_override
 from auteur.beginner.composition import compose_mappings, reconcile_review_state
 from auteur.beginner.promotion import build_promotion_preview
+from auteur.beginner.dimensions import active_dimensions, add_author_dimension
 from auteur.identity import HighLevelCentralEngine, StoryIdentity, StoryType
 
 
@@ -71,6 +72,93 @@ def test_direct_mystery_mapping_uses_existing_domain_vocabulary() -> None:
     assert mappings[0].source_dimension_id == "mystery-engine"
 
 
+def test_author_selected_book_length_maps_into_reviewable_story_identity() -> None:
+    context = MappingDomainContext(
+        vocabulary={
+            "story_type.genre": ("mystery", "other"),
+            "story_type.subgenres": ("superhero",),
+            "story_type.length_class": ("short_story", "novella", "novel", "epic_novel"),
+            "target_experience.primary": ("dread", "jealous uncertainty", "wonder", "curiosity"),
+        }
+    )
+    dimension = WorkingDimension(
+        dimension_id="author:book-length",
+        category=DimensionCategory.BOOK_LENGTH,
+        origin=DimensionOrigin.AUTHOR_DEFINED,
+        status=DimensionStatus.CONFIRMED,
+        label="Novella",
+        confirmed_by_author=True,
+    )
+
+    mapping = map_dimension(dimension, empty_identity(), context)[0]
+    resolution = compose_mappings((mapping,), empty_identity())
+    preview = build_promotion_preview(empty_identity(), resolution, ())
+
+    assert mapping.destination_field == "story_type.length_class"
+    assert mapping.proposed_value == LengthClass.NOVELLA.value
+    assert mapping.mapping_strength is MappingStrength.DIRECT_DOMAIN_MAPPING
+    assert mapping.disposition is MappingDisposition.MAPS_TO_CANON
+    assert mapping.evidence_class is EvidenceClass.AUTHOR_CONFIRMED_DECISION
+    assert resolution.candidate_identity.story_type.length_class is LengthClass.NOVELLA
+    assert [(change.destination_field, change.after, change.mapping_ids) for change in preview.semantic_changes] == [
+        ("story_type.length_class", "novella", (mapping.mapping_id,))
+    ]
+    assert preview.ready_to_accept is True
+
+
+def test_book_length_mapping_does_not_infer_a_value_from_unknown_scope_text() -> None:
+    context = MappingDomainContext(
+        vocabulary={"story_type.length_class": ("short_story", "novella", "novel", "epic_novel")}
+    )
+    dimension = WorkingDimension(
+        dimension_id="author:open-horizon",
+        category=DimensionCategory.BOOK_LENGTH,
+        origin=DimensionOrigin.AUTHOR_DEFINED,
+        status=DimensionStatus.CONFIRMED,
+        label="Several connected books",
+        confirmed_by_author=True,
+    )
+
+    mapping = map_dimension(dimension, empty_identity(), context)[0]
+
+    assert mapping.destination_field is None
+    assert mapping.proposed_value is None
+    assert mapping.disposition is MappingDisposition.GUIDANCE_CONTEXT
+    assert mapping.unmapped_remainder == ("Several connected books",)
+
+
+def test_author_changing_book_length_replaces_only_the_prior_working_choice() -> None:
+    prior = WorkingDimension(
+        dimension_id="author:novella",
+        category=DimensionCategory.BOOK_LENGTH,
+        origin=DimensionOrigin.AUTHOR_DEFINED,
+        status=DimensionStatus.CONFIRMED,
+        label="novella",
+        confirmed_by_author=True,
+    )
+    composition = WorkingComposition(
+        workspace_id="w1",
+        composition_id="c1",
+        schema_version=1,
+        dimensions=(prior, mystery_dimension()),
+    )
+
+    updated = add_author_dimension(
+        composition,
+        category=DimensionCategory.BOOK_LENGTH,
+        label="novel",
+        rationale="The author wants a larger single-Book horizon.",
+    )
+
+    prior_after = next(item for item in updated.dimensions if item.dimension_id == prior.dimension_id)
+    assert prior_after.status is DimensionStatus.SUPERSEDED
+    assert prior_after.activation.value == "SUPPRESSED"
+    assert [item.label for item in active_dimensions(updated) if item.category is DimensionCategory.BOOK_LENGTH] == [
+        "novel"
+    ]
+    assert mystery_dimension().dimension_id in {item.dimension_id for item in active_dimensions(updated)}
+
+
 def test_supported_contribution_and_contextual_mapping_preserve_source_provenance() -> None:
     dimension = WorkingDimension(
         dimension_id="relationship-lens",
@@ -86,6 +174,42 @@ def test_supported_contribution_and_contextual_mapping_preserve_source_provenanc
     assert all(item.source_dimension_id == dimension.dimension_id for item in mappings)
     assert all(item.source_origin is DimensionOrigin.AUTHOR_DEFINED for item in mappings)
     assert any(item.destination_field == "target_experience.primary" for item in mappings)
+
+
+def test_relationship_trust_mapping_does_not_assume_jealous_uncertainty() -> None:
+    dimension = WorkingDimension(
+        dimension_id="sibling-trust-lens",
+        category=DimensionCategory.RELATIONSHIP_THEMATIC,
+        origin=DimensionOrigin.DETECTED_FROM_PACK,
+        status=DimensionStatus.PROPOSED,
+        label="Relationship trust and sharing",
+    )
+
+    mappings = map_dimension(dimension, empty_identity(), mystery_context())
+
+    assert len(mappings) == 1
+    assert mappings[0].destination_field is None
+    assert mappings[0].proposed_value is None
+    assert mappings[0].disposition is MappingDisposition.GUIDANCE_CONTEXT
+    assert mappings[0].unmapped_remainder == (dimension.label,)
+
+
+def test_unknown_primary_engine_does_not_replace_selected_genre_with_other() -> None:
+    dimension = WorkingDimension(
+        dimension_id="incomplete-chart-engine",
+        category=DimensionCategory.PRIMARY_ENGINE,
+        origin=DimensionOrigin.DETECTED_FROM_PACK,
+        status=DimensionStatus.PROPOSED,
+        label="Interpreting an incomplete chart",
+    )
+
+    mappings = map_dimension(dimension, empty_identity(), mystery_context())
+
+    assert len(mappings) == 1
+    assert mappings[0].destination_field is None
+    assert mappings[0].proposed_value is None
+    assert mappings[0].disposition is MappingDisposition.GUIDANCE_CONTEXT
+    assert mappings[0].unmapped_remainder == (dimension.label,)
 
 
 def test_unsupported_override_is_not_in_candidate_mapping() -> None:

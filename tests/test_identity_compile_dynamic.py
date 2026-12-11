@@ -8,6 +8,8 @@ from auteur.blueprint import (
     LengthClass,
     ArcType,
 )
+from auteur.cartographer import render_cartographer_prompt
+from auteur.cartographer_models import PlanningCall
 
 def test_compile_short_story_mystery():
     identity = StoryIdentity(
@@ -60,10 +62,22 @@ def test_compile_short_story_mystery():
     assert blueprint.characters[0].arc_type == ArcType.FLAT  # Mystery gets flat arc
     assert blueprint.characters[1].name == "Culprit"
 
-    # 6. Tension targets (1 chapter scale)
-    assert len(blueprint.tension_waveform.target_curve) == 1
-    assert blueprint.tension_waveform.target_curve[0].chapter_index == 1
-    assert blueprint.tension_waveform.target_curve[0].label == "opening_climax"
+    # A one-chapter short story is the whole work, not its final act.
+    tension_target = blueprint.tension_waveform.target_for(1)
+    assert tension_target is not None
+    assert tension_target.score == 5
+    assert tension_target.label == "whole_story"
+
+    call = PlanningCall.for_chapter(blueprint, 1)
+    assert call.act_index is None
+    assert call.tension_target == 5
+    assert "Setup" in call.emotional_target
+    assert "Confrontation" in call.emotional_target
+    assert "Resolution" in call.emotional_target
+    _, prompt = render_cartographer_prompt(call)
+    assert "complete work as a single chapter" in prompt
+    assert "setup through escalation, climax, and resolution" in prompt
+    assert "chapter-wide target" in prompt
 
 
 def test_compile_novel_romance():
