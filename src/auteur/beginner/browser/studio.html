@@ -391,7 +391,7 @@
           <p id="scene-preview-text" class="scene-preview-text muted"></p>
           <button type="button" id="write">Write this scene</button>
         </div>
-        <label for="content">Notes / scene text</label><textarea id="content" rows="9" maxlength="20000"></textarea>
+        <label id="working-content-label" for="content">Working note</label><textarea id="content" rows="9" maxlength="20000"></textarea>
         <button type="button" id="save">Save working note</button>
         <h3>Connect to another item</h3>
         <label for="target">Target</label><select id="target"></select>
@@ -419,6 +419,11 @@
             <ul id="scene-suggested-relationships"></ul></div>
         </section></div>
       <p>Exploratory text only. Nothing here becomes accepted story material automatically.</p>
+      <details id="scene-working-context" class="scene-working-context" hidden>
+        <summary>Read connected working notes</summary>
+        <p class="muted">Read-only context from this canvas, not accepted story material. Inspect a connected item to edit it.</p>
+        <div id="scene-working-context-list" role="region" aria-label="Connected working notes" tabindex="0"></div>
+      </details>
       <label for="scene-text">Your working prose</label>
       <textarea id="scene-text" rows="18" aria-label="Working scene prose" maxlength="20000"></textarea>
       <button type="button" id="save-scene">Save working scene</button>

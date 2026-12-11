@@ -842,3 +842,80 @@ def test_paused_scene_removed_elsewhere_is_announced_and_recoverable(tmp_path, b
         wait_for_persisted(page, studio.store, written)
     finally:
         studio.close()
+
+
+def test_scene_inspector_preview_tracks_shared_working_prose_and_type(tmp_path, browser):
+    studio = Studio(browser, tmp_path, 1440, 900)
+    page = studio.page
+    try:
+        page.get_by_role("button", name="Story Realization").click()
+        page.locator('#nodes .node[data-item-id="scene-crossing"]').click()
+        preview = page.locator("#scene-preview-text")
+        assert preview.text_content() == OPENING
+        assert "same text" in page.locator("#working-content-label").text_content()
+        edited = OPENING + " She kept the lantern lit."
+        page.locator("#content").fill(edited)
+        assert preview.text_content() == edited
+        wait_for_persisted(page, studio.store, edited)
+        page.locator("#kind").select_option("character")
+        assert page.locator("#scene-preview").is_hidden()
+        assert page.locator("#save").text_content() == "Save working note"
+        page.locator("#kind").select_option("scene")
+        assert page.locator("#scene-preview").is_visible()
+        assert page.locator("#write").is_visible()
+        assert page.locator("#save").text_content() == "Save working prose"
+        assert preview.text_content() == edited
+        page.locator("#write").click()
+        assert page.locator("#scene-text").input_value() == edited
+        assert not page.locator("#scene-generation").evaluate("(node) => node.open")
+        revised = edited + " The landing was silent."
+        page.locator("#scene-text").fill(revised)
+        page.locator("#save-scene").click()
+        assert preview.text_content() == revised
+        wait_for_persisted(page, studio.store, revised)
+        page.locator("#write").click()
+        assert page.locator("#scene-text").input_value() == revised
+        studio.assert_no_authority_or_generation()
+    finally:
+        studio.close()
+
+
+def test_read_connected_working_notes_without_pausing_and_refresh_after_edit(tmp_path, browser):
+    studio = Studio(browser, tmp_path, 1440, 900)
+    page = studio.page
+    try:
+        page.get_by_role("button", name="Story Realization").click()
+        page.locator('#nodes .node[data-item-id="scene-crossing"]').click()
+        page.get_by_role("button", name="Write this scene").click()
+        editor = page.locator("#scene-text")
+        panel = page.locator("#scene-working-context")
+        assert panel.is_visible() and not panel.evaluate("(node) => node.open")
+        editor.evaluate("(node) => node.setSelectionRange(3, 9)")
+        panel.locator("summary").click()
+        assert "Keeps the lantern because her mother did." in panel.inner_text()
+        assert editor.is_visible() and page.locator("#writing-return").is_hidden()
+        assert editor.evaluate("(node) => [node.selectionStart, node.selectionEnd]") == [3, 9]
+        panel.locator("summary").click()
+        assert not panel.evaluate("(node) => node.open")
+        revised = OPENING + " She cupped the lantern."
+        editor.fill(revised)
+        page.locator('#scene-connection-list .scene-connection').click()
+        assert page.locator("#scene-panel").is_hidden()
+        page.locator("#content").fill("The lantern belonged to her mother. <script>literal note</script>")
+        page.get_by_role("button", name="Return to Writing").click()
+        assert not panel.evaluate("(node) => node.open")
+        panel.locator("summary").click()
+        assert "The lantern belonged to her mother. <script>literal note</script>" in panel.inner_text()
+        assert panel.locator("script").count() == 0
+        assert editor.input_value() == revised
+        assert not page.locator("#scene-generation").evaluate("(node) => node.open")
+        page.locator("#save-scene").click()
+        wait_for_persisted(page, studio.store, revised)
+        page.locator('#nodes .node[data-item-id="char-mara"]').click()
+        page.locator("#content").fill("")
+        page.locator('#nodes .node[data-item-id="scene-crossing"]').click()
+        page.get_by_role("button", name="Write this scene").click()
+        assert panel.is_hidden()
+        studio.assert_no_authority_or_generation()
+    finally:
+        studio.close()
