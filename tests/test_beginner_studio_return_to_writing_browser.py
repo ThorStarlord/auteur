@@ -185,7 +185,7 @@ def test_inspecting_a_connected_item_pauses_writing_and_return_restores_exact_po
     try:
         page.get_by_role("button", name="Story Realization").click()
         page.locator('#nodes .node[data-item-id="scene-crossing"]').click()
-        page.get_by_role("button", name="Open scene editor").click()
+        page.get_by_role("button", name="Write this scene").click()
         editor = page.locator("#scene-text")
         editor.wait_for()
         assert page.locator("#scene-heading").inner_text() == "The night crossing"
@@ -232,7 +232,7 @@ def test_selecting_another_scene_inspects_it_until_its_editor_is_opened_explicit
     try:
         page.get_by_role("button", name="Story Realization").click()
         page.locator('#nodes .node[data-item-id="scene-crossing"]').click()
-        page.get_by_role("button", name="Open scene editor").click()
+        page.get_by_role("button", name="Write this scene").click()
         page.locator("#scene-text").evaluate("t => { t.focus(); t.setSelectionRange(5, 5); }")
 
         page.locator('#nodes .node[data-item-id="scene-landing"]').click()
@@ -246,7 +246,7 @@ def test_selecting_another_scene_inspects_it_until_its_editor_is_opened_explicit
         assert page.locator("#writing-return").is_visible()
         assert "The night crossing" in page.locator("#writing-return").inner_text()
 
-        page.get_by_role("button", name="Open scene editor").click()
+        page.get_by_role("button", name="Write this scene").click()
         assert page.locator("#scene-heading").inner_text() == "Arrival at the far landing"
         assert page.locator("#writing-return").is_hidden()
 
@@ -271,7 +271,7 @@ def test_rejected_save_keeps_live_text_and_never_reports_success_across_return(t
     try:
         page.get_by_role("button", name="Story Realization").click()
         page.locator('#nodes .node[data-item-id="scene-crossing"]').click()
-        page.get_by_role("button", name="Open scene editor").click()
+        page.get_by_role("button", name="Write this scene").click()
         page.locator("#scene-text").evaluate("t => { t.focus(); t.setSelectionRange(t.value.length, t.value.length); }")
         page.keyboard.type(" Saved line.")
         wait_for_saved(page, studio.store, OPENING + " Saved line.")
@@ -314,7 +314,7 @@ def test_text_changed_while_paused_is_not_given_a_stale_cursor(tmp_path, browser
     try:
         page.get_by_role("button", name="Story Realization").click()
         page.locator('#nodes .node[data-item-id="scene-crossing"]').click()
-        page.get_by_role("button", name="Open scene editor").click()
+        page.get_by_role("button", name="Write this scene").click()
         page.locator("#scene-text").evaluate("t => { t.focus(); t.setSelectionRange(4, 4); }")
         page.locator('#nodes .node[data-item-id="char-mara"]').click()
         page.locator('#nodes .node[data-item-id="scene-crossing"]').click()
@@ -334,7 +334,7 @@ def test_keyboard_narrow_journey_inspects_from_editor_and_returns_focus(tmp_path
         page.keyboard.press("Enter")
         page.locator('#nodes .node[data-item-id="scene-crossing"]').focus()
         page.keyboard.press("Enter")
-        page.get_by_role("button", name="Open scene editor").focus()
+        page.get_by_role("button", name="Write this scene").focus()
         page.keyboard.press("Enter")
         editor = page.locator("#scene-text")
         assert studio.selection()[2] == "scene-text"
@@ -371,7 +371,7 @@ def start_writing(studio):
     page = studio.page
     page.get_by_role("button", name="Story Realization").click()
     page.locator('#nodes .node[data-item-id="scene-crossing"]').click()
-    page.get_by_role("button", name="Open scene editor").click()
+    page.get_by_role("button", name="Write this scene").click()
     page.locator("#scene-text").evaluate("(t, n) => { t.focus(); t.setSelectionRange(n, n); }", OPENING.index("."))
     page.keyboard.type(INSERT)
     page.keyboard.press("Shift+ArrowLeft")
@@ -444,7 +444,7 @@ def test_keyboard_narrow_focus_writing_investigation_restores_range_scroll_and_m
         page.keyboard.press("Enter")
         page.locator('#nodes .node[data-item-id="scene-crossing"]').focus()
         page.keyboard.press("Enter")
-        page.get_by_role("button", name="Open scene editor").focus()
+        page.get_by_role("button", name="Write this scene").focus()
         page.keyboard.press("Enter")
         page.get_by_role("button", name="Focus writing").focus()
         page.keyboard.press("Enter")
@@ -836,7 +836,7 @@ def test_paused_scene_removed_elsewhere_is_announced_and_recoverable(tmp_path, b
         # Recoverable through the existing removed-items journal; no origin outlives its scene.
         page.get_by_role("button", name="Story Realization").click()
         page.get_by_role("button", name="Restore removed idea").click()
-        page.get_by_role("button", name="Open scene editor").click()
+        page.get_by_role("button", name="Write this scene").click()
         assert page.locator("#scene-heading").inner_text() == "The night crossing"
         assert page.locator("#scene-text").input_value() == written
         wait_for_persisted(page, studio.store, written)
