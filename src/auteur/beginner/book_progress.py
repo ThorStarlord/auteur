@@ -8,9 +8,12 @@ publishes a Book.
 from __future__ import annotations
 
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from pydantic import ConfigDict
+import yaml
 
+from auteur.expression.book import BookExpressionStore
 from auteur.publish import PublishError, PublishingSnapshot
 from auteur.status import gather_status
 
@@ -77,3 +80,39 @@ def project_book_progress(project_root: Path) -> BookProgressProjection:
         next_command=status.get("suggested_command"),
         publish_commands=publish_commands,
     )
+
+
+def accepted_book_review_copy(project_root: Path) -> dict[str, str]:
+    """Render the current fresh accepted Book for local reading without project writes."""
+    root = Path(project_root)
+    accepted_path = root / "book" / "expression" / "accepted.yaml"
+    if not accepted_path.is_file():
+        raise FileNotFoundError("No accepted Book is available to review.")
+    pointer = yaml.safe_load(accepted_path.read_text(encoding="utf-8"))
+    if not isinstance(pointer, dict):
+        raise ValueError("The accepted Book pointer is invalid.")
+    expression_id = pointer.get("book_expression_id")
+    book_id = pointer.get("book_id")
+    if not isinstance(expression_id, str) or not expression_id:
+        raise ValueError("The accepted Book pointer has no expression identity.")
+    store = BookExpressionStore(root, book_id=book_id if isinstance(book_id, str) else "book_01")
+    inspected = store.inspect(expression_id)
+    metadata = inspected["metadata"]
+    if metadata.get("lifecycle") != "accepted":
+        raise ValueError("The current Book expression is not accepted.")
+    if inspected.get("freshness") != "fresh":
+        raise ValueError("The accepted Book is stale; review its Chapter sources first.")
+    revision = metadata.get("revision")
+    if type(revision) is not int or revision < 1:
+        raise ValueError("The accepted Book revision is invalid.")
+
+    filename = f"accepted-book-v{revision:03d}-review.md"
+    with TemporaryDirectory(prefix="auteur-book-review-copy-") as temporary:
+        output = store.export(expression_id, Path(temporary) / filename)
+        content = output.read_text(encoding="utf-8")
+    return {
+        "book_expression_id": expression_id,
+        "filename": filename,
+        "freshness": "fresh",
+        "content": content,
+    }

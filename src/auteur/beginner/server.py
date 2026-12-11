@@ -31,6 +31,7 @@ from typing import Any, Callable
 from urllib.parse import urlparse, parse_qs
 
 from pydantic import ValidationError
+import yaml
 
 from auteur.llm import LLMClient
 from auteur.llm.factory import build_client
@@ -108,11 +109,12 @@ from .workspace_index import list_workspace_summaries
 from .projections import WorkspaceProjection
 from .continuation import build_contextual_chapter_plan, build_contextual_scene_plans
 from .chapter_planning import (
+    _chapter_outline_path,
     accept_chapter_plan,
     prepare_chapter_plan,
     project_chapter_planning,
 )
-from .book_progress import project_book_progress
+from .book_progress import accepted_book_review_copy, project_book_progress
 from .post_draft import (
     accept_latest_chapter,
     prepare_creative_divergence_resolution,
@@ -579,31 +581,20 @@ class _RequestHandler(BaseHTTPRequestHandler):
             if parts == ["api", "beginner", "book", "progress"]:
                 self._send_json(200, project_book_progress(self.project_root))
                 return
+            if parts == ["api", "beginner", "book", "review-copy"]:
+                try:
+                    review_copy = accepted_book_review_copy(self.project_root)
+                except FileNotFoundError as exc:
+                    raise BeginnerRequestError(404, str(exc)) from exc
+                except (OSError, ValueError, yaml.YAMLError) as exc:
+                    raise BeginnerRequestError(409, str(exc)) from exc
+                self._send_json(200, review_copy)
+                return
             if parts == ["api", "beginner", "workspaces"]:
                 self._send_json(
                     200,
                     {"workspaces": [item.model_dump(mode="json") for item in list_workspace_summaries(self.project_root)]},
                 )
-                return
-            if (
-                len(parts) == 7
-                and parts[:3] == ["api", "beginner", "workspaces"]
-                and parts[4] == "chapters"
-                and parts[6] == "scene-realization"
-            ):
-                try:
-                    chapter_index = int(parts[5])
-                except ValueError as exc:
-                    raise BeginnerRequestError(400, "Chapter index must be an integer") from exc
-                if chapter_index < 1:
-                    raise BeginnerRequestError(400, "Chapter index must be positive")
-                try:
-                    projection = project_scene_realization_handoff(
-                        self._app_for(parts[3]), chapter_index=chapter_index
-                    )
-                except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
-                    raise BeginnerRequestError(422, str(exc)) from exc
-                self._send_json(200, projection)
                 return
             if len(parts) == 4 and parts[:3] == ["api", "beginner", "quick-draft"]:
                 projection = project_quick_draft_session(self.project_root, parts[3])
@@ -882,6 +873,26 @@ class _RequestHandler(BaseHTTPRequestHandler):
                     raise BeginnerRequestError(404, "working canvas not found") from exc
                 self._send_json(200, canvas.model_dump(mode="json"))
                 return
+            if (
+                len(parts) == 7
+                and parts[:3] == ["api", "beginner", "workspaces"]
+                and parts[4] == "chapters"
+                and parts[6] == "scene-realization"
+            ):
+                try:
+                    chapter_index = int(parts[5])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "chapter index must be an integer") from exc
+                try:
+                    self._send_json(
+                        200,
+                        project_scene_realization_handoff(
+                            self._app_for(parts[3]), chapter_index=chapter_index
+                        ),
+                    )
+                except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                return
             # GET /api/beginner/workspaces/<workspace_id>
             if len(parts) == 4 and parts[:3] == ["api", "beginner", "workspaces"]:
                 workspace_id = parts[3]
@@ -899,6 +910,73 @@ class _RequestHandler(BaseHTTPRequestHandler):
         path = urlparse(self.path).path.rstrip("/") or "/"
         try:
             parts = [part for part in path.split("/") if part]
+            if (len(parts) == 10 and parts[:4] == ["api", "beginner", "studio", "canvases"]
+                    and parts[5:7] == ["series", "books"]
+                    and parts[8] == "direction" and parts[9] in {"prepare", "host-agent-response", "accept"}):
+                try:
+                    book_number = int(parts[7])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "Book number must be an integer") from exc
+                if not 1 < book_number <= 60:
+                    raise BeginnerRequestError(400, "Book number must be from 2 to 60")
+                payload = self._read_json()
+                try:
+                    CanvasStore(self.project_root, parts[4]).load()
+                    if parts[9] == "prepare":
+                        result = prepare_book_direction_handoff(self.project_root, book_number)
+                    elif parts[9] == "host-agent-response":
+                        response = payload.get("response")
+                        if not isinstance(response, dict):
+                            raise BeginnerRequestError(400, "response must be a host-agent response object")
+                        result = complete_book_direction_handoff(self.project_root, book_number, response)
+                    else:
+                        proposal_id = payload.get("proposal_id")
+                        rationale = payload.get("rationale")
+                        if not isinstance(proposal_id, str) or not proposal_id:
+                            raise BeginnerRequestError(400, "proposal_id must be a non-empty string")
+                        if rationale is not None and not isinstance(rationale, str):
+                            raise BeginnerRequestError(400, "rationale must be a string or null")
+                        result = accept_book_direction_handoff(
+                            self.project_root, book_number, proposal_id=proposal_id, rationale=rationale
+                        )
+                    self._send_json(200, result)
+                except BeginnerRequestError:
+                    raise
+                except FileNotFoundError as exc:
+                    raise BeginnerRequestError(404, "working canvas or Series record not found") from exc
+                except (OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                return
+            if (len(parts) == 9 and parts[:4] == ["api", "beginner", "studio", "canvases"]
+                    and parts[5:7] == ["series", "books"] and parts[8] == "planning"):
+                try:
+                    book_number = int(parts[7])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "Book number must be an integer") from exc
+                if book_number <= 1:
+                    raise BeginnerRequestError(400, "Book number must be greater than 1")
+                payload = self._read_json()
+                intent = payload.get("intent")
+                if not isinstance(intent, str) or not intent.strip():
+                    raise BeginnerRequestError(400, "intent must be a non-empty string")
+                relevance_tokens = payload.get("relevance_tokens", [])
+                if (not isinstance(relevance_tokens, list)
+                        or any(not isinstance(token, str) or not token for token in relevance_tokens)):
+                    raise BeginnerRequestError(400, "relevance_tokens must be a list of non-empty strings")
+                try:
+                    CanvasStore(self.project_root, parts[4]).load()
+                except FileNotFoundError as exc:
+                    raise BeginnerRequestError(404, "working canvas not found") from exc
+                try:
+                    self._send_json(200, enter_repeated_book_planning_from_studio(
+                        self.project_root,
+                        book_number,
+                        intent=intent,
+                        relevance_tokens=relevance_tokens,
+                    ))
+                except (OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                return
             if (len(parts) == 9 and parts[:4] == ["api", "beginner", "studio", "canvases"]
                     and parts[5:7] == ["series", "books"] and parts[8] == "source"):
                 try:
@@ -950,135 +1028,6 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 except (OSError, RuntimeError, ValueError) as exc:
                     raise BeginnerRequestError(422, str(exc)) from exc
                 return
-            if (len(parts) == 9 and parts[:4] == ["api", "beginner", "studio", "canvases"]
-                    and parts[5:7] == ["series", "books"] and parts[8] == "planning"):
-                try:
-                    book_number = int(parts[7])
-                except ValueError as exc:
-                    raise BeginnerRequestError(400, "Book number must be an integer") from exc
-                if book_number <= 1:
-                    raise BeginnerRequestError(400, "Book number must be greater than 1")
-                payload = self._read_json()
-                intent = payload.get("intent")
-                if not isinstance(intent, str) or not intent.strip():
-                    raise BeginnerRequestError(400, "intent must be a non-empty string")
-                relevance_tokens = payload.get("relevance_tokens", [])
-                if (not isinstance(relevance_tokens, list)
-                        or any(not isinstance(token, str) or not token for token in relevance_tokens)):
-                    raise BeginnerRequestError(400, "relevance_tokens must be a list of non-empty strings")
-                try:
-                    CanvasStore(self.project_root, parts[4]).load()
-                except FileNotFoundError as exc:
-                    raise BeginnerRequestError(404, "working canvas not found") from exc
-                try:
-                    self._send_json(200, enter_repeated_book_planning_from_studio(
-                        self.project_root,
-                        book_number,
-                        intent=intent,
-                        relevance_tokens=relevance_tokens,
-                    ))
-                except (OSError, RuntimeError, ValueError) as exc:
-                    raise BeginnerRequestError(422, str(exc)) from exc
-                return
-            if (len(parts) == 10 and parts[:4] == ["api", "beginner", "studio", "canvases"]
-                    and parts[5:7] == ["series", "books"]
-                    and parts[8] == "direction" and parts[9] in {"prepare", "host-agent-response", "accept"}):
-                try:
-                    book_number = int(parts[7])
-                except ValueError as exc:
-                    raise BeginnerRequestError(400, "Book number must be an integer") from exc
-                if not 1 < book_number <= 60:
-                    raise BeginnerRequestError(400, "Book number must be from 2 to 60")
-                payload = self._read_json()
-                try:
-                    CanvasStore(self.project_root, parts[4]).load()
-                    if parts[9] == "prepare":
-                        result = prepare_book_direction_handoff(self.project_root, book_number)
-                    elif parts[9] == "host-agent-response":
-                        response = payload.get("response")
-                        if not isinstance(response, dict):
-                            raise BeginnerRequestError(400, "response must be a host-agent response object")
-                        result = complete_book_direction_handoff(self.project_root, book_number, response)
-                    else:
-                        proposal_id = payload.get("proposal_id")
-                        rationale = payload.get("rationale")
-                        if not isinstance(proposal_id, str) or not proposal_id:
-                            raise BeginnerRequestError(400, "proposal_id must be a non-empty string")
-                        if rationale is not None and not isinstance(rationale, str):
-                            raise BeginnerRequestError(400, "rationale must be a string or null")
-                        result = accept_book_direction_handoff(
-                            self.project_root,
-                            book_number,
-                            proposal_id=proposal_id,
-                            rationale=rationale,
-                        )
-                    self._send_json(200, result)
-                except BeginnerRequestError:
-                    raise
-                except FileNotFoundError as exc:
-                    raise BeginnerRequestError(404, "working canvas or Series record not found") from exc
-                except (OSError, RuntimeError, ValueError) as exc:
-                    raise BeginnerRequestError(422, str(exc)) from exc
-                return
-            if (
-                len(parts) == 8
-                and parts[:3] == ["api", "beginner", "workspaces"]
-                and parts[4] == "chapters"
-                and parts[6] == "scene-realization"
-                and parts[7] in {"prepare", "complete", "accept"}
-            ):
-                try:
-                    chapter_index = int(parts[5])
-                except ValueError as exc:
-                    raise BeginnerRequestError(400, "Chapter index must be an integer") from exc
-                if chapter_index < 1:
-                    raise BeginnerRequestError(400, "Chapter index must be positive")
-                payload = self._read_json()
-                command_id = payload.get("command_id")
-                scene_id = payload.get("scene_id")
-                if not isinstance(command_id, str) or not command_id:
-                    raise BeginnerRequestError(400, "command_id must be a non-empty string")
-                if not isinstance(scene_id, str) or not scene_id:
-                    raise BeginnerRequestError(400, "scene_id must be a non-empty string")
-                try:
-                    app = self._app_for(parts[3])
-                    if parts[7] == "prepare":
-                        result = prepare_scene_realization_handoff(
-                            app,
-                            chapter_index=chapter_index,
-                            scene_id=scene_id,
-                            command_id=command_id,
-                            source_excerpt=payload.get("source_excerpt"),
-                            instruction=payload.get("instruction", ""),
-                        )
-                        self._send_json(202, result)
-                    elif parts[7] == "complete":
-                        response = payload.get("response")
-                        if not isinstance(response, dict):
-                            raise BeginnerRequestError(
-                                400, "response must be a HostAgentResponse object"
-                            )
-                        result = complete_scene_realization_handoff(
-                            app,
-                            chapter_index=chapter_index,
-                            scene_id=scene_id,
-                            command_id=command_id,
-                            response_payload=response,
-                        )
-                        self._send_json(200, result)
-                    else:
-                        result = accept_scene_realization_handoff(
-                            app,
-                            chapter_index=chapter_index,
-                            scene_id=scene_id,
-                            command_id=command_id,
-                        )
-                        self._send_json(200, result)
-                except BeginnerRequestError:
-                    raise
-                except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
-                    raise BeginnerRequestError(422, str(exc)) from exc
-                return
             if (
                 len(parts) == 6
                 and parts[:3] == ["api", "beginner", "workspaces"]
@@ -1114,6 +1063,100 @@ class _RequestHandler(BaseHTTPRequestHandler):
                         "response_path": response_path,
                     },
                 )
+                return
+            if (
+                len(parts) == 8
+                and parts[:3] == ["api", "beginner", "workspaces"]
+                and parts[4] == "chapters"
+                and parts[6:] == ["scene-realization", "project"]
+            ):
+                try:
+                    chapter_index = int(parts[5])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "chapter index must be an integer") from exc
+                try:
+                    from .chapter_generation import prepare_accepted_chapter_plan_structure_projection
+
+                    app = self._app_for(parts[3])
+                    projection = prepare_accepted_chapter_plan_structure_projection(
+                        app.session_store.workspace_root,
+                        chapter_index,
+                    )
+                except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                root = app.session_store.workspace_root.resolve()
+                self._send_json(
+                    200,
+                    {
+                        "chapter_index": chapter_index,
+                        "outline_path": projection.chapter_outline_path.resolve().relative_to(root).as_posix(),
+                        "scene_paths": [
+                            path.resolve().relative_to(root).as_posix()
+                            for path in projection.scene_paths
+                        ],
+                        "scene_id_map": projection.scene_id_map,
+                        "continuation_fingerprint": projection.continuation_fingerprint,
+                    },
+                )
+                return
+            if (
+                len(parts) == 8
+                and parts[:3] == ["api", "beginner", "workspaces"]
+                and parts[4] == "chapters"
+                and parts[6] == "scene-realization"
+                and parts[7] in {"prepare", "complete", "accept"}
+            ):
+                try:
+                    chapter_index = int(parts[5])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "chapter index must be an integer") from exc
+                payload = self._read_json()
+                command_id = payload.get("command_id")
+                scene_id = payload.get("scene_id")
+                if not isinstance(command_id, str) or not command_id:
+                    raise BeginnerRequestError(400, "command_id must be a non-empty string")
+                if not isinstance(scene_id, str) or not scene_id:
+                    raise BeginnerRequestError(400, "scene_id must be a non-empty string")
+                try:
+                    app = self._app_for(parts[3])
+                    if parts[7] == "prepare":
+                        result = prepare_scene_realization_handoff(
+                            app,
+                            chapter_index=chapter_index,
+                            scene_id=scene_id,
+                            command_id=command_id,
+                            source_excerpt=payload.get("source_excerpt"),
+                            instruction=payload.get("instruction", ""),
+                        )
+                        self._send_json(202, result)
+                    elif parts[7] == "complete":
+                        response = payload.get("response")
+                        if not isinstance(response, dict):
+                            raise BeginnerRequestError(400, "response must be a HostAgentResponse object")
+                        self._send_json(
+                            200,
+                            complete_scene_realization_handoff(
+                                app,
+                                chapter_index=chapter_index,
+                                scene_id=scene_id,
+                                command_id=command_id,
+                                response_payload=response,
+                            ),
+                        )
+                    else:
+                        self._send_json(
+                            200,
+                            accept_scene_realization_handoff(
+                                app,
+                                chapter_index=chapter_index,
+                                scene_id=scene_id,
+                                command_id=command_id,
+                            ),
+                        )
+                except BeginnerRequestError:
+                    raise
+                except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
                 return
             if (
                 len(parts) == 6
@@ -1210,9 +1253,23 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 try:
                     from .chapter_generation import prepare_chapter_generation
 
-                    planning = project_chapter_planning(self.project_root, chapter_index)
-                    if not planning["outline_ready"]:
-                        raise ValueError(f"Chapter {chapter_index} needs a current accepted Chapter plan first")
+                    outline_path = _chapter_outline_path(self.project_root, chapter_index)
+                    outline = (
+                        yaml.safe_load(outline_path.read_text(encoding="utf-8"))
+                        if outline_path.is_file()
+                        else None
+                    )
+                    provenance = outline.get("source_provenance", {}) if isinstance(outline, dict) else {}
+                    has_prior_context_provenance = (
+                        isinstance(provenance, dict)
+                        and provenance.get("kind") == "accepted_prior_chapter_context"
+                    )
+                    if not has_prior_context_provenance:
+                        planning = project_chapter_planning(self.project_root, chapter_index)
+                        if not planning["outline_ready"]:
+                            raise ValueError(
+                                f"Chapter {chapter_index} needs a current accepted Chapter plan first"
+                            )
                     prepared = prepare_chapter_generation(
                         self.project_root,
                         chapter_index,
