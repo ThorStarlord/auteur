@@ -5,6 +5,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Any
 
+from auteur.narrative_obligations import review_setup_payoffs
 from auteur.series.models import (
     SeriesIdentity,
 )
@@ -347,6 +348,28 @@ class SetupPayoffValidator:
                         conflict="Status is 'abandoned' but reason_abandoned is empty",
                         conflict_source="series_identity.yaml",
                         explanation=f"Setup '{setup.id}' is marked as abandoned. Document why (e.g., 'not thematically relevant', 'contradicts later plot').",
+                    )
+                )
+
+        # New findings remain advisory; do not change the existing validation/compile gate.
+        for obligation in review_setup_payoffs(series):
+            for code, message in obligation.problems:
+                if code == "SETUP_RESOLVED_NO_PAYOFF_ID":
+                    continue  # Existing blocking diagnostic above owns this invariant.
+                diagnostics.append(
+                    ValidationDiagnostic(
+                        id=code,
+                        severity="WARNING",
+                        constraint=f"Declared narrative obligation {obligation.setup_id}",
+                        source=f"narrative_setups[{obligation.setup_index}]",
+                        conflict=message,
+                        conflict_source="narrative_payoffs",
+                        explanation=(
+                            f"{message} Candidate Book positions: "
+                            f"{list(obligation.candidate_books)}; eligible recorded payoff IDs: "
+                            f"{list(obligation.eligible_payoff_ids)}. Review the plan; "
+                            "neither a link nor a candidate proves narrative fulfillment."
+                        ),
                     )
                 )
 
